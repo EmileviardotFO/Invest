@@ -108,6 +108,11 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   création, ancien nom et maison mère tirés de la présentation officielle, anciens noms et immatriculation lus dans
   le registre de la SEC (valeurs américaines), principaux détenteurs institutionnels (13F), liens vers le site officiel
   et les rapports annuels ; titres de presse (`data/headlines.json`, Google Actualités) ; performance par année.
+- Projet claude.ai « Investissement » : base de connaissance des analyses. `methode/01-methode-analyse.md` (plan et
+  bloc « === FICHE INVEST OUTLOOK === … === FIN === »), `methode/02-sources.md`, `methode/03-profil.md`,
+  `fiches/<SYMBOLE>.md` (socle factuel puis blocs FICHE, le plus récent en haut), `claude/valeurs-suivies.md`,
+  `claude/00-mode-emploi.md`. Quand Emile transmet un bloc FICHE : l'ajouter à `fiches/<SYMBOLE>.md` (outil Projects)
+  et à `data/analyses.json`. Le prompt de `digBtn` renvoie à cette méthode et demande le bloc FICHE.
 - Analyses conservées : résumés courts par valeur, pour ne jamais repartir de zéro. `data/analyses.json` (publics,
   embarqués, écrits par Claude) + `io-notes` (collés par l'utilisateur dans la fiche, navigateur). Le bouton
   « Creuser » de la fiche joint le dernier résumé et demande ce qui a changé. « Copier mes listes et analyses »
