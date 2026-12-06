@@ -1,19 +1,537 @@
 {
-  "updated": "2026-12-06",
-  "note": "Généré par scripts/fetch_news.py (Google News RSS + communiqués AMF). Ce fichier initial a été constitué à la main.",
-  "items": [
-    {"ticker": "SU.PA", "date": "2026-12-04", "kind": "Cours", "title": "Schneider Electric recule de 2,8 % à 231,30 € à la clôture", "source": "Zonebourse", "url": "https://www.zonebourse.com/cours/action/SCHNEIDER-ELECTRIC-SE-4699/", "tone": "down"},
-    {"ticker": "SU.PA", "date": "2026-12-03", "kind": "Analystes", "title": "JP Morgan abaisse son objectif de 310 à 240 €, opinion neutre maintenue", "source": "Ideal Investisseur", "url": "https://www.ideal-investisseur.fr/actions-b/laction-schneider-electric-rebondit-de-plus-de-1-malgre-labaissement-de-lobjectif-de-jp-morgan/30944.html", "tone": "down"},
-    {"ticker": "SU.PA", "date": "2026-12-01", "kind": "Cours", "title": "Le titre rebondit mais reste en baisse d'environ 26 % sur trois mois", "source": "Ideal Investisseur", "url": "https://www.ideal-investisseur.fr/actions-b/laction-schneider-electric-rebondit-mais-lache-pres-de-26-sur-trois-mois/30513.html", "tone": "flat"},
-    {"ticker": "SU.PA", "date": "2026-10-20", "kind": "Communiqué", "title": "Augmentation de capital de 6,0 Md€ réussie pour financer en partie PTC", "source": "Webdisclosure", "url": "https://www.webdisclosure.com/press-release/schneider-electric-epa-su-schneider-electric-annonce-le-succes-de-son-augmentation-de-capital-de-60-milliards-deuros-avec-suppression-du-droit-preferentiel-de-souscription-des-actionnaires-pour-financer-en-partie-lacquisition-de-ptc-inc-AraCL52tL1P", "tone": "down"},
-    {"ticker": "SU.PA", "date": "2026-10-19", "kind": "Communiqué", "title": "Lancement d'une augmentation de capital d'environ 6 Md€", "source": "ABC Bourse", "url": "https://www.abcbourse.com/marches/newsContent/704449", "tone": "down"},
-    {"ticker": "SU.PA", "date": "2026-10-16", "kind": "Résultats", "title": "CA du T3 2026 : 11,46 Md€, +16,9 % en organique, objectifs 2026 relevés", "source": "France Épargne", "url": "https://www.france-epargne.fr/news/schneider-electric-releve-de-nouveau-ses-objectifs-2026-apres-un-troisieme-trimestre-record", "tone": "up"},
-    {"ticker": "SU.PA", "date": "2026-10-16", "kind": "Communiqué", "title": "Communiqué officiel : chiffre d'affaires du troisième trimestre 2026", "source": "Webdisclosure", "url": "https://www.webdisclosure.com/press-release/schneider-electric-epa-su-chiffre-daffaires-du-troisieme-trimestre-2026-BVQNOeUhT6y", "tone": "up"},
-    {"ticker": "SU.PA", "date": "2026-10-05", "kind": "Acquisition", "title": "Schneider rachète l'américain PTC pour 22,6 Md$ ; le titre chute d'environ 9 %", "source": "Distributique", "url": "https://www.distributique.com/actualites/lire-schneider-electric-rachete-ptc-pour-22-6-milliards-de-dollars-37421.html", "tone": "down"},
-    {"ticker": "SU.PA", "date": "2026-09-15", "kind": "Industrie", "title": "Fermeture d'une usine dans la Vienne (145 salariés), 150 M€ investis dans l'Eure", "source": "Connaissance des énergies (AFP)", "url": "https://www.connaissancedesenergies.org/afp/schneider-electric-releve-encore-ses-objectifs-le-chiffre-daffaires-bondit-de-179-au-t3-261016", "tone": "flat"},
-    {"ticker": "SU.PA", "date": "2026-07-30", "kind": "Résultats", "title": "S1 2026 record à 21,2 Md€ ; objectif de croissance relevé à +10-13 %", "source": "Connaissance des énergies (AFP)", "url": "https://www.connaissancedesenergies.org/afp/schneider-electric-releve-ses-objectifs-annuels-grace-aux-centres-de-donnees-260730", "tone": "up"},
-    {"ticker": "SU.PA", "date": "2026-04-30", "kind": "Résultats", "title": "CA du T1 2026 record à 9,8 Md€, porté par les centres de données", "source": "Connaissance des énergies (AFP)", "url": "https://www.connaissancedesenergies.org/afp/schneider-electric-chiffre-daffaires-record-au-t1-98-milliards-deuros-porte-par-les-centres-de-donnees-260430-0", "tone": "up"},
-    {"ticker": "SU.PA", "date": "2026-02-26", "kind": "Communiqué", "title": "Résultats annuels 2025 : CA 40,2 Md€ (+8,9 % en organique), EBITA ajusté 7,5 Md€", "source": "AMF (DILA)", "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/02/FCECO081067_20260226.pdf", "tone": "up"},
-    {"ticker": "EURUSD", "date": "2026-11-12", "kind": "Devises", "title": "L'euro passe sous 1,11 $, une première depuis avril 2025", "source": "Test-Achats", "url": "https://www.test-achats.be/invest/investir/marches-et-devises/articles/euro-dollar-baisse-taux-interet", "tone": "down"}
-  ]
+ "updated": "2026-12-06",
+ "note": "Généré par scripts/fetch_news.py (Google News RSS + communiqués AMF). Ce fichier initial a été constitué à la main.",
+ "items": [
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Cours",
+   "title": "Schneider Electric recule de 2,8 % à 231,30 € à la clôture",
+   "source": "Zonebourse",
+   "url": "https://www.zonebourse.com/cours/action/SCHNEIDER-ELECTRIC-SE-4699/",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "L'action Schneider Electric parmi les plus fortes baisses du CAC 40, lâche 3 %",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWUlUWHExcDBQc3lFaU9TU3ZZS2x3V2dPR2hZMEJEYTBtcW1SUnVYV2YtUXlqdF9kUHk4T0NEdTZjcExCRUdsdmt4MWVjd09HTFlqNlF1ZUZJQ0JNYzNKM3ZnSDNnWHlJMWpsU0ZGcFhZMlJ3MXJkMVhjWkxENVdfSU9KYXhlblM3YVJMaFlWZlFyZklwU1lCY1Zrc3hwOEUwR29nX2FHdjlIUXNOM0hDSHJJV0wzWnNCSlNycktzLUJsOUVmcW1xbA?oc=5",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "Schneider Electric - Weekly Op",
+   "source": "Bourse Direct",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNnhMSVBHcXowWDhGbWRncGRYMEZRUFIyVHhzcGVMdFl0NVloclBULXRuRG9NckNIajZObFVyeEdtVXppN3pvNmNxcUZDd3g2dWpCMTJyQjc2MkhVWGpMZmlIMGNSdVlNOXBRQXIxTm9DS3M5d1J1eXRlLTZnQVYxX2k0UGNmNlNFQkJ1SzJnQ1piN1FSU2U2em9MR2ZUVm03ZGdnY1lzSzJ6MU1KcjN0OGN4Z2dOZmFQT0N0MFY1WnhyTDVSOGdFb0dR?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "Société SCHNEIDER ELECTRIC SU Euronext Paris : Secteur d'activité, Actionnaire, PDG et Capitalisation",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2aHlocEZXSmlXOGJHR25hRGtiT2ZaTGxZams0TkxOWkhsanFnbmlEdEFtd1hub3BESWc5X040aWVnTC1aMk1ySURXYXpocXFuejBSQWZjNTF5XzZ1dDRxc2NIYmw?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "Journée en forte baisse pour Schneider Electric",
+   "source": "Boursier.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMDFDQlRXNHNXMUZ4Z0ZVNmNJYkFvcUE0WHBjWnVtMmlmSHZfWVFGaDhjQkZKTUFDY1VwLVdZUnBZREpnTWo0LVhxRC0xSlhfZ3RtRlRQYkFEdHdISHpBbDVzNWcyeDNTdkNEM2RYZGtTNXpEckJINWpDMWs3TFE3Rnhhb3FabGFHQ1h6TDczcmVURXlxWU8wSXRUZEhUbVJfN2NFNFJDVnJObTIt?oc=5",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Résultats",
+   "title": "Action Schneider Electric : le titre franchit la résistance après des résultats annuels records",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdzdFNUFodERmbzQ2R3hob3FWLWdYM2t0anJwdnZseGg5eVNIOHNIRmxFVUU1WF83djBJVmFLQmhfZkw2OWdDZnBrck00NzJERXRwVUFZczA2UnhUYTlwMF80T2RtamEwc1NnSDdqQ2NaY3FITnBwWlZzUzlXYlRsNDZzY2diZWx4eXNncUJGZkRJYzZLcUpqaUZqbTlncXlpSGVnYjktRFViVEYtWmUwUWVaNThHUDZ3YTZGVlhhUnh0eGVqV1oyblZ0UW9TYmdGWF9FalBDZnN0LVFvOUE?oc=5",
+   "tone": "up"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "LEGRAND Cours Action LR, Cotation Bourse Euronext Paris",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ad1dZVGJtUmR1Q0NOSEl4dHY3akowT25ncm1LcVJEVEVZSGJZRXlVS09Wc1FGMC1rSG9zZlNHTEN5M1c0NnE0cVpWeWhSQUJH?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "NEXANS Cours Action NEX, Cotation Bourse Euronext Paris",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82djB1RmVXWUNtdjFXVlVMVzFrdWlPUldOUnY5bnc1UWNHZ3VYTmNaM3lLdkIxTFFzNG4tWjZ6Q0p3dzZxZUFiUDdidHh1Rmpkc0E?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "Schneider Electric SE (SND0.DU) Mesures d’évaluation et statistiques financières",
+   "source": "Yahoo Finance France",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PR3h2X1JWaHNRYnlwanlwT24zQ3JvbDF1aUJKdmFxRE41M3hRMDNFWi1WQmZzQWNDZlpXaGx0N1RWTkhDT3pydXltVXdIZUFnS3JEYzNBNFN5MktuNTZZNXFIa1dWazgxT1E?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "La Bourse de Paris hésite, le secteur tech emporté",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQWdqZjI0Y2c4aDY5bl80ZzV3TUdaUWk5VVVFSWo5dmhCMTBDMGdPV0h1bDM5QlR2cGNIYXFXTkR3UlJFSlU2OGFkZUJXTldoS2NhTU54ZXE3bTRBUUdiaW5hakE2ZmNJRHRKd1E1RGdBNGpVRGpsWlRJbFFMcFpvM3JkZzRDUVVfYVJTQy1mS2Zma1VucDlXV0FsTTdrVU04MDJQX1Z6dmRUaFo1WHBFSWdSV0ZiVWtEQ2NYTHkyOWJDUTVraUxpUE9jc9IBywFBVV95cUxOQWdqZjI0Y2c4aDY5bl80ZzV3TUdaUWk5VVVFSWo5dmhCMTBDMGdPV0h1bDM5QlR2cGNIYXFXTkR3UlJFSlU2OGFkZUJXTldoS2NhTU54ZXE3bTRBUUdiaW5hakE2ZmNJRHRKd1E1RGdBNGpVRGpsWlRJbFFMcFpvM3JkZzRDUVVfYVJTQy1mS2Zma1VucDlXV0FsTTdrVU04MDJQX1Z6dmRUaFo1WHBFSWdSV0ZiVWtEQ2NYTHkyOWJDUTVraUxpUE9jcw?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "VEOLIA Cours Action VIE, Cotation Bourse Euronext Paris",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3X2xHSUdDQmNGajdkdTRNUXZFZU5tTGpDcnFUU2p1S2JucGVpYVFrbTNuSk1Vc2hiYkx5VjJlZU9yYnZVVThpT2o1NG01NGxfR1E?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-04",
+   "kind": "Presse",
+   "title": "Action Entech | Cours ALESE Bourse Euronext Paris",
+   "source": "Zonebourse",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOQ0FKemo0WFktMmMxdGJKcUdPM2NSandBdVVlUkNBc09WM2dPT3h4eWw1d1NCTFg2VTJFNDRPR0xyeFhuQlpSakV3bFl6ckZUV1Rubk9XZ2k1eTN6RFRMRDRncVlPc1R6?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-03",
+   "kind": "Analystes",
+   "title": "JP Morgan abaisse son objectif de 310 à 240 €, opinion neutre maintenue",
+   "source": "Ideal Investisseur",
+   "url": "https://www.ideal-investisseur.fr/actions-b/laction-schneider-electric-rebondit-de-plus-de-1-malgre-labaissement-de-lobjectif-de-jp-morgan/30944.html",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-03",
+   "kind": "Presse",
+   "title": "Schneider Electric progresse de 2,12%",
+   "source": "Boursier.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMG11WUJGbURsQjlnc01rbUtZdENFQ1d2eWRZVmVIa05hd0Y0eDdtcXNlcWpRQS1Xa2Yyai0zeUppOTl4aHRnVldOcm9IckFMQjBZdTNrNlRqSEY1a2Y5OEtxcDB6bmV2MmNwQy1LSlBQR01RYjZuUl9vQzNMZ0ZDQkpaVTVSUTluREVXLXZVang2VjhJSHNwUVpCSVVIUQ?oc=5",
+   "tone": "up"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-03",
+   "kind": "Presse",
+   "title": "Schneider Electric SE : JP Morgan maintient son opinion neutre",
+   "source": "Zonebourse Suisse",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPckJHdTBuLVdqd01BUzFpT0V6QUtWMXNsbkY3UWRSa0duQTk5NEhoaWxYN2o3dXkwbWZnbnFoOEZPVWlLeXJVYmRkSFhOSldLZVd2Rm9qYm1VZkd3U1J5SjRyYjBzNzhSQ194aFVyclkxdjJCZDBoRURUQXBSTnEtQUU4UUhIcTFUVmR4RU9rMHpYRmZ3LXhvbkREdzR1M2JRTjZYZF9FSlY5MkpEdDBkZHVGeTZfTHNaTEw4Xw?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-03",
+   "kind": "Analystes",
+   "title": "L'action Schneider Electric rebondit de plus de 1 % malgré l'abaissement de l'objectif de JP Morgan",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcUZjQlhnOU1xWEZIZ2tDWE9OTlUtS2ctZ0JCc0R4Y1Zrcm5xb0Q4NjF0T2Q1NXBaT05vNzhyN2oyWXZkZ2Z3bzJ0ZWZPbTg2Q25tWGZGcmdDRldXNHJucHlvRlJwdFFiNktFVEtPX3lJWHJKb09tWGR3NVNKOVBZcUtQSXc4cWhqRnJ0YkN6N3BrTHRfeERneEp3dDNFMUVEVF9sdkV3cUpBSnI5Uldac19ZY2lYSU5UTTVjSjZIUWVTekM1X0ZqLTJxbW9oenc3dHVjajVOZ19SWlNEZlBEeGFabw?oc=5",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-03",
+   "kind": "Analystes",
+   "title": "Les changements de recommandations à Paris (actualisé), Getlink, Eiffage, Sartorious Stedim Biotech, Ipsen, Sc",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQa1k5YWlxR2FEaTJST1E3QXNKZU1KT2xhc0JzbHRoanJPV2tZa3lXN3VQWVZ6bEhxQ1V3MlRwcEJMb0dRX3YweXRVd3pVMTBaVGVaak5QeHNJdlN6M0N2RUN0MjZNS0pMSDlPUVZLNUFHNnZlaFNaM2Z0aG5sOVJpQ21GdVF5UTdFOW80a3hSVEdEanNHY3VOSDBCcVlLSTE1cUVBZkJ0RVlqTm5yU3AxbF8wYmhvU1RHS3JkY0hkWHoydTVNaFd5WU9EOENzTGkwZllBX2N4YTZkRmQ1VFhwR1psMkhfakFhY2xDTE44ZTJtdVdjWVB6Vzhfdkc0N3hOalNndUZERTVzQjBYSXBnVDhZVnljM0Q3cUFWczlKdUVpUy03c3IwbTlxVmNpTjFsLUxuTlVzR2FnM0dTbHBjNlZ3MVg4RG9NOGfSAcoCQVVfeXFMUGtZOWFpcUdhRGkyUk9RN0FzSmVNSk9sYXNCc2x0aGpyT1drWWt5Vzd1UFlWemxIcUNVdzJUcHBCTG9HUV92MHl0VXd6VTEwWlRlWmpOUHhzSXZTejNDdkVDdDI2TUtKTEg5T1FWSzVBRzZ2ZWhTWjNmdGhubDlSaUNtRnVReVE3RTlvNGt4UlRHRGpzR2N1TkgwQnFZS0kxNXFFQWZCdEVZak5uclNwMWxfMGJob1NUR0tyZGNIZFh6MnU1TWhXeVlPRDhDc0xpMGZZQV9jeGE2ZEZkNVRYcEdabDJIX2pBYWNsQ0xOOGUybXVXY1lQelc4X3ZHNDd4TmpTZ3VGREU1c0IwWElwZ1Q4WVZ5YzNEN3FBVnM5SnVFaVMtN3NyMG05cVZjaU4xbC1Mbk5Vc0dhZzNHU2xwYzZWdzFYOERvTThn?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-03",
+   "kind": "Analystes",
+   "title": "Sanofi, Stellantis, Valeo, L'Oréal, Société Générale, Schneider Electric, Eramet, Sartorius Stedim, Ipsen, Lumibird, Citi passe en revue les valeurs de concessions et Deutsche Bank les foncières, des changements de recommandations sur GSK, Rio Tinto, Nov",
+   "source": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPR3lnc2xGX1FBQk9KWFZ2WWF0ZmZNbmdNUTlCdFBkMVEyTjhFLTNSREJ1ZjFTcGdHbm9kUlFyQk43bWdkUXlfQm5OLVF5UDZ6WkFaUTN4Q2dnbVVjMVdNeDZyV1dHY3ZqSmlHcWh3Sl8yTGdKeEVwQ3hGOXo1eVQ2TWlwZjhyNnZlZEYxYkw4ZjlXX1ZnNkRLWXJ6V0FjQVFhczNxR05QYkM2enRpZ3N0b2JNb0h6OFBGOTFiWnNZeEdiNEpqeF9IbTB6WVVqaEo5a1E1TEhWbDNYRWRwVWpFLUU5dzRWSG04aXNSQzJjTWxBYXRLT3NyT0xJQUlTeFVCbjZmZDVuX2hZTFdJcmU2ZUpOYWR0LW5EN1NoUV9GeDVhSDZnSGRlcEdTNkg3Q1ZmbWRRYXVXbnQxZG1WVGQwNXl1MFA3Y1otSnFzUzdEdkpTaG00REVteTJFQ3ViU3JuVUdYbDIxekRuaUhjQW5mb0x0U00ydWJKZUFvX3Y0andRTGZjalhoRFNZWk12dlVZa0VMUy1OMEpYR000MVhCNTdFWV9ua3NsVk52MGFnbEZsYzYtc3BNOHVReElEbWN6Rm5yZWdEV2tINnVmbTN1OUJPZEdPZXYtbkxSeVFUdzdjYVFqb0poM0d3?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-03",
+   "kind": "Presse",
+   "title": "L'action Euronext en queue du CAC 40, lâche 3,8 % sur une semaine",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaEJpNng5ajVTQ0lwZXhRa3hDN1dTVjRSVDRkUDNRelZzVEZFTUd5NGVFdE4taFRGSi1ZZnFIU1c3ZjRROF9sbnoyRExTT2JlZG9hbEFLRV9aX2NHNllyQ285S2xrV2laZlpqc0t3VHJIX0FkQ0ZIVlJTejJQclN0a2VUUEk0d3JTVk9mS2tBWlZwN0ZVU0VjTG41ZjBFT2I0N3dFQ3kyRTVRMkNpckJSVWN5R0tqUQ?oc=5",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-03",
+   "kind": "Analystes",
+   "title": "Point recommandations des analystes : L'Oréal, Getlink, Eiffage, Gecina, Goldman Sachs, Klépierre, Ipsen, Schneider Electric",
+   "source": "BFM Bourse",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMDlzSTBYM0FpOVI2ZzN6MTRPU3owWFpnc2J5b2plY2hnOFdIaXRpUFhVUlRLbGxkYXZpemZiZUxYTm80cjlBQndZVzR2VDJWRy10OHhNRDJPZ29YUElIOEdnYjhndFRHTlN6aEpvSXhsTldQcU5BMnVaSEdyQkNaMWVldjBMSW9RNXBxYUZtRUhWRS1oZHV6Q0RTSzJmZ05zWHZTV1Fndm9sRFFITTdRcUhpWjVCejhxWFQwNlJBUGt3N0xNcDU3V2s2VkNPN1VoaklLcEdDd3RIYnNud1JMTWhmdnRZcmthN0V6YTl5Rk9EbzZFMkRKYVJNMlk5U0M0TDJpN3VRYzZGX00?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-03",
+   "kind": "Presse",
+   "title": "L'action DBV Technologies cède près de 4 % et reste sous ses moyennes mobiles, en queue du SBF 120",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQTVDdkZmRFhJSm9Ea2FJaU56NjlVbGJRdVdJSTRwVVVvZFJ3Skp4SE0wakFJcVlib3RialFSZTQxaW9lU0I3UHp3T20tRnZrTkt0THlSTjJzQWdpdWhSeFpDYWNIenhNRzF3RDlvaTdjSU5qZjY2cDJrR0M2OG90NDRscnRiMEZ1SkNMVWhhMklaQzB1eUwwT1hjakpsXzNDLWpWeC1DanpiNy1lSGdvdzlQRjlNQXJZZ3VBbkh3RklLUUtrSWhwd3FfTnA0d1g4MnptS3pOM1FzVV8ySWFnazY3TQ?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-03",
+   "kind": "Presse",
+   "title": "L'action Renault parmi les plus fortes baisses du CAC 40, sous sa MM200",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN3pRNEREYjVBVkRTMXZCbWl4S3p0bi1qZFdUT0ZzMWNFczZlaUtaVDF5UVEyWjJOUU9aTHFWTEpUQ2czTE12YTZlR2hRclAzdGdQdWZwUGZFVklRd0t0Y0hoZjBKNXV0NE9kSmJTV3BKZWdZUnFiUWRrMnNIWGJsNjVmdkhjWHpRQjJkNEhaN2psQ3dULVFzX1JsN3FzUkptQnA3REVhUlYyb3N6ZWtpWmdHQ3lBcllobDdSSktRaGVTUQ?oc=5",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-02",
+   "kind": "Résultats",
+   "title": "L'action Schneider Electric recule de 19 % sur le trimestre et reste sous sa MM200",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaGxscFBybVQzNUc5NGdhNFhHS2pIRmh3TGszdnZfbGlGYmNVaVZmUVBuRHRBRm4xMDM0YVhQQXk0STVWNmpzdkx6cHpIY1RVaHBLcFZYOGVWclpOY2VTLURId1pWV2tWZU16Y3hPbUYxcE44YkpEM3FhcjF6NTdpYlBFQ01QdmUtVFAxSWJxUnBpS0VYTkhzWUhxbEhRZC1HVENrRUtYOHMxeEZFR2c0UmFqNWNSYUVrQUctVHdteS1BSGJSby1Lc3BEdjRDSms?oc=5",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-02",
+   "kind": "Presse",
+   "title": "Schneider Electric prend 1,19%",
+   "source": "Boursier.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVYtUjJfZi16Y3dPTC04Tk5LUkw3T2JtVmpSaHJ1ZWhZRjltT0pOYUtqSWdydGtoaU5GVTRQdjVfQkZKQnF2cm5pSnJPUXA5LU9HWXhrRWwtM2JuUTNrZzN6MjVRRGdNVHF5aHFJYjBtbWluNTdyb0NGeHhtM2tQajRNN3hDaVBzMTE0RkcwVUg0cnZs?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-02",
+   "kind": "Presse",
+   "title": "Deals 2026 : Schneider Electric/PTC, préparer l'ère de l'IA industrielle",
+   "source": "Décideurs Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOHlwZFp4c1Z2VTN3XzZiUjExeW9tQ0NQcEVweDZnUENuUVFfdl8wVTh4SGhKVG5oRnhrQVlqNTh6VjZ2azBzOGEwSU9fb1NMZ204OHN4YUtDUDdjaVZRRGNKS0tKSFN0OVhoTU5GWlpadjh6Rzh6ajNiR1h2bTNCaEFhWGVsTU5HY2xjb0RxT2F6RzdRdWZtQ3M0Z1VnQWZ1OGJCaE1zYlR5ZllRYWUxUWZtUWQwdWsyNEJrTUJBbEM?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-02",
+   "kind": "Presse",
+   "title": "SCBSM attribue des bons de souscription gratuits à ses actionnaires : 25 bons pour une action à 10 €",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTVRpZXJWNl9Ca2VEaFN4WXo3SlFuNlJYZEp4Q1J1NnZVTDJKMzY2TlBlNzlUelRJT2NfVll2Szd0dVVhWTl0RGNxa2FhNmF1dWhFZWJacDFYcWo5eUNTMWluSTJ1eHN3czNVYmxYX2QzUGxyeE5YWkVIdnRTN2ZDeTA3ZHFqeGIwNHRwaER4WWUwcDlWUHFHS29DUTJYV2NyQ05KRmNUbHg3MmhVOFpsUHhiYmR2Wnc5YmQwanJWU1hPNlpmMDROMm1HQ29yQ1E0cUdLaWFaUEdGak5qR3A4Mk5wdGxtdw?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-01",
+   "kind": "Cours",
+   "title": "Le titre rebondit mais reste en baisse d'environ 26 % sur trois mois",
+   "source": "Ideal Investisseur",
+   "url": "https://www.ideal-investisseur.fr/actions-b/laction-schneider-electric-rebondit-mais-lache-pres-de-26-sur-trois-mois/30513.html",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-01",
+   "kind": "Presse",
+   "title": "Schneider Electric progresse de 2,15%",
+   "source": "Boursier.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdW1JcUY4aHhpdWZ3WXBIZk9EQ1UxMVlQR0xoeUVWdmJvQmV3SVFEQTRUQ1AtcTNlMk9aLW8zRHBJQWhCaFo2Mk1wQ3p1ejdaUml3TmxmWFgwRlEzV094aF93eTdWZ2psc20ySk43UDhIVkUwTlBJN2pyVzQtcURGU0VMSzRjV21lRW5OQmUzb3F5LTdJaklaQzBNd2RTUQ?oc=5",
+   "tone": "up"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-01",
+   "kind": "Presse",
+   "title": "Schneider Electric et Veolia s'allient pour garder les datacenters au frais",
+   "source": "Le Revenu",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3MtOGktNEJDTnBxeklfN3c1UXIxYmlYNDZ2dkFxT0d0ZExUU0dWS3ZFd3AteWptSFhuR3B6dWR5OVdnUWU2ejM3aE9xNF9iTEdJS0YtV1VzajJ0N05yS2FsTXBENU9Jck9NNFlJd1ROeXVCaFY4TVEtZTVCVHU1bTVKRW1haHRwVlpiWm4tVkFDdHNCTE9xd05saVNVQ09FYzEzTzYxN0thWE5ycUZKUGh6dEpIUVV1OFp5MTRFMVZiUXBkM3l0WVI0MjJxY0k?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-01",
+   "kind": "Presse",
+   "title": "Veolia et Schneider Electric s'associent dans le refroidissement des centres de données",
+   "source": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRExPbEFuSnlBNmxabWlVMS1LdHpTaEFwVmVPX0FMNEdDUDRpRDhwRUhPWk1ySjNzaG95QnlyWURia1o4VE13VGkzTmlNOF9EZDZRbTdfMllZYTFDNVR0bnBja1RkblhJQmhubEdLd0xBSVhiZGl3MzItSFdHZmF0a0hWZ3NjTEdNbWE5Um1pcnVOQjhWMDNGTHdPeWhlNndiZ1pZQUFmY0stUHhHVmJodHh3ZzYzTVdva2ZiN0pXajhHY2VZdTB6bHN1VU5icnRfazZLcUsxc1ZCYnlfYkFxY3F0VjBFcW8xWHJUaVJlTGY?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-01",
+   "kind": "Presse",
+   "title": "Schneider Electric et Veolia s'associent autour des centres de données à refroidissement par liquide",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdk9wakszN2l4bmQzRG9uVlN5bTBEalYwelh3MGxfRUYwT2I3dTIxQ2xkQWgzaVM3OEtfQjJ5NjI0akxOVjJrVFlJbjBRQUI0WjlYQVhsNHE2QjE1UzI1UGtua0FzRHFyaUZJZGs4VlBQS2lqbHFwcmdwXzBWRU01OUNfeVJUR085UlFqdG5yb0pMajZZZ1p0UzJ1Y3FQVTJUUVU1RFZGRVRfX2NMaWZ6emQ4NmZqckN1bFBhaFBPOXZwYXVtSFB2eFJ6MDk5M3oxWXVPRHZsdU5HakRUYkw4dkxCbnFtcEdqT255WnFNMzlhZjhZcTZJMTh0dGNIY0FfZHN3bjNOUHpaZ9IBjwJBVV95cUxNM254YWM4TkhWZmFYM2ROV2Fmb25Yb3N5MmlhLXFRVzNtNnFQZlZDbWxETkxpbzB2ZEZqeU1zWDdpVUN0UWVOV1lzS09nXzNiMGx3Z0FvNk12LUhEM3haUTJQVktqeXhmNFdmRXRtakFFRHRLNTJNcjV2VENxRXZaOWxZLUl3dUEzbDM2U1MxZ0lqbk1YcnNjeExhT0x4T3ozeE5nUl93RGR4UUQxNFhiU0JnUWEtNTNJb1daS1NTOWVUU0MwelhiRklyUGZJYjk5aElQSjdVTmlsVFBOdXQteXJKbVJBOUY1cmlyOXpPNjllOTU0a0pKZ0RKeURoN3hnVmI1YnNQS3NWTVhVZEFB?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-01",
+   "kind": "Presse",
+   "title": "SCHNEIDER ELECTRIC SA : La tendance baissière peut reprendre",
+   "source": "Boursorama",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX3VBbWRPeHRPbUNJVUZMYXIyOFJHSzFzMFNkZDdEMzNyLVBidEQtbFR0eV9ZLW16aEVBWXVWNVNDVW9yeDl2Tm11aVRRMDg5Z28ySGd3aU1rM0ZTOGFyaWppZEpVY2RESEMzRWVVcHBfX1JhdkV6a3dsSEwwMUM3S1lxX2V1Z0JoblNCX3ctRWQ1c2dDX0ZaLWF0cThKZFBJczdIQ2Frb1N6V0lUSDRNN2NtSzRnSWh1eE9iVW1DdlRqOFh6dmhsOW9mU0ZHZ1NGRHfSAdcBQVVfeXFMUGRXLXBkakpVZ2dCMVB3RzdnLU9vNkI2bEZkZWFobzJLTkZ0ZWV0VGFxeFBaXzlNaENydF82WFBzdml1X2lxR0V3VjY0Qy01OFpyd2NzZDBlQmFhYUptMTdvZHFqc0pJZUpzWmxlaFgwbWx6Ymd0MDNtQTFFZEVrS2ZrSHo5RkpwWVFZYXl0MERIV25hRmwwUFFhVGM3Nnh2WXhONnZOX0Y2Y2dFeU5qOV9KQkxjeUkzMkIyQVo0YzU4el9PYUlkSnJlUks5NlYxUjRYV3FCTGM?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-01",
+   "kind": "Presse",
+   "title": "L'action Schneider Electric rebondit de 1 % mais cède 22,5 % sur trois mois",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeHFqQm9SOUd6RmNlMGNYWmZTNmZIWjBrbHkydXJlSGVGNGtHWmc0eHlCM0o1N1hFSjlfM0k1Um5FalJDYUNZWHV3d1NuY1cydWJ4clFiUnU0MmVzVFJ1WUJVeEVzcE5rSHNWWVN2bHBvTGNFeUFPcnZ4eGhaYWk0dFFhaHdIVEVGMFRUYXlqRjJNeEttLUpTM2lPaFBpQnB3WkxnbElwcDk3RHJvdThWNWhGVUhKMUpEbUo4c2lwNHJwdw?oc=5",
+   "tone": "up"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-01",
+   "kind": "Presse",
+   "title": "actualites SCHND222.7TCIOPENS (656ZS) - Turbo | DE000FH1J9V5 - Cotation EURONEXT ACCESS PARIS",
+   "source": "Bourse Direct",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFhITW5jcUhsRzFoRVhndHh3TFU3aWxzRlQ5dDlheTJrNVp5ZjFlc0tfYU15cnRNZnlrYjRacjYxemtjTi1JdXNsLU9HaUFFcUpRbmhGYXNjRElVTG1MQWZYbVAzLU40ckN6SmRDNlhPQ0NpeHRfakN4VDhtVlN1YmtRLWdwX0lFSi1lemNEVWVMNDh6eFBMTnZselZUN0lYTWFoM0taT1FSemNVRXg0SVNvNzNXeXpC?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-01",
+   "kind": "Presse",
+   "title": "L'action Sanofi franchit sa résistance des 98,83 € et vise les 100 €",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdlByQkRHMFU3SFZyRHVvTVdyOUpaMktUMEQwX2J4c2t4cm9DeUtTRzlINE9QelVHbF9mMjV1cERsSGh1TlNiWHp4YnJGVlc1YzdnZ1FFMVUxOGJ6Ml9UNUh4QXVBQm44U0tIVjNzT3E2Vm9OUnB3ZDZmZU5XMmtIckI5bHA3elVsZGJkdk83YkRoWG12bVFtZ2kyYjlBYzRua2c4QVExOGsxeWdjWFdxSG1aQ2l3U3dX?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-12-01",
+   "kind": "Presse",
+   "title": "Alliance Veolia/Schneider Electric dans les centres de données",
+   "source": "Zonebourse",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkZKZHVGMW9aYzFaYVgzUnlabVdZYTVFMVR1ZFIwcHBCYmhmVDJ4MWRoQTZINjNzRVQ5eTc4b3V5SlNOVjJ5RFVUVEF4bFlWYmRuZV9ZSzg1enprY3FuLUNVVjdzR1BTTWQzdkVidy1uZWU0T1ZpS0N1SHRXR1BaR0FBMW95Y3h3ZEg1RlY4MEgwcTc5NVpJdmpxQzZpVXVEQUtZNXBpeWhyRWxFMEpYVzEweWxXblFZX0VYQ1V0TU4?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action Schneider Electric rebondit mais lâche près de 26 % sur trois mois",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPamR2cUxMLWpYRVFHUXE5aUxDLU8wQ1ZWTE1qTy1sWXdpdHNoS09NeFBGb2d6d2pkQjl4SzZ3c21icU5FdTZRRW1fN1pIRUgtWjNwRThLbmRmS1lTLXJ5VElabE1wNW5kc2g5Ny03ajNveU9CMjBZU1QyM2pEVHY0SVAwWDNlVG1keTMwX092VDNJb0pjZk9ZTnprYzA4Z1hpcV9GcFdwUzlUejNTSTVJc1U0XzRnVDJOblIzdy1tMkM5Umk3bFE?oc=5",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action Dassault Systèmes prolonge sa glissade, -10,5 % sur un mois",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnJ1WnVITkpUN2ZmWkhCWWxQMXZBZ1NXRmtYeFNLYVJ4ZG5oYzZqcGJUSHpueFowcno0T3NrZkZQYzJVRUxmTlNBdkRpNHRMNlBrQ3EtVEpnNTF1ZjkzdEptd0xEd1B6TEgwMFhQMllEYVNIS3NVR0ZmN0I0YVlrd0Vnc1VkaTZ2c2FqUV9HcDZMMGJUTDhJU3ZIdTVJWVBheGhmWUlpY19lUHBYbXcyQWNmMzI3QUNF?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action Euronext gagne plus de 1 % et se hisse dans le haut du CAC 40, portée par Citi",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZzdQQXhsMnU2TUlWWm5icHJFLWpOeXM4eVVDa2tvUzJqdGZOVmctd0xrd192X2hXN3dYZExPT04yQ2RxZ3VUSGRoTUVfcGFNYkw5MkN1bGRhOE5IWGZEUGNqWFRhTWFlUHVnY2J4b0ZLV1Q4VzZTS0ZEWVc2OTNvQU1WaEExYmlHT3NVeGU1MmJXNS1hRW5RcVhydFI4TFpxUjRNYzlXYk9DVTI3NGtmdEF3Q2hscnFqWTQ1d3lGbG5EUXVqNDBRRnlFQWtOQWdWRmExMw?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action Air France-KLM cède 4,5 % sur la semaine après +31 % en un mois",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb1dGUGhSZkt3a1Jrb3pIOE5VRlJLdzY5TndvRzlGd2lHbDZlNVFWT1BzSTAzUWZEaHA4RkRNMUdDeW1pYXZfcHQ5UW52WXRUNHRMdU5lNldhR3ZSNVhLemxacUlmS0pNd1lIRlVJOUxLM3p0QUJaYTctQ3lQYmI2TzFVUzgyWG1rdlh5VERMYVktZzk2Ui1qV28xajZFSVJxZEpoQTRFdG9LMERVLW1WSTlxSllyU1NwMUp6Ng?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action Airbus limite son repli à -3,4 % sur trois mois et garde sa MM50",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkJJemluVF9oell1WkNHVlczc3VReF8yWHFkWnRvNkdIdTVkdWRNdERyOWh3akxFMDRXRjY1Z3U0NWhTWE8zeHJHVjM0Nndwd1dpR1BwV0J5TWdKblhqN09nSkJNTkJQTGZ1VHhMdFJId2ZnNU1ONVBpcmhtVkpLenVJbVBtRHloZEROb2kxaEUzVHZnbkNQLXhQZHJvekpoODYxMjZpQlpXTzhMTFMxWklQeEoxaWoybm9tVjlldnc?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action Renault repasse sous sa résistance des 29,44 € après +12 % en une semaine",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRTRDaWJYbDBRVlROd2lOeUJmRHY0emhHb0xiX2RnVTk1eU93RUwwWUxHbC1sRWtzbzM0dVVGTW5oNHRfSFRfcUpNVmhqVXBrekx6UlFIS1ROcGk1bVNTVDZnWVB0cjk1RS1jNkpBekRia1hJSUgzYW9seE90SmRyblNUdUNnUy1Md0lWTmhjS3ptT3dmb3BrSUc0RWI3WTAzR21TRGRtRVltQlN6b244ZnJOdlhxcnpwaDdMSXNSeUtpbF9takxyZzVn?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action Safran reste sur +8 % en un mois malgré un repli de 1 %",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQTA0eURjekpMd2xJaHhtWmY1R21vUk0xR0I1Vy15dVRQYlh1N1F1WVNLcWI5RzZ5Zm1TaHVHdy0temVYNUNLUlhVMDNjVjVOR0Y2bDlEZ3lkWWZPNjhTQ25XMzNscUppTy1BOFNTWXpKVGxNejB2WkJkaVZIeWhyNVQwNnFfMnBJRlNUN0U0Rm9NZG5MTEJhX2c0X2duR2FfVzdYQnMyVzFYX1k2Y3o1Rjl1dw?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action TotalEnergies affiche +39,5 % sur un an mais reste sous ses MM20 et MM50",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUUxQakh2UTJyTE54UkstMWp3cURTQmx2TmxpMFlIY0dYTlZtMGZOcU5rR3RHNVVLdXpqNHVqcFBPdnJxV0UwZlJpT1hxSFRRNEFjVENabEU0X3JlM082aWgwMDZpMWlTd3NSdDdFNTlaMDFmSVBlZXZmSWNWZjBsb09WNzFkUjFGcmJiVi1lU2hSRDdnLU55Tk9EazhlVXdPYTF2NUJOdFBPVzRnQk1aRnQtWno0ekF6aHRNcGVibXZfaDdQc2hEVXl3bw?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action Banijay Group rebondit de 5 % après son plus bas historique à 7,68 €",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmQ2RUVCOFVIWmxDZWtFQTJXdUowMHZHM0hhZlZza2YySG9ET1g3LXRoS0ZzRXdYOG0zQXNYbzhDd0dIYk5VUlU4c3g0b184bHVUZUdBMV9qUHlZdjR1YmNrVUJzNzhZUnhQdlpoUzh1T2FUM05VMHJqdUdoLVQ3Nzd2MmMtdTRyVmxkbzc0Vlg0ekhoYkFlWGRTYldPczhNUTBhZkdMUUJvRVI2UnZHY05IN1ZueUFMckpEV3JiVHNlWFNz?oc=5",
+   "tone": "up"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action Capgemini repasse sous sa MM20 à 122,80 € et cède du terrain",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEZRM1Z1MUFxbHlrcmY2WkluNWJxU2pBWGtrV204eWFoc2E2OU9mWkZaRlREckh4ZThkU3hGeF9xbFpxWTJfc3drbGxxeTFvLWhKMFdlSi15OHlGSWFTUFBJQUx1cEVxV19qclRmLTMwb3B4bjMwbmdiWkUyNlFSdTZYbms0RmJla2tWTzdrNlpsLVdWQU5kbVB1SlJaTGxCMURYNG9vS1dXX1Etb0NvdWdTNnJsSTlpTnhiRw?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Presse",
+   "title": "L'action GTT prolonge son rebond, +4,5 % en une semaine malgré les vendeurs à découvert",
+   "source": "Idéal Investisseur",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbGhVc0ZGNHBMaWxLbTh6QVNBa0JQLS1KalZjd092TndQR1RaZlUwMzhoeUNlZXNwa2VOZkZKT1hfeUJNRldaVkxVblVsS0NSai13cEFaazRPRTZlTWRHLWt5MldTcDBxeHZKN3NKMUJWcjRkUGV1cTVUc2JoTnp1cTk2RlNjS1hFVk41OFd4VGhadjZabGlwcjIxVmlUSDF5enVuNm9wMjVBNzd0S1h1SzZxeTdKN0Q1dmc3eENXczdRNmxGZkxuYzdLYzV3dWI4anc?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-11-30",
+   "kind": "Acquisition",
+   "title": "Schneider Electric rachète PTC pour 20 milliards dans le logiciel",
+   "source": "Linformatique.org",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakR2OWdRSVpPbEdHY19mdkg5YTVXZzY1d3hSS19HbkszMGhPSUFLblBYVkI2QmMybFhIYnVMTGppQ2VFZllXU2NpVEdKUzdHN1R4aFk3SldRRHplNkVFdkptU01FX01SblN3NzlZX01QcU9rZGI0b09wQ3o4ZWxmVmw4cEczSHFEdGc?oc=5",
+   "tone": "flat"
+  },
+  {
+   "ticker": "EURUSD",
+   "date": "2026-11-12",
+   "kind": "Devises",
+   "title": "L'euro passe sous 1,11 $, une première depuis avril 2025",
+   "source": "Test-Achats",
+   "url": "https://www.test-achats.be/invest/investir/marches-et-devises/articles/euro-dollar-baisse-taux-interet",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-10-20",
+   "kind": "Communiqué",
+   "title": "Augmentation de capital de 6,0 Md€ réussie pour financer en partie PTC",
+   "source": "Webdisclosure",
+   "url": "https://www.webdisclosure.com/press-release/schneider-electric-epa-su-schneider-electric-annonce-le-succes-de-son-augmentation-de-capital-de-60-milliards-deuros-avec-suppression-du-droit-preferentiel-de-souscription-des-actionnaires-pour-financer-en-partie-lacquisition-de-ptc-inc-AraCL52tL1P",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-10-19",
+   "kind": "Communiqué",
+   "title": "Lancement d'une augmentation de capital d'environ 6 Md€",
+   "source": "ABC Bourse",
+   "url": "https://www.abcbourse.com/marches/newsContent/704449",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-10-16",
+   "kind": "Résultats",
+   "title": "CA du T3 2026 : 11,46 Md€, +16,9 % en organique, objectifs 2026 relevés",
+   "source": "France Épargne",
+   "url": "https://www.france-epargne.fr/news/schneider-electric-releve-de-nouveau-ses-objectifs-2026-apres-un-troisieme-trimestre-record",
+   "tone": "up"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-10-16",
+   "kind": "Communiqué",
+   "title": "Communiqué officiel : chiffre d'affaires du troisième trimestre 2026",
+   "source": "Webdisclosure",
+   "url": "https://www.webdisclosure.com/press-release/schneider-electric-epa-su-chiffre-daffaires-du-troisieme-trimestre-2026-BVQNOeUhT6y",
+   "tone": "up"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-10-05",
+   "kind": "Acquisition",
+   "title": "Schneider rachète l'américain PTC pour 22,6 Md$ ; le titre chute d'environ 9 %",
+   "source": "Distributique",
+   "url": "https://www.distributique.com/actualites/lire-schneider-electric-rachete-ptc-pour-22-6-milliards-de-dollars-37421.html",
+   "tone": "down"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-09-15",
+   "kind": "Industrie",
+   "title": "Fermeture d'une usine dans la Vienne (145 salariés), 150 M€ investis dans l'Eure",
+   "source": "Connaissance des énergies (AFP)",
+   "url": "https://www.connaissancedesenergies.org/afp/schneider-electric-releve-encore-ses-objectifs-le-chiffre-daffaires-bondit-de-179-au-t3-261016",
+   "tone": "flat"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-07-30",
+   "kind": "Résultats",
+   "title": "S1 2026 record à 21,2 Md€ ; objectif de croissance relevé à +10-13 %",
+   "source": "Connaissance des énergies (AFP)",
+   "url": "https://www.connaissancedesenergies.org/afp/schneider-electric-releve-ses-objectifs-annuels-grace-aux-centres-de-donnees-260730",
+   "tone": "up"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-04-30",
+   "kind": "Résultats",
+   "title": "CA du T1 2026 record à 9,8 Md€, porté par les centres de données",
+   "source": "Connaissance des énergies (AFP)",
+   "url": "https://www.connaissancedesenergies.org/afp/schneider-electric-chiffre-daffaires-record-au-t1-98-milliards-deuros-porte-par-les-centres-de-donnees-260430-0",
+   "tone": "up"
+  },
+  {
+   "ticker": "SU.PA",
+   "date": "2026-02-26",
+   "kind": "Communiqué",
+   "title": "Résultats annuels 2025 : CA 40,2 Md€ (+8,9 % en organique), EBITA ajusté 7,5 Md€",
+   "source": "AMF (DILA)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/02/FCECO081067_20260226.pdf",
+   "tone": "up"
+  }
+ ]
 }
