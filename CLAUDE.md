@@ -118,6 +118,11 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   électrification-énergie faite), `claude/valeurs-suivies.md`,
   `claude/00-mode-emploi.md`. Quand Emile transmet un bloc FICHE : l'ajouter à `fiches/<SYMBOLE>.md` (outil Projects)
   et à `data/analyses.json`. Le prompt de `digBtn` renvoie à cette méthode et demande le bloc FICHE.
+- Analyses complètes : `docs/fiches/<valeur>.json` (symbole avec `_` à la place des caractères spéciaux), chargées à
+  la demande par `fullFiche` dans la fiche (environ 15 Ko chacune, hors de la page). Champs : notes {q,p,v,conf},
+  piliers[{id,nom,note,conf,pour,contre}], calculs, scen12, scen5, risques, changer, faits, dates, sensibilites, liens,
+  averifier, sources. Résumé et notes repris dans `data/analyses.json` (clés `n`, `verdict`) pour la future carte
+  par secteur (qualité × valorisation). Même contenu en bloc FICHE dans le projet claude.ai.
 - Analyses conservées : résumés courts par valeur, pour ne jamais repartir de zéro. `data/analyses.json` (publics,
   embarqués, écrits par Claude) + `io-notes` (collés par l'utilisateur dans la fiche, navigateur). Le bouton
   « Creuser » de la fiche joint le dernier résumé et demande ce qui a changé. « Copier mes listes et analyses »
