@@ -113,7 +113,9 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
 - Projet claude.ai « Investissement » : base de connaissance des analyses. `methode/01-methode-analyse.md` (plan et
   bloc « === FICHE INVEST OUTLOOK === … === FIN === »), `methode/02-sources.md`, `methode/03-profil.md`,
   `fiches/<SYMBOLE>.md` (socle factuel puis blocs FICHE, le plus récent en haut),
-  `methode/secteurs/<secteur>.md` (plan d'analyse de base par secteur ; électrification-énergie fait, Schneider testé), `claude/valeurs-suivies.md`,
+  `methode/04-referentiel-15-piliers.md` (socle commun : 15 piliers notés 0-5, trois notes sur 100 — qualité,
+  potentiel, valorisation — et critères éliminatoires), `methode/secteurs/<secteur>.md` (couche sectorielle ;
+  électrification-énergie faite), `claude/valeurs-suivies.md`,
   `claude/00-mode-emploi.md`. Quand Emile transmet un bloc FICHE : l'ajouter à `fiches/<SYMBOLE>.md` (outil Projects)
   et à `data/analyses.json`. Le prompt de `digBtn` renvoie à cette méthode et demande le bloc FICHE.
 - Analyses conservées : résumés courts par valeur, pour ne jamais repartir de zéro. `data/analyses.json` (publics,
