@@ -21,7 +21,7 @@ Philosophie, comme pour le saumon : tout automatique, gratuit (aucune API payant
 
 ## Confidentialité — règle absolue
 
-Dépôt **public** (GitHub Pages gratuit). Jamais de montants détenus, prix de revient, numéros de compte ni rien
+Dépôt **public** (GitHub Pages gratuit, https://emileviardotfo.github.io/invest/). Jamais de montants détenus, prix de revient, numéros de compte ni rien
 de personnel dans le code, les données ou les commits. La carte « Ma position » enregistre la saisie dans le
 navigateur (localStorage) uniquement. Les clés vont dans les secrets GitHub (`NTFY_TOPIC`).
 
@@ -70,6 +70,10 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   éditions ajoutées dans l'artifact et les enregistrer dans `data/opportunites/`, sinon elles seraient écrasées.
 - Claude intégré : bouton « Demander à Claude » (capacité `sample` de l'artifact), qui envoie le contexte de la page,
   le portefeuille et la stratégie du navigateur. Absent sur GitHub Pages (pas de capacité), le bouton s'y masque.
+
+- `#/secteur/<id>` : fiche secteur depuis `data/secteurs/<id>.json` (insight, données de marché — une tuile
+  `live` lit le cours du pipeline —, « investir maintenant ? » pour/contre, 3 scénarios à 8 mois avec signaux à
+  guetter, jauge de risque, prévisions en barres, causes, comment s'exposer). Cuivre et bitcoin pour commencer.
 
 ## Charte (reprise de Salmon Outlook)
 

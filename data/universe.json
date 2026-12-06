@@ -8,11 +8,51 @@
       "short": "Électrif.",
       "desc": "Équipements électriques, réseaux, data centers",
       "items": [
-        {"ticker": "SU.PA", "name": "Schneider Electric", "type": "action", "pea": true, "currency": "EUR", "country": "FR", "page": true},
-        {"ticker": "LR.PA", "name": "Legrand", "type": "action", "pea": true, "currency": "EUR", "country": "FR", "peer_of": "SU.PA"},
-        {"ticker": "ABBN.SW", "name": "ABB", "type": "action", "pea": false, "currency": "CHF", "country": "CH", "peer_of": "SU.PA"},
-        {"ticker": "SIE.DE", "name": "Siemens", "type": "action", "pea": true, "currency": "EUR", "country": "DE", "peer_of": "SU.PA"},
-        {"ticker": "ETN", "name": "Eaton", "type": "action", "pea": false, "currency": "USD", "country": "US", "peer_of": "SU.PA"}
+        {
+          "ticker": "SU.PA",
+          "name": "Schneider Electric",
+          "type": "action",
+          "pea": true,
+          "currency": "EUR",
+          "country": "FR",
+          "page": true
+        },
+        {
+          "ticker": "LR.PA",
+          "name": "Legrand",
+          "type": "action",
+          "pea": true,
+          "currency": "EUR",
+          "country": "FR",
+          "peer_of": "SU.PA"
+        },
+        {
+          "ticker": "ABBN.SW",
+          "name": "ABB",
+          "type": "action",
+          "pea": false,
+          "currency": "CHF",
+          "country": "CH",
+          "peer_of": "SU.PA"
+        },
+        {
+          "ticker": "SIE.DE",
+          "name": "Siemens",
+          "type": "action",
+          "pea": true,
+          "currency": "EUR",
+          "country": "DE",
+          "peer_of": "SU.PA"
+        },
+        {
+          "ticker": "ETN",
+          "name": "Eaton",
+          "type": "action",
+          "pea": false,
+          "currency": "USD",
+          "country": "US",
+          "peer_of": "SU.PA"
+        }
       ]
     },
     {
@@ -21,8 +61,22 @@
       "short": "Indices",
       "desc": "Repères de marché et ETF éligibles PEA",
       "items": [
-        {"ticker": "^FCHI", "name": "CAC 40", "type": "indice", "pea": null, "currency": "EUR", "country": "FR"},
-        {"ticker": "^GSPC", "name": "S&P 500", "type": "indice", "pea": null, "currency": "USD", "country": "US"}
+        {
+          "ticker": "^FCHI",
+          "name": "CAC 40",
+          "type": "indice",
+          "pea": null,
+          "currency": "EUR",
+          "country": "FR"
+        },
+        {
+          "ticker": "^GSPC",
+          "name": "S&P 500",
+          "type": "indice",
+          "pea": null,
+          "currency": "USD",
+          "country": "US"
+        }
       ]
     },
     {
@@ -31,18 +85,36 @@
       "short": "Devises",
       "desc": "Taux de référence BCE",
       "items": [
-        {"ticker": "EURUSD", "name": "Euro / Dollar", "type": "devise", "pea": null, "currency": "USD", "source": "BCE"}
+        {
+          "ticker": "EURUSD",
+          "name": "Euro / Dollar",
+          "type": "devise",
+          "pea": null,
+          "currency": "USD",
+          "source": "BCE"
+        }
       ]
     },
     {
       "id": "crypto",
       "name": "Crypto-monnaies",
       "short": "Crypto",
-      "desc": "À venir",
-      "soon": true,
+      "desc": "Bitcoin, Ether",
       "items": [
-        {"ticker": "BTC-EUR", "name": "Bitcoin", "type": "crypto", "pea": false, "currency": "EUR"},
-        {"ticker": "ETH-EUR", "name": "Ether", "type": "crypto", "pea": false, "currency": "EUR"}
+        {
+          "ticker": "BTC-EUR",
+          "name": "Bitcoin",
+          "type": "crypto",
+          "pea": false,
+          "currency": "EUR"
+        },
+        {
+          "ticker": "ETH-EUR",
+          "name": "Ether",
+          "type": "crypto",
+          "pea": false,
+          "currency": "EUR"
+        }
       ]
     }
   ]
