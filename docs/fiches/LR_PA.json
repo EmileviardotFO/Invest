@@ -4,18 +4,18 @@
 "place": "Euronext Paris",
 "cur": "EUR",
 "date": "2026-12-06",
-"type": "complète, première passe",
+"type": "complète",
 "cours": 132.55,
 "verdict": "à surveiller, candidate sérieuse",
 "notes": {
-"q": 73,
+"q": 76,
 "p": 72,
 "v": 73,
 "conf": "moyenne"
 },
 "eliminatoires": "aucun",
 "structurel": "Ni l'un ni l'autre : le titre est stable sur un an (+2 %) pendant que l'activité accélère. Le marché hésite entre la faiblesse du bâtiment européen et la force des centres de données.",
-"these": "Le plus régulier du secteur : marge de 20 %, croissance tirée par les centres de données (un tiers du CA), acquisitions ciblées. Moins de carnet que ses grands concurrents, mais un prix plus raisonnable.",
+"these": "Le plus régulier du secteur : marge de 21 %, cash-flow libre de 14 % du CA année après année, une quinzaine de petites acquisitions en deux ans, et des objectifs 2030 relevés à 16-18 Md€. Près de la moitié de l'activité est désormais américaine, un tiers dans les centres de données. Prix raisonnable sans être bradé.",
 "histoire": "Fondée en 1865 à Limoges (porcelaine, puis appareillage électrique). Rachetée par KKR et Wendel en 2002, réintroduite en Bourse en 2006. Stratégie constante depuis : dizaines de petites acquisitions par an. Directeur général : Benoît Coquart depuis 2018.",
 "piliers": [
 {
@@ -36,10 +36,12 @@
 "note": 4,
 "conf": "élevée",
 "pour": [
-"Centres de données 32 % du CA à fin juin 2026, électrification 22 % ; Amérique du Nord en forte hausse"
+"États-Unis : 44,7 % de l'activité, +28,7 % depuis janvier ; centres de données +40 % en organique sur neuf mois, attendus à plus de 3 Md€ en 2026 (2,4 Md€ en 2025)",
+"Poids des centres de données doublé depuis 2023 (32 % des ventes)"
 ],
 "contre": [
-"Bâtiment encore 46 % du CA ; Europe (33 % du CA) en recul organique de 0,9 % sur neuf mois"
+"Europe (33,1 % du CA) : −0,9 % en organique sur neuf mois, bâtiment « toujours contrasté »",
+"Un tiers du CA dépend désormais d'un seul cycle"
 ]
 },
 {
@@ -57,25 +59,27 @@
 {
 "id": "05",
 "nom": "Qualité du modèle économique",
-"note": 3,
-"conf": "moyenne",
+"note": 3.5,
+"conf": "élevée",
 "pour": [
-"Catalogue très large, ventes de renouvellement, pouvoir de prix régulier"
+"Cash-flow libre de 13 à 15 % du CA chaque année, conversion du résultat supérieure à 100 %",
+"Pouvoir de prix régulier, y compris pour absorber les droits de douane américains"
 ],
 "contre": [
-"Peu de carnet et peu de services : faible visibilité au-delà de quelques mois"
+"Peu de carnet et peu de services : visibilité de quelques mois"
 ]
 },
 {
 "id": "06",
 "nom": "Management et gouvernance",
 "note": 4,
-"conf": "moyenne",
+"conf": "élevée",
 "pour": [
-"Direction stable (Benoît Coquart), objectifs 2026 relevés à plusieurs reprises, ambition 2030 portée à 16-18 Md€"
+"Objectifs 2025 atteints, objectifs 2026 relevés trois fois ; ambition 2030 portée de 12-15 Md€ à 16-18 Md€",
+"Règles d'allocation du capital publiées et stables"
 ],
 "contre": [
-"Amende de l'Autorité de la concurrence en France en 2024 (même dossier que Schneider)"
+"Amende de l'Autorité de la concurrence en France en 2024"
 ]
 },
 {
@@ -84,10 +88,11 @@
 "note": 4,
 "conf": "élevée",
 "pour": [
-"Neuf mois 2026 : CA 8,33 Md€, +19,5 % dont +12,7 % en organique"
+"Neuf mois 2026 : CA 8,3 Md€ (+19,5 %), dont +12,7 % en organique et +8,3 % d'acquisitions ; résultat net de plus de 1 Md€ (+19,6 %)",
+"Objectif 2026 : +11 à 13 % en organique (contre +8 à 10 % auparavant)"
 ],
 "contre": [
-"Près d'un tiers de la croissance vient d'acquisitions"
+"Croissance organique visée de 6 à 8 % seulement pour 2027-2030 : normalisation attendue"
 ]
 },
 {
@@ -96,34 +101,37 @@
 "note": 4,
 "conf": "élevée",
 "pour": [
-"Résultat opérationnel ajusté 1,73 Md€ sur neuf mois (+20 %), marge stable autour de 20,7 %"
+"Marge opérationnelle ajustée de 20,8 % sur neuf mois, visée à 21-22 % pour 2027-2030",
+"EBITDA de 23,4 % des ventes en 2025"
 ],
 "contre": [
-"Marge qui ne progresse plus malgré les volumes"
+"Marge quasi stable depuis trois ans malgré les volumes"
 ]
 },
 {
 "id": "09",
 "nom": "Santé financière et comptable",
-"note": 3,
-"conf": "moyenne",
+"note": 3.5,
+"conf": "élevée",
 "pour": [
-"Dette nette d'environ 5,4 Md€, soit près de deux fois l'EBITDA ; cash-flow régulier"
+"Cash-flow libre de 1,33 Md€ en 2025 (14 % du CA, 107 % du résultat net)",
+"Dette nette d'environ 1,9 fois l'EBITDA fin 2025"
 ],
 "contre": [
-"Dette en hausse avec le rythme d'acquisitions"
+"Dette nette passée de 3,0 à 4,2 Md€ en 2025 (+40 %) avec 1,5 Md€ d'acquisitions"
 ]
 },
 {
 "id": "10",
 "nom": "Allocation du capital",
 "note": 4,
-"conf": "moyenne",
+"conf": "élevée",
 "pour": [
-"Nombreuses petites acquisitions ciblées et intégrées sans accroc ; distribution d'environ 45 % du bénéfice"
+"Sept acquisitions depuis janvier 2026 (environ 450 M€ de CA), sept en 2025 (500 M€) : petites cibles, intégrées sans accroc",
+"Cadre clair : près de 60 % du cash-flow libre en acquisitions, 50 % du résultat en dividende, 0,5 à 1 Md€ de cessions d'ici 2030"
 ],
 "contre": [
-"Dépendance à la croissance externe pour tenir l'objectif 2030"
+"Les cibles liées aux centres de données se paient plus cher"
 ]
 },
 {
@@ -150,24 +158,26 @@
 "id": "13",
 "nom": "Marché financier",
 "note": 4,
-"conf": "moyenne",
+"conf": "élevée",
 "pour": [
-"Objectifs relevés en juillet, fin septembre et novembre ; +5 % le jour de la publication"
+"Citi, Jefferies et JP Morgan saluent les objectifs 2030 ; UBS passe à l'achat avec 170 € (9 nov.)",
+"+7,5 % le 29 septembre, +5 % le 5 novembre"
 ],
 "contre": [
-"Plus de recommandation de synthèse sur Yahoo ; fourchette d'objectifs large (120 à 200 €)"
+"Titre retombé à 132,55 €, sous son niveau d'avant la journée investisseurs"
 ]
 },
 {
 "id": "14",
 "nom": "Valorisation",
 "note": 3.5,
-"conf": "moyenne",
+"conf": "élevée",
 "pour": [
-"PER prévu de 18,6 fois, le plus bas du trio français de qualité ; 17 % sous son plus haut"
+"PER prévu de 18,6 fois ; rendement du cash-flow libre d'environ 3,8 %",
+"Retombé sous 135 € alors que les objectifs ont été relevés"
 ],
 "contre": [
-"Rendement du cash-flow de 3,5 % : pas une décote"
+"Pas de décote franche : le marché paie la régularité"
 ]
 },
 {
@@ -186,13 +196,13 @@
 "calculs": [
 [
 "Rendement du cash-flow libre",
-"environ 3,5 %",
-"1,2 Md€ / 34,7 Md€ de capitalisation (Yahoo)"
+"environ 3,8 %",
+"1,33 Md€ (2025) / 34,7 Md€ de capitalisation"
 ],
 [
 "Croissance que le cours suppose",
-"environ 4,5 % par an",
-"rendement exigé 8 % − rendement du cash-flow"
+"environ 4,2 % par an",
+"rendement exigé 8 % − rendement du cash-flow ; le plan vise 6 à 8 % en organique, plus les acquisitions"
 ],
 [
 "PER prévu",
@@ -223,6 +233,16 @@
 "Dette nette",
 "5,4 Md €",
 "Yahoo, dernier bilan publié"
+],
+[
+"Conversion du résultat en cash",
+"107 %",
+"publié, 2025"
+],
+[
+"Dette nette / EBITDA",
+"environ 1,9 fois",
+"4,2 Md€ fin 2025 pour 2,2 Md€ d'EBITDA"
 ]
 ],
 "scen12": [
@@ -268,8 +288,16 @@
 "changer": "Vers le haut : reprise du bâtiment en Europe, marge au-dessus de 21 %. Vers le bas : croissance organique sous 5 %, marge sous 20 %, acquisition de grande taille hors de ses habitudes.",
 "faits": [
 {
+"d": "2026-11-09",
+"t": "UBS relève son avis à l'achat, objectif 170 €"
+},
+{
 "d": "2026-11-05",
 "t": "Neuf mois 2026 : CA 8,33 Md€ (+19,5 %, +12,7 % en organique), résultat opérationnel ajusté 1,73 Md€ ; objectif annuel de croissance encore relevé ; titre +5 %"
+},
+{
+"d": "2026-09-29",
+"t": "Journée investisseurs : pour 2027-2030, croissance organique de 6 à 8 % par an, marge de 21 à 22 %, cash-flow libre de 13 à 15 % du CA ; titre +7,5 % à 144,95 €"
 },
 {
 "d": "2026-09-28",
@@ -278,6 +306,10 @@
 {
 "d": "2026-07-30",
 "t": "Objectifs 2026 relevés une première fois après le semestre"
+},
+{
+"d": "2026-02-12",
+"t": "Résultats 2025 : croissance de 13 %, marge 20,7 %, résultat net 1,24 Md€, cash-flow libre 1,33 Md€, dette nette 4,2 Md€"
 }
 ],
 "dates": [
@@ -324,12 +356,14 @@
 ]
 ],
 "averifier": [
-"Montant du dividende 2026 et calendrier",
-"Détail de la dette après les acquisitions de 2026",
-"Première passe : gouvernance, innovation et risques notés d'après le contexte connu, avec moins de sources que pour Schneider",
-"Comptes sur 10 ans et ROIC recalculé"
+"Dividende proposé au titre de 2026",
+"Dette nette à fin 2026 après sept acquisitions",
+"Rentabilité des capitaux employés, non publiée dans les sources lues",
+"Marges sur 10 ans"
 ],
 "sources": [
+"Legrand : publication annuelle 2025 (12 fév. 2026), neuf mois 2026 (5 nov. 2026), journée investisseurs (29 sept. 2026)",
+"AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse",
 "Legrand : résultats des neuf premiers mois 2026 (5 nov. 2026), journée investisseurs (28 sept. 2026)",
 "AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse, Reuters via Boursorama",
 "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"

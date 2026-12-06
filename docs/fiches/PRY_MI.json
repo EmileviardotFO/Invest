@@ -4,18 +4,18 @@
 "place": "Euronext Milan",
 "cur": "EUR",
 "date": "2026-12-06",
-"type": "complète, première passe",
+"type": "complète",
 "cours": 106.85,
 "verdict": "à surveiller, candidate sérieuse",
 "notes": {
-"q": 69,
+"q": 74,
 "p": 75,
 "v": 80,
 "conf": "moyenne"
 },
 "eliminatoires": "aucun",
 "structurel": "Passager : la baisse d'un tiers depuis le sommet suit celle du secteur, alors que la société relève ses prévisions.",
-"these": "Le meilleur trimestre de son histoire, des objectifs 2028 atteints deux ans plus tôt, une position forte aux États-Unis, et un prix revenu à 16 fois les bénéfices : le rapport qualité-prix le plus net du secteur à ce stade.",
+"these": "Le meilleur trimestre de son histoire, des objectifs 2028 atteints deux ans plus tôt, une position forte sur les centres de données américains, et des acquisitions payées à des prix raisonnables (Atkore à 9,8 fois l'EBITDA). À 16 fois les bénéfices et 5,6 % de rendement du cash-flow, c'est le meilleur rapport qualité-prix du secteur à ce stade.",
 "histoire": "Héritière de Pirelli Cavi (1879), détachée de Pirelli en 2005 et cotée en 2007. Construite par acquisitions : Draka (2011), General Cable (2018), Encore Wire (2024), Channell (2025), Atkore et Xtera (2026). Capital dispersé. Directeur général : Massimo Battaini depuis 2024.",
 "piliers": [
 {
@@ -34,22 +34,25 @@
 "note": 4,
 "conf": "élevée",
 "pour": [
-"États-Unis en tête grâce à Encore Wire et aux centres de données ; réseaux +7,5 %"
+"T3 2026 : transport d'électricité +23,1 % en organique, câblage industriel et bâtiment +14,2 %, solutions numériques +17,3 %",
+"Position de premier plan sur les centres de données américains (livraison rapide en volume)"
 ],
 "contre": [
-"Câbles de bâtiment sensibles au cycle"
+"Réseaux de distribution : marge en léger recul (13,8 % contre 14,7 %)",
+"Spécialités à la peine (+5,3 %, marge 10,7 %)"
 ]
 },
 {
 "id": "04",
 "nom": "Avantage concurrentiel",
-"note": 3.5,
-"conf": "moyenne",
+"note": 4,
+"conf": "élevée",
 "pour": [
-"Livraison rapide et en volume (modèle Encore Wire) qui lui fait gagner des parts de marché ; leadership en haute tension"
+"Gains de parts de marché aux États-Unis grâce au modèle de service d'Encore Wire ; intégration amont (fil de cuivre, fibre)",
+"Part des produits récents à 32,2 %, objectif 2028 déjà dépassé"
 ],
 "contre": [
-"Une partie du catalogue reste un produit banalisé"
+"Une partie du catalogue reste banalisée et liée au cuivre"
 ]
 },
 {
@@ -80,46 +83,51 @@
 "note": 4,
 "conf": "élevée",
 "pour": [
-"T3 2026 : CA +13,1 % en organique, EBITDA ajusté +32 % ; neuf mois : CA 17,66 Md€ (+9,2 %)"
+"T3 2026 : CA 6,42 Md€ (+13,1 % en organique), EBITDA ajusté 851 M€ (+32 %) ; neuf mois : 17,66 Md€ (+9,2 %)",
+"Les marges montent avec les volumes : 16,8 % au trimestre contre 14,8 %"
 ],
 "contre": [
-"Résultat net en baisse (plus-value de cession en 2025)"
+"Résultat net en léger recul sur neuf mois (998 M€ contre 1 036 M€), l'an dernier incluant une plus-value de cession",
+"Augmentation de capital de 847 M€ en 2026 : dilution"
 ]
 },
 {
 "id": "08",
 "nom": "Performance opérationnelle",
-"note": 3.5,
+"note": 4,
 "conf": "élevée",
 "pour": [
-"Marge d'EBITDA ajusté de 15,5 % sur neuf mois, 25 % dans les solutions numériques"
+"Marge d'EBITDA ajusté de 15,5 % sur neuf mois (14,1 %) ; transport 20 %, solutions numériques 25 %, câblage 17,6 %"
 ],
 "contre": [
-"Marge nette de 5,5 % seulement"
+"Marge nette encore inférieure à 6 %"
 ]
 },
 {
 "id": "09",
 "nom": "Santé financière et comptable",
-"note": 3,
-"conf": "moyenne",
+"note": 3.5,
+"conf": "élevée",
 "pour": [
-"Dette nette ramenée à 2,86 Md€ fin septembre"
+"Cash-flow libre de 1,43 Md€ sur douze mois (859 M€ un an plus tôt), 1,75 à 1,85 Md€ visés en 2026 ; dette nette ramenée de 4,3 à 2,9 Md€",
+"Financement d'Atkore conçu pour garder la notation de qualité investissement, coût moyen de la dette sous 4 %"
 ],
 "contre": [
-"Remontera avec l'achat d'Atkore"
+"Dette nette qui remonte vers 6 Md€ après Atkore, soit environ deux fois l'EBITDA (estimation)"
 ]
 },
 {
 "id": "10",
 "nom": "Allocation du capital",
-"note": 3,
-"conf": "moyenne",
+"note": 4,
+"conf": "élevée",
 "pour": [
-"Acquisitions américaines jusqu'ici réussies (Encore Wire, Channell)"
+"Atkore payé 9,8 fois l'EBITDA (7,1 fois après synergies) : discipline rare dans le secteur, où Schneider paie 21 fois",
+"Même recette qu'Encore Wire : acheter une grande plateforme américaine en bas de cycle"
 ],
 "contre": [
-"Rythme soutenu : Atkore et Xtera en 2026, d'autres annoncées"
+"Troisième acquisition américaine en deux ans, en partie financée par des actions",
+"Dividende modeste (271 M€)"
 ]
 },
 {
@@ -150,10 +158,12 @@
 "note": 4,
 "conf": "moyenne",
 "pour": [
-"Avis moyen à l'achat ; +6,6 % le jour des résultats"
+"Deutsche Bank : achat, objectif 167 € ; Equita : achat, 178 € ; prévision 2026 relevée au-dessus du consensus",
+"+6,6 % le jour des résultats"
 ],
 "contre": [
-"Titre 32 % sous son plus haut"
+"Accueil tiède de l'achat d'Atkore en août (titre −3 %) à cause de la part financée en actions",
+"Banca Akros neutre, objectif 120 €"
 ]
 },
 {
@@ -162,9 +172,12 @@
 "note": 4,
 "conf": "moyenne",
 "pour": [
-"PER prévu de 16,4 fois, le plus bas des leaders ; objectif moyen 150 € (+41 %)"
+"PER prévu de 16,4 fois ; rendement du cash-flow libre d'environ 5,6 %",
+"32 % sous son plus haut malgré deux relèvements de prévisions"
 ],
-"contre": []
+"contre": [
+"Dette et intégration d'Atkore à digérer"
+]
 },
 {
 "id": "15",
@@ -182,12 +195,12 @@
 "calculs": [
 [
 "Rendement du cash-flow libre",
-"environ 5,0 %",
-"environ 1,6 Md€ visés pour 32 Md€ de capitalisation (estimation, à confirmer)"
+"environ 5,6 %",
+"1,8 Md€ visés en 2026 / 32 Md€ de capitalisation"
 ],
 [
 "Croissance que le cours suppose",
-"environ 3,0 % par an",
+"environ 2,4 % par an",
 "rendement exigé 8 % − rendement du cash-flow"
 ],
 [
@@ -219,6 +232,16 @@
 "Dette nette",
 "3,0 Md €",
 "Yahoo, dernier bilan publié"
+],
+[
+"Dette nette / EBITDA",
+"environ 2 fois après Atkore",
+"2,86 Md€ fin septembre + 3,3 Md€ d'acquisition, pour environ 3,1 Md€ d'EBITDA ajusté (estimation)"
+],
+[
+"Prix payé pour Atkore",
+"9,8 fois l'EBITDA",
+"7,1 fois après synergies, selon la société"
 ]
 ],
 "scen12": [
@@ -266,6 +289,14 @@
 {
 "d": "2026-10-29",
 "t": "T3 2026 : CA 6,42 Md€ (+13,1 % en organique), EBITDA ajusté 851 M€ (+32 %) ; prévision 2026 relevée à 3,075-3,125 Md€ d'EBITDA ajusté ; second laminoir de cuivre au Texas ; titre +6,6 %"
+},
+{
+"d": "2026-10-19",
+"t": "Achat d'Atkore finalisé : 95 $ par action, valeur d'entreprise d'environ 3,8 Md$ (3,3 Md€), 9,8 fois l'EBITDA 2025 ; consolidation à partir de novembre"
+},
+{
+"d": "2026-08-03",
+"t": "Annonce de l'achat d'Atkore ; accueil tiède (−3 %) en raison d'un financement en partie par actions"
 }
 ],
 "dates": [
@@ -308,12 +339,14 @@
 ]
 ],
 "averifier": [
-"Prix et dette de l'achat d'Atkore",
-"Cash-flow libre visé pour 2026",
-"Première passe : gouvernance, innovation et risques notés d'après le contexte connu, avec moins de sources que pour Schneider",
-"Comptes sur 10 ans et ROIC recalculé"
+"Carnet de commandes du transport d'électricité",
+"Dette nette après Atkore (publication annuelle)",
+"Objectifs 2028 exacts, à mettre à jour à la journée investisseurs du premier semestre 2027",
+"Marges sur 10 ans"
 ],
 "sources": [
+"Prysmian : communiqué du T3 2026 (29 oct. 2026), annonce et finalisation de l'achat d'Atkore (3 août et 19 oct. 2026)",
+"Il Sole 24 Ore Radiocor, Nasdaq, Reuters via Euronext, Milano Finanza (août 2026)",
 "Prysmian : communiqué du T3 2026 (29 oct. 2026)",
 "Il Sole 24 Ore, Milano Finanza, Teleborsa, Websim",
 "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
