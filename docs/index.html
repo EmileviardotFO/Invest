@@ -1326,7 +1326,7 @@ async function wikiFacts(it) {
 }
 function enrichFiche(it, j, pts, cur) {
   const box = $('#cm-more'); if (!box) return;
-  const I = (j && j.info) || {}, fc = curS(I.fcur || I.mcur || ''), sect = (t, h) => `<div><span class="note">${t}</span>${h}</div>`;
+  const I = (j && j.info) || {}, fc = (c => c === 'p' ? '£' : c === 'GBP' ? '£' : c)(curS(I.fcur || I.mcur || (mkT(it.tk) || {}).mcur || '')), sect = (t, h) => `<div><span class="note">${t}</span>${h}</div>`;
   const big = (v, c) => (v < 0 ? '−' : '') + (Math.abs(v) >= 1e12 ? nf(Math.abs(v) / 1e12, 2) + ' billions ' : Math.abs(v) >= 1e9 ? nf(Math.abs(v) / 1e9, 1) + ' Md ' : nf(Math.abs(v) / 1e6, 0) + ' M ') + c;
   const pc = (v, d = 1) => v == null ? null : pct(v * 100, d).replace('+', v > 0 ? '+' : '');
   const RECO = {strong_buy: 'achat fort', buy: 'achat', hold: 'conserver', underperform: 'sous-performance', sell: 'vente', none: null};
