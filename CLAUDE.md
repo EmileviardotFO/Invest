@@ -94,6 +94,9 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   fichier de catégorie, écrite à la main), identité collectée (`data/profiles.json`, recopiée dans le fichier de
   graphique), courbe, listes de suivi. `digBtn(sujet, faits, libellé, type)` : plan d'analyse selon le type
   (`societe`, `etf`, `secteur`, sinon mouvement de marché).
+- Veille des mouvements : `data/suivi.json` (tickers surveillés, `seuil` en %, `seuils` par valeur) lu par
+  `check_alerts.py` ; une notification ntfy par valeur et par jour quand la variation depuis la clôture précédente
+  dépasse le seuil, avec lien vers `#/marche/<catégorie>/<valeur>`. La liste est à synchroniser avec « Mon suivi ».
 - Catalogue élargi : `scripts/fetch_catalogue.py` → `data/catalogue.json` (S&P 500 et grands indices nationaux européens lus sur Wikipédia, classés par
   catégorie). Niveau allégé : pas de description française ni de série embarquée ; cours, fiche Yahoo et graphique.
 - Fiche détaillée (`enrichFiche`) sans appel payant : chiffres clés et comptes annuels (`data/profiles.json`, Yahoo,

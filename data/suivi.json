@@ -1,0 +1,9 @@
+{
+ "note": "Valeurs surveillées par le robot : une notification ntfy quand le cours varie d'au moins le seuil (en %) par rapport à la dernière clôture. Liste à tenir à jour (copie de « Mon suivi »).",
+ "seuil": 8,
+ "seuils": {},
+ "tickers": [
+  "IRE.MI",
+  "SU.PA"
+ ]
+}

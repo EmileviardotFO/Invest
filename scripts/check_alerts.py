@@ -25,6 +25,15 @@ def notify(title, body):
         urllib.request.urlopen(urllib.request.Request(url, data=body.encode("utf-8")), timeout=30)
 
 
+def notify_click(title, body, url, up=True):
+    topic = os.environ.get("NTFY_TOPIC")
+    print(f"MOUVEMENT — {title} : {body} ({url})")
+    if topic:
+        q = urllib.parse.urlencode({"title": title, "tags": "chart_with_upwards_trend" if up else "chart_with_downwards_trend"})
+        req = urllib.request.Request(f"https://ntfy.sh/{topic}?{q}", data=body.encode("utf-8"), headers={"Click": url})
+        urllib.request.urlopen(req, timeout=30)
+
+
 def main():
     plan = json.loads((DATA / "plan.json").read_text(encoding="utf-8"))
     prices = json.loads((DATA / "prices.json").read_text(encoding="utf-8"))["series"]
@@ -55,6 +64,32 @@ def main():
             key = f"{co['ticker']}:{rid}:{s['last_date'][:7] if rid != 'results' else text}"
             if key not in sent:
                 notify(rules[rid]["label"], text)
+                sent[key] = today
+    # Mouvements marquants des valeurs suivies (data/suivi.json) : une notification par valeur et par jour,
+    # avec un lien vers la fiche (ntfy « Click »). Variation = dernier cours / clôture précédente, lue dans market.json.
+    sv, mk = DATA / "suivi.json", DATA / "market.json"
+    if sv.exists() and mk.exists():
+        cfg, T = json.loads(sv.read_text(encoding="utf-8")), json.loads(mk.read_text(encoding="utf-8"))["t"]
+        cats = {}
+        for p in (DATA / "marches").glob("*.json"):
+            c = json.loads(p.read_text(encoding="utf-8"))
+            for i in c.get("companies", []) + c.get("etfs", []):
+                cats.setdefault(i["tk"], (c["id"], i["name"]))
+        try:
+            for i in json.loads((DATA / "catalogue.json").read_text(encoding="utf-8"))["items"]:
+                cats.setdefault(i["tk"], (i["cat"], i["name"]))
+        except Exception:
+            pass
+        for tk in cfg.get("tickers", []):
+            t = T.get(tk)
+            if not t or not t.get("p") or t["p"].get("d1") is None:
+                continue
+            thr, ch = cfg.get("seuils", {}).get(tk, cfg.get("seuil", 8)), t["p"]["d1"]
+            key = f"move:{tk}:{t['d']}"
+            if abs(ch) >= thr and key not in sent:
+                cat, name = cats.get(tk, ("etats-unis", tk))
+                notify_click(f"{name} {ch:+.1f} %", f"{name} : {ch:+.1f} % depuis la clôture précédente ({t['l']} {t.get('cur', '')}). Ouvrir la fiche, puis « Creuser avec Claude » pour comprendre pourquoi.",
+                             f"https://emileviardotfo.github.io/Invest/#/marche/{cat}/{urllib.parse.quote(tk)}", up=ch > 0)
                 sent[key] = today
     # Seuils des tableaux de veille (data/veille/*.json) : une notification par franchissement et par mois
     for vf in sorted((DATA / "veille").glob("*.json")):
