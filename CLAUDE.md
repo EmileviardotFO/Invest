@@ -68,6 +68,9 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   calculette de revenu. Une tâche planifiée (le 1er du mois, 7 h 37 heure des Féroé) ajoute l'édition directement
   dans l'artifact claude.ai (clé `opportunites` du seed) : avant de republier depuis ce dépôt, récupérer les
   éditions ajoutées dans l'artifact et les enregistrer dans `data/opportunites/`, sinon elles seraient écrasées.
+- Bouton « Creuser » (`digBtn(sujet, faits)`) : lien `claude.ai/new?q=…` qui ouvre une recherche approfondie avec le
+  contexte public de la page (jamais le portefeuille). Fonctionne aussi sur GitHub Pages. Bloc `holders` des fiches
+  secteur : grands détenteurs, statut tient / plie / sous pression.
 - Claude intégré : bouton « Demander à Claude » (capacité `sample` de l'artifact), qui envoie le contexte de la page,
   le portefeuille et la stratégie du navigateur. Absent sur GitHub Pages (pas de capacité), le bouton s'y masque.
 

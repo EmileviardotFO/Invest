@@ -1,263 +1,295 @@
 {
-  "id": "bitcoin",
-  "name": "Bitcoin",
-  "updated": "2026-12-06",
-  "eyebrow": "Crypto · cycle et risques",
-  "headline": "Le bitcoin a perdu un quart de sa valeur en une semaine : une peur nouvelle sur sa cryptographie a frappé un marché déjà vidé par les sorties d'ETF et chargé de levier. Il cote sous le prix de revient moyen des détenteurs, une zone qui a souvent marqué les bas de cycle, mais le risque cette fois n'est pas seulement cyclique.",
-  "insight": [
-    {
-      "dir": "down",
-      "text": "Chute de 58 935 $ le 2 décembre à 40 833 $ le 5 décembre ; plus bas depuis début 2024. Le record de 126 080 $ (octobre 2025) est à −65 %."
-    },
-    {
-      "dir": "down",
-      "text": "Déclencheur inédit : une déclaration de la NSA, de la CISA et de la Maison Blanche le 2 décembre sur la sécurité des signatures cryptographiques face aux progrès de l'IA. Aucune attaque réelle n'a été démontrée."
-    },
-    {
-      "dir": "down",
-      "text": "Amplificateurs : environ 3,8 Md$ de positions à levier liquidées, des ETF bitcoin américains en sortie record (6,2 Md$ en novembre, 1,25 Md$ sur les 3 et 4 décembre), un emploi américain faible et une Fed qui parle de remonter ses taux."
-    },
-    {
-      "dir": "up",
-      "text": "Le cours est passé sous le prix réalisé (environ 52 250 $), le prix moyen auquel les bitcoins ont changé de main : une première depuis janvier 2023. Historiquement, ces passages ont coïncidé avec des zones de bas de cycle."
-    }
-  ],
-  "tiles": [
-    {
-      "l": "Bitcoin (pipeline)",
-      "v": "43 153 €",
-      "s": "6 déc. · ≈ 44 000 $",
-      "dir": "down",
-      "live": "BTC-EUR"
-    },
-    {
-      "l": "Record historique",
-      "v": "126 080 $",
-      "s": "octobre 2025 · −65 %",
-      "dir": "down"
-    },
-    {
-      "l": "Prix réalisé",
-      "v": "≈ 52 250 $",
-      "s": "cours en dessous : rare",
-      "dir": "up"
-    },
-    {
-      "l": "Sorties ETF en novembre",
-      "v": "6,2 Md$",
-      "s": "record mensuel",
-      "dir": "down"
-    },
-    {
-      "l": "Liquidations (3-5 déc.)",
-      "v": "≈ 3,8 Md$",
-      "s": "levier en grande partie purgé",
-      "dir": "flat"
-    },
-    {
-      "l": "Prochain halving",
-      "v": "avril 2028",
-      "s": "récompense ramenée à 1,5625 BTC",
-      "dir": "flat"
-    }
-  ],
-  "why_title": "Ce qui a fait tomber le bitcoin",
-  "why_lag": [
-    "La peur cryptographique : le marché ne sait pas chiffrer le risque que l'IA accélère les attaques contre les signatures du bitcoin. Les développeurs disent ne connaître aucune attaque concrète, mais font des signatures « post-quantiques » leur priorité, avec des propositions attendues fin janvier 2027.",
-    "Les institutionnels se retirent : les ETF américains sont devenus vendeurs nets en 2026, alors qu'ils avaient porté la hausse de 2024-2025.",
-    "Trop de levier : les positions à crédit ont été fermées de force, ce qui a transformé une baisse en chute éclair sous 42 000 $.",
-    "Le contexte macro : taux américains en hausse, ventes sur la tech et l'IA ; le bitcoin se comporte comme un actif de croissance risqué, pas comme une valeur refuge.",
-    "Le cycle de 4 ans : le sommet est arrivé un an et demi après le halving d'avril 2024, comme lors des cycles précédents ; l'année suivante a toujours été baissière."
-  ],
-  "decision": {
-    "title": "Investir en masse maintenant ?",
-    "for": [
-      "Cours sous le prix réalisé et à −65 % du record : des niveaux proches des précédents bas de cycle (les baisses passées ont atteint −75 à −85 %).",
-      "Le levier a été purgé : les ventes forcées sont en grande partie passées.",
-      "Le calendrier du cycle place un point bas entre fin 2026 et 2027, avant le halving d'avril 2028 (Benjamin Cowen voit le creux se former dans les semaines qui viennent)."
-    ],
-    "against": [
-      "Le risque cryptographique est nouveau : aucun cycle passé ne permet de le mesurer.",
-      "Des voix sérieuses voient encore plus bas : Haipo Yang (ViaBTC, CoinEx) place le creux entre 20 000 et 30 000 $ au troisième trimestre 2027.",
-      "Les ETF continuent de sortir et la Fed pourrait monter ses taux de 0,5 point le 9 décembre.",
-      "Les objectifs haussiers des banques (113 000 à 150 000 $) datent d'avant la chute et n'ont pas été mis à jour."
-    ],
-    "reading": "Les deux camps ont des arguments solides : c'est le profil type d'un achat par tranches sur 6 à 9 mois, avec une accélération si le cours reste sous le prix réalisé ET que les sorties d'ETF s'arrêtent, plutôt qu'un achat en une fois."
+ "id": "bitcoin",
+ "name": "Bitcoin",
+ "updated": "2026-12-06",
+ "eyebrow": "Crypto · cycle et risques",
+ "headline": "Le bitcoin a perdu un quart de sa valeur en une semaine : une peur nouvelle sur sa cryptographie a frappé un marché déjà vidé par les sorties d'ETF et chargé de levier. Il cote sous le prix de revient moyen des détenteurs, une zone qui a souvent marqué les bas de cycle, mais le risque cette fois n'est pas seulement cyclique.",
+ "insight": [
+  {
+   "dir": "down",
+   "text": "Chute de 58 935 $ le 2 décembre à 40 833 $ le 5 décembre ; plus bas depuis début 2024. Le record de 126 080 $ (octobre 2025) est à −65 %."
   },
-  "scenarios": {
-    "horizon": "d'ici août 2027 (8 mois)",
-    "items": [
-      {
-        "id": "up",
-        "name": "Ça rebondit",
-        "range": "retour vers 60 000-80 000 $",
-        "miners": "60 000 $ est cité comme résistance majeure (Haipo Yang)",
-        "drivers": [
-          "Les propositions de signatures post-quantiques (fin janvier 2027) rassurent sur la sécurité à long terme.",
-          "Les ETF redeviennent acheteurs nets ; la Fed arrête de monter ses taux.",
-          "Le point bas du cycle de 4 ans se confirme, comme lors des cycles précédents."
-        ],
-        "signals": [
-          "Retour au-dessus du prix réalisé (≈ 52 000 $)",
-          "Plusieurs semaines d'entrées nettes dans les ETF",
-          "Feuille de route post-quantique adoptée par les développeurs"
-        ]
-      },
-      {
-        "id": "flat",
-        "name": "Ça stagne",
-        "range": "≈ 35 000-55 000 $",
-        "miners": "Phase d'accumulation typique de l'année qui suit un sommet",
-        "drivers": [
-          "Les ETF cessent de vendre sans racheter ; le marché attend le halving de 2028.",
-          "Le débat cryptographique reste ouvert sans incident."
-        ],
-        "signals": [
-          "Flux d'ETF proches de zéro",
-          "Volatilité qui retombe",
-          "Cours qui oscille autour du prix réalisé"
-        ]
-      },
-      {
-        "id": "down",
-        "name": "Ça continue de baisser",
-        "range": "vers 20 000-35 000 $",
-        "miners": "Scénario de Haipo Yang : creux au 3e trimestre 2027",
-        "drivers": [
-          "Sorties d'ETF qui continuent, Fed qui remonte ses taux, récession.",
-          "Le risque cryptographique se concrétise ou la migration post-quantique s'annonce longue et conflictuelle.",
-          "Des mineurs non rentables vendent leurs réserves."
-        ],
-        "signals": [
-          "Nouvelles sorties record des ETF",
-          "Cours durablement sous 40 000 $",
-          "Baisse de la difficulté de minage (mineurs qui éteignent leurs machines)"
-        ]
-      }
-    ],
-    "note": "Les scénarios ne sont pas des probabilités : ils servent à savoir quels signaux surveiller avant d'accélérer ou de ralentir vos achats."
+  {
+   "dir": "down",
+   "text": "Déclencheur inédit : une déclaration de la NSA, de la CISA et de la Maison Blanche le 2 décembre sur la sécurité des signatures cryptographiques face aux progrès de l'IA. Aucune attaque réelle n'a été démontrée."
   },
-  "risk": {
-    "level": "très élevé",
-    "summary": "Volatilité extrême et un risque d'une nature nouvelle (cryptographie) qui s'ajoute au cycle habituel. Zone historiquement intéressante, mais à aborder par tranches et avec une part limitée du patrimoine.",
-    "signals": [
-      {
-        "name": "Cours vs prix réalisé",
-        "status": "ok",
-        "value": "sous 52 250 $ : zone de bas de cycle historique"
-      },
-      {
-        "name": "Levier",
-        "status": "ok",
-        "value": "≈ 3,8 Md$ liquidés : excès en partie purgés"
-      },
-      {
-        "name": "Flux des ETF",
-        "status": "alert",
-        "value": "vendeurs nets ; 1,25 Md$ sortis les 3 et 4 déc."
-      },
-      {
-        "name": "Risque cryptographique",
-        "status": "alert",
-        "value": "aucune attaque, mais incertitude impossible à chiffrer"
-      },
-      {
-        "name": "Fed et taux",
-        "status": "alert",
-        "value": "hausse possible de 0,5 pt le 9 décembre"
-      },
-      {
-        "name": "Cycle de 4 ans",
-        "status": "watch",
-        "value": "creux attendu entre fin 2026 et le 3e trimestre 2027 selon les analystes"
-      },
-      {
-        "name": "Prévisions des banques",
-        "status": "watch",
-        "value": "toutes émises avant la chute"
-      }
-    ]
+  {
+   "dir": "down",
+   "text": "Amplificateurs : environ 3,8 Md$ de positions à levier liquidées, des ETF bitcoin américains en sortie record (6,2 Md$ en novembre, 1,25 Md$ sur les 3 et 4 décembre), un emploi américain faible et une Fed qui parle de remonter ses taux."
   },
-  "forecast_title": "Objectifs et points bas annoncés",
-  "forecast_unit": "$",
-  "forecasts": [
-    {
-      "who": "Bernstein, mi-2027 (avant la chute)",
-      "v": 150000
-    },
-    {
-      "who": "Citi, oct. 2027 (avant la chute)",
-      "v": 113000
-    },
-    {
-      "who": "Résistance citée par H. Yang",
-      "v": 60000
-    },
-    {
-      "who": "Point bas selon B. Cowen",
-      "v": 38000
-    },
-    {
-      "who": "Point bas selon H. Yang (T3 2027)",
-      "v": 25000
-    }
-  ],
-  "forecast_spot": 44000,
-  "players_title": "Comment s'exposer",
-  "players": [
-    {
-      "name": "Bitcoin en direct",
-      "ticker": "Trade Republic",
-      "note": "Votre plan d'épargne actuel. La règle de la page Stratégie (sous 55 000 € → 1 400 €) est déclenchée.",
-      "status": "à suivre"
-    },
-    {
-      "name": "ETN bitcoin européens",
-      "ticker": "ETN",
-      "note": "Même exposition, logés au compte-titres comme un ETF ; frais un peu plus élevés.",
-      "status": "à suivre"
-    },
-    {
-      "name": "Valeurs liées (plateformes, mineurs)",
-      "ticker": "COIN, mineurs",
-      "note": "Effet de levier sur le bitcoin dans les deux sens ; plus risqué que le bitcoin lui-même.",
-      "status": "piège possible"
-    }
-  ],
-  "sources": [
-    "Glassnode, Farside via The Block, CryptoSlate, OKX (3-6 déc. 2026)",
-    "Crypto Times, Bitcoin Foundation, CoinGecko (4-6 déc. 2026)",
-    "Benzinga (Benjamin Cowen, nov. 2026)",
-    "Crypto Times / BigGo (Haipo Yang, 6 déc. 2026)",
-    "24/7 Wall St. (prévisions 2027, nov. 2026)",
-    "Yahoo Finance (record et halving)"
-  ],
-  "sellers": {
-    "title": "Qui a vendu ? (3-5 décembre)",
-    "unit": "Md$",
-    "note": "Les ventes nettes sur contrats à terme incluent les liquidations forcées et des couvertures ; elles ne sont pas toutes du levier. Ordres de grandeur, sources différentes.",
-    "rows": [
-      {
-        "n": "Ventes nettes sur contrats à terme",
-        "v": 8.3,
-        "sub": "depuis jeudi matin (Investing.com)"
-      },
-      {
-        "n": "Liquidations forcées, bitcoin seul",
-        "v": 2.35,
-        "sub": "2,2 à 2,5 Md$, dont 71 à 85 % de positions acheteuses"
-      },
-      {
-        "n": "Sorties des ETF bitcoin américains",
-        "v": 1.25,
-        "sub": "3 et 4 décembre (Farside)"
-      },
-      {
-        "n": "Ventes nettes au comptant",
-        "v": 0.35,
-        "sub": "même période (Investing.com)"
-      }
-    ],
-    "reading": "La baisse brutale vient surtout des dérivés : les ventes sur contrats à terme ont pesé environ 24 fois plus que les ventes au comptant. Le levier n'a pas créé la peur, mais il a transformé une baisse en chute éclair, surtout le vendredi soir quand Wall Street était fermée et la liquidité faible. Signe que la purge est bien avancée : le financement des contrats perpétuels est devenu négatif le 5 décembre."
+  {
+   "dir": "up",
+   "text": "Le cours est passé sous le prix réalisé (environ 52 250 $), le prix moyen auquel les bitcoins ont changé de main : une première depuis janvier 2023. Historiquement, ces passages ont coïncidé avec des zones de bas de cycle."
   }
+ ],
+ "tiles": [
+  {
+   "l": "Bitcoin (pipeline)",
+   "v": "43 153 €",
+   "s": "6 déc. · ≈ 44 000 $",
+   "dir": "down",
+   "live": "BTC-EUR"
+  },
+  {
+   "l": "Record historique",
+   "v": "126 080 $",
+   "s": "octobre 2025 · −65 %",
+   "dir": "down"
+  },
+  {
+   "l": "Prix réalisé",
+   "v": "≈ 52 250 $",
+   "s": "cours en dessous : rare",
+   "dir": "up"
+  },
+  {
+   "l": "Sorties ETF en novembre",
+   "v": "6,2 Md$",
+   "s": "record mensuel",
+   "dir": "down"
+  },
+  {
+   "l": "Liquidations (3-5 déc.)",
+   "v": "≈ 3,8 Md$",
+   "s": "levier en grande partie purgé",
+   "dir": "flat"
+  },
+  {
+   "l": "Prochain halving",
+   "v": "avril 2028",
+   "s": "récompense ramenée à 1,5625 BTC",
+   "dir": "flat"
+  }
+ ],
+ "why_title": "Ce qui a fait tomber le bitcoin",
+ "why_lag": [
+  "La peur cryptographique : le marché ne sait pas chiffrer le risque que l'IA accélère les attaques contre les signatures du bitcoin. Les développeurs disent ne connaître aucune attaque concrète, mais font des signatures « post-quantiques » leur priorité, avec des propositions attendues fin janvier 2027.",
+  "Les institutionnels se retirent : les ETF américains sont devenus vendeurs nets en 2026, alors qu'ils avaient porté la hausse de 2024-2025.",
+  "Trop de levier : les positions à crédit ont été fermées de force, ce qui a transformé une baisse en chute éclair sous 42 000 $.",
+  "Le contexte macro : taux américains en hausse, ventes sur la tech et l'IA ; le bitcoin se comporte comme un actif de croissance risqué, pas comme une valeur refuge.",
+  "Le cycle de 4 ans : le sommet est arrivé un an et demi après le halving d'avril 2024, comme lors des cycles précédents ; l'année suivante a toujours été baissière."
+ ],
+ "decision": {
+  "title": "Investir en masse maintenant ?",
+  "for": [
+   "Cours sous le prix réalisé et à −65 % du record : des niveaux proches des précédents bas de cycle (les baisses passées ont atteint −75 à −85 %).",
+   "Le levier a été purgé : les ventes forcées sont en grande partie passées.",
+   "Le calendrier du cycle place un point bas entre fin 2026 et 2027, avant le halving d'avril 2028 (Benjamin Cowen voit le creux se former dans les semaines qui viennent)."
+  ],
+  "against": [
+   "Le risque cryptographique est nouveau : aucun cycle passé ne permet de le mesurer.",
+   "Des voix sérieuses voient encore plus bas : Haipo Yang (ViaBTC, CoinEx) place le creux entre 20 000 et 30 000 $ au troisième trimestre 2027.",
+   "Les ETF continuent de sortir et la Fed pourrait monter ses taux de 0,5 point le 9 décembre.",
+   "Les objectifs haussiers des banques (113 000 à 150 000 $) datent d'avant la chute et n'ont pas été mis à jour."
+  ],
+  "reading": "Les deux camps ont des arguments solides : c'est le profil type d'un achat par tranches sur 6 à 9 mois, avec une accélération si le cours reste sous le prix réalisé ET que les sorties d'ETF s'arrêtent, plutôt qu'un achat en une fois."
+ },
+ "scenarios": {
+  "horizon": "d'ici août 2027 (8 mois)",
+  "items": [
+   {
+    "id": "up",
+    "name": "Ça rebondit",
+    "range": "retour vers 60 000-80 000 $",
+    "miners": "60 000 $ est cité comme résistance majeure (Haipo Yang)",
+    "drivers": [
+     "Les propositions de signatures post-quantiques (fin janvier 2027) rassurent sur la sécurité à long terme.",
+     "Les ETF redeviennent acheteurs nets ; la Fed arrête de monter ses taux.",
+     "Le point bas du cycle de 4 ans se confirme, comme lors des cycles précédents."
+    ],
+    "signals": [
+     "Retour au-dessus du prix réalisé (≈ 52 000 $)",
+     "Plusieurs semaines d'entrées nettes dans les ETF",
+     "Feuille de route post-quantique adoptée par les développeurs"
+    ]
+   },
+   {
+    "id": "flat",
+    "name": "Ça stagne",
+    "range": "≈ 35 000-55 000 $",
+    "miners": "Phase d'accumulation typique de l'année qui suit un sommet",
+    "drivers": [
+     "Les ETF cessent de vendre sans racheter ; le marché attend le halving de 2028.",
+     "Le débat cryptographique reste ouvert sans incident."
+    ],
+    "signals": [
+     "Flux d'ETF proches de zéro",
+     "Volatilité qui retombe",
+     "Cours qui oscille autour du prix réalisé"
+    ]
+   },
+   {
+    "id": "down",
+    "name": "Ça continue de baisser",
+    "range": "vers 20 000-35 000 $",
+    "miners": "Scénario de Haipo Yang : creux au 3e trimestre 2027",
+    "drivers": [
+     "Sorties d'ETF qui continuent, Fed qui remonte ses taux, récession.",
+     "Le risque cryptographique se concrétise ou la migration post-quantique s'annonce longue et conflictuelle.",
+     "Des mineurs non rentables vendent leurs réserves."
+    ],
+    "signals": [
+     "Nouvelles sorties record des ETF",
+     "Cours durablement sous 40 000 $",
+     "Baisse de la difficulté de minage (mineurs qui éteignent leurs machines)"
+    ]
+   }
+  ],
+  "note": "Les scénarios ne sont pas des probabilités : ils servent à savoir quels signaux surveiller avant d'accélérer ou de ralentir vos achats."
+ },
+ "risk": {
+  "level": "très élevé",
+  "summary": "Volatilité extrême et un risque d'une nature nouvelle (cryptographie) qui s'ajoute au cycle habituel. Zone historiquement intéressante, mais à aborder par tranches et avec une part limitée du patrimoine.",
+  "signals": [
+   {
+    "name": "Cours vs prix réalisé",
+    "status": "ok",
+    "value": "sous 52 250 $ : zone de bas de cycle historique"
+   },
+   {
+    "name": "Levier",
+    "status": "ok",
+    "value": "≈ 3,8 Md$ liquidés : excès en partie purgés"
+   },
+   {
+    "name": "Flux des ETF",
+    "status": "alert",
+    "value": "vendeurs nets ; 1,25 Md$ sortis les 3 et 4 déc."
+   },
+   {
+    "name": "Risque cryptographique",
+    "status": "alert",
+    "value": "aucune attaque, mais incertitude impossible à chiffrer"
+   },
+   {
+    "name": "Fed et taux",
+    "status": "alert",
+    "value": "hausse possible de 0,5 pt le 9 décembre"
+   },
+   {
+    "name": "Cycle de 4 ans",
+    "status": "watch",
+    "value": "creux attendu entre fin 2026 et le 3e trimestre 2027 selon les analystes"
+   },
+   {
+    "name": "Prévisions des banques",
+    "status": "watch",
+    "value": "toutes émises avant la chute"
+   }
+  ]
+ },
+ "forecast_title": "Objectifs et points bas annoncés",
+ "forecast_unit": "$",
+ "forecasts": [
+  {
+   "who": "Bernstein, mi-2027 (avant la chute)",
+   "v": 150000
+  },
+  {
+   "who": "Citi, oct. 2027 (avant la chute)",
+   "v": 113000
+  },
+  {
+   "who": "Résistance citée par H. Yang",
+   "v": 60000
+  },
+  {
+   "who": "Point bas selon B. Cowen",
+   "v": 38000
+  },
+  {
+   "who": "Point bas selon H. Yang (T3 2027)",
+   "v": 25000
+  }
+ ],
+ "forecast_spot": 44000,
+ "players_title": "Comment s'exposer",
+ "players": [
+  {
+   "name": "Bitcoin en direct",
+   "ticker": "Trade Republic",
+   "note": "Votre plan d'épargne actuel. La règle de la page Stratégie (sous 55 000 € → 1 400 €) est déclenchée.",
+   "status": "à suivre"
+  },
+  {
+   "name": "ETN bitcoin européens",
+   "ticker": "ETN",
+   "note": "Même exposition, logés au compte-titres comme un ETF ; frais un peu plus élevés.",
+   "status": "à suivre"
+  },
+  {
+   "name": "Valeurs liées (plateformes, mineurs)",
+   "ticker": "COIN, mineurs",
+   "note": "Effet de levier sur le bitcoin dans les deux sens ; plus risqué que le bitcoin lui-même.",
+   "status": "piège possible"
+  }
+ ],
+ "sources": [
+  "Glassnode, Farside via The Block, CryptoSlate, OKX (3-6 déc. 2026)",
+  "Crypto Times, Bitcoin Foundation, CoinGecko (4-6 déc. 2026)",
+  "Benzinga (Benjamin Cowen, nov. 2026)",
+  "Crypto Times / BigGo (Haipo Yang, 6 déc. 2026)",
+  "24/7 Wall St. (prévisions 2027, nov. 2026)",
+  "Yahoo Finance (record et halving)"
+ ],
+ "sellers": {
+  "title": "Qui a vendu ? (3-5 décembre)",
+  "unit": "Md$",
+  "note": "Les ventes nettes sur contrats à terme incluent les liquidations forcées et des couvertures ; elles ne sont pas toutes du levier. Ordres de grandeur, sources différentes.",
+  "rows": [
+   {
+    "n": "Ventes nettes sur contrats à terme",
+    "v": 8.3,
+    "sub": "depuis jeudi matin (Investing.com)"
+   },
+   {
+    "n": "Liquidations forcées, bitcoin seul",
+    "v": 2.35,
+    "sub": "2,2 à 2,5 Md$, dont 71 à 85 % de positions acheteuses"
+   },
+   {
+    "n": "Sorties des ETF bitcoin américains",
+    "v": 1.25,
+    "sub": "3 et 4 décembre (Farside)"
+   },
+   {
+    "n": "Ventes nettes au comptant",
+    "v": 0.35,
+    "sub": "même période (Investing.com)"
+   }
+  ],
+  "reading": "La baisse brutale vient surtout des dérivés : les ventes sur contrats à terme ont pesé environ 24 fois plus que les ventes au comptant. Le levier n'a pas créé la peur, mais il a transformé une baisse en chute éclair, surtout le vendredi soir quand Wall Street était fermée et la liquidité faible. Signe que la purge est bien avancée : le financement des contrats perpétuels est devenu négatif le 5 décembre."
+ },
+ "holders": {
+  "title": "Les grands détenteurs : qui tient, qui plie ?",
+  "unit": "bitcoins détenus",
+  "rows": [
+   {
+    "n": "Strategy (ex-MicroStrategy)",
+    "v": 852500,
+    "status": "tient",
+    "sub": "Tient · prix de revient moyen ≈ 75 400 $, perte latente ≈ 25 Md$, action à 64 $ (−88 % depuis le sommet). A déjà vendu ≈ 430 M$ de bitcoin en 2026 pour payer ses dividendes préférentiels ; aucun mouvement annoncé en décembre"
+   },
+   {
+    "n": "Tether",
+    "v": 96932,
+    "status": "tient",
+    "sub": "Tient · aucune sortie de son adresse de réserve depuis le 22 octobre ; fonds propres estimés tombés à 2-3 Md$ (Galaxy)"
+   },
+   {
+    "n": "Metaplanet (Tokyo)",
+    "v": 44000,
+    "status": "plie",
+    "sub": "Plie · le 4 déc., s'autorise à vendre ≈ 15 % (≈ 6 600 BTC), abandonne l'objectif de 100 000 BTC fin 2026, retire l'échéance 2027 des 210 000, ne publie plus ses adresses. ≈ 1,6 Md$ sous son prix de revient, action −65 % en 2026"
+   },
+   {
+    "n": "Trump Media",
+    "v": 9542,
+    "status": "sous pression",
+    "sub": "Sous pression · appel de marge sur un prêt de 200 M$ adossé à ses bitcoins (25 M$ versés le 4 déc.) ; prévoit de vendre ses bitcoins non nantis"
+   }
+  ],
+  "reading": "Metaplanet est le bon exemple du retournement de stratégie, mais pas un gros vendeur : 6 600 BTC représentent environ 0,3 Md$, contre 8,3 Md$ de ventes sur contrats à terme. Ce qui compte, c'est le signal : le modèle « émettre des actions pour acheter du bitcoin » ne fonctionne plus quand l'action vaut moins que les bitcoins détenus. Le vrai risque de marché est Strategy : 852 500 BTC, environ 4 % de l'offre. Tant qu'elle ne vend que de quoi payer ses dividendes, l'effet reste limité ; une vente contrainte changerait l'échelle de la baisse.",
+  "note": "Les sociétés cotées détiennent ensemble plus de 1,24 million de bitcoins. Une première vague de ventes avait déjà eu lieu en juillet 2026 (Empery Digital, Sequans, Nakamoto, mineurs MARA et Bitdeer). Sources : Bloomberg, Tokyo Brief, The Block, CoinGecko, CoinDesk, Reuters, Galaxy Research (1er-5 déc. 2026)."
+ }
 }
