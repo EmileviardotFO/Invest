@@ -1,0 +1,1083 @@
+<!doctype html>
+<!--
+Invest Outlook — plateforme personnelle de suivi des investissements (version 0).
+Lit : les données embarquées dans <script id="seed">, écrites par scripts/build_site.py à partir de data/*.json.
+Écrit : rien. Page statique, un seul fichier, sans dépendance (polices Google en option).
+Adresse : #/overview, #/co/SU.PA/<onglet>, #/cat/<categorie>. Recherche : touche « / ».
+-->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Invest Outlook</title>
+<meta name="theme-color" content="#ebe4d6">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Invest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#ebe4d6; --card:rgba(251,247,239,.95); --line:#dbd0bd; --glass:rgba(250,245,235,.62);
+  --ink:#16221c; --sec:#5f5b50; --deep:#1d4f6e; --deep2:#6f97ad; --soft:#c3d3db; --ly:#d5d8d0;
+  --up:#17754f; --down:#a53f1a; --flat:#8a7b5c;
+  --t-co:rgba(29,79,110,.10); --t-fx:rgba(150,110,40,.12); --t-news:rgba(23,117,79,.09); --t-cal:rgba(165,63,26,.08);
+  --tight:"Inter Tight",Inter,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background-color:var(--bg);
+  background-image:radial-gradient(900px 520px at 78% -8%, rgba(205,160,95,.14), transparent 70%),radial-gradient(700px 500px at 0% 100%, rgba(190,140,80,.16), transparent 70%);
+  background-attachment:fixed;min-height:100vh;-webkit-font-smoothing:antialiased}
+a{color:var(--deep);text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--deep);outline-offset:2px}
+.r{font-family:var(--tight);letter-spacing:-.01em}
+.sec{color:var(--sec)}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
+.glass{background:var(--glass);backdrop-filter:blur(24px) saturate(1.7);-webkit-backdrop-filter:blur(24px) saturate(1.7);border:1px solid rgba(255,255,255,.75);box-shadow:0 12px 34px rgba(60,45,20,.10),inset 0 1px 0 rgba(255,255,255,.9)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;min-width:0}
+.app{display:flex;gap:20px;align-items:flex-start;padding:20px;max-width:1560px;margin:0 auto}
+
+/* menu de gauche */
+.side{position:sticky;top:20px;flex:0 0 272px;width:272px;max-height:calc(100vh - 40px);overflow:auto;border-radius:30px;padding:18px 12px;display:flex;flex-direction:column;gap:3px}
+.brand{display:flex;gap:12px;align-items:center;padding:0 8px 14px}
+.logo{flex:none;width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#2a6686,#163b53);box-shadow:0 4px 12px rgba(22,34,28,.22),inset 0 0 0 1px rgba(255,255,255,.3)}
+.brand b{display:block;font:800 18px var(--tight)}
+.brand small{display:block;font-size:11px;color:var(--sec)}
+.srch{display:flex;align-items:center;gap:8px;padding:0 14px;height:44px;border-radius:22px;background:rgba(22,34,28,.07);margin:0 4px 8px;transition:background .2s,box-shadow .2s}
+.srch:focus-within{background:#fdf9f1;box-shadow:0 0 0 2px rgba(29,79,110,.35)}
+.srch svg,.nsearch svg{flex:none;width:18px;height:18px;color:var(--sec)}
+.srch input{border:0;background:transparent;font:14px Inter,system-ui;width:100%;outline:none;color:var(--ink)}
+.srch kbd{font:600 11px Inter;color:var(--sec);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.grp-t{font:700 10px Inter;letter-spacing:.7px;text-transform:uppercase;color:var(--sec);padding:12px 10px 4px}
+.nav{display:flex;gap:11px;align-items:center;padding:6px 8px;min-height:46px;border-radius:15px;color:var(--ink);transition:background .15s}
+.nav:hover{background:rgba(22,34,28,.06)}
+.nav.on{background:rgba(29,79,110,.12)}
+.nav b{display:block;font-size:14px;font-weight:600}
+.nav.on b{font-weight:700}
+.nav small{display:block;font-size:11px;color:var(--sec);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav>span:nth-child(2){min-width:0;flex:1}
+.nav .q{font:700 12px var(--tight);text-align:right;white-space:nowrap}
+.nav.soon{opacity:.5;pointer-events:none}
+.mi{flex:none;width:34px;height:34px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:rgba(22,34,28,.07);box-shadow:inset 0 0 0 1px rgba(22,34,28,.14);font:800 10px var(--tight);letter-spacing:.3px;color:#3c4a43}
+.nav.on .mi{background:var(--deep);color:#fff;box-shadow:none}
+.mi svg{width:18px;height:18px}
+.side .foot{margin-top:auto;padding:14px 10px 2px;font-size:11px;color:var(--sec);line-height:1.5}
+
+/* bulle de recherche */
+.sugg{position:fixed;z-index:200;width:360px;max-height:min(600px,calc(100vh - 140px));overflow:auto;border-radius:20px;padding:8px 6px;background:#fdf9f1;display:flex;flex-direction:column;gap:1px;opacity:0;visibility:hidden;transform:translateY(-8px) scale(.96);transform-origin:top left;transition:opacity .16s,transform .16s,visibility 0s .16s}
+.sugg.open{opacity:1;visibility:visible;transform:none;transition:opacity .22s,transform .32s cubic-bezier(.2,.9,.25,1.2),visibility 0s}
+.sugg a{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 10px;border-radius:12px;font:600 13px Inter;color:var(--ink)}
+.sugg a:hover,.sugg a.k{background:rgba(22,34,28,.07)}
+.sugg .kd{flex:0 0 70px;font:700 9px Inter;letter-spacing:.5px;text-transform:uppercase;color:var(--sec)}
+.sugg .tx{flex:1;min-width:0}
+.sugg .tx b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sugg .tx small{display:block;font-weight:500;color:var(--sec);font-size:11px}
+.sugg .vl{flex:none;font:800 13px var(--tight)}
+.sugg .none{padding:14px;font-size:13px;color:var(--sec)}
+
+/* page */
+main{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:20px;padding-bottom:60px}
+header.top{display:flex;flex-direction:column;align-items:center;gap:12px;padding-top:2px}
+.crumb{font:600 12px Inter;color:var(--sec);display:flex;gap:8px;align-items:center}
+h1{margin:0;font:800 30px var(--tight);text-align:center;display:flex;gap:12px;align-items:center}
+h1 .chip{font:700 11px Inter}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:4px 9px;border-radius:10px;background:rgba(22,34,28,.07);font:700 11px Inter;color:#3c4a43;white-space:nowrap}
+.chip.pea{background:rgba(23,117,79,.13);color:var(--up)}
+.chip.nopea{background:rgba(165,63,26,.10);color:var(--down)}
+.tabs{position:relative;display:flex;padding:5px 6px;border-radius:30px;max-width:100%;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs .bub{position:absolute;top:5px;bottom:5px;left:0;border-radius:22px;background:linear-gradient(180deg,rgba(253,249,240,.98),rgba(250,244,232,.62));border:1px solid rgba(255,255,255,.95);box-shadow:0 8px 20px rgba(22,34,28,.16),inset 0 1px 0 #fff;transition:transform .5s cubic-bezier(.3,1.45,.5,1),width .35s ease}
+.tabs a{position:relative;display:flex;align-items:center;height:44px;padding:0 18px;border-radius:20px;font:500 13px Inter;color:var(--ink);white-space:nowrap;transition:background .15s}
+.tabs a:hover{background:rgba(22,34,28,.05)}
+.tabs a.on{font-weight:700}
+.stamp{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;font-size:12px;color:var(--sec)}
+.stamp span{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:12px;background:rgba(22,34,28,.06);font-weight:600;color:#3c4a43}
+.stamp i{width:6px;height:6px;border-radius:3px;background:var(--up)}
+.view{display:flex;flex-direction:column;gap:20px;animation:fadeUp .35s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.row{display:flex;flex-wrap:wrap;gap:18px;align-items:stretch}
+.insight{flex:3 1 440px;min-width:0;border-radius:26px;padding:24px;background:var(--t-co);display:flex;flex-direction:column;gap:12px}
+.eye{font:700 11px Inter;letter-spacing:.7px;color:var(--deep);text-transform:uppercase}
+.insight h2{margin:0;font:700 22px/1.3 var(--tight)}
+.pts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}
+.pts li{display:flex;gap:10px;font-size:14px;line-height:1.5}
+.pts li .ar{flex:none;width:22px;height:22px;border-radius:7px;display:flex;align-items:center;justify-content:center;font:800 12px var(--tight);margin-top:1px}
+.ar.up{background:rgba(23,117,79,.15)} .ar.down{background:rgba(165,63,26,.13)} .ar.flat{background:rgba(138,123,92,.16)}
+.hero{flex:2 1 330px;min-width:0;border-radius:26px;padding:24px;color:#fff;background:linear-gradient(135deg,#2a6686,#123247);box-shadow:0 16px 36px rgba(18,50,71,.25);display:flex;flex-direction:column;gap:10px}
+.hero .lbl{font:600 12px Inter;opacity:.8}
+.hero .big{font:800 54px/1 var(--tight);display:flex;align-items:baseline;gap:10px}
+.hero .big small{font:700 18px var(--tight);opacity:.8}
+.hero .chg{align-self:flex-start;font:700 15px var(--tight);padding:4px 10px;border-radius:11px;background:rgba(255,255,255,.16)}
+.rng{margin-top:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:12px 16px;display:flex;flex-direction:column;gap:8px}
+.rng .bar{position:relative;height:6px;border-radius:3px;background:rgba(255,255,255,.25)}
+.rng .bar i{position:absolute;top:-5px;width:16px;height:16px;border-radius:8px;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.3);transform:translateX(-50%)}
+.rng .ends{display:flex;justify-content:space-between;font-size:11px;opacity:.85}
+.rng .ends b{font:700 13px var(--tight)}
+.perf{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.perf div{background:rgba(255,255,255,.1);border-radius:12px;padding:7px 4px;text-align:center}
+.perf small{display:block;font-size:10px;opacity:.75}
+.perf b{font:800 14px var(--tight)}
+
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.tile{display:flex;flex-direction:column;gap:4px;padding:16px 18px}
+.tile .l{font-size:12px;font-weight:600;color:var(--sec)}
+.tile .v{font:800 26px/1.1 var(--tight)}
+.tile .s{font-size:12px;font-weight:600}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h3{margin:0;font:700 16px var(--tight)}
+.more{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 13px;border-radius:16px;background:rgba(29,79,110,.10);font:700 12px Inter;color:var(--deep);transition:background .15s,transform .15s}
+.more:hover{background:rgba(29,79,110,.18);transform:translateX(2px)}
+.note{font-size:12px;color:var(--sec);line-height:1.5}
+.chart{display:flex;flex-direction:column;gap:10px;min-width:0}
+.read{min-height:20px;font-size:13px;color:var(--sec)}
+.read b{font:700 14px var(--tight);color:var(--ink)}
+.seg{display:inline-flex;padding:3px;border-radius:14px;background:rgba(22,34,28,.07)}
+.seg button{white-space:nowrap;border:0;background:none;padding:5px 12px;border-radius:11px;font:600 12px Inter;cursor:pointer;color:var(--sec)}
+.seg button.on{background:#fdf9f1;color:var(--ink);box-shadow:0 2px 6px rgba(22,34,28,.12)}
+
+/* barres verticales */
+.bars{display:flex;align-items:stretch;gap:4px;height:200px}
+.bg{flex:1 1 0;min-width:0;display:flex;flex-direction:column;border-radius:7px;transition:background .12s;cursor:default}
+.bg.h{background:rgba(22,34,28,.06)}
+.bg .pos,.bg .neg{display:flex;justify-content:center;position:relative}
+.bg .pos{align-items:flex-end}
+.bg .neg{align-items:flex-start}
+.bg .b{width:72%;max-width:40px;border-radius:5px 5px 0 0;transform-origin:bottom;animation:rise .55s cubic-bezier(.2,.9,.25,1) both}
+.bg .neg .b{border-radius:0 0 5px 5px;transform-origin:top}
+.bg .lab{height:24px;font-size:10px;color:var(--sec);text-align:center;white-space:nowrap;overflow:hidden;padding-top:6px}
+.bg .val{position:absolute;left:0;right:0;text-align:center;font:700 10px var(--tight);padding-bottom:3px;white-space:nowrap}
+.bg .neg .val{padding-bottom:0;padding-top:3px}
+.zero{height:1px;background:#bdb2a0}
+.yr{border-left:1px dashed rgba(22,34,28,.18)}
+@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+/* barres horizontales */
+.hbars{display:flex;flex-direction:column;gap:3px}
+.hr{display:flex;align-items:center;gap:12px;padding:7px 6px;border-radius:10px;transition:background .12s}
+.hr:hover{background:rgba(22,34,28,.06)}
+.hr .n{flex:0 0 clamp(110px,34%,200px);font-size:13px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hr .n small{display:block;font-weight:500;color:var(--sec);font-size:11px}
+.hr .t{flex:1;min-width:40px}
+.hr .t i{display:block;height:10px;border-radius:0 5px 5px 0;background:var(--deep);transform-origin:left;animation:growX .55s cubic-bezier(.2,.9,.25,1) both}
+.hr .v{flex:0 0 64px;text-align:right;font:700 14px var(--tight)}
+.hr .d{flex:0 0 62px;text-align:right;font:700 13px var(--tight)}
+@keyframes growX{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+/* courbe de cours */
+.line{position:relative;height:240px}
+.line svg{width:100%;height:100%;display:block;overflow:visible}
+.line .tip{position:absolute;pointer-events:none;top:0;transform:translateX(-50%);background:#fdf9f1;border:1px solid var(--line);border-radius:10px;padding:5px 9px;font-size:12px;white-space:nowrap;box-shadow:0 6px 16px rgba(22,34,28,.15);opacity:0;transition:opacity .12s}
+.line:hover .tip{opacity:1}
+/* listes */
+.list{display:flex;flex-direction:column}
+.it{display:flex;gap:12px;align-items:flex-start;padding:11px 8px;border-radius:12px;border-top:1px solid rgba(219,208,189,.6);color:var(--ink);transition:background .12s}
+.it:first-child{border-top:0}
+.it:hover{background:rgba(22,34,28,.05)}
+.it .dt{flex:0 0 58px;font:700 12px var(--tight);color:var(--sec);padding-top:2px}
+.it .bd{flex:1;min-width:0}
+.it .bd b{display:block;font-size:14px;font-weight:600;line-height:1.4}
+.it .bd small{display:block;font-size:11px;color:var(--sec);margin-top:2px}
+.it .dot{flex:none;width:8px;height:8px;border-radius:4px;margin-top:7px}
+.dot.up{background:var(--up)} .dot.down{background:var(--down)} .dot.flat{background:var(--flat)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:0;cursor:pointer;padding:6px 12px;border-radius:12px;background:rgba(22,34,28,.07);font:600 12px Inter;color:var(--sec)}
+.chips button.on{background:var(--deep);color:#fff}
+.nsearch{display:flex;align-items:center;gap:8px;height:42px;padding:0 14px;border-radius:21px;background:rgba(22,34,28,.07)}
+.nsearch input{flex:1;border:0;background:none;outline:none;font:14px Inter}
+/* tableau de suivi */
+.wl{width:100%;border-collapse:collapse;font-size:13px}
+.wl th{text-align:right;font:700 10px Inter;letter-spacing:.5px;text-transform:uppercase;color:var(--sec);padding:6px 8px;border-bottom:1px solid var(--line)}
+.wl th:first-child,.wl td:first-child{text-align:left}
+.wl td{padding:10px 8px;border-bottom:1px solid rgba(219,208,189,.6);text-align:right;font:700 14px var(--tight);white-space:nowrap}
+.wl td:first-child{font:600 14px Inter}
+.wl td:first-child small{display:block;font-size:11px;color:var(--sec);font-weight:500}
+.wl tr.lk{cursor:pointer;transition:background .12s}
+.wl tr.lk:hover{background:rgba(22,34,28,.05)}
+.wl .wait{font:500 12px Inter;color:var(--sec)}
+.spark{display:inline-flex;align-items:flex-end;gap:2px;height:22px;vertical-align:middle}
+.spark i{width:4px;border-radius:2px 2px 0 0}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:14px}
+.kv dt{color:var(--sec);font-weight:600;font-size:13px}
+.kv dd{margin:0;font-weight:600}
+.guid{display:flex;flex-direction:column;gap:14px}
+.gr{display:grid;grid-template-columns:110px 1fr 96px;gap:12px;align-items:center;font-size:13px}
+.gr .track{position:relative;height:22px;border-radius:11px;background:rgba(22,34,28,.06)}
+.gr .track i{position:absolute;top:3px;bottom:3px;border-radius:8px;background:var(--deep);animation:growX .55s both}
+.gr b{font:700 14px var(--tight);text-align:right}
+.gr small{display:block;color:var(--sec);font-size:11px}
+.fx{background:var(--t-fx)}
+.newsc{background:var(--t-news)}
+.calc{background:var(--t-cal)}
+.cal .it .dt{flex-basis:70px}
+.tag{font:700 9px Inter;letter-spacing:.5px;text-transform:uppercase;padding:2px 6px;border-radius:6px;background:rgba(22,34,28,.08);color:var(--sec);margin-right:6px}
+.empty{padding:40px;text-align:center;color:var(--sec)}
+.mbar{display:none}
+.ask,#fab{display:none!important}
+body.has-claude .ask{display:inline-flex!important}
+body.has-claude #fab{display:flex!important}
+#fab{position:fixed;right:22px;bottom:22px;z-index:150;height:52px;padding:0 20px;border-radius:26px;border:0;cursor:pointer;align-items:center;gap:8px;font:700 14px Inter;color:#fff;background:linear-gradient(135deg,#2a6686,#123247);box-shadow:0 12px 30px rgba(18,50,71,.35)}
+#askbox{background:rgba(251,247,239,.97)!important;position:fixed;right:22px;bottom:86px;z-index:160;width:min(460px,calc(100vw - 24px));height:min(640px,calc(100vh - 120px));border-radius:24px;padding:14px;display:flex;flex-direction:column;gap:8px;opacity:0;visibility:hidden;transform:translateY(12px) scale(.97);transition:opacity .2s,transform .3s cubic-bezier(.2,.9,.25,1.2),visibility 0s .2s}
+#askbox.open{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .3s cubic-bezier(.2,.9,.25,1.2),visibility 0s}
+#ask-log{flex:1;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:2px}
+.msg{padding:10px 12px;border-radius:14px;font-size:14px;line-height:1.5;white-space:pre-wrap;max-width:92%}
+.msg.me{align-self:flex-end;background:var(--deep);color:#fff}
+.msg.ai{align-self:flex-start;background:#fdf9f1;border:1px solid var(--line)}
+#ask-f{display:flex;gap:8px;align-items:flex-end}
+#ask-q{flex:1;resize:none;border:1px solid var(--line);border-radius:14px;padding:10px;font:14px Inter;background:#fdf9f1;color:var(--ink)}
+@media (max-width:860px){#fab{bottom:96px;right:14px}#askbox{right:12px;bottom:12px;height:calc(100vh - 24px)}}
+.ed{width:82px;height:32px;border:1px solid var(--line);border-radius:9px;background:#fdf9f1;padding:0 8px;font:700 13px var(--tight);text-align:right;color:var(--ink)}
+.ed:placeholder-shown{border-color:var(--down)}
+.sig{display:flex;flex-direction:column;gap:2px;margin-top:10px}
+.sg{display:grid;grid-template-columns:12px minmax(120px,1fr) minmax(120px,1.3fr);gap:10px;align-items:center;padding:8px 6px;border-radius:10px;font-size:13px;position:relative}
+.sg:hover{background:rgba(22,34,28,.05)}
+.sg i{width:10px;height:10px;border-radius:5px}
+.sg i.ok{background:var(--up)} .sg i.watch{background:#c9962e} .sg i.alert{background:var(--down)}
+.sg b{font-weight:700}
+.sg span{color:var(--sec)}
+.sg .rule{grid-column:2/4;font-size:11px;color:var(--sec);display:none}
+.sg:hover .rule{display:block}
+.score{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.score span{display:inline-flex;align-items:center;gap:6px;font:700 12px Inter;padding:4px 10px;border-radius:10px;background:rgba(22,34,28,.06)}
+.pos input{width:100%;height:40px;border:1px solid var(--line);border-radius:12px;background:#fdf9f1;padding:0 12px;font:600 15px var(--tight);color:var(--ink)}
+.pos label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:600;color:var(--sec)}
+.pos .f{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pos .res{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.pos .res div{background:rgba(22,34,28,.05);border-radius:12px;padding:10px;text-align:center}
+.pos .res small{display:block;font-size:11px;color:var(--sec)}
+.pos .res b{font:800 18px var(--tight)}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}
+.plan div{background:rgba(22,34,28,.05);border-radius:16px;padding:14px}
+.plan b{display:block;font:700 14px var(--tight);margin-bottom:4px}
+.plan p{margin:0;font-size:12px;color:var(--sec);line-height:1.5}
+
+/* téléphone */
+@media (max-width:860px){
+  .app{padding:12px 12px 90px;display:block}
+  .side{display:none}
+  h1{font-size:24px}
+  .hero .big{font-size:44px}
+  .insight,.hero{padding:20px}
+  .card{padding:16px;border-radius:20px}
+  .bars{height:170px}
+  .hide-m{display:none}
+  .tiles{grid-template-columns:repeat(2,1fr);gap:10px}
+  .tile .v{font-size:22px}
+  .bg .val{font-size:8px}
+  .bars{gap:2px}
+  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:100;border-radius:28px;padding:6px;justify-content:space-around}
+  .mbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;border-radius:20px;font:600 10px Inter;color:var(--sec)}
+  .mbar a.on{background:rgba(29,79,110,.12);color:var(--deep)}
+  .mbar svg{width:20px;height:20px}
+  .sugg{left:12px!important;right:12px;width:auto!important}
+  .msrch{display:flex!important}
+}
+.msrch{display:none}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side glass" id="side"></aside>
+  <main id="main"></main>
+</div>
+<nav class="mbar glass" id="mbar"></nav>
+<div class="sugg glass" id="sugg"></div>
+<button id="fab" onclick="askOpen()"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 5h16v11H9l-5 4z"/></svg>Demander à Claude</button>
+
+<script id="seed" type="application/json">{"universe":{"updated":"2026-12-06","note":"Fichier saisi à la main : la liste de ce qu'on suit. Ajouter une ligne = la valeur entre dans le pipeline (cours, news) au prochain passage.","categories":[{"id":"electrification","name":"Électrification & énergie","short":"Électrif.","desc":"Équipements électriques, réseaux, data centers","items":[{"ticker":"SU.PA","name":"Schneider Electric","type":"action","pea":true,"currency":"EUR","country":"FR","page":true},{"ticker":"LR.PA","name":"Legrand","type":"action","pea":true,"currency":"EUR","country":"FR","peer_of":"SU.PA"},{"ticker":"ABBN.SW","name":"ABB","type":"action","pea":false,"currency":"CHF","country":"CH","peer_of":"SU.PA"},{"ticker":"SIE.DE","name":"Siemens","type":"action","pea":true,"currency":"EUR","country":"DE","peer_of":"SU.PA"},{"ticker":"ETN","name":"Eaton","type":"action","pea":false,"currency":"USD","country":"US","peer_of":"SU.PA"}]},{"id":"indices","name":"Indices & ETF","short":"Indices","desc":"Repères de marché et ETF éligibles PEA","items":[{"ticker":"^FCHI","name":"CAC 40","type":"indice","pea":null,"currency":"EUR","country":"FR"},{"ticker":"^GSPC","name":"S&P 500","type":"indice","pea":null,"currency":"USD","country":"US"}]},{"id":"devises","name":"Devises","short":"Devises","desc":"Taux de référence BCE","items":[{"ticker":"EURUSD","name":"Euro / Dollar","type":"devise","pea":null,"currency":"USD","source":"BCE"}]},{"id":"crypto","name":"Crypto-monnaies","short":"Crypto","desc":"À venir","soon":true,"items":[{"ticker":"BTC-EUR","name":"Bitcoin","type":"crypto","pea":false,"currency":"EUR"},{"ticker":"ETH-EUR","name":"Ether","type":"crypto","pea":false,"currency":"EUR"}]}]},"prices":{"updated":"2026-12-04","note":"Généré par scripts/fetch_prices.py (Yahoo Finance via yfinance). Valeurs initiales : clôtures de fin de mois non ajustées (Digrin), dernières séances (Zonebourse).","series":{"SU.PA":{"currency":"EUR","last":231.3,"last_date":"2026-12-04","prev":237.9,"daily":[{"d":"2026-11-30","c":225.35},{"d":"2026-12-01","c":230.2},{"d":"2026-12-02","c":232.95},{"d":"2026-12-03","c":237.9},{"d":"2026-12-04","c":231.3}],"monthly":[{"m":"2025-01","c":245.35},{"m":"2025-02","c":233.95},{"m":"2025-03","c":210.75},{"m":"2025-04","c":204.2},{"m":"2025-05","c":221.35},{"m":"2025-06","c":225.8},{"m":"2025-07","c":228.25},{"m":"2025-08","c":210.05},{"m":"2025-09","c":237.6},{"m":"2025-10","c":246.1},{"m":"2025-11","c":231.0},{"m":"2025-12","c":234.9},{"m":"2026-01","c":242.3},{"m":"2026-02","c":276.7},{"m":"2026-03","c":229.1},{"m":"2026-04","c":268.6},{"m":"2026-05","c":269.95},{"m":"2026-06","c":285.4},{"m":"2026-07","c":289.6},{"m":"2026-08","c":294.6},{"m":"2026-09","c":292.0},{"m":"2026-10","c":231.4},{"m":"2026-11","c":225.35}]}}},"fx":{"updated":"2026-12-02","note":"Généré par scripts/fetch_fx.py (taux de référence BCE). Valeurs initiales : Banque de France, INSEE, Xerfi.","EURUSD":{"last":1.0856,"last_date":"2026-12-02","year_start":1.175,"points":[{"d":"2025-12-31","v":1.175,"label":"Fin 2025"},{"d":"2026-09-30","v":1.151,"label":"Sept. 26 (moy.)"},{"d":"2026-10-15","v":1.12,"label":"Mi-oct. 26"},{"d":"2026-11-26","v":1.0975,"label":"26 nov."},{"d":"2026-11-30","v":1.0894,"label":"30 nov."},{"d":"2026-12-02","v":1.0856,"label":"2 déc."}]}},"news":{"updated":"2026-12-06","note":"Généré par scripts/fetch_news.py (Google News RSS + communiqués AMF). Ce fichier initial a été constitué à la main.","items":[{"ticker":"SU.PA","date":"2026-12-04","kind":"Cours","title":"Schneider Electric recule de 2,8 % à 231,30 € à la clôture","source":"Zonebourse","url":"https://www.zonebourse.com/cours/action/SCHNEIDER-ELECTRIC-SE-4699/","tone":"down"},{"ticker":"SU.PA","date":"2026-12-03","kind":"Analystes","title":"JP Morgan abaisse son objectif de 310 à 240 €, opinion neutre maintenue","source":"Ideal Investisseur","url":"https://www.ideal-investisseur.fr/actions-b/laction-schneider-electric-rebondit-de-plus-de-1-malgre-labaissement-de-lobjectif-de-jp-morgan/30944.html","tone":"down"},{"ticker":"SU.PA","date":"2026-12-01","kind":"Cours","title":"Le titre rebondit mais reste en baisse d'environ 26 % sur trois mois","source":"Ideal Investisseur","url":"https://www.ideal-investisseur.fr/actions-b/laction-schneider-electric-rebondit-mais-lache-pres-de-26-sur-trois-mois/30513.html","tone":"flat"},{"ticker":"SU.PA","date":"2026-10-20","kind":"Communiqué","title":"Augmentation de capital de 6,0 Md€ réussie pour financer en partie PTC","source":"Webdisclosure","url":"https://www.webdisclosure.com/press-release/schneider-electric-epa-su-schneider-electric-annonce-le-succes-de-son-augmentation-de-capital-de-60-milliards-deuros-avec-suppression-du-droit-preferentiel-de-souscription-des-actionnaires-pour-financer-en-partie-lacquisition-de-ptc-inc-AraCL52tL1P","tone":"down"},{"ticker":"SU.PA","date":"2026-10-19","kind":"Communiqué","title":"Lancement d'une augmentation de capital d'environ 6 Md€","source":"ABC Bourse","url":"https://www.abcbourse.com/marches/newsContent/704449","tone":"down"},{"ticker":"SU.PA","date":"2026-10-16","kind":"Résultats","title":"CA du T3 2026 : 11,46 Md€, +16,9 % en organique, objectifs 2026 relevés","source":"France Épargne","url":"https://www.france-epargne.fr/news/schneider-electric-releve-de-nouveau-ses-objectifs-2026-apres-un-troisieme-trimestre-record","tone":"up"},{"ticker":"SU.PA","date":"2026-10-16","kind":"Communiqué","title":"Communiqué officiel : chiffre d'affaires du troisième trimestre 2026","source":"Webdisclosure","url":"https://www.webdisclosure.com/press-release/schneider-electric-epa-su-chiffre-daffaires-du-troisieme-trimestre-2026-BVQNOeUhT6y","tone":"up"},{"ticker":"SU.PA","date":"2026-10-05","kind":"Acquisition","title":"Schneider rachète l'américain PTC pour 22,6 Md$ ; le titre chute d'environ 9 %","source":"Distributique","url":"https://www.distributique.com/actualites/lire-schneider-electric-rachete-ptc-pour-22-6-milliards-de-dollars-37421.html","tone":"down"},{"ticker":"SU.PA","date":"2026-09-15","kind":"Industrie","title":"Fermeture d'une usine dans la Vienne (145 salariés), 150 M€ investis dans l'Eure","source":"Connaissance des énergies (AFP)","url":"https://www.connaissancedesenergies.org/afp/schneider-electric-releve-encore-ses-objectifs-le-chiffre-daffaires-bondit-de-179-au-t3-261016","tone":"flat"},{"ticker":"SU.PA","date":"2026-07-30","kind":"Résultats","title":"S1 2026 record à 21,2 Md€ ; objectif de croissance relevé à +10-13 %","source":"Connaissance des énergies (AFP)","url":"https://www.connaissancedesenergies.org/afp/schneider-electric-releve-ses-objectifs-annuels-grace-aux-centres-de-donnees-260730","tone":"up"},{"ticker":"SU.PA","date":"2026-04-30","kind":"Résultats","title":"CA du T1 2026 record à 9,8 Md€, porté par les centres de données","source":"Connaissance des énergies (AFP)","url":"https://www.connaissancedesenergies.org/afp/schneider-electric-chiffre-daffaires-record-au-t1-98-milliards-deuros-porte-par-les-centres-de-donnees-260430-0","tone":"up"},{"ticker":"SU.PA","date":"2026-02-26","kind":"Communiqué","title":"Résultats annuels 2025 : CA 40,2 Md€ (+8,9 % en organique), EBITA ajusté 7,5 Md€","source":"AMF (DILA)","url":"https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/02/FCECO081067_20260226.pdf","tone":"up"},{"ticker":"EURUSD","date":"2026-11-12","kind":"Devises","title":"L'euro passe sous 1,11 $, une première depuis avril 2025","source":"Test-Achats","url":"https://www.test-achats.be/invest/investir/marches-et-devises/articles/euro-dollar-baisse-taux-interet","tone":"down"}]},"plan":{"note":"Cadre du plan d'épargne. Dépôt public : aucun montant personnel ici (budget, montants par poche, positions) — ils se règlent dans la page Stratégie et restent dans le navigateur.","horizon":"Au moins 2 ans par position, perspectives suivies sur 4 à 5 ans","review":"Stratégie revue chaque année, point chaque mois","pillars":[{"name":"Profil offensif","desc":"Horizon long, argent non nécessaire à court terme : priorité aux actions et à la crypto"},{"name":"Ajustement mensuel","desc":"Chaque poche a un montant de base et des règles de seuil : on accélère sur les baisses passagères, on ralentit sur les excès"},{"name":"Garde-fou","desc":"Pour une action, on n'accélère sur une baisse que si les fondamentaux restent solides (diagnostic de la fiche)"},{"name":"Enveloppes","desc":"Compte-titres en priorité ; PEA alimenté à petite dose (S&P 500)"}],"alerts":[{"id":"drop_1m","label":"Baisse de plus de 10 % sur un mois","threshold":-10},{"id":"low_52w","label":"Clôture sous le plus bas 52 semaines"},{"id":"guidance_cut","label":"Objectif annuel abaissé (communiqué)"},{"id":"results","label":"Publication de résultats dans les 7 jours"}]},"instruments":{"updated":"2026-12-06","note":"Fiches produits publiques (ISIN → cotation). Aucune quantité, aucun montant détenu ici. Les prix de référence servent tant que le pipeline n'a pas tourné ; les fonds Amundi (VL quotidienne) restent en prix de référence.","items":{"FR0000121972":{"ticker":"SU.PA","name":"Schneider Electric","kind":"Action","expo":"Industrie · France / monde","ccy":"EUR","ref":231.3,"ref_date":"2026-12-04","ref_src":"Zonebourse"},"IE00BFMXXD54":{"ticker":"VUAA.DE","name":"Vanguard S&P 500 (Acc)","kind":"ETF","expo":"Actions USA (S&P 500)","ccy":"USD","ter":0.07,"ref":131.5,"ref_date":"2026-12-04","ref_src":"estimation (cours USD extraETF ÷ EUR/USD)"},"IE00B5BMR087":{"ticker":"SXR8.DE","name":"iShares Core S&P 500 (Acc)","kind":"ETF","expo":"Actions USA (S&P 500)","ccy":"USD","ter":0.07,"ref":754.4,"ref_date":"2026-12-04","ref_src":"eToro"},"FR0011871128":{"ticker":"PSP5.PA","name":"Amundi PEA S&P 500 (Acc)","kind":"ETF","expo":"Actions USA (S&P 500)","ccy":"USD","ter":0.15,"ref":58.68,"ref_date":"2026-11-27","ref_src":"Boursorama"},"IE00BGV5VN51":{"ticker":"XAIX.DE","name":"Xtrackers IA & Big Data (Acc)","kind":"ETF","expo":"Actions tech mondiales (IA)","ccy":"USD","ter":0.35,"ref":209.33,"ref_date":"2026-12-04","ref_src":"TradingView"},"FR0010093682":{"ticker":null,"name":"Amundi Europe Monde D","kind":"Fonds","expo":"Actions Europe (grandes cap.)","ccy":"EUR","ter":1.54,"ref":67.56,"ref_date":"2026-11-09","ref_src":"Boursorama (VL)"},"FR0000944696":{"ticker":null,"name":"Amundi Actions France Select P (C)","kind":"Fonds","expo":"Actions France","ccy":"EUR","ref":93.84,"ref_date":"2026-12-04","ref_src":"ABC Bourse (VL)"},"BTC":{"ticker":"BTC-EUR","name":"Bitcoin","kind":"Crypto","expo":"Crypto","ccy":"USD","ref":55500,"ref_date":"2026-12-06","ref_src":"Boursorama / Bitpanda"},"FO0000000179":{"ticker":"BAKKA.OL","name":"Bakkafrost","kind":"Action","expo":"Saumon · Féroé","ccy":"NOK"},"IE00B8GKDB10":{"ticker":"VHYL.AS","name":"Vanguard All-World High Dividend (Dist)","kind":"ETF","expo":"Actions monde · dividendes","ccy":"USD","ter":0.29,"ref":82.0,"ref_date":"2026-11-26","ref_src":"estimation (VL Vanguard USD ÷ EUR/USD)"}},"bonds":{"US58013MFT62":{"name":"McDonald's 5,15 % 2052","ccy":"USD","coupon":5.15,"maturity":"2052-09-09","ref_pct":85.5,"ref_date":"2026-12","ref_src":"estimations divvydiary (86,3 %) / therighttrader (84,8 %)"},"XS2800678224":{"name":"airBaltic 14,5 % 2029","ccy":"EUR","coupon":14.5,"maturity":"2029-08-14"}}},"opportunites":[{"edition":"2026-12","title":"Opportunités · décembre 2026","published":"2026-12-06","intro":"Mois de forte baisse sur tout ce qui touche à l'IA : puces, stockage, cuivre. Les valorisations ont fondu, mais une valorisation basse peut aussi annoncer des bénéfices en baisse. Chaque société est classée « à creuser », « à suivre » ou « piège possible ».","method":"Sélection à partir de la presse financière et des études publiées dans le mois ; chiffres datés et sourcés. Une ligne ici n'est pas une recommandation d'achat : c'est un dossier à ouvrir.","themes":[{"id":"ia","name":"IA : matériel et logiciel après la purge","verdict":"Le marché fait payer le doute sur la rentabilité des dépenses IA : les multiples sont au plus bas depuis des années.","context":["Le 4 décembre, le Nasdaq a perdu 2,4 % et l'indice des semi-conducteurs 6,4 % après des informations sur un ralentissement de la croissance du chiffre d'affaires d'OpenAI (GuruFocus).","La question centrale n'est pas la demande actuelle mais le retour sur les centaines de milliards investis dans les data centers."],"items":[{"name":"Nvidia","ticker":"NVDA","segment":"Puces IA (GPU)","status":"à creuser","price":"138,81 $ (4 déc.)","metric":"PER 12 mois ≈ 8 à 9 ; médiane 5 ans du PER publié ≈ 54","why_cheap":"Doute sur la pérennité des dépenses IA, crise de gouvernance (départ puis retour du dirigeant), report possible d'un dépôt trimestriel.","why_up":"Toujours le leader de l'infrastructure IA ; si les bénéfices attendus tiennent, le multiple actuel est historiquement bas.","risk":"Un PER très bas peut signifier que le marché anticipe une forte baisse des bénéfices : à surveiller aux prochains résultats."},{"name":"Micron","ticker":"MU","segment":"Mémoire (HBM, DRAM)","status":"à creuser","price":"−21 % sur 3 mois","metric":"PER 12 mois ≈ 3,9","why_cheap":"La mémoire est le segment le plus cyclique : le marché price un retournement.","why_up":"La mémoire haut débit est indispensable aux puces IA ; les objectifs d'analystes sont très au-dessus du cours.","risk":"Cycle mémoire : les bénéfices peuvent chuter vite si les clients réduisent leurs commandes."},{"name":"Western Digital","ticker":"WDC","segment":"Stockage","status":"à suivre","price":"−39 % sur 3 mois","metric":"PER 12 mois ≈ 10","why_cheap":"Même mouvement que la mémoire : peur d'un ralentissement des data centers.","why_up":"Les données générées par l'IA doivent être stockées ; valorisation redevenue modeste.","risk":"Activité cyclique et concurrentielle."},{"name":"Salesforce","ticker":"CRM","segment":"Logiciel d'entreprise","status":"à creuser","price":"+11 % sur 3 mois","metric":"PER 12 mois ≈ 12,6","why_cheap":"Le marché doute que les éditeurs de logiciels captent la valeur de l'IA face aux modèles eux-mêmes.","why_up":"Monétise l'IA par ses logiciels, sans dépendre des dépenses en matériel ; seule de cette liste en hausse sur 3 mois.","risk":"Croissance plus lente ; concurrence des agents IA."},{"name":"ServiceNow","ticker":"NOW","segment":"Logiciel d'entreprise","status":"à suivre","price":"−18 % sur 3 mois","metric":"PER 12 mois ≈ 26","why_cheap":"Recul avec tout le secteur logiciel.","why_up":"Qualité élevée, l'IA renforce ses outils d'automatisation.","risk":"Reste cher comparé aux autres : la baisse peut continuer."},{"name":"Super Micro Computer","ticker":"SMCI","segment":"Serveurs IA","status":"piège possible","price":"≈ 25 $","metric":"PER 12 mois ≈ 3","why_cheap":"Exposition directe aux serveurs IA, mais doutes sur la rentabilité.","why_up":"Si la demande de serveurs tient, la valorisation est extrêmement basse.","risk":"Un multiple de 3 signale une forte défiance (rentabilité, gouvernance) : le moins cher n'est pas le plus sûr."}],"sources":["GuruFocus (4 déc. 2026)","Yahoo Finance (nov. 2026)","Motley Fool (2 déc. 2026)","Foreign Policy Journal (3 déc. 2026)"]},{"id":"cuivre","name":"Cuivre : pourquoi les mineurs n'ont pas suivi","verdict":"Un prix du cuivre élevé ne suffit pas : le mineur gagne sur les tonnes qu'il vend, après des coûts qui montent aussi.","context":["Production en baisse : selon l'ICSG, la production mondiale a reculé de 1,1 % au premier semestre ; Freeport et Codelco ont subi des baisses à deux chiffres.","Freeport : prix réalisé en forte hausse au T2, mais ventes en baisse d'environ 30 % pendant la remise en route de Grasberg. Antofagasta a abaissé ses objectifs 2026 après des intempéries à Los Pelambres.","Coûts en hausse (diesel) et objectifs 2027 décevants chez Antofagasta.","Le cuivre s'est retrouvé dans le « trade IA » : en novembre, il a perdu près de 19 % et les grands mineurs environ 145 milliards de dollars de capitalisation, emportés avec les valeurs IA."],"items":[{"name":"Freeport-McMoRan","ticker":"FCX","segment":"Cuivre, or","status":"à suivre","price":"en forte hausse sur 2026 avant novembre","metric":"ventes 2026 ≈ 1,4 Mt de cuivre","why_cheap":"Volumes pénalisés par Grasberg ; chute de novembre avec le cuivre.","why_up":"Le plus gros coté ; profitera à plein du retour des volumes si le prix tient.","risk":"Dépend du prix du cuivre et de droits de douane américains encore incertains."},{"name":"Antofagasta","ticker":"ANTO","segment":"Cuivre (Chili)","status":"à suivre","price":"en baisse sur 2026","metric":"objectif 2026 abaissé à 625-655 kt","why_cheap":"Objectifs revus en baisse, coûts en hausse, grève à Centinela (terminée).","why_up":"Pure exposition au cuivre ; la grève est résolue.","risk":"Exécution opérationnelle : c'est là que le cours a déçu, pas sur le prix du métal."}],"takeaway":"Votre intuition sur la demande était juste ; ce qui a manqué, ce sont les volumes et les coûts. Pour profiter de la thèse cuivre, il faut surveiller les tonnes produites et le coût par tonne, pas seulement le prix du métal.","sources":["MINING.COM","RBC via Yahoo Finance (août 2026)","Investment House (oct. 2026)","ScrapMonster (26 nov. 2026)"]},{"id":"saumon","name":"Saumon : pourquoi Mowi et SalMar restent sages","verdict":"Les éleveurs progressent, mais l'État norvégien prend une grosse part de la hausse, et la rareté du poisson est déjà dans le prix.","context":["Impôt sur la rente : 25 % sur les bénéfices de l'élevage en mer en Norvège, en plus de l'impôt sur les sociétés de 22 % (rapport T2 de SalMar). Une hausse du prix du saumon se transforme beaucoup moins en bénéfice net qu'avant 2023.","La rareté est déjà payée : SalMar a racheté 70 % de Måsøval pour environ 311 NOK par kilo de production attendue (SEB). Le marché valorise depuis longtemps les licences limitées.","Mowi : chiffre d'affaires record au T2 2026 (1,6 Md€), avec des prix +6 %, des volumes +13 % et des coûts −3,5 % ; pourtant le titre est resté entre 179 et 246 NOK sur un an.","Valorisation déjà normale : PER 12 mois d'environ 16 pour Mowi (Yahoo Finance)."],"items":[{"name":"Mowi","ticker":"MOWI.OL","segment":"Saumon, intégré","status":"à suivre","price":"≈ 229 NOK (2 déc.)","metric":"PER 12 mois ≈ 16 ; dividende trimestriel","why_cheap":"Pas cher, mais pas décoté : la croissance est taxée et cyclique.","why_up":"Volumes en hausse et coûts en baisse ; seul acteur présent dans tous les grands bassins.","risk":"Prix spot volatils, biologie, fiscalité norvégienne."},{"name":"SalMar","ticker":"SALM.OL","segment":"Saumon, Norvège","status":"à suivre","price":"≈ 576 NOK","metric":"objectif 2026 ≈ 350 kt","why_cheap":"Valorisation déjà élevée par kilo produit.","why_up":"Croissance externe (Måsøval) et offshore à plus long terme.","risk":"Fortement exposé à la fiscalité norvégienne."}],"takeaway":"Vous connaissez ce marché mieux que les analystes : c'est un avantage pour repérer les moments où le cours décroche des fondamentaux (prix spot, biomasse). Salmon Outlook peut servir de signal pour cette poche.","sources":["SalMar, rapport T2 2026","Europe Capital News (nov. 2026)","ad-hoc-news (oct. 2026)","Yahoo Finance, Morningstar (déc. 2026)"]}],"dividend":{"title":"Poche dividendes : un revenu annuel","intro":"Objectif : toucher chaque année un peu de liquidité, réinvestie ou non. La voie la plus simple et la plus diversifiée est un ETF mondial à dividendes élevés qui distribue chaque trimestre.","items":[{"name":"Vanguard FTSE All-World High Dividend Yield (Dist)","ticker":"VHYL","isin":"IE00B8GKDB10","yield":2.5,"ter":0.29,"freq":"trimestriel","note":"Plus de 2 000 sociétés dans le monde ; rendement affiché entre 2,4 et 2,9 % selon les sources."},{"name":"Obligation McDonald's 5,15 % 2052 (déjà détenue)","ticker":"—","yield":5.15,"freq":"semestriel","note":"Coupon d'environ 485 $ par an sur votre nominal ; déjà une source de revenu."},{"name":"Mowi","ticker":"MOWI.OL","yield":null,"freq":"trimestriel","note":"Dividende trimestriel, variable avec le prix du saumon."}],"tax_note":"Au compte-titres, chaque dividende est imposé au prélèvement forfaitaire l'année où il est versé ; dans le PEA, seulement à la sortie (prélèvements sociaux après 5 ans).","sources":["Vanguard (fiches VHYL, nov. 2026)","TradingView, StockAnalysis"]}}],"secteurs":{"cuivre":{"id":"cuivre","name":"Cuivre","updated":"2026-12-06","eyebrow":"Secteur · métaux de base","headline":"Le cuivre a été vendu avec l'IA, pas à cause de ses propres chiffres : les mineurs sont revenus à leur valorisation moyenne alors que l'offre minière recule. L'opportunité est réelle si le déficit se confirme ; le piège, ce sont les stocks qui remontent hors de Chine.","insight":[{"dir":"down","text":"Novembre historique : le cuivre a connu sa plus forte baisse mensuelle depuis 15 ans, et les 11 plus gros mineurs ont perdu environ 186 Md$ (−20 %) en un mois."},{"dir":"up","text":"Les mineurs ne sont plus chers : environ 7,7 fois l'EBITDA 2026 au prix spot (moyenne 3 ans : 7,6) et 1,03 fois leur valeur d'actifs contre 1,43 en moyenne (Scotiabank)."},{"dir":"up","text":"L'offre minière recule : production mondiale −1,1 % au premier semestre (ICSG), Freeport et Codelco en baisse à deux chiffres."},{"dir":"down","text":"Mais les stocks LME remontent : 347 525 t, +35 % depuis mi-octobre, et les stocks des bourses dépassent 1 Mt au total."}],"tiles":[{"l":"Cuivre LME 3 mois","v":"12 343 $/t","s":"5 déc. · +4 % sur la semaine","dir":"up"},{"l":"Record de septembre","v":"14 875 $/t","s":"−17 % depuis","dir":"down"},{"l":"Stocks LME","v":"347 525 t","s":"+35 % depuis mi-octobre","dir":"down"},{"l":"Stocks Chine","v":"≈ 50 000 t","s":"bas · prime Yangshan ≈ 405 $/t","dir":"up"},{"l":"Mineurs : EV/EBITDA 2026","v":"7,7×","s":"moyenne 3 ans 7,6×","dir":"flat"},{"l":"Mineurs : prix / actifs","v":"1,03×","s":"moyenne 3 ans 1,43×","dir":"up"}],"why_lag":["Un mineur gagne sur les tonnes vendues, pas sur le prix affiché : Freeport a vu son prix réalisé grimper mais ses ventes chuter d'environ 30 % au T2 pendant la remise en route de Grasberg.","Les coûts montent aussi (diesel, teneurs en baisse) et plusieurs objectifs ont été revus en baisse (Antofagasta 2026 et 2027).","Le cuivre est devenu un « trade IA » : quand les fonds ont vendu l'IA, ils ont vendu le cuivre et les mineurs avec, quelle que soit la demande physique.","Les droits de douane américains ont gonflé artificiellement les stocks aux États-Unis : la demande « visible » a été en partie du stockage de précaution."],"scenarios":{"horizon":"d'ici août 2027 (8 mois)","items":[{"id":"up","name":"Ça repart fort","range":"retour vers 14 000-15 600 $/t","miners":"Mineurs : effet de levier, Freeport gagne environ 390 M$ d'EBITDA annuel par 10 cents de hausse par livre","drivers":["Le déficit hors États-Unis se confirme : Goldman l'estime à 950 000 t en 2026 et 220 000 t en 2027, et vise 15 400 $/t en moyenne 2027 (15 600 $ en décembre 2027).","Nouvelles ruptures d'offre (Grasberg, Chili, Afrique) alors que les stocks chinois sont déjà bas.","Les résultats de janvier rassurent sur les dépenses IA et data centers ; la Fed arrête de monter ses taux.","Décision américaine sur les droits de douane du cuivre raffiné qui relance la prime COMEX."],"signals":["Stocks LME qui repassent sous 250 000 t","Prime de Yangshan qui reste au-dessus de 300 $/t","Objectifs de production 2027 des mineurs revus en baisse"]},{"id":"flat","name":"Ça reste stable","range":"≈ 12 000-13 500 $/t","miners":"Mineurs : remontée lente avec les volumes (Grasberg) et les dividendes","drivers":["Scénario central de plusieurs analystes : déficit qui persiste sans pénurie, prix élevé par rapport à l'historique.","Le consensus Reuters de juillet attendait environ 13 059 $/t en moyenne 2027.","Demande chinoise stable, offre africaine en hausse qui compense la baisse des teneurs."],"signals":["Stocks LME stables entre 250 000 et 350 000 t","Prix qui oscille autour de 12 000-13 000 $"]},{"id":"down","name":"Ça continue de baisser","range":"vers 10 000-11 000 $/t","miners":"Mineurs : nouvelle baisse plus forte que le métal (effet de levier inverse)","drivers":["L'ICSG prévoit un marché du cuivre raffiné en excédent jusqu'en 2027 ; le scénario « excédent » de Goldman place le cuivre entre 10 000 et 11 000 $/t.","Les stocks LME continuent de monter et la demande liée aux data centers déçoit.","Dollar fort, Fed restrictive, demande « quasi récessive » évoquée à l'Asia Copper Week.","Les fonds restent vendeurs (positions courtes de grands gérants)."],"signals":["Stocks LME au-dessus de 400 000 t","Prime chinoise qui s'effondre","Révisions en baisse des dépenses IA en janvier"]}],"note":"Aucune probabilité fiable n'existe : les scénarios servent à savoir quoi surveiller. Les signaux de chaque scénario sont suivis dans le tableau de risque."},"risk":{"level":"élevé","summary":"Risque élevé à court terme (volatilité, positionnement des fonds), mais valorisations des mineurs redevenues raisonnables : un profil adapté aux achats par tranches, pas à un achat en une fois.","signals":[{"name":"Stocks LME","status":"alert","value":"347 525 t, +35 % depuis mi-octobre"},{"name":"Stocks totaux des bourses","status":"alert","value":"plus de 1 Mt (gonflés par les droits de douane américains)"},{"name":"Physique en Chine","status":"ok","value":"stocks ≈ 50 000 t, prime d'importation ≈ 405 $/t"},{"name":"Offre minière","status":"ok","value":"production −1,1 % au S1, objectifs revus en baisse"},{"name":"Valorisation des mineurs","status":"ok","value":"EV/EBITDA dans la moyenne, prix/actifs sous la moyenne"},{"name":"Positionnement des fonds","status":"watch","value":"cuivre traité comme un actif IA : sensible aux ventes sur la tech"},{"name":"Dollar et taux","status":"watch","value":"dollar fort et Fed restrictive pèsent sur les métaux"},{"name":"Prévisions officielles","status":"watch","value":"Goldman haussier, ICSG en excédent : désaccord fort"}]},"forecasts":[{"who":"Goldman Sachs (déc. 2027)","v":15600},{"who":"Goldman Sachs (moy. 2027)","v":15400},{"who":"Consensus Reuters (moy. 2027)","v":13059},{"who":"Cochilco (moy. 2027)","v":11244},{"who":"Goldman, scénario excédent","v":10500}],"forecast_spot":12343,"players":[{"name":"Freeport-McMoRan","ticker":"FCX","note":"Le plus gros coté ; volumes en reprise avec Grasberg ; −26 % en novembre.","status":"à creuser"},{"name":"Southern Copper","ticker":"SCCO","note":"Le plus cher du secteur, production 2026 en baisse ; −16 % en novembre ; analystes majoritairement vendeurs.","status":"piège possible"},{"name":"Teck Resources","ticker":"TECK","note":"Bilan solide ; parmi les moins chers à l'été (7,5× l'EBITDA).","status":"à suivre"},{"name":"Antofagasta","ticker":"ANTO","note":"Cuivre chilien pur ; objectifs revus en baisse, coûts en hausse.","status":"à suivre"},{"name":"ETF Global X Copper Miners","ticker":"COPX","note":"Panier de mineurs ; −14,8 % en novembre. La façon la plus simple d'acheter le secteur par tranches.","status":"à creuser"}],"sources":["ScrapMonster / Reuters (1-2 déc. 2026)","BigMint (5 déc. 2026)","SMM (4 déc. 2026)","Scotiabank via The Globe and Mail (nov. 2026)","24/7 Wall St. (30 nov. 2026)","Skillings, Canadian Mining Report, Discovery Alert (Goldman, ICSG)","Investing.com (été 2026)","MINING.COM"]}},"indices":{"SPX":{"id":"SPX","name":"S&P 500","updated":"2026-12-06","manual_note":"Fiche saisie à la main à partir de sources de presse et de recherche (décembre 2026). Les rendements annuels avant 2025 sont des repères connus (variation de l'indice hors dividendes).","level":{"last":7344.73,"date":"2026-11-30","record":7840,"record_when":"octobre 2026","end_2025":6845.5},"headline":"Après une correction liée à l'IA, l'indice est moins cher qu'en début d'année, mais il dépend toujours d'une poignée de géants et de taux américains en hausse.","valuation":{"fwd_pe":17.7,"fwd_pe_date":"5 nov. 2026","fwd_pe_5y":19.8,"fwd_pe_10y":19.1,"fwd_pe_early_2026":22,"source":"FactSet, 9 novembre 2026"},"annual":[{"y":2019,"v":28.9},{"y":2020,"v":16.3},{"y":2021,"v":26.9},{"y":2022,"v":-19.4},{"y":2023,"v":24.2},{"y":2024,"v":23.3},{"y":2025,"v":16.4},{"y":2026,"v":7.3,"ytd":true}],"drawdowns":[{"when":"2000-2002","v":-49,"why":"Bulle internet"},{"when":"2007-2009","v":-57,"why":"Crise financière"},{"when":"Février-mars 2020","v":-34,"why":"Covid"},{"when":"2022","v":-25,"why":"Inflation, hausse des taux"},{"when":"Oct.-nov. 2026","v":-10,"why":"Repli des valeurs IA, Fed qui remonte ses taux"}],"targets_2027":[{"who":"JP Morgan","v":8200},{"who":"Wells Fargo","v":8200},{"who":"UBS Wealth Mgmt","v":8200},{"who":"Bank of America","v":8200},{"who":"Seaport","v":8400},{"who":"Société Générale","v":8500},{"who":"Goldman Sachs","v":8700},{"who":"Morgan Stanley","v":8700},{"who":"Barclays","v":8700},{"who":"UBS Global Research","v":8900},{"who":"Deutsche Bank","v":9000},{"who":"Jefferies","v":9000}],"targets_avg":8591,"targets_source":"Reuters (1er déc. 2026), Bloomberg, Yahoo Finance, Investing.com","why_up_past":["Bénéfices en forte hausse : la croissance attendue des bénéfices 2026 est passée d'environ 13 % en début d'année à 29 % (Jefferies).","Investissements massifs dans l'IA et les data centers : environ la moitié de la croissance des bénéfices 2026 viendrait des bénéficiaires de l'infrastructure IA (Goldman Sachs).","Quatrième année de hausse d'affilée ; environ +120 % depuis fin 2022 et le lancement de ChatGPT (Goldman Sachs, via Reuters)."],"bull":["La valorisation a déjà fondu : PER à 12 mois de 17,7 début novembre contre environ 22 en début d'année, sous ses moyennes 5 et 10 ans (FactSet).","Les bénéfices continuent de monter : UBS attend +18 % en 2027 et +14 % en 2028 ; selon UBS, une baisse de valorisation d'environ 20 % comme cette année a historiquement préparé de bonnes années.","Consensus des grandes banques : environ 8 600 points fin 2027, soit environ +17 % (moyenne Reuters)."],"bear":["Taux américains en hausse : la Fed a remonté ses taux en septembre 2026 et les taux longs sont au plus haut depuis plus de 20 ans, ce qui pèse sur les valorisations.","Une valorisation qui baisse annonce parfois des bénéfices en baisse : selon Capital Economics, quand le PER à 12 mois recule d'au moins 20 %, la probabilité d'une baisse d'au moins 10 % des prévisions de bénéfices dans l'année fait plus que doubler.","Concentration et dépendance à l'IA : les 10 premières lignes pèsent près de 40 % de l'indice ; une pause des chantiers de data centers est citée par UBS comme risque clé pour 2028."],"for_euro_investor":"Vous achetez un actif en dollars : une baisse de l'euro (de 1,175 à 1,086 $ cette année) a ajouté environ 8 % de performance en euros ; une remontée de l'euro ferait l'inverse."}},"companies":{"SU.PA":{"ticker":"SU.PA","name":"Schneider Electric","isin":"FR0000121972","updated":"2026-12-06","manual_note":"Fiche saisie à la main à partir des communiqués officiels. À compléter après chaque publication (scripts à venir : lecture automatique des communiqués AMF).","profile":{"summary":"Groupe industriel français, spécialiste mondial de la gestion de l'énergie et des automatismes. Fondé en 1836, recentré sur l'électricité depuis les années 1980 (Télémécanique, Square D, Merlin Gerin). Il vend des produits (tableaux, disjoncteurs, onduleurs), des systèmes (alimentation et refroidissement de data centers, réseaux), des logiciels et des services.","hq":"Rueil-Malmaison (France)","ceo":"Olivier Blum","cfo":"Hilary Maxson","exchange":"Euronext Paris","index":"CAC 40","pea":true,"sector":"Industrie — équipements électriques","markets":["Centres de données & réseaux","Bâtiments","Industrie","Infrastructures"],"peers":["LR.PA","ABBN.SW","SIE.DE","ETN"],"ir_url":"https://www.se.com/ww/fr/about-us/investor-relations/financial-results.jsp"},"thesis":{"headline":"L'activité est au plus haut, l'action proche de son plus bas annuel : le marché sanctionne le rachat de PTC, pas les ventes.","points":[{"dir":"up","text":"T3 2026 record : 11,46 Md€ de chiffre d'affaires, +16,9 % en organique. Objectifs 2026 relevés deux fois (juillet, octobre)."},{"dir":"up","text":"Data centers : demande en hausse « à trois chiffres » au T3, carnet de commandes record, visibilité annoncée sur 2027-2028."},{"dir":"down","text":"Rachat de PTC (22,6 Md$, annoncé le 5 octobre) : 6 Md€ d'actions nouvelles émises et 16-17 Md€ de dette. Le titre a perdu environ un quart depuis l'été."},{"dir":"flat","text":"Dollar : l'Amérique du Nord pèse 40 % des ventes. L'euro est repassé sous 1,09 $ fin novembre, ce qui gonfle les ventes converties en euros."}],"watch":["Résultats annuels 2026 (fin février 2027, date à confirmer) : marge et objectifs 2027","Finalisation de PTC, attendue au T3 2027, et niveau d'endettement","EUR/USD : un dollar fort aide la conversion des ventes nord-américaines","Consensus : objectif moyen ~318 € (23 analystes), mais JP Morgan ramené à 240 € (neutre)"]},"diagnostic":{"question":"La baisse depuis l'été traduit-elle un problème structurel ou un trou d'air passager ?","reading":"Les signaux d'activité sont au vert ; ce qui a changé, c'est le prix payé pour PTC, la dilution et la dette. Lecture actuelle : baisse liée au financement et à la valorisation, pas aux ventes — à confirmer aux résultats annuels.","signals":[{"name":"Croissance des ventes","status":"ok","value":"+16,9 % organique au T3","rule":"Alerte si la croissance organique passe sous +5 %"},{"name":"Objectifs annuels","status":"ok","value":"Relevés 2 fois en 2026","rule":"Alerte si un objectif est abaissé"},{"name":"Carnet de commandes","status":"ok","value":"Record fin T3","rule":"Alerte si le carnet recule sur un an"},{"name":"Data centers","status":"ok","value":"Demande en hausse à 3 chiffres","rule":"Alerte si la direction parle de ralentissement"},{"name":"Endettement","status":"watch","value":"+16-17 Md€ de dette pour PTC","rule":"À suivre : dette nette / EBITDA après la finalisation"},{"name":"Dilution","status":"watch","value":"6 Md€ d'actions nouvelles (oct.)","rule":"Fait passé ; alerte si nouvelle émission"},{"name":"Analystes","status":"watch","value":"Consensus Achat, mais JP Morgan 310 → 240 €","rule":"Alerte si plusieurs objectifs sont abaissés en un mois"},{"name":"Cours vs tendance longue","status":"alert","value":"≈ −15 % sous la moyenne 200 jours","rule":"Alerte si clôture sous le plus bas 52 semaines (215,50 €)"}]},"valuation":{"as_of":"2026-12-02","market_cap_bn_eur":137,"per_ttm":27.4,"dividend_eur":4.2,"dividend_yield_pct":1.8,"high_52w":312.3,"low_52w":215.5,"consensus_target_eur":318.22,"consensus_analysts":23,"consensus_reco":"Achat","source":"Zonebourse, Equity Ratings, Ideal Investisseur (décembre 2026)"},"revenue_annual":{"unit":"M€","years":[2021,2022,2023,2024,2025],"values":[28905,34176,35902,38153,40152],"source":"Communiqués annuels Schneider Electric / ABC Bourse"},"revenue_quarterly":{"unit":"M€","labels":["T1 25","T2 25","T3 25","T4 25","T1 26","T2 26","T3 26"],"values":[9300,10036,9721,11000,9767,11459,11460],"organic_pct":[null,null,9.0,11.0,11.2,16.5,16.9],"fx_meur":[null,null,-466,null,-623,null,null],"source":"Communiqués trimestriels (AMF / se.com). T4 25 = CA 2e semestre − T3."},"q3_2026":{"revenue_meur":11460,"organic_pct":16.9,"reported_pct":17.9,"scope_pct":-0.4,"by_model":[{"name":"Produits","share":48,"organic":17},{"name":"Systèmes","share":35,"organic":22},{"name":"Logiciels & services digitaux","share":7,"organic":7},{"name":"Services sur site","share":10,"organic":7}],"by_region":[{"name":"Amérique du Nord","meur":4637,"share":40,"organic":19.9},{"name":"Europe","meur":2650,"share":23,"organic":8.6},{"name":"Asie & reste du monde","meur":4173,"share":36,"organic":null}],"energy_mgmt_organic":19,"nine_months":{"total_meur":32686,"energy_mgmt_meur":27256,"automation_meur":5430},"source":"Communiqué CA T3 2026 du 16 octobre 2026 ; Asie & reste du monde et automatismes déduits par différence"},"guidance_2026":{"label":"Croissance organique du CA visée pour 2026","steps":[{"date":"26 fév. 2026","low":7,"high":10,"event":"Résultats annuels 2025"},{"date":"30 juil. 2026","low":10,"high":13,"event":"Résultats semestriels"},{"date":"16 oct. 2026","low":12,"high":14,"event":"CA du T3"}],"ebita_organic":"+18 % à +21 % (contre +14 % à +19 % en juillet)","margin_bp":"+100 à +120 pb (contre +70 à +100 pb en juillet)"},"events":[{"date":"2027-02-25","label":"Résultats annuels 2026","tentative":true},{"date":"2027-04-30","label":"CA du T1 2027 + assemblée générale","tentative":true},{"date":"2027-09-30","label":"Finalisation attendue du rachat de PTC (T3 2027)","tentative":true}],"fx_exposure":{"north_america_share_pct":40,"fx_2026_guidance":"Effet de change attendu sur le CA 2026 : −750 à −850 M€ (indication d'avril 2026, avant le rebond du dollar)","note":"Les ventes en dollars sont converties en euros : quand l'euro baisse face au dollar, le CA publié en euros augmente, et inversement."}}}}</script>
+<script>
+"use strict";
+const S = JSON.parse(document.getElementById('seed').textContent);
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+const nf = (v, d = 2) => v == null || isNaN(v) ? '—' : v.toLocaleString('fr-FR', {minimumFractionDigits: d, maximumFractionDigits: d});
+const pct = (v, d = 1) => v == null || isNaN(v) ? '—' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toLocaleString('fr-FR', {minimumFractionDigits: d, maximumFractionDigits: d}) + ' %';
+const cls = v => v == null ? '' : v > 0.05 ? 'up' : v < -0.05 ? 'down' : 'flat';
+const arrow = v => v > 0.05 ? '▲' : v < -0.05 ? '▼' : '■';
+const dfr = iso => { const [y, m, d] = iso.split('-').map(Number); return d ? `${d} ${MOIS[m - 1]} ${y}` : `${MOIS[m - 1]} ${y}`; };
+const dshort = iso => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${MOIS[m - 1]}`; };
+const mlab = iso => { const [y, m] = iso.split('-').map(Number); return MOIS[m - 1].replace('.', '') + (m === 1 ? ' ' + String(y).slice(2) : ''); };
+
+/* ---------- calculs sur les cours ---------- */
+function stats(tk) {
+  const s = S.prices.series[tk]; if (!s) return null;
+  const M = s.monthly, last = s.last, find = m => (M.find(x => x.m === m) || {}).c;
+  const lastM = M[M.length - 1];
+  const y = +s.last_date.slice(0, 4);
+  const ytdBase = find(`${y - 1}-12`);
+  const idx = M.length - 1;
+  const ago = n => M[idx - n] ? M[idx - n].c : null;
+  const ch = b => b ? (last / b - 1) * 100 : null;
+  const perfM = M.map((x, i) => i ? {m: x.m, v: (x.c / M[i - 1].c - 1) * 100} : null).filter(Boolean);
+  return {s, last, day: ch(s.prev), m1: ch(lastM.c), m3: ch(ago(3)), ytd: ch(ytdBase), y1: ch(ago(12)), perfM};
+}
+
+/* ---------- graphiques ---------- */
+function bars(el, pts, o = {}) {
+  // pts: [{lab, v, read, color, yr}] — barres verticales, valeurs négatives sous la ligne zéro
+  const max = Math.max(0, ...pts.map(p => p.v)), min = Math.min(0, ...pts.map(p => p.v));
+  const span = (max - min) || 1, H = o.h || 200, pad = o.vals ? 16 : 0, inner = H - 26 - pad * (min < 0 ? 2 : 1);
+  const posH = inner * max / span, negH = inner * -min / span;
+  el.innerHTML = `<div class="read">${o.hint || 'Survolez une barre'}</div><div class="bars" style="height:${H}px">${pts.map((p, i) => {
+    const h = Math.abs(p.v) / span * inner, c = p.color || (p.v < 0 ? 'var(--down)' : 'var(--deep)');
+    const val = o.vals ? `<span class="val" style="${p.v < 0 ? 'top' : 'bottom'}:${h}px">${o.vals(p)}</span>` : '';
+    return `<div class="bg${p.yr ? ' yr' : ''}" data-i="${i}" style="animation-delay:${i * 18}ms"><div class="pos" style="height:${posH + pad}px">${p.v >= 0 ? `<div class="b" style="height:${h}px;background:${c};animation-delay:${i * 18}ms"></div>${val}` : ''}</div>${min < 0 ? '<div class="zero"></div>' : ''}<div class="neg" style="height:${negH + (min < 0 ? pad : 0)}px">${p.v < 0 ? `<div class="b" style="height:${h}px;background:${c};animation-delay:${i * 18}ms"></div>${val}` : ''}</div><div class="lab">${esc(p.lab)}</div></div>`;
+  }).join('')}</div>`;
+  const rd = el.querySelector('.read');
+  el.querySelectorAll('.bg').forEach(g => {
+    g.onmouseenter = () => { g.classList.add('h'); rd.innerHTML = pts[g.dataset.i].read; };
+    g.onmouseleave = () => { g.classList.remove('h'); rd.innerHTML = o.hint || 'Survolez une barre'; };
+  });
+}
+function hbars(el, rows, o = {}) {
+  const max = Math.max(...rows.map(r => r.v));
+  el.innerHTML = `<div class="hbars">${rows.map((r, i) => `<div class="hr"><div class="n">${esc(r.n)}${r.sub ? `<small>${esc(r.sub)}</small>` : ''}</div><div class="t"><i style="width:${r.v / max * 100}%;animation-delay:${i * 50}ms;${r.color ? 'background:' + r.color : ''}"></i></div><div class="v">${o.fmt ? o.fmt(r.v) : r.v}</div>${r.d !== undefined ? `<div class="d ${cls(r.d)}">${r.d == null ? '<span class="sec">n.d.</span>' : pct(r.d, 1)}</div>` : ''}</div>`).join('')}</div>`;
+}
+function lineChart(el, pts, o = {}) {
+  // courbe de cours (exception voulue aux barres pour un prix), survol = valeur du mois
+  const W = 800, H = 240, pad = 28, vs = pts.map(p => p.v);
+  let lo = Math.min(...vs), hi = Math.max(...vs); const m = (hi - lo) * .12 || 1; lo -= m; hi += m;
+  const X = i => pad + i * (W - pad * 2) / (pts.length - 1), Y = v => H - 22 - (v - lo) / (hi - lo) * (H - 40);
+  const d = pts.map((p, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)},${Y(p.v).toFixed(1)}`).join('');
+  const ticks = [lo + m, (lo + hi) / 2, hi - m];
+  const yrs = pts.map((p, i) => p.yr ? `<line x1="${X(i) - (W - pad * 2) / (pts.length - 1) / 2}" x2="${X(i) - (W - pad * 2) / (pts.length - 1) / 2}" y1="8" y2="${H - 22}" stroke="rgba(22,34,28,.18)" stroke-dasharray="3 4"/><text x="${X(i)}" y="14" font-size="10" fill="#5f5b50" font-weight="700">${p.m.slice(0, 4)}</text>` : '').join('');
+  el.innerHTML = `<div class="line"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
+    <defs><linearGradient id="lg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1d4f6e" stop-opacity=".22"/><stop offset="1" stop-color="#1d4f6e" stop-opacity="0"/></linearGradient></defs>
+    ${ticks.map(t => `<line x1="${pad}" x2="${W - pad}" y1="${Y(t)}" y2="${Y(t)}" stroke="rgba(22,34,28,.08)"/><text x="${W - pad + 4}" y="${Y(t) + 3}" font-size="10" fill="#5f5b50">${Math.round(t)}</text>`).join('')}
+    ${yrs}
+    <path d="${d}L${X(pts.length - 1)},${H - 22}L${X(0)},${H - 22}Z" fill="url(#lg)"/>
+    <path d="${d}" fill="none" stroke="#1d4f6e" stroke-width="2.4" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
+    ${pts.map((p, i) => (i % Math.ceil(pts.length / 8) === 0 || i === pts.length - 1) ? `<text x="${X(i)}" y="${H - 6}" font-size="10" fill="#5f5b50" text-anchor="middle">${esc(p.lab)}</text>` : '').join('')}
+    <circle r="5" fill="#1d4f6e" stroke="#fff" stroke-width="2" cx="-20" cy="-20" class="cur"/>
+  </svg><div class="tip"></div></div>`;
+  const box = el.querySelector('.line'), tip = el.querySelector('.tip'), cur = el.querySelector('.cur'), svg = el.querySelector('svg');
+  box.onmousemove = e => {
+    const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * W;
+    const i = Math.max(0, Math.min(pts.length - 1, Math.round((x - pad) / ((W - pad * 2) / (pts.length - 1)))));
+    cur.setAttribute('cx', X(i)); cur.setAttribute('cy', Y(pts[i].v));
+    tip.style.left = (X(i) / W * r.width) + 'px'; tip.innerHTML = pts[i].read;
+  };
+}
+function spark(perf) {
+  const p = perf.slice(-12), mx = Math.max(...p.map(x => Math.abs(x.v))) || 1;
+  return `<span class="spark">${p.map(x => `<i style="height:${Math.max(2, Math.abs(x.v) / mx * 22)}px;background:${x.v < 0 ? 'var(--down)' : 'var(--deep2)'}"></i>`).join('')}</span>`;
+}
+
+/* ---------- menu ---------- */
+const ICON = {
+  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1z"/></svg>',
+  bolt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>',
+  idx: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+  fx: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h13l-4-4M17 17H4l4 4"/></svg>',
+  btc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 8h4.5a2 2 0 010 4H9h5a2 2 0 010 4H9V8zM11 6v2M11 16v2"/></svg>',
+  news: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h13v14H6a2 2 0 01-2-2zM17 9h3v8a2 2 0 01-2 2M8 9h5M8 13h5"/></svg>',
+  wallet: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 012-2h13v4M3 7v11a2 2 0 002 2h15V9H5a2 2 0 01-2-2zM16 14h1"/></svg>',
+  target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>',
+  search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
+};
+const CATICON = {electrification: 'bolt', indices: 'idx', devises: 'fx', crypto: 'btc'};
+function side(route) {
+  const on = (h) => location.hash.startsWith(h) ? ' on' : '';
+  let h = `<div class="brand"><span class="logo"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg></span><span><b>Invest Outlook</b><small>Suivi personnel · PEA & au-delà</small></span></div>
+  <label class="srch">${ICON.search}<input id="q" placeholder="Rechercher" autocomplete="off"><kbd>/</kbd></label>
+  <a class="nav${location.hash === '' || on('#/overview') ? ' on' : ''}" href="#/overview"><span class="mi">${ICON.home}</span><span><b>Vue d'ensemble</b><small>Marchés, suivi, agenda</small></span></a>
+  <a class="nav${on('#/portfolio')}" href="#/portfolio"><span class="mi">${ICON.wallet}</span><span><b>Mon portefeuille</b><small>Privé · ce navigateur</small></span></a>
+  <a class="nav${on('#/strategie')}" href="#/strategie"><span class="mi">${ICON.target}</span><span><b>Stratégie</b><small>Plan du mois, règles</small></span></a>
+  <a class="nav${on('#/opportunites')}" href="#/opportunites"><span class="mi">${ICON.news}</span><span><b>Opportunités</b><small>Rubrique du mois</small></span></a>
+  <a class="nav${on('#/secteur/cuivre')}" href="#/secteur/cuivre"><span class="mi">Cu</span><span><b>Cuivre</b><small>Secteur · scénarios à 8 mois</small></span></a>
+  <a class="nav${on('#/deploiement')}" href="#/deploiement"><span class="mi">${ICON.idx}</span><span><b>Déploiement</b><small>Placer un capital en tranches</small></span></a>
+  <a class="nav${on('#/indice/SPX')}" href="#/indice/SPX"><span class="mi">500</span><span><b>S&P 500</b><small>Pourquoi monter, pourquoi baisser</small></span></a>
+  <a class="nav${on('#/news')}" href="#/news"><span class="mi">${ICON.news}</span><span><b>Actualités</b><small>Toutes les valeurs</small></span></a>`;
+  S.universe.categories.forEach(c => {
+    h += `<div class="grp-t">${esc(c.name)}${c.soon ? ' · bientôt' : ''}</div>`;
+    c.items.filter(it => it.page || c.soon || it.type === 'devise').forEach(it => {
+      const st = stats(it.ticker);
+      const href = it.page ? `#/co/${it.ticker}/apercu` : it.type === 'devise' ? '#/overview' : '#';
+      h += `<a class="nav${it.page ? on('#/co/' + it.ticker) : ''}${c.soon ? ' soon' : ''}" href="${href}"><span class="mi">${it.page ? it.ticker.slice(0, 2) : ICON[CATICON[c.id]]}</span><span><b>${esc(it.name)}</b><small>${esc(it.ticker)}${it.pea ? ' · PEA' : ''}</small></span>${st ? `<span class="q ${cls(st.day)}">${pct(st.day)}</span>` : ''}</a>`;
+    });
+    const others = c.items.filter(it => !it.page && !c.soon && it.type !== 'devise').length;
+    if (others) h += `<a class="nav" href="#/overview"><span class="mi">${ICON[CATICON[c.id]]}</span><span><b>${others} autre${others > 1 ? 's' : ''} suivie${others > 1 ? 's' : ''}</b><small>Cours au prochain passage</small></span></a>`;
+  });
+  h += `<div class="foot">Données au ${dfr(S.prices.updated)}.<br>Mise à jour automatique chaque soir de bourse.<br>Pas un conseil en investissement.</div>`;
+  $('#side').innerHTML = h;
+  $('#mbar').innerHTML = [['#/overview', 'home', 'Accueil'], ['#/portfolio', 'wallet', 'Portefeuille'], ['#/strategie', 'target', 'Stratégie'], ['#/opportunites', 'news', 'Opportunités'], ['#search', 'search', 'Chercher']]
+    .map(([hr, ic, t]) => `<a href="${hr}" class="${location.hash.startsWith(hr) || (hr === '#/overview' && !location.hash) ? 'on' : ''}">${ICON[ic]}${t}</a>`).join('');
+  bindSearch();
+}
+
+/* ---------- recherche dans tout ---------- */
+function buildIndex() {
+  const I = [];
+  S.universe.categories.forEach(c => c.items.forEach(it => I.push({k: 'Valeur', t: it.name, s: `${it.ticker} · ${c.name}${it.pea ? ' · PEA' : ''}`, h: it.page ? `#/co/${it.ticker}/apercu` : '#/overview', v: stats(it.ticker) ? nf(stats(it.ticker).last) : ''})));
+  S.news.items.forEach(n => I.push({k: n.kind, t: n.title, s: `${dfr(n.date)} · ${n.source}`, h: n.url, ext: 1}));
+  Object.values(S.companies).forEach(co => {
+    const v = co.valuation, b = `#/co/${co.ticker}/`;
+    [['PER (12 mois)', nf(v.per_ttm, 1) + '×', 'apercu'], ['Rendement du dividende', nf(v.dividend_yield_pct, 1) + ' %', 'apercu'], ['Dividende par action', nf(v.dividend_eur) + ' €', 'apercu'],
+     ['Objectif moyen des analystes', nf(v.consensus_target_eur) + ' €', 'apercu'], ['Plus haut 52 semaines', nf(v.high_52w) + ' €', 'cours'], ['Plus bas 52 semaines', nf(v.low_52w) + ' €', 'cours'],
+     ['Capitalisation', nf(v.market_cap_bn_eur, 0) + ' Md€', 'apercu'], ['Part Amérique du Nord', co.fx_exposure.north_america_share_pct + ' %', 'activite'],
+     ['Directeur général', co.profile.ceo, 'fiche'], ['Siège', co.profile.hq, 'fiche'], ['ISIN', co.isin, 'fiche']]
+      .forEach(([t, val, tab]) => I.push({k: 'Chiffre', t: `${co.name} — ${t}`, s: co.ticker, h: b + tab, v: val}));
+    co.revenue_quarterly.labels.forEach((l, i) => I.push({k: 'CA', t: `${co.name} — CA ${l}`, s: co.revenue_quarterly.organic_pct[i] != null ? 'Organique ' + pct(co.revenue_quarterly.organic_pct[i]) : '', h: b + 'resultats', v: nf(co.revenue_quarterly.values[i], 0) + ' M€'}));
+    co.q3_2026.by_region.forEach(r => I.push({k: 'Région', t: `${co.name} — ${r.name} (T3 26)`, s: r.organic != null ? 'Organique ' + pct(r.organic) : '', h: b + 'activite', v: nf(r.meur, 0) + ' M€'}));
+    co.events.forEach(e => I.push({k: 'Agenda', t: `${co.name} — ${e.label}`, s: dfr(e.date) + (e.tentative ? ' (à confirmer)' : ''), h: b + 'fiche'}));
+  });
+  I.push({k: 'Devise', t: 'EUR/USD — taux BCE', s: dfr(S.fx.EURUSD.last_date), h: '#/overview', v: nf(S.fx.EURUSD.last, 4)});
+  return I;
+}
+let IDX = null, kSel = -1;
+function bindSearch(q = $('#q')) {
+  const sg = $('#sugg'); if (!q) return;
+  const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const run = () => {
+    IDX = IDX || buildIndex();
+    const words = norm(q.value).split(/\s+/).filter(Boolean);
+    if (!words.length) { sg.classList.remove('open'); return; }
+    const res = IDX.filter(x => words.every(w => norm(x.t + ' ' + x.s + ' ' + x.k).includes(w))).slice(0, 14);
+    const r = q.getBoundingClientRect(); sg.style.left = r.left - 14 + 'px'; sg.style.top = r.bottom + 10 + 'px';
+    sg.innerHTML = res.length ? res.map((x, i) => `<a href="${esc(x.h)}"${x.ext ? ' target="_blank" rel="noopener"' : ''} class="${i === kSel ? 'k' : ''}"><span class="kd">${esc(x.k)}</span><span class="tx"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></span>${x.v ? `<span class="vl">${esc(x.v)}</span>` : ''}</a>`).join('') : '<div class="none">Rien trouvé. Essayez « PER », « dividende », « PTC », « Amérique »…</div>';
+    sg.classList.add('open');
+  };
+  q.oninput = () => { kSel = -1; run(); };
+  q.onfocus = run;
+  q.onkeydown = e => {
+    const as = [...sg.querySelectorAll('a')];
+    if (e.key === 'ArrowDown') { kSel = Math.min(as.length - 1, kSel + 1); run(); e.preventDefault(); }
+    else if (e.key === 'ArrowUp') { kSel = Math.max(0, kSel - 1); run(); e.preventDefault(); }
+    else if (e.key === 'Enter' && as[Math.max(0, kSel)]) { as[Math.max(0, kSel)].click(); sg.classList.remove('open'); q.blur(); }
+    else if (e.key === 'Escape') { sg.classList.remove('open'); q.blur(); }
+  };
+  sg.onclick = () => setTimeout(() => sg.classList.remove('open'), 50);
+}
+document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); const q = $('#q') || $('#qm'); q && q.focus(); } });
+document.addEventListener('click', e => { if (!e.target.closest('#sugg,.srch')) $('#sugg').classList.remove('open'); });
+
+/* ---------- pages ---------- */
+function header(title, crumb, extra = '', tabs = '') {
+  return `<header class="top"><div class="crumb">${crumb}</div><h1>${title}${extra}</h1>${tabs}<div class="stamp"><span><i></i>Cours au ${dfr(S.prices.series['SU.PA'].last_date)}</span><span>EUR/USD ${nf(S.fx.EURUSD.last, 4)}</span></div>
+  <label class="srch msrch" style="width:100%;margin:0">${ICON.search}<input id="qm" placeholder="Rechercher une valeur, un chiffre, une news" autocomplete="off"></label></header>`;
+}
+function newsItems(items) {
+  return `<div class="list">${items.map(n => `<a class="it" href="${esc(n.url)}" target="_blank" rel="noopener"><span class="dot ${n.tone}"></span><span class="dt">${dshort(n.date)}</span><span class="bd"><b>${esc(n.title)}</b><small><span class="tag">${esc(n.kind)}</span>${esc(n.source)}</small></span></a>`).join('')}</div>`;
+}
+
+function overview() {
+  const su = stats('SU.PA'), fx = S.fx.EURUSD, fxY = (fx.last / fx.year_start - 1) * 100;
+  const evs = Object.values(S.companies).flatMap(c => c.events.map(e => ({...e, co: c.name}))).sort((a, b) => a.date.localeCompare(b.date));
+  let rows = '';
+  S.universe.categories.filter(c => !c.soon).forEach(c => {
+    rows += `<tr><td colspan="7" style="padding-top:16px;font:700 11px Inter;letter-spacing:.6px;text-transform:uppercase;color:var(--deep)">${esc(c.name)}</td></tr>`;
+    c.items.forEach(it => {
+      const st = stats(it.ticker);
+      if (it.type === 'devise') { rows += `<tr><td>${esc(it.name)}<small>BCE · ${dfr(fx.last_date)}</small></td><td>${nf(fx.last, 4)}</td><td class="hide-m">—</td><td>—</td><td class="${cls(fxY)}">${pct(fxY)}</td><td class="hide-m">—</td><td class="hide-m"></td></tr>`; return; }
+      rows += st ? `<tr class="lk" onclick="location.hash='#/co/${it.ticker}/apercu'"><td>${esc(it.name)} <span class="chip ${it.pea ? 'pea' : 'nopea'}">${it.pea ? 'PEA' : 'hors PEA'}</span><small>${esc(it.ticker)}</small></td><td>${nf(st.last)} €</td><td class="hide-m ${cls(st.day)}">${pct(st.day)}</td><td class="${cls(st.m3)}">${pct(st.m3)}</td><td class="${cls(st.ytd)}">${pct(st.ytd)}</td><td class="hide-m ${cls(st.y1)}">${pct(st.y1)}</td><td class="hide-m">${spark(st.perfM)}</td></tr>`
+        : `<tr><td>${esc(it.name)} ${it.pea != null ? `<span class="chip ${it.pea ? 'pea' : 'nopea'}">${it.pea ? 'PEA' : 'hors PEA'}</span>` : ''}<small>${esc(it.ticker)}</small></td><td colspan="6" class="wait" style="text-align:right">en attente du premier passage automatique</td></tr>`;
+    });
+  });
+  $('#main').innerHTML = header("Vue d'ensemble", 'Invest Outlook') + `<div class="view">
+  <div class="row">
+    <div class="insight"><span class="eye">À retenir cette semaine</span>
+      <h2>Le dollar se renforce et Schneider reste sous pression, malgré une activité record.</h2>
+      <ul class="pts">
+        <li><span class="ar ${cls(su.m3)}">${arrow(su.m3)}</span><span><b>Schneider Electric ${pct(su.m3)} sur trois mois</b> (fin août → aujourd'hui), à ${nf(su.last)} €. Le marché digère le rachat de PTC et l'augmentation de capital de 6 Md€.</span></li>
+        <li><span class="ar ${cls(-fxY)}">${arrow(-fxY)}</span><span><b>L'euro perd ${pct(Math.abs(fxY)).replace('+', '')} face au dollar depuis janvier</b> (${nf(fx.year_start, 4)} → ${nf(fx.last, 4)}). Bon pour les sociétés qui vendent en dollars et publient en euros.</span></li>
+        <li><span class="ar flat">■</span><span><b>Prochain rendez-vous :</b> ${esc(evs[0].co)}, ${esc(evs[0].label.toLowerCase())} vers le ${dfr(evs[0].date)}${evs[0].tentative ? ' (date à confirmer)' : ''}.</span></li>
+      </ul>
+    </div>
+    <div class="hero fx" style="background:linear-gradient(135deg,#8a6a2c,#4d3a17);box-shadow:0 16px 36px rgba(77,58,23,.25)">
+      <span class="lbl">Euro / Dollar · taux de référence BCE</span>
+      <div class="big">${nf(fx.last, 4)}<small>$</small></div>
+      <span class="chg">${pct(fxY)} depuis le 1er janvier</span>
+      <div class="rng"><div id="fxbars"></div></div>
+    </div>
+  </div>
+  <div class="card"><div class="hd"><h3>Mon plan d'épargne</h3><a class="more" href="#/strategie">${budget() ? nf(budget(), 0) + ' € par mois · ' : ''}Stratégie →</a></div>
+    <div class="plan">${S.plan.pillars.map(p => `<div><b>${esc(p.name)}</b><p>${esc(p.desc)}</p></div>`).join('')}<div><b>Règles d'alerte</b><p>${S.plan.alerts.map(a => esc(a.label)).join(' · ')}</p></div></div>
+    <p class="note" style="margin:12px 0 0">${esc(S.plan.horizon)}. ${esc(S.plan.review)}.</p></div>
+  <div class="card"><div class="hd"><h3>Suivi par catégorie</h3><span class="note">Clic sur une ligne = fiche complète · barres = 12 dernières performances mensuelles</span></div>
+    <div style="overflow-x:auto"><table class="wl"><thead><tr><th>Valeur</th><th>Cours</th><th class="hide-m">Jour</th><th>3 mois</th><th>Depuis janv.</th><th class="hide-m">1 an</th><th class="hide-m">12 mois</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="note" style="margin:12px 0 0">Crypto-monnaies, ETF et autres catégories : prévues dans le fichier de suivi (data/universe.json), elles s'afficheront dès le premier passage automatique.</p></div>
+  <div class="grid2">
+    <div class="card newsc"><div class="hd"><h3>Dernières actualités</h3><a class="more" href="#/news">Tout voir →</a></div>${newsItems(S.news.items.slice(0, 5))}</div>
+    <div class="card calc cal"><div class="hd"><h3>Agenda</h3></div><div class="list">${evs.map(e => `<div class="it"><span class="dt">${dshort(e.date)}<br><small class="sec" style="font-weight:600">${e.date.slice(0, 4)}</small></span><span class="bd"><b>${esc(e.label)}</b><small>${esc(e.co)}${e.tentative ? ' · date à confirmer' : ''}</small></span></div>`).join('')}</div></div>
+  </div></div>`;
+  const P = fx.points;
+  bars($('#fxbars'), P.map(p => ({lab: p.label.replace(' (moy.)', ''), v: p.v - 1, read: `<b style="color:#fff">${p.label}</b> <span style="color:rgba(255,255,255,.8)">${nf(p.v, 4)} $</span>`, color: 'rgba(255,255,255,.75)'})), {h: 110, hint: '<span style="color:rgba(255,255,255,.8)">Euro en dollars, survol pour le détail</span>'});
+  $('#fxbars').querySelectorAll('.lab').forEach(l => l.style.color = 'rgba(255,255,255,.8)');
+}
+
+const TABS = [['apercu', 'Aperçu'], ['cours', 'Cours'], ['activite', 'Activité'], ['resultats', 'Résultats'], ['news', 'Actualités'], ['fiche', 'Fiche']];
+function company(tk, tab) {
+  const co = S.companies[tk], st = stats(tk); if (!co || !st) return notFound();
+  const tabs = `<nav class="tabs glass" id="tabs"><span class="bub"></span>${TABS.map(([id, t]) => `<a href="#/co/${tk}/${id}" class="${id === tab ? 'on' : ''}">${t}</a>`).join('')}</nav>`;
+  $('#main').innerHTML = header(esc(co.name), `${esc(co.profile.sector)} · ${esc(co.profile.exchange)}`, ` <span class="chip pea">PEA</span><span class="chip">${esc(co.profile.index)}</span>`, tabs) + `<div class="view" id="v"></div>`;
+  moveBub();
+  ({apercu: coOverview, cours: coPrice, activite: coBusiness, resultats: coResults, news: coNews, fiche: coSheet}[tab] || coOverview)(co, st);
+}
+function moveBub() {
+  const t = $('#tabs'); if (!t) return; const a = t.querySelector('a.on'), b = t.querySelector('.bub'); if (!a) return;
+  b.style.width = a.offsetWidth + 'px'; b.style.transform = `translateX(${a.offsetLeft}px)`;
+  a.scrollIntoView({block: 'nearest', inline: 'center'});
+}
+function heroPrice(co, st) {
+  const v = co.valuation, pos = (st.last - v.low_52w) / (v.high_52w - v.low_52w) * 100;
+  return `<div class="hero"><span class="lbl">Cours · clôture du ${dfr(st.s.last_date)}</span>
+    <div class="big">${nf(st.last)}<small>€</small></div>
+    <span class="chg">${arrow(st.day)} ${pct(st.day)} sur la séance</span>
+    <div class="perf"><div><small>1 mois</small><b>${pct(st.m1)}</b></div><div><small>3 mois</small><b>${pct(st.m3)}</b></div><div><small>Depuis janv.</small><b>${pct(st.ytd)}</b></div><div><small>1 an</small><b>${pct(st.y1)}</b></div></div>
+    <div class="rng"><div class="ends"><span>Plus bas 52 sem.<br><b>${nf(v.low_52w)} €</b></span><span style="text-align:right">Plus haut 52 sem.<br><b>${nf(v.high_52w)} €</b></span></div><div class="bar"><i style="left:${Math.max(0, Math.min(100, pos))}%"></i></div><div class="ends"><span>${pct((st.last / v.low_52w - 1) * 100)} vs plus bas</span><span>${pct((st.last / v.high_52w - 1) * 100)} vs plus haut</span></div></div>
+  </div>`;
+}
+function coOverview(co, st) {
+  const v = co.valuation, T = co.thesis, up = (v.consensus_target_eur / st.last - 1) * 100;
+  $('#v').innerHTML = `<div class="row">
+    <div class="insight"><span class="eye">Le point en une phrase</span><h2>${esc(T.headline)}</h2>
+      <ul class="pts">${T.points.map(p => `<li><span class="ar ${p.dir}">${p.dir === 'up' ? '▲' : p.dir === 'down' ? '▼' : '■'}</span><span>${esc(p.text)}</span></li>`).join('')}</ul></div>
+    ${heroPrice(co, st)}</div>
+  <div class="tiles">
+    <div class="card tile"><span class="l">Capitalisation</span><span class="v">${nf(v.market_cap_bn_eur, 0)} Md€</span><span class="s sec">au ${dfr(v.as_of)}</span></div>
+    <div class="card tile"><span class="l">PER (12 derniers mois)</span><span class="v">${nf(v.per_ttm, 1)}×</span><span class="s sec">cours ÷ bénéfice par action</span></div>
+    <div class="card tile"><span class="l">Dividende</span><span class="v">${nf(v.dividend_eur)} €</span><span class="s sec">rendement ${nf(v.dividend_yield_pct, 1)} %</span></div>
+    <div class="card tile"><span class="l">Objectif moyen des analystes</span><span class="v">${nf(v.consensus_target_eur, 0)} €</span><span class="s ${cls(up)}">${pct(up)} vs cours · ${v.consensus_analysts} analystes</span></div>
+    <div class="card tile"><span class="l">Ventes en Amérique du Nord</span><span class="v">${co.fx_exposure.north_america_share_pct} %</span><span class="s sec">sensibilité au dollar</span></div>
+  </div>
+  <div class="grid2">${diagCard(co)}${posCard(co, st)}</div>
+  <div class="grid2">
+    <div class="card chart"><div class="hd"><h3>Performance mois par mois</h3><a class="more" href="#/co/${co.ticker}/cours">Voir le cours →</a></div><div id="pm"></div></div>
+    <div class="card chart"><div class="hd"><h3>Chiffre d'affaires par trimestre</h3><a class="more" href="#/co/${co.ticker}/resultats">Résultats →</a></div><div id="rq"></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card newsc"><div class="hd"><h3>Dernières actualités</h3><a class="more" href="#/co/${co.ticker}/news">Toutes →</a></div>${newsItems(S.news.items.filter(n => n.ticker === co.ticker).slice(0, 4))}</div>
+    <div class="card calc"><div class="hd"><h3>À surveiller</h3><a class="more" href="#/co/${co.ticker}/fiche">Fiche →</a></div><ul class="pts" style="margin-top:12px">${T.watch.map(w => `<li><span class="ar flat">→</span><span>${esc(w)}</span></li>`).join('')}</ul></div>
+  </div>`;
+  perfBars($('#pm'), st.perfM.slice(-12));
+  revBars($('#rq'), co);
+  bindPos(co, st);
+}
+function diagCard(co) {
+  const D = co.diagnostic, n = k => D.signals.filter(s => s.status === k).length;
+  return `<div class="card"><div class="hd"><h3>Baisse : structurelle ou passagère ?</h3></div>
+    <p style="margin:10px 0 6px;font-size:14px;line-height:1.55"><b>${esc(D.reading)}</b></p>
+    <div class="score"><span><i style="width:8px;height:8px;border-radius:4px;background:var(--up)"></i>${n('ok')} solides</span><span><i style="width:8px;height:8px;border-radius:4px;background:#c9962e"></i>${n('watch')} à surveiller</span><span><i style="width:8px;height:8px;border-radius:4px;background:var(--down)"></i>${n('alert')} en alerte</span></div>
+    <div class="sig">${D.signals.map(s => `<div class="sg"><i class="${s.status}"></i><b>${esc(s.name)}</b><span>${esc(s.value)}</span><div class="rule">Règle d'alerte : ${esc(s.rule)}</div></div>`).join('')}</div>
+    <p class="note" style="margin:8px 0 0">Survolez un signal pour voir sa règle d'alerte. Les fondamentaux (ventes, objectifs, carnet) sont séparés du cours : un cours qui baisse avec des fondamentaux intacts n'a pas le même sens qu'une baisse qui suit un objectif abaissé.</p></div>`;
+}
+function posCard(co) {
+  return `<div class="card pos"><div class="hd"><h3>Ma position</h3><span class="chip">privé · ce navigateur</span></div>
+    <p class="note" style="margin:8px 0 12px">Saisie gardée uniquement dans ce navigateur : rien n'est envoyé ni publié.</p>
+    <div class="f"><label>Prix de revient moyen (€)<input id="pru" inputmode="decimal" placeholder="ex. 270"></label><label>Nombre d'actions<input id="qty" inputmode="decimal" placeholder="ex. 10"></label></div>
+    <div class="res" id="pres"></div></div>`;
+}
+function bindPos(co, st) {
+  const K = 'io-pos-' + co.ticker, get = () => { try { return JSON.parse(localStorage.getItem(K) || '{}'); } catch (e) { return {}; } };
+  const p = get(), pru = $('#pru'), qty = $('#qty'); if (!pru) return;
+  pru.value = p.pru || ''; qty.value = p.qty || '';
+  const draw = () => {
+    const a = parseFloat(String(pru.value).replace(',', '.')), q = parseFloat(String(qty.value).replace(',', '.'));
+    try { localStorage.setItem(K, JSON.stringify({pru: pru.value, qty: qty.value})); } catch (e) {}
+    if (!a) { $('#pres').innerHTML = '<div style="grid-column:1/4"><small>Renseignez votre prix de revient pour voir l\'écart avec le cours et le seuil de retour à l\'équilibre.</small></div>'; return; }
+    const g = (st.last / a - 1) * 100, need = (a / st.last - 1) * 100;
+    $('#pres').innerHTML = `<div><small>Écart vs cours</small><b class="${cls(g)}">${pct(g)}</b></div><div><small>${q ? 'Plus/moins-value' : 'Hausse pour revenir à 0'}</small><b class="${q ? cls(g) : ''}">${q ? (g >= 0 ? '+' : '−') + nf(Math.abs((st.last - a) * q), 0) + ' €' : pct(need)}</b></div><div><small>Objectif analystes</small><b class="${cls(co.valuation.consensus_target_eur / a * 100 - 100)}">${pct(co.valuation.consensus_target_eur / a * 100 - 100)}</b></div>`;
+  };
+  pru.oninput = qty.oninput = draw; draw();
+}
+function perfBars(el, P) {
+  bars(el, P.map(p => ({lab: mlab(p.m + '-01'), v: p.v, yr: p.m.endsWith('-01'), read: `<b>${MOIS[+p.m.slice(5) - 1]} ${p.m.slice(0, 4)}</b> · <span class="${cls(p.v)}" style="font-weight:700">${pct(p.v)}</span> sur le mois`, color: p.v < 0 ? 'var(--down)' : 'var(--deep)'})), {vals: p => pct(p.v, 0).replace(' %', ''), hint: 'Variation du cours de fin de mois en fin de mois'});
+}
+function revBars(el, co) {
+  const R = co.revenue_quarterly;
+  bars(el, R.labels.map((l, i) => ({lab: l, v: R.values[i], yr: l.startsWith('T1'), color: l.endsWith('26') ? 'var(--deep)' : 'var(--ly)', read: `<b>${l}</b> · ${nf(R.values[i], 0)} M€${R.organic_pct[i] != null ? ` · organique <b class="up">${pct(R.organic_pct[i])}</b>` : ''}${i >= 4 ? ` · vs ${R.labels[i - 4]} <b class="${cls(R.values[i] / R.values[i - 4] * 100 - 100)}">${pct(R.values[i] / R.values[i - 4] * 100 - 100)}</b> publié` : ''}`})), {vals: p => nf(p.v / 1000, 1), hint: 'Md€ · 2026 en couleur, 2025 en gris'});
+}
+let period = 24;
+function coPrice(co, st) {
+  const M = st.s.monthly;
+  $('#v').innerHTML = `<div class="row">${heroPrice(co, st)}
+    <div class="card chart" style="flex:3 1 440px"><div class="hd"><h3>Cours de clôture mensuel</h3><div class="seg" id="per">${[[6, '6 mois'], [12, '1 an'], [24, '2 ans']].map(([n, t]) => `<button data-n="${n}" class="${n === period ? 'on' : ''}">${t}</button>`).join('')}</div></div><div id="lc"></div><p class="note" style="margin:0">Clôtures de fin de mois, non ajustées du dividende. Les cours quotidiens arrivent avec le premier passage automatique.</p></div></div>
+  <div class="card chart"><div class="hd"><h3>Performance mois par mois</h3><span class="note">Barres = variation sur le mois</span></div><div id="pm"></div></div>
+  <div class="grid2"><div class="card"><div class="hd"><h3>Dernières séances</h3></div><table class="wl" style="margin-top:8px"><thead><tr><th>Date</th><th>Clôture</th><th>Variation</th></tr></thead><tbody>${st.s.daily.slice().reverse().map((d, i, a) => { const p = a[i + 1] ? (d.c / a[i + 1].c - 1) * 100 : null; return `<tr><td>${dfr(d.d)}</td><td>${nf(d.c)} €</td><td class="${cls(p)}">${pct(p, 2)}</td></tr>`; }).join('')}</tbody></table></div>
+  <div class="card"><div class="hd"><h3>Repères</h3></div><dl class="kv" style="margin-top:12px"><dt>Plus haut 52 semaines</dt><dd>${nf(co.valuation.high_52w)} € <span class="down">(${pct((st.last / co.valuation.high_52w - 1) * 100)})</span></dd><dt>Plus bas 52 semaines</dt><dd>${nf(co.valuation.low_52w)} € <span class="up">(${pct((st.last / co.valuation.low_52w - 1) * 100)})</span></dd><dt>Clôture fin 2025</dt><dd>${nf(M.find(x => x.m === '2025-12').c)} €</dd><dt>Plus haute clôture mensuelle</dt><dd>${(() => { const m = M.reduce((a, b) => b.c > a.c ? b : a); return `${nf(m.c)} € (${MOIS[+m.m.slice(5) - 1]} ${m.m.slice(0, 4)})`; })()}</dd><dt>Objectif JP Morgan</dt><dd>240 € (neutre, 3 déc. 2026)</dd></dl></div></div>`;
+  const draw = () => { const P = M.slice(-period); lineChart($('#lc'), P.map(x => ({m: x.m, v: x.c, yr: x.m.endsWith('-01'), lab: mlab(x.m + '-01'), read: `<b>${MOIS[+x.m.slice(5) - 1]} ${x.m.slice(0, 4)}</b> · ${nf(x.c)} €`}))); perfBars($('#pm'), st.perfM.slice(-period)); };
+  draw();
+  $('#per').onclick = e => { const b = e.target.closest('button'); if (!b) return; period = +b.dataset.n; $('#per').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); draw(); };
+}
+function coBusiness(co) {
+  const q = co.q3_2026, fx = co.fx_exposure, F = S.fx.EURUSD;
+  $('#v').innerHTML = `<div class="row"><div class="insight"><span class="eye">Ce que vend Schneider</span><h2>Deux tiers du chiffre d'affaires viennent de l'énergie, et l'Amérique du Nord en est devenue le premier marché.</h2><p style="margin:0;font-size:14px;line-height:1.6">${esc(co.profile.summary)}</p><div class="chips">${co.profile.markets.map(m => `<span class="chip">${esc(m)}</span>`).join('')}</div></div>
+    <div class="card" style="flex:2 1 330px"><div class="hd"><h3>Les deux métiers</h3><span class="note">9 mois 2026</span></div><div id="split" style="margin-top:10px"></div><p class="note">La gestion de l'énergie progresse de +${q.energy_mgmt_organic} % en organique au T3 (data centers, réseaux). Automatismes déduits par différence.</p></div></div>
+  <div class="grid2">
+    <div class="card chart"><div class="hd"><h3>Par région · T3 2026</h3><span class="note">M€ · croissance organique</span></div><div id="reg"></div></div>
+    <div class="card chart"><div class="hd"><h3>Par modèle économique · T3 2026</h3><span class="note">part du CA · croissance organique</span></div><div id="mod"></div></div>
+  </div>
+  <div class="card fx"><div class="hd"><h3>Exposition au dollar</h3><a class="more" href="#/overview">EUR/USD →</a></div>
+    <div class="grid2" style="margin-top:12px"><div><p style="margin:0 0 10px;font-size:14px;line-height:1.6"><b>${fx.north_america_share_pct} % des ventes en Amérique du Nord.</b> ${esc(fx.note)}</p><p class="note" style="margin:0 0 8px">${esc(fx.fx_2026_guidance)}.</p><p class="note" style="margin:0">Effet de change publié : ${co.revenue_quarterly.labels.map((l, i) => co.revenue_quarterly.fx_meur[i] != null ? `${l} ${nf(co.revenue_quarterly.fx_meur[i], 0)} M€` : null).filter(Boolean).join(' · ')}. Au T3 26, l'effet est redevenu positif (environ +1,4 pt, déduit de la croissance publiée).</p></div>
+    <div class="chart"><div id="fxb"></div></div></div></div>`;
+  hbars($('#split'), [{n: 'Gestion de l\'énergie', v: q.nine_months.energy_mgmt_meur, sub: Math.round(q.nine_months.energy_mgmt_meur / q.nine_months.total_meur * 100) + ' % du CA'}, {n: 'Automatismes industriels', v: q.nine_months.automation_meur, sub: Math.round(q.nine_months.automation_meur / q.nine_months.total_meur * 100) + ' % du CA', color: 'var(--deep2)'}], {fmt: v => nf(v / 1000, 1) + ' Md€'});
+  hbars($('#reg'), q.by_region.map(r => ({n: r.name, sub: r.share + ' % du CA', v: r.meur, d: r.organic})), {fmt: v => nf(v / 1000, 2) + ' Md€'});
+  hbars($('#mod'), q.by_model.map(r => ({n: r.name, v: r.share, d: r.organic})), {fmt: v => v + ' %'});
+  bars($('#fxb'), F.points.map(p => ({lab: p.label.replace(' (moy.)', '').replace(' 26', ''), v: p.v - 1, read: `<b>${p.label}</b> · 1 € = ${nf(p.v, 4)} $`, color: 'var(--deep)'})), {h: 160, vals: p => nf(p.v + 1, 3), hint: 'Euro en dollars (barres = au-dessus de 1 $)'});
+}
+function coResults(co) {
+  const A = co.revenue_annual, G = co.guidance_2026;
+  $('#v').innerHTML = `<div class="row"><div class="insight"><span class="eye">Tendance</span><h2>Objectifs 2026 relevés deux fois : la croissance organique visée est passée de +7-10 % à +12-14 %.</h2>
+    <div class="guid">${G.steps.map(s => `<div class="gr"><span><b style="text-align:left;display:block">${esc(s.date)}</b><small>${esc(s.event)}</small></span><div class="track"><i style="left:${s.low / 16 * 100}%;width:${(s.high - s.low) / 16 * 100}%"></i></div><b>+${s.low} à ${s.high} %</b></div>`).join('')}</div>
+    <p class="note" style="margin:0">EBITA ajusté organique visé : ${esc(G.ebita_organic)}. Marge : ${esc(G.margin_bp)}.</p></div>
+    <div class="card chart" style="flex:2 1 330px"><div class="hd"><h3>Chiffre d'affaires annuel</h3><span class="note">Md€</span></div><div id="ra"></div></div></div>
+  <div class="card chart"><div class="hd"><h3>Chiffre d'affaires par trimestre</h3><span class="note">${esc(co.revenue_quarterly.source)}</span></div><div id="rq"></div></div>
+  <div class="card chart"><div class="hd"><h3>Croissance organique par trimestre</h3><span class="note">hors effets de change et de périmètre</span></div><div id="og"></div></div>`;
+  bars($('#ra'), A.years.map((y, i) => ({lab: String(y), v: A.values[i], read: `<b>${y}</b> · ${nf(A.values[i], 0)} M€${i ? ` · <span class="${cls(A.values[i] / A.values[i - 1] * 100 - 100)}">${pct(A.values[i] / A.values[i - 1] * 100 - 100)}</span> publié` : ''}`, color: i === A.years.length - 1 ? 'var(--deep)' : 'var(--deep2)'})), {vals: p => nf(p.v / 1000, 1), h: 210});
+  revBars($('#rq'), co);
+  const R = co.revenue_quarterly, idx = R.organic_pct.map((v, i) => i).filter(i => R.organic_pct[i] != null);
+  bars($('#og'), idx.map(i => ({lab: R.labels[i], v: R.organic_pct[i], read: `<b>${R.labels[i]}</b> · croissance organique ${pct(R.organic_pct[i])}`})), {vals: p => pct(p.v, 1).replace(' %', ''), h: 170});
+}
+let nKind = 'Tout';
+function coNews(co) { newsPage(co.ticker); }
+function newsPage(tk) {
+  const all = S.news.items.filter(n => !tk || n.ticker === tk), kinds = ['Tout', ...new Set(all.map(n => n.kind))];
+  const host = tk ? $('#v') : (() => { $('#main').innerHTML = header('Actualités', 'Invest Outlook') + '<div class="view" id="v"></div>'; return $('#v'); })();
+  host.innerHTML = `<div class="card newsc"><div class="hd" style="margin-bottom:12px"><label class="nsearch" style="flex:1 1 260px">${ICON.search}<input id="nq" placeholder="Filtrer les actualités (PTC, dividende, analystes…)"></label><div class="chips" id="nk">${kinds.map(k => `<button class="${k === nKind ? 'on' : ''}">${esc(k)}</button>`).join('')}</div></div><div id="nl"></div>
+  <p class="note" style="margin:14px 0 0">Sources : communiqués officiels (AMF), presse financière. Le pipeline ajoutera chaque soir les nouvelles des flux Google News et des dépôts AMF.</p></div>`;
+  const draw = () => { const w = ($('#nq').value || '').toLowerCase(); const L = all.filter(n => (nKind === 'Tout' || n.kind === nKind) && (n.title + n.source).toLowerCase().includes(w)); $('#nl').innerHTML = L.length ? newsItems(L) : '<div class="empty">Aucune actualité pour ce filtre.</div>'; };
+  $('#nq').oninput = draw;
+  $('#nk').onclick = e => { const b = e.target.closest('button'); if (!b) return; nKind = b.textContent; $('#nk').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); draw(); };
+  draw();
+}
+function coSheet(co) {
+  const p = co.profile, peers = S.universe.categories.flatMap(c => c.items).filter(i => p.peers.includes(i.ticker));
+  $('#v').innerHTML = `<div class="grid2"><div class="card"><div class="hd"><h3>Identité</h3></div><dl class="kv" style="margin-top:12px">
+    <dt>Ticker</dt><dd>${esc(co.ticker)}</dd><dt>ISIN</dt><dd>${esc(co.isin)}</dd><dt>Place</dt><dd>${esc(p.exchange)} · ${esc(p.index)}</dd><dt>Éligible PEA</dt><dd class="up">Oui</dd>
+    <dt>Secteur</dt><dd>${esc(p.sector)}</dd><dt>Siège</dt><dd>${esc(p.hq)}</dd><dt>Directeur général</dt><dd>${esc(p.ceo)}</dd><dt>Directrice financière</dt><dd>${esc(p.cfo)}</dd>
+    <dt>Relations investisseurs</dt><dd><a href="${esc(p.ir_url)}" target="_blank" rel="noopener">se.com/finance →</a></dd></dl></div>
+    <div class="card"><div class="hd"><h3>Résumé</h3></div><p style="font-size:14px;line-height:1.65;margin:12px 0">${esc(p.summary)}</p><p style="font-size:14px;line-height:1.65;margin:0">Le rachat de <b>PTC</b> (éditeur américain de logiciels de conception et de gestion du cycle de vie des produits : Creo, Windchill…) annoncé le 5 octobre 2026 pour 22,6 Md$ est le plus gros de son histoire. Il doit renforcer la partie logiciels industriels, face à Siemens et Dassault Systèmes. Finalisation attendue au T3 2027.</p></div></div>
+  <div class="grid2"><div class="card calc cal"><div class="hd"><h3>Agenda</h3></div><div class="list">${co.events.map(e => `<div class="it"><span class="dt">${dshort(e.date)}<br><small class="sec">${e.date.slice(0, 4)}</small></span><span class="bd"><b>${esc(e.label)}</b><small>${e.tentative ? 'date à confirmer' : 'date confirmée'}</small></span></div>`).join('')}</div></div>
+    <div class="card"><div class="hd"><h3>Concurrents suivis</h3></div><div class="list">${peers.map(i => `<div class="it"><span class="bd"><b>${esc(i.name)} <span class="chip ${i.pea ? 'pea' : 'nopea'}">${i.pea ? 'PEA' : 'hors PEA'}</span></b><small>${esc(i.ticker)} · ${esc(i.currency)} · cours au prochain passage</small></span></div>`).join('')}</div></div></div>
+  <div class="card"><div class="hd"><h3>Sources de cette fiche</h3></div><ul class="note" style="margin:10px 0 0;padding-left:18px;line-height:1.8"><li>Chiffre d'affaires : ${esc(co.revenue_quarterly.source)}</li><li>T3 2026 : ${esc(co.q3_2026.source)}</li><li>Valorisation : ${esc(co.valuation.source)}</li><li>Cours : ${esc(S.prices.note)}</li><li>EUR/USD : ${esc(S.fx.note)}</li></ul></div>`;
+}
+/* ---------- Mon portefeuille : import CSV Trade Republic, tout reste dans ce navigateur ---------- */
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+  del(k) { try { localStorage.removeItem(k); } catch (e) {} },
+};
+function parseCSV(txt) {
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < txt.length; i++) {
+    const c = txt[i];
+    if (q) { if (c === '"') { if (txt[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n') { row.push(f); rows.push(row); row = []; f = ''; }
+    else if (c !== '\r') f += c;
+  }
+  if (f || row.length) { row.push(f); rows.push(row); }
+  const head = rows.shift() || [];
+  return rows.filter(r => r.length === head.length).map(r => Object.fromEntries(head.map((h, i) => [h, r[i]])));
+}
+// On ne garde que l'investissement : achats, ventes, transferts de titres, coupons, dividendes, bonus.
+// Les dépenses carte, virements et libellés personnels ne sont jamais conservés.
+const KEEP = r => ['TRADING', 'DELIVERY'].includes(r.category) || ['INTEREST_PAYMENT', 'DIVIDEND', 'BENEFITS_SAVEBACK'].includes(r.type);
+function importTR(txt) {
+  const all = parseCSV(txt);
+  if (!all.length || !('symbol' in all[0]) || !('category' in all[0])) throw new Error("Ce fichier ne ressemble pas à l'export des transactions Trade Republic.");
+  const tx = all.filter(KEEP).map(r => ({d: r.date, t: r.datetime, acct: r.account_type, cat: r.category, type: r.type, cls: r.asset_class, name: r.name, isin: r.symbol, q: +r.shares || 0, px: +r.price || 0, amt: +r.amount || 0, fee: +r.fee || 0, tax: +r.tax || 0, oamt: +r.original_amount || 0, ocur: r.original_currency}));
+  tx.sort((a, b) => a.t.localeCompare(b.t));
+  LS.set('io-tx', tx); LS.set('io-tx-meta', {imported: new Date().toISOString().slice(0, 10), from: all.map(r => r.date).sort()[0], to: all.map(r => r.date).sort().pop(), kept: tx.length, total: all.length});
+  return tx;
+}
+function positions(tx) {
+  const P = {}, income = [], realized = [];
+  tx.forEach(r => {
+    if (r.cat === 'TRADING' || r.cat === 'DELIVERY') {
+      const p = P[r.isin] = P[r.isin] || {isin: r.isin, name: r.name, cls: r.cls, acct: r.acct, q: 0, cost: 0, fees: 0, buys: [], transfer: false};
+      if (r.type === 'SELL') {
+        const avg = p.q ? p.cost / p.q : 0, sold = -r.q;
+        realized.push({d: r.d, name: p.name, pnl: r.amt + r.fee + r.tax - avg * sold});
+        p.cost -= avg * sold; p.q -= sold;
+      } else {
+        p.q += r.q; p.cost += -r.amt; p.fees += -(r.fee + r.tax);
+        if (r.type === 'FREE_RECEIPT') p.transfer = true; else p.buys.push({d: r.d, eur: -r.amt});
+      }
+      p.acct = r.acct;
+    } else income.push({d: r.d, isin: r.isin, name: r.name || 'Bonus Saveback', type: r.type, net: r.amt + r.tax, gross: r.amt, tax: r.tax});
+  });
+  return {pos: Object.values(P).filter(p => p.q > 1e-9), income, realized};
+}
+function priceOf(p, man) {
+  const I = S.instruments.items[p.isin], B = S.instruments.bonds[p.isin], m = man[p.isin] || {}, fx = S.fx.EURUSD.last;
+  if (B || p.cls === 'BOND') {
+    const ccy = (B && B.ccy) || (p.isin.startsWith('US') ? 'USD' : 'EUR'), pct = m.pct != null ? m.pct : B && B.ref_pct;
+    if (pct == null) return {value: p.cost, src: 'au prix payé · saisir le cours', manual: true, bond: true, ccy};
+    return {value: p.q * pct / 100 / (ccy === 'USD' ? fx : 1), px: pct, unit: '%', src: m.pct != null ? 'votre saisie' : `estimation ${B.ref_date}`, manual: m.pct == null, bond: true, ccy};
+  }
+  if (m.px != null) return {value: p.q * m.px, px: m.px, src: 'votre saisie'};
+  const st = I && I.ticker && S.prices.series[I.ticker];
+  if (st) return {value: p.q * st.last, px: st.last, src: `cours du ${dshort(st.last_date)}`};
+  if (I && I.ref) return {value: p.q * I.ref, px: I.ref, src: `${I.ref_src.split(' (')[0]} · ${dshort(I.ref_date)}`};
+  return {value: p.cost, src: 'au prix payé · saisir le cours', manual: true};
+}
+function portfolio() {
+  const tx = LS.get('io-tx', null), meta = LS.get('io-tx-meta', {});
+  $('#main').innerHTML = header('Mon portefeuille', 'Invest Outlook · privé, dans ce navigateur') + '<div class="view" id="v"></div>';
+  if (!tx) {
+    $('#v').innerHTML = `<div class="card" style="max-width:720px;margin:0 auto;text-align:center;padding:36px">
+      <h3 style="font-size:20px">Importez votre export Trade Republic</h3>
+      <p class="note" style="font-size:14px;margin:12px 0 20px">Dans l'app : Service → Relevés de compte → Export des transactions, période « depuis l'ouverture ».<br>Le fichier est lu <b>ici, dans votre navigateur</b> : il n'est envoyé nulle part. Seules les opérations d'investissement sont gardées ; vos dépenses carte et virements sont ignorés.</p>
+      <label class="more" style="height:44px;padding:0 20px;cursor:pointer;font-size:14px">Choisir le fichier CSV<input type="file" accept=".csv,text/csv" id="csv" hidden></label>
+      <p id="err" class="down" style="margin:14px 0 0;font-size:13px"></p></div>`;
+    $('#csv').onchange = e => { const f = e.target.files[0]; if (!f) return; f.text().then(t => { try { importTR(t); portfolio(); } catch (er) { $('#err').textContent = er.message; } }); };
+    return;
+  }
+  const man = LS.get('io-man', {}), {pos, income, realized} = positions(tx), fx = S.fx.EURUSD.last;
+  pos.forEach(p => { Object.assign(p, priceOf(p, man)); p.pru = man[p.isin] && man[p.isin].cost != null ? man[p.isin].cost : (p.transfer && !p.cost ? null : p.cost); p.pl = p.pru ? p.value - p.pru : null; const I = S.instruments.items[p.isin], B = S.instruments.bonds[p.isin]; p.label = (I && I.name) || (B && B.name) || p.name; p.kind = I ? I.kind : p.cls === 'BOND' ? 'Obligation' : p.cls; p.expo = I ? I.expo : B ? `Obligation ${B.ccy} · échéance ${B.maturity.slice(0, 4)}` : ''; p.ccyx = I ? I.ccy : B ? B.ccy : 'EUR'; });
+  pos.sort((a, b) => b.value - a.value);
+  const tot = pos.reduce((s, p) => s + p.value, 0), known = pos.filter(p => p.pru != null), cost = known.reduce((s, p) => s + p.pru, 0), val = known.reduce((s, p) => s + p.value, 0), pl = val - cost;
+  const inc = income.reduce((s, x) => s + x.net, 0), real = realized.reduce((s, x) => s + x.pnl, 0);
+  const group = k => Object.entries(pos.reduce((m, p) => (m[p[k]] = (m[p[k]] || 0) + p.value, m), {})).sort((a, b) => b[1] - a[1]);
+  const usd = pos.filter(p => p.ccyx === 'USD').reduce((s, p) => s + p.value, 0);
+  // points d'attention calculés
+  const warn = [];
+  const top = pos[0]; if (top && top.value / tot > .4) warn.push(['down', `<b>${esc(top.label)} pèse ${Math.round(top.value / tot * 100)} % du portefeuille.</b> Une seule ligne porte l'essentiel du résultat${top.bond ? ' : sa valeur dépend surtout des taux longs américains et du dollar' : ''}.`]);
+  const sp = pos.filter(p => /S&P 500/.test(p.expo)); if (sp.length > 1) warn.push(['flat', `<b>${sp.length} trackers S&P 500 différents</b> (${sp.map(p => esc(p.label.split(' (')[0])).join(', ')}) répartis sur ${new Set(sp.map(p => p.acct)).size} enveloppe(s) : même exposition, frais et suivi multipliés.`]);
+  pos.filter(p => p.pru && p.pl / p.pru < -.15).forEach(p => warn.push(['down', `<b>${esc(p.label)} ${pct(p.pl / p.pru * 100)}</b> sous votre prix de revient.`]));
+  const noCost = pos.filter(p => p.pru == null); if (noCost.length) warn.push(['flat', `<b>${noCost.length} ligne(s) transférée(s) sans prix de revient</b> (PEA) : saisissez-le dans le tableau pour calculer la plus-value.`]);
+  const manual = pos.filter(p => p.manual); if (manual.length) warn.push(['flat', `<b>Cours à confirmer</b> pour ${manual.map(p => esc(p.label)).join(', ')} : estimation ou prix payé, à saisir dans le tableau.`]);
+  if (usd / tot > .5) warn.push(['flat', `<b>${Math.round(usd / tot * 100)} % exposés au dollar</b> (obligation, ETF américains, bitcoin). Un euro qui remonte fait baisser leur valeur en euros.`]);
+  const byM = {}; tx.filter(r => r.cat === 'TRADING' && r.type === 'BUY').forEach(r => { byM[r.d.slice(0, 7)] = (byM[r.d.slice(0, 7)] || 0) - r.amt; });
+  const months = Object.keys(byM).sort();
+  $('#v').innerHTML = `<div class="row">
+    <div class="hero"><span class="lbl">Valeur estimée · ${pos.length} lignes</span><div class="big">${nf(tot, 0)}<small>€</small></div>
+      <span class="chg">${pl >= 0 ? '▲' : '▼'} ${pl >= 0 ? '+' : '−'}${nf(Math.abs(pl), 0)} € latents (${pct(pl / cost * 100)})</span>
+      <div class="perf"><div><small>Investi*</small><b>${nf(cost, 0)} €</b></div><div><small>Revenus nets</small><b>${nf(inc, 0)} €</b></div><div><small>Réalisé</small><b>${real >= 0 ? '+' : '−'}${nf(Math.abs(real), 0)} €</b></div><div><small>Exposé USD</small><b>${Math.round(usd / tot * 100)} %</b></div></div>
+      <div class="rng" style="font-size:11px;opacity:.9">* Lignes au prix de revient connu. Export du ${dfr(meta.from)} au ${dfr(meta.to)} · ${meta.kept} opérations d'investissement gardées sur ${meta.total}.</div></div>
+    <div class="insight"><span class="eye">Points d'attention</span><h2>${warn.length ? 'Ce que votre portefeuille dit de lui-même' : 'Rien de particulier à signaler'}</h2><ul class="pts">${warn.map(([d, t]) => `<li><span class="ar ${d}">${d === 'down' ? '▼' : '■'}</span><span>${t}</span></li>`).join('')}</ul></div></div>
+  <div class="grid3">
+    <div class="card chart"><div class="hd"><h3>Par type</h3></div><div id="g1"></div></div>
+    <div class="card chart"><div class="hd"><h3>Par exposition</h3></div><div id="g2"></div></div>
+    <div class="card chart"><div class="hd"><h3>Par enveloppe</h3></div><div id="g3"></div></div>
+  </div>
+  <div class="card"><div class="hd"><h3>Positions</h3><span class="note">Cours et prix de revient modifiables : la saisie reste dans ce navigateur</span></div>
+    <div style="overflow-x:auto"><table class="wl" id="pt"><thead><tr><th>Ligne</th><th>Quantité</th><th>Prix de revient</th><th>Cours</th><th>Valeur</th><th>+/−</th><th>Poids</th></tr></thead><tbody>${pos.map(p => `<tr><td>${esc(p.label)} <span class="chip ${p.acct === 'PEA' ? 'pea' : ''}">${p.acct === 'PEA' ? 'PEA' : 'CTO'}</span><small>${esc(p.kind)} · ${esc(p.expo)} · <span class="${p.manual ? 'down' : ''}">${esc(p.src)}</span></small></td>
+      <td>${p.bond ? nf(p.q, 0) + ' ' + (p.ccy === 'USD' ? '$' : '€') + ' nom.' : nf(p.q, p.q < 1 ? 4 : 2)}</td>
+      <td><input class="ed" data-i="${esc(p.isin)}" data-k="cost" value="${p.pru != null ? Math.round(p.pru * 100) / 100 : ''}" placeholder="à saisir" inputmode="decimal"> €</td>
+      <td><input class="ed" data-i="${esc(p.isin)}" data-k="${p.bond ? 'pct' : 'px'}" value="${p.px != null ? p.px : ''}" placeholder="à saisir" inputmode="decimal"> ${p.bond ? '%' : '€'}</td>
+      <td>${nf(p.value, 0)} €</td><td class="${cls(p.pl)}">${p.pl == null ? '—' : pct(p.pl / p.pru * 100)}</td><td>${Math.round(p.value / tot * 100)} %</td></tr>`).join('')}</tbody></table></div></div>
+  <div class="grid2">
+    <div class="card chart"><div class="hd"><h3>Achats par mois</h3><span class="note">${budget() ? 'objectif ' + nf(budget(), 0) + ' € / mois' : 'budget à fixer dans Stratégie'}</span></div><div id="bm"></div></div>
+    <div class="card"><div class="hd"><h3>Revenus et ventes</h3></div><div class="list">${income.slice().reverse().map(x => `<div class="it"><span class="dt">${dshort(x.d)}<br><small class="sec">${x.d.slice(0, 4)}</small></span><span class="bd"><b>${esc(x.type === 'BENEFITS_SAVEBACK' ? 'Bonus Saveback' : 'Coupon · ' + (S.instruments.bonds[x.isin] ? S.instruments.bonds[x.isin].name : x.name))}</b><small>brut ${nf(x.gross)} €${x.tax ? ` · impôt retenu ${nf(-x.tax)} €` : ''}</small></span><b class="r ${cls(x.net)}">${nf(x.net)} €</b></div>`).join('')}${realized.map(x => `<div class="it"><span class="dt">${dshort(x.d)}<br><small class="sec">${x.d.slice(0, 4)}</small></span><span class="bd"><b>Vente · ${esc(x.name)}</b><small>plus/moins-value réalisée</small></span><b class="r ${cls(x.pnl)}">${nf(x.pnl)} €</b></div>`).join('')}</div></div>
+  </div>
+  ${otherCard(tot)}
+  <div class="card"><div class="hd"><h3>Données</h3><div style="display:flex;gap:8px;flex-wrap:wrap"><label class="more" style="cursor:pointer">Réimporter un export<input type="file" accept=".csv" id="csv" hidden></label><button class="more" id="wipe" style="border:0;cursor:pointer;background:rgba(165,63,26,.1);color:var(--down)">Effacer de ce navigateur</button></div></div>
+    <p class="note" style="margin:10px 0 0">Valeurs estimées : cours de clôture du pipeline, sinon cours ou VL de référence datés, sinon votre saisie. EUR/USD ${nf(fx, 4)} (BCE). Rien de ces données n'est publié ni envoyé.</p></div>`;
+  const hb = (el, g) => hbars(el, g.map(([n, v]) => ({n, v, sub: Math.round(v / tot * 100) + ' %'})), {fmt: v => nf(v, 0) + ' €'});
+  hb($('#g1'), group('kind')); hb($('#g2'), group('expo').map(([n, v]) => [n.replace(/ \(.*\)/, ''), v])); hb($('#g3'), group('acct').map(([n, v]) => [n === 'PEA' ? 'PEA' : 'Compte-titres (CTO)', v]));
+  bars($('#bm'), months.map(m => ({lab: mlab(m + '-01'), v: byM[m], yr: m.endsWith('-01'), read: `<b>${MOIS[+m.slice(5) - 1]} ${m.slice(0, 4)}</b> · ${nf(byM[m], 0)} € investis`, color: budget() && byM[m] >= budget() ? 'var(--up)' : 'var(--deep)'})), {hint: 'Montants achetés chaque mois (hors transfert PEA)'});
+  $('#pt').oninput = e => { const t = e.target.closest('.ed'); if (!t) return; const m = LS.get('io-man', {}), v = parseFloat(t.value.replace(',', '.')); m[t.dataset.i] = m[t.dataset.i] || {}; if (isNaN(v)) delete m[t.dataset.i][t.dataset.k]; else m[t.dataset.i][t.dataset.k] = v; LS.set('io-man', m); };
+  $('#pt').onchange = () => portfolio();
+  $('#csv').onchange = e => { const f = e.target.files[0]; f && f.text().then(t => { try { importTR(t); portfolio(); } catch (er) { alertBox(er.message); } }); };
+  $('#wipe').onclick = () => { LS.del('io-tx'); LS.del('io-tx-meta'); LS.del('io-man'); portfolio(); };
+  bindOther();
+}
+// Comptes hors Trade Republic (assurance-vie…) : saisie manuelle, gardée dans ce navigateur
+function otherCard(trTotal) {
+  const O = LS.get('io-other', []), sum = O.reduce((s, o) => s + (+o.value || 0), 0);
+  return `<div class="card"><div class="hd"><h3>Autres comptes</h3><span class="note">Patrimoine financier total : <b class="r" style="font-size:15px;color:var(--ink)">${nf(trTotal + sum, 0)} €</b></span></div>
+    <table class="wl" style="margin-top:8px"><thead><tr><th>Compte</th><th>Valeur</th><th>Au</th><th>Frais / an</th><th>Coût / an</th><th></th></tr></thead><tbody>
+    ${O.map((o, i) => `<tr><td>${esc(o.name)}<small>${esc(o.note || '')}${o.open ? ' · ouvert le ' + dfr(o.open) : ''}</small></td><td>${nf(+o.value, 0)} €</td><td>${o.date ? dshort(o.date) : '—'}</td><td>${o.fees != null ? nf(+o.fees, 2) + ' %' : '—'}</td><td class="down">${o.fees != null ? '−' + nf(o.value * o.fees / 100, 0) + ' €' : '—'}</td><td><button class="more" data-del="${i}" style="border:0;cursor:pointer;height:26px;padding:0 9px">×</button></td></tr>`).join('')}
+    <tr id="addrow"><td><input class="ed" id="o-name" placeholder="Nom (ex. Assurance-vie)" style="width:100%;text-align:left"></td><td><input class="ed" id="o-val" placeholder="valeur €"></td><td><small class="sec" style="display:block;font:500 10px Inter">valeur au</small><input class="ed" id="o-date" type="date" style="width:130px"></td><td><input class="ed" id="o-fees" placeholder="% / an"></td><td><small class="sec" style="display:block;font:500 10px Inter">ouverture</small><input class="ed" id="o-open" type="date" style="width:130px"></td><td><button class="more" id="o-add" style="border:0;cursor:pointer">Ajouter</button></td></tr></tbody></table>
+    <p class="note" style="margin:8px 0 0">Frais / an = frais de gestion du contrat + frais courants moyens des fonds + commission du gestionnaire. Saisie privée, gardée dans ce navigateur.</p></div>`;
+}
+function bindOther() {
+  const add = $('#o-add'); if (!add) return;
+  add.onclick = () => { const O = LS.get('io-other', []), v = parseFloat(($('#o-val').value || '').replace(/\s/g, '').replace(',', '.')); if (!$('#o-name').value || isNaN(v)) return; O.push({name: $('#o-name').value, value: v, date: $('#o-date').value, fees: parseFloat(($('#o-fees').value || '').replace(',', '.')) || null, open: $('#o-open').value}); LS.set('io-other', O); portfolio(); };
+  document.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { const O = LS.get('io-other', []); O.splice(+b.dataset.del, 1); LS.set('io-other', O); portfolio(); });
+}
+/* ---------- Stratégie : plan mensuel ajustable, réglages gardés dans ce navigateur ---------- */
+const PROFILES = {
+  offensif: {label: 'Offensif', pockets: [
+    {id: 'pea', name: 'S&P 500 dans le PEA', env: 'PEA', isin: 'FR0011871128', kind: 'Indice', w: .06, rules: []},
+    {id: 'spx', name: 'S&P 500 au compte-titres', env: 'CTO', isin: 'IE00B5BMR087', kind: 'Indice', w: .28, rules: [{ref: 'ma200', op: '>', level: 15, m: .7}, {ref: 'ma200', op: '<', level: -10, m: 1.5}]},
+    {id: 'btc', name: 'Bitcoin', env: 'CTO', isin: 'BTC', kind: 'Crypto', w: .32, rules: [{ref: 'prix', op: '<', level: 55000, m: 1.75}, {ref: 'prix', op: '>', level: 90000, m: .5}]},
+    {id: 'su', name: 'Schneider Electric', env: 'CTO', isin: 'FR0000121972', kind: 'Action', w: .08, co: 'SU.PA', rules: [{ref: 'prix', op: '<', level: 240, m: 2, gate: true}, {ref: 'prix', op: '>', level: 300, m: .5}]},
+    {id: 'ia', name: 'ETF IA & Big Data', env: 'CTO', isin: 'IE00BGV5VN51', kind: 'ETF thématique', w: .06, rules: []},
+    {id: 'div', name: 'Dividendes (ETF monde)', env: 'CTO', isin: 'IE00B8GKDB10', kind: 'Dividendes', w: .08, rules: []},
+    {id: 'pick', name: 'Actions à sélectionner', env: 'CTO', isin: null, kind: 'Action', w: .12, rules: []},
+  ]},
+};
+const r50 = v => Math.round(v / 50) * 50;
+function newStrat(budget, prof = 'offensif') {
+  return {budget, profile: prof, pockets: PROFILES[prof].pockets.map(p => ({...p, base: r50(budget * p.w), rules: p.rules.map(r => ({...r, amount: r50(budget * p.w * r.m)}))}))};
+}
+function priceFor(isin) {
+  const I = S.instruments.items[isin]; if (!I) return {};
+  const st = I.ticker && S.prices.series[I.ticker];
+  return st ? {px: st.last, ma200: st.ma200, date: st.last_date} : {px: I.ref, date: I.ref_date};
+}
+function fundamentalsOk(tk) {
+  const co = S.companies[tk]; if (!co) return null;
+  return !co.diagnostic.signals.some(s => s.status === 'alert' && !/Cours|Analystes/.test(s.name));
+}
+function evalPocket(p) {
+  const pr = p.isin ? priceFor(p.isin) : {}, out = {amount: p.base, why: 'montant de base', px: pr.px, pending: false, rule: null};
+  for (const r of p.rules) {
+    let x;
+    if (r.ref === 'prix') x = pr.px; else { if (!pr.ma200) { out.pending = true; continue; } x = (pr.px / pr.ma200 - 1) * 100; }
+    if (x == null) continue;
+    const hit = r.op === '<' ? x < r.level : x > r.level;
+    if (!hit) continue;
+    if (r.gate && p.co && fundamentalsOk(p.co) === false) { out.why = 'baisse, mais fondamentaux dégradés : pas d\'accélération'; out.blocked = true; break; }
+    out.amount = r.amount; out.rule = r;
+    out.why = r.ref === 'prix' ? `cours ${r.op === '<' ? 'sous' : 'au-dessus de'} ${nf(r.level, 0)} €` : `${r.op === '>' ? 'plus de' : 'moins de'} ${r.level > 0 ? '+' : ''}${r.level} % vs moyenne 200 jours`;
+    if (r.gate) out.why += ' · fondamentaux solides';
+    break;
+  }
+  return out;
+}
+const budget = () => (LS.get('io-strat', null) || {}).budget || null;
+function strategy() {
+  const st = LS.get('io-strat', null), now = new Date(), month = `${MOIS[now.getMonth()]} ${now.getFullYear()}`;
+  $('#main').innerHTML = header('Stratégie', 'Invest Outlook · réglages privés, dans ce navigateur') + '<div class="view" id="v"></div>';
+  if (!st) {
+    $('#v').innerHTML = `<div class="card" style="max-width:640px;margin:0 auto;text-align:center;padding:36px"><h3 style="font-size:20px">Votre budget mensuel d'investissement</h3>
+      <p class="note" style="font-size:14px;margin:10px 0 18px">Profil offensif : 38 % indice (dont un peu de PEA), 30 % actions et thématiques, 32 % crypto. Chaque montant et chaque règle se modifie ensuite.</p>
+      <div style="display:flex;gap:10px;justify-content:center;align-items:center"><input class="ed" id="bud" style="width:140px;height:44px;font-size:18px" placeholder="ex. 2 500" inputmode="decimal"> €<button class="more" id="go" style="height:44px;border:0;cursor:pointer">Créer le plan</button></div></div>`;
+    $('#go').onclick = () => { const b = parseFloat($('#bud').value.replace(/\s/g, '').replace(',', '.')); if (b > 0) { LS.set('io-strat', newStrat(b)); strategy(); } };
+    return;
+  }
+  const rows = st.pockets.map(p => ({p, e: evalPocket(p)})), total = rows.reduce((s, x) => s + x.e.amount, 0), gap = total - st.budget, reserve = LS.get('io-reserve', 0);
+  const moves = rows.filter(x => x.e.amount !== x.p.base || x.e.blocked || x.e.pending);
+  const byKind = Object.entries(rows.reduce((m, x) => (m[x.p.kind] = (m[x.p.kind] || 0) + x.e.amount, m), {}));
+  $('#v').innerHTML = `<div class="row">
+    <div class="insight"><span class="eye">Ce mois-ci · ${month}</span><h2>${moves.filter(x => x.e.rule).length ? `${moves.filter(x => x.e.rule).length} poche(s) ajustée(s) : ${nf(total, 0)} € à investir au lieu de ${nf(st.budget, 0)} €.` : `Plan de base : ${nf(total, 0)} € à investir, aucune règle déclenchée.`}</h2>
+      <ul class="pts">${rows.map(({p, e}) => `<li><span class="ar ${e.amount > p.base ? 'up' : e.amount < p.base ? 'down' : 'flat'}">${e.amount > p.base ? '▲' : e.amount < p.base ? '▼' : '■'}</span><span><b>${esc(p.name)} : ${nf(e.amount, 0)} €</b> — ${esc(e.why)}${e.px ? ` (cours ${nf(e.px, e.px > 1000 ? 0 : 2)} €)` : ''}${e.pending ? ' · règle « moyenne 200 jours » active dès le premier passage automatique' : ''}</span></li>`).join('')}</ul></div>
+    <div class="hero"><span class="lbl">À investir en ${month}</span><div class="big">${nf(total, 0)}<small>€</small></div>
+      <span class="chg">${gap === 0 ? 'Pile dans le budget' : gap > 0 ? `+${nf(gap, 0)} € au-dessus du budget` : `${nf(-gap, 0)} € sous le budget`}</span>
+      <div class="perf" style="grid-template-columns:repeat(3,1fr)"><div><small>Budget</small><b>${nf(st.budget, 0)} €</b></div><div><small>Compte-titres</small><b>${nf(rows.filter(x => x.p.env === 'CTO').reduce((s, x) => s + x.e.amount, 0), 0)} €</b></div><div><small>PEA</small><b>${nf(rows.filter(x => x.p.env === 'PEA').reduce((s, x) => s + x.e.amount, 0), 0)} €</b></div></div>
+      <div class="rng"><div class="ends"><span>Réserve d'opportunité</span><span><input class="ed" id="res" value="${reserve || ''}" placeholder="0" style="background:rgba(255,255,255,.9)"> €</span></div>
+      <div style="font-size:12px;opacity:.9">${gap > 0 ? `Le dépassement de ${nf(gap, 0)} € se prend sur la réserve${reserve < gap ? ` (insuffisante : ${nf(reserve, 0)} €)` : ''}.` : gap < 0 ? `Les ${nf(-gap, 0)} € non investis vont en réserve pour les prochaines baisses.` : 'Réserve inchangée.'}</div></div></div></div>
+  <div class="grid2"><div class="card chart"><div class="hd"><h3>Plan de base vs ce mois-ci</h3><span class="note">clair = base · foncé = ${month}</span></div><div class="hbars">${rows.map(({p, e}) => { const mx = Math.max(...rows.map(x => Math.max(x.p.base, x.e.amount))); return `<div class="hr"><div class="n">${esc(p.name)}<small>${esc(p.env)} · ${esc(p.kind)}</small></div><div class="t" style="display:flex;flex-direction:column;gap:3px"><i style="width:${p.base / mx * 100}%;background:var(--soft);height:7px"></i><i style="width:${e.amount / mx * 100}%"></i></div><div class="v">${nf(e.amount, 0)} €</div><div class="d ${e.amount > p.base ? 'up' : e.amount < p.base ? 'down' : 'sec'}">${e.amount === p.base ? '=' : (e.amount > p.base ? '+' : '−') + nf(Math.abs(e.amount - p.base), 0)}</div></div>`; }).join('')}</div></div>
+    <div class="card chart"><div class="hd"><h3>Répartition du versement</h3><span class="note">${month}</span></div><div id="kd"></div></div></div>
+  <div class="card"><div class="hd"><h3>Poches et règles</h3><span class="note">Modifiable · première règle déclenchée = montant du mois</span></div>
+    <div style="overflow-x:auto"><table class="wl" id="rt"><thead><tr><th>Poche</th><th>Base / mois</th><th>Règles d'ajustement</th></tr></thead><tbody>${st.pockets.map((p, i) => `<tr><td>${esc(p.name)} <span class="chip ${p.env === 'PEA' ? 'pea' : ''}">${p.env}</span><small>${esc(p.kind)}${p.isin && priceFor(p.isin).px ? ` · cours ${nf(priceFor(p.isin).px, priceFor(p.isin).px > 1000 ? 0 : 2)} €` : ''}</small></td><td><input class="ed" data-p="${i}" data-k="base" value="${p.base}"> €</td>
+      <td style="text-align:left;font:500 12px Inter;white-space:normal">${p.rules.length ? p.rules.map((r, j) => `<div style="margin:3px 0">Si ${r.ref === 'prix' ? 'cours' : 'écart à la moyenne 200 j'} ${r.op === '<' ? 'sous' : 'au-dessus de'} <input class="ed" data-p="${i}" data-r="${j}" data-k="level" value="${r.level}" style="width:86px"> ${r.ref === 'prix' ? '€' : '%'} → <input class="ed" data-p="${i}" data-r="${j}" data-k="amount" value="${r.amount}" style="width:70px"> €${r.gate ? ' <span class="chip pea">si fondamentaux solides</span>' : ''}</div>`).join('') : '<span class="sec">montant fixe</span>'}</td></tr>`).join('')}</tbody></table></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="more" id="rebud" style="border:0;cursor:pointer">Changer le budget</button><button class="more" id="reset" style="border:0;cursor:pointer;background:rgba(165,63,26,.1);color:var(--down)">Revenir au plan offensif par défaut</button></div></div>
+  <div class="grid2"><div class="card calc"><div class="hd"><h3>Comment lire les règles</h3></div><ul class="pts" style="margin-top:10px">
+    <li><span class="ar up">▲</span><span><b>Accélérer sur une baisse passagère</b> : Schneider sous 240 € double la mise, mais seulement si la fiche ne signale aucune dégradation des fondamentaux (ventes, objectifs, carnet).</span></li>
+    <li><span class="ar down">▼</span><span><b>Ralentir sur un excès</b> : S&P 500 plus de 15 % au-dessus de sa moyenne 200 jours, bitcoin au-dessus de 90 000 €.</span></li>
+    <li><span class="ar flat">■</span><span><b>Réserve d'opportunité</b> : ce qui n'est pas investi un mois sert à financer les accélérations des mois suivants.</span></li></ul></div>
+    <div class="card"><div class="hd"><h3>À intégrer</h3></div><ul class="pts" style="margin-top:10px"><li><span class="ar flat">■</span><span><b>Assurance-vie</b> : envoyez un relevé (supports, montants, frais) pour l'ajouter au portefeuille et comparer ses frais.</span></li><li><span class="ar flat">■</span><span><b>Actions à sélectionner</b> : la poche se répartira entre les sociétés validées dans l'onglet Opportunités.</span></li></ul></div></div>
+  <p class="note" style="text-align:center">Les règles traduisent vos choix ; elles ne prédisent rien. Pas un conseil en investissement.</p>`;
+  hbars($('#kd'), byKind.sort((a, b) => b[1] - a[1]).map(([n, v]) => ({n, v, sub: Math.round(v / total * 100) + ' %'})), {fmt: v => nf(v, 0) + ' €'});
+  $('#rt').onchange = e => { const t = e.target.closest('.ed'); if (!t) return; const s = LS.get('io-strat'), v = parseFloat(t.value.replace(/\s/g, '').replace(',', '.')); if (isNaN(v)) return; const p = s.pockets[+t.dataset.p]; if (t.dataset.r != null) p.rules[+t.dataset.r][t.dataset.k] = v; else p[t.dataset.k] = v; LS.set('io-strat', s); strategy(); };
+  $('#res').onchange = e => { LS.set('io-reserve', parseFloat(e.target.value.replace(',', '.')) || 0); strategy(); };
+  $('#rebud').onclick = () => { LS.del('io-strat'); strategy(); };
+  $('#reset').onclick = () => { LS.set('io-strat', newStrat(st.budget)); strategy(); };
+}
+
+/* ---------- Déploiement d'un capital : une part tout de suite, le reste en tranches ---------- */
+const DEP_DEFAULT = {capital: '', now: 33, nowBy: {}, months: 6, alloc: {spx: 40, div: 15, btc: 15, su: 10, ia: 5, pick: 15}};
+function trig(p) {
+  // sens de la première règle déclenchée : 'up' (accélérer), 'down' (ralentir) ou null
+  const pr = p.isin ? priceFor(p.isin) : {};
+  for (const r of p.rules || []) {
+    let x = r.ref === 'prix' ? pr.px : pr.ma200 ? (pr.px / pr.ma200 - 1) * 100 : null;
+    if (x == null) continue;
+    if (r.op === '<' ? x < r.level : x > r.level) { if (r.gate && p.co && fundamentalsOk(p.co) === false) return null; return r.m > 1 ? 'up' : 'down'; }
+  }
+  return null;
+}
+function deploy() {
+  const d = {...DEP_DEFAULT, ...LS.get('io-deploy', {})}; d.alloc = {...DEP_DEFAULT.alloc, ...d.alloc}; d.nowBy = d.nowBy || {}; const nowOf = id => d.nowBy[id] != null ? d.nowBy[id] : d.now;
+  const st = LS.get('io-strat', null) || newStrat(2500), def = newStrat(2500), pockets = Object.keys(d.alloc).map(id => st.pockets.find(p => p.id === id) || def.pockets.find(p => p.id === id)).filter(Boolean);
+  const now = new Date(), M = i => { const x = new Date(now.getFullYear(), now.getMonth() + i, 1); return `${MOIS[x.getMonth()]} ${String(x.getFullYear()).slice(2)}`; };
+  const cap = +d.capital || 0, sumA = Object.values(d.alloc).reduce((s, v) => s + (+v || 0), 0) || 1;
+  const rows = pockets.map(p => {
+    const share = cap * (+d.alloc[p.id] || 0) / sumA, imm = share * nowOf(p.id) / 100, per = d.months ? (share - imm) / d.months : 0, t = trig(p);
+    const sched = [imm, ...Array(d.months).fill(per)];
+    if (t === 'up' && d.months > 0) { sched[0] += per; sched[d.months] -= per; }                    // baisse passagère : on avance une tranche
+    if (t === 'down' && d.months > 1) { sched[0] -= Math.min(per, imm) / 2; sched[d.months] += Math.min(per, imm) / 2; } // excès : on repousse un peu
+    return {p, share, imm: sched[0], per, t, sched};
+  });
+  const months = Array.from({length: d.months + 1}, (_, i) => rows.reduce((s, r) => s + r.sched[i], 0));
+  $('#main').innerHTML = header("Déploiement d'un capital", 'Invest Outlook · Stratégie') + `<div class="view"><div class="row">
+    <div class="card" style="flex:2 1 340px"><div class="hd"><h3>Paramètres</h3><span class="note">gardés dans ce navigateur</span></div>
+      <dl class="kv" style="margin-top:14px;align-items:center">
+        <dt>Capital à placer</dt><dd><input class="ed" id="d-cap" value="${d.capital}" placeholder="ex. 28 000" style="width:120px"> €</dd>
+        <dt>Placé tout de suite</dt><dd><input class="ed" id="d-now" value="${d.now}" style="width:60px"> % <span class="sec">par défaut · modifiable par poche ci-dessous</span></dd>
+        <dt>Reste réparti sur</dt><dd><span class="seg" id="d-m">${[1, 3, 6, 9, 12].map(n => `<button data-n="${n}" class="${n === d.months ? 'on' : ''}">${n} mois</button>`).join('')}</span></dd>
+      </dl>
+      <h3 style="margin:18px 0 6px;font-size:14px">Répartition du capital</h3>
+      <table class="wl"><tbody>${rows.map(r => `<tr><td>${esc(r.p.name)}<small>${esc(r.p.kind)}${r.t === 'up' ? ' · <span class="up">règle de baisse déclenchée : une tranche avancée</span>' : r.t === 'down' ? ' · <span class="down">règle d\'excès déclenchée : on ralentit</span>' : ''}</small></td><td><input class="ed d-al" data-k="${r.p.id}" value="${d.alloc[r.p.id]}" style="width:56px"> %</td><td>${nf(r.share, 0)} €</td><td><input class="ed d-nw" data-k="${r.p.id}" value="${nowOf(r.p.id)}" style="width:56px"> %<small class="sec" style="display:block;font:500 10px Inter">tout de suite</small></td></tr>`).join('')}</tbody></table>
+      ${sumA !== 100 ? `<p class="note down">Total des pourcentages : ${sumA} % (ramené à 100 % dans le calcul).</p>` : ''}</div>
+    <div class="hero" style="flex:3 1 420px"><span class="lbl">Ce mois-ci (${M(0)})</span><div class="big">${nf(months[0] || 0, 0)}<small>€</small></div>
+      <span class="chg">puis ≈ ${nf(months[1] || 0, 0)} € par mois jusqu'en ${M(d.months)}</span>
+      <div class="rng"><div id="d-bars"></div></div></div></div>
+  <div class="card"><div class="hd"><h3>Calendrier par poche</h3><span class="note">tout est placé au plus tard en ${M(d.months)}</span></div>
+    <div style="overflow-x:auto"><table class="wl"><thead><tr><th>Poche</th>${months.map((_, i) => `<th>${M(i)}</th>`).join('')}<th>Total</th></tr></thead><tbody>
+    ${rows.map(r => `<tr><td>${esc(r.p.name)}</td>${r.sched.map((v, i) => `<td class="${i === 0 && r.t === 'up' ? 'up' : ''}">${nf(v, 0)}</td>`).join('')}<td>${nf(r.share, 0)} €</td></tr>`).join('')}
+    <tr><td><b>Total</b></td>${months.map(v => `<td><b>${nf(v, 0)}</b></td>`).join('')}<td><b>${nf(cap, 0)} €</b></td></tr></tbody></table></div></div>
+  <div class="grid2"><div class="card calc"><div class="hd"><h3>Pourquoi ce découpage</h3></div><ul class="pts" style="margin-top:10px">
+    <li><span class="ar flat">■</span><span>Historiquement, placer d'un coup a battu l'étalement environ deux fois sur trois (Vanguard, 1976-2022) ; l'étalement sert d'assurance contre le regret, pas à gagner plus.</span></li>
+    <li><span class="ar up">▲</span><span>Une poche dont la règle de baisse se déclenche (fondamentaux solides) avance une tranche ; une poche en excès en repousse une partie.</span></li>
+    <li><span class="ar flat">■</span><span>Échéance ferme : rien ne reste en attente après ${M(d.months)}.</span></li></ul></div>
+    <div class="card"><div class="hd"><h3>Avant de placer</h3><a class="more" href="#/indice/SPX">Fiche S&P 500 →</a></div><p class="note" style="font-size:13px;margin:10px 0 0">Chaque poche aura sa fiche « pourquoi monter, pourquoi baisser, ce que dit l'historique ». Première fiche prête : le S&P 500. Les règles se règlent dans <a href="#/strategie">Stratégie</a>.</p></div></div>
+  <p class="note" style="text-align:center">Un cadre de décision, pas un conseil en investissement.</p></div>`;
+  bars($('#d-bars'), months.map((v, i) => ({lab: M(i), v, read: `<b style="color:#fff">${M(i)}</b> <span style="color:rgba(255,255,255,.85)">${nf(v, 0)} €</span>`, color: i === 0 ? '#fff' : 'rgba(255,255,255,.55)'})), {h: 150, hint: '<span style="color:rgba(255,255,255,.8)">Montant placé chaque mois</span>'});
+  $('#d-bars').querySelectorAll('.lab').forEach(l => l.style.color = 'rgba(255,255,255,.8)');
+  const save = patch => { LS.set('io-deploy', {...d, ...patch}); deploy(); };
+  $('#d-cap').onchange = e => save({capital: parseFloat(e.target.value.replace(/\s/g, '').replace(',', '.')) || ''});
+  $('#d-now').onchange = e => save({now: Math.max(0, Math.min(100, parseFloat(e.target.value) || 0))});
+  $('#d-m').onclick = e => { const b = e.target.closest('button'); if (b) save({months: +b.dataset.n}); };
+  document.querySelectorAll('.d-nw').forEach(i => i.onchange = () => { const v = parseFloat(i.value); const nb = {...d.nowBy}; if (isNaN(v)) delete nb[i.dataset.k]; else nb[i.dataset.k] = Math.max(0, Math.min(100, v)); save({nowBy: nb}); });
+  document.querySelectorAll('.d-al').forEach(i => i.onchange = () => save({alloc: {...d.alloc, [i.dataset.k]: parseFloat(i.value) || 0}}));
+}
+
+/* ---------- Fiche indice : pourquoi il a monté, pourquoi il monterait, pourquoi il baisserait ---------- */
+function indexPage(id) {
+  const X = S.indices[id]; if (!X) return notFound();
+  const L = X.level, ytd = (L.last / L.end_2025 - 1) * 100, fromRec = (L.last / L.record - 1) * 100, up = (X.targets_avg / L.last - 1) * 100, V = X.valuation;
+  $('#main').innerHTML = header(esc(X.name), 'Invest Outlook · Indices') + `<div class="view"><div class="row">
+    <div class="insight"><span class="eye">Le point en une phrase</span><h2>${esc(X.headline)}</h2>
+      <ul class="pts">${X.why_up_past.map(t => `<li><span class="ar up">▲</span><span>${esc(t)}</span></li>`).join('')}</ul></div>
+    <div class="hero"><span class="lbl">Niveau · ${dfr(L.date)}</span><div class="big">${nf(L.last, 0)}<small>pts</small></div>
+      <span class="chg">${pct(ytd)} depuis janvier · ${pct(fromRec)} vs record (${esc(L.record_when)})</span>
+      <div class="perf" style="grid-template-columns:repeat(3,1fr)"><div><small>PER 12 mois</small><b>${nf(V.fwd_pe, 1)}</b></div><div><small>Moy. 10 ans</small><b>${nf(V.fwd_pe_10y, 1)}</b></div><div><small>Début 2026</small><b>≈ ${V.fwd_pe_early_2026}</b></div></div>
+      <div class="rng" style="font-size:12px">Objectif moyen des banques fin 2027 : <b style="font:800 15px var(--tight)">${nf(X.targets_avg, 0)}</b> (${pct(up)})</div></div></div>
+  <div class="grid2">
+    <div class="card newsc"><div class="hd"><h3>Pourquoi il monterait</h3></div><ul class="pts" style="margin-top:10px">${X.bull.map(t => `<li><span class="ar up">▲</span><span>${esc(t)}</span></li>`).join('')}</ul></div>
+    <div class="card calc"><div class="hd"><h3>Pourquoi il baisserait</h3></div><ul class="pts" style="margin-top:10px">${X.bear.map(t => `<li><span class="ar down">▼</span><span>${esc(t)}</span></li>`).join('')}</ul></div></div>
+  <div class="grid2">
+    <div class="card chart"><div class="hd"><h3>Ce que l'historique a donné</h3><span class="note">variation annuelle, hors dividendes</span></div><div id="ix-y"></div></div>
+    <div class="card chart"><div class="hd"><h3>Les grandes baisses</h3><span class="note">du plus haut au plus bas</span></div><div id="ix-d"></div></div></div>
+  <div class="grid2">
+    <div class="card chart"><div class="hd"><h3>Objectifs fin 2027</h3><span class="note">${esc(X.targets_source)}</span></div><div id="ix-t"></div></div>
+    <div class="card fx"><div class="hd"><h3>Pour un investisseur en euros</h3><a class="more" href="#/deploiement">Déploiement →</a></div><p style="font-size:14px;line-height:1.6;margin:10px 0">${esc(X.for_euro_investor)}</p>
+      <p class="note" style="margin:0">Lecture : une valorisation redescendue sous sa moyenne et des bénéfices qui montent plaident pour la poche indice ; des taux qui montent et une concentration forte justifient de garder une partie en tranches. ${esc(X.manual_note)}</p></div></div>
+  <p class="note" style="text-align:center">Sources : ${esc(V.source)} ; ${esc(X.targets_source)}. Pas un conseil en investissement.</p></div>`;
+  bars($('#ix-y'), X.annual.map(a => ({lab: String(a.y) + (a.ytd ? '*' : ''), v: a.v, read: `<b>${a.y}${a.ytd ? ' (au ' + dshort(L.date) + ')' : ''}</b> · <span class="${cls(a.v)}" style="font-weight:700">${pct(a.v)}</span>`})), {vals: a => pct(a.v, 0).replace(' %', ''), hint: '* 2026 : depuis le 1er janvier'});
+  hbars($('#ix-d'), X.drawdowns.map(x => ({n: x.when, sub: x.why, v: -x.v, color: 'var(--down)'})), {fmt: v => '−' + v + ' %'});
+  hbars($('#ix-t'), X.targets_2027.slice().sort((a, b) => b.v - a.v).map(t => ({n: t.who, v: t.v, sub: pct((t.v / L.last - 1) * 100, 0) + ' vs aujourd\'hui'})), {fmt: v => nf(v, 0)});
+}
+
+/* ---------- Fiche secteur : insight, données de marché, scénarios à 8 mois, jauge de risque ---------- */
+function sectorPage(id) {
+  const X = (S.secteurs || {})[id]; if (!X) return notFound();
+  const R = X.risk, SC = X.scenarios, col = {up: 'var(--up)', flat: '#c9962e', down: 'var(--down)'};
+  $('#main').innerHTML = header(esc(X.name), esc(X.eyebrow)) + `<div class="view">
+  <div class="row"><div class="insight"><span class="eye">Insight · ${dfr(X.updated)}</span><h2 class="r" style="font-size:21px">${esc(X.headline)}</h2>
+    <ul class="pts">${X.insight.map(p => `<li><span class="ar ${p.dir}">${p.dir === 'up' ? '▲' : p.dir === 'down' ? '▼' : '■'}</span><span>${esc(p.text)}</span></li>`).join('')}</ul>
+    <button class="more ask" data-q="${esc('Sur le secteur ' + X.name + ' : quels signaux faudrait-il voir dans les prochaines semaines pour passer du scénario stable au scénario haussier, et inversement ?')}" style="border:0;cursor:pointer;align-self:flex-start">Demander à Claude</button></div>
+    <div class="hero" style="background:linear-gradient(135deg,#9a5a2b,#4a2810);box-shadow:0 16px 36px rgba(74,40,16,.28)"><span class="lbl">Niveau de risque</span><div class="big" style="font-size:44px">${esc(R.level)}</div>
+      <p style="margin:0;font-size:14px;line-height:1.5;opacity:.95">${esc(R.summary)}</p>
+      <div class="rng" style="gap:4px">${R.signals.map(s => `<div style="display:flex;gap:8px;align-items:center;font-size:12px"><i style="flex:none;width:9px;height:9px;border-radius:5px;background:${s.status === 'ok' ? '#7fd3a8' : s.status === 'watch' ? '#f2c15a' : '#ff8a6a'}"></i><b style="flex:0 0 42%">${esc(s.name)}</b><span style="opacity:.85">${esc(s.value)}</span></div>`).join('')}</div></div></div>
+  <div class="tiles" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">${X.tiles.map(t => `<div class="card tile"><span class="l">${esc(t.l)}</span><span class="v">${esc(t.v)}</span><span class="s ${t.dir}">${esc(t.s)}</span></div>`).join('')}</div>
+  <div class="card"><div class="hd"><h3 style="font-size:19px">Trois scénarios ${esc(SC.horizon)}</h3><span class="note">${esc(SC.note)}</span></div>
+    <div class="grid3" style="margin-top:12px">${SC.items.map(s => `<div class="card" style="border-top:5px solid ${col[s.id]};display:flex;flex-direction:column;gap:8px"><b class="r" style="font-size:17px">${esc(s.name)}</b><span class="r" style="font-weight:800;font-size:15px;color:${col[s.id]}">${esc(s.range)}</span><small class="sec">${esc(s.miners)}</small>
+      <ul class="pts">${s.drivers.map(d => `<li><span class="ar ${s.id}">${s.id === 'up' ? '▲' : s.id === 'down' ? '▼' : '■'}</span><span style="font-size:13px">${esc(d)}</span></li>`).join('')}</ul>
+      <div style="margin-top:auto;padding:10px;border-radius:12px;background:rgba(22,34,28,.05)"><small class="sec" style="font-weight:700">Signaux à guetter</small>${s.signals.map(g => `<div style="font-size:12px;margin-top:3px">→ ${esc(g)}</div>`).join('')}</div></div>`).join('')}</div></div>
+  <div class="grid2"><div class="card chart"><div class="hd"><h3>Prévisions de prix</h3><span class="note">$/t · trait = cours actuel ${nf(X.forecast_spot, 0)} $</span></div><div id="sc-f"></div></div>
+    <div class="card calc"><div class="hd"><h3>Pourquoi les mineurs n'ont pas suivi</h3></div><ul class="pts" style="margin-top:10px">${X.why_lag.map(t => `<li><span class="ar flat">■</span><span>${esc(t)}</span></li>`).join('')}</ul></div></div>
+  <div class="card"><div class="hd"><h3>Qui regarder</h3><a class="more" href="#/deploiement">Déploiement →</a></div><div class="grid3" style="margin-top:12px">${X.players.map(p => `<div class="card" style="background:rgba(255,255,255,.5)"><div class="hd"><b class="r">${esc(p.name)}</b><span class="chip" style="color:var(--${STATUS[p.status]})">${esc(p.status)}</span></div><small class="sec">${esc(p.ticker)}</small><p style="margin:6px 0 0;font-size:13px;line-height:1.5">${esc(p.note)}</p></div>`).join('')}</div></div>
+  <p class="note" style="text-align:center">Sources : ${X.sources.map(esc).join(' · ')}. Pas un conseil en investissement.</p></div>`;
+  hbars($('#sc-f'), X.forecasts.map(f => ({n: f.who, v: f.v, sub: pct((f.v / X.forecast_spot - 1) * 100, 0) + ' vs aujourd\'hui', color: f.v >= X.forecast_spot ? 'var(--up)' : 'var(--down)'})), {fmt: v => nf(v, 0)});
+  document.querySelectorAll('.ask').forEach(b => b.onclick = () => askOpen(b.dataset.q));
+}
+
+/* ---------- Opportunités : rubrique mensuelle ---------- */
+const STATUS = {'à creuser': 'up', 'à suivre': 'flat', 'piège possible': 'down'};
+function opps(ed) {
+  const all = S.opportunites || [], O = all.find(o => o.edition === ed) || all[0]; if (!O) return notFound();
+  const D = O.dividend;
+  $('#main').innerHTML = header(esc(O.title), 'Invest Outlook · rubrique mensuelle', '', all.length > 1 ? `<nav class="tabs glass" id="tabs"><span class="bub"></span>${all.map(o => `<a href="#/opportunites/${o.edition}" class="${o === O ? 'on' : ''}">${MOIS[+o.edition.slice(5) - 1]} ${o.edition.slice(0, 4)}</a>`).join('')}</nav>` : '') + `<div class="view">
+  <div class="insight" style="flex:none"><span class="eye">Ce mois-ci</span><h2>${esc(O.intro)}</h2><div class="chips">${O.themes.map(t => `<a class="chip" href="#th-${t.id}">${esc(t.name.split(' :')[0])}</a>`).join('')}<a class="chip" href="#th-div">Dividendes</a></div><p class="note" style="margin:0">${esc(O.method)}</p></div>
+  ${O.themes.map(t => `<section id="th-${t.id}" class="card" style="display:flex;flex-direction:column;gap:14px"><div class="hd"><h3 style="font-size:19px">${esc(t.name)}</h3><button class="more ask" data-q="${esc('Approfondis le thème « ' + t.name + ' » de la rubrique Opportunités : qu\'est-ce qui ferait changer le verdict ?')}" style="border:0;cursor:pointer">Demander à Claude</button></div>
+    <p style="margin:0;font:700 16px/1.4 var(--tight)">${esc(t.verdict)}</p>
+    <ul class="pts">${t.context.map(c => `<li><span class="ar flat">■</span><span>${esc(c)}</span></li>`).join('')}</ul>
+    <div class="grid3">${t.items.map(i => `<div class="card" style="background:rgba(255,255,255,.5);display:flex;flex-direction:column;gap:6px"><div class="hd"><b class="r" style="font-size:16px">${esc(i.name)}</b><span class="chip" style="background:${STATUS[i.status] === 'up' ? 'rgba(23,117,79,.13)' : STATUS[i.status] === 'down' ? 'rgba(165,63,26,.12)' : 'rgba(22,34,28,.07)'};color:var(--${STATUS[i.status]})">${esc(i.status)}</span></div>
+      <small class="sec">${esc(i.ticker)} · ${esc(i.segment)} · ${esc(i.price)}</small><div class="r" style="font-weight:700;font-size:13px">${esc(i.metric)}</div>
+      <p style="margin:0;font-size:13px;line-height:1.5"><b>Pourquoi pas cher :</b> ${esc(i.why_cheap)}</p><p style="margin:0;font-size:13px;line-height:1.5" class="up"><b>Pourquoi ça monterait :</b> <span style="color:var(--ink)">${esc(i.why_up)}</span></p><p style="margin:0;font-size:13px;line-height:1.5" class="down"><b>Risque :</b> <span style="color:var(--ink)">${esc(i.risk)}</span></p>
+      <button class="more ask" data-q="${esc('Fais-moi le point complet sur ' + i.name + ' (' + i.ticker + ') : historique, résultats, valorisation, ce qui pourrait faire monter ou baisser le titre sur 2 à 5 ans.')}" style="border:0;cursor:pointer;align-self:flex-start;margin-top:auto">Approfondir avec Claude</button></div>`).join('')}</div>
+    ${(S.secteurs || {})[t.id] ? `<a class="more" href="#/secteur/${t.id}" style="align-self:flex-start">Analyse complète du secteur →</a>` : ''}
+    ${t.takeaway ? `<p style="margin:0;padding:12px 14px;border-radius:14px;background:var(--t-co);font-size:14px;line-height:1.55"><b>À retenir :</b> ${esc(t.takeaway)}</p>` : ''}
+    <p class="note" style="margin:0">Sources : ${t.sources.map(esc).join(' · ')}</p></section>`).join('')}
+  <section id="th-div" class="card newsc" style="display:flex;flex-direction:column;gap:12px"><div class="hd"><h3 style="font-size:19px">${esc(D.title)}</h3><a class="more" href="#/deploiement">Poche dans le déploiement →</a></div>
+    <p style="margin:0;font-size:14px;line-height:1.55">${esc(D.intro)}</p>
+    <table class="wl"><thead><tr><th>Support</th><th>Rendement</th><th>Versement</th><th>Frais</th></tr></thead><tbody>${D.items.map(i => `<tr><td>${esc(i.name)}<small>${esc(i.note)}</small></td><td>${i.yield != null ? nf(i.yield, 2) + ' %' : 'variable'}</td><td>${esc(i.freq)}</td><td>${i.ter != null ? nf(i.ter, 2) + ' %' : '—'}</td></tr>`).join('')}</tbody></table>
+    <div class="row" style="align-items:center;gap:12px;font-size:14px">Pour toucher <input class="ed" id="dv-t" value="${LS.get('io-divtarget', 1000)}" style="width:80px"> € par an avant impôt, il faut environ <b class="r" id="dv-c" style="font-size:18px"></b> à <input class="ed" id="dv-y" value="2,5" style="width:50px"> % de rendement.</div>
+    <p class="note" style="margin:0">${esc(D.tax_note)} Sources : ${D.sources.map(esc).join(' · ')}</p></section>
+  <p class="note" style="text-align:center">Rubrique mise à jour une fois par mois. Pas un conseil en investissement.</p></div>`;
+  moveBub();
+  const calc = () => { const t = parseFloat($('#dv-t').value.replace(',', '.')) || 0, y = parseFloat($('#dv-y').value.replace(',', '.')) || 1; LS.set('io-divtarget', t); $('#dv-c').textContent = nf(t / y * 100, 0) + ' €'; };
+  $('#dv-t').oninput = $('#dv-y').oninput = calc; calc();
+  document.querySelectorAll('.ask').forEach(b => b.onclick = () => askOpen(b.dataset.q));
+}
+
+/* ---------- Claude dans la plateforme (capacité « sample » des pages publiées) ---------- */
+let CLAUDE = null, CHAT = [];
+(async () => { try { CLAUDE = window.claude && await window.claude.use('sample'); } catch (e) { CLAUDE = null; } if (CLAUDE) { document.body.classList.add('has-claude'); } })();
+function pageContext() {
+  const [, a, b] = (location.hash || '#/overview').split('/'), ctx = {page: location.hash || '#/overview', date: new Date().toISOString().slice(0, 10)};
+  if (a === 'co') ctx.societe = S.companies[b];
+  if (a === 'indice') ctx.indice = S.indices[b];
+  if (a === 'opportunites') ctx.opportunites = (S.opportunites || [])[0];
+  ctx.cours = Object.fromEntries(Object.entries(S.prices.series).map(([k, v]) => [k, {dernier: v.last, date: v.last_date}]));
+  ctx.eurusd = S.fx.EURUSD.last;
+  const tx = LS.get('io-tx', null);
+  if (tx) { const {pos} = positions(tx); ctx.portefeuille = pos.map(p => ({ligne: p.name, isin: p.isin, quantite: +p.q.toFixed(4), prix_revient_eur: Math.round(p.cost), enveloppe: p.acct})); }
+  const st = LS.get('io-strat', null); if (st) ctx.strategie = {budget: st.budget, poches: st.pockets.map(p => ({poche: p.name, base: p.base}))};
+  const o = LS.get('io-other', null); if (o) ctx.autres_comptes = o;
+  return ctx;
+}
+function askOpen(q) {
+  let box = $('#askbox');
+  if (!box) {
+    box = document.createElement('div'); box.id = 'askbox'; box.className = 'glass';
+    box.innerHTML = `<div class="hd" style="padding:4px 4px 10px"><b class="r">Claude · Invest Outlook</b><button class="more" id="ask-x" style="border:0;cursor:pointer">Fermer</button></div><div id="ask-log"></div><form id="ask-f"><textarea id="ask-q" rows="2" placeholder="Posez votre question : « pourquoi Mowi ne monte pas ? », « où placer 5 000 € ce mois-ci ? »…"></textarea><button class="more" style="border:0;cursor:pointer;height:40px">Envoyer</button></form>`;
+    document.body.appendChild(box);
+    $('#ask-x').onclick = () => box.classList.remove('open');
+    $('#ask-f').onsubmit = e => { e.preventDefault(); const v = $('#ask-q').value.trim(); if (v) { $('#ask-q').value = ''; askSend(v); } };
+    $('#ask-q').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); $('#ask-f').requestSubmit(); } };
+  }
+  box.classList.add('open');
+  if (q) askSend(q); else $('#ask-q').focus();
+}
+async function askSend(q) {
+  const log = $('#ask-log'), me = document.createElement('div'), ans = document.createElement('div');
+  me.className = 'msg me'; me.textContent = q; ans.className = 'msg ai'; ans.textContent = '…';
+  log.append(me, ans); log.scrollTop = log.scrollHeight;
+  if (!CLAUDE) { ans.textContent = "Claude n'est disponible que dans la version publiée sur claude.ai. Ici, posez la question dans la conversation."; return; }
+  const sys = `Tu es l'assistant de la plateforme personnelle d'investissement « Invest Outlook » d'Emile (investisseur français, profil offensif, horizon 2 ans minimum, compte-titres prioritaire, PEA en appoint). Réponds en français, de façon concise et structurée (court paragraphe puis points clés). Appuie-toi d'abord sur les données de la plateforme ci-dessous (datées) ; si tu utilises tes connaissances générales, dis-le et signale qu'elles peuvent être périmées. Sépare les faits, les hypothèses et ce qu'il faudrait vérifier. Tu ne donnes pas d'ordre d'achat ou de vente : tu éclaires la décision et rappelles les risques.\n\nDONNÉES DE LA PLATEFORME (JSON) :\n${JSON.stringify(pageContext()).slice(0, 60000)}`;
+  CHAT.push({role: 'user', content: q});
+  const msgs = CHAT.length === 1 ? [{role: 'user', content: sys + '\n\nQUESTION : ' + q}] : [{role: 'user', content: sys + '\n\nQUESTION : ' + CHAT[0].content}, ...CHAT.slice(1)];
+  try {
+    const r = await CLAUDE(msgs, {cache: false, modelTier: 'default', onText: ({text}) => { ans.textContent = text; log.scrollTop = log.scrollHeight; }});
+    ans.textContent = r.text; CHAT.push({role: 'assistant', content: r.text});
+  } catch (e) {
+    CHAT.pop();
+    ans.textContent = e && e.code === 'not_granted' ? "Accès à Claude refusé pour cette page." : e && e.code === 'rate_limited' ? 'Trop de questions d\'affilée : réessayez dans un instant.' : 'Réponse impossible pour le moment.';
+  }
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('#askbox')) $('#askbox').classList.remove('open'); });
+
+function alertBox(m) { const p = document.createElement('div'); p.className = 'card'; p.style.cssText = 'position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:300'; p.textContent = m; document.body.appendChild(p); setTimeout(() => p.remove(), 4000); }
+
+function notFound() { $('#main').innerHTML = header('Introuvable', 'Invest Outlook') + '<div class="empty card">Cette page n\'existe pas encore.</div>'; }
+
+function route() {
+  if (location.hash === '#search') { history.replaceState(null, '', '#/overview'); route(); setTimeout(() => $('#qm') && $('#qm').focus(), 60); return; }
+  const [, a, b, c] = (location.hash || '#/overview').split('/');
+  side();
+  if (a === 'co') company(b, c || 'apercu'); else if (a === 'news') newsPage(null); else if (a === 'portfolio') portfolio(); else if (a === 'strategie') strategy(); else if (a === 'deploiement') deploy(); else if (a === 'indice') indexPage(b); else if (a === 'opportunites') opps(b); else if (a === 'secteur') sectorPage(b); else overview();
+  const qm = $('#qm'); if (qm) bindSearch(qm);
+  window.scrollTo({top: 0, behavior: 'instant' in window ? 'instant' : 'auto'});
+}
+window.addEventListener('hashchange', route);
+window.addEventListener('resize', moveBub);
+route();
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "updated": "2026-12-02",
+  "note": "Généré par scripts/fetch_fx.py (taux de référence BCE). Valeurs initiales : Banque de France, INSEE, Xerfi.",
+  "EURUSD": {
+    "last": 1.0856,
+    "last_date": "2026-12-02",
+    "year_start": 1.1750,
+    "points": [
+      {"d": "2025-12-31", "v": 1.1750, "label": "Fin 2025"},
+      {"d": "2026-09-30", "v": 1.151, "label": "Sept. 26 (moy.)"},
+      {"d": "2026-10-15", "v": 1.12, "label": "Mi-oct. 26"},
+      {"d": "2026-11-26", "v": 1.0975, "label": "26 nov."},
+      {"d": "2026-11-30", "v": 1.0894, "label": "30 nov."},
+      {"d": "2026-12-02", "v": 1.0856, "label": "2 déc."}
+    ]
+  }
+}

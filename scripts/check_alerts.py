@@ -1,0 +1,63 @@
+"""Règles d'alerte du plan (data/plan.json) appliquées aux cours, puis notification ntfy.
+
+Lit : data/plan.json, data/prices.json, data/companies/*.json, data/alerts_sent.json
+Écrit : data/alerts_sent.json (pour ne pas notifier deux fois la même chose)
+Notifie : https://ntfy.sh/<NTFY_TOPIC> si le secret GitHub NTFY_TOPIC existe (app ntfy gratuite sur iPhone).
+Les alertes sur les communiqués (objectif abaissé) viendront avec la lecture automatique des communiqués AMF.
+"""
+import json
+import os
+import urllib.parse
+import urllib.request
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+SENT = DATA / "alerts_sent.json"
+
+
+def notify(title, body):
+    topic = os.environ.get("NTFY_TOPIC")
+    print(f"ALERTE — {title} : {body}")
+    if topic:
+        url = f"https://ntfy.sh/{topic}?" + urllib.parse.urlencode({"title": title, "tags": "chart_with_downwards_trend"})
+        urllib.request.urlopen(urllib.request.Request(url, data=body.encode("utf-8")), timeout=30)
+
+
+def main():
+    plan = json.loads((DATA / "plan.json").read_text(encoding="utf-8"))
+    prices = json.loads((DATA / "prices.json").read_text(encoding="utf-8"))["series"]
+    sent = json.loads(SENT.read_text(encoding="utf-8")) if SENT.exists() else {}
+    rules = {a["id"]: a for a in plan["alerts"]}
+    today = date.today().isoformat()
+    for co_file in (DATA / "companies").glob("*.json"):
+        co = json.loads(co_file.read_text(encoding="utf-8"))
+        s = prices.get(co["ticker"])
+        if not s:
+            continue
+        name, last = co["name"], s["last"]
+        found = []
+        m = s["monthly"]
+        if "drop_1m" in rules and len(m) > 1:
+            ch = (last / m[-2]["c"] - 1) * 100
+            if ch <= rules["drop_1m"]["threshold"]:
+                found.append(("drop_1m", f"{name} {ch:+.1f} % depuis la fin du mois précédent ({last} €)"))
+        low = s.get("low_52w")
+        if "low_52w" in rules and low and last <= low:
+            found.append(("low_52w", f"{name} clôture à {last} €, au plus bas sur 52 semaines"))
+        if "results" in rules:
+            for e in co.get("events", []):
+                days = (date.fromisoformat(e["date"]) - date.today()).days
+                if 0 <= days <= 7:
+                    found.append(("results", f"{name} : {e['label']} le {e['date']}"))
+        for rid, text in found:
+            key = f"{co['ticker']}:{rid}:{s['last_date'][:7] if rid != 'results' else text}"
+            if key not in sent:
+                notify(rules[rid]["label"], text)
+                sent[key] = today
+    SENT.write_text(json.dumps(sent, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

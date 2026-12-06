@@ -1,0 +1,43 @@
+{
+  "id": "SPX",
+  "name": "S&P 500",
+  "updated": "2026-12-06",
+  "manual_note": "Fiche saisie à la main à partir de sources de presse et de recherche (décembre 2026). Les rendements annuels avant 2025 sont des repères connus (variation de l'indice hors dividendes).",
+  "level": {"last": 7344.73, "date": "2026-11-30", "record": 7840, "record_when": "octobre 2026", "end_2025": 6845.50},
+  "headline": "Après une correction liée à l'IA, l'indice est moins cher qu'en début d'année, mais il dépend toujours d'une poignée de géants et de taux américains en hausse.",
+  "valuation": {"fwd_pe": 17.7, "fwd_pe_date": "5 nov. 2026", "fwd_pe_5y": 19.8, "fwd_pe_10y": 19.1, "fwd_pe_early_2026": 22, "source": "FactSet, 9 novembre 2026"},
+  "annual": [
+    {"y": 2019, "v": 28.9}, {"y": 2020, "v": 16.3}, {"y": 2021, "v": 26.9}, {"y": 2022, "v": -19.4},
+    {"y": 2023, "v": 24.2}, {"y": 2024, "v": 23.3}, {"y": 2025, "v": 16.4}, {"y": 2026, "v": 7.3, "ytd": true}
+  ],
+  "drawdowns": [
+    {"when": "2000-2002", "v": -49, "why": "Bulle internet"},
+    {"when": "2007-2009", "v": -57, "why": "Crise financière"},
+    {"when": "Février-mars 2020", "v": -34, "why": "Covid"},
+    {"when": "2022", "v": -25, "why": "Inflation, hausse des taux"},
+    {"when": "Oct.-nov. 2026", "v": -10, "why": "Repli des valeurs IA, Fed qui remonte ses taux"}
+  ],
+  "targets_2027": [
+    {"who": "JP Morgan", "v": 8200}, {"who": "Wells Fargo", "v": 8200}, {"who": "UBS Wealth Mgmt", "v": 8200}, {"who": "Bank of America", "v": 8200},
+    {"who": "Seaport", "v": 8400}, {"who": "Société Générale", "v": 8500}, {"who": "Goldman Sachs", "v": 8700}, {"who": "Morgan Stanley", "v": 8700},
+    {"who": "Barclays", "v": 8700}, {"who": "UBS Global Research", "v": 8900}, {"who": "Deutsche Bank", "v": 9000}, {"who": "Jefferies", "v": 9000}
+  ],
+  "targets_avg": 8591,
+  "targets_source": "Reuters (1er déc. 2026), Bloomberg, Yahoo Finance, Investing.com",
+  "why_up_past": [
+    "Bénéfices en forte hausse : la croissance attendue des bénéfices 2026 est passée d'environ 13 % en début d'année à 29 % (Jefferies).",
+    "Investissements massifs dans l'IA et les data centers : environ la moitié de la croissance des bénéfices 2026 viendrait des bénéficiaires de l'infrastructure IA (Goldman Sachs).",
+    "Quatrième année de hausse d'affilée ; environ +120 % depuis fin 2022 et le lancement de ChatGPT (Goldman Sachs, via Reuters)."
+  ],
+  "bull": [
+    "La valorisation a déjà fondu : PER à 12 mois de 17,7 début novembre contre environ 22 en début d'année, sous ses moyennes 5 et 10 ans (FactSet).",
+    "Les bénéfices continuent de monter : UBS attend +18 % en 2027 et +14 % en 2028 ; selon UBS, une baisse de valorisation d'environ 20 % comme cette année a historiquement préparé de bonnes années.",
+    "Consensus des grandes banques : environ 8 600 points fin 2027, soit environ +17 % (moyenne Reuters)."
+  ],
+  "bear": [
+    "Taux américains en hausse : la Fed a remonté ses taux en septembre 2026 et les taux longs sont au plus haut depuis plus de 20 ans, ce qui pèse sur les valorisations.",
+    "Une valorisation qui baisse annonce parfois des bénéfices en baisse : selon Capital Economics, quand le PER à 12 mois recule d'au moins 20 %, la probabilité d'une baisse d'au moins 10 % des prévisions de bénéfices dans l'année fait plus que doubler.",
+    "Concentration et dépendance à l'IA : les 10 premières lignes pèsent près de 40 % de l'indice ; une pause des chantiers de data centers est citée par UBS comme risque clé pour 2028."
+  ],
+  "for_euro_investor": "Vous achetez un actif en dollars : une baisse de l'euro (de 1,175 à 1,086 $ cette année) a ajouté environ 8 % de performance en euros ; une remontée de l'euro ferait l'inverse."
+}

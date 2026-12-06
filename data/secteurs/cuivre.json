@@ -1,0 +1,80 @@
+{
+  "id": "cuivre",
+  "name": "Cuivre",
+  "updated": "2026-12-06",
+  "eyebrow": "Secteur · métaux de base",
+  "headline": "Le cuivre a été vendu avec l'IA, pas à cause de ses propres chiffres : les mineurs sont revenus à leur valorisation moyenne alors que l'offre minière recule. L'opportunité est réelle si le déficit se confirme ; le piège, ce sont les stocks qui remontent hors de Chine.",
+  "insight": [
+    {"dir": "down", "text": "Novembre historique : le cuivre a connu sa plus forte baisse mensuelle depuis 15 ans, et les 11 plus gros mineurs ont perdu environ 186 Md$ (−20 %) en un mois."},
+    {"dir": "up", "text": "Les mineurs ne sont plus chers : environ 7,7 fois l'EBITDA 2026 au prix spot (moyenne 3 ans : 7,6) et 1,03 fois leur valeur d'actifs contre 1,43 en moyenne (Scotiabank)."},
+    {"dir": "up", "text": "L'offre minière recule : production mondiale −1,1 % au premier semestre (ICSG), Freeport et Codelco en baisse à deux chiffres."},
+    {"dir": "down", "text": "Mais les stocks LME remontent : 347 525 t, +35 % depuis mi-octobre, et les stocks des bourses dépassent 1 Mt au total."}
+  ],
+  "tiles": [
+    {"l": "Cuivre LME 3 mois", "v": "12 343 $/t", "s": "5 déc. · +4 % sur la semaine", "dir": "up"},
+    {"l": "Record de septembre", "v": "14 875 $/t", "s": "−17 % depuis", "dir": "down"},
+    {"l": "Stocks LME", "v": "347 525 t", "s": "+35 % depuis mi-octobre", "dir": "down"},
+    {"l": "Stocks Chine", "v": "≈ 50 000 t", "s": "bas · prime Yangshan ≈ 405 $/t", "dir": "up"},
+    {"l": "Mineurs : EV/EBITDA 2026", "v": "7,7×", "s": "moyenne 3 ans 7,6×", "dir": "flat"},
+    {"l": "Mineurs : prix / actifs", "v": "1,03×", "s": "moyenne 3 ans 1,43×", "dir": "up"}
+  ],
+  "why_lag": [
+    "Un mineur gagne sur les tonnes vendues, pas sur le prix affiché : Freeport a vu son prix réalisé grimper mais ses ventes chuter d'environ 30 % au T2 pendant la remise en route de Grasberg.",
+    "Les coûts montent aussi (diesel, teneurs en baisse) et plusieurs objectifs ont été revus en baisse (Antofagasta 2026 et 2027).",
+    "Le cuivre est devenu un « trade IA » : quand les fonds ont vendu l'IA, ils ont vendu le cuivre et les mineurs avec, quelle que soit la demande physique.",
+    "Les droits de douane américains ont gonflé artificiellement les stocks aux États-Unis : la demande « visible » a été en partie du stockage de précaution."
+  ],
+  "scenarios": {
+    "horizon": "d'ici août 2027 (8 mois)",
+    "items": [
+      {"id": "up", "name": "Ça repart fort", "range": "retour vers 14 000-15 600 $/t", "miners": "Mineurs : effet de levier, Freeport gagne environ 390 M$ d'EBITDA annuel par 10 cents de hausse par livre", "drivers": [
+        "Le déficit hors États-Unis se confirme : Goldman l'estime à 950 000 t en 2026 et 220 000 t en 2027, et vise 15 400 $/t en moyenne 2027 (15 600 $ en décembre 2027).",
+        "Nouvelles ruptures d'offre (Grasberg, Chili, Afrique) alors que les stocks chinois sont déjà bas.",
+        "Les résultats de janvier rassurent sur les dépenses IA et data centers ; la Fed arrête de monter ses taux.",
+        "Décision américaine sur les droits de douane du cuivre raffiné qui relance la prime COMEX."
+      ], "signals": ["Stocks LME qui repassent sous 250 000 t", "Prime de Yangshan qui reste au-dessus de 300 $/t", "Objectifs de production 2027 des mineurs revus en baisse"]},
+      {"id": "flat", "name": "Ça reste stable", "range": "≈ 12 000-13 500 $/t", "miners": "Mineurs : remontée lente avec les volumes (Grasberg) et les dividendes", "drivers": [
+        "Scénario central de plusieurs analystes : déficit qui persiste sans pénurie, prix élevé par rapport à l'historique.",
+        "Le consensus Reuters de juillet attendait environ 13 059 $/t en moyenne 2027.",
+        "Demande chinoise stable, offre africaine en hausse qui compense la baisse des teneurs."
+      ], "signals": ["Stocks LME stables entre 250 000 et 350 000 t", "Prix qui oscille autour de 12 000-13 000 $"]},
+      {"id": "down", "name": "Ça continue de baisser", "range": "vers 10 000-11 000 $/t", "miners": "Mineurs : nouvelle baisse plus forte que le métal (effet de levier inverse)", "drivers": [
+        "L'ICSG prévoit un marché du cuivre raffiné en excédent jusqu'en 2027 ; le scénario « excédent » de Goldman place le cuivre entre 10 000 et 11 000 $/t.",
+        "Les stocks LME continuent de monter et la demande liée aux data centers déçoit.",
+        "Dollar fort, Fed restrictive, demande « quasi récessive » évoquée à l'Asia Copper Week.",
+        "Les fonds restent vendeurs (positions courtes de grands gérants)."
+      ], "signals": ["Stocks LME au-dessus de 400 000 t", "Prime chinoise qui s'effondre", "Révisions en baisse des dépenses IA en janvier"]}
+    ],
+    "note": "Aucune probabilité fiable n'existe : les scénarios servent à savoir quoi surveiller. Les signaux de chaque scénario sont suivis dans le tableau de risque."
+  },
+  "risk": {
+    "level": "élevé",
+    "summary": "Risque élevé à court terme (volatilité, positionnement des fonds), mais valorisations des mineurs redevenues raisonnables : un profil adapté aux achats par tranches, pas à un achat en une fois.",
+    "signals": [
+      {"name": "Stocks LME", "status": "alert", "value": "347 525 t, +35 % depuis mi-octobre"},
+      {"name": "Stocks totaux des bourses", "status": "alert", "value": "plus de 1 Mt (gonflés par les droits de douane américains)"},
+      {"name": "Physique en Chine", "status": "ok", "value": "stocks ≈ 50 000 t, prime d'importation ≈ 405 $/t"},
+      {"name": "Offre minière", "status": "ok", "value": "production −1,1 % au S1, objectifs revus en baisse"},
+      {"name": "Valorisation des mineurs", "status": "ok", "value": "EV/EBITDA dans la moyenne, prix/actifs sous la moyenne"},
+      {"name": "Positionnement des fonds", "status": "watch", "value": "cuivre traité comme un actif IA : sensible aux ventes sur la tech"},
+      {"name": "Dollar et taux", "status": "watch", "value": "dollar fort et Fed restrictive pèsent sur les métaux"},
+      {"name": "Prévisions officielles", "status": "watch", "value": "Goldman haussier, ICSG en excédent : désaccord fort"}
+    ]
+  },
+  "forecasts": [
+    {"who": "Goldman Sachs (déc. 2027)", "v": 15600},
+    {"who": "Goldman Sachs (moy. 2027)", "v": 15400},
+    {"who": "Consensus Reuters (moy. 2027)", "v": 13059},
+    {"who": "Cochilco (moy. 2027)", "v": 11244},
+    {"who": "Goldman, scénario excédent", "v": 10500}
+  ],
+  "forecast_spot": 12343,
+  "players": [
+    {"name": "Freeport-McMoRan", "ticker": "FCX", "note": "Le plus gros coté ; volumes en reprise avec Grasberg ; −26 % en novembre.", "status": "à creuser"},
+    {"name": "Southern Copper", "ticker": "SCCO", "note": "Le plus cher du secteur, production 2026 en baisse ; −16 % en novembre ; analystes majoritairement vendeurs.", "status": "piège possible"},
+    {"name": "Teck Resources", "ticker": "TECK", "note": "Bilan solide ; parmi les moins chers à l'été (7,5× l'EBITDA).", "status": "à suivre"},
+    {"name": "Antofagasta", "ticker": "ANTO", "note": "Cuivre chilien pur ; objectifs revus en baisse, coûts en hausse.", "status": "à suivre"},
+    {"name": "ETF Global X Copper Miners", "ticker": "COPX", "note": "Panier de mineurs ; −14,8 % en novembre. La façon la plus simple d'acheter le secteur par tranches.", "status": "à creuser"}
+  ],
+  "sources": ["ScrapMonster / Reuters (1-2 déc. 2026)", "BigMint (5 déc. 2026)", "SMM (4 déc. 2026)", "Scotiabank via The Globe and Mail (nov. 2026)", "24/7 Wall St. (30 nov. 2026)", "Skillings, Canadian Mining Report, Discovery Alert (Goldman, ICSG)", "Investing.com (été 2026)", "MINING.COM"]
+}

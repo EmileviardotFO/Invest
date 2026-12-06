@@ -1,0 +1,56 @@
+"""Embarque les données dans le site.
+
+Lit : data/universe.json, data/prices.json, data/fx.json, data/news.json, data/plan.json, data/instruments.json, data/companies/*.json
+Écrit : docs/index.html (contenu de <script id="seed">), sans toucher au reste de la page.
+Lancer : python3 scripts/build_site.py
+"""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+PAGE = ROOT / "docs" / "index.html"
+
+
+def load(name):
+    return json.loads((DATA / name).read_text(encoding="utf-8"))
+
+
+def main():
+    seed = {
+        "universe": load("universe.json"),
+        "prices": load("prices.json"),
+        "fx": load("fx.json"),
+        "news": load("news.json"),
+        "plan": load("plan.json"),
+        "instruments": load("instruments.json"),
+        "opportunites": [
+            json.loads(p.read_text(encoding="utf-8"))
+            for p in sorted((DATA / "opportunites").glob("*.json"), reverse=True)
+        ],
+        "secteurs": {
+            p.stem: json.loads(p.read_text(encoding="utf-8"))
+            for p in sorted((DATA / "secteurs").glob("*.json"))
+        },
+        "indices": {
+            p.stem: json.loads(p.read_text(encoding="utf-8"))
+            for p in sorted((DATA / "indices").glob("*.json"))
+        },
+        "companies": {
+            p.stem: json.loads(p.read_text(encoding="utf-8"))
+            for p in sorted((DATA / "companies").glob("*.json"))
+        },
+    }
+    blob = json.dumps(seed, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    html = PAGE.read_text(encoding="utf-8")
+    pat = re.compile(r'(<script id="seed" type="application/json">)(.*?)(</script>)', re.S)
+    if not pat.search(html):
+        raise SystemExit("Bloc seed introuvable dans docs/index.html")
+    html = pat.sub(lambda m: m.group(1) + blob + m.group(3), html, count=1)
+    PAGE.write_text(html, encoding="utf-8")
+    print(f"Site mis à jour : {len(blob) // 1024} Ko de données embarquées")
+
+
+if __name__ == "__main__":
+    main()

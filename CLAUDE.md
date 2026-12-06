@@ -1,0 +1,87 @@
+# Invest Outlook — consignes pour Claude
+
+Lire ce fichier avant toute modification. Il fait foi pour l'architecture et les conventions.
+
+## Ce qu'est le projet
+
+Plateforme personnelle de suivi des investissements d'Emile, sœur de Salmon Outlook (même architecture, même
+charte). Pas de transactions : on suit, on comprend, on anticipe.
+
+Objectifs :
+- budget d'épargne d'environ 2 500 € par mois ; un socle régulier sur un ETF S&P 500 éligible PEA (100 à 300 €),
+  le reste en sélection d'actions et, plus tard, d'autres produits (ETF, obligations, crypto) ;
+- stratégie fixée sur un an, positions tenues au moins 2 ans, perspectives suivies sur 4 à 5 ans
+  (résultats, objectifs, effet sur le cours) ;
+- **distinguer une baisse structurelle d'une baisse passagère** : chaque fiche sépare les fondamentaux
+  (ventes, objectifs, carnet, dette) du cours, avec des règles d'alerte explicites ;
+- être notifié (ntfy) quand une règle se déclenche, ou qu'une publication approche.
+
+Philosophie, comme pour le saumon : tout automatique, gratuit (aucune API payante), passages calés sur l'utile
+(un passage par soir de bourse).
+
+## Confidentialité — règle absolue
+
+Dépôt **public** (GitHub Pages gratuit). Jamais de montants détenus, prix de revient, numéros de compte ni rien
+de personnel dans le code, les données ou les commits. La carte « Ma position » enregistre la saisie dans le
+navigateur (localStorage) uniquement. Les clés vont dans les secrets GitHub (`NTFY_TOPIC`).
+
+## Architecture
+
+```
+sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts/build_site.py ──> docs/index.html
+ (Yahoo/yfinance,       (un script par source)                (embarque les données       (site + app PWA)
+  BCE, Google News)                                            dans <script id="seed">)
+```
+
+- `data/universe.json` (manuel) : ce qu'on suit, par catégorie, avec éligibilité PEA. Ajouter une ligne suffit
+  pour que le cours et les news arrivent au prochain passage. `"page": true` = fiche complète.
+- `data/companies/<ticker>.json` (manuel pour l'instant) : fiche société — profil, thèse, diagnostic
+  (signaux ok / watch / alert + règle), valorisation, CA annuel et trimestriel, objectifs, agenda.
+- `data/plan.json` (manuel) : budget, piliers, règles d'alerte.
+- `data/prices.json`, `data/fx.json`, `data/news.json` : générés. On corrige le script, pas le JSON.
+  On ne supprime jamais l'historique collecté.
+- `docs/index.html` : un seul fichier, interface en français, adresse `#/overview`, `#/co/<ticker>/<onglet>`
+  (apercu, cours, activite, resultats, news, fiche), `#/news`. Recherche `/` dans tout (valeurs, chiffres, CA,
+  régions, news, agenda). `sw.js` + `manifest.webmanifest` = app installable : changer `VERSION` dans `sw.js`
+  quand la liste `SHELL` change.
+- `.github/workflows/update.yml` : lundi-vendredi 17:41 UTC, puis commit des données.
+
+## Pages privées (rien dans le dépôt)
+
+- `#/portfolio` : import de l'export CSV Trade Republic (Service → Relevés de compte → Export des transactions),
+  lu dans le navigateur. Seules les opérations d'investissement sont gardées (localStorage `io-tx`) ; dépenses
+  carte et virements jamais conservés. Cours : pipeline, sinon `data/instruments.json` (prix de référence
+  datés), sinon saisie (`io-man`). Obligations valorisées en % du nominal, converties via EUR/USD.
+- `#/strategie` : budget mensuel et poches (profil offensif par défaut, `PROFILES` dans la page), règles de
+  seuil (cours ou écart à la moyenne 200 jours) qui modifient le montant du mois ; garde-fou « fondamentaux » pour
+  les actions (diagnostic de la fiche) ; réserve d'opportunité. Réglages dans `io-strat`, `io-reserve`.
+  Hypothèse de travail : résident fiscal français ; compte-titres prioritaire, PEA alimenté à petite dose.
+
+- `#/deploiement` : placer un capital (part immédiate globale ou par poche, reste sur 1 à 12 mois, répartition
+  par poche) ; une règle de baisse déclenchée avance une tranche, une règle d'excès en repousse une partie ; échéance
+  ferme. Réglages dans `io-deploy`.
+- `#/indice/<id>` : fiche indice depuis `data/indices/<id>.json` (pourquoi il a monté, pourquoi il monterait /
+  baisserait, historique annuel, grandes baisses, objectifs des banques, effet change). Premier : SPX.
+
+- `#/opportunites/<AAAA-MM>` : rubrique mensuelle (`data/opportunites/*.json`, la plus récente en premier) :
+  thèmes (IA, cuivre, saumon…), sociétés classées « à creuser / à suivre / piège possible », poche dividendes avec
+  calculette de revenu. Une tâche planifiée (le 1er du mois, 7 h 37 heure des Féroé) ajoute l'édition directement
+  dans l'artifact claude.ai (clé `opportunites` du seed) : avant de republier depuis ce dépôt, récupérer les
+  éditions ajoutées dans l'artifact et les enregistrer dans `data/opportunites/`, sinon elles seraient écrasées.
+- Claude intégré : bouton « Demander à Claude » (capacité `sample` de l'artifact), qui envoie le contexte de la page,
+  le portefeuille et la stratégie du navigateur. Absent sur GitHub Pages (pas de capacité), le bouton s'y masque.
+
+## Charte (reprise de Salmon Outlook)
+
+Fond Sand `#ebe4d6`, cartes `rgba(251,247,239,.95)`, filets `#dbd0bd`. Encre propre à la plateforme :
+bleu pétrole `#1d4f6e` (le vert reste au saumon). Hausse `#17754f`, baisse `#a53f1a`. Polices Inter Tight
+(titres, chiffres) + Inter. Barres de préférence (y compris performances mensuelles) ; exception : le cours
+lui-même en courbe. Survol = lecture du chiffre. Blocs teintés par sujet (société, devise, actualités, agenda).
+
+## Prochaines étapes
+
+1. Lecture automatique des communiqués AMF (open data DILA) pour mettre à jour CA, objectifs et alertes
+   « objectif abaissé » sans saisie.
+2. Fiches complètes pour les concurrents (Legrand, ABB, Siemens, Eaton) et un ETF S&P 500 PEA.
+3. Page « Stratégie annuelle » : répartition du budget, versements mois par mois.
+4. Crypto (BTC, ETH) via Yahoo.

@@ -1,0 +1,72 @@
+{
+  "edition": "2026-12",
+  "title": "Opportunités · décembre 2026",
+  "published": "2026-12-06",
+  "intro": "Mois de forte baisse sur tout ce qui touche à l'IA : puces, stockage, cuivre. Les valorisations ont fondu, mais une valorisation basse peut aussi annoncer des bénéfices en baisse. Chaque société est classée « à creuser », « à suivre » ou « piège possible ».",
+  "method": "Sélection à partir de la presse financière et des études publiées dans le mois ; chiffres datés et sourcés. Une ligne ici n'est pas une recommandation d'achat : c'est un dossier à ouvrir.",
+  "themes": [
+    {
+      "id": "ia",
+      "name": "IA : matériel et logiciel après la purge",
+      "verdict": "Le marché fait payer le doute sur la rentabilité des dépenses IA : les multiples sont au plus bas depuis des années.",
+      "context": [
+        "Le 4 décembre, le Nasdaq a perdu 2,4 % et l'indice des semi-conducteurs 6,4 % après des informations sur un ralentissement de la croissance du chiffre d'affaires d'OpenAI (GuruFocus).",
+        "La question centrale n'est pas la demande actuelle mais le retour sur les centaines de milliards investis dans les data centers."
+      ],
+      "items": [
+        {"name": "Nvidia", "ticker": "NVDA", "segment": "Puces IA (GPU)", "status": "à creuser", "price": "138,81 $ (4 déc.)", "metric": "PER 12 mois ≈ 8 à 9 ; médiane 5 ans du PER publié ≈ 54", "why_cheap": "Doute sur la pérennité des dépenses IA, crise de gouvernance (départ puis retour du dirigeant), report possible d'un dépôt trimestriel.", "why_up": "Toujours le leader de l'infrastructure IA ; si les bénéfices attendus tiennent, le multiple actuel est historiquement bas.", "risk": "Un PER très bas peut signifier que le marché anticipe une forte baisse des bénéfices : à surveiller aux prochains résultats."},
+        {"name": "Micron", "ticker": "MU", "segment": "Mémoire (HBM, DRAM)", "status": "à creuser", "price": "−21 % sur 3 mois", "metric": "PER 12 mois ≈ 3,9", "why_cheap": "La mémoire est le segment le plus cyclique : le marché price un retournement.", "why_up": "La mémoire haut débit est indispensable aux puces IA ; les objectifs d'analystes sont très au-dessus du cours.", "risk": "Cycle mémoire : les bénéfices peuvent chuter vite si les clients réduisent leurs commandes."},
+        {"name": "Western Digital", "ticker": "WDC", "segment": "Stockage", "status": "à suivre", "price": "−39 % sur 3 mois", "metric": "PER 12 mois ≈ 10", "why_cheap": "Même mouvement que la mémoire : peur d'un ralentissement des data centers.", "why_up": "Les données générées par l'IA doivent être stockées ; valorisation redevenue modeste.", "risk": "Activité cyclique et concurrentielle."},
+        {"name": "Salesforce", "ticker": "CRM", "segment": "Logiciel d'entreprise", "status": "à creuser", "price": "+11 % sur 3 mois", "metric": "PER 12 mois ≈ 12,6", "why_cheap": "Le marché doute que les éditeurs de logiciels captent la valeur de l'IA face aux modèles eux-mêmes.", "why_up": "Monétise l'IA par ses logiciels, sans dépendre des dépenses en matériel ; seule de cette liste en hausse sur 3 mois.", "risk": "Croissance plus lente ; concurrence des agents IA."},
+        {"name": "ServiceNow", "ticker": "NOW", "segment": "Logiciel d'entreprise", "status": "à suivre", "price": "−18 % sur 3 mois", "metric": "PER 12 mois ≈ 26", "why_cheap": "Recul avec tout le secteur logiciel.", "why_up": "Qualité élevée, l'IA renforce ses outils d'automatisation.", "risk": "Reste cher comparé aux autres : la baisse peut continuer."},
+        {"name": "Super Micro Computer", "ticker": "SMCI", "segment": "Serveurs IA", "status": "piège possible", "price": "≈ 25 $", "metric": "PER 12 mois ≈ 3", "why_cheap": "Exposition directe aux serveurs IA, mais doutes sur la rentabilité.", "why_up": "Si la demande de serveurs tient, la valorisation est extrêmement basse.", "risk": "Un multiple de 3 signale une forte défiance (rentabilité, gouvernance) : le moins cher n'est pas le plus sûr."}
+      ],
+      "sources": ["GuruFocus (4 déc. 2026)", "Yahoo Finance (nov. 2026)", "Motley Fool (2 déc. 2026)", "Foreign Policy Journal (3 déc. 2026)"]
+    },
+    {
+      "id": "cuivre",
+      "name": "Cuivre : pourquoi les mineurs n'ont pas suivi",
+      "verdict": "Un prix du cuivre élevé ne suffit pas : le mineur gagne sur les tonnes qu'il vend, après des coûts qui montent aussi.",
+      "context": [
+        "Production en baisse : selon l'ICSG, la production mondiale a reculé de 1,1 % au premier semestre ; Freeport et Codelco ont subi des baisses à deux chiffres.",
+        "Freeport : prix réalisé en forte hausse au T2, mais ventes en baisse d'environ 30 % pendant la remise en route de Grasberg. Antofagasta a abaissé ses objectifs 2026 après des intempéries à Los Pelambres.",
+        "Coûts en hausse (diesel) et objectifs 2027 décevants chez Antofagasta.",
+        "Le cuivre s'est retrouvé dans le « trade IA » : en novembre, il a perdu près de 19 % et les grands mineurs environ 145 milliards de dollars de capitalisation, emportés avec les valeurs IA."
+      ],
+      "items": [
+        {"name": "Freeport-McMoRan", "ticker": "FCX", "segment": "Cuivre, or", "status": "à suivre", "price": "en forte hausse sur 2026 avant novembre", "metric": "ventes 2026 ≈ 1,4 Mt de cuivre", "why_cheap": "Volumes pénalisés par Grasberg ; chute de novembre avec le cuivre.", "why_up": "Le plus gros coté ; profitera à plein du retour des volumes si le prix tient.", "risk": "Dépend du prix du cuivre et de droits de douane américains encore incertains."},
+        {"name": "Antofagasta", "ticker": "ANTO", "segment": "Cuivre (Chili)", "status": "à suivre", "price": "en baisse sur 2026", "metric": "objectif 2026 abaissé à 625-655 kt", "why_cheap": "Objectifs revus en baisse, coûts en hausse, grève à Centinela (terminée).", "why_up": "Pure exposition au cuivre ; la grève est résolue.", "risk": "Exécution opérationnelle : c'est là que le cours a déçu, pas sur le prix du métal."}
+      ],
+      "takeaway": "Votre intuition sur la demande était juste ; ce qui a manqué, ce sont les volumes et les coûts. Pour profiter de la thèse cuivre, il faut surveiller les tonnes produites et le coût par tonne, pas seulement le prix du métal.",
+      "sources": ["MINING.COM", "RBC via Yahoo Finance (août 2026)", "Investment House (oct. 2026)", "ScrapMonster (26 nov. 2026)"]
+    },
+    {
+      "id": "saumon",
+      "name": "Saumon : pourquoi Mowi et SalMar restent sages",
+      "verdict": "Les éleveurs progressent, mais l'État norvégien prend une grosse part de la hausse, et la rareté du poisson est déjà dans le prix.",
+      "context": [
+        "Impôt sur la rente : 25 % sur les bénéfices de l'élevage en mer en Norvège, en plus de l'impôt sur les sociétés de 22 % (rapport T2 de SalMar). Une hausse du prix du saumon se transforme beaucoup moins en bénéfice net qu'avant 2023.",
+        "La rareté est déjà payée : SalMar a racheté 70 % de Måsøval pour environ 311 NOK par kilo de production attendue (SEB). Le marché valorise depuis longtemps les licences limitées.",
+        "Mowi : chiffre d'affaires record au T2 2026 (1,6 Md€), avec des prix +6 %, des volumes +13 % et des coûts −3,5 % ; pourtant le titre est resté entre 179 et 246 NOK sur un an.",
+        "Valorisation déjà normale : PER 12 mois d'environ 16 pour Mowi (Yahoo Finance)."
+      ],
+      "items": [
+        {"name": "Mowi", "ticker": "MOWI.OL", "segment": "Saumon, intégré", "status": "à suivre", "price": "≈ 229 NOK (2 déc.)", "metric": "PER 12 mois ≈ 16 ; dividende trimestriel", "why_cheap": "Pas cher, mais pas décoté : la croissance est taxée et cyclique.", "why_up": "Volumes en hausse et coûts en baisse ; seul acteur présent dans tous les grands bassins.", "risk": "Prix spot volatils, biologie, fiscalité norvégienne."},
+        {"name": "SalMar", "ticker": "SALM.OL", "segment": "Saumon, Norvège", "status": "à suivre", "price": "≈ 576 NOK", "metric": "objectif 2026 ≈ 350 kt", "why_cheap": "Valorisation déjà élevée par kilo produit.", "why_up": "Croissance externe (Måsøval) et offshore à plus long terme.", "risk": "Fortement exposé à la fiscalité norvégienne."}
+      ],
+      "takeaway": "Vous connaissez ce marché mieux que les analystes : c'est un avantage pour repérer les moments où le cours décroche des fondamentaux (prix spot, biomasse). Salmon Outlook peut servir de signal pour cette poche.",
+      "sources": ["SalMar, rapport T2 2026", "Europe Capital News (nov. 2026)", "ad-hoc-news (oct. 2026)", "Yahoo Finance, Morningstar (déc. 2026)"]
+    }
+  ],
+  "dividend": {
+    "title": "Poche dividendes : un revenu annuel",
+    "intro": "Objectif : toucher chaque année un peu de liquidité, réinvestie ou non. La voie la plus simple et la plus diversifiée est un ETF mondial à dividendes élevés qui distribue chaque trimestre.",
+    "items": [
+      {"name": "Vanguard FTSE All-World High Dividend Yield (Dist)", "ticker": "VHYL", "isin": "IE00B8GKDB10", "yield": 2.5, "ter": 0.29, "freq": "trimestriel", "note": "Plus de 2 000 sociétés dans le monde ; rendement affiché entre 2,4 et 2,9 % selon les sources."},
+      {"name": "Obligation McDonald's 5,15 % 2052 (déjà détenue)", "ticker": "—", "yield": 5.15, "freq": "semestriel", "note": "Coupon d'environ 485 $ par an sur votre nominal ; déjà une source de revenu."},
+      {"name": "Mowi", "ticker": "MOWI.OL", "yield": null, "freq": "trimestriel", "note": "Dividende trimestriel, variable avec le prix du saumon."}
+    ],
+    "tax_note": "Au compte-titres, chaque dividende est imposé au prélèvement forfaitaire l'année où il est versé ; dans le PEA, seulement à la sortie (prélèvements sociaux après 5 ans).",
+    "sources": ["Vanguard (fiches VHYL, nov. 2026)", "TradingView, StockAnalysis"]
+  }
+}

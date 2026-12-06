@@ -1,0 +1,42 @@
+{
+  "note": "Cadre du plan d'épargne. Dépôt public : aucun montant personnel ici (budget, montants par poche, positions) — ils se règlent dans la page Stratégie et restent dans le navigateur.",
+  "horizon": "Au moins 2 ans par position, perspectives suivies sur 4 à 5 ans",
+  "review": "Stratégie revue chaque année, point chaque mois",
+  "pillars": [
+    {
+      "name": "Profil offensif",
+      "desc": "Horizon long, argent non nécessaire à court terme : priorité aux actions et à la crypto"
+    },
+    {
+      "name": "Ajustement mensuel",
+      "desc": "Chaque poche a un montant de base et des règles de seuil : on accélère sur les baisses passagères, on ralentit sur les excès"
+    },
+    {
+      "name": "Garde-fou",
+      "desc": "Pour une action, on n'accélère sur une baisse que si les fondamentaux restent solides (diagnostic de la fiche)"
+    },
+    {
+      "name": "Enveloppes",
+      "desc": "Compte-titres en priorité ; PEA alimenté à petite dose (S&P 500)"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "drop_1m",
+      "label": "Baisse de plus de 10 % sur un mois",
+      "threshold": -10
+    },
+    {
+      "id": "low_52w",
+      "label": "Clôture sous le plus bas 52 semaines"
+    },
+    {
+      "id": "guidance_cut",
+      "label": "Objectif annuel abaissé (communiqué)"
+    },
+    {
+      "id": "results",
+      "label": "Publication de résultats dans les 7 jours"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "updated": "2026-12-06",
+  "note": "Fiches produits publiques (ISIN → cotation). Aucune quantité, aucun montant détenu ici. Les prix de référence servent tant que le pipeline n'a pas tourné ; les fonds Amundi (VL quotidienne) restent en prix de référence.",
+  "items": {
+    "FR0000121972": {
+      "ticker": "SU.PA",
+      "name": "Schneider Electric",
+      "kind": "Action",
+      "expo": "Industrie · France / monde",
+      "ccy": "EUR",
+      "ref": 231.3,
+      "ref_date": "2026-12-04",
+      "ref_src": "Zonebourse"
+    },
+    "IE00BFMXXD54": {
+      "ticker": "VUAA.DE",
+      "name": "Vanguard S&P 500 (Acc)",
+      "kind": "ETF",
+      "expo": "Actions USA (S&P 500)",
+      "ccy": "USD",
+      "ter": 0.07,
+      "ref": 131.5,
+      "ref_date": "2026-12-04",
+      "ref_src": "estimation (cours USD extraETF ÷ EUR/USD)"
+    },
+    "IE00B5BMR087": {
+      "ticker": "SXR8.DE",
+      "name": "iShares Core S&P 500 (Acc)",
+      "kind": "ETF",
+      "expo": "Actions USA (S&P 500)",
+      "ccy": "USD",
+      "ter": 0.07,
+      "ref": 754.4,
+      "ref_date": "2026-12-04",
+      "ref_src": "eToro"
+    },
+    "FR0011871128": {
+      "ticker": "PSP5.PA",
+      "name": "Amundi PEA S&P 500 (Acc)",
+      "kind": "ETF",
+      "expo": "Actions USA (S&P 500)",
+      "ccy": "USD",
+      "ter": 0.15,
+      "ref": 58.68,
+      "ref_date": "2026-11-27",
+      "ref_src": "Boursorama"
+    },
+    "IE00BGV5VN51": {
+      "ticker": "XAIX.DE",
+      "name": "Xtrackers IA & Big Data (Acc)",
+      "kind": "ETF",
+      "expo": "Actions tech mondiales (IA)",
+      "ccy": "USD",
+      "ter": 0.35,
+      "ref": 209.33,
+      "ref_date": "2026-12-04",
+      "ref_src": "TradingView"
+    },
+    "FR0010093682": {
+      "ticker": null,
+      "name": "Amundi Europe Monde D",
+      "kind": "Fonds",
+      "expo": "Actions Europe (grandes cap.)",
+      "ccy": "EUR",
+      "ter": 1.54,
+      "ref": 67.56,
+      "ref_date": "2026-11-09",
+      "ref_src": "Boursorama (VL)"
+    },
+    "FR0000944696": {
+      "ticker": null,
+      "name": "Amundi Actions France Select P (C)",
+      "kind": "Fonds",
+      "expo": "Actions France",
+      "ccy": "EUR",
+      "ref": 93.84,
+      "ref_date": "2026-12-04",
+      "ref_src": "ABC Bourse (VL)"
+    },
+    "BTC": {
+      "ticker": "BTC-EUR",
+      "name": "Bitcoin",
+      "kind": "Crypto",
+      "expo": "Crypto",
+      "ccy": "USD",
+      "ref": 55500,
+      "ref_date": "2026-12-06",
+      "ref_src": "Boursorama / Bitpanda"
+    },
+    "FO0000000179": {
+      "ticker": "BAKKA.OL",
+      "name": "Bakkafrost",
+      "kind": "Action",
+      "expo": "Saumon · Féroé",
+      "ccy": "NOK"
+    },
+    "IE00B8GKDB10": {
+      "ticker": "VHYL.AS",
+      "name": "Vanguard All-World High Dividend (Dist)",
+      "kind": "ETF",
+      "expo": "Actions monde · dividendes",
+      "ccy": "USD",
+      "ter": 0.29,
+      "ref": 82.0,
+      "ref_date": "2026-11-26",
+      "ref_src": "estimation (VL Vanguard USD ÷ EUR/USD)"
+    }
+  },
+  "bonds": {
+    "US58013MFT62": {
+      "name": "McDonald's 5,15 % 2052",
+      "ccy": "USD",
+      "coupon": 5.15,
+      "maturity": "2052-09-09",
+      "ref_pct": 85.5,
+      "ref_date": "2026-12",
+      "ref_src": "estimations divvydiary (86,3 %) / therighttrader (84,8 %)"
+    },
+    "XS2800678224": {
+      "name": "airBaltic 14,5 % 2029",
+      "ccy": "EUR",
+      "coupon": 14.5,
+      "maturity": "2029-08-14"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+name: Mise à jour quotidienne
+
+# Un passage par soir de bourse (lundi-vendredi, après la clôture de Paris et l'ouverture de New York).
+# 17:41 UTC = 18:41 à Paris en hiver. Lancement manuel possible depuis l'onglet Actions.
+on:
+  schedule:
+    - cron: "41 17 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas
+      - name: Cours
+        run: python scripts/fetch_prices.py
+        continue-on-error: true
+      - name: EUR/USD (BCE)
+        run: python scripts/fetch_fx.py
+        continue-on-error: true
+      - name: Actualités
+        run: python scripts/fetch_news.py
+        continue-on-error: true
+      - name: Alertes
+        run: python scripts/check_alerts.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        continue-on-error: true
+      - name: Site
+        run: python scripts/build_site.py
+      - name: Publier
+        run: |
+          git config user.name "invest-bot"
+          git config user.email "invest-bot@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "Données du $(date +%F)"
+          git push

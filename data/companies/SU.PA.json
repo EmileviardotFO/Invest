@@ -1,0 +1,116 @@
+{
+  "ticker": "SU.PA",
+  "name": "Schneider Electric",
+  "isin": "FR0000121972",
+  "updated": "2026-12-06",
+  "manual_note": "Fiche saisie à la main à partir des communiqués officiels. À compléter après chaque publication (scripts à venir : lecture automatique des communiqués AMF).",
+  "profile": {
+    "summary": "Groupe industriel français, spécialiste mondial de la gestion de l'énergie et des automatismes. Fondé en 1836, recentré sur l'électricité depuis les années 1980 (Télémécanique, Square D, Merlin Gerin). Il vend des produits (tableaux, disjoncteurs, onduleurs), des systèmes (alimentation et refroidissement de data centers, réseaux), des logiciels et des services.",
+    "hq": "Rueil-Malmaison (France)",
+    "ceo": "Olivier Blum",
+    "cfo": "Hilary Maxson",
+    "exchange": "Euronext Paris",
+    "index": "CAC 40",
+    "pea": true,
+    "sector": "Industrie — équipements électriques",
+    "markets": ["Centres de données & réseaux", "Bâtiments", "Industrie", "Infrastructures"],
+    "peers": ["LR.PA", "ABBN.SW", "SIE.DE", "ETN"],
+    "ir_url": "https://www.se.com/ww/fr/about-us/investor-relations/financial-results.jsp"
+  },
+  "thesis": {
+    "headline": "L'activité est au plus haut, l'action proche de son plus bas annuel : le marché sanctionne le rachat de PTC, pas les ventes.",
+    "points": [
+      {"dir": "up", "text": "T3 2026 record : 11,46 Md€ de chiffre d'affaires, +16,9 % en organique. Objectifs 2026 relevés deux fois (juillet, octobre)."},
+      {"dir": "up", "text": "Data centers : demande en hausse « à trois chiffres » au T3, carnet de commandes record, visibilité annoncée sur 2027-2028."},
+      {"dir": "down", "text": "Rachat de PTC (22,6 Md$, annoncé le 5 octobre) : 6 Md€ d'actions nouvelles émises et 16-17 Md€ de dette. Le titre a perdu environ un quart depuis l'été."},
+      {"dir": "flat", "text": "Dollar : l'Amérique du Nord pèse 40 % des ventes. L'euro est repassé sous 1,09 $ fin novembre, ce qui gonfle les ventes converties en euros."}
+    ],
+    "watch": [
+      "Résultats annuels 2026 (fin février 2027, date à confirmer) : marge et objectifs 2027",
+      "Finalisation de PTC, attendue au T3 2027, et niveau d'endettement",
+      "EUR/USD : un dollar fort aide la conversion des ventes nord-américaines",
+      "Consensus : objectif moyen ~318 € (23 analystes), mais JP Morgan ramené à 240 € (neutre)"
+    ]
+  },
+  "diagnostic": {
+    "question": "La baisse depuis l'été traduit-elle un problème structurel ou un trou d'air passager ?",
+    "reading": "Les signaux d'activité sont au vert ; ce qui a changé, c'est le prix payé pour PTC, la dilution et la dette. Lecture actuelle : baisse liée au financement et à la valorisation, pas aux ventes — à confirmer aux résultats annuels.",
+    "signals": [
+      {"name": "Croissance des ventes", "status": "ok", "value": "+16,9 % organique au T3", "rule": "Alerte si la croissance organique passe sous +5 %"},
+      {"name": "Objectifs annuels", "status": "ok", "value": "Relevés 2 fois en 2026", "rule": "Alerte si un objectif est abaissé"},
+      {"name": "Carnet de commandes", "status": "ok", "value": "Record fin T3", "rule": "Alerte si le carnet recule sur un an"},
+      {"name": "Data centers", "status": "ok", "value": "Demande en hausse à 3 chiffres", "rule": "Alerte si la direction parle de ralentissement"},
+      {"name": "Endettement", "status": "watch", "value": "+16-17 Md€ de dette pour PTC", "rule": "À suivre : dette nette / EBITDA après la finalisation"},
+      {"name": "Dilution", "status": "watch", "value": "6 Md€ d'actions nouvelles (oct.)", "rule": "Fait passé ; alerte si nouvelle émission"},
+      {"name": "Analystes", "status": "watch", "value": "Consensus Achat, mais JP Morgan 310 → 240 €", "rule": "Alerte si plusieurs objectifs sont abaissés en un mois"},
+      {"name": "Cours vs tendance longue", "status": "alert", "value": "≈ −15 % sous la moyenne 200 jours", "rule": "Alerte si clôture sous le plus bas 52 semaines (215,50 €)"}
+    ]
+  },
+  "valuation": {
+    "as_of": "2026-12-02",
+    "market_cap_bn_eur": 137,
+    "per_ttm": 27.4,
+    "dividend_eur": 4.20,
+    "dividend_yield_pct": 1.8,
+    "high_52w": 312.30,
+    "low_52w": 215.50,
+    "consensus_target_eur": 318.22,
+    "consensus_analysts": 23,
+    "consensus_reco": "Achat",
+    "source": "Zonebourse, Equity Ratings, Ideal Investisseur (décembre 2026)"
+  },
+  "revenue_annual": {
+    "unit": "M€",
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "values": [28905, 34176, 35902, 38153, 40152],
+    "source": "Communiqués annuels Schneider Electric / ABC Bourse"
+  },
+  "revenue_quarterly": {
+    "unit": "M€",
+    "labels": ["T1 25", "T2 25", "T3 25", "T4 25", "T1 26", "T2 26", "T3 26"],
+    "values": [9300, 10036, 9721, 11000, 9767, 11459, 11460],
+    "organic_pct": [null, null, 9.0, 11.0, 11.2, 16.5, 16.9],
+    "fx_meur": [null, null, -466, null, -623, null, null],
+    "source": "Communiqués trimestriels (AMF / se.com). T4 25 = CA 2e semestre − T3."
+  },
+  "q3_2026": {
+    "revenue_meur": 11460,
+    "organic_pct": 16.9,
+    "reported_pct": 17.9,
+    "scope_pct": -0.4,
+    "by_model": [
+      {"name": "Produits", "share": 48, "organic": 17},
+      {"name": "Systèmes", "share": 35, "organic": 22},
+      {"name": "Logiciels & services digitaux", "share": 7, "organic": 7},
+      {"name": "Services sur site", "share": 10, "organic": 7}
+    ],
+    "by_region": [
+      {"name": "Amérique du Nord", "meur": 4637, "share": 40, "organic": 19.9},
+      {"name": "Europe", "meur": 2650, "share": 23, "organic": 8.6},
+      {"name": "Asie & reste du monde", "meur": 4173, "share": 36, "organic": null}
+    ],
+    "energy_mgmt_organic": 19,
+    "nine_months": {"total_meur": 32686, "energy_mgmt_meur": 27256, "automation_meur": 5430},
+    "source": "Communiqué CA T3 2026 du 16 octobre 2026 ; Asie & reste du monde et automatismes déduits par différence"
+  },
+  "guidance_2026": {
+    "label": "Croissance organique du CA visée pour 2026",
+    "steps": [
+      {"date": "26 fév. 2026", "low": 7, "high": 10, "event": "Résultats annuels 2025"},
+      {"date": "30 juil. 2026", "low": 10, "high": 13, "event": "Résultats semestriels"},
+      {"date": "16 oct. 2026", "low": 12, "high": 14, "event": "CA du T3"}
+    ],
+    "ebita_organic": "+18 % à +21 % (contre +14 % à +19 % en juillet)",
+    "margin_bp": "+100 à +120 pb (contre +70 à +100 pb en juillet)"
+  },
+  "events": [
+    {"date": "2027-02-25", "label": "Résultats annuels 2026", "tentative": true},
+    {"date": "2027-04-30", "label": "CA du T1 2027 + assemblée générale", "tentative": true},
+    {"date": "2027-09-30", "label": "Finalisation attendue du rachat de PTC (T3 2027)", "tentative": true}
+  ],
+  "fx_exposure": {
+    "north_america_share_pct": 40,
+    "fx_2026_guidance": "Effet de change attendu sur le CA 2026 : −750 à −850 M€ (indication d'avril 2026, avant le rebond du dollar)",
+    "note": "Les ventes en dollars sont converties en euros : quand l'euro baisse face au dollar, le CA publié en euros augmente, et inversement."
+  }
+}
