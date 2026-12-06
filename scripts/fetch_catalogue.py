@@ -122,6 +122,60 @@ def stoxx600(log):
     return out
 
 
+WIKI_EU = [("CAC_40", ".PA", "France"), ("CAC_Next_20", ".PA", "France"), ("DAX", ".DE", "Allemagne"), ("MDAX", ".DE", "Allemagne"),
+           ("FTSE_100_Index", ".L", "Royaume-Uni"), ("FTSE_250_Index", ".L", "Royaume-Uni"), ("Swiss_Market_Index", ".SW", "Suisse"),
+           ("AEX_index", ".AS", "Pays-Bas"), ("IBEX_35", ".MC", "Espagne"), ("FTSE_MIB", ".MI", "Italie"),
+           ("OMX_Stockholm_30", ".ST", "Suède"), ("OMX_Copenhagen_25", ".CO", "Danemark"), ("OMX_Helsinki_25", ".HE", "Finlande"),
+           ("OBX_Index", ".OL", "Norvège"), ("BEL_20", ".BR", "Belgique"), ("PSI-20", ".LS", "Portugal"), ("Austrian_Traded_Index", ".VI", "Autriche")]
+KEYS = [("defen", "defense"), ("aerospace", "defense"), ("semicond", "tech"), ("software", "logiciels"), ("techno", "tech"),
+        ("pharma", "sante"), ("health", "sante"), ("biotech", "sante"), ("medical", "sante"), ("bank", "finance"), ("insur", "finance"),
+        ("financ", "finance"), ("invest", "finance"), ("oil", "energie"), ("energy", "energie"), ("real estate", "immobilier"),
+        ("utilit", "services-publics"), ("electricity", "services-publics"), ("telecom", "logiciels"), ("media", "logiciels"),
+        ("communic", "logiciels"), ("food", "alimentation"), ("beverage", "alimentation"), ("tobacco", "alimentation"),
+        ("staples", "alimentation"), ("personal", "alimentation"), ("household", "alimentation"), ("luxury", "luxe"), ("auto", "luxe"),
+        ("retail", "luxe"), ("travel", "luxe"), ("leisure", "luxe"), ("consumer", "luxe"), ("apparel", "luxe"), ("mining", "mines"),
+        ("material", "mines"), ("chemic", "mines"), ("metal", "mines"), ("steel", "mines"), ("industr", "electrification"),
+        ("construction", "electrification"), ("engineering", "electrification"), ("electr", "electrification"), ("transport", "electrification")]
+
+
+def europe_wiki(log):
+    """Secours : composition des grands indices nationaux lue sur Wikipédia (tableau contenant une colonne « Ticker »)."""
+    import pandas as pd
+    out, seen = [], set()
+    for page, suf, pays in WIKI_EU:
+        try:
+            tabs = pd.read_html(io.StringIO(get("https://en.wikipedia.org/wiki/" + page)))
+        except Exception as e:
+            log.append(f"Europe, {page} : échec ({e})"); continue
+        n = 0
+        for t in tabs:
+            cols = {str(c[-1] if isinstance(c, tuple) else c).lower().strip(): c for c in t.columns}
+            ct = next((cols[k] for k in cols if "ticker" in k or k == "symbol" or "epic" in k), None)
+            cn = next((cols[k] for k in cols if k in ("company", "name", "company name", "constituent", "issuer") or k.startswith("company")), None)
+            if ct is None or cn is None or len(t) < 15:
+                continue
+            cs = next((cols[k] for k in cols if "sector" in k or "industry" in k), None)
+            for _, r in t.iterrows():
+                raw, name = str(r[ct]).strip(), re.sub(r"\[.*?\]", "", str(r[cn])).strip()
+                raw = re.sub(r"^[A-Za-z ]+:\s*", "", raw).split(",")[0].strip()
+                if not raw or raw.lower() == "nan" or not name or name.lower() == "nan":
+                    continue
+                m = re.fullmatch(r"([A-Z0-9][A-Z0-9 .\-]*?)\.([A-Z]{1,2})", raw.upper())
+                sym = m.group(1) if m and "." + m.group(2) == suf else raw.upper().rstrip(".")
+                tk = re.sub(r"[ ./]", "-", sym) + suf
+                if tk in seen:
+                    continue
+                sect = str(r[cs]).strip() if cs is not None else ""
+                sect = "" if sect.lower() == "nan" else sect
+                cat = next((c for k, c in KEYS if k in sect.lower()), "europe")
+                seen.add(tk); n += 1
+                out.append({"tk": tk, "name": name, "sym": sym, "pays": pays, "sub": sect or "Indice " + page.replace("_", " "), "cat": cat, "idx": "Europe"})
+            if n:
+                break
+        log.append(f"Europe, {page} : {n} lignes")
+    return out
+
+
 def main():
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"items": []}
     curated = set()
@@ -133,8 +187,10 @@ def main():
     keep = lambda idx: [i for i in old["items"] if i.get("idx") == idx]
     if len(us) < 400:
         us = keep("S&P 500"); log.append(f"S&P 500 : liste précédente conservée ({len(us)})")
-    if len(eu) < 400:
-        eu = keep("STOXX Europe 600"); log.append(f"STOXX Europe 600 : liste précédente conservée ({len(eu)})")
+    if len(eu) < 300:
+        eu = europe_wiki(log)
+    if len(eu) < 200:
+        eu = keep("Europe"); log.append(f"Europe : liste précédente conservée ({len(eu)})")
     seen, items = set(curated), []
     for it in us + eu:
         if it["tk"] not in seen:
