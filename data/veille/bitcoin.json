@@ -93,6 +93,20 @@
    "source": "SEC (formulaire 8-K) · saisie manuelle"
   },
   {
+   "id": "mouvements",
+   "name": "Mouvements des grands détenteurs",
+   "value": "Tether : aucune sortie depuis le 22 oct.",
+   "date": "2026-12-05",
+   "status": "watch",
+   "rule": "Alerte si une société à trésorerie ou un État transfère des bitcoins vers une plateforme d'échange : c'est souvent le prélude à une vente, avant toute déclaration.",
+   "why": "Arkham rattache les adresses à des entités. À suivre par alertes gratuites sur : Strategy, Tether, Trump Media, U.S. Government, BlackRock (IBIT). Un transfert n'est pas toujours une vente (changement de dépositaire, garantie d'un prêt).",
+   "source": "Arkham (compte gratuit) · saisie manuelle",
+   "link": {
+    "label": "Ouvrir Arkham ↗",
+    "url": "https://intel.arkm.com/"
+   }
+  },
+  {
    "id": "menace",
    "name": "Cryptographie : l'état de la menace",
    "value": "Aucune attaque démontrée",
