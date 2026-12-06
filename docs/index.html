@@ -252,7 +252,7 @@ h3{margin:0;font:700 16px var(--tight)}
 .mk-t td{padding:8px;border-bottom:1px solid rgba(219,208,189,.6);text-align:right;font:700 13px var(--tight);white-space:nowrap}
 .mk-t tr.lk{cursor:pointer}
 .mk-t tr.lk:hover{background:rgba(22,34,28,.05)}
-@media(max-width:700px){.mk-t .opt{display:none}.mk-t td:first-child{max-width:52vw}}
+@media(max-width:700px){.mk-t .opt{display:none}.mk-t td:first-child{max-width:52vw}.mk-t.fl td:first-child{max-width:34vw}.mk-t.fl td,.mk-t.fl th{padding-left:4px;padding-right:4px}}
 #cm{position:fixed;inset:0;z-index:400;background:rgba(22,34,28,.45);display:none;align-items:center;justify-content:center;padding:14px}
 #cm .box{width:min(860px,100%);max-height:calc(100vh - 28px);overflow:auto;background:#fbf7ef;border-radius:22px;padding:18px 20px;box-shadow:0 30px 70px rgba(0,0,0,.35);display:flex;flex-direction:column;gap:12px}
 #cm .px{font:800 30px/1.1 var(--tight)}
@@ -436,6 +436,7 @@ const ICON = {
   news: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h13v14H6a2 2 0 01-2-2zM17 9h3v8a2 2 0 01-2 2M8 9h5M8 13h5"/></svg>',
   wallet: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 012-2h13v4M3 7v11a2 2 0 002 2h15V9H5a2 2 0 01-2-2zM16 14h1"/></svg>',
   target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>',
+  star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>',
   search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
 };
 const CATICON = {electrification: 'bolt', indices: 'idx', devises: 'fx', crypto: 'btc'};
@@ -444,6 +445,7 @@ function side(route) {
   let h = `<div class="brand"><span class="logo"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg></span><span><b>Invest Outlook</b><small>Suivi personnel · PEA & au-delà</small></span></div>
   <label class="srch">${ICON.search}<input id="q" placeholder="Rechercher" autocomplete="off"><kbd>/</kbd></label>
   <a class="nav${location.hash === '' || on('#/marche') ? ' on' : ''}" href="#/marches"><span class="mi">${ICON.idx}</span><span><b>Marchés</b><small>Secteurs, ETF, tops et flops</small></span></a>
+  <a class="nav${on('#/suivi')}" href="#/suivi"><span class="mi">${ICON.star}</span><span><b>Mon suivi</b><small>Mes listes · ce navigateur</small></span></a>
   <a class="nav${on('#/overview') ? ' on' : ''}" href="#/overview"><span class="mi">${ICON.home}</span><span><b>Vue d'ensemble</b><small>Marchés, suivi, agenda</small></span></a>
   <a class="nav${on('#/portfolio')}" href="#/portfolio"><span class="mi">${ICON.wallet}</span><span><b>Mon portefeuille</b><small>Privé · ce navigateur</small></span></a>
   <a class="nav${on('#/strategie')}" href="#/strategie"><span class="mi">${ICON.target}</span><span><b>Stratégie</b><small>Plan du mois, règles</small></span></a>
@@ -466,7 +468,7 @@ function side(route) {
   });
   h += `<div class="foot">Données au ${dfr(S.prices.updated)}.<br>Mise à jour automatique chaque soir de bourse.<br>Pas un conseil en investissement.</div>`;
   $('#side').innerHTML = h;
-  $('#mbar').innerHTML = [['#/marches', 'home', 'Marchés'], ['#/portfolio', 'wallet', 'Portefeuille'], ['#/strategie', 'target', 'Stratégie'], ['#/opportunites', 'news', 'Opportunités'], ['#search', 'search', 'Chercher']]
+  $('#mbar').innerHTML = [['#/marches', 'home', 'Marchés'], ['#/portfolio', 'wallet', 'Portefeuille'], ['#/strategie', 'target', 'Stratégie'], ['#/suivi', 'star', 'Suivi'], ['#search', 'search', 'Chercher']]
     .map(([hr, ic, t]) => `<a href="${hr}" class="${location.hash.startsWith(hr) || (hr === '#/overview' && !location.hash) ? 'on' : ''}">${ICON[ic]}${t}</a>`).join('');
   bindSearch();
 }
@@ -487,6 +489,8 @@ function buildIndex() {
     co.q3_2026.by_region.forEach(r => I.push({k: 'Région', t: `${co.name} — ${r.name} (T3 26)`, s: r.organic != null ? 'Organique ' + pct(r.organic) : '', h: b + 'activite', v: nf(r.meur, 0) + ' M€'}));
     co.events.forEach(e => I.push({k: 'Agenda', t: `${co.name} — ${e.label}`, s: dfr(e.date) + (e.tentative ? ' (à confirmer)' : ''), h: b + 'fiche'}));
   });
+  Object.values(allValues()).forEach(v => { const m = mkT(v.tk); I.push({k: v.etf ? 'ETF' : 'Société', t: v.name, s: `${v.sym}${v.isin ? ' · ' + v.isin : ''} · ${v.catName}${v.sub ? ' · ' + v.sub : ''}`, h: `#/marche/${v.cat}/${encodeURIComponent(v.tk)}`, v: m ? pct(m.p.m1, 1) : ''}); });
+  Object.values(S.marches.cats).forEach(C => I.push({k: 'Secteur', t: C.name, s: C.insight.headline, h: '#/marche/' + C.id}));
   I.push({k: 'Devise', t: 'EUR/USD — taux BCE', s: dfr(S.fx.EURUSD.last_date), h: '#/overview', v: nf(S.fx.EURUSD.last, 4)});
   return I;
 }
@@ -1160,7 +1164,7 @@ function marketsPage() {
   const I = S.marches.index, CATS = S.marches.cats, P = mper(), upd = (S.market || {}).updated;
   $('#main').innerHTML = header('Marchés', 'Invest Outlook') + `<div class="view hp">
   <div class="card" style="display:flex;flex-direction:column;gap:10px"><div class="hd"><div><h3 style="font-size:19px">Les grands secteurs, d'un coup d'œil</h3><span class="note">${upd ? 'Cours du ' + dfr(upd) + ' · ' : ''}performance médiane des sociétés suivies, en devise locale</span></div>${perBar()}</div>
-    <div class="chips" style="gap:8px"><a class="more" href="#/overview">Mes suivis</a><a class="more" href="#/secteur/bitcoin">Bitcoin</a><a class="more" href="#/veille/bitcoin">Veille bitcoin</a><a class="more" href="#/douane">Droits de douane</a><a class="more" href="#/secteur/cuivre">Cuivre</a><a class="more" href="#/indice/SPX">S&amp;P 500</a><a class="more" href="#/opportunites">Opportunités</a></div></div>
+    <div class="chips" style="gap:8px"><a class="more" href="#/suivi">★ Mon suivi</a><a class="more" href="#/overview">Vue d'ensemble</a><a class="more" href="#/secteur/bitcoin">Bitcoin</a><a class="more" href="#/veille/bitcoin">Veille bitcoin</a><a class="more" href="#/douane">Droits de douane</a><a class="more" href="#/secteur/cuivre">Cuivre</a><a class="more" href="#/indice/SPX">S&amp;P 500</a><a class="more" href="#/opportunites">Opportunités</a></div></div>
   ${I.families.map(F => `<div><h3 class="r" style="margin:6px 4px 10px;font-size:15px;color:var(--sec);text-transform:uppercase;letter-spacing:.6px">${esc(F.name)}</h3><div class="grid3">${F.cats.map(c => {
     const C = CATS[c.id]; if (!C) return `<div class="card mcat soon"><b class="r" style="font-size:16px">${esc(c.name)}</b><small class="sec">à venir</small></div>`;
     const rows = C.companies.map(x => ({x, v: (mkT(x.tk) || {p: {}}).p[P]})).filter(r => r.v != null).sort((a, b) => b.v - a.v), med = median(rows.map(r => r.v));
@@ -1173,8 +1177,31 @@ function marketsPage() {
   <p class="note" style="text-align:center">Top et flop sont calculés parmi les sociétés suivies dans chaque catégorie, pas sur le marché entier. Pas un conseil en investissement.</p></div>`;
   bindPer(marketsPage);
 }
+let ALLV = null;
+function allValues() { if (!ALLV) { ALLV = {}; Object.values(S.marches.cats).forEach(C => [...C.companies, ...C.etfs].forEach(i => { if (!ALLV[i.tk]) ALLV[i.tk] = {...i, cat: C.id, catName: C.name}; })); } return ALLV; }
+const LISTS0 = [{id: 'lt', name: 'Long terme', items: []}, {id: 'ct', name: 'Court terme', items: []}, {id: 'div', name: 'Dividendes', items: []}];
+const getLists = () => LS.get('io-lists', LISTS0), saveLists = L => LS.set('io-lists', L);
+const followed = tk => getLists().some(l => l.items.some(i => i.tk === tk));
+function toggleFollow(lid, tk) { const L = getLists(), l = L.find(x => x.id === lid); if (!l) return; const k = l.items.findIndex(i => i.tk === tk); if (k >= 0) l.items.splice(k, 1); else { const m = mkT(tk); l.items.push({tk, at: new Date().toISOString().slice(0, 10), px: m ? m.l : null}); } saveLists(L); }
+function followPage() {
+  const L = getLists(), A = allValues(), P = mper(), PL = PERS.find(p => p[0] === P)[1], n = L.reduce((a, l) => a + l.items.length, 0);
+  $('#main').innerHTML = header('Mon suivi', 'Marchés') + `<div class="view hp">
+  <div class="card" style="display:flex;flex-direction:column;gap:10px"><div class="hd"><div><h3 style="font-size:19px">Mes listes</h3><span class="note">${n} valeur${n > 1 ? 's' : ''} · enregistrées dans ce navigateur uniquement, jamais dans le site</span></div>${perBar()}</div>
+    <div class="row" style="gap:8px;align-items:center"><input class="ed" id="fl-new" placeholder="Nouvelle liste (ex. Défense, À creuser)" style="flex:1;min-width:0"><button class="more" id="fl-add" style="border:0;cursor:pointer">Créer</button></div>
+    <datalist id="fl-all">${Object.values(A).map(i => `<option value="${esc(i.name)} (${esc(i.sym)})">`).join('')}</datalist></div>
+  ${L.map(l => `<div class="card"><div class="hd"><h3 style="font-size:19px">${esc(l.name)}</h3><span class="chips"><span class="note">${l.items.length} valeur${l.items.length > 1 ? 's' : ''}</span><button class="chip" data-del="${esc(l.id)}" style="border:0;cursor:pointer">Supprimer la liste</button></span></div>
+    <div class="row" style="gap:8px;align-items:center;margin:8px 0"><input class="ed" list="fl-all" data-addto="${esc(l.id)}" placeholder="+ Ajouter une valeur : tapez son nom ou son symbole" style="flex:1;min-width:0"></div>
+    ${l.items.length ? `<div style="overflow-x:auto"><table class="mk-t fl"><thead><tr><th>Valeur</th><th class="opt">Cours</th><th>Depuis l'ajout</th><th>${PL}</th><th class="opt">1 an</th><th></th></tr></thead><tbody>${l.items.map(it => { const x = A[it.tk] || {tk: it.tk, name: it.tk, sym: it.tk}, m = mkT(it.tk) || {p: {}}, since = it.px && m.l ? (m.l / it.px - 1) * 100 : null; return `<tr class="lk" data-tk="${esc(it.tk)}"><td><div class="nm">${logo(x)}<div style="min-width:0"><b>${esc(x.name)}</b><small><span class="sym">${esc(x.sym)}</span> ${esc(x.catName || '')} · ajouté le ${dshort(it.at)}</small></div></div></td><td class="opt">${m.l != null ? nf(m.l, 2) + ' ' + curS(m.cur) : '—'}</td><td class="${cls(since)}">${pct(since, 1)}</td><td class="${cls(m.p[P])}">${pct(m.p[P], 1)}</td><td class="opt ${cls(m.p.y1)}">${pct(m.p.y1, 1)}</td><td><button class="chip" data-rm="${esc(l.id)}|${esc(it.tk)}" style="border:0;cursor:pointer">✕</button></td></tr>`; }).join('')}</tbody></table></div>` : '<p class="note" style="margin:0">Liste vide. Ajoutez une valeur ci-dessus, ou ouvrez sa fiche depuis une catégorie et touchez le nom de la liste.</p>'}</div>`).join('')}
+  <p class="note" style="text-align:center">« Depuis l'ajout » compare le dernier cours à celui du jour où vous avez ajouté la valeur. Seules les valeurs déjà présentes dans une catégorie peuvent être ajoutées ; pour une autre, demandez son ajout.</p></div>`;
+  bindPer(followPage);
+  $('#fl-add').onclick = () => { const v = $('#fl-new').value.trim(); if (!v) return; const L2 = getLists(); L2.push({id: 'l' + Date.now(), name: v, items: []}); saveLists(L2); followPage(); };
+  document.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { if (b.dataset.sure) { saveLists(getLists().filter(l => l.id !== b.dataset.del)); followPage(); } else { b.dataset.sure = 1; b.textContent = 'Confirmer la suppression'; } });
+  document.querySelectorAll('[data-rm]').forEach(b => b.onclick = e => { e.stopPropagation(); const [lid, tk] = b.dataset.rm.split('|'); toggleFollow(lid, tk); followPage(); });
+  document.querySelectorAll('[data-addto]').forEach(i => i.onchange = () => { const x = Object.values(A).find(v => `${v.name} (${v.sym})` === i.value || v.sym.toLowerCase() === i.value.trim().toLowerCase() || v.name.toLowerCase() === i.value.trim().toLowerCase()); if (x && !getLists().find(l => l.id === i.dataset.addto).items.some(t => t.tk === x.tk)) { toggleFollow(i.dataset.addto, x.tk); followPage(); } });
+  document.querySelectorAll('tr[data-tk]').forEach(el => el.onclick = () => openChart(A[el.dataset.tk] || {tk: el.dataset.tk, name: el.dataset.tk, sym: el.dataset.tk}));
+}
 let MSORT = null;
-function marketPage(id) {
+function marketPage(id, open) {
   const C = (S.marches.cats || {})[id]; if (!C) return notFound();
   const P = mper(), PL = PERS.find(p => p[0] === P)[1], sortK = MSORT || P, arrow = d => d === 'up' ? '▲' : d === 'down' ? '▼' : '■';
   const val = (x, k) => (mkT(x.tk) || {p: {}}).p[k], have = C.companies.filter(x => val(x, P) != null).sort((a, b) => val(b, P) - val(a, P));
@@ -1186,37 +1213,49 @@ function marketPage(id) {
   $('#main').innerHTML = header(esc(C.name), 'Marchés') + `<div class="view hp">
   <div class="insight" style="flex:none"><span class="eye">Insight · ${dfr(C.updated)}</span><h2 class="r" style="font-size:21px">${esc(C.insight.headline)}</h2>
     <ul class="pts">${C.insight.points.map(p => `<li><span class="ar ${p.dir}">${arrow(p.dir)}</span><span>${esc(p.text)}</span></li>`).join('')}</ul>
-    <div class="chips"><a class="more" href="#/marches">← Marchés</a>${(C.insight.links || []).map(l => `<a class="more" href="${esc(l.href)}">${esc(l.label)} →</a>`).join('')}${digBtn('le secteur ' + C.name + ' : situation, acteurs, valorisations, perspectives', C.insight.points.map(p => p.text).join(' ; ').slice(0, 500), 'Creuser le secteur ↗')}</div></div>
+    <div class="chips"><a class="more" href="#/marches">← Marchés</a>${(C.insight.links || []).map(l => `<a class="more" href="${esc(l.href)}">${esc(l.label)} →</a>`).join('')}${digBtn('le secteur ' + C.name + ' : situation, acteurs, valorisations, perspectives', C.insight.points.map(p => p.text).join(' ; ').slice(0, 500), 'Creuser le secteur ↗', 'secteur')}</div></div>
   <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px"><b class="r">Période</b>${perBar()}</div>
   <div class="card"><div class="hd"><h3 style="font-size:19px">ETF liés</h3><span class="note">code à saisir : ISIN ou symbole (Xetra)</span></div>
     <div style="overflow-x:auto"><table class="mk-t"><thead><tr><th>ETF</th><th class="opt">Frais</th>${PERS.map(p => `<th class="${p[0] === P ? 'on' : 'opt'}">${p[1]}</th>`).join('')}</tr></thead><tbody>${C.etfs.map(e => { const m = mkT(e.tk) || {p: {}}; return `<tr class="lk" data-tk="${esc(e.tk)}"><td><div class="nm">${logo(e)}<div style="min-width:0"><b>${esc(e.name)}</b><small><span class="sym">${esc(e.sym)}</span> ${esc(e.isin)}</small></div></div></td><td class="opt">${e.ter != null ? nf(e.ter, 2) + ' %' : '—'}</td>${PERS.map(p => pcell(m.p[p[0]], p[0] === P)).join('')}</tr>`; }).join('')}</tbody></table></div></div>
   <div class="grid2"><div class="card"><div class="hd"><h3 style="font-size:19px" class="up">Top 5</h3><span class="note">${PL}</span></div>${top.length ? top.map(rk).join('') : '<p class="note">Cours au prochain passage du pipeline.</p>'}</div>
     <div class="card"><div class="hd"><h3 style="font-size:19px" class="down">Flop 5</h3><span class="note">${PL}</span></div>${flop.length ? flop.map(rk).join('') : '<p class="note">Cours au prochain passage du pipeline.</p>'}</div></div>
   <div class="card" style="display:flex;flex-direction:column;gap:12px"><div class="hd"><h3 style="font-size:19px">Panier à suivre</h3><span class="note">cinq pistes à creuser, pas des recommandations</span></div>
-    <div class="grid3">${C.basket.map(b => { const x = C.companies.find(c => c.tk === b.tk) || {name: b.tk, sym: b.tk}, m = mkT(b.tk); return `<div class="card" style="background:rgba(255,255,255,.5);display:flex;flex-direction:column;gap:7px"><div class="hd"><div class="nm" data-tk="${esc(b.tk)}" style="cursor:pointer">${logo(x, 32)}<div style="min-width:0"><b>${esc(x.name)}</b><small><span class="sym">${esc(x.sym)}</span> ${esc(x.pays || '')}</small></div></div><span class="${cls(val(x, P))}" style="font:800 15px var(--tight)">${pct(val(x, P), 1)}</span></div>${m ? `<small class="sec">${nf(m.l, 2)} ${curS(m.cur)} · ${PL.toLowerCase()}</small>` : ''}<p style="margin:0;font-size:13px;line-height:1.5"><b class="up">Pourquoi :</b> ${esc(b.why)}</p><p style="margin:0;font-size:13px;line-height:1.5"><b class="down">Risque :</b> ${esc(b.risk)}</p><div class="chips" style="margin-top:auto"><button class="more" data-tk="${esc(b.tk)}" style="border:0;cursor:pointer">Graphique</button>${digBtn(x.name + ' (' + x.sym + ')', b.why + ' Risque : ' + b.risk)}</div></div>`; }).join('')}</div></div>
+    <div class="grid3">${C.basket.map(b => { const x = C.companies.find(c => c.tk === b.tk) || {name: b.tk, sym: b.tk}, m = mkT(b.tk); return `<div class="card" style="background:rgba(255,255,255,.5);display:flex;flex-direction:column;gap:7px"><div class="hd"><div class="nm" data-tk="${esc(b.tk)}" style="cursor:pointer">${logo(x, 32)}<div style="min-width:0"><b>${esc(x.name)}</b><small><span class="sym">${esc(x.sym)}</span> ${esc(x.pays || '')}</small></div></div><span class="${cls(val(x, P))}" style="font:800 15px var(--tight)">${pct(val(x, P), 1)}</span></div>${m ? `<small class="sec">${nf(m.l, 2)} ${curS(m.cur)} · ${PL.toLowerCase()}</small>` : ''}<p style="margin:0;font-size:13px;line-height:1.5"><b class="up">Pourquoi :</b> ${esc(b.why)}</p><p style="margin:0;font-size:13px;line-height:1.5"><b class="down">Risque :</b> ${esc(b.risk)}</p><div class="chips" style="margin-top:auto"><button class="more" data-tk="${esc(b.tk)}" style="border:0;cursor:pointer">Graphique</button>${digBtn(x.name + ' (' + x.sym + ')', b.why + ' Risque : ' + b.risk, null, 'societe')}</div></div>`; }).join('')}</div></div>
   <div class="card"><div class="hd"><h3 style="font-size:19px">Tous les acteurs suivis</h3><span class="note">${C.companies.length} sociétés · touchez une ligne pour le graphique, un en-tête pour trier</span></div>
-    <div style="overflow-x:auto"><table class="mk-t" id="mk-all"><thead><tr>${th('name', 'Société')}<th class="opt">Cours</th>${PERS.map(p => th(p[0], p[1], p[0] !== P && p[0] !== sortK)).join('')}</tr></thead><tbody>${srt.map(x => { const m = mkT(x.tk) || {p: {}}; return `<tr class="lk" data-tk="${esc(x.tk)}"><td><div class="nm">${logo(x)}<div style="min-width:0"><b>${esc(x.name)}</b><small><span class="sym">${esc(x.sym)}</span> ${esc(x.pays)} · ${esc(x.sub)}</small></div></div></td><td class="opt">${m.l != null ? nf(m.l, 2) + ' ' + curS(m.cur) : '—'}</td>${PERS.map(p => pcell(m.p[p[0]], p[0] === P || p[0] === sortK)).join('')}</tr>`; }).join('')}</tbody></table></div>
+    <div style="overflow-x:auto"><table class="mk-t" id="mk-all"><thead><tr>${th('name', 'Société')}<th class="opt">Cours</th>${PERS.map(p => th(p[0], p[1], p[0] !== P && p[0] !== sortK)).join('')}</tr></thead><tbody>${srt.map(x => { const m = mkT(x.tk) || {p: {}}; return `<tr class="lk" data-tk="${esc(x.tk)}"><td><div class="nm">${logo(x)}<div style="min-width:0"><b>${followed(x.tk) ? '★ ' : ''}${esc(x.name)}</b><small><span class="sym">${esc(x.sym)}</span> ${esc(x.pays)} · ${esc(x.sub)}</small></div></div></td><td class="opt">${m.l != null ? nf(m.l, 2) + ' ' + curS(m.cur) : '—'}</td>${PERS.map(p => pcell(m.p[p[0]], p[0] === P || p[0] === sortK)).join('')}</tr>`; }).join('')}</tbody></table></div>
     ${missing ? `<p class="note" style="margin:8px 0 0">${missing} valeur${missing > 1 ? 's' : ''} sans cours pour l'instant.</p>` : ''}</div>
   <p class="note" style="text-align:center">Performances en devise de cotation, hors dividendes. Frais des ETF à vérifier auprès de l'émetteur. Sources de l'insight : ${C.insight.sources.map(esc).join(' · ')}. Pas un conseil en investissement.</p></div>`;
   bindPer(() => { MSORT = null; marketPage(id); });
   const items = catItems(C);
   document.querySelectorAll('[data-tk]').forEach(el => el.onclick = e => { e.stopPropagation(); openChart(items[el.dataset.tk] || {tk: el.dataset.tk, name: el.dataset.tk, sym: el.dataset.tk}); });
   document.querySelectorAll('#mk-all th[data-k]').forEach(h => h.onclick = () => { MSORT = h.dataset.k; marketPage(id); });
+  if (open && items[decodeURIComponent(open)]) openChart(items[decodeURIComponent(open)]);
 }
 
 /* ---------- Graphique de cours : courbe, périodes, lecture au curseur (données docs/charts/<valeur>.json) ---------- */
 const CHP = [['1M', 31], ['6M', 183], ['1A', 366], ['5A', 1830]];
 async function openChart(it) {
-  let M = $('#cm'); if (!M) { M = document.createElement('div'); M.id = 'cm'; document.body.appendChild(M); M.onclick = e => { if (e.target === M) closeChart(); }; addEventListener('keydown', e => { if (e.key === 'Escape') closeChart(); }); addEventListener('hashchange', closeChart); }
+  let M = $('#cm'); if (!M) { M = document.createElement('div'); M.id = 'cm'; document.body.appendChild(M); M.onclick = e => { if (e.target === M) closeChart(); }; addEventListener('keydown', e => { if (e.key === 'Escape') closeChart(); }); }
   const m = mkT(it.tk), cur = m ? curS(m.cur) : '';
   M.style.display = 'flex';
   M.innerHTML = `<div class="box"><div class="hd"><div class="nm">${logo(it, 38)}<div style="min-width:0"><b style="font-size:17px">${esc(it.name)}</b><small><span class="sym">${esc(it.sym || it.tk)}</span> ${esc(it.isin || it.pays || '')}${it.sub ? ' · ' + esc(it.sub) : ''}</small></div></div><button class="more" id="cm-x" style="border:0;cursor:pointer">Fermer ✕</button></div>
     <div class="hd" style="align-items:flex-end"><div><div class="px">${m ? nf(m.l, 2) + ' ' + cur : '—'}</div><div class="rd" id="cm-rd">${m ? 'Clôture du ' + dfr(m.d) : ''}</div></div><div class="per" id="cm-per">${CHP.map(p => `<button data-n="${p[1]}">${p[0]}</button>`).join('')}</div></div>
+    ${it.desc ? `<p style="margin:0;padding:12px 14px;border-radius:14px;background:var(--t-co);font-size:14px;line-height:1.55">${esc(it.desc)}</p>` : ''}
+    <div class="st" id="cm-id"></div>
     <div id="cm-g"><p class="note">Chargement du graphique…</p></div><div class="st" id="cm-st"></div>
-    <div class="chips">${S.companies && S.companies[it.tk] ? `<a class="more" href="#/co/${esc(it.tk)}/apercu">Fiche complète →</a>` : ''}${digBtn(it.name + ' (' + (it.sym || it.tk) + ')', m ? 'cours ' + nf(m.l, 2) + ' ' + cur + ', ' + PERS.map(p => p[1] + ' ' + pct(m.p[p[0]], 1)).join(', ') : '')}</div></div>`;
-  $('#cm-x').onclick = closeChart;
+    <div id="cm-en"></div>
+    <div><span class="note">Mes listes de suivi</span><div class="chips" id="cm-fl" style="margin-top:6px"></div></div>
+    <div class="chips">${S.companies && S.companies[it.tk] ? `<a class="more" href="#/co/${esc(it.tk)}/apercu">Fiche complète →</a>` : ''}${it.cat ? `<a class="more" href="#/marche/${esc(it.cat)}">${esc(it.catName)} →</a>` : ''}${digBtn(it.name + ' (' + (it.sym || it.tk) + (it.isin ? ', ISIN ' + it.isin : '') + ')', (it.desc || '') + (m ? ' Cours ' + nf(m.l, 2) + ' ' + cur + ', ' + PERS.map(p => p[1] + ' ' + pct(m.p[p[0]], 1)).join(', ') : ''), null, it.etf ? 'etf' : 'societe')}</div></div>`;
+  const fl = () => { $('#cm-fl').innerHTML = getLists().map(l => { const on = l.items.some(i => i.tk === it.tk); return `<button class="chip" data-l="${esc(l.id)}" style="border:0;cursor:pointer;${on ? 'background:var(--deep);color:#fff' : ''}">${on ? '★' : '+'} ${esc(l.name)}</button>`; }).join('') + '<a class="chip" href="#/suivi" style="text-decoration:none">Gérer mes listes →</a>'; $('#cm-fl').querySelectorAll('[data-l]').forEach(b => b.onclick = () => { toggleFollow(b.dataset.l, it.tk); fl(); }); };
+  fl();
+  const big = (v, c) => v >= 1e12 ? nf(v / 1e12, 2) + ' billions ' + c : v >= 1e9 ? nf(v / 1e9, 1) + ' Md ' + c : nf(v / 1e6, 0) + ' M ' + c;
+  const ident = info => { const I = info || {}, mc = I.mcap || (m && m.mc), rows = [[it.etf ? 'Émetteur' : 'Pays', it.etf ? (I.family || it.domain) : (it.pays || I.country)], ['Secteur', it.sub || I.industry], [it.etf ? 'Encours' : 'Capitalisation', (it.etf ? I.assets : mc) ? big(it.etf ? I.assets : mc, curS(I.mcur || (m && m.mcur) || (m && m.cur) || '')) : null], [it.etf ? 'Frais annuels' : 'Effectifs', it.etf ? (it.ter != null ? nf(it.ter, 2) + ' %' : null) : (I.employees ? nf(I.employees, 0) : null)], [it.etf ? 'ISIN' : 'PER', it.etf ? it.isin : (I.pe ? nf(I.pe, 1) + '×' : null)], ['Rendement', I.dy ? nf(I.dy, 1) + ' %' : null]].filter(r => r[1]);
+    $('#cm-id').innerHTML = rows.map(r => `<div>${r[0]}<b style="font-size:13px">${esc(r[1])}</b></div>`).join('');
+    $('#cm-en').innerHTML = I.sum && !it.desc ? `<p style="margin:0;font-size:13px;line-height:1.5;color:var(--sec)"><b>Présentation (en anglais, source Yahoo) :</b> ${esc(I.sum.slice(0, 600))}${I.sum.length > 600 ? '…' : ''}</p>` : I.web ? `<p class="note" style="margin:0">Site : <a href="${esc(I.web)}" target="_blank" rel="noopener">${esc(I.web.replace(/^https?:\/\/(www\.)?/, ''))}</a></p>` : ''; };
+  ident(null);
+  $('#cm-x').onclick = () => closeChart();
   let pts = [], full = true;
-  try { const r = await fetch('charts/' + it.tk.replace(/[^A-Za-z0-9]/g, '_') + '.json'); if (!r.ok) throw 0; const j = await r.json(); pts = j.wd.map((d, i) => ({d, c: j.wc[i]})).concat(j.d.map((d, i) => ({d, c: j.c[i]}))); }
+  try { const r = await fetch('charts/' + it.tk.replace(/[^A-Za-z0-9]/g, '_') + '.json'); if (!r.ok) throw 0; const j = await r.json(); if ($('#cm-id')) ident(j.info); pts = j.wd.map((d, i) => ({d, c: j.wc[i]})).concat(j.d.map((d, i) => ({d, c: j.c[i]}))); }
   catch (e) { full = false; if (m && m.w) { const end = new Date(m.d + 'T00:00:00Z'); pts = m.w.map((c, i) => ({d: new Date(end - (m.w.length - 1 - i) * 6048e5).toISOString().slice(0, 10), c})); } }
   if ($('#cm').style.display === 'none') return;
   if (!pts.length) { $('#cm-g').innerHTML = '<p class="note">Pas encore de cours pour cette valeur : au prochain passage du pipeline.</p>'; return; }
@@ -1244,7 +1283,7 @@ async function openChart(it) {
   document.querySelectorAll('#cm-per button').forEach(b => b.onclick = () => draw(+b.dataset.n));
   draw(366);
 }
-function closeChart() { const M = $('#cm'); if (M) M.style.display = 'none'; }
+function closeChart(keep) { const M = $('#cm'); if (M && M.style.display !== 'none') { M.style.display = 'none'; const h = location.hash.split('/'); if (!keep && h[1] === 'marche' && h[3]) history.replaceState(null, '', '#/marche/' + h[2]); if (!keep && location.hash.startsWith('#/suivi')) followPage(); else if (!keep && h[1] === 'marche') marketPage(h[2]); } }
 
 /* ---------- Droits de douane : état par pays et par produit, précédents, effet sur les poches, bénéficiaires ---------- */
 function tariffPage() {
@@ -1324,16 +1363,39 @@ function holdersPage(id) {
 }
 
 /* ---------- « Creuser » : ouvre une recherche approfondie dans Claude (web), sans donnée personnelle ---------- */
-function digBtn(sujet, faits, label) {
-  const q = `Analyse approfondie pour ma plateforme Invest Outlook, au ${new Date().toLocaleDateString('fr-FR')}. Sujet : ${sujet}.${faits ? ' Ce que la plateforme affiche déjà : ' + faits : ''}
-Cherche sur le web les informations les plus récentes et réponds en français, avec sources et dates :
-1. Pourquoi ce mouvement : causes, enchaînement jour par jour, part du levier et des ventes forcées.
+const DIGPLAN = {
+  mouvement: `1. Pourquoi ce mouvement : causes, enchaînement jour par jour, part du levier et des ventes forcées.
 2. Qui a vendu, qui a changé de stratégie ou paniqué (sociétés, fonds, États, dirigeants), avec les montants et l'ordre de grandeur face au marché.
 3. Précédents historiques comparables et ce qui a suivi.
 4. Baisse structurelle ou passagère ? Arguments des deux côtés.
 5. Trois scénarios à 8 mois (hausse, stable, baisse), avec les signaux à surveiller.
-6. Ce que ça implique pour un investisseur offensif à horizon 2 ans et plus : niveaux, calendrier, risques.
-Sépare les faits, les hypothèses et ce qui reste à vérifier.`;
+6. Ce que ça implique pour un investisseur offensif à horizon 2 ans et plus : niveaux, calendrier, risques.`,
+  societe: `1. Ce que fait la société : activités, répartition du chiffre d'affaires par métier et par région, principaux clients et concurrents.
+2. Derniers résultats publiés et objectifs de la direction : croissance, marges, dette, carnet de commandes ; ce qui a été relevé ou abaissé.
+3. Pourquoi le cours a bougé récemment, et ce que le marché craint ou espère.
+4. Valorisation : multiples actuels face à son propre historique et à ses concurrents ; consensus des analystes et dispersion des objectifs.
+5. Baisse ou hausse structurelle ou passagère ? Distingue les fondamentaux du cours.
+6. Catalyseurs et risques des 12 prochains mois, avec les dates (résultats, décisions réglementaires).
+7. Trois scénarios à 2 ans, et les signaux qui feraient changer d'avis.
+8. Où l'acheter depuis l'Europe : place de cotation, devise, éligibilité au PEA, dividende et retenue à la source.`,
+  etf: `1. Ce que le fonds réplique : indice, méthode, nombre de lignes, dix premières positions et leur poids, répartition par pays et secteur.
+2. Frais courants, encours, émetteur, politique de dividendes, domicile, éligibilité au PEA ; écart de suivi face à l'indice.
+3. Performance sur 1, 3 et 5 ans face aux ETF concurrents sur le même thème : lequel est le moins cher et le plus liquide ?
+4. Ce qui a fait bouger le fonds récemment (les lignes qui ont pesé).
+5. Risques propres : concentration, devise, liquidité, risque de fermeture.
+6. Pour quel usage dans un portefeuille de long terme, et ce qu'il double déjà (recoupement avec un ETF S&P 500 ou monde).`,
+  secteur: `1. État du secteur : moteurs de la demande, cycle, ce qui a changé ces trois derniers mois.
+2. Les acteurs : qui gagne des parts, qui en perd, positions concurrentielles ; les sociétés européennes et américaines à connaître, au-delà de celles déjà suivies.
+3. Valorisation du secteur face à son historique et au marché ; où sont les décotes et pourquoi.
+4. Effet des taux, des droits de douane et de la réglementation.
+5. Introductions en bourse récentes ou annoncées dans le secteur.
+6. Trois scénarios à 12 mois, avec les signaux à surveiller.
+7. Les ETF les plus adaptés pour s'y exposer depuis l'Europe (ISIN, frais).`};
+function digBtn(sujet, faits, label, kind) {
+  const q = `Analyse approfondie pour ma plateforme Invest Outlook, au ${new Date().toLocaleDateString('fr-FR')}. Sujet : ${sujet}.${faits ? ' Ce que la plateforme affiche déjà : ' + faits : ''}
+Cherche sur le web les informations les plus récentes et réponds en français, avec sources et dates :
+${DIGPLAN[kind] || DIGPLAN.mouvement}
+Sépare les faits, les hypothèses et ce qui reste à vérifier. Termine par un résumé de cinq lignes, daté, que je pourrai conserver.`;
   return `<a class="more dig" target="_blank" rel="noopener" href="https://claude.ai/new?q=${encodeURIComponent(q)}">${label || 'Creuser ↗'}</a>`;
 }
 
@@ -1420,8 +1482,8 @@ function notFound() { $('#main').innerHTML = header('Introuvable', 'Invest Outlo
 function route() {
   if (location.hash === '#search') { history.replaceState(null, '', '#/overview'); route(); setTimeout(() => $('#qm') && $('#qm').focus(), 60); return; }
   const [, a, b, c] = (location.hash || '#/marches').split('/');
-  side();
-  if (a === 'co') company(b, c || 'apercu'); else if (a === 'news') newsPage(null); else if (a === 'portfolio') portfolio(); else if (a === 'strategie') strategy(); else if (a === 'deploiement') deploy(); else if (a === 'indice') indexPage(b); else if (a === 'opportunites') opps(b); else if (a === 'secteur') sectorPage(b); else if (a === 'detenteurs') holdersPage(b); else if (a === 'detail') detailPage(b, c); else if (a === 'veille') watchPage(b); else if (a === 'douane') tariffPage(); else if (a === 'marches') marketsPage(); else if (a === 'marche') marketPage(b); else overview();
+  side(); closeChart(true);
+  if (a === 'co') company(b, c || 'apercu'); else if (a === 'news') newsPage(null); else if (a === 'portfolio') portfolio(); else if (a === 'strategie') strategy(); else if (a === 'deploiement') deploy(); else if (a === 'indice') indexPage(b); else if (a === 'opportunites') opps(b); else if (a === 'secteur') sectorPage(b); else if (a === 'detenteurs') holdersPage(b); else if (a === 'detail') detailPage(b, c); else if (a === 'veille') watchPage(b); else if (a === 'douane') tariffPage(); else if (a === 'marches') marketsPage(); else if (a === 'marche') marketPage(b, c); else if (a === 'suivi') followPage(); else overview();
   const qm = $('#qm'); if (qm) bindSearch(qm);
   window.scrollTo({top: 0, behavior: 'instant' in window ? 'instant' : 'auto'});
 }

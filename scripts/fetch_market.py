@@ -112,12 +112,14 @@ def main():
         pf = profile(src, profiles.get(tk))
         if pf:
             profiles[tk] = pf
+            if pf.get("mcur"):  # devise réelle de cotation, plus sûre que celle déduite du suffixe
+                T[tk]["cur"] = pf["mcur"]
             if pf.get("mcap"):
                 T[tk]["mc"], T[tk]["mcur"] = pf["mcap"], pf.get("mcur")
         daily = close.tail(400)
         older = weekly[weekly.index < daily.index[0]]
         (CHARTS / f"{safe(tk)}.json").write_text(json.dumps({
-            "t": tk, "cur": currency(tk), "info": {k: v for k, v in (profiles.get(tk) or {}).items() if k != "at"},
+            "t": tk, "cur": T[tk]["cur"], "info": {k: v for k, v in (profiles.get(tk) or {}).items() if k != "at"},
             "wd": [x.strftime("%Y-%m-%d") for x in older.index], "wc": [round(float(v), 4) for v in older],
             "d": [x.strftime("%Y-%m-%d") for x in daily.index], "c": [round(float(v), 4) for v in daily],
         }, separators=(",", ":")), encoding="utf-8")

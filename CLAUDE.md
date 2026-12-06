@@ -88,6 +88,12 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   demande ; secours : 52 clôtures hebdomadaires embarquées). Ajouter une catégorie = créer son fichier et passer son
   statut à « pilote » ; le push relance la collecte. Top et flop = calculés parmi les sociétés de la catégorie.
   Insights et paniers : revus à la main, au plus une fois par mois. Logos : favicon du domaine, initiales en secours.
+- `#/suivi` : listes personnelles (Long terme, Court terme, Dividendes, ou créées) dans `io-lists` (navigateur
+  uniquement) : valeur, date et cours d'ajout. On ajoute depuis la fiche d'une valeur ou par saisie dans la liste.
+- Fiche d'une valeur (fenêtre `openChart`, lien direct `#/marche/<cat>/<valeur>`) : description française (`desc` du
+  fichier de catégorie, écrite à la main), identité collectée (`data/profiles.json`, recopiée dans le fichier de
+  graphique), courbe, listes de suivi. `digBtn(sujet, faits, libellé, type)` : plan d'analyse selon le type
+  (`societe`, `etf`, `secteur`, sinon mouvement de marché).
 - `openChart(valeur)` : graphique de cours en courbe (1M, 6M, 1A, 5A), lecture au curseur ou au doigt.
 - `#/douane` : droits de douane américains depuis `data/themes/douane.json` (par pays, par produit, chronologie,
   réactions passées, attentes, effet par poche, bénéficiaires). Les lignes détenues sont repérées dans le navigateur
