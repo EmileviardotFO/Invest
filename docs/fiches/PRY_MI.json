@@ -8,13 +8,13 @@
 "cours": 106.85,
 "verdict": "à surveiller, candidate sérieuse",
 "notes": {
-"q": 74,
-"p": 75,
-"v": 80,
+"q": 76,
+"p": 74,
+"v": 77,
 "conf": "moyenne"
 },
 "eliminatoires": "aucun",
-"structurel": "Passager : la baisse d'un tiers depuis le sommet suit celle du secteur, alors que la société relève ses prévisions.",
+"structurel": "Passager : le titre n'a pas perdu la moitié de sa valeur mais 32 % depuis son record du 11 mai (156,90 €), après avoir presque triplé en un an. Il reste en hausse de 24 % depuis janvier. La baisse s'est faite par à-coups, chaque fois avec les valeurs de l'IA (7 juillet, 4, 20 et 24 novembre), jamais sur une mauvaise nouvelle de la société : sur la même période, elle a relevé trois fois ses prévisions. Deux éléments propres à la société ont pesé à la marge : l'augmentation de capital de 847 M€ et l'achat d'Atkore en partie financé par actions.",
 "these": "Le meilleur trimestre de son histoire, des objectifs 2028 atteints deux ans plus tôt, une position forte sur les centres de données américains, et des acquisitions payées à des prix raisonnables (Atkore à 9,8 fois l'EBITDA). À 16 fois les bénéfices et 5,6 % de rendement du cash-flow, c'est le meilleur rapport qualité-prix du secteur à ce stade.",
 "histoire": "Héritière de Pirelli Cavi (1879), détachée de Pirelli en 2005 et cotée en 2007. Construite par acquisitions : Draka (2011), General Cable (2018), Encore Wire (2024), Channell (2025), Atkore et Xtera (2026). Capital dispersé. Directeur général : Massimo Battaini depuis 2024.",
 "piliers": [
@@ -58,13 +58,14 @@
 {
 "id": "05",
 "nom": "Qualité du modèle économique",
-"note": 3,
-"conf": "moyenne",
+"note": 3.5,
+"conf": "élevée",
 "pour": [
-"Carnet long dans les interconnexions sous-marines"
+"Carnet de commandes d'environ 17 Md€ (fin juin 2026), surtout dans le transport d'électricité : plusieurs années de visibilité",
+"Contrats signés en Grèce et en Tunisie fin juin"
 ],
 "contre": [
-"Prix liés au cuivre ; mélange de projets et de produits courants"
+"Prix liés au cuivre ; câblage de bâtiment sans carnet"
 ]
 },
 {
@@ -109,11 +110,11 @@
 "note": 3.5,
 "conf": "élevée",
 "pour": [
-"Cash-flow libre de 1,43 Md€ sur douze mois (859 M€ un an plus tôt), 1,75 à 1,85 Md€ visés en 2026 ; dette nette ramenée de 4,3 à 2,9 Md€",
-"Financement d'Atkore conçu pour garder la notation de qualité investissement, coût moyen de la dette sous 4 %"
+"Cash-flow libre de 1,43 Md€ sur douze mois, 1,75 à 1,85 Md€ visés en 2026 ; dette nette ramenée de 4,3 à 2,9 Md€ avant Atkore",
+"Notation S&P BBB− avec perspective positive"
 ],
 "contre": [
-"Dette nette qui remonte vers 6 Md€ après Atkore, soit environ deux fois l'EBITDA (estimation)"
+"BBB− est le dernier cran de la qualité investissement ; dette nette vers 6 Md€ après Atkore (environ deux fois l'EBITDA, estimation)"
 ]
 },
 {
@@ -144,26 +145,27 @@
 "id": "12",
 "nom": "Risques et résilience",
 "note": 3,
-"conf": "faible",
+"conf": "moyenne",
 "pour": [
-"Production locale qui protège des droits de douane"
+"Production américaine locale, qui protège des droits de douane"
 ],
 "contre": [
+"Bêta proche de 1,9 : le titre amplifie les mouvements des valeurs de l'IA",
 "Cuivre, exécution des grands chantiers en mer"
 ]
 },
 {
 "id": "13",
 "nom": "Marché financier",
-"note": 4,
-"conf": "moyenne",
+"note": 3.5,
+"conf": "élevée",
 "pour": [
-"Deutsche Bank : achat, objectif 167 € ; Equita : achat, 178 € ; prévision 2026 relevée au-dessus du consensus",
-"+6,6 % le jour des résultats"
+"Deutsche Bank : achat, 167 € ; Equita : achat, 178 € ; Jefferies : achat, 146 € (juillet)",
+"Prévisions relevées trois fois en 2026 (mai, juillet, octobre)"
 ],
 "contre": [
-"Accueil tiède de l'achat d'Atkore en août (titre −3 %) à cause de la part financée en actions",
-"Banca Akros neutre, objectif 120 €"
+"Berenberg est passé d'achat à conserver ; Banca Akros neutre à 120 €",
+"Le marché traite le titre comme une valeur de l'IA : −6,6 % le 7 juillet, −6,9 % le 4 novembre, −6,3 % le 20 novembre, −8 % le 24 novembre"
 ]
 },
 {
@@ -242,6 +244,21 @@
 "Prix payé pour Atkore",
 "9,8 fois l'EBITDA",
 "7,1 fois après synergies, selon la société"
+],
+[
+"Parcours du cours",
+"54 € → 157 € → 107 €",
+"mai 2025, 11 mai 2026, 4 déc. 2026 : −32 % depuis le record, mais encore +24 % depuis janvier"
+],
+[
+"Dividende",
+"0,90 € par action",
+"versé en 2026, rendement de 0,8 %"
+],
+[
+"PER sur le bénéfice 2027 (base commune du secteur)",
+"16,4 fois",
+"Yahoo ; médiane des dix : 20,9"
 ]
 ],
 "scen12": [
@@ -287,6 +304,18 @@
 "changer": "Vers le haut : journée investisseurs du premier semestre 2027 avec des objectifs relevés. Vers le bas : marge d'Encore Wire en recul, dette au-dessus de 2,5 fois l'EBITDA.",
 "faits": [
 {
+"d": "2026-11-24",
+"t": "−8 % en une séance, plus forte baisse du semestre, dans la vague de ventes sur les valeurs liées à l'IA"
+},
+{
+"d": "2026-11-20",
+"t": "−6,3 % avec le Nasdaq"
+},
+{
+"d": "2026-11-04",
+"t": "−6,9 % après les élections de mi-mandat américaines, avec tout le secteur"
+},
+{
 "d": "2026-10-29",
 "t": "T3 2026 : CA 6,42 Md€ (+13,1 % en organique), EBITDA ajusté 851 M€ (+32 %) ; prévision 2026 relevée à 3,075-3,125 Md€ d'EBITDA ajusté ; second laminoir de cuivre au Texas ; titre +6,6 %"
 },
@@ -297,6 +326,18 @@
 {
 "d": "2026-08-03",
 "t": "Annonce de l'achat d'Atkore ; accueil tiède (−3 %) en raison d'un financement en partie par actions"
+},
+{
+"d": "2026-07-30",
+"t": "T2 2026 : CA 6,02 Md€ (+9,4 % en organique) ; prévision d'EBITDA ajusté relevée à 2,8-2,9 Md€"
+},
+{
+"d": "2026-07-07",
+"t": "−6,6 % : prises de bénéfices sur les valeurs de l'IA après les résultats de Samsung"
+},
+{
+"d": "2026-05-11",
+"t": "Record à 156,90 € en clôture, après un quasi-triplement en un an (54 € en mai 2025)"
 }
 ],
 "dates": [
@@ -306,7 +347,7 @@
 }
 ],
 "niveaux": "81,92 € (plus bas sur 52 semaines) ; 156,90 € (plus haut) ; objectif moyen des analystes 150 € (fourchette 95 à 186).",
-"dividende": "Rendement de 0,8 %, environ 22 % du bénéfice : la société préfère investir.",
+"dividende": "0,90 € par action versés en 2026, rendement de 0,8 %, environ 22 % du bénéfice : la société préfère investir et acquérir.",
 "acces": "Euronext Milan, en euros, éligible au PEA. Retenue italienne de 26 % sur le dividende.",
 "sensibilites": {
 "Cuivre": -1,

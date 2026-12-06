@@ -207,8 +207,8 @@
 ],
 [
 "PER prévu",
-"14,7 fois",
-"Yahoo Finance, 6 déc. 2026"
+"environ 21 fois",
+"sur le résultat net visé pour 2027 ; Yahoo affiche 14,7, jugé non fiable"
 ],
 [
 "Écart au plus haut de 52 semaines",
@@ -217,8 +217,8 @@
 ],
 [
 "Rendement attendu à 5 ans",
-"environ 17 % par an",
-"moyenne pondérée des trois scénarios (jugement)"
+"environ 15 % par an",
+"recalculé avec un PER de départ de 21 (bénéfice visé pour 2027)"
 ],
 [
 "Asymétrie à 12 mois",
@@ -249,6 +249,11 @@
 "PER sur le bénéfice visé en 2027",
 "environ 20 fois",
 "capitalisation d'environ 101 à 111 Md€ / résultat net visé d'environ 5 Md€"
+],
+[
+"PER sur le bénéfice 2027 (base commune du secteur)",
+"21,0 fois",
+"résultat net visé par la société ; médiane des dix : 20,9"
 ]
 ],
 "scen12": [
@@ -272,17 +277,17 @@
 {
 "n": "Favorable",
 "p": 30,
-"t": "Bénéfice par action +19 % par an, multiple de 19 fois : autour de 402 € dans 5 ans, soit environ 25 % par an dividende compris."
+"t": "Bénéfice par action +19 % par an, multiple de 23 fois : autour de 340 € dans 5 ans, soit environ 23 % par an dividende compris."
 },
 {
 "n": "Central",
 "p": 50,
-"t": "Bénéfice par action +15 % par an, multiple de 16 fois : autour de 285 € dans 5 ans, soit environ 17 % par an dividende compris."
+"t": "Bénéfice par action +15 % par an, multiple de 20 fois : autour de 249 € dans 5 ans, soit environ 16 % par an dividende compris."
 },
 {
 "n": "Défavorable",
 "p": 20,
-"t": "Bénéfice par action +9 % par an, multiple de 11 fois : autour de 150 € dans 5 ans, soit environ 4 % par an dividende compris."
+"t": "Bénéfice par action +6 % par an, multiple de 15 fois : autour de 124 € dans 5 ans, soit environ 1 % par an dividende compris."
 }
 ],
 "risques": [
@@ -357,7 +362,6 @@
 "Montant exact de la trésorerie nette",
 "Calendrier de sortie de Siemens du capital",
 "Devenir de la division Transformation de l'industrie",
-"Scénarios à 5 ans calculés avec le PER prévu de Yahoo (14,7) : avec 21, le rendement attendu baisse d'environ 4 points par an",
 "Société créée en 2020 : pas d'historique sur 10 ans",
 "Confiance encore faible sur les piliers 11, 15 (innovation, risques, scénarios) : peu de sources dédiées"
 ],
