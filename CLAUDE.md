@@ -21,7 +21,7 @@ Philosophie, comme pour le saumon : tout automatique, gratuit (aucune API payant
 
 ## Confidentialité — règle absolue
 
-Dépôt **public** (GitHub Pages gratuit, https://emileviardotfo.github.io/invest/). Jamais de montants détenus, prix de revient, numéros de compte ni rien
+Dépôt **public** (GitHub Pages gratuit, https://emileviardotfo.github.io/Invest/). Jamais de montants détenus, prix de revient, numéros de compte ni rien
 de personnel dans le code, les données ou les commits. La carte « Ma position » enregistre la saisie dans le
 navigateur (localStorage) uniquement. Les clés vont dans les secrets GitHub (`NTFY_TOPIC`).
 
