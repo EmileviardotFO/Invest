@@ -82,6 +82,13 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
 - Tuiles des fiches secteur : champ `pop` {title, unit, pts[{k,v}], note, signed?, auto:'monthly'?} = bulle avec
   mini-graphique en barres au survol ou au toucher (`bindPops`).
 - Fiche secteur : graphique du cours en barres (30 jours, 1 an, 5 ans) quand une tuile a un champ `live`.
+- `#/marches` (accueil) et `#/marche/<id>` : grandes catégories (`data/marches.json` = index des 19 catégories et de
+  leur statut ; `data/marches/<id>.json` = insight, ETF, sociétés, panier). `scripts/fetch_market.py` collecte chaque
+  valeur → `data/market.json` (performances, embarqué) et `docs/charts/<valeur>.json` (graphique de cours, chargé à la
+  demande ; secours : 52 clôtures hebdomadaires embarquées). Ajouter une catégorie = créer son fichier et passer son
+  statut à « pilote » ; le push relance la collecte. Top et flop = calculés parmi les sociétés de la catégorie.
+  Insights et paniers : revus à la main, au plus une fois par mois. Logos : favicon du domaine, initiales en secours.
+- `openChart(valeur)` : graphique de cours en courbe (1M, 6M, 1A, 5A), lecture au curseur ou au doigt.
 - `#/douane` : droits de douane américains depuis `data/themes/douane.json` (par pays, par produit, chronologie,
   réactions passées, attentes, effet par poche, bénéficiaires). Les lignes détenues sont repérées dans le navigateur
   (ISIN de `impacts.rows`), jamais écrites dans le dépôt. Mise à jour manuelle après chaque étape (auditions, décision).

@@ -69,7 +69,7 @@ def main():
             s = close[close.index <= day]
             return float(s.iloc[-1]) if len(s) else None
 
-        five = at(d - timedelta(days=1826)) if (d - close.index[0]).days > 1700 else None
+        five = float(close.iloc[0]) if (d - close.index[0]).days > 1750 else None  # 5 ans si l'historique les couvre
         weekly = close.resample("W-FRI").last().dropna()
         T[tk] = {
             "cur": currency(tk), "l": round(last, 4), "d": d.strftime("%Y-%m-%d"),
