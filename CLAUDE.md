@@ -68,6 +68,9 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   calculette de revenu. Une tâche planifiée (le 1er du mois, 7 h 37 heure des Féroé) ajoute l'édition directement
   dans l'artifact claude.ai (clé `opportunites` du seed) : avant de republier depuis ce dépôt, récupérer les
   éditions ajoutées dans l'artifact et les enregistrer dans `data/opportunites/`, sinon elles seraient écrasées.
+- `#/detenteurs/<id>` : structure de la détention depuis `data/detenteurs/<id>.json` (photo par groupe à plusieurs dates en
+  barres empilées, comparateur de deux dates, achats/ventes, levier, prix de revient, vendeurs contraints). Premier :
+  bitcoin. Chaque mois, ajouter le relevé River dans `snaps` sans supprimer les anciens.
 - Bouton « Creuser » (`digBtn(sujet, faits)`) : lien `claude.ai/new?q=…` qui ouvre une recherche approfondie avec le
   contexte public de la page (jamais le portefeuille). Fonctionne aussi sur GitHub Pages. Bloc `holders` des fiches
   secteur : grands détenteurs, statut tient / plie / sous pression.

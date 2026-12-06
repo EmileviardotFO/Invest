@@ -1,0 +1,322 @@
+{
+ "id": "bitcoin",
+ "name": "Qui détient le bitcoin ?",
+ "updated": "2026-12-06",
+ "eyebrow": "Bitcoin · structure de la détention",
+ "headline": "Deux tiers des bitcoins restent chez des particuliers ; les institutions en tiennent un sixième, et c'est chez elles que se trouvent les vendeurs contraints.",
+ "insight": [
+  {
+   "dir": "flat",
+   "text": "Sur 21 millions de bitcoins, environ 3,6 millions ne viendront jamais sur le marché à court terme : 0,97 million attribué à Satoshi, 1,76 million estimé perdu, 0,88 million pas encore miné."
+  },
+  {
+   "dir": "up",
+   "text": "En dix ans, fonds, entreprises et États sont passés d'environ 1 % à 17 % du total. Ce sont des acheteurs récents, à prix de revient élevé, souvent financés par de la dette ou des actions."
+  },
+  {
+   "dir": "down",
+   "text": "Le levier ne détient rien : les contrats à terme sont des paris sur le prix. Mais ils représentent encore environ 37 Md$ de positions ouvertes, et ce sont eux qui dictent le prix à court terme."
+  },
+  {
+   "dir": "down",
+   "text": "Risque des prochains jours : porteurs d'ETF, acheteurs récents en perte de 35 % et sociétés endettées (Trump Media, Metaplanet). Risque d'échelle : Strategy, 4 % de l'offre à elle seule."
+  }
+ ],
+ "cats": [
+  {
+   "id": "ind",
+   "name": "Particuliers et autres",
+   "color": "#1d4f6e",
+   "note": "Le reste, une fois les autres groupes retirés. Inclut les bitcoins gardés sur les plateformes pour le compte de clients."
+  },
+  {
+   "id": "funds",
+   "name": "Fonds et ETF",
+   "color": "#17754f",
+   "note": "ETF au comptant, trusts, ETP. Vendent mécaniquement quand leurs porteurs demandent le rachat."
+  },
+  {
+   "id": "biz",
+   "name": "Entreprises",
+   "color": "#c9962e",
+   "note": "Sociétés cotées et privées : Strategy, Block.one, Tether, Metaplanet, mineurs."
+  },
+  {
+   "id": "gov",
+   "name": "États",
+   "color": "#7a5aa6",
+   "note": "Surtout des saisies judiciaires (États-Unis, Royaume-Uni)."
+  },
+  {
+   "id": "sat",
+   "name": "Satoshi",
+   "color": "#8a8f8c",
+   "note": "Bitcoins minés en 2009-2010, jamais déplacés."
+  },
+  {
+   "id": "lost",
+   "name": "Perdus (estimation)",
+   "color": "#b9b3a6",
+   "note": "Clés perdues : estimation par l'ancienneté du dernier mouvement."
+  },
+  {
+   "id": "mine",
+   "name": "Pas encore minés",
+   "color": "#ded5c2",
+   "note": "Émission restante jusqu'en 2140."
+  }
+ ],
+ "snaps": [
+  {
+   "id": "2016",
+   "label": "Déc. 2016",
+   "sub": "il y a 10 ans · ≈ 950 $",
+   "quality": "reconstitution",
+   "v": {
+    "ind": 13.58,
+    "funds": 0.19,
+    "biz": 0.02,
+    "gov": 0.0,
+    "sat": 0.968,
+    "lost": 1.31,
+    "mine": 4.93
+   }
+  },
+  {
+   "id": "2021",
+   "label": "Déc. 2021",
+   "sub": "il y a 5 ans · ≈ 47 000 $",
+   "quality": "reconstitution",
+   "v": {
+    "ind": 14.77,
+    "funds": 0.85,
+    "biz": 0.55,
+    "gov": 0.27,
+    "sat": 0.968,
+    "lost": 1.5,
+    "mine": 2.09
+   }
+  },
+  {
+   "id": "2025",
+   "label": "Août 2025",
+   "sub": "six semaines avant le sommet · ≈ 112 000 $",
+   "quality": "River, sauf particuliers (reste)",
+   "v": {
+    "ind": 14.126,
+    "funds": 1.63,
+    "biz": 1.3,
+    "gov": 0.306,
+    "sat": 0.968,
+    "lost": 1.58,
+    "mine": 1.09
+   }
+  },
+  {
+   "id": "2026",
+   "label": "Déc. 2026",
+   "sub": "aujourd'hui · relevé River du 1er décembre",
+   "quality": "River",
+   "v": {
+    "ind": 13.785,
+    "funds": 1.479,
+    "biz": 1.659,
+    "gov": 0.464,
+    "sat": 0.968,
+    "lost": 1.764,
+    "mine": 0.881
+   }
+  }
+ ],
+ "snap_note": "2026 : relevé River du 1er décembre. Août 2025 : chiffres River pour fonds, entreprises, États et perdus ; les particuliers sont calculés par différence. 2016 et 2021 : reconstitution à partir des bitcoins émis, du Grayscale Bitcoin Trust, des trésoreries d'entreprises connues et des saisies d'États ; ordres de grandeur, pas des relevés. Le relevé River des ETF retarde : l'ETF de BlackRock y figure pour 785 500 BTC, contre environ 729 000 dans les suivis quotidiens du 3 décembre.",
+ "moves": {
+  "title": "Qui a acheté, qui a vendu",
+  "unit": "bitcoins, période indiquée",
+  "rows": [
+   {
+    "n": "Entreprises",
+    "v": 275006,
+    "sub": "sur un an, au 1er déc. (River)"
+   },
+   {
+    "n": "Contrats à terme ouverts",
+    "v": 80800,
+    "sub": "du 24 nov. au 2 déc. : du levier, pas des bitcoins détenus"
+   },
+   {
+    "n": "États",
+    "v": 33695,
+    "sub": "sur un an (River)"
+   },
+   {
+    "n": "Strategy",
+    "v": 3983,
+    "sub": "du 25 oct. à fin nov."
+   },
+   {
+    "n": "ETF américains au comptant",
+    "v": -103376,
+    "sub": "du 1er juin au 3 déc. (1,289 → 1,186 million)"
+   },
+   {
+    "n": "Particuliers et autres",
+    "v": -323986,
+    "sub": "sur un an (River)"
+   }
+  ],
+  "reading": "Depuis un an, les particuliers vendent et les entreprises achètent : c'est le transfert de fond. Depuis juin, les ETF rendent des bitcoins. Et juste avant la chute, le levier s'était reconstitué de 80 800 BTC en huit jours, dont 70 % sur une seule plateforme offshore.",
+  "note": "Pas de série mensuelle gratuite par groupe : les périodes diffèrent d'une ligne à l'autre. À partir de ce mois, chaque relevé River sera conservé pour construire la comparaison à un mois."
+ },
+ "leverage": {
+  "title": "Le levier : positions ouvertes sur contrats à terme",
+  "unit": "Md$ (CoinGlass)",
+  "rows": [
+   {
+    "n": "Octobre 2025, au sommet",
+    "v": 90,
+    "sub": "plus de 90 Md$"
+   },
+   {
+    "n": "Juin 2026",
+    "v": 65,
+    "sub": "entre 60 et 70 Md$"
+   },
+   {
+    "n": "Début décembre 2026",
+    "v": 41.7,
+    "sub": "40,7 à 42,6 Md$, avant la chute"
+   },
+   {
+    "n": "6 décembre 2026",
+    "v": 36.8,
+    "sub": "en hausse de 8 % sur 24 h : le levier revient déjà"
+   }
+  ],
+  "reading": "Le levier a été divisé par plus de deux depuis le sommet, mais il reste élevé rapporté au prix : en nombre de bitcoins, les positions ouvertes n'ont presque pas baissé. Le 6 décembre, les contrats à terme s'échangeaient 9,4 fois plus que le comptant. Tant que ce rapport reste là, le prix à court terme se décide sur les dérivés."
+ },
+ "cost": {
+  "title": "Prix de revient par groupe",
+  "unit": "$ par bitcoin",
+  "rows": [
+   {
+    "n": "Trump Media",
+    "v": 118400,
+    "sub": "9 542 BTC achetés 1,13 Md$"
+   },
+   {
+    "n": "Metaplanet",
+    "v": 88600,
+    "sub": "44 000 BTC, ≈ 1,6 Md$ sous le prix d'achat le 4 déc."
+   },
+   {
+    "n": "Strategy",
+    "v": 75424,
+    "sub": "852 500 BTC"
+   },
+   {
+    "n": "Acheteurs récents (moins de 5 mois)",
+    "v": 69000,
+    "sub": "Glassnode"
+   },
+   {
+    "n": "Ensemble du marché (prix réalisé)",
+    "v": 52500,
+    "sub": "Glassnode : prix moyen du dernier mouvement de chaque bitcoin"
+   },
+   {
+    "n": "Détenteurs de long terme",
+    "v": 47930,
+    "sub": "Glassnode · 16,6 millions de BTC, un record"
+   }
+  ],
+  "reading": "Tous les groupes sont en perte ou à la limite. Lors des planchers de 2015, 2018 et 2022, le cours était passé sous le prix de revient des détenteurs de long terme : on y est depuis le 4 décembre. Le 3 décembre, 4 Md$ de pertes ont été réalisées en une journée, un record devant juin 2022."
+ },
+ "risks": {
+  "title": "Qui pourrait devoir vendre dans les prochains jours ?",
+  "rows": [
+   {
+    "who": "Positions à levier",
+    "size": "≈ 37 Md$ de contrats ouverts",
+    "level": "élevé",
+    "why": "Liquidation automatique si le cours casse un seuil. Le levier s'est reconstitué pendant le rebond.",
+    "watch": "Positions ouvertes, taux de financement, plus bas de 41 666 $"
+   },
+   {
+    "who": "Porteurs d'ETF",
+    "size": "1,19 million de BTC (États-Unis)",
+    "level": "élevé",
+    "why": "Dix séances de sorties d'affilée avant la chute, puis 1,25 Md$ les 3 et 4 décembre. Chaque rachat de parts force le fonds à vendre.",
+    "watch": "Flux quotidiens des ETF (Farside), surtout IBIT"
+   },
+   {
+    "who": "Acheteurs récents",
+    "size": "prix de revient ≈ 69 000 $",
+    "level": "élevé",
+    "why": "En perte d'environ 35 %. Ce sont eux qui ont réalisé le record de pertes du 3 décembre.",
+    "watch": "Pertes réalisées quotidiennes (Glassnode)"
+   },
+   {
+    "who": "Trump Media",
+    "size": "9 542 BTC",
+    "level": "élevé",
+    "why": "450 M$ d'emprunts adossés à ses bitcoins, appel de marge déjà reçu. Petit volume, mais vente contrainte.",
+    "watch": "Publication 8-K, vote de fusion du 14 décembre"
+   },
+   {
+    "who": "Metaplanet",
+    "size": "jusqu'à 6 600 BTC",
+    "level": "moyen",
+    "why": "S'est donné le droit de vendre 15 % pour racheter ses actions. Vente par étapes, pas forcée.",
+    "watch": "Communiqués à la Bourse de Tokyo"
+   },
+   {
+    "who": "Autres sociétés à trésorerie bitcoin",
+    "size": "≈ 400 000 BTC hors Strategy",
+    "level": "moyen",
+    "why": "73 sur 89 seraient en perte (chiffre non confirmé). Celles qui ont de la dette garantie sont les vendeuses probables.",
+    "watch": "Twenty One, Strive, mineurs (MARA, Bitdeer)"
+   },
+   {
+    "who": "Strategy",
+    "size": "852 500 BTC, 4 % de l'offre",
+    "level": "moyen, impact majeur",
+    "why": "Pas d'appel de marge connu, mais vend déjà pour payer ses dividendes préférentiels (≈ 430 M$ en 2026). Action sous la valeur de ses bitcoins : elle ne peut plus lever de capital sans se diluer.",
+    "watch": "8-K du lundi, réserve en dollars, cours de MSTR face à 64 $"
+   },
+   {
+    "who": "Tether",
+    "size": "96 932 BTC",
+    "level": "faible",
+    "why": "Fonds propres estimés tombés à 2-3 Md$, mais aucune sortie depuis le 22 octobre ; réserves en bons du Trésor suffisantes.",
+    "watch": "Adresse de réserve (Arkham)"
+   },
+   {
+    "who": "États",
+    "size": "≈ 464 000 BTC",
+    "level": "faible",
+    "why": "Les États-Unis (328 372 BTC) ont classé les leurs en réserve stratégique. Le Bhoutan a déjà presque tout vendu.",
+    "watch": "Royaume-Uni (61 245 BTC), décisions de justice"
+   },
+   {
+    "who": "Détenteurs de long terme",
+    "size": "16,6 millions de BTC",
+    "level": "faible, décisif",
+    "why": "Ils tiennent, et leur stock est à un record. S'ils capitulaient sous leur prix de revient (≈ 48 000 $), la baisse changerait de nature.",
+    "watch": "Offre détenue depuis plus de 5 mois (Glassnode)"
+   }
+  ],
+  "note": "Niveau = probabilité de ventes dans les jours à venir, pas leur taille. Les comptages d'États divergent : River retient 15 000 BTC pour la Chine, Bitwise 190 000, d'où un total de 464 000 ou d'environ 620 000 à 645 000 selon la source."
+ },
+ "sources": [
+  "River (relevé du 1er déc. 2026 et août 2025)",
+  "Glassnode",
+  "CoinGlass",
+  "CryptoQuant",
+  "Bitwise",
+  "BitcoinTreasuries",
+  "SEC (Grayscale, Strategy)",
+  "Reuters",
+  "Bloomberg",
+  "The Block"
+ ]
+}
