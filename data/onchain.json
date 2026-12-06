@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05",
- "note": "Relevé initial saisi à la main (Galaxy Research, 5 déc. 2026) en attendant le premier passage du script.",
+ "updated": "2026-12-06",
+ "note": "Généré par scripts/fetch_onchain.py (mempool.space, blockstream.info). Soldes confirmés.",
  "entities": {
   "tether": {
    "label": "Tether (réserve)",
@@ -10,8 +10,24 @@
      "d": "2026-12-05",
      "btc": 96932,
      "tx": null
+    },
+    {
+     "d": "2026-12-06",
+     "btc": 96932.407,
+     "tx": 196
     }
    ]
+  },
+  "usgov_bitfinex": {
+   "history": [
+    {
+     "d": "2026-12-06",
+     "btc": 94643.4883,
+     "tx": 184
+    }
+   ],
+   "label": "États-Unis (saisie Bitfinex)",
+   "address": "bc1qazcm763858nkj2dj986etajv6wquslv8uxwczt"
   }
  }
 }
