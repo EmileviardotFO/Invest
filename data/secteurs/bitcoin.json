@@ -231,5 +231,33 @@
     "Crypto Times / BigGo (Haipo Yang, 6 déc. 2026)",
     "24/7 Wall St. (prévisions 2027, nov. 2026)",
     "Yahoo Finance (record et halving)"
-  ]
+  ],
+  "sellers": {
+    "title": "Qui a vendu ? (3-5 décembre)",
+    "unit": "Md$",
+    "note": "Les ventes nettes sur contrats à terme incluent les liquidations forcées et des couvertures ; elles ne sont pas toutes du levier. Ordres de grandeur, sources différentes.",
+    "rows": [
+      {
+        "n": "Ventes nettes sur contrats à terme",
+        "v": 8.3,
+        "sub": "depuis jeudi matin (Investing.com)"
+      },
+      {
+        "n": "Liquidations forcées, bitcoin seul",
+        "v": 2.35,
+        "sub": "2,2 à 2,5 Md$, dont 71 à 85 % de positions acheteuses"
+      },
+      {
+        "n": "Sorties des ETF bitcoin américains",
+        "v": 1.25,
+        "sub": "3 et 4 décembre (Farside)"
+      },
+      {
+        "n": "Ventes nettes au comptant",
+        "v": 0.35,
+        "sub": "même période (Investing.com)"
+      }
+    ],
+    "reading": "La baisse brutale vient surtout des dérivés : les ventes sur contrats à terme ont pesé environ 24 fois plus que les ventes au comptant. Le levier n'a pas créé la peur, mais il a transformé une baisse en chute éclair, surtout le vendredi soir quand Wall Street était fermée et la liquidité faible. Signe que la purge est bien avancée : le financement des contrats perpétuels est devenu négatif le 5 décembre."
+  }
 }
