@@ -5,7 +5,9 @@ Lit : data/marches/*.json (ETF et sociétés de chaque catégorie), data/market.
         1 an, 5 ans), 52 clôtures hebdomadaires ; embarqué dans la page.
         docs/charts/<valeur>.json — 400 dernières séances + clôtures hebdomadaires sur 5 ans ; chargé à la demande
         par le graphique de cours.
-Une valeur introuvable est notée dans « missing » et garde son dernier état connu.
+        data/profiles.json — fiche d'identité de chaque valeur (secteur, effectifs, capitalisation), relue chaque mois.
+Une valeur introuvable est notée dans « missing » et garde son dernier état connu ; le champ « alts » d'une valeur
+donne des symboles de rechange.
 """
 import json
 import re
@@ -34,13 +36,38 @@ def safe(tk):
 
 
 def tickers():
-    seen = []
+    """Valeur -> symboles Yahoo de rechange (champ « alts ») à essayer si le premier ne répond pas."""
+    seen = {}
     for p in sorted((ROOT / "data" / "marches").glob("*.json")):
         c = json.loads(p.read_text(encoding="utf-8"))
         for it in c.get("etfs", []) + c.get("companies", []):
-            if it["tk"] not in seen:
-                seen.append(it["tk"])
+            seen.setdefault(it["tk"], it.get("alts", []))
     return seen
+
+
+def history(sym):
+    try:
+        h = yf.Ticker(sym).history(period="5y", interval="1d", auto_adjust=False)
+        return h["Close"].dropna()
+    except Exception as e:  # une valeur en panne ne doit pas bloquer les autres
+        print(f"{sym} : échec ({e})")
+        return []
+
+
+def profile(sym, old):
+    """Fiche d'identité (secteur, effectifs, capitalisation, résumé en anglais) : relue au plus une fois par mois."""
+    if old and old.get("at", "") > (date.today() - timedelta(days=30)).isoformat():
+        return old
+    try:
+        i = yf.Ticker(sym).info or {}
+    except Exception as e:
+        print(f"{sym} : fiche indisponible ({e})")
+        return old
+    keep = {"sector": i.get("sector"), "industry": i.get("industry"), "country": i.get("country"), "employees": i.get("fullTimeEmployees"),
+            "mcap": i.get("marketCap"), "mcur": i.get("currency"), "web": i.get("website"), "sum": i.get("longBusinessSummary"),
+            "pe": i.get("trailingPE"), "dy": i.get("dividendYield"), "family": i.get("fundFamily"), "assets": i.get("totalAssets")}
+    keep = {k: v for k, v in keep.items() if v not in (None, "")}
+    return {**keep, "at": date.today().isoformat()} if keep else old
 
 
 def pct(last, ref):
@@ -51,13 +78,14 @@ def main():
     out = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"t": {}}
     T, missing = out.setdefault("t", {}), []
     CHARTS.mkdir(parents=True, exist_ok=True)
-    for tk in tickers():
-        try:
-            h = yf.Ticker(tk).history(period="5y", interval="1d", auto_adjust=False)
-            close = h["Close"].dropna()
-        except Exception as e:  # une valeur en panne ne doit pas bloquer les autres
-            print(f"{tk} : échec ({e})")
-            close = []
+    PF = ROOT / "data" / "profiles.json"
+    profiles = json.loads(PF.read_text(encoding="utf-8")) if PF.exists() else {}
+    for tk, alts in tickers().items():
+        src, close = tk, history(tk)
+        for alt in alts:
+            if len(close) >= 2:
+                break
+            src, close = alt, history(alt)
         if len(close) < 2:
             print(f"{tk} : aucune donnée")
             missing.append(tk)
@@ -79,15 +107,23 @@ def main():
             "hi": round(float(close.tail(252).max()), 4), "lo": round(float(close.tail(252).min()), 4),
             "w": [round(float(v), 4) for v in weekly.tail(53)],
         }
+        if src != tk:
+            T[tk]["src"] = src
+        pf = profile(src, profiles.get(tk))
+        if pf:
+            profiles[tk] = pf
+            if pf.get("mcap"):
+                T[tk]["mc"], T[tk]["mcur"] = pf["mcap"], pf.get("mcur")
         daily = close.tail(400)
         older = weekly[weekly.index < daily.index[0]]
         (CHARTS / f"{safe(tk)}.json").write_text(json.dumps({
-            "t": tk, "cur": currency(tk),
+            "t": tk, "cur": currency(tk), "info": {k: v for k, v in (profiles.get(tk) or {}).items() if k != "at"},
             "wd": [x.strftime("%Y-%m-%d") for x in older.index], "wc": [round(float(v), 4) for v in older],
             "d": [x.strftime("%Y-%m-%d") for x in daily.index], "c": [round(float(v), 4) for v in daily],
         }, separators=(",", ":")), encoding="utf-8")
         print(f"{tk} : {T[tk]['l']} {T[tk]['cur']} au {T[tk]['d']}")
         time.sleep(0.15)
+    PF.write_text(json.dumps(profiles, ensure_ascii=False, indent=1), encoding="utf-8")
     out["updated"] = date.today().isoformat()
     out["missing"] = missing
     out["note"] = "Généré par scripts/fetch_market.py (Yahoo Finance via yfinance). Clôtures non ajustées des dividendes, en devise de cotation."

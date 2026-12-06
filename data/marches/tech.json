@@ -38,7 +38,9 @@
    "tk": "QDVE.DE",
    "sym": "QDVE",
    "domain": "ishares.com",
-   "ter": 0.15
+   "ter": 0.15,
+   "etf": true,
+   "desc": "Réplique le secteur technologique du S&P 500 : environ 70 sociétés américaines, très concentré sur Nvidia, Apple et Microsoft. Capitalisant."
   },
   {
    "name": "VanEck Semiconductor",
@@ -46,7 +48,9 @@
    "tk": "VVSM.DE",
    "sym": "VVSM",
    "domain": "vaneck.com",
-   "ter": 0.35
+   "ter": 0.35,
+   "etf": true,
+   "desc": "Réplique 25 des plus grands groupes mondiaux de semi-conducteurs. Capitalisant."
   },
   {
    "name": "iShares MSCI Global Semiconductors",
@@ -54,7 +58,9 @@
    "tk": "SEC0.DE",
    "sym": "SEC0",
    "domain": "ishares.com",
-   "ter": 0.35
+   "ter": 0.35,
+   "etf": true,
+   "desc": "Réplique un indice mondial de semi-conducteurs plus large, avec un plafond par société. Capitalisant."
   },
   {
    "name": "Xtrackers MSCI World Information Technology",
@@ -62,7 +68,9 @@
    "tk": "XDWT.DE",
    "sym": "XDWT",
    "domain": "xtrackers.com",
-   "ter": 0.25
+   "ter": 0.25,
+   "etf": true,
+   "desc": "Réplique le secteur technologique des pays développés (indice MSCI World). Capitalisant."
   },
   {
    "name": "iShares Nasdaq 100",
@@ -70,7 +78,9 @@
    "tk": "SXRV.DE",
    "sym": "SXRV",
    "domain": "ishares.com",
-   "ter": null
+   "ter": null,
+   "etf": true,
+   "desc": "Réplique le Nasdaq 100 : les cent plus grandes sociétés non financières du Nasdaq. Capitalisant."
   }
  ],
  "companies": [
@@ -80,7 +90,8 @@
    "sym": "NVDA",
    "pays": "États-Unis",
    "domain": "nvidia.com",
-   "sub": "Puces IA"
+   "sub": "Puces IA",
+   "desc": "Conçoit les processeurs graphiques devenus la référence pour entraîner et faire tourner l'intelligence artificielle ; vend aussi les logiciels et réseaux qui vont avec."
   },
   {
    "name": "Broadcom",
@@ -88,7 +99,8 @@
    "sym": "AVGO",
    "pays": "États-Unis",
    "domain": "broadcom.com",
-   "sub": "Puces sur mesure, réseau"
+   "sub": "Puces sur mesure, réseau",
+   "desc": "Conçoit des puces de réseau et des puces sur mesure pour les géants du cloud, et édite des logiciels d'infrastructure (VMware)."
   },
   {
    "name": "TSMC",
@@ -96,7 +108,8 @@
    "sym": "TSM",
    "pays": "Taïwan (coté à New York)",
    "domain": "tsmc.com",
-   "sub": "Fonderie"
+   "sub": "Fonderie",
+   "desc": "Premier fondeur mondial : fabrique pour le compte d'autres (Nvidia, Apple, AMD) la quasi-totalité des puces les plus avancées."
   },
   {
    "name": "AMD",
@@ -104,7 +117,8 @@
    "sym": "AMD",
    "pays": "États-Unis",
    "domain": "amd.com",
-   "sub": "Processeurs, puces IA"
+   "sub": "Processeurs, puces IA",
+   "desc": "Conçoit des processeurs pour PC et serveurs et des puces d'IA, concurrent direct d'Intel et de Nvidia."
   },
   {
    "name": "Micron",
@@ -112,7 +126,8 @@
    "sym": "MU",
    "pays": "États-Unis",
    "domain": "micron.com",
-   "sub": "Mémoire"
+   "sub": "Mémoire",
+   "desc": "Fabrique des mémoires (DRAM, NAND), dont les mémoires rapides utilisées dans les serveurs d'IA."
   },
   {
    "name": "Intel",
@@ -120,7 +135,8 @@
    "sym": "INTC",
    "pays": "États-Unis",
    "domain": "intel.com",
-   "sub": "Processeurs, fonderie"
+   "sub": "Processeurs, fonderie",
+   "desc": "Conçoit et fabrique des processeurs pour PC et serveurs ; développe une activité de fonderie pour d'autres concepteurs."
   },
   {
    "name": "Qualcomm",
@@ -128,7 +144,8 @@
    "sym": "QCOM",
    "pays": "États-Unis",
    "domain": "qualcomm.com",
-   "sub": "Puces mobiles"
+   "sub": "Puces mobiles",
+   "desc": "Conçoit les puces et modems des smartphones et perçoit des redevances sur ses brevets de téléphonie mobile."
   },
   {
    "name": "Texas Instruments",
@@ -136,7 +153,8 @@
    "sym": "TXN",
    "pays": "États-Unis",
    "domain": "ti.com",
-   "sub": "Analogique"
+   "sub": "Analogique",
+   "desc": "Fabrique des puces analogiques, présentes dans presque tous les appareils électroniques, surtout pour l'industrie et l'automobile."
   },
   {
    "name": "Analog Devices",
@@ -144,7 +162,8 @@
    "sym": "ADI",
    "pays": "États-Unis",
    "domain": "analog.com",
-   "sub": "Analogique"
+   "sub": "Analogique",
+   "desc": "Conçoit des puces analogiques et de traitement du signal pour l'industrie, l'automobile et les télécoms."
   },
   {
    "name": "Marvell",
@@ -152,7 +171,8 @@
    "sym": "MRVL",
    "pays": "États-Unis",
    "domain": "marvell.com",
-   "sub": "Réseau, puces sur mesure"
+   "sub": "Réseau, puces sur mesure",
+   "desc": "Conçoit des puces de réseau, de stockage et des puces sur mesure pour les centres de données."
   },
   {
    "name": "Applied Materials",
@@ -160,7 +180,8 @@
    "sym": "AMAT",
    "pays": "États-Unis",
    "domain": "appliedmaterials.com",
-   "sub": "Équipements"
+   "sub": "Équipements",
+   "desc": "Premier fabricant des machines qui déposent et gravent les couches des puces dans les usines de semi-conducteurs."
   },
   {
    "name": "Lam Research",
@@ -168,7 +189,8 @@
    "sym": "LRCX",
    "pays": "États-Unis",
    "domain": "lamresearch.com",
-   "sub": "Équipements"
+   "sub": "Équipements",
+   "desc": "Fabrique des machines de gravure et de dépôt, très utilisées pour les mémoires."
   },
   {
    "name": "KLA",
@@ -176,7 +198,8 @@
    "sym": "KLAC",
    "pays": "États-Unis",
    "domain": "kla.com",
-   "sub": "Équipements"
+   "sub": "Équipements",
+   "desc": "Fabrique les équipements de contrôle et de mesure qui détectent les défauts pendant la fabrication des puces."
   },
   {
    "name": "Arm",
@@ -184,7 +207,8 @@
    "sym": "ARM",
    "pays": "Royaume-Uni (coté à New York)",
    "domain": "arm.com",
-   "sub": "Architecture de puces"
+   "sub": "Architecture de puces",
+   "desc": "Conçoit l'architecture de processeurs utilisée dans presque tous les smartphones et perçoit une redevance sur chaque puce vendue."
   },
   {
    "name": "Apple",
@@ -192,7 +216,8 @@
    "sym": "AAPL",
    "pays": "États-Unis",
    "domain": "apple.com",
-   "sub": "Matériel grand public"
+   "sub": "Matériel grand public",
+   "desc": "Conçoit l'iPhone, le Mac, l'iPad et leurs services (App Store, iCloud, paiements) ; conçoit aussi ses propres puces."
   },
   {
    "name": "Dell",
@@ -200,7 +225,8 @@
    "sym": "DELL",
    "pays": "États-Unis",
    "domain": "dell.com",
-   "sub": "Serveurs, PC"
+   "sub": "Serveurs, PC",
+   "desc": "Vend des PC, des serveurs et du stockage ; ses serveurs d'IA sont son principal relais de croissance."
   },
   {
    "name": "Super Micro",
@@ -208,7 +234,8 @@
    "sym": "SMCI",
    "pays": "États-Unis",
    "domain": "supermicro.com",
-   "sub": "Serveurs IA"
+   "sub": "Serveurs IA",
+   "desc": "Assemble des serveurs haute performance, notamment pour l'IA, avec des systèmes de refroidissement liquide."
   },
   {
    "name": "Arista",
@@ -216,7 +243,8 @@
    "sym": "ANET",
    "pays": "États-Unis",
    "domain": "arista.com",
-   "sub": "Réseau"
+   "sub": "Réseau",
+   "desc": "Fabrique les commutateurs réseau qui relient les serveurs dans les grands centres de données."
   },
   {
    "name": "Cisco",
@@ -224,7 +252,8 @@
    "sym": "CSCO",
    "pays": "États-Unis",
    "domain": "cisco.com",
-   "sub": "Réseau"
+   "sub": "Réseau",
+   "desc": "Premier équipementier de réseaux d'entreprise (routeurs, commutateurs, sécurité), avec une part croissante de logiciels."
   },
   {
    "name": "ASML",
@@ -232,7 +261,8 @@
    "sym": "ASML",
    "pays": "Pays-Bas",
    "domain": "asml.com",
-   "sub": "Lithographie"
+   "sub": "Lithographie",
+   "desc": "Seul fabricant des machines de lithographie à ultraviolet extrême, indispensables pour graver les puces les plus fines."
   },
   {
    "name": "ASM International",
@@ -240,7 +270,8 @@
    "sym": "ASM",
    "pays": "Pays-Bas",
    "domain": "asm.com",
-   "sub": "Équipements"
+   "sub": "Équipements",
+   "desc": "Fabrique des machines de dépôt de couches atomiques, nécessaires aux générations de puces les plus avancées."
   },
   {
    "name": "BE Semiconductor",
@@ -248,7 +279,8 @@
    "sym": "BESI",
    "pays": "Pays-Bas",
    "domain": "besi.com",
-   "sub": "Assemblage"
+   "sub": "Assemblage",
+   "desc": "Fabrique les machines d'assemblage qui relient les puces entre elles (collage hybride), étape clé des puces d'IA."
   },
   {
    "name": "Infineon",
@@ -256,7 +288,8 @@
    "sym": "IFX",
    "pays": "Allemagne",
    "domain": "infineon.com",
-   "sub": "Puces de puissance"
+   "sub": "Puces de puissance",
+   "desc": "Premier fabricant de puces de puissance, qui gèrent l'énergie dans les voitures, l'industrie et les énergies renouvelables."
   },
   {
    "name": "STMicroelectronics",
@@ -264,7 +297,8 @@
    "sym": "STMPA",
    "pays": "France / Italie",
    "domain": "st.com",
-   "sub": "Auto, industrie"
+   "sub": "Auto, industrie",
+   "desc": "Fabrique des puces pour l'automobile, l'industrie et l'électronique grand public, dont des capteurs et des microcontrôleurs."
   },
   {
    "name": "Soitec",
@@ -272,7 +306,8 @@
    "sym": "SOI",
    "pays": "France",
    "domain": "soitec.com",
-   "sub": "Substrats"
+   "sub": "Substrats",
+   "desc": "Produit des plaques de silicium spéciales (silicium sur isolant) utilisées dans les smartphones et l'automobile."
   },
   {
    "name": "Aixtron",
@@ -280,7 +315,8 @@
    "sym": "AIXA",
    "pays": "Allemagne",
    "domain": "aixtron.com",
-   "sub": "Équipements"
+   "sub": "Équipements",
+   "desc": "Fabrique des machines de dépôt pour les semi-conducteurs de puissance (carbure de silicium, nitrure de gallium)."
   },
   {
    "name": "Nokia",
@@ -288,7 +324,8 @@
    "sym": "NOKIA",
    "pays": "Finlande",
    "domain": "nokia.com",
-   "sub": "Réseaux télécoms"
+   "sub": "Réseaux télécoms",
+   "desc": "Équipementier de réseaux télécoms (mobile, fibre, optique) pour les opérateurs et les centres de données."
   },
   {
    "name": "Ericsson",
@@ -296,7 +333,8 @@
    "sym": "ERIC B",
    "pays": "Suède",
    "domain": "ericsson.com",
-   "sub": "Réseaux télécoms"
+   "sub": "Réseaux télécoms",
+   "desc": "Équipementier de réseaux mobiles, l'un des trois grands fournisseurs mondiaux de la 5G."
   }
  ],
  "basket": [

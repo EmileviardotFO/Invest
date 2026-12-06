@@ -44,7 +44,9 @@
    "tk": "4COP.DE",
    "sym": "4COP",
    "domain": "globalxetfs.eu",
-   "ter": 0.65
+   "ter": 0.65,
+   "etf": true,
+   "desc": "Réplique un indice mondial de producteurs de cuivre."
   },
   {
    "name": "VanEck Global Mining",
@@ -52,7 +54,9 @@
    "tk": "WMIN.DE",
    "sym": "WMIN",
    "domain": "vaneck.com",
-   "ter": 0.5
+   "ter": 0.5,
+   "etf": true,
+   "desc": "Réplique un indice mondial de sociétés minières diversifiées."
   },
   {
    "name": "VanEck Gold Miners",
@@ -60,7 +64,9 @@
    "tk": "G2X.DE",
    "sym": "G2X",
    "domain": "vaneck.com",
-   "ter": 0.53
+   "ter": 0.53,
+   "etf": true,
+   "desc": "Réplique un indice des grands producteurs d'or."
   },
   {
    "name": "iShares STOXX Europe 600 Basic Resources",
@@ -68,7 +74,9 @@
    "tk": "EXV6.DE",
    "sym": "EXV6",
    "domain": "ishares.com",
-   "ter": 0.46
+   "ter": 0.46,
+   "etf": true,
+   "desc": "Réplique le secteur des ressources de base des 600 plus grandes sociétés européennes : mines, acier."
   },
   {
    "name": "Xtrackers MSCI World Materials",
@@ -76,7 +84,9 @@
    "tk": "XDWM.DE",
    "sym": "XDWM",
    "domain": "xtrackers.com",
-   "ter": 0.25
+   "ter": 0.25,
+   "etf": true,
+   "desc": "Réplique le secteur des matériaux des pays développés : chimie, mines, matériaux de construction."
   }
  ],
  "companies": [
@@ -86,7 +96,8 @@
    "sym": "FCX",
    "pays": "États-Unis",
    "domain": "fcx.com",
-   "sub": "Cuivre"
+   "sub": "Cuivre",
+   "desc": "Premier producteur de cuivre coté aux États-Unis, avec des mines en Arizona, au Pérou et la mine géante de Grasberg en Indonésie (cuivre et or)."
   },
   {
    "name": "Southern Copper",
@@ -94,7 +105,8 @@
    "sym": "SCCO",
    "pays": "États-Unis",
    "domain": "southerncoppercorp.com",
-   "sub": "Cuivre"
+   "sub": "Cuivre",
+   "desc": "Producteur de cuivre au Mexique et au Pérou, aux réserves parmi les plus importantes du monde."
   },
   {
    "name": "Newmont",
@@ -102,7 +114,8 @@
    "sym": "NEM",
    "pays": "États-Unis",
    "domain": "newmont.com",
-   "sub": "Or"
+   "sub": "Or",
+   "desc": "Premier producteur d'or mondial, avec des mines sur plusieurs continents."
   },
   {
    "name": "Barrick Mining",
@@ -110,7 +123,8 @@
    "sym": "B",
    "pays": "Canada (coté à New York)",
    "domain": "barrick.com",
-   "sub": "Or, cuivre"
+   "sub": "Or, cuivre",
+   "desc": "Deuxième producteur d'or mondial (ex-Barrick Gold), qui développe aussi de grands projets de cuivre."
   },
   {
    "name": "Agnico Eagle",
@@ -118,7 +132,8 @@
    "sym": "AEM",
    "pays": "Canada (coté à New York)",
    "domain": "agnicoeagle.com",
-   "sub": "Or"
+   "sub": "Or",
+   "desc": "Producteur d'or centré sur le Canada, la Finlande, l'Australie et le Mexique."
   },
   {
    "name": "Teck Resources",
@@ -126,7 +141,8 @@
    "sym": "TECK",
    "pays": "Canada (coté à New York)",
    "domain": "teck.com",
-   "sub": "Cuivre, zinc"
+   "sub": "Cuivre, zinc",
+   "desc": "Mineur canadien recentré sur le cuivre et le zinc."
   },
   {
    "name": "Nucor",
@@ -134,7 +150,8 @@
    "sym": "NUE",
    "pays": "États-Unis",
    "domain": "nucor.com",
-   "sub": "Acier"
+   "sub": "Acier",
+   "desc": "Premier aciériste américain ; fond de la ferraille dans des fours électriques."
   },
   {
    "name": "Steel Dynamics",
@@ -142,7 +159,8 @@
    "sym": "STLD",
    "pays": "États-Unis",
    "domain": "steeldynamics.com",
-   "sub": "Acier"
+   "sub": "Acier",
+   "desc": "Aciériste américain à fours électriques, présent aussi dans l'aluminium laminé et le recyclage."
   },
   {
    "name": "Cleveland-Cliffs",
@@ -150,7 +168,8 @@
    "sym": "CLF",
    "pays": "États-Unis",
    "domain": "clevelandcliffs.com",
-   "sub": "Acier"
+   "sub": "Acier",
+   "desc": "Aciériste américain intégré, premier fournisseur d'acier plat de l'industrie automobile."
   },
   {
    "name": "Alcoa",
@@ -158,7 +177,8 @@
    "sym": "AA",
    "pays": "États-Unis",
    "domain": "alcoa.com",
-   "sub": "Aluminium"
+   "sub": "Aluminium",
+   "desc": "Producteur américain d'aluminium, de la bauxite au métal."
   },
   {
    "name": "Albemarle",
@@ -166,7 +186,8 @@
    "sym": "ALB",
    "pays": "États-Unis",
    "domain": "albemarle.com",
-   "sub": "Lithium"
+   "sub": "Lithium",
+   "desc": "Premier producteur mondial de lithium, pour les batteries."
   },
   {
    "name": "MP Materials",
@@ -174,7 +195,8 @@
    "sym": "MP",
    "pays": "États-Unis",
    "domain": "mpmaterials.com",
-   "sub": "Terres rares"
+   "sub": "Terres rares",
+   "desc": "Exploite la seule grande mine de terres rares des États-Unis et fabrique des aimants."
   },
   {
    "name": "Linde",
@@ -182,7 +204,8 @@
    "sym": "LIN",
    "pays": "États-Unis",
    "domain": "linde.com",
-   "sub": "Gaz industriels"
+   "sub": "Gaz industriels",
+   "desc": "Premier producteur mondial de gaz industriels (oxygène, azote, hydrogène), vendus sous contrats longs."
   },
   {
    "name": "CRH",
@@ -190,7 +213,8 @@
    "sym": "CRH",
    "pays": "Irlande (coté à New York)",
    "domain": "crh.com",
-   "sub": "Ciment, granulats"
+   "sub": "Ciment, granulats",
+   "desc": "Premier fournisseur de matériaux de construction en Amérique du Nord : granulats, ciment, enrobés."
   },
   {
    "name": "Rio Tinto",
@@ -198,7 +222,8 @@
    "sym": "RIO",
    "pays": "Royaume-Uni",
    "domain": "riotinto.com",
-   "sub": "Fer, cuivre, aluminium"
+   "sub": "Fer, cuivre, aluminium",
+   "desc": "Géant minier : minerai de fer d'Australie surtout, puis aluminium, cuivre et lithium."
   },
   {
    "name": "BHP",
@@ -206,7 +231,8 @@
    "sym": "BHP",
    "pays": "Australie (coté à Londres)",
    "domain": "bhp.com",
-   "sub": "Fer, cuivre"
+   "sub": "Fer, cuivre",
+   "desc": "Premier groupe minier mondial : minerai de fer, cuivre et charbon métallurgique."
   },
   {
    "name": "Glencore",
@@ -214,7 +240,8 @@
    "sym": "GLEN",
    "pays": "Suisse (coté à Londres)",
    "domain": "glencore.com",
-   "sub": "Négoce, cuivre, charbon"
+   "sub": "Négoce, cuivre, charbon",
+   "desc": "Groupe minier et premier négociant mondial de matières premières : cuivre, cobalt, zinc, charbon."
   },
   {
    "name": "Anglo American",
@@ -222,7 +249,8 @@
    "sym": "AAL",
    "pays": "Royaume-Uni",
    "domain": "angloamerican.com",
-   "sub": "Cuivre, fer"
+   "sub": "Cuivre, fer",
+   "desc": "Groupe minier recentré sur le cuivre et le minerai de fer."
   },
   {
    "name": "Antofagasta",
@@ -230,7 +258,8 @@
    "sym": "ANTO",
    "pays": "Chili (coté à Londres)",
    "domain": "antofagasta.co.uk",
-   "sub": "Cuivre"
+   "sub": "Cuivre",
+   "desc": "Producteur de cuivre exploitant quatre mines au Chili."
   },
   {
    "name": "Boliden",
@@ -238,7 +267,8 @@
    "sym": "BOL",
    "pays": "Suède",
    "domain": "boliden.com",
-   "sub": "Cuivre, zinc"
+   "sub": "Cuivre, zinc",
+   "desc": "Mineur et fondeur nordique : cuivre, zinc, nickel, avec des mines en Suède, Finlande et Irlande."
   },
   {
    "name": "Norsk Hydro",
@@ -246,7 +276,8 @@
    "sym": "NHY",
    "pays": "Norvège",
    "domain": "hydro.com",
-   "sub": "Aluminium"
+   "sub": "Aluminium",
+   "desc": "Producteur norvégien d'aluminium, alimenté en hydroélectricité."
   },
   {
    "name": "ArcelorMittal",
@@ -254,7 +285,8 @@
    "sym": "MT",
    "pays": "Luxembourg",
    "domain": "arcelormittal.com",
-   "sub": "Acier"
+   "sub": "Acier",
+   "desc": "Deuxième aciériste mondial, présent en Europe, aux Amériques et en Inde."
   },
   {
    "name": "Air Liquide",
@@ -262,7 +294,8 @@
    "sym": "AI",
    "pays": "France",
    "domain": "airliquide.com",
-   "sub": "Gaz industriels"
+   "sub": "Gaz industriels",
+   "desc": "Numéro deux mondial des gaz industriels et médicaux, vendus sous contrats de long terme."
   },
   {
    "name": "BASF",
@@ -270,7 +303,8 @@
    "sym": "BAS",
    "pays": "Allemagne",
    "domain": "basf.com",
-   "sub": "Chimie"
+   "sub": "Chimie",
+   "desc": "Premier chimiste mondial : produits de base, plastiques, chimie agricole et matériaux pour batteries."
   },
   {
    "name": "Sika",
@@ -278,7 +312,8 @@
    "sym": "SIKA",
    "pays": "Suisse",
    "domain": "sika.com",
-   "sub": "Chimie du bâtiment"
+   "sub": "Chimie du bâtiment",
+   "desc": "Fabrique des produits chimiques pour la construction : adjuvants du béton, étanchéité, colles."
   },
   {
    "name": "Holcim",
@@ -286,7 +321,8 @@
    "sym": "HOLN",
    "pays": "Suisse",
    "domain": "holcim.com",
-   "sub": "Ciment"
+   "sub": "Ciment",
+   "desc": "Cimentier mondial, présent aussi dans les granulats et les solutions de toiture."
   }
  ],
  "basket": [

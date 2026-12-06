@@ -48,7 +48,25 @@
    "tk": "IB1T.DE",
    "sym": "IB1T",
    "domain": "ishares.com",
-   "ter": 0.15
+   "ter": 0.15,
+   "etf": true,
+   "desc": "Titre coté adossé à des bitcoins conservés par un dépositaire : suit le cours du bitcoin, moins les frais."
+  },
+  {
+   "name": "CoinShares Physical Bitcoin",
+   "isin": "GB00BLD4ZL17",
+   "tk": "BITC.DE",
+   "sym": "BITC",
+   "domain": "coinshares.com",
+   "ter": 0.15,
+   "alts": [
+    "BITC.F",
+    "BITC.SW",
+    "BITC.AS",
+    "BITC.PA"
+   ],
+   "etf": true,
+   "desc": "Titre coté adossé à des bitcoins détenus physiquement : suit le cours du bitcoin, moins les frais."
   },
   {
    "name": "VanEck Bitcoin ETN",
@@ -56,7 +74,9 @@
    "tk": "VBTC.DE",
    "sym": "VBTC",
    "domain": "vaneck.com",
-   "ter": null
+   "ter": 1.0,
+   "etf": true,
+   "desc": "Titre de créance coté adossé à des bitcoins : suit le cours du bitcoin, avec des frais plus élevés."
   },
   {
    "name": "VanEck Ethereum ETN",
@@ -64,7 +84,9 @@
    "tk": "VETH.DE",
    "sym": "VETH",
    "domain": "vaneck.com",
-   "ter": null
+   "ter": 1.0,
+   "etf": true,
+   "desc": "Titre de créance coté adossé à des ethers : suit le cours de l'ether."
   },
   {
    "name": "VanEck Crypto and Blockchain Innovators",
@@ -72,7 +94,9 @@
    "tk": "DAVV.DE",
    "sym": "DAVV",
    "domain": "vaneck.com",
-   "ter": 0.65
+   "ter": 0.65,
+   "etf": true,
+   "desc": "Réplique un indice de sociétés du secteur crypto : plateformes, mineurs, détenteurs de bitcoin."
   }
  ],
  "companies": [
@@ -82,7 +106,8 @@
    "sym": "BTC",
    "pays": "Crypto-actif",
    "domain": "bitcoin.org",
-   "sub": "Réserve de valeur"
+   "sub": "Réserve de valeur",
+   "desc": "Première cryptomonnaie, à l'offre plafonnée à 21 millions d'unités ; utilisée surtout comme réserve de valeur."
   },
   {
    "name": "Ethereum",
@@ -90,7 +115,8 @@
    "sym": "ETH",
    "pays": "Crypto-actif",
    "domain": "ethereum.org",
-   "sub": "Contrats intelligents"
+   "sub": "Contrats intelligents",
+   "desc": "Jeton du réseau Ethereum, sur lequel tournent la plupart des contrats intelligents, des stablecoins et de la finance décentralisée."
   },
   {
    "name": "Solana",
@@ -98,7 +124,8 @@
    "sym": "SOL",
    "pays": "Crypto-actif",
    "domain": "solana.com",
-   "sub": "Contrats intelligents"
+   "sub": "Contrats intelligents",
+   "desc": "Jeton du réseau Solana, concurrent d'Ethereum, conçu pour des transactions rapides et peu coûteuses."
   },
   {
    "name": "XRP",
@@ -106,7 +133,8 @@
    "sym": "XRP",
    "pays": "Crypto-actif",
    "domain": "ripple.com",
-   "sub": "Paiements"
+   "sub": "Paiements",
+   "desc": "Jeton associé à la société Ripple, pensé pour les paiements internationaux entre institutions."
   },
   {
    "name": "BNB",
@@ -114,7 +142,8 @@
    "sym": "BNB",
    "pays": "Crypto-actif",
    "domain": "bnbchain.org",
-   "sub": "Jeton de plateforme"
+   "sub": "Jeton de plateforme",
+   "desc": "Jeton de la plateforme Binance et de son réseau, utilisé pour payer les frais et accéder à ses services."
   },
   {
    "name": "Cardano",
@@ -122,7 +151,8 @@
    "sym": "ADA",
    "pays": "Crypto-actif",
    "domain": "cardano.org",
-   "sub": "Contrats intelligents"
+   "sub": "Contrats intelligents",
+   "desc": "Jeton du réseau Cardano, plateforme de contrats intelligents développée selon une approche académique."
   },
   {
    "name": "Dogecoin",
@@ -130,7 +160,8 @@
    "sym": "DOGE",
    "pays": "Crypto-actif",
    "domain": "dogecoin.com",
-   "sub": "Jeton communautaire"
+   "sub": "Jeton communautaire",
+   "desc": "Cryptomonnaie née d'une plaisanterie en 2013, portée par sa communauté, sans plafond d'émission."
   },
   {
    "name": "Chainlink",
@@ -138,7 +169,8 @@
    "sym": "LINK",
    "pays": "Crypto-actif",
    "domain": "chain.link",
-   "sub": "Données pour blockchains"
+   "sub": "Données pour blockchains",
+   "desc": "Jeton du réseau Chainlink, qui fournit aux blockchains des données du monde réel (prix, taux)."
   },
   {
    "name": "Avalanche",
@@ -146,7 +178,8 @@
    "sym": "AVAX",
    "pays": "Crypto-actif",
    "domain": "avax.network",
-   "sub": "Contrats intelligents"
+   "sub": "Contrats intelligents",
+   "desc": "Jeton du réseau Avalanche, plateforme de contrats intelligents qui permet de créer des sous-réseaux sur mesure."
   },
   {
    "name": "Litecoin",
@@ -154,7 +187,8 @@
    "sym": "LTC",
    "pays": "Crypto-actif",
    "domain": "litecoin.org",
-   "sub": "Paiements"
+   "sub": "Paiements",
+   "desc": "L'une des plus anciennes cryptomonnaies, dérivée du bitcoin, avec des transactions plus rapides."
   },
   {
    "name": "Strategy",
@@ -162,7 +196,8 @@
    "sym": "MSTR",
    "pays": "États-Unis",
    "domain": "strategy.com",
-   "sub": "Trésorerie bitcoin"
+   "sub": "Trésorerie bitcoin",
+   "desc": "Ancien éditeur de logiciels devenu le premier détenteur coté de bitcoins, achetés en émettant actions et dette."
   },
   {
    "name": "Coinbase",
@@ -170,7 +205,8 @@
    "sym": "COIN",
    "pays": "États-Unis",
    "domain": "coinbase.com",
-   "sub": "Plateforme d'échange"
+   "sub": "Plateforme d'échange",
+   "desc": "Première plateforme d'échange de cryptomonnaies aux États-Unis ; assure aussi la garde des bitcoins de la plupart des ETF."
   },
   {
    "name": "Robinhood",
@@ -178,7 +214,8 @@
    "sym": "HOOD",
    "pays": "États-Unis",
    "domain": "robinhood.com",
-   "sub": "Courtier"
+   "sub": "Courtier",
+   "desc": "Courtier en ligne américain grand public (actions, options, cryptomonnaies), sans commission."
   },
   {
    "name": "Circle",
@@ -186,7 +223,8 @@
    "sym": "CRCL",
    "pays": "États-Unis",
    "domain": "circle.com",
-   "sub": "Stablecoin USDC"
+   "sub": "Stablecoin USDC",
+   "desc": "Émetteur du stablecoin USDC ; gagne les intérêts des réserves en dollars qui le garantissent."
   },
   {
    "name": "Galaxy Digital",
@@ -194,7 +232,8 @@
    "sym": "GLXY",
    "pays": "États-Unis",
    "domain": "galaxy.com",
-   "sub": "Banque d'affaires crypto"
+   "sub": "Banque d'affaires crypto",
+   "desc": "Banque d'affaires spécialisée dans les crypto-actifs : négoce, gestion d'actifs, et centres de données reconvertis vers l'IA."
   },
   {
    "name": "MARA",
@@ -202,7 +241,8 @@
    "sym": "MARA",
    "pays": "États-Unis",
    "domain": "mara.com",
-   "sub": "Minage"
+   "sub": "Minage",
+   "desc": "L'un des plus grands mineurs de bitcoin ; conserve une partie de sa production."
   },
   {
    "name": "Riot Platforms",
@@ -210,7 +250,8 @@
    "sym": "RIOT",
    "pays": "États-Unis",
    "domain": "riotplatforms.com",
-   "sub": "Minage"
+   "sub": "Minage",
+   "desc": "Mineur de bitcoin basé au Texas, propriétaire de grands sites alimentés en électricité bon marché."
   },
   {
    "name": "CleanSpark",
@@ -218,7 +259,8 @@
    "sym": "CLSK",
    "pays": "États-Unis",
    "domain": "cleanspark.com",
-   "sub": "Minage"
+   "sub": "Minage",
+   "desc": "Mineur de bitcoin américain, qui se présente comme alimenté surtout en énergie bas carbone."
   },
   {
    "name": "IREN",
@@ -226,7 +268,8 @@
    "sym": "IREN",
    "pays": "Australie (coté à New York)",
    "domain": "iren.com",
-   "sub": "Minage, calcul IA"
+   "sub": "Minage, calcul IA",
+   "desc": "Mineur de bitcoin qui reconvertit ses centres de données vers le calcul pour l'IA."
   },
   {
    "name": "Core Scientific",
@@ -234,7 +277,8 @@
    "sym": "CORZ",
    "pays": "États-Unis",
    "domain": "corescientific.com",
-   "sub": "Minage, hébergement IA"
+   "sub": "Minage, hébergement IA",
+   "desc": "Mineur de bitcoin qui loue désormais une grande partie de ses sites à des acteurs de l'IA."
   },
   {
    "name": "Trump Media",
@@ -242,7 +286,8 @@
    "sym": "DJT",
    "pays": "États-Unis",
    "domain": "tmtgcorp.com",
-   "sub": "Trésorerie bitcoin"
+   "sub": "Trésorerie bitcoin",
+   "desc": "Maison mère du réseau Truth Social ; a constitué une trésorerie en bitcoins financée par emprunt."
   }
  ],
  "basket": [
