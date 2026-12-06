@@ -4,18 +4,18 @@
 "place": "NYSE",
 "cur": "USD",
 "date": "2026-12-06",
-"type": "complète, première passe",
+"type": "complète",
 "cours": 342.78,
 "verdict": "à surveiller",
 "notes": {
-"q": 72,
+"q": 74,
 "p": 77,
 "v": 66,
 "conf": "moyenne"
 },
 "eliminatoires": "aucun",
 "structurel": "Passager pour l'essentiel : le titre a perdu un quart depuis son sommet sur des craintes politiques et sur le thème de l'IA, pendant que commandes et marges battaient des records.",
-"these": "L'équivalent américain de Schneider, avec la marge la plus haute du secteur (25 %) et un carnet électrique de plus de 20 Md$. Comme Schneider, il a payé cher une grosse acquisition dans le refroidissement.",
+"these": "L'équivalent américain de Schneider, avec la marge la plus haute du secteur (25 %), un carnet électrique de plus de 20 Md$ et des commandes de centres de données doublées en un an. Comme Schneider, il a payé très cher une acquisition (Boyd, 22,5 fois l'EBITDA), qui dépasse pour l'instant ses prévisions.",
 "histoire": "Fondée en 1911 (essieux de camions), devenue un groupe d'équipements électriques par acquisitions ; domiciliée en Irlande depuis le rachat de Cooper Industries en 2012. Rachat de Boyd Thermal finalisé en 2026. Directeur général : Paulo Ruiz depuis 2025.",
 "piliers": [
 {
@@ -34,10 +34,11 @@
 "note": 4,
 "conf": "élevée",
 "pour": [
-"Ventes aux centres de données +54 % en Amérique ; réseaux et aéronautique en appui ; croissance des marchés d'au moins 11 % attendue en 2027"
+"Ventes aux centres de données +65 %, commandes sur douze mois +101 % ; réseaux +20 % de commandes ; marchés attendus en hausse d'au moins 11 % en 2027",
+"Carnet électrique hors États-Unis +76 % (hors Boyd)"
 ],
 "contre": [
-"Très dépendant des États-Unis"
+"Très dépendant des États-Unis et, de plus en plus, des centres de données"
 ]
 },
 {
@@ -56,22 +57,24 @@
 "note": 3.5,
 "conf": "élevée",
 "pour": [
-"Carnet électrique de plus de 20 Md$ (+46 %), ratio commandes sur facturation de 1,2 sur douze mois"
+"Carnet électrique de plus de 20 Md$ (+46 %), commandes sur douze mois +43 %",
+"Hausses de prix générales au 2 janvier ; l'écart prix-coûts reste positif"
 ],
 "contre": [
-"Ventes de projets liées aux investissements des clients"
+"Ventes de projets liées aux investissements des clients ; inflation des matières"
 ]
 },
 {
 "id": "06",
 "nom": "Management et gouvernance",
-"note": 3,
-"conf": "moyenne",
+"note": 3.5,
+"conf": "élevée",
 "pour": [
-"Prévision de croissance relevée trois fois en 2026"
+"Prévision de croissance relevée trois fois en 2026 ; 18 des 25 projets d'extension de capacité achevés",
+"Recentrage clair : la division véhicules sera fusionnée avec Dana début 2027"
 ],
 "contre": [
-"Nouveau directeur général depuis 2025 (Paulo Ruiz), qui enchaîne les acquisitions"
+"Nouveau directeur général depuis 2025 ; nouvelle usine de transformateurs en phase d'apprentissage"
 ]
 },
 {
@@ -92,9 +95,12 @@
 "note": 4.5,
 "conf": "élevée",
 "pour": [
-"Marge des segments record à 25,3 %, la plus élevée du secteur"
+"Marge des segments record à 25,3 % ; électricité Amériques à 29,8 %",
+"Marges additionnelles attendues en hausse en 2027"
 ],
-"contre": []
+"contre": [
+"Fournisseurs aéronautiques sous tension"
+]
 },
 {
 "id": "09",
@@ -102,22 +108,25 @@
 "note": 3,
 "conf": "moyenne",
 "pour": [
-"Cash-flow libre de 1,03 Md$ au trimestre"
+"Cash-flow libre de 1,03 Md$ au trimestre ; 1,1 Md$ de trésorerie attendus de l'opération Dana",
+"Pas de grande acquisition prévue dans les douze mois"
 ],
 "contre": [
-"Dette nette d'environ 20 Md$ après Boyd Thermal, peu de trésorerie"
+"Dette nette d'environ 20 Md$ après 9,5 Md$ pour Boyd et 1,55 Md$ pour Ultra PCS"
 ]
 },
 {
 "id": "10",
 "nom": "Allocation du capital",
-"note": 2.5,
-"conf": "moyenne",
+"note": 3,
+"conf": "élevée",
 "pour": [
-"Boyd Thermal (refroidissement liquide) : prévision de CA relevée à 1,9 Md$, carnet triplé"
+"Boyd tient mieux que prévu : 1,9 Md$ de CA en 2026 (1,7 prévu à l'achat), au moins 2,7 Md$ en 2027, carnet triplé",
+"Sortie des activités véhicules, moins rentables"
 ],
 "contre": [
-"Boyd payé au prix fort ; nouvelle acquisition (COL Group) avant d'avoir désendetté"
+"Boyd payé 9,5 Md$, soit 22,5 fois son EBITDA 2026 : le même pari cher que Schneider avec PTC",
+"Trois acquisitions en un an (Boyd, Ultra PCS, COL Group)"
 ]
 },
 {
@@ -217,6 +226,11 @@
 "Dette nette",
 "20,1 Md $",
 "Yahoo, dernier bilan publié"
+],
+[
+"Prix payé pour Boyd Thermal",
+"22,5 fois l'EBITDA",
+"9,5 Md$, annoncé le 3 nov. 2025"
 ]
 ],
 "scen12": [
@@ -268,6 +282,14 @@
 {
 "d": "2026-11-03",
 "t": "T3 2026 : CA 8,9 Md$ (+28 %, +19 % en organique), marge des segments 25,3 %, carnet électrique +46 % ; prévision annuelle relevée à 13-15 % de croissance organique et 13,70-13,80 $ de BPA ajusté ; accord pour acheter COL Group"
+},
+{
+"d": "2026-06-11",
+"t": "Accord avec Dana : la division véhicules (valorisée 5,1 Md$) sera séparée début 2027 ; Eaton recevra environ 1,1 Md$"
+},
+{
+"d": "2026-03-12",
+"t": "Achat de Boyd Thermal finalisé : 9,5 Md$, 22,5 fois l'EBITDA 2026 estimé"
 }
 ],
 "dates": [
@@ -314,12 +336,16 @@
 ]
 ],
 "averifier": [
-"Prix exact payé pour Boyd Thermal et levier après l'opération",
-"Éligibilité au PEA",
-"Première passe : gouvernance, innovation et risques notés d'après le contexte connu, avec moins de sources que pour Schneider",
-"Comptes sur 10 ans et ROIC recalculé"
+"Dette nette exacte et levier après Boyd",
+"Cash-flow libre 2026",
+"Prix de COL Group",
+"Éligibilité au PEA (société irlandaise)",
+"Marges sur 10 ans",
+"Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
 ],
 "sources": [
+"Eaton : résultats du T3 2026 (3 nov. 2026), annonces Boyd Thermal (3 nov. 2025, 12 mars 2026), dépôt SEC du T2 2026 (opération Dana)",
+"Zacks (conférence du T3), Bloomberg, CCJ",
 "Eaton : résultats du T3 2026 (3 nov. 2026, Business Wire)",
 "Zacks, MarketBeat (conférence), Trefis",
 "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"

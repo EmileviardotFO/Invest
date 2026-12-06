@@ -4,11 +4,11 @@
 "place": "SIX Zurich",
 "cur": "CHF",
 "date": "2026-12-06",
-"type": "complète, première passe",
+"type": "complète",
 "cours": 70.52,
 "verdict": "attendre : qualité élevée, prix exigeant",
 "notes": {
-"q": 82,
+"q": 81,
 "p": 72,
 "v": 56,
 "conf": "moyenne"
@@ -56,7 +56,8 @@
 "note": 3.5,
 "conf": "élevée",
 "pour": [
-"Carnet de 32,3 Md$ (+37 %), ratio commandes sur facturation de 1,24"
+"Carnet de 32,3 Md$ (+37 %), dont 26 % à livrer en 2026 et 41 % en 2027 ; ratio commandes sur facturation de 1,24",
+"Investissements stables autour de 1 Md$ par an : croissance peu gourmande en capital"
 ],
 "contre": [
 "Marge attendue en léger retrait au quatrième trimestre"
@@ -92,30 +93,35 @@
 "note": 5,
 "conf": "élevée",
 "pour": [
-"Marge d'EBITA opérationnel de 20,8 % (+160 points de base), rentabilité des capitaux employés de 29,9 % et en hausse"
+"EBITA opérationnel de 6,0 Md$ sur neuf mois (+27 %) ; marge 2026 attendue en hausse d'au moins 270 points de base",
+"Rentabilité des capitaux employés de 29,9 %, la plus haute du secteur"
 ],
-"contre": []
+"contre": [
+"Marge brute en recul de 60 points de base au trimestre (40,6 %)"
+]
 },
 {
 "id": "09",
 "nom": "Santé financière et comptable",
 "note": 5,
-"conf": "moyenne",
+"conf": "élevée",
 "pour": [
-"Dette nette très faible (environ 2,4 Md$), cash-flow libre de 3,7 Md$ sur neuf mois (+22 %)"
+"Cash-flow libre de 3,7 Md$ sur neuf mois (+22 %), 4,6 Md$ en 2025 ; dette très faible",
+"Environ 4,8 Md$ de trésorerie attendus de la vente de la robotique à SoftBank"
 ],
 "contre": []
 },
 {
 "id": "10",
 "nom": "Allocation du capital",
-"note": 4,
-"conf": "moyenne",
+"note": 3.5,
+"conf": "élevée",
 "pour": [
-"Recentrage (robotique cédée, classée en activités abandonnées), coentreprise avec Mitsubishi Electric"
+"Recentrage cohérent : sortie de la robotique, réemploi dans l'automatisme de procédé",
+"Rachats d'actions maintenus ; capacité à faire d'autres acquisitions"
 ],
 "contre": [
-"Achat de Rotork en cours : première acquisition de taille depuis longtemps"
+"Rotork payé environ 5,5 Md$ avec une prime de 60 % sur le cours moyen des trois mois précédents : la direction a dû défendre le prix"
 ]
 },
 {
@@ -178,8 +184,8 @@
 "calculs": [
 [
 "Rendement du cash-flow libre",
-"environ 3,2 %",
-"environ 5 Md$ annualisés pour 158 Md$ de capitalisation (estimation)"
+"environ 3 %",
+"environ 4,8 Md$ attendus en 2026 pour environ 158 Md$ de capitalisation (conversion du franc à vérifier)"
 ],
 [
 "Croissance que le cours suppose",
@@ -215,6 +221,11 @@
 "Dette nette",
 "2,4 Md $",
 "Yahoo, dernier bilan publié"
+],
+[
+"Rentabilité des capitaux employés",
+"29,9 %",
+"publié, T3 2026"
 ]
 ],
 "scen12": [
@@ -262,6 +273,10 @@
 {
 "d": "2026-10-20",
 "t": "T3 2026 : commandes 12,1 Md$ (+40 %), CA 9,7 Md$ (+14 %), EBITA opérationnel 2,03 Md$ (20,8 %), carnet 32,3 Md$ ; coentreprise d'électrification avec Mitsubishi Electric"
+},
+{
+"d": "2026-07-16",
+"t": "Offre sur Rotork (vannes et actionneurs) : 503 pence par action, valeur d'entreprise d'environ 5,5 Md$, prime d'environ 60 % ; financée par les 4,8 Md$ de la vente de la robotique à SoftBank"
 }
 ],
 "dates": [
@@ -304,12 +319,15 @@
 ]
 ],
 "averifier": [
-"Prix et calendrier de l'achat de Rotork",
-"Détail de la cession de la robotique",
-"Première passe : gouvernance, innovation et risques notés d'après le contexte connu, avec moins de sources que pour Schneider",
-"Comptes sur 10 ans et ROIC recalculé"
+"Résultats par division (électrification, mouvement, automatisme)",
+"Date de finalisation de Rotork et de la vente de la robotique",
+"Capitalisation en dollars (cours du franc)",
+"Marges sur 10 ans",
+"Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
 ],
 "sources": [
+"ABB : résultats du T3 2026 (20 oct. 2026), annonce Rotork (16 juil. 2026)",
+"Quartr, Reuters via Euronext",
 "ABB : résultats du T3 2026 (20 oct. 2026)",
 "Quartr (synthèse de la conférence)",
 "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"

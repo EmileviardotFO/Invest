@@ -4,13 +4,13 @@
 "place": "Xetra",
 "cur": "EUR",
 "date": "2026-12-06",
-"type": "complète, première passe",
+"type": "complète",
 "cours": 267.8,
-"verdict": "à surveiller",
+"verdict": "à surveiller, attendre la scission",
 "notes": {
-"q": 72,
+"q": 73,
 "p": 82,
-"v": 66,
+"v": 59,
 "conf": "moyenne"
 },
 "eliminatoires": "aucun",
@@ -56,10 +56,11 @@
 "note": 3.5,
 "conf": "élevée",
 "pour": [
-"Carnet record de 143 Md€, ratio commandes sur facturation de 1,30 ; revenus logiciels récurrents de 6,1 Md€ (+12 %)"
+"Commandes de 108,2 Md€ (+25 %), carnet de 143 Md€, ratio de 1,30",
+"Revenus logiciels récurrents de 6,1 Md€ (+12 %) ; activité numérique 10,9 Md€ (+16 %)"
 ],
 "contre": [
-"Groupe encore complexe (ferroviaire, financement, participation dans Healthineers)"
+"Groupe encore complexe : ferroviaire à 8-10 % de marge seulement"
 ]
 },
 {
@@ -78,10 +79,11 @@
 "note": 3.5,
 "conf": "élevée",
 "pour": [
-"Exercice 2026 : CA +8 % en comparable, activité numérique +16 % à 10,9 Md€"
+"Prévision 2027 : croissance de 9 à 11 %, bénéfice par action de 10,20 à 10,80 € hors Healthineers, soit +10 à +16 % sur une base comparable de 9,27 €",
+"Objectifs de moyen terme relevés à 7-11 % de croissance"
 ],
 "contre": [
-"Bénéfice par action avant amortissements d'acquisition en baisse (11,76 € contre 12,95 €) faute de plus-value de cession"
+"Exercice 2026 : +8 % seulement en comparable, le plus lent des grands du secteur"
 ]
 },
 {
@@ -90,22 +92,23 @@
 "note": 3.5,
 "conf": "élevée",
 "pour": [
-"Marge de l'activité industrielle record à 16,3 %, Smart Infrastructure visée à 19,5-20,5 %"
+"Marges visées en 2027 : automatismes et logiciels 20-22 %, infrastructures 19,5-20,5 %",
+"Marge industrielle record à 16,3 %"
 ],
 "contre": [
-"Rentabilité des fonds propres de 13 % seulement"
+"Ferroviaire à 8-10 %"
 ]
 },
 {
 "id": "09",
 "nom": "Santé financière et comptable",
-"note": 3,
-"conf": "moyenne",
+"note": 3.5,
+"conf": "élevée",
 "pour": [
-"Cash-flow libre record"
+"Cash-flow libre record de 12,1 Md€ pour le groupe"
 ],
 "contre": [
-"Dette brute de 47 Md€, en partie liée à l'activité de financement"
+"Dette brute de 47 Md€, en partie liée à l'activité de financement ; levier non publié dans le communiqué"
 ]
 },
 {
@@ -155,13 +158,14 @@
 {
 "id": "14",
 "nom": "Valorisation",
-"note": 3,
+"note": 2.5,
 "conf": "moyenne",
 "pour": [
-"PER prévu de 20 fois avant simplification"
+"Rendement du cash-flow libre proche de 6 %, Healthineers compris",
+"Chaque action donnera droit à une demi-action Healthineers"
 ],
 "contre": [
-"Le plus endetté ; décote de conglomérat qui se referme déjà"
+"Environ 25 fois le bénéfice 2027 hors Healthineers (10,50 € au milieu de la fourchette), 23 fois en retirant la valeur des titres Healthineers distribués (estimation) : plus cher que ne l'indique le PER de 20 affiché par Yahoo"
 ]
 },
 {
@@ -180,13 +184,13 @@
 "calculs": [
 [
 "Rendement du cash-flow libre",
-"environ 5,5 %",
-"environ 11 à 12 Md€ pour 205 Md€ de capitalisation, Healthineers compris (estimation)"
+"environ 5,9 %",
+"12,1 Md€ pour 205 Md€ de capitalisation, Healthineers compris"
 ],
 [
 "Croissance que le cours suppose",
-"environ 2,5 % par an",
-"rendement exigé 8 % − rendement du cash-flow"
+"environ 2 % par an",
+"à relativiser : le cash-flow inclut Healthineers, qui va sortir"
 ],
 [
 "PER prévu",
@@ -217,6 +221,11 @@
 "Dette nette",
 "33,3 Md €",
 "Yahoo, dernier bilan publié"
+],
+[
+"PER sur le bénéfice 2027 hors Healthineers",
+"environ 25 fois",
+"267,80 € / 10,50 € (milieu de la prévision)"
 ]
 ],
 "scen12": [
@@ -306,12 +315,15 @@
 ]
 ],
 "averifier": [
-"Traitement fiscal de la distribution d'actions Healthineers pour un non-résident",
-"Cash-flow libre exact de l'exercice 2026",
-"Première passe : gouvernance, innovation et risques notés d'après le contexte connu, avec moins de sources que pour Schneider",
-"Comptes sur 10 ans et ROIC recalculé"
+"Valeur des actions Healthineers distribuées et fiscalité pour un non-résident",
+"Marges 2026 par division",
+"Levier financier hors activité de financement",
+"Effet des achats d'Altair et de Dotmatics",
+"Marges sur 10 ans",
+"Confiance encore faible sur les piliers 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
 ],
 "sources": [
+"Siemens : communiqué des résultats de l'exercice 2026 et perspectives 2027 (12 nov. 2026)",
 "Siemens : communiqué des résultats de l'exercice 2026 (12 nov. 2026)",
 "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
 ]

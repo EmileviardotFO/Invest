@@ -123,10 +123,9 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   piliers[{id,nom,note,conf,pour,contre}], calculs, scen12, scen5, risques, changer, faits, dates, sensibilites, liens,
   averifier, sources. Résumé et notes repris dans `data/analyses.json` (clés `n`, `verdict`) pour la future carte
   par secteur (qualité × valorisation). Même contenu en bloc FICHE dans le projet claude.ai.
-- Secteur électrification : 10 analyses faites le 2026-12-06 (Schneider en profondeur, 9 en première passe générées
-  par des scripts jetables) ; tableau « Analyses du secteur » dans la page de catégorie (notes de `data/analyses.json`) ;
-  synthèse dans `data/synthese-electrification-2026-12-06.md` et dans le projet claude.ai. À faire : approfondir les
-  9 premières passes, carte qualité × valorisation, résumé dans la fiche Marchés et analyse complète dans la page société.
+- Secteur électrification : 10 analyses faites le 2026-12-06 (Schneider la plus fouillée ; les 9 autres reprises à partir des communiqués
+  officiels, confiance faible restante sur innovation, risques et scénarios) ; tableau « Analyses du secteur » dans la page de catégorie (notes de `data/analyses.json`) ;
+  synthèse dans `data/synthese-electrification-2026-12-06.md` et dans le projet claude.ai. À faire : séries sur 10 ans, comparaison chiffrée des multiples, carte qualité × valorisation, résumé dans la fiche Marchés et analyse complète dans la page société.
 - Analyses conservées : résumés courts par valeur, pour ne jamais repartir de zéro. `data/analyses.json` (publics,
   embarqués, écrits par Claude) + `io-notes` (collés par l'utilisateur dans la fiche, navigateur). Le bouton
   « Creuser » de la fiche joint le dernier résumé et demande ce qui a changé. « Copier mes listes et analyses »

@@ -4,7 +4,7 @@
 "place": "Euronext Paris",
 "cur": "EUR",
 "date": "2026-12-06",
-"type": "complète, première passe",
+"type": "complète",
 "cours": 123.0,
 "verdict": "attendre",
 "notes": {
@@ -32,12 +32,13 @@
 "id": "03",
 "nom": "Marchés et expositions",
 "note": 3,
-"conf": "moyenne",
+"conf": "élevée",
 "pour": [
-"Réseaux (+14,8 % en organique au T3)"
+"Raccordement (43 % du CA) : +21,9 % sur neuf mois avec les acquisitions ; réseaux (22 %) : +8,1 % en organique",
+"Entrée aux États-Unis avec Republic Wire (juin 2026)"
 ],
 "contre": [
-"Très européen ; peu exposé aux centres de données américains"
+"Haute tension (23 % du CA) en recul de 1,4 % en organique ; le projet Great Sea Interconnector est exclu des prévisions de l'année"
 ]
 },
 {
@@ -56,12 +57,12 @@
 "id": "05",
 "nom": "Qualité du modèle économique",
 "note": 3,
-"conf": "moyenne",
+"conf": "élevée",
 "pour": [
-"Carnet de projets en haute tension"
+"Carnet de haute tension de 7,8 Md€, soit plusieurs années d'activité du segment"
 ],
 "contre": [
-"Produits courants dépendants des volumes et du cuivre"
+"Carnet quasi stable depuis juin ; produits courants dépendants des volumes et du cuivre"
 ]
 },
 {
@@ -82,10 +83,10 @@
 "note": 3,
 "conf": "élevée",
 "pour": [
-"T3 2026 : CA +21,4 %, dont +9 % en organique"
+"T3 2026 : +21,4 %, dont +9,0 % en organique"
 ],
 "contre": [
-"Neuf mois : +3,9 % seulement en organique ; le reste vient des acquisitions"
+"Neuf mois : +3,9 % en organique, le reste vient des acquisitions (Republic Wire, Electro Cables, Cables RCT)"
 ]
 },
 {
@@ -104,24 +105,25 @@
 "id": "09",
 "nom": "Santé financière et comptable",
 "note": 3.5,
-"conf": "moyenne",
+"conf": "élevée",
 "pour": [
-"Dette nette d'environ 1 Md€"
+"Obligation de 500 M€ à 4,25 % sur cinq ans pour refinancer l'achat de Republic Wire",
+"Cash-flow libre de 235 à 325 M€ visé"
 ],
 "contre": [
-"Cash-flow libre modeste (235 à 325 M€ visés)"
+"Dette totale non détaillée dans les sources lues"
 ]
 },
 {
 "id": "10",
 "nom": "Allocation du capital",
 "note": 3,
-"conf": "faible",
+"conf": "moyenne",
 "pour": [
-"Rachats d'actions lancés fin 2025"
+"Acquisitions ciblées pour sortir d'Europe ; 23 M€ de synergies attendues avec Republic Wire"
 ],
 "contre": [
-"Acquisitions pour compenser une croissance organique faible"
+"Trois acquisitions en dix-huit mois pour compenser une croissance organique faible"
 ]
 },
 {
@@ -146,12 +148,12 @@
 "id": "13",
 "nom": "Marché financier",
 "note": 3,
-"conf": "moyenne",
+"conf": "élevée",
 "pour": [
-"Avis moyen à l'achat, objectif moyen 166 € (+35 %)"
+"Objectif médian des analystes : 168 € (+37 %)"
 ],
 "contre": [
-"Objectifs seulement confirmés ; −5,8 % le jour d'une publication pourtant supérieure aux attentes"
+"−5,8 % le jour d'une publication supérieure aux attentes ; −3,4 % encore le 4 décembre"
 ]
 },
 {
@@ -219,6 +221,11 @@
 "Dette nette",
 "1,0 Md €",
 "Yahoo, dernier bilan publié"
+],
+[
+"Carnet de haute tension",
+"7,8 Md€",
+"+0,7 % depuis fin juin 2026"
 ]
 ],
 "scen12": [
@@ -266,12 +273,16 @@
 {
 "d": "2026-10-22",
 "t": "Neuf mois 2026 : CA 4,95 Md€ (+10,1 %, +3,9 % en organique) ; T3 +21,4 % ; objectifs 2026 confirmés (EBITDA ajusté 770-840 M€) ; titre −5,8 %"
+},
+{
+"d": "2026-09-15",
+"t": "Obligation de 500 M€ à 4,25 % (date exacte à préciser) pour refinancer l'achat de Republic Wire, consolidé depuis le 1er juin"
 }
 ],
 "dates": [
 {
 "d": "2027-02-24",
-"t": "Prochains résultats (date Yahoo, à confirmer)"
+"t": "Résultats annuels 2026"
 }
 ],
 "niveaux": "112,60 € (plus bas sur 52 semaines) ; 167,90 € (plus haut) ; objectif moyen des analystes 166 € (fourchette 130 à 190).",
@@ -304,13 +315,17 @@
 ]
 ],
 "averifier": [
-"Part exacte de Quiñenco au capital",
+"Dette nette et levier",
+"Objectifs 2028 du plan présenté en 2024",
 "Raisons du départ de l'ancien directeur général",
-"Première passe : gouvernance, innovation et risques notés d'après le contexte connu, avec moins de sources que pour Schneider",
-"Comptes sur 10 ans et ROIC recalculé"
+"Part de Quiñenco au capital",
+"Sort du projet Great Sea Interconnector",
+"Marges sur 10 ans",
+"Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
 ],
 "sources": [
 "Nexans : information financière des neuf premiers mois 2026 (22 oct. 2026)",
+"Idéal Investisseur (détail par segment), AFP",
 "AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse, Idéal Investisseur, BFM Bourse (oct. 2025)",
 "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
 ]

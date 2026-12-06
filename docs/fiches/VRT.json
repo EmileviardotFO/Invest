@@ -4,13 +4,13 @@
 "place": "NYSE",
 "cur": "USD",
 "date": "2026-12-06",
-"type": "complète, première passe",
+"type": "complète",
 "cours": 191.54,
 "verdict": "à surveiller, risque élevé",
 "notes": {
-"q": 77,
+"q": 75,
 "p": 64,
-"v": 70,
+"v": 63,
 "conf": "moyenne"
 },
 "eliminatoires": "aucun",
@@ -34,10 +34,11 @@
 "note": 2.5,
 "conf": "élevée",
 "pour": [
+"Amériques : 69 % des ventes, +74,5 % ; Asie +50 %",
 "Au cœur du marché le plus dynamique"
 ],
 "contre": [
-"Un seul marché final : aucune diversification"
+"Un seul marché final ; Europe à +23 % seulement"
 ]
 },
 {
@@ -82,7 +83,7 @@
 "note": 5,
 "conf": "élevée",
 "pour": [
-"T3 2026 : CA 4,31 Md$ (+61 %), commandes organiques plus que doublées, BPA ajusté +78 %"
+"T3 2026 : CA 4,31 Md$ (+61 %, dont +55 % en organique) ; prévision 2026 : +38 % en organique, BPA ajusté 7,10-7,20 $ (+70 %)"
 ],
 "contre": [
 "100 à 150 M$ de ventes du T2 décalées sur le T3"
@@ -94,19 +95,24 @@
 "note": 4.5,
 "conf": "élevée",
 "pour": [
-"Marge opérationnelle ajustée de 25,2 % (+290 points de base)"
+"Marge ajustée de 25,2 % (+2,9 points) ; Amériques 29,4 %, Europe 28,0 %",
+"Prévision annuelle de 23,5 à 24,5 %"
 ],
-"contre": []
+"contre": [
+"Asie à 17 % seulement"
+]
 },
 {
 "id": "09",
 "nom": "Santé financière et comptable",
-"note": 5,
+"note": 4.5,
 "conf": "élevée",
 "pour": [
-"Trésorerie nette positive, 6,2 Md$ de liquidités"
+"Cash-flow libre ajusté de 2,23 Md$ sur neuf mois, 2,6 à 2,8 Md$ visés sur l'année ; trésorerie de 3,7 Md$ pour 2,9 Md$ de dette"
 ],
-"contre": []
+"contre": [
+"Trésorerie nette modeste (environ 0,8 Md$)"
+]
 },
 {
 "id": "10",
@@ -155,13 +161,15 @@
 {
 "id": "14",
 "nom": "Valorisation",
-"note": 3.5,
-"conf": "moyenne",
+"note": 3,
+"conf": "élevée",
 "pour": [
-"PER prévu de 19,4 fois et PEG de 0,55 : bon marché si la croissance tient"
+"Rendement du cash-flow libre d'environ 3,7 % ; 49 % sous son plus haut",
+"19 fois le bénéfice attendu pour 2027"
 ],
 "contre": [
-"Cours à 13 fois l'actif net"
+"Près de 27 fois le bénéfice ajusté de 2026 (7,15 $)",
+"Tout repose sur 2027, pour laquelle la direction ne donne encore aucune prévision"
 ]
 },
 {
@@ -180,12 +188,12 @@
 "calculs": [
 [
 "Rendement du cash-flow libre",
-"environ 3,0 %",
-"environ 2,2 Md$ pour 74 Md$ de capitalisation (estimation)"
+"environ 3,7 %",
+"2,7 Md$ visés en 2026 pour 74 Md$ de capitalisation"
 ],
 [
 "Croissance que le cours suppose",
-"environ 5,0 % par an",
+"environ 4,3 % par an",
 "rendement exigé 8 % − rendement du cash-flow"
 ],
 [
@@ -217,6 +225,11 @@
 "Trésorerie nette",
 "0,4 Md $",
 "Yahoo, dernier bilan publié"
+],
+[
+"PER sur le bénéfice ajusté 2026",
+"environ 27 fois",
+"191,54 $ / 7,15 $"
 ]
 ],
 "scen12": [
@@ -318,12 +331,15 @@
 ]
 ],
 "averifier": [
-"Cash-flow libre annuel exact",
+"Carnet de commandes (plus publié)",
 "Part des services récurrents",
-"Première passe : gouvernance, innovation et risques notés d'après le contexte connu, avec moins de sources que pour Schneider",
-"Comptes sur 10 ans et ROIC recalculé"
+"Prévision 2027, attendue en février",
+"Rachats d'actions",
+"Société cotée depuis 2020 : pas d'historique sur 10 ans",
+"Confiance encore faible sur les piliers 10, 11, 15 (innovation, risques, scénarios) : peu de sources dédiées"
 ],
 "sources": [
+"Vertiv : résultats du T3 2026 (28 oct. 2026, PR Newswire via Finviz)",
 "Vertiv : résultats du T3 2026 (28 oct. 2026, PR Newswire)",
 "Trefis (5 nov. 2026), Earnings Whispers, Datacenter Dynamics, Finimize",
 "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
