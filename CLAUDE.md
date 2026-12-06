@@ -71,6 +71,12 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
 - `#/detenteurs/<id>` : structure de la détention depuis `data/detenteurs/<id>.json` (photo par groupe à plusieurs dates en
   barres empilées, comparateur de deux dates, achats/ventes, levier, prix de revient, vendeurs contraints). Premier :
   bitcoin. Chaque mois, ajouter le relevé River dans `snaps` sans supprimer les anciens.
+- `#/detail/<secteur>/<clé>` : pages « Aller plus loin » décrites dans `details` de la fiche secteur (blocs `cards`,
+  `bars`, `signed`, `points`). Bitcoin : `vendeurs`, `objectifs`.
+- `#/veille/<id>` : tableau de veille depuis `data/veille/<id>.json`. Indicateurs `auto` (below / above / value sur un
+  ticker du pipeline, liste `tickers` collectée par `fetch_prices.py`) ou saisis à la main avec leur date ; `alerts` =
+  seuils notifiés par `check_alerts.py`. Flux ETF, liquidations, levier, Fed : pas de source gratuite fiable, saisie.
+- Fiche secteur : graphique du cours en barres (30 jours, 1 an, 5 ans) quand une tuile a un champ `live`.
 - Bouton « Creuser » (`digBtn(sujet, faits)`) : lien `claude.ai/new?q=…` qui ouvre une recherche approfondie avec le
   contexte public de la page (jamais le portefeuille). Fonctionne aussi sur GitHub Pages. Bloc `holders` des fiches
   secteur : grands détenteurs, statut tient / plie / sous pression.

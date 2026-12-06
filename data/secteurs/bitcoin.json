@@ -182,6 +182,10 @@
  "forecast_unit": "$",
  "forecasts": [
   {
+   "who": "Standard Chartered, fin 2030",
+   "v": 250000
+  },
+  {
    "who": "Bernstein, mi-2027 (avant la chute)",
    "v": 150000
   },
@@ -190,7 +194,11 @@
    "v": 113000
   },
   {
-   "who": "Résistance citée par H. Yang",
+   "who": "Standard Chartered, fin 2027",
+   "v": 100000
+  },
+  {
+   "who": "Standard Chartered, fin 2026",
    "v": 60000
   },
   {
@@ -291,5 +299,276 @@
   ],
   "reading": "Metaplanet est le bon exemple du retournement de stratégie, mais pas un gros vendeur : 6 600 BTC représentent environ 0,3 Md$, contre 8,3 Md$ de ventes sur contrats à terme. Ce qui compte, c'est le signal : le modèle « émettre des actions pour acheter du bitcoin » ne fonctionne plus quand l'action vaut moins que les bitcoins détenus. Le vrai risque de marché est Strategy : 852 500 BTC, environ 4 % de l'offre. Tant qu'elle ne vend que de quoi payer ses dividendes, l'effet reste limité ; une vente contrainte changerait l'échelle de la baisse.",
   "note": "Les sociétés cotées détiennent ensemble plus de 1,24 million de bitcoins. Une première vague de ventes avait déjà eu lieu en juillet 2026 (Empery Digital, Sequans, Nakamoto, mineurs MARA et Bitdeer). Sources : Bloomberg, Tokyo Brief, The Block, CoinGecko, CoinDesk, Reuters, Galaxy Research (1er-5 déc. 2026)."
- }
+ },
+ "details": {
+  "vendeurs": {
+   "title": "Qui a vendu, et dans quel ordre ?",
+   "eyebrow": "Bitcoin · anatomie de la chute du 2 au 6 décembre",
+   "headline": "Une alerte sur la cryptographie a lancé les ventes ; les ETF les ont alimentées en séance, le levier les a amplifiées le vendredi soir, quand il n'y avait plus d'acheteurs.",
+   "blocks": [
+    {
+     "type": "cards",
+     "title": "Jour par jour",
+     "items": [
+      {
+       "name": "Mercredi 2 décembre",
+       "tag": "≈ 58 900 $",
+       "dir": "flat",
+       "text": "La NSA, la CISA et la Maison-Blanche annoncent que des sociétés d'IA ont fait des découvertes qui touchent une partie de la cryptographie en usage, sans menace immédiate et généralisée. Les ETF collectent encore 186 M$ ce jour-là.",
+       "foot": "Le déclencheur"
+      },
+      {
+       "name": "Jeudi 3 décembre",
+       "tag": "sous 50 000 $",
+       "dir": "down",
+       "text": "Première jambe de baisse dès la matinée européenne. 715,6 M$ sortent des ETF (IBIT 420 M$, FBTC 204 M$), la plus forte sortie depuis le 27 mai. 4 Md$ de pertes réalisées dans la journée : record, devant juin 2022 (3,2 Md$).",
+       "foot": "Les vendeurs : porteurs d'ETF et acheteurs des deux dernières années"
+      },
+      {
+       "name": "Vendredi 4 décembre",
+       "tag": "plus bas 41 666 $",
+       "dir": "down",
+       "text": "Standard Chartered abaisse ses objectifs, Metaplanet s'autorise à vendre. 535,7 M$ sortent des ETF, dont 528,4 M$ du seul IBIT. Puis, après la clôture de Wall Street, deux décrochages en moins d'une heure (44 700 $ à 17 h 45, 41 666 $ après 18 h, heure de New York).",
+       "foot": "Les vendeurs : liquidations forcées, 85 à 89 % de positions acheteuses"
+      },
+      {
+       "name": "Samedi 5 décembre",
+       "tag": "plus bas 40 833 $",
+       "dir": "down",
+       "text": "Nouveau plus bas alors que les ETF ne cotent pas. Au rebond, ce sont cette fois des positions vendeuses qui sont liquidées. Le financement des contrats perpétuels devient négatif.",
+       "foot": "Marché sans acheteurs institutionnels"
+      },
+      {
+       "name": "Dimanche 6 décembre",
+       "tag": "≈ 46 300 $",
+       "dir": "up",
+       "text": "Rebond d'environ 12 % après que des sociétés d'IA ont dit que la faille n'est pas une menace immédiate. Les positions ouvertes remontent de 8 % : le levier revient pendant le rebond.",
+       "foot": "Le test : la réouverture des ETF lundi"
+      }
+     ]
+    },
+    {
+     "type": "signed",
+     "title": "Flux des ETF bitcoin américains",
+     "unit": "Md$ (Farside)",
+     "rows": [
+      {
+       "n": "Du 2 nov. au 1er déc.",
+       "v": -6.52,
+       "sub": "21 séances, dont 2 seulement positives"
+      },
+      {
+       "n": "Mercredi 2 décembre",
+       "v": 0.19,
+       "sub": "seule entrée de la semaine"
+      },
+      {
+       "n": "Jeudi 3 décembre",
+       "v": -0.72,
+       "sub": "IBIT −420 M$, FBTC −204 M$"
+      },
+      {
+       "n": "Vendredi 4 décembre",
+       "v": -0.54,
+       "sub": "IBIT −528 M$, soit 98,6 % du total"
+      }
+     ],
+     "reading": "Les ETF vendaient déjà depuis un mois : 5,24 Md$ sur les 13 séances jusqu'au 4 décembre. La chute n'a pas commencé par une panique d'un jour, elle est arrivée sur un marché que ses acheteurs institutionnels quittaient déjà. Presque tout passe par un seul fonds, IBIT."
+    },
+    {
+     "type": "bars",
+     "title": "Par type de vente, du 3 au 5 décembre",
+     "unit": "Md$",
+     "rows": [
+      {
+       "n": "Ventes nettes sur contrats à terme",
+       "v": 8.3,
+       "sub": "depuis jeudi matin (Investing.com)"
+      },
+      {
+       "n": "Liquidations forcées, bitcoin seul",
+       "v": 2.35,
+       "sub": "2,2 à 2,5 Md$, dont 71 à 85 % de positions acheteuses"
+      },
+      {
+       "n": "Sorties des ETF bitcoin américains",
+       "v": 1.25,
+       "sub": "3 et 4 décembre (Farside)"
+      },
+      {
+       "n": "Ventes nettes au comptant",
+       "v": 0.35,
+       "sub": "même période (Investing.com)"
+      },
+      {
+       "n": "Pertes réalisées le 3 décembre",
+       "v": 4.0,
+       "sub": "bitcoins vendus sous leur prix d'achat (Glassnode) : recoupe les lignes ci-dessus"
+      }
+     ],
+     "reading": "Les contrats à terme ont pesé environ 24 fois plus que le comptant. Les liquidations forcées au sens strict représentent à peu près un tiers des ventes sur contrats ; le reste mêle couvertures et ventes à découvert volontaires."
+    },
+    {
+     "type": "points",
+     "title": "Ce qu'on sait, ce qu'on ne sait pas",
+     "items": [
+      {
+       "dir": "up",
+       "text": "On sait : les vendeurs en perte sont presque tous des acheteurs de moins de deux ans (Glassnode). Les détenteurs de long terme n'ont pas bougé."
+      },
+      {
+       "dir": "up",
+       "text": "On sait : avant la chute, 70 % de la hausse du levier venait d'une seule plateforme offshore, dont les positions avaient doublé en huit jours."
+      },
+      {
+       "dir": "flat",
+       "text": "On ne sait pas : qui vendait sur les contrats à terme. Les plateformes ne publient pas l'identité des comptes ; on ne distingue pas un fonds qui se couvre d'un spéculateur liquidé."
+      },
+      {
+       "dir": "flat",
+       "text": "On ne sait pas : si des sociétés à trésorerie ont vendu pendant la chute. Aucune vente déclarée à ce jour ; les dépôts réglementaires arrivent avec quelques jours de retard."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "Farside Investors",
+    "Glassnode",
+    "CoinGlass",
+    "Bitcoin Magazine",
+    "CNBC",
+    "OKX",
+    "Investing.com (3-6 déc. 2026)"
+   ]
+  },
+  "objectifs": {
+   "title": "Objectifs de cours : qui dit quoi, et sur quelle hypothèse ?",
+   "eyebrow": "Bitcoin · analystes et scénarios",
+   "headline": "Même les plus optimistes ont divisé leurs objectifs par deux. Le désaccord ne porte plus sur le cycle, mais sur une question : le réseau saura-t-il se mettre à niveau assez vite ?",
+   "blocks": [
+    {
+     "type": "bars",
+     "title": "Les objectifs publiés",
+     "unit": "$ par bitcoin",
+     "spot": true,
+     "rows": [
+      {
+       "n": "Standard Chartered, fin 2030",
+       "v": 250000
+      },
+      {
+       "n": "Bernstein, mi-2027 (avant la chute)",
+       "v": 150000
+      },
+      {
+       "n": "Citi, oct. 2027 (avant la chute)",
+       "v": 113000
+      },
+      {
+       "n": "Standard Chartered, fin 2027",
+       "v": 100000
+      },
+      {
+       "n": "Standard Chartered, fin 2026",
+       "v": 60000
+      },
+      {
+       "n": "Point bas selon B. Cowen",
+       "v": 38000
+      },
+      {
+       "n": "Point bas selon H. Yang (T3 2027)",
+       "v": 25000
+      }
+     ],
+     "reading": "Les objectifs de Bernstein et Citi datent d'avant la chute et n'ont pas été confirmés depuis : à lire comme l'ancien consensus, pas comme une prévision actuelle."
+    },
+    {
+     "type": "cards",
+     "title": "Analyste par analyste",
+     "items": [
+      {
+       "name": "Standard Chartered",
+       "tag": "prudent, reste haussier",
+       "dir": "flat",
+       "text": "Geoff Kendrick, 4 décembre : 60 000 $ fin 2026 (au lieu de 100 000), 100 000 $ fin 2027 (au lieu de 200 000), 250 000 $ fin 2030 (au lieu de 500 000).",
+       "foot": "Hypothèse : le réseau n'est pas directement vulnérable, mais sa gouvernance décentralisée rend les mises à niveau lentes ; le bitcoin perd du terrain tant que les développeurs n'ont pas démontré la parade."
+      },
+      {
+       "name": "Bernstein",
+       "tag": "haussier, non actualisé",
+       "dir": "up",
+       "text": "Gautam Chhugani : 150 000 $ à mi-2027, 500 000 $ en 2029. Publié avant la chute.",
+       "foot": "Hypothèse : un cycle allongé, porté par les capitaux institutionnels plutôt que par les particuliers. Les sorties d'ETF de novembre la contredisent pour l'instant."
+      },
+      {
+       "name": "Citi",
+       "tag": "haussier, non actualisé",
+       "dir": "up",
+       "text": "113 000 $ en octobre 2027. Publié avant la chute.",
+       "foot": "Hypothèse non détaillée dans les sources consultées."
+      },
+      {
+       "name": "Benjamin Cowen",
+       "tag": "baissier",
+       "dir": "down",
+       "text": "Point bas autour de 38 000 $.",
+       "foot": "Hypothèse : le cycle de quatre ans. L'année qui suit un sommet est baissière, et le point bas se forme sous le prix réalisé après une faiblesse prolongée, pas en quelques jours."
+      },
+      {
+       "name": "Haipo Yang (ViaBTC)",
+       "tag": "très baissier",
+       "dir": "down",
+       "text": "Point bas vers 25 000 $ au troisième trimestre 2027 ; 60 000 $ comme résistance.",
+       "foot": "Hypothèse : une baisse longue, sur le modèle des marchés baissiers précédents."
+      },
+      {
+       "name": "Glassnode",
+       "tag": "repères, pas d'objectif",
+       "dir": "flat",
+       "text": "Prix de revient des détenteurs de long terme ≈ 48 000 $, prix réalisé ≈ 52 500 $. Aux planchers de 2015, 2018 et 2022, le cours était sous les deux.",
+       "foot": "Lecture : la zone actuelle ressemble à celle des planchers passés, sans dire combien de temps on y reste."
+      },
+      {
+       "name": "Michael Saylor (Strategy)",
+       "tag": "partie prenante",
+       "dir": "up",
+       "text": "La mise à niveau renforcera le réseau et sa rareté.",
+       "foot": "À lire avec recul : Strategy détient 4 % de l'offre."
+      }
+     ]
+    },
+    {
+     "type": "points",
+     "title": "Les quatre hypothèses qui séparent les camps",
+     "items": [
+      {
+       "dir": "flat",
+       "text": "La cryptographie : des propositions de signatures post-quantiques sont attendues fin janvier 2027. Un calendrier crédible lève la cause de la chute ; un désaccord entre développeurs la prolonge."
+      },
+      {
+       "dir": "flat",
+       "text": "Les ETF : les haussiers supposent le retour des institutionnels. Il faut d'abord que les sorties s'arrêtent."
+      },
+      {
+       "dir": "down",
+       "text": "La Fed : elle remonte ses taux (3,75-4,00 %, hausse attendue le 9 décembre). Des taux plus hauts rendent les obligations plus attractives face à un actif sans rendement."
+      },
+      {
+       "dir": "flat",
+       "text": "Le cycle : les baissiers lisent 2026-2027 comme l'année de baisse habituelle après un sommet. Si c'est juste, le point bas vient plus tard et plus bas."
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "The Block, CNBC, Stocktwits (Standard Chartered, 4 déc. 2026)",
+    "24/7 Wall St. (Bernstein, Citi)",
+    "Benzinga, Exchange Rates UK (B. Cowen)",
+    "Crypto Times (H. Yang)",
+    "Glassnode"
+   ]
+  }
+ },
+ "veille": true
 }

@@ -56,6 +56,18 @@ def main():
             if key not in sent:
                 notify(rules[rid]["label"], text)
                 sent[key] = today
+    # Seuils des tableaux de veille (data/veille/*.json) : une notification par franchissement et par mois
+    for vf in sorted((DATA / "veille").glob("*.json")):
+        for al in json.loads(vf.read_text(encoding="utf-8")).get("alerts", []):
+            s = prices.get(al["ticker"])
+            if not s:
+                continue
+            last = s["last"]
+            hit = ("below" in al and last < al["below"]) or ("above" in al and last > al["above"])
+            key = f"veille:{al['id']}:{s['last_date'][:7]}"
+            if hit and key not in sent:
+                notify(al["label"], f"Clôture à {last:,.0f} $ le {s['last_date']}".replace(",", " "))
+                sent[key] = today
     SENT.write_text(json.dumps(sent, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

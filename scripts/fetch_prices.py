@@ -1,6 +1,6 @@
 """Cours de toutes les valeurs suivies (Yahoo Finance via yfinance, gratuit).
 
-Lit : data/universe.json (liste des tickers), data/prices.json (historique déjà collecté)
+Lit : data/universe.json (liste des tickers), data/veille/*.json (indicateurs), data/prices.json (historique déjà collecté)
 Écrit : data/prices.json — dernière clôture, 30 dernières séances, clôtures de fin de mois sur 5 ans.
 Ne supprime jamais un historique existant : les nouvelles valeurs complètent les anciennes.
 """
@@ -26,6 +26,10 @@ def tickers():
     for v in inst["items"].values():
         if v.get("ticker"):
             yield v["ticker"], "EUR"
+    # Indicateurs des tableaux de veille (taux, cours en dollars) : collectés sans être affichés dans l'univers
+    for p in sorted((ROOT / "data" / "veille").glob("*.json")):
+        for tk in json.loads(p.read_text(encoding="utf-8")).get("tickers", []):
+            yield tk, "USD"
 
 
 def main():

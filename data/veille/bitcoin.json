@@ -1,0 +1,157 @@
+{
+ "id": "bitcoin",
+ "name": "Tableau de veille bitcoin",
+ "updated": "2026-12-06",
+ "eyebrow": "Bitcoin · les indicateurs des jours et semaines à venir",
+ "headline": "Trois rendez-vous cette semaine : la réouverture des ETF lundi, la déclaration hebdomadaire de Strategy, puis la Fed mercredi soir.",
+ "tickers": [
+  "BTC-USD",
+  "^TNX"
+ ],
+ "indicators": [
+  {
+   "id": "seuil40",
+   "name": "Cours face à 40 000 $",
+   "auto": "below",
+   "ticker": "BTC-USD",
+   "level": 40000,
+   "margin": 10,
+   "rule": "Alerte sous 40 000 $ en clôture. Vigilance à moins de 10 % du seuil.",
+   "why": "Sous le plus bas du 5 décembre (40 833 $), il n'y a plus de repère avant 38 000 $ : les liquidations repartiraient.",
+   "source": "Pipeline (Yahoo)"
+  },
+  {
+   "id": "lth",
+   "name": "Cours face au prix de revient long terme",
+   "auto": "above",
+   "ticker": "BTC-USD",
+   "level": 47930,
+   "margin": 5,
+   "rule": "Rassurant au-dessus de 47 930 $, alerte nettement dessous.",
+   "why": "Tant que le cours reste sous ce niveau, même les détenteurs les plus patients sont en perte : c'est la configuration des planchers passés, mais aussi celle où ils peuvent capituler.",
+   "source": "Pipeline · niveau Glassnode"
+  },
+  {
+   "id": "etf",
+   "name": "Flux des ETF américains",
+   "value": "−535,7 M$",
+   "date": "2026-12-04",
+   "status": "alert",
+   "rule": "Détente après 3 séances positives d'affilée. Alerte au-delà de −500 M$ par jour.",
+   "why": "Les ETF ont porté la hausse de 2024-2025 ; 5,24 Md$ sont sortis en 13 séances. Presque tout passe par IBIT.",
+   "source": "Farside Investors · saisie manuelle"
+  },
+  {
+   "id": "liq",
+   "name": "Liquidations forcées",
+   "value": "2,47 Md$ en 24 h",
+   "date": "2026-12-05",
+   "status": "watch",
+   "rule": "Normal sous 300 M$ par jour. Alerte au-delà de 1 Md$.",
+   "why": "Elles mesurent la casse après coup. Samedi, ce sont des positions vendeuses qui ont sauté : la pression n'est plus à sens unique.",
+   "source": "CoinGlass, OKX · saisie manuelle"
+  },
+  {
+   "id": "levier",
+   "name": "Levier ouvert et financement",
+   "value": "36,8 Md$ · financement −0,88 %/an",
+   "date": "2026-12-06",
+   "status": "watch",
+   "rule": "Sain si les positions ouvertes baissent pendant que le cours tient. Alerte si elles montent plus vite que le cours.",
+   "why": "C'est l'indicateur avancé des liquidations. Les positions ouvertes ont repris 8 % pendant le rebond : le levier se reconstitue déjà.",
+   "source": "CoinGlass · saisie manuelle"
+  },
+  {
+   "id": "fed",
+   "name": "Fed : décision du 9 décembre",
+   "value": "3,75-4,00 % · hausse de 0,25 point attendue",
+   "date": "2026-12-06",
+   "status": "watch",
+   "rule": "Neutre si +0,25 point comme prévu. Alerte si +0,50 point ou projections plus dures.",
+   "why": "La Fed remonte ses taux. La hausse est déjà dans les cours (97 % sur Kalshi) ; la surprise serait un demi-point, que le gouverneur Waller a défendu, ou des projections annonçant d'autres hausses.",
+   "source": "Fed, Kalshi, CME · saisie manuelle"
+  },
+  {
+   "id": "tnx",
+   "name": "Taux américain à 10 ans",
+   "auto": "value",
+   "ticker": "^TNX",
+   "unit": " %",
+   "status": "watch",
+   "rule": "Plus il monte, plus les obligations concurrencent les actifs sans rendement.",
+   "why": "C'est le taux qui sert de référence aux obligations que vous pourriez préférer au bitcoin.",
+   "source": "Pipeline (Yahoo)"
+  },
+  {
+   "id": "strategy",
+   "name": "Strategy : déclaration du lundi",
+   "value": "852 500 BTC, aucune vente annoncée",
+   "date": "2026-12-04",
+   "status": "watch",
+   "rule": "Alerte si une vente dépasse le simple paiement des dividendes.",
+   "why": "4 % de l'offre. Elle publie ses achats et ventes chaque lundi auprès de la SEC.",
+   "source": "SEC (formulaire 8-K) · saisie manuelle"
+  },
+  {
+   "id": "menace",
+   "name": "Cryptographie : l'état de la menace",
+   "value": "Aucune attaque démontrée",
+   "date": "2026-12-06",
+   "status": "watch",
+   "rule": "Détente si les agences ou les laboratoires précisent que la courbe du bitcoin (secp256k1) n'est pas concernée. Alerte si elle est nommée ou si une attaque concrète est montrée.",
+   "why": "Le déclencheur n'est pas un ordinateur quantique mais des découvertes de sociétés d'IA, dont l'algorithme visé n'a pas été nommé. Côté quantique, l'écart reste grand : environ 1 100 qubits sur les plus grosses puces, contre un peu moins de 500 000 estimés nécessaires. Mais cette estimation a baissé en 2026 : c'est la vitesse de la baisse qu'il faut suivre.",
+   "source": "NSA, CISA, Financial Times, Google Quantum AI · saisie manuelle"
+  },
+  {
+   "id": "devs",
+   "name": "Développeurs : la mise à niveau",
+   "value": "Brouillons attendus fin janvier 2027",
+   "date": "2026-12-03",
+   "status": "watch",
+   "rule": "Détente si les textes sortent à l'heure et font consensus. Alerte en cas de retard ou de querelle sur le sort des bitcoins vulnérables.",
+   "why": "Neuf développeurs (dont Pieter Wuille et Matt Corallo) en font leur priorité, à titre individuel. Fin janvier, c'est un texte, pas une activation : l'adoption dépend ensuite des utilisateurs. Le point dur : que faire des bitcoins exposés qui ne bougeront pas, dont ceux de Satoshi (environ 2 millions selon Standard Chartered).",
+   "source": "Delving Bitcoin, The Block, CoinDesk · saisie manuelle"
+  }
+ ],
+ "calendar": [
+  {
+   "d": "2026-12-07",
+   "t": "Réouverture des ETF ; déclaration hebdomadaire de Strategy ; échéance d'options (27,95 Md$ de positions)"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Décision de la Fed à 19 h aux Féroé (20 h à Paris), avec nouvelles projections"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Trump Media : vote sur la fusion avec TAE"
+  },
+  {
+   "d": "2027-01-31",
+   "t": "Brouillons de signatures post-quantiques des développeurs (BIP-360, BIP-361 comme base)"
+  }
+ ],
+ "alerts": [
+  {
+   "id": "btc40",
+   "ticker": "BTC-USD",
+   "below": 40000,
+   "label": "Bitcoin sous 40 000 $"
+  },
+  {
+   "id": "btc52",
+   "ticker": "BTC-USD",
+   "above": 52500,
+   "label": "Bitcoin repasse au-dessus de son prix réalisé (52 500 $)"
+  }
+ ],
+ "reading": "Le cours seul ne suffit pas : un passage sous 40 000 $ avec des ETF qui continuent de sortir serait un vrai signal de poursuite ; le même passage avec des ETF redevenus acheteurs ressemblerait à une dernière purge. À l'inverse, un rebond porté par le levier (positions ouvertes en hausse, comptant faible) ne vaut pas grand-chose.",
+ "sources": [
+  "Farside Investors",
+  "CoinGlass",
+  "Glassnode",
+  "Kalshi",
+  "Chase, FXEmpire (Fed)",
+  "SEC"
+ ]
+}

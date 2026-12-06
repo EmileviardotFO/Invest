@@ -33,6 +33,10 @@ def main():
             p.stem: json.loads(p.read_text(encoding="utf-8"))
             for p in sorted((DATA / "secteurs").glob("*.json"))
         },
+        "veille": {
+            p.stem: json.loads(p.read_text(encoding="utf-8"))
+            for p in sorted((DATA / "veille").glob("*.json"))
+        },
         "detenteurs": {
             p.stem: json.loads(p.read_text(encoding="utf-8"))
             for p in sorted((DATA / "detenteurs").glob("*.json"))
