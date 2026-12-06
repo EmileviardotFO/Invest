@@ -1,335 +1,340 @@
 {
-"tk": "SIE.DE",
-"name": "Siemens AG",
-"place": "Xetra",
-"cur": "EUR",
-"date": "2026-12-06",
-"type": "complète",
-"cours": 267.8,
-"verdict": "à surveiller, attendre la scission",
-"notes": {
-"q": 73,
-"p": 82,
-"v": 59,
-"conf": "moyenne"
-},
-"eliminatoires": "aucun",
-"structurel": "Sans objet : titre en hausse de 16 % sur un an. L'enjeu est la scission et la tenue de l'automatisme d'usine.",
-"these": "Un groupe en cours de simplification : la scission de Healthineers en 2027 laissera un pur acteur de l'automatisme, du logiciel industriel et des infrastructures. Commandes, bénéfice et trésorerie records, objectifs relevés.",
-"histoire": "Fondée en 1847 à Berlin par Werner von Siemens. Recentrage depuis dix ans : Healthineers coté en 2018, Siemens Energy scindé en 2020, Innomotics vendu en 2025, achats d'Altair et de Dotmatics dans le logiciel. Famille Siemens : environ 6 % du capital.",
-"piliers": [
-{
-"id": "02",
-"nom": "Positionnement stratégique",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Automatismes d'usine, logiciels industriels, infrastructures électriques du bâtiment, ferroviaire"
-],
-"contre": []
-},
-{
-"id": "03",
-"nom": "Marchés et expositions",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Centres de données et réseaux via Smart Infrastructure (croissance visée de 11 à 13 % en 2027)"
-],
-"contre": [
-"Automatismes d'usine sensibles à la Chine et à l'automobile"
-]
-},
-{
-"id": "04",
-"nom": "Avantage concurrentiel",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Numéro un mondial des logiciels industriels et des automates programmables"
-],
-"contre": []
-},
-{
-"id": "05",
-"nom": "Qualité du modèle économique",
-"note": 3.5,
-"conf": "élevée",
-"pour": [
-"Commandes de 108,2 Md€ (+25 %), carnet de 143 Md€, ratio de 1,30",
-"Revenus logiciels récurrents de 6,1 Md€ (+12 %) ; activité numérique 10,9 Md€ (+16 %)"
-],
-"contre": [
-"Groupe encore complexe : ferroviaire à 8-10 % de marge seulement"
-]
-},
-{
-"id": "06",
-"nom": "Management et gouvernance",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Objectifs de moyen terme relevés (croissance de 7 à 11 %) ; simplification continue du groupe"
-],
-"contre": []
-},
-{
-"id": "07",
-"nom": "Qualité de la croissance",
-"note": 3.5,
-"conf": "élevée",
-"pour": [
-"Prévision 2027 : croissance de 9 à 11 %, bénéfice par action de 10,20 à 10,80 € hors Healthineers, soit +10 à +16 % sur une base comparable de 9,27 €",
-"Objectifs de moyen terme relevés à 7-11 % de croissance"
-],
-"contre": [
-"Exercice 2026 : +8 % seulement en comparable, le plus lent des grands du secteur"
-]
-},
-{
-"id": "08",
-"nom": "Performance opérationnelle",
-"note": 3.5,
-"conf": "élevée",
-"pour": [
-"Marges visées en 2027 : automatismes et logiciels 20-22 %, infrastructures 19,5-20,5 %",
-"Marge industrielle record à 16,3 %"
-],
-"contre": [
-"Ferroviaire à 8-10 %"
-]
-},
-{
-"id": "09",
-"nom": "Santé financière et comptable",
-"note": 3.5,
-"conf": "élevée",
-"pour": [
-"Cash-flow libre record de 12,1 Md€ pour le groupe"
-],
-"contre": [
-"Dette brute de 47 Md€, en partie liée à l'activité de financement ; levier non publié dans le communiqué"
-]
-},
-{
-"id": "10",
-"nom": "Allocation du capital",
-"note": 3.5,
-"conf": "moyenne",
-"pour": [
-"Scission de Healthineers au profit des actionnaires (une action pour deux Siemens) ; dividende porté à 5,50 €"
-],
-"contre": [
-"Grosses acquisitions dans le logiciel (Altair, Dotmatics) payées cher"
-]
-},
-{
-"id": "11",
-"nom": "Innovation et technologie",
-"note": 5,
-"conf": "moyenne",
-"pour": [
-"Jumeau numérique, IA industrielle, première base installée de logiciels d'ingénierie"
-],
-"contre": []
-},
-{
-"id": "12",
-"nom": "Risques et résilience",
-"note": 3,
-"conf": "faible",
-"pour": [],
-"contre": [
-"Chine, automobile, exécution de la scission ; litiges exclus des prévisions"
-]
-},
-{
-"id": "13",
-"nom": "Marché financier",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Avis moyen à l'achat, objectifs de moyen terme relevés"
-],
-"contre": [
-"Objectif moyen à 310 € (+16 %)"
-]
-},
-{
-"id": "14",
-"nom": "Valorisation",
-"note": 2.5,
-"conf": "moyenne",
-"pour": [
-"Rendement du cash-flow libre proche de 6 %, Healthineers compris",
-"Chaque action donnera droit à une demi-action Healthineers"
-],
-"contre": [
-"Environ 25 fois le bénéfice 2027 hors Healthineers (10,50 € au milieu de la fourchette), 23 fois en retirant la valeur des titres Healthineers distribués (estimation) : plus cher que ne l'indique le PER de 20 affiché par Yahoo"
-]
-},
-{
-"id": "15",
-"nom": "Scénarios et décision",
-"note": 3.5,
-"conf": "faible",
-"pour": [
-"La scission peut révéler de la valeur"
-],
-"contre": [
-"Exposition plus large au cycle industriel"
-]
-}
-],
-"calculs": [
-[
-"PER calculé sur les comptes publiés",
-"22,8 fois",
-"BPA 11,76 € (exercice 2026, avant amortissements d'acquisition) : Healthineers compris ; 25,5 fois sur la prévision 2027 hors Healthineers (10,50 €) ; cours 267,80 €. Médiane des dix : 24,7"
-],
-[
-"Rendement du cash-flow libre",
-"environ 5,9 %",
-"12,1 Md€ pour 205 Md€ de capitalisation, Healthineers compris"
-],
-[
-"Croissance que le cours suppose",
-"environ 2 % par an",
-"à relativiser : le cash-flow inclut Healthineers, qui va sortir"
-],
-[
-"PER prévu selon Yahoo (non retenu)",
-"20,0 fois",
-"repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
-],
-[
-"Écart au plus haut de 52 semaines",
-"-8 %",
-"plus haut 289,85 €"
-],
-[
-"Rendement attendu à 5 ans",
-"environ 11 % par an",
-"moyenne pondérée des trois scénarios (jugement)"
-],
-[
-"Asymétrie à 12 mois",
-"0,6",
-"hausse vers l'objectif moyen / baisse sous le plus bas annuel"
-],
-[
-"Rentabilité des fonds propres",
-"13 %",
-"Yahoo, 12 derniers mois"
-],
-[
-"Dette nette",
-"33,3 Md €",
-"Yahoo, dernier bilan publié"
-],
-[
-"PER sur le bénéfice 2027 hors Healthineers",
-"environ 25 fois",
-"267,80 € / 10,50 € (milieu de la prévision)"
-]
-],
-"scen12": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Retour vers l'objectif moyen des analystes, autour de 310 € (+16 %)."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Résultats conformes, multiple stable : entre 260 et 308 €."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Retour sous le plus bas de 52 semaines, vers 194 € (-28 %)."
-}
-],
-"scen5": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Bénéfice par action +14 % par an, multiple de 22 fois : autour de 567 € dans 5 ans, soit environ 18 % par an dividende compris."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Bénéfice par action +10 % par an, multiple de 19 fois : autour de 410 € dans 5 ans, soit environ 11 % par an dividende compris."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Bénéfice par action +4 % par an, multiple de 14 fois : autour de 228 € dans 5 ans, soit environ -1 % par an dividende compris."
-}
-],
-"risques": [
-"Automatismes d'usine exposés à la Chine et à l'automobile",
-"Exécution de la scission de Healthineers",
-"Acquisitions logicielles chères, au moment où l'IA bouscule les éditeurs",
-"Dette élevée"
-],
-"changer": "Vers le haut : scission menée sans décote, logiciels industriels au-dessus de 12 % de croissance. Vers le bas : rechute des automatismes, croissance comparable sous 6 %.",
-"faits": [
-{
-"d": "2026-11-12",
-"t": "Exercice 2026 (clos fin septembre) : CA +8 % en comparable, bénéfice industriel 13,3 Md€ (16,3 %), résultat net 9,5 Md€, carnet 143 Md€ ; dividende 5,50 € ; scission de 34,1 % de Healthineers prévue en 2027 ; objectifs de moyen terme relevés"
-}
-],
-"dates": [
-{
-"d": "2027-02-11",
-"t": "Prochains résultats (date Yahoo, à confirmer)"
-}
-],
-"niveaux": "203,75 € (plus bas sur 52 semaines) ; 289,85 € (plus haut) ; objectif moyen des analystes 310 € (fourchette 240 à 345).",
-"dividende": "5,50 € proposés (5,35 € l'an dernier), rendement de 2 %, environ 50 % du bénéfice ; plus la distribution d'actions Healthineers en 2027.",
-"acces": "Xetra, en euros, éligible au PEA. Retenue allemande de 26,375 % sur le dividende, en partie récupérable.",
-"sensibilites": {
-"Cuivre": -1,
-"Taux d'intérêt": -1,
-"Dollar": -1,
-"Centres de données": 1,
-"Bâtiment": 1,
-"Réseaux électriques": 2,
-"Prix de l'énergie": 0,
-"Droits de douane": -1,
-"Chine": 2,
-"Réglementation": 1
-},
-"liens": [
-[
-"SU.PA",
-"concurrent"
-],
-[
-"ABBN.SW",
-"concurrent"
-],
-[
-"ROK",
-"concurrent"
-],
-[
-"ENR.DE",
-"ancienne filiale"
-]
-],
-"averifier": [
-"Valeur des actions Healthineers distribuées et fiscalité pour un non-résident",
-"Marges 2026 par division",
-"Levier financier hors activité de financement",
-"Effet des achats d'Altair et de Dotmatics",
-"Marges sur 10 ans",
-"Confiance encore faible sur les piliers 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
-],
-"sources": [
-"Siemens : communiqué des résultats de l'exercice 2026 et perspectives 2027 (12 nov. 2026)",
-"Siemens : communiqué des résultats de l'exercice 2026 (12 nov. 2026)",
-"Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
-]
+ "tk": "SIE.DE",
+ "name": "Siemens AG",
+ "place": "Xetra",
+ "cur": "EUR",
+ "date": "2026-12-06",
+ "type": "complète",
+ "cours": 267.8,
+ "verdict": "à surveiller, attendre la scission",
+ "notes": {
+  "q": 73,
+  "p": 82,
+  "v": 59,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "aucun",
+ "structurel": "Sans objet : titre en hausse de 16 % sur un an. L'enjeu est la scission et la tenue de l'automatisme d'usine.",
+ "these": "Un groupe en cours de simplification : la scission de Healthineers en 2027 laissera un pur acteur de l'automatisme, du logiciel industriel et des infrastructures. Commandes, bénéfice et trésorerie records, objectifs relevés.",
+ "histoire": "Fondée en 1847 à Berlin par Werner von Siemens. Recentrage depuis dix ans : Healthineers coté en 2018, Siemens Energy scindé en 2020, Innomotics vendu en 2025, achats d'Altair et de Dotmatics dans le logiciel. Famille Siemens : environ 6 % du capital.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Automatismes d'usine, logiciels industriels, infrastructures électriques du bâtiment, ferroviaire"
+   ],
+   "contre": []
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Centres de données et réseaux via Smart Infrastructure (croissance visée de 11 à 13 % en 2027)"
+   ],
+   "contre": [
+    "Automatismes d'usine sensibles à la Chine et à l'automobile"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Numéro un mondial des logiciels industriels et des automates programmables"
+   ],
+   "contre": []
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Commandes de 108,2 Md€ (+25 %), carnet de 143 Md€, ratio de 1,30",
+    "Revenus logiciels récurrents de 6,1 Md€ (+12 %) ; activité numérique 10,9 Md€ (+16 %)"
+   ],
+   "contre": [
+    "Groupe encore complexe : ferroviaire à 8-10 % de marge seulement"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Objectifs de moyen terme relevés (croissance de 7 à 11 %) ; simplification continue du groupe"
+   ],
+   "contre": []
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Prévision 2027 : croissance de 9 à 11 %, bénéfice par action de 10,20 à 10,80 € hors Healthineers, soit +10 à +16 % sur une base comparable de 9,27 €",
+    "Objectifs de moyen terme relevés à 7-11 % de croissance"
+   ],
+   "contre": [
+    "Exercice 2026 : +8 % seulement en comparable, le plus lent des grands du secteur"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Marges visées en 2027 : automatismes et logiciels 20-22 %, infrastructures 19,5-20,5 %",
+    "Marge industrielle record à 16,3 %"
+   ],
+   "contre": [
+    "Ferroviaire à 8-10 %"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Cash-flow libre record de 12,1 Md€ pour le groupe"
+   ],
+   "contre": [
+    "Dette brute de 47 Md€, en partie liée à l'activité de financement ; levier non publié dans le communiqué"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Scission de Healthineers au profit des actionnaires (une action pour deux Siemens) ; dividende porté à 5,50 €"
+   ],
+   "contre": [
+    "Grosses acquisitions dans le logiciel (Altair, Dotmatics) payées cher"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 5,
+   "conf": "moyenne",
+   "pour": [
+    "Jumeau numérique, IA industrielle, première base installée de logiciels d'ingénierie"
+   ],
+   "contre": []
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Chine, automobile, exécution de la scission ; litiges exclus des prévisions"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Avis moyen à l'achat, objectifs de moyen terme relevés"
+   ],
+   "contre": [
+    "Objectif moyen à 310 € (+16 %)"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Rendement du cash-flow libre proche de 6 %, Healthineers compris",
+    "Chaque action donnera droit à une demi-action Healthineers"
+   ],
+   "contre": [
+    "Environ 25 fois le bénéfice 2027 hors Healthineers (10,50 € au milieu de la fourchette), 23 fois en retirant la valeur des titres Healthineers distribués (estimation) : plus cher que ne l'indique le PER de 20 affiché par Yahoo"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "La scission peut révéler de la valeur"
+   ],
+   "contre": [
+    "Exposition plus large au cycle industriel"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "22,8 fois",
+   "BPA 11,76 € (exercice 2026, avant amortissements d'acquisition) : Healthineers compris ; 25,5 fois sur la prévision 2027 hors Healthineers (10,50 €) ; cours 267,80 €. Médiane des dix : 24,7"
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "17,9 fois",
+   "(205,0 + 33,3) / 13,30 Md€. résultat des activités industrielles, exercice 2026, Healthineers compris ; dette nette 33,3 Md€ qui inclut celle de la banque interne (Financial Services) : ratio gonflé, non comparable tel quel. Fiabilité : peu comparable."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "5,9 %",
+   "12,10 / 205,0 Md€ ; exercice 2026, Healthineers compris"
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 2 % par an",
+   "à relativiser : le cash-flow inclut Healthineers, qui va sortir"
+  ],
+  [
+   "PER prévu selon Yahoo (non retenu)",
+   "20,0 fois",
+   "repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "-8 %",
+   "plus haut 289,85 €"
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 11 % par an",
+   "moyenne pondérée des trois scénarios (jugement)"
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "0,6",
+   "hausse vers l'objectif moyen / baisse sous le plus bas annuel"
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "13 %",
+   "Yahoo, 12 derniers mois"
+  ],
+  [
+   "Dette nette",
+   "33,3 Md €",
+   "Yahoo, dernier bilan publié"
+  ],
+  [
+   "PER sur le bénéfice 2027 hors Healthineers",
+   "environ 25 fois",
+   "267,80 € / 10,50 € (milieu de la prévision)"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Retour vers l'objectif moyen des analystes, autour de 310 € (+16 %)."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Résultats conformes, multiple stable : entre 260 et 308 €."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Retour sous le plus bas de 52 semaines, vers 194 € (-28 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Bénéfice par action +14 % par an, multiple de 22 fois : autour de 567 € dans 5 ans, soit environ 18 % par an dividende compris."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Bénéfice par action +10 % par an, multiple de 19 fois : autour de 410 € dans 5 ans, soit environ 11 % par an dividende compris."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Bénéfice par action +4 % par an, multiple de 14 fois : autour de 228 € dans 5 ans, soit environ -1 % par an dividende compris."
+  }
+ ],
+ "risques": [
+  "Automatismes d'usine exposés à la Chine et à l'automobile",
+  "Exécution de la scission de Healthineers",
+  "Acquisitions logicielles chères, au moment où l'IA bouscule les éditeurs",
+  "Dette élevée"
+ ],
+ "changer": "Vers le haut : scission menée sans décote, logiciels industriels au-dessus de 12 % de croissance. Vers le bas : rechute des automatismes, croissance comparable sous 6 %.",
+ "faits": [
+  {
+   "d": "2026-11-12",
+   "t": "Exercice 2026 (clos fin septembre) : CA +8 % en comparable, bénéfice industriel 13,3 Md€ (16,3 %), résultat net 9,5 Md€, carnet 143 Md€ ; dividende 5,50 € ; scission de 34,1 % de Healthineers prévue en 2027 ; objectifs de moyen terme relevés"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02-11",
+   "t": "Prochains résultats (date Yahoo, à confirmer)"
+  }
+ ],
+ "niveaux": "203,75 € (plus bas sur 52 semaines) ; 289,85 € (plus haut) ; objectif moyen des analystes 310 € (fourchette 240 à 345).",
+ "dividende": "5,50 € proposés (5,35 € l'an dernier), rendement de 2 %, environ 50 % du bénéfice ; plus la distribution d'actions Healthineers en 2027.",
+ "acces": "Xetra, en euros, éligible au PEA. Retenue allemande de 26,375 % sur le dividende, en partie récupérable.",
+ "sensibilites": {
+  "Cuivre": -1,
+  "Taux d'intérêt": -1,
+  "Dollar": -1,
+  "Centres de données": 1,
+  "Bâtiment": 1,
+  "Réseaux électriques": 2,
+  "Prix de l'énergie": 0,
+  "Droits de douane": -1,
+  "Chine": 2,
+  "Réglementation": 1
+ },
+ "liens": [
+  [
+   "SU.PA",
+   "concurrent"
+  ],
+  [
+   "ABBN.SW",
+   "concurrent"
+  ],
+  [
+   "ROK",
+   "concurrent"
+  ],
+  [
+   "ENR.DE",
+   "ancienne filiale"
+  ]
+ ],
+ "averifier": [
+  "Valeur des actions Healthineers distribuées et fiscalité pour un non-résident",
+  "Marges 2026 par division",
+  "Levier financier hors activité de financement",
+  "Effet des achats d'Altair et de Dotmatics",
+  "Marges sur 10 ans",
+  "Confiance encore faible sur les piliers 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+ ],
+ "sources": [
+  "Siemens : communiqué des résultats de l'exercice 2026 et perspectives 2027 (12 nov. 2026)",
+  "Siemens : communiqué des résultats de l'exercice 2026 (12 nov. 2026)",
+  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+ ]
 }

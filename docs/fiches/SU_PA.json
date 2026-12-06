@@ -1,439 +1,444 @@
 {
-"tk": "SU.PA",
-"name": "Schneider Electric SE",
-"place": "Euronext Paris",
-"cur": "EUR",
-"date": "2026-12-06",
-"type": "complète",
-"cours": 231.3,
-"verdict": "à surveiller, biais renforcer par tranches",
-"notes": {
-"q": 68,
-"p": 76,
-"v": 63,
-"conf": "moyenne"
-},
-"eliminatoires": "aucun",
-"structurel": "Passager pour l'essentiel. L'activité accélère (croissance organique +14 % au 1er semestre, +16,9 % au 3e trimestre, objectifs 2026 relevés deux fois) ; la baisse vient du prix et du financement du rachat de PTC. Part structurelle à surveiller : un bilan plus tendu (levier vers 3× l'EBITDA) et une allocation du capital de plus en plus agressive.",
-"these": "Maillon central de l'électrification et des centres de données (distribution électrique, refroidissement, automatismes, logiciels), avec des marges et un carnet records. Le cours est revenu à son niveau de fin 2025 alors que le bénéfice par action progresse de plus de 20 % : le multiple est passé sous sa moyenne. Le prix à payer est le pari PTC : dette doublée, dilution de 4,3 %, rachats d'actions suspendus.",
-"histoire": "Fondée en 1836 au Creusot par les frères Schneider (sidérurgie, armement, ferroviaire). Recentrage sur l'électricité à partir des années 1980 : Télémécanique (1988), Square D (1991), Merlin Gerin (1992), nom Schneider Electric (1999), APC (2007), Invensys (2014), AVEVA (contrôle 2018, rachat total finalisé en 2023 pour 9,86 Md£). Motivair (75 %, 850 M$, annoncé oct. 2024), Cognite (3,1 Md$, annoncé le 30 juin 2026), PTC (22,6 Md$, annoncé le 5 oct. 2026, finalisation visée au 3e trimestre 2027). Président du conseil : Jean-Pascal Tricoire (ancien PDG) ; directeur général : Olivier Blum depuis le 1er nov. 2024, après la révocation de Peter Herweck au bout de 18 mois. Pas d'actionnaire de contrôle (détail à vérifier dans le document d'enregistrement universel 2025).",
-"piliers": [
-{
-"id": "02",
-"nom": "Positionnement stratégique",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"Maillon indispensable entre le réseau et l'usage : appareillage, onduleurs, refroidissement, pilotage",
-"Produit là où il vend : 83 % des ventes nord-américaines fabriquées sur place"
-],
-"contre": [
-"Dépend du cuivre et des composants électroniques qu'il achète",
-"17 % des ventes nord-américaines importées, exposées aux droits de douane"
-]
-},
-{
-"id": "03",
-"nom": "Marchés et expositions",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Quatre marchés finaux en croissance ; Amérique du Nord 40 % du CA (+19,9 % au T3), Chine et Asie de l'Est +32 %",
-"Demande des centres de données en hausse à trois chiffres, visibilité 2027-2028 selon la direction"
-],
-"contre": [
-"Dépendance indirecte à une poignée d'hyperscalers (part exacte des centres de données à vérifier ; 19 % des commandes fin 2023)",
-"Bâtiment résidentiel faible (Amérique du Nord, Chine, France)"
-]
-},
-{
-"id": "04",
-"nom": "Avantage concurrentiel",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Base installée, normes et réseau d'installateurs ; offre intégrée matériel + logiciel + services",
-"Pouvoir de prix démontré (hausses en Amérique du Nord), marge brute 42,5 % en hausse"
-],
-"contre": [
-"Concurrents de taille comparable (ABB, Siemens, Eaton) et Huawei en Chine",
-"Parts de marché par segment non chiffrées ici"
-]
-},
-{
-"id": "05",
-"nom": "Qualité du modèle économique",
-"note": 3,
-"conf": "élevée",
-"pour": [
-"Carnet record : 25,4 Md€ fin 2025 (+18 %), soit environ 7 mois de CA",
-"Logiciels et services 19 % du CA, objectif 25 % et doublement du récurrent d'ici 2030"
-],
-"contre": [
-"81 % du CA en produits et systèmes, liés aux investissements des clients",
-"Récurrence encore loin du seuil de 40 %"
-]
-},
-{
-"id": "06",
-"nom": "Management et gouvernance",
-"note": 3,
-"conf": "moyenne",
-"pour": [
-"Objectifs 2026 relevés deux fois et dépassés ; plan 2030 jugé supérieur au consensus",
-"Fonctions de président et de directeur général dissociées"
-],
-"contre": [
-"Directeur général révoqué après 18 mois (nov. 2024) ; départ de la directrice financière annoncé en fév. 2026",
-"Amende de l'Autorité de la concurrence en France (payée en 2025) ; ancien PDG toujours président"
-]
-},
-{
-"id": "07",
-"nom": "Qualité de la croissance",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"Croissance organique +14 % au S1 2026, bien au-dessus du marché ; BPA ajusté +28,5 % en organique, plus vite que le CA",
-"Prix et volumes contribuent tous deux"
-],
-"contre": [
-"Change très défavorable (−6,7 % du CA au T1 2026)",
-"Stocks en hausse (6,3 Md€ contre 5,4) ; dilution de 4,3 % en octobre"
-]
-},
-{
-"id": "08",
-"nom": "Performance opérationnelle",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Marge d'EBITA ajusté record à 19,3 % au S1 (+120 points de base), objectif 19,4-19,7 % sur l'année",
-"ROCE 15,1 % en 2025, soit environ 7 points au-dessus d'un coût du capital de 8 % ; productivité industrielle 535 M€ au S1"
-],
-"contre": [
-"Le ROCE va mécaniquement baisser avec PTC payé 21× l'EBITA",
-"ROIC non recalculé ici (ROCE publié utilisé à la place)"
-]
-},
-{
-"id": "09",
-"nom": "Santé financière et comptable",
-"note": 3,
-"conf": "moyenne",
-"pour": [
-"Conversion cash 111 % en 2025, cash-flow libre record 4,6 Md€ ; notations A / A2 confirmées après l'annonce PTC",
-"Bénéfices de bonne qualité : le cash suit le résultat"
-],
-"contre": [
-"Dette nette passée de 9,4 à 16,3 Md€ entre sept. 2024 et juin 2026 (1,8× l'EBITDA), vers 3× après PTC",
-"Écarts d'acquisition lourds et croissants ; augmentation de capital de 6 Md€"
-]
-},
-{
-"id": "10",
-"nom": "Allocation du capital",
-"note": 2,
-"conf": "moyenne",
-"pour": [
-"Dividende couvert : environ 51 % du cash-flow libre",
-"Cohérence stratégique des achats (logiciel industriel)"
-],
-"contre": [
-"PTC payé 21× l'EBITA 2027 (13× seulement si toutes les synergies arrivent, dont 800 M€ de ventes à prouver)",
-"Rachats d'actions annoncés en déc. 2025 puis actions émises à 240 € dix mois plus tard ; trois acquisitions majeures en trois ans"
-]
-},
-{
-"id": "11",
-"nom": "Innovation et technologie",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"R&D 783 M€ au S1 2026 (3,7 % du CA, +13 %)",
-"Refroidissement liquide (Motivair), logiciels AVEVA (revenus récurrents +11 %), Cognite, PTC"
-],
-"contre": [
-"Risque d'une IA plus sobre en énergie (séance DeepSeek : −9,5 % le 27 janv. 2025)",
-"L'IA bouscule aussi les éditeurs de logiciels que Schneider rachète"
-]
-},
-{
-"id": "12",
-"nom": "Risques et résilience",
-"note": 3,
-"conf": "moyenne",
-"pour": [
-"Empreinte industrielle locale, quatre régions",
-"Notations solides"
-],
-"contre": [
-"Droits de douane, Chine 12 % du CA, antitrust (PTC à faire autoriser)",
-"Cybersécurité des systèmes de contrôle industriel : non évaluée ici"
-]
-},
-{
-"id": "13",
-"nom": "Marché financier",
-"note": 3.5,
-"conf": "moyenne",
-"pour": [
-"Prévisions de résultats révisées en hausse ; consensus à l'achat (23 analystes, objectif moyen 323 € fin oct.)",
-"Le cours ne suppose qu'environ 4,6 % de croissance annuelle du cash-flow, sous le plan (7-10 %)"
-],
-"contre": [
-"Objectifs de cours abaissés depuis PTC (JP Morgan 310 → 240 €, neutre)",
-"Titre boudé malgré de bons chiffres : le marché attend des preuves sur la dette"
-]
-},
-{
-"id": "14",
-"nom": "Valorisation",
-"note": 3,
-"conf": "moyenne",
-"pour": [
-"PER prévu autour de 20,5 fois contre une moyenne récente proche de 25,8 : décote d'environ 20 % sur son propre historique",
-"Prix proche de celui de l'augmentation de capital (240 €)"
-],
-"contre": [
-"Rendement du cash-flow libre de 3,4 % seulement : pas bon marché dans l'absolu",
-"Comparaison chiffrée avec ABB, Siemens, Eaton, Legrand à faire"
-]
-},
-{
-"id": "15",
-"nom": "Scénarios et décision",
-"note": 3.5,
-"conf": "faible",
-"pour": [
-"Espérance de rendement autour de 12 % par an sur 5 ans, dividende compris",
-"Scénario défavorable sans perte durable (environ +1 % par an)"
-],
-"contre": [
-"Asymétrie à 12 mois modeste : environ +30 % contre −20 %",
-"Probabilités et multiples cibles sont des jugements"
-]
-}
-],
-"calculs": [
-[
-"PER calculé sur les comptes publiés",
-"24,6 fois",
-"BPA 9,41 € (12 derniers mois, ajusté) : BPA ajusté 2025 (8,59 €) − S1 2025 (3,97 €) + S1 2026 (4,79 €) ; cours 231,30 €. Médiane des dix : 24,7"
-],
-[
-"Rendement du cash-flow libre",
-"3,4 %",
-"4,6 Md€ (2025) / 136 Md€ de capitalisation"
-],
-[
-"Conversion du résultat en cash",
-"111 %",
-"publié, 2025"
-],
-[
-"Rentabilité du capital moins son coût",
-"environ +7 points",
-"ROCE 15,1 % (2025) − coût du capital pris à 8 %"
-],
-[
-"Croissance que le cours suppose",
-"environ 4,6 % par an",
-"rendement exigé 8 % − rendement du cash-flow 3,4 %"
-],
-[
-"Rendement attendu à 5 ans",
-"environ 12 % par an",
-"moyenne pondérée des trois scénarios, dividende compris"
-],
-[
-"Asymétrie à 12 mois",
-"1,5",
-"hausse du scénario favorable / baisse du défavorable"
-],
-[
-"Dividende / cash-flow libre",
-"51 %",
-"2,36 Md€ / 4,64 Md€"
-],
-[
-"Dette nette / EBITDA",
-"1,8× → environ 3×",
-"juin 2026, puis estimation après PTC"
-]
-],
-"scen12": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Objectif 2027 d'au moins 10 % de croissance en février, commandes des centres de données intactes, feu vert à PTC : retour vers 290-310 €."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Bons résultats mais marché en attente sur la dette et l'intégration : 240-270 €."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Coup de frein sur les investissements des centres de données ou surcoût de PTC : 180-200 €."
-}
-],
-"scen5": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "BPA +14 % par an, multiple revenu à 25 : autour de 460 € en 2031, soit environ 20 % par an dividende compris."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "BPA +10 % par an (plan 2030 tenu, PTC intégré), multiple stable vers 21 : autour de 325 €, environ 12 % par an."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "BPA +4 % par an, multiple à 16 (cycle retourné, synergies absentes) : autour de 185 €, environ 1 % par an."
-}
-],
-"risques": [
-"Perte durable possible : acquisitions trop chères (PTC, Cognite) qui abaissent la rentabilité du capital et obligent à déprécier",
-"Dépendance au cycle d'investissement des centres de données",
-"Levier vers 3× l'EBITDA dans un contexte de taux plus élevés ; pause des rachats",
-"Change (dollar, roupie, yuan) et droits de douane",
-"Automatismes industriels et bâtiment plus faibles que la gestion de l'énergie"
-],
-"changer": "Vers le haut : objectif 2027 ≥ 10 % de croissance organique ; commandes des centres de données toujours en forte hausse ; désendettement plus rapide que prévu ; accord des autorités pour PTC. Vers le bas : objectif 2027 sous 7 % ; dégradation de notation ; nouvelle grosse acquisition avant d'avoir digéré PTC ; recul net des investissements des hyperscalers.",
-"faits": [
-{
-"d": "2026-12-01",
-"t": "BofA abaisse son objectif de 356 à 350 € (achat) ; peu après, JP Morgan passe de 310 à 240 € (neutre)"
-},
-{
-"d": "2026-10-28",
-"t": "Émission obligataire de 6 Md€ en six tranches, coupon moyen d'environ 4,3 %"
-},
-{
-"d": "2026-10-20",
-"t": "Augmentation de capital : 25 millions d'actions à 240 € (6 Md€, 4,32 % du capital)"
-},
-{
-"d": "2026-10-16",
-"t": "CA T3 11,46 Md€, +16,9 % en organique (consensus +13,8 %) ; objectifs 2026 relevés une 2e fois : CA +12 à 14 %, EBITA ajusté +18 à 21 %"
-},
-{
-"d": "2026-10-05",
-"t": "Rachat de PTC à 205 $ par action ; le titre perd 9,97 % à 272,80 €"
-},
-{
-"d": "2026-07-30",
-"t": "S1 2026 : CA 21,2 Md€ (+14 % organique), EBITA ajusté 4,09 Md€ (19,3 %), résultat net 2,49 Md€ (+30 %), cash-flow libre 1,63 Md€"
-},
-{
-"d": "2026-06-30",
-"t": "Rachat de Cognite (3,1 Md$)"
-},
-{
-"d": "2026-02-26",
-"t": "Résultats 2025 : CA 40,15 Md€, EBITA ajusté 7,52 Md€ (18,7 %), cash-flow libre 4,64 Md€, carnet 25,4 Md€, dividende 4,20 €"
-},
-{
-"d": "2025-12-11",
-"t": "Plan 2030 : croissance organique 7-10 % par an, marge +250 points de base, ROCE visé 15-20 %"
-}
-],
-"dates": [
-{
-"d": "2027-02-18",
-"t": "Résultats annuels 2026 et objectifs 2027 (date Yahoo, à confirmer)"
-},
-{
-"d": "2027-05-12",
-"t": "Détachement du dividende (prévision 4,27 €, à confirmer)"
-},
-{
-"d": "2027-09-30",
-"t": "Finalisation visée du rachat de PTC (3e trimestre 2027)"
-}
-],
-"niveaux": "216,65 € (plus bas sur 52 semaines) ; 231-240 € (plus bas d'octobre et prix de l'augmentation de capital) ; 272,80 € (clôture du jour de l'annonce PTC) ; 312,30 € (record du 13 août 2026).",
-"dividende": "Versé sans interruption depuis 30 ans. 4,20 € au titre de 2025 (+8 %), payé en mai. Progression moyenne d'environ 10 % par an sur 5 ans, 7,7 % sur 10 ans. Environ 50 % du bénéfice ajusté et 51 % du cash-flow libre. Rendement de 1,8 % au cours actuel. Rachats d'actions en pause en 2027-2028.",
-"acces": "Euronext Paris, en euros, éligible au PEA. Dividende de source française.",
-"sensibilites": {
-"Cuivre": -1,
-"Taux d'intérêt": -1,
-"Dollar": -1,
-"Centres de données": 2,
-"Bâtiment": 1,
-"Réseaux électriques": 2,
-"Prix de l'énergie": 1,
-"Droits de douane": -1,
-"Chine": 1,
-"Réglementation": 1
-},
-"liens": [
-[
-"LR.PA",
-"concurrent"
-],
-[
-"ABBN.SW",
-"concurrent"
-],
-[
-"SIE.DE",
-"concurrent"
-],
-[
-"ETN",
-"concurrent"
-],
-[
-"VRT",
-"concurrent"
-],
-[
-"ROK",
-"concurrent"
-],
-[
-"MSFT",
-"client final"
-],
-[
-"GOOGL",
-"client final"
-],
-[
-"AMZN",
-"client final"
-],
-[
-"META",
-"client final"
-],
-[
-"NVDA",
-"donneur d'ordre indirect"
-]
-],
-"averifier": [
-"Actionnariat précis (document d'enregistrement universel 2025, chapitre 7)",
-"Part actuelle des centres de données dans les commandes et le CA",
-"PER prévu : 18,4 selon Yahoo, environ 20,5 selon TIKR",
-"Effet de PTC sur le BPA la première année (relutif ou dilutif selon les sources)",
-"Comparaison chiffrée des multiples avec ABB, Siemens, Eaton, Legrand",
-"ROIC recalculé et marges sur 10 ans"
-],
-"sources": [
-"Schneider Electric : résultats annuels 2025 (26 fév. 2026), comptes semestriels (30 juil. 2026), CA T1 et T3 2026, journée investisseurs (11 déc. 2025) — dépôts AMF",
-"AFP / Connaissance des énergies (5 et 16 oct. 2026)",
-"TIKR (dette nette, multiples, oct. 2026)",
-"Cercle Finance / AlphaValue (levier après PTC, 5 oct. 2026)",
-"L'Essentiel de l'éco (chronologie oct. 2026)",
-"Idéal Investisseur (objectifs JP Morgan et BofA, déc. 2026)",
-"Quartr (ROCE 2025)",
-"Rendement Bourse, Divaltis (historique du dividende)",
-"Yahoo Finance (cours, capitalisation, 6 déc. 2026)"
-]
+ "tk": "SU.PA",
+ "name": "Schneider Electric SE",
+ "place": "Euronext Paris",
+ "cur": "EUR",
+ "date": "2026-12-06",
+ "type": "complète",
+ "cours": 231.3,
+ "verdict": "à surveiller, biais renforcer par tranches",
+ "notes": {
+  "q": 68,
+  "p": 76,
+  "v": 63,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "aucun",
+ "structurel": "Passager pour l'essentiel. L'activité accélère (croissance organique +14 % au 1er semestre, +16,9 % au 3e trimestre, objectifs 2026 relevés deux fois) ; la baisse vient du prix et du financement du rachat de PTC. Part structurelle à surveiller : un bilan plus tendu (levier vers 3× l'EBITDA) et une allocation du capital de plus en plus agressive.",
+ "these": "Maillon central de l'électrification et des centres de données (distribution électrique, refroidissement, automatismes, logiciels), avec des marges et un carnet records. Le cours est revenu à son niveau de fin 2025 alors que le bénéfice par action progresse de plus de 20 % : le multiple est passé sous sa moyenne. Le prix à payer est le pari PTC : dette doublée, dilution de 4,3 %, rachats d'actions suspendus.",
+ "histoire": "Fondée en 1836 au Creusot par les frères Schneider (sidérurgie, armement, ferroviaire). Recentrage sur l'électricité à partir des années 1980 : Télémécanique (1988), Square D (1991), Merlin Gerin (1992), nom Schneider Electric (1999), APC (2007), Invensys (2014), AVEVA (contrôle 2018, rachat total finalisé en 2023 pour 9,86 Md£). Motivair (75 %, 850 M$, annoncé oct. 2024), Cognite (3,1 Md$, annoncé le 30 juin 2026), PTC (22,6 Md$, annoncé le 5 oct. 2026, finalisation visée au 3e trimestre 2027). Président du conseil : Jean-Pascal Tricoire (ancien PDG) ; directeur général : Olivier Blum depuis le 1er nov. 2024, après la révocation de Peter Herweck au bout de 18 mois. Pas d'actionnaire de contrôle (détail à vérifier dans le document d'enregistrement universel 2025).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Maillon indispensable entre le réseau et l'usage : appareillage, onduleurs, refroidissement, pilotage",
+    "Produit là où il vend : 83 % des ventes nord-américaines fabriquées sur place"
+   ],
+   "contre": [
+    "Dépend du cuivre et des composants électroniques qu'il achète",
+    "17 % des ventes nord-américaines importées, exposées aux droits de douane"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Quatre marchés finaux en croissance ; Amérique du Nord 40 % du CA (+19,9 % au T3), Chine et Asie de l'Est +32 %",
+    "Demande des centres de données en hausse à trois chiffres, visibilité 2027-2028 selon la direction"
+   ],
+   "contre": [
+    "Dépendance indirecte à une poignée d'hyperscalers (part exacte des centres de données à vérifier ; 19 % des commandes fin 2023)",
+    "Bâtiment résidentiel faible (Amérique du Nord, Chine, France)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Base installée, normes et réseau d'installateurs ; offre intégrée matériel + logiciel + services",
+    "Pouvoir de prix démontré (hausses en Amérique du Nord), marge brute 42,5 % en hausse"
+   ],
+   "contre": [
+    "Concurrents de taille comparable (ABB, Siemens, Eaton) et Huawei en Chine",
+    "Parts de marché par segment non chiffrées ici"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Carnet record : 25,4 Md€ fin 2025 (+18 %), soit environ 7 mois de CA",
+    "Logiciels et services 19 % du CA, objectif 25 % et doublement du récurrent d'ici 2030"
+   ],
+   "contre": [
+    "81 % du CA en produits et systèmes, liés aux investissements des clients",
+    "Récurrence encore loin du seuil de 40 %"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Objectifs 2026 relevés deux fois et dépassés ; plan 2030 jugé supérieur au consensus",
+    "Fonctions de président et de directeur général dissociées"
+   ],
+   "contre": [
+    "Directeur général révoqué après 18 mois (nov. 2024) ; départ de la directrice financière annoncé en fév. 2026",
+    "Amende de l'Autorité de la concurrence en France (payée en 2025) ; ancien PDG toujours président"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Croissance organique +14 % au S1 2026, bien au-dessus du marché ; BPA ajusté +28,5 % en organique, plus vite que le CA",
+    "Prix et volumes contribuent tous deux"
+   ],
+   "contre": [
+    "Change très défavorable (−6,7 % du CA au T1 2026)",
+    "Stocks en hausse (6,3 Md€ contre 5,4) ; dilution de 4,3 % en octobre"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Marge d'EBITA ajusté record à 19,3 % au S1 (+120 points de base), objectif 19,4-19,7 % sur l'année",
+    "ROCE 15,1 % en 2025, soit environ 7 points au-dessus d'un coût du capital de 8 % ; productivité industrielle 535 M€ au S1"
+   ],
+   "contre": [
+    "Le ROCE va mécaniquement baisser avec PTC payé 21× l'EBITA",
+    "ROIC non recalculé ici (ROCE publié utilisé à la place)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Conversion cash 111 % en 2025, cash-flow libre record 4,6 Md€ ; notations A / A2 confirmées après l'annonce PTC",
+    "Bénéfices de bonne qualité : le cash suit le résultat"
+   ],
+   "contre": [
+    "Dette nette passée de 9,4 à 16,3 Md€ entre sept. 2024 et juin 2026 (1,8× l'EBITDA), vers 3× après PTC",
+    "Écarts d'acquisition lourds et croissants ; augmentation de capital de 6 Md€"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Dividende couvert : environ 51 % du cash-flow libre",
+    "Cohérence stratégique des achats (logiciel industriel)"
+   ],
+   "contre": [
+    "PTC payé 21× l'EBITA 2027 (13× seulement si toutes les synergies arrivent, dont 800 M€ de ventes à prouver)",
+    "Rachats d'actions annoncés en déc. 2025 puis actions émises à 240 € dix mois plus tard ; trois acquisitions majeures en trois ans"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "R&D 783 M€ au S1 2026 (3,7 % du CA, +13 %)",
+    "Refroidissement liquide (Motivair), logiciels AVEVA (revenus récurrents +11 %), Cognite, PTC"
+   ],
+   "contre": [
+    "Risque d'une IA plus sobre en énergie (séance DeepSeek : −9,5 % le 27 janv. 2025)",
+    "L'IA bouscule aussi les éditeurs de logiciels que Schneider rachète"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Empreinte industrielle locale, quatre régions",
+    "Notations solides"
+   ],
+   "contre": [
+    "Droits de douane, Chine 12 % du CA, antitrust (PTC à faire autoriser)",
+    "Cybersécurité des systèmes de contrôle industriel : non évaluée ici"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Prévisions de résultats révisées en hausse ; consensus à l'achat (23 analystes, objectif moyen 323 € fin oct.)",
+    "Le cours ne suppose qu'environ 4,6 % de croissance annuelle du cash-flow, sous le plan (7-10 %)"
+   ],
+   "contre": [
+    "Objectifs de cours abaissés depuis PTC (JP Morgan 310 → 240 €, neutre)",
+    "Titre boudé malgré de bons chiffres : le marché attend des preuves sur la dette"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER prévu autour de 20,5 fois contre une moyenne récente proche de 25,8 : décote d'environ 20 % sur son propre historique",
+    "Prix proche de celui de l'augmentation de capital (240 €)"
+   ],
+   "contre": [
+    "Rendement du cash-flow libre de 3,4 % seulement : pas bon marché dans l'absolu",
+    "Comparaison chiffrée avec ABB, Siemens, Eaton, Legrand à faire"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Espérance de rendement autour de 12 % par an sur 5 ans, dividende compris",
+    "Scénario défavorable sans perte durable (environ +1 % par an)"
+   ],
+   "contre": [
+    "Asymétrie à 12 mois modeste : environ +30 % contre −20 %",
+    "Probabilités et multiples cibles sont des jugements"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "24,6 fois",
+   "BPA 9,41 € (12 derniers mois, ajusté) : BPA ajusté 2025 (8,59 €) − S1 2025 (3,97 €) + S1 2026 (4,79 €) ; cours 231,30 €. Médiane des dix : 24,7"
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "16,5 fois",
+   "(133,0 + 15,0) / 8,97 Md€. EBITA ajusté 2026 estimé : 19,8 % (milieu de l'objectif relevé le 16 oct.) × environ 45,3 Md€ de ventes ; dette nette estimée à 15 Md€ (1,8 fois l'EBITDA à fin juin, à vérifier au bilan) ; avant PTC. Fiabilité : estimation."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "3,5 %",
+   "4,64 / 133,0 Md€ ; 2025 publié"
+  ],
+  [
+   "Conversion du résultat en cash",
+   "111 %",
+   "publié, 2025"
+  ],
+  [
+   "Rentabilité du capital moins son coût",
+   "environ +7 points",
+   "ROCE 15,1 % (2025) − coût du capital pris à 8 %"
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 4,6 % par an",
+   "rendement exigé 8 % − rendement du cash-flow 3,4 %"
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 12 % par an",
+   "moyenne pondérée des trois scénarios, dividende compris"
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "1,5",
+   "hausse du scénario favorable / baisse du défavorable"
+  ],
+  [
+   "Dividende / cash-flow libre",
+   "51 %",
+   "2,36 Md€ / 4,64 Md€"
+  ],
+  [
+   "Dette nette / EBITDA",
+   "1,8× → environ 3×",
+   "juin 2026, puis estimation après PTC"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Objectif 2027 d'au moins 10 % de croissance en février, commandes des centres de données intactes, feu vert à PTC : retour vers 290-310 €."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Bons résultats mais marché en attente sur la dette et l'intégration : 240-270 €."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Coup de frein sur les investissements des centres de données ou surcoût de PTC : 180-200 €."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "BPA +14 % par an, multiple revenu à 25 : autour de 460 € en 2031, soit environ 20 % par an dividende compris."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "BPA +10 % par an (plan 2030 tenu, PTC intégré), multiple stable vers 21 : autour de 325 €, environ 12 % par an."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "BPA +4 % par an, multiple à 16 (cycle retourné, synergies absentes) : autour de 185 €, environ 1 % par an."
+  }
+ ],
+ "risques": [
+  "Perte durable possible : acquisitions trop chères (PTC, Cognite) qui abaissent la rentabilité du capital et obligent à déprécier",
+  "Dépendance au cycle d'investissement des centres de données",
+  "Levier vers 3× l'EBITDA dans un contexte de taux plus élevés ; pause des rachats",
+  "Change (dollar, roupie, yuan) et droits de douane",
+  "Automatismes industriels et bâtiment plus faibles que la gestion de l'énergie"
+ ],
+ "changer": "Vers le haut : objectif 2027 ≥ 10 % de croissance organique ; commandes des centres de données toujours en forte hausse ; désendettement plus rapide que prévu ; accord des autorités pour PTC. Vers le bas : objectif 2027 sous 7 % ; dégradation de notation ; nouvelle grosse acquisition avant d'avoir digéré PTC ; recul net des investissements des hyperscalers.",
+ "faits": [
+  {
+   "d": "2026-12-01",
+   "t": "BofA abaisse son objectif de 356 à 350 € (achat) ; peu après, JP Morgan passe de 310 à 240 € (neutre)"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "Émission obligataire de 6 Md€ en six tranches, coupon moyen d'environ 4,3 %"
+  },
+  {
+   "d": "2026-10-20",
+   "t": "Augmentation de capital : 25 millions d'actions à 240 € (6 Md€, 4,32 % du capital)"
+  },
+  {
+   "d": "2026-10-16",
+   "t": "CA T3 11,46 Md€, +16,9 % en organique (consensus +13,8 %) ; objectifs 2026 relevés une 2e fois : CA +12 à 14 %, EBITA ajusté +18 à 21 %"
+  },
+  {
+   "d": "2026-10-05",
+   "t": "Rachat de PTC à 205 $ par action ; le titre perd 9,97 % à 272,80 €"
+  },
+  {
+   "d": "2026-07-30",
+   "t": "S1 2026 : CA 21,2 Md€ (+14 % organique), EBITA ajusté 4,09 Md€ (19,3 %), résultat net 2,49 Md€ (+30 %), cash-flow libre 1,63 Md€"
+  },
+  {
+   "d": "2026-06-30",
+   "t": "Rachat de Cognite (3,1 Md$)"
+  },
+  {
+   "d": "2026-02-26",
+   "t": "Résultats 2025 : CA 40,15 Md€, EBITA ajusté 7,52 Md€ (18,7 %), cash-flow libre 4,64 Md€, carnet 25,4 Md€, dividende 4,20 €"
+  },
+  {
+   "d": "2025-12-11",
+   "t": "Plan 2030 : croissance organique 7-10 % par an, marge +250 points de base, ROCE visé 15-20 %"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02-18",
+   "t": "Résultats annuels 2026 et objectifs 2027 (date Yahoo, à confirmer)"
+  },
+  {
+   "d": "2027-05-12",
+   "t": "Détachement du dividende (prévision 4,27 €, à confirmer)"
+  },
+  {
+   "d": "2027-09-30",
+   "t": "Finalisation visée du rachat de PTC (3e trimestre 2027)"
+  }
+ ],
+ "niveaux": "216,65 € (plus bas sur 52 semaines) ; 231-240 € (plus bas d'octobre et prix de l'augmentation de capital) ; 272,80 € (clôture du jour de l'annonce PTC) ; 312,30 € (record du 13 août 2026).",
+ "dividende": "Versé sans interruption depuis 30 ans. 4,20 € au titre de 2025 (+8 %), payé en mai. Progression moyenne d'environ 10 % par an sur 5 ans, 7,7 % sur 10 ans. Environ 50 % du bénéfice ajusté et 51 % du cash-flow libre. Rendement de 1,8 % au cours actuel. Rachats d'actions en pause en 2027-2028.",
+ "acces": "Euronext Paris, en euros, éligible au PEA. Dividende de source française.",
+ "sensibilites": {
+  "Cuivre": -1,
+  "Taux d'intérêt": -1,
+  "Dollar": -1,
+  "Centres de données": 2,
+  "Bâtiment": 1,
+  "Réseaux électriques": 2,
+  "Prix de l'énergie": 1,
+  "Droits de douane": -1,
+  "Chine": 1,
+  "Réglementation": 1
+ },
+ "liens": [
+  [
+   "LR.PA",
+   "concurrent"
+  ],
+  [
+   "ABBN.SW",
+   "concurrent"
+  ],
+  [
+   "SIE.DE",
+   "concurrent"
+  ],
+  [
+   "ETN",
+   "concurrent"
+  ],
+  [
+   "VRT",
+   "concurrent"
+  ],
+  [
+   "ROK",
+   "concurrent"
+  ],
+  [
+   "MSFT",
+   "client final"
+  ],
+  [
+   "GOOGL",
+   "client final"
+  ],
+  [
+   "AMZN",
+   "client final"
+  ],
+  [
+   "META",
+   "client final"
+  ],
+  [
+   "NVDA",
+   "donneur d'ordre indirect"
+  ]
+ ],
+ "averifier": [
+  "Actionnariat précis (document d'enregistrement universel 2025, chapitre 7)",
+  "Part actuelle des centres de données dans les commandes et le CA",
+  "PER prévu : 18,4 selon Yahoo, environ 20,5 selon TIKR",
+  "Effet de PTC sur le BPA la première année (relutif ou dilutif selon les sources)",
+  "Comparaison chiffrée des multiples avec ABB, Siemens, Eaton, Legrand",
+  "ROIC recalculé et marges sur 10 ans"
+ ],
+ "sources": [
+  "Schneider Electric : résultats annuels 2025 (26 fév. 2026), comptes semestriels (30 juil. 2026), CA T1 et T3 2026, journée investisseurs (11 déc. 2025) — dépôts AMF",
+  "AFP / Connaissance des énergies (5 et 16 oct. 2026)",
+  "TIKR (dette nette, multiples, oct. 2026)",
+  "Cercle Finance / AlphaValue (levier après PTC, 5 oct. 2026)",
+  "L'Essentiel de l'éco (chronologie oct. 2026)",
+  "Idéal Investisseur (objectifs JP Morgan et BofA, déc. 2026)",
+  "Quartr (ROCE 2025)",
+  "Rendement Bourse, Divaltis (historique du dividende)",
+  "Yahoo Finance (cours, capitalisation, 6 déc. 2026)"
+ ]
 }

@@ -1,334 +1,339 @@
 {
-"tk": "GEV",
-"name": "GE Vernova Inc.",
-"place": "NYSE",
-"cur": "USD",
-"date": "2026-12-06",
-"type": "complète",
-"cours": 785.17,
-"verdict": "attendre : prix exigeant",
-"notes": {
-"q": 82,
-"p": 72,
-"v": 56,
-"conf": "moyenne"
-},
-"eliminatoires": "aucun",
-"structurel": "Mixte : la baisse d'un tiers depuis le sommet corrige une valorisation extrême plus qu'elle ne signale un problème d'activité ; seul l'éolien se dégrade vraiment.",
-"these": "Le jumeau américain de Siemens Energy, en plus cher : 197 Md$ de carnet, des turbines à gaz vendues 20 % plus cher qu'il y a un an, une trésorerie abondante. Le marché paie déjà plusieurs années de hausse des marges.",
-"histoire": "Issue de la scission de General Electric le 2 avril 2024 (héritage Edison, activités énergie d'Alstom rachetées en 2015). Trois métiers : production d'électricité, éolien, électrification. Directeur général : Scott Strazik.",
-"piliers": [
-{
-"id": "02",
-"nom": "Positionnement stratégique",
-"note": 5,
-"conf": "moyenne",
-"pour": [
-"Premier fabricant mondial de turbines à gaz, grand acteur des réseaux et du nucléaire"
-],
-"contre": []
-},
-{
-"id": "03",
-"nom": "Marchés et expositions",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"Production d'électricité : commandes de 21,8 Md$ (+178 % en organique) au T3",
-"Carnet d'équipements d'électrification de 42,2 Md$"
-],
-"contre": [
-"Électrification : commandes en baisse de 9 % en organique au T3",
-"Éolien : 2,7 Md$ de ventes pour presque aucun bénéfice"
-]
-},
-{
-"id": "04",
-"nom": "Avantage concurrentiel",
-"note": 4.5,
-"conf": "élevée",
-"pour": [
-"Prix des turbines en hausse de plus de 20 % en un an ; créneaux de production réservés des années à l'avance"
-],
-"contre": []
-},
-{
-"id": "05",
-"nom": "Qualité du modèle économique",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"Carnet de 197 Md$ ; 122 GW de turbines commandés ou réservés, au moins 130 GW visés fin 2026",
-"Services de long terme sur le parc installé"
-],
-"contre": [
-"Réservations de créneaux en baisse (63 à 58 GW) : elles se transforment en commandes, mais le flux nouveau ralentit"
-]
-},
-{
-"id": "06",
-"nom": "Management et gouvernance",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Prévisions relevées à chaque trimestre depuis la scission"
-],
-"contre": [
-"Société indépendante depuis 2024 seulement"
-]
-},
-{
-"id": "07",
-"nom": "Qualité de la croissance",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"T3 2026 : CA 12,6 Md$ (+27 %, +18 % en organique)"
-],
-"contre": [
-"Bénéfice des douze derniers mois gonflé par des éléments exceptionnels"
-]
-},
-{
-"id": "08",
-"nom": "Performance opérationnelle",
-"note": 3.5,
-"conf": "élevée",
-"pour": [
-"EBITDA ajusté de 15,4 % au T3 (+730 points de base) ; production d'électricité 21,4 %, électrification 19,1 %",
-"Prévision 2026 relevée à 13,5-14,5 %"
-],
-"contre": [
-"Éolien : perte d'EBITDA de 400 à 500 M$ attendue sur l'année (−585 M$ sur neuf mois)"
-]
-},
-{
-"id": "09",
-"nom": "Santé financière et comptable",
-"note": 5,
-"conf": "élevée",
-"pour": [
-"16,8 Md$ de trésorerie, pas de dette nette ; cash-flow libre visé à 16-17 Md$ en 2026 (11,5-12,5 auparavant)"
-],
-"contre": [
-"Cash-flow gonflé par les acomptes versés pour réserver des turbines : il n'est pas récurrent à ce niveau"
-]
-},
-{
-"id": "10",
-"nom": "Allocation du capital",
-"note": 3,
-"conf": "élevée",
-"pour": [
-"Engagements d'investissement de 6 Md$ et de recherche de 5 Md$ sur 2025-2028",
-"5,7 Md$ rendus aux actionnaires en neuf mois"
-],
-"contre": [
-"9,9 Md$ de rachats d'actions à 635 $ en moyenne ; autorisation doublée à 20 Md$",
-"Trench acheté 9 Md$, finalisation fin 2027"
-]
-},
-{
-"id": "11",
-"nom": "Innovation et technologie",
-"note": 4,
-"conf": "faible",
-"pour": [
-"Petits réacteurs nucléaires, turbines aérodérivées, réseaux haute tension"
-],
-"contre": []
-},
-{
-"id": "12",
-"nom": "Risques et résilience",
-"note": 3,
-"conf": "moyenne",
-"pour": [],
-"contre": [
-"Éolien en mer (incidents de pales en 2024), dépendance à la demande de gaz des centres de données"
-]
-},
-{
-"id": "13",
-"nom": "Marché financier",
-"note": 3.5,
-"conf": "moyenne",
-"pour": [
-"Avis moyen à l'achat, objectif moyen 1 127 $ (+44 %)"
-],
-"contre": [
-"Titre en baisse le jour de résultats pourtant supérieurs aux attentes : attentes très hautes"
-]
-},
-{
-"id": "14",
-"nom": "Valorisation",
-"note": 2.5,
-"conf": "moyenne",
-"pour": [
-"Rendement apparent du cash-flow de près de 8 %, mais porté par des acomptes",
-"33 % sous son plus haut"
-],
-"contre": [
-"PER prévu de 30 fois et cours à 18 fois l'actif net : la valeur la plus chère du secteur sur les bénéfices"
-]
-},
-{
-"id": "15",
-"nom": "Scénarios et décision",
-"note": 3,
-"conf": "faible",
-"pour": [
-"Visibilité de plusieurs années"
-],
-"contre": [
-"Peu de marge d'erreur à ce prix"
-]
-}
-],
-"calculs": [
-[
-"PER calculé sur les comptes publiés",
-"40,8 fois",
-"BPA 19,24 $ (T3 2026 annualisé) : BPA dilué du trimestre 4,81 $ × 4 ; un seul trimestre, à prendre avec prudence ; cours 785,17 $. Médiane des dix : 24,7"
-],
-[
-"Rendement du cash-flow libre",
-"environ 7,9 %",
-"16,5 Md$ visés en 2026 pour 208 Md$ de capitalisation ; gonflé par les acomptes des clients"
-],
-[
-"PER prévu selon Yahoo (non retenu)",
-"29,9 fois",
-"repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
-],
-[
-"Écart au plus haut de 52 semaines",
-"-33 %",
-"plus haut 1 174,86 $"
-],
-[
-"Rendement attendu à 5 ans",
-"environ 17 % par an",
-"moyenne pondérée des trois scénarios (jugement)"
-],
-[
-"Asymétrie à 12 mois",
-"1,7",
-"hausse vers l'objectif moyen / baisse sous le plus bas annuel"
-],
-[
-"Rentabilité des fonds propres",
-"93 %",
-"Yahoo, 12 derniers mois"
-],
-[
-"Trésorerie nette",
-"12,6 Md $",
-"Yahoo, dernier bilan publié"
-],
-[
-"Croissance que le cours suppose",
-"non pertinent",
-"le cash-flow de 2026 n'est pas représentatif d'une année normale"
-]
-],
-"scen12": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Retour vers l'objectif moyen des analystes, autour de 1 127 $ (+44 %)."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Résultats conformes, multiple stable : entre 762 et 903 $."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Retour sous le plus bas de 52 semaines, vers 583 $ (-26 %)."
-}
-],
-"scen5": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Bénéfice par action +24 % par an, multiple de 28 fois : autour de 2 154 $ dans 5 ans, soit environ 23 % par an dividende compris."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Bénéfice par action +20 % par an, multiple de 25 fois : autour de 1 632 $ dans 5 ans, soit environ 17 % par an dividende compris."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Bénéfice par action +14 % par an, multiple de 20 fois : autour de 1 010 $ dans 5 ans, soit environ 7 % par an dividende compris."
-}
-],
-"risques": [
-"Valorisation : toute déception sur les réservations de turbines pèserait lourd",
-"Éolien durablement déficitaire",
-"Dépendance à la demande d'électricité des centres de données",
-"Intégration de Trench"
-],
-"changer": "Vers le haut : repli vers un PER de 22-25 avec un carnet intact. Vers le bas : baisse des réservations de turbines deux trimestres de suite, nouvelle provision sur l'éolien.",
-"faits": [
-{
-"d": "2026-10-28",
-"t": "Prévisions 2026 relevées : CA 46,5-47,5 Md$, marge d'EBITDA ajusté 13,5-14,5 %, cash-flow libre 16-17 Md$ ; autorisation de rachats portée à 20 Md$ ; Trench (9 Md$) à finaliser fin 2027"
-}
-],
-"dates": [
-{
-"d": "2027-01-27",
-"t": "Prochains résultats (date Yahoo, à confirmer)"
-}
-],
-"niveaux": "614,19 $ (plus bas sur 52 semaines) ; 1 174,86 $ (plus haut) ; objectif moyen des analystes 1 127 $ (fourchette 590 à 1 400).",
-"dividende": "Dividende symbolique (0,25 %) ; l'essentiel du retour passe par les rachats d'actions.",
-"acces": "NYSE, en dollars. Non éligible au PEA.",
-"sensibilites": {
-"Cuivre": 0,
-"Taux d'intérêt": -1,
-"Dollar": 0,
-"Centres de données": 2,
-"Bâtiment": 0,
-"Réseaux électriques": 2,
-"Prix de l'énergie": 2,
-"Droits de douane": 0,
-"Chine": 0,
-"Réglementation": 2
-},
-"liens": [
-[
-"ENR.DE",
-"concurrent"
-],
-[
-"ABBN.SW",
-"concurrent"
-],
-[
-"PWR",
-"installateur"
-],
-[
-"MSFT",
-"client final"
-]
-],
-"averifier": [
-"Cash-flow libre hors acomptes",
-"Perspectives 2028 (journée investisseurs)",
-"Multiple payé pour Trench",
-"Société indépendante depuis 2024 : pas d'historique sur 10 ans",
-"Confiance encore faible sur les piliers 11, 15 (innovation, risques, scénarios) : peu de sources dédiées"
-],
-"sources": [
-"GE Vernova : communiqué du T3 2026 (dépôt SEC, 28 oct. 2026)",
-"Benzinga, Motley Fool, Utility Dive",
-"Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
-]
+ "tk": "GEV",
+ "name": "GE Vernova Inc.",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-06",
+ "type": "complète",
+ "cours": 785.17,
+ "verdict": "attendre : prix exigeant",
+ "notes": {
+  "q": 82,
+  "p": 72,
+  "v": 56,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "aucun",
+ "structurel": "Mixte : la baisse d'un tiers depuis le sommet corrige une valorisation extrême plus qu'elle ne signale un problème d'activité ; seul l'éolien se dégrade vraiment.",
+ "these": "Le jumeau américain de Siemens Energy, en plus cher : 197 Md$ de carnet, des turbines à gaz vendues 20 % plus cher qu'il y a un an, une trésorerie abondante. Le marché paie déjà plusieurs années de hausse des marges.",
+ "histoire": "Issue de la scission de General Electric le 2 avril 2024 (héritage Edison, activités énergie d'Alstom rachetées en 2015). Trois métiers : production d'électricité, éolien, électrification. Directeur général : Scott Strazik.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 5,
+   "conf": "moyenne",
+   "pour": [
+    "Premier fabricant mondial de turbines à gaz, grand acteur des réseaux et du nucléaire"
+   ],
+   "contre": []
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Production d'électricité : commandes de 21,8 Md$ (+178 % en organique) au T3",
+    "Carnet d'équipements d'électrification de 42,2 Md$"
+   ],
+   "contre": [
+    "Électrification : commandes en baisse de 9 % en organique au T3",
+    "Éolien : 2,7 Md$ de ventes pour presque aucun bénéfice"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Prix des turbines en hausse de plus de 20 % en un an ; créneaux de production réservés des années à l'avance"
+   ],
+   "contre": []
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Carnet de 197 Md$ ; 122 GW de turbines commandés ou réservés, au moins 130 GW visés fin 2026",
+    "Services de long terme sur le parc installé"
+   ],
+   "contre": [
+    "Réservations de créneaux en baisse (63 à 58 GW) : elles se transforment en commandes, mais le flux nouveau ralentit"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Prévisions relevées à chaque trimestre depuis la scission"
+   ],
+   "contre": [
+    "Société indépendante depuis 2024 seulement"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "T3 2026 : CA 12,6 Md$ (+27 %, +18 % en organique)"
+   ],
+   "contre": [
+    "Bénéfice des douze derniers mois gonflé par des éléments exceptionnels"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "EBITDA ajusté de 15,4 % au T3 (+730 points de base) ; production d'électricité 21,4 %, électrification 19,1 %",
+    "Prévision 2026 relevée à 13,5-14,5 %"
+   ],
+   "contre": [
+    "Éolien : perte d'EBITDA de 400 à 500 M$ attendue sur l'année (−585 M$ sur neuf mois)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "16,8 Md$ de trésorerie, pas de dette nette ; cash-flow libre visé à 16-17 Md$ en 2026 (11,5-12,5 auparavant)"
+   ],
+   "contre": [
+    "Cash-flow gonflé par les acomptes versés pour réserver des turbines : il n'est pas récurrent à ce niveau"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Engagements d'investissement de 6 Md$ et de recherche de 5 Md$ sur 2025-2028",
+    "5,7 Md$ rendus aux actionnaires en neuf mois"
+   ],
+   "contre": [
+    "9,9 Md$ de rachats d'actions à 635 $ en moyenne ; autorisation doublée à 20 Md$",
+    "Trench acheté 9 Md$, finalisation fin 2027"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Petits réacteurs nucléaires, turbines aérodérivées, réseaux haute tension"
+   ],
+   "contre": []
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [],
+   "contre": [
+    "Éolien en mer (incidents de pales en 2024), dépendance à la demande de gaz des centres de données"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Avis moyen à l'achat, objectif moyen 1 127 $ (+44 %)"
+   ],
+   "contre": [
+    "Titre en baisse le jour de résultats pourtant supérieurs aux attentes : attentes très hautes"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Rendement apparent du cash-flow de près de 8 %, mais porté par des acomptes",
+    "33 % sous son plus haut"
+   ],
+   "contre": [
+    "PER prévu de 30 fois et cours à 18 fois l'actif net : la valeur la plus chère du secteur sur les bénéfices"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Visibilité de plusieurs années"
+   ],
+   "contre": [
+    "Peu de marge d'erreur à ce prix"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "40,8 fois",
+   "BPA 19,24 $ (T3 2026 annualisé) : BPA dilué du trimestre 4,81 $ × 4 ; un seul trimestre, à prendre avec prudence ; cours 785,17 $. Médiane des dix : 24,7"
+  ],
+  [
+   "Valeur d'entreprise / EBITDA 2026",
+   "25,7 fois",
+   "(208,0 + -12,6) / 7,60 Md$. EBITDA ajusté du 3e trimestre 2026 (1,9 Md$) × 4 ; un seul trimestre, prudence ; trésorerie nette 12,6 Md$ (caisse 16,8 Md$ publiée) ; le rachat de Trench (9,0 Md$) en consommera la moitié. Fiabilité : fragile."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "7,9 %",
+   "16,50 / 208,0 Md$ ; visé en 2026 ; 5,3 Md$ du 3e trimestre viennent des acomptes"
+  ],
+  [
+   "PER prévu selon Yahoo (non retenu)",
+   "29,9 fois",
+   "repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "-33 %",
+   "plus haut 1 174,86 $"
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 17 % par an",
+   "moyenne pondérée des trois scénarios (jugement)"
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "1,7",
+   "hausse vers l'objectif moyen / baisse sous le plus bas annuel"
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "93 %",
+   "Yahoo, 12 derniers mois"
+  ],
+  [
+   "Trésorerie nette",
+   "12,6 Md $",
+   "Yahoo, dernier bilan publié"
+  ],
+  [
+   "Croissance que le cours suppose",
+   "non pertinent",
+   "le cash-flow de 2026 n'est pas représentatif d'une année normale"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Retour vers l'objectif moyen des analystes, autour de 1 127 $ (+44 %)."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Résultats conformes, multiple stable : entre 762 et 903 $."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Retour sous le plus bas de 52 semaines, vers 583 $ (-26 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Bénéfice par action +24 % par an, multiple de 28 fois : autour de 2 154 $ dans 5 ans, soit environ 23 % par an dividende compris."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Bénéfice par action +20 % par an, multiple de 25 fois : autour de 1 632 $ dans 5 ans, soit environ 17 % par an dividende compris."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Bénéfice par action +14 % par an, multiple de 20 fois : autour de 1 010 $ dans 5 ans, soit environ 7 % par an dividende compris."
+  }
+ ],
+ "risques": [
+  "Valorisation : toute déception sur les réservations de turbines pèserait lourd",
+  "Éolien durablement déficitaire",
+  "Dépendance à la demande d'électricité des centres de données",
+  "Intégration de Trench"
+ ],
+ "changer": "Vers le haut : repli vers un PER de 22-25 avec un carnet intact. Vers le bas : baisse des réservations de turbines deux trimestres de suite, nouvelle provision sur l'éolien.",
+ "faits": [
+  {
+   "d": "2026-10-28",
+   "t": "Prévisions 2026 relevées : CA 46,5-47,5 Md$, marge d'EBITDA ajusté 13,5-14,5 %, cash-flow libre 16-17 Md$ ; autorisation de rachats portée à 20 Md$ ; Trench (9 Md$) à finaliser fin 2027"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01-27",
+   "t": "Prochains résultats (date Yahoo, à confirmer)"
+  }
+ ],
+ "niveaux": "614,19 $ (plus bas sur 52 semaines) ; 1 174,86 $ (plus haut) ; objectif moyen des analystes 1 127 $ (fourchette 590 à 1 400).",
+ "dividende": "Dividende symbolique (0,25 %) ; l'essentiel du retour passe par les rachats d'actions.",
+ "acces": "NYSE, en dollars. Non éligible au PEA.",
+ "sensibilites": {
+  "Cuivre": 0,
+  "Taux d'intérêt": -1,
+  "Dollar": 0,
+  "Centres de données": 2,
+  "Bâtiment": 0,
+  "Réseaux électriques": 2,
+  "Prix de l'énergie": 2,
+  "Droits de douane": 0,
+  "Chine": 0,
+  "Réglementation": 2
+ },
+ "liens": [
+  [
+   "ENR.DE",
+   "concurrent"
+  ],
+  [
+   "ABBN.SW",
+   "concurrent"
+  ],
+  [
+   "PWR",
+   "installateur"
+  ],
+  [
+   "MSFT",
+   "client final"
+  ]
+ ],
+ "averifier": [
+  "Cash-flow libre hors acomptes",
+  "Perspectives 2028 (journée investisseurs)",
+  "Multiple payé pour Trench",
+  "Société indépendante depuis 2024 : pas d'historique sur 10 ans",
+  "Confiance encore faible sur les piliers 11, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+ ],
+ "sources": [
+  "GE Vernova : communiqué du T3 2026 (dépôt SEC, 28 oct. 2026)",
+  "Benzinga, Motley Fool, Utility Dive",
+  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+ ]
 }

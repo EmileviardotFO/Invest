@@ -1,352 +1,357 @@
 {
-"tk": "VRT",
-"name": "Vertiv Holdings Co",
-"place": "NYSE",
-"cur": "USD",
-"date": "2026-12-06",
-"type": "complète",
-"cours": 191.54,
-"verdict": "à surveiller, risque élevé",
-"notes": {
-"q": 75,
-"p": 64,
-"v": 63,
-"conf": "moyenne"
-},
-"eliminatoires": "aucun",
-"structurel": "Mixte : la baisse reflète un doute sur la durée du cycle de l'IA, pas les résultats publiés. Mais ce doute touche le cœur de la thèse, puisque la société n'a qu'un seul marché.",
-"these": "Le pari le plus direct sur les centres de données : +61 % de ventes, marge de 25 %, bilan sans dette. Divisé par deux depuis son sommet, il n'est plus cher si la croissance dure, mais c'est la valeur la plus volatile du secteur.",
-"histoire": "Ancienne division Network Power d'Emerson, vendue au fonds Platinum Equity en 2016 et rebaptisée Vertiv ; cotée en 2020 par fusion avec une société d'acquisition. Président exécutif : David Cote (ancien patron de Honeywell) ; directeur général : Giordano Albertazzi.",
-"piliers": [
-{
-"id": "02",
-"nom": "Positionnement stratégique",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Spécialiste pur de l'alimentation et du refroidissement des centres de données"
-],
-"contre": []
-},
-{
-"id": "03",
-"nom": "Marchés et expositions",
-"note": 2.5,
-"conf": "élevée",
-"pour": [
-"Amériques : 69 % des ventes, +74,5 % ; Asie +50 %",
-"Au cœur du marché le plus dynamique"
-],
-"contre": [
-"Un seul marché final ; Europe à +23 % seulement"
-]
-},
-{
-"id": "04",
-"nom": "Avantage concurrentiel",
-"note": 3.5,
-"conf": "moyenne",
-"pour": [
-"Marques installées (Liebert), services de maintenance"
-],
-"contre": [
-"Concurrence frontale de Schneider, Eaton et Legrand, qui achètent tous des spécialistes du refroidissement"
-]
-},
-{
-"id": "05",
-"nom": "Qualité du modèle économique",
-"note": 3,
-"conf": "moyenne",
-"pour": [
-"Clients qui commandent 12 à 18 mois à l'avance"
-],
-"contre": [
-"Carnet « pas une promesse de ventes » selon la société elle-même"
-]
-},
-{
-"id": "06",
-"nom": "Management et gouvernance",
-"note": 3,
-"conf": "moyenne",
-"pour": [
-"Prévisions relevées sur tous les indicateurs"
-],
-"contre": [
-"Ne publiera plus ses commandes : moins de transparence au moment où le marché en veut plus"
-]
-},
-{
-"id": "07",
-"nom": "Qualité de la croissance",
-"note": 5,
-"conf": "élevée",
-"pour": [
-"T3 2026 : CA 4,31 Md$ (+61 %, dont +55 % en organique) ; prévision 2026 : +38 % en organique, BPA ajusté 7,10-7,20 $ (+70 %)"
-],
-"contre": [
-"100 à 150 M$ de ventes du T2 décalées sur le T3"
-]
-},
-{
-"id": "08",
-"nom": "Performance opérationnelle",
-"note": 4.5,
-"conf": "élevée",
-"pour": [
-"Marge ajustée de 25,2 % (+2,9 points) ; Amériques 29,4 %, Europe 28,0 %",
-"Prévision annuelle de 23,5 à 24,5 %"
-],
-"contre": [
-"Asie à 17 % seulement"
-]
-},
-{
-"id": "09",
-"nom": "Santé financière et comptable",
-"note": 4.5,
-"conf": "élevée",
-"pour": [
-"Cash-flow libre ajusté de 2,23 Md$ sur neuf mois, 2,6 à 2,8 Md$ visés sur l'année ; trésorerie de 3,7 Md$ pour 2,9 Md$ de dette"
-],
-"contre": [
-"Trésorerie nette modeste (environ 0,8 Md$)"
-]
-},
-{
-"id": "10",
-"nom": "Allocation du capital",
-"note": 3.5,
-"conf": "faible",
-"pour": [
-"Investit dans ses capacités"
-],
-"contre": [
-"Pas de dividende significatif"
-]
-},
-{
-"id": "11",
-"nom": "Innovation et technologie",
-"note": 4,
-"conf": "faible",
-"pour": [
-"Refroidissement liquide, alimentation haute densité"
-],
-"contre": []
-},
-{
-"id": "12",
-"nom": "Risques et résilience",
-"note": 2.5,
-"conf": "moyenne",
-"pour": [],
-"contre": [
-"Bêta de 2,2 ; titre 49 % sous son plus haut ; annulations possibles si l'IA déçoit"
-]
-},
-{
-"id": "13",
-"nom": "Marché financier",
-"note": 3.5,
-"conf": "moyenne",
-"pour": [
-"Avis moyen : achat fort ; objectif moyen 321 $ (+68 %)"
-],
-"contre": [
-"+16,5 % le jour des résultats, −12,9 % une semaine plus tard"
-]
-},
-{
-"id": "14",
-"nom": "Valorisation",
-"note": 3,
-"conf": "élevée",
-"pour": [
-"Rendement du cash-flow libre d'environ 3,7 % ; 49 % sous son plus haut",
-"19 fois le bénéfice attendu pour 2027"
-],
-"contre": [
-"Près de 27 fois le bénéfice ajusté de 2026 (7,15 $)",
-"Tout repose sur 2027, pour laquelle la direction ne donne encore aucune prévision"
-]
-},
-{
-"id": "15",
-"nom": "Scénarios et décision",
-"note": 3,
-"conf": "faible",
-"pour": [
-"Potentiel le plus élevé du groupe"
-],
-"contre": [
-"Risque le plus élevé aussi : valeur de conviction, pas de fond de portefeuille"
-]
-}
-],
-"calculs": [
-[
-"PER calculé sur les comptes publiés",
-"26,8 fois",
-"BPA 7,15 $ (prévision 2026 de la société, ajusté) : 30,5 fois sur le bénéfice non ajusté (6,29 $) ; cours 191,54 $. Médiane des dix : 24,7"
-],
-[
-"Rendement du cash-flow libre",
-"environ 3,7 %",
-"2,7 Md$ visés en 2026 pour 74 Md$ de capitalisation"
-],
-[
-"Croissance que le cours suppose",
-"environ 4,3 % par an",
-"rendement exigé 8 % − rendement du cash-flow"
-],
-[
-"PER prévu selon Yahoo (non retenu)",
-"19,4 fois",
-"repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
-],
-[
-"Écart au plus haut de 52 semaines",
-"-49 %",
-"plus haut 376,23 $"
-],
-[
-"Rendement attendu à 5 ans",
-"environ 19 % par an",
-"moyenne pondérée des trois scénarios (jugement)"
-],
-[
-"Asymétrie à 12 mois",
-"2,6",
-"hausse vers l'objectif moyen / baisse sous le plus bas annuel"
-],
-[
-"Rentabilité des fonds propres",
-"47 %",
-"Yahoo, 12 derniers mois"
-],
-[
-"Trésorerie nette",
-"0,4 Md $",
-"Yahoo, dernier bilan publié"
-],
-[
-"PER sur le bénéfice ajusté 2026",
-"environ 27 fois",
-"191,54 $ / 7,15 $"
-]
-],
-"scen12": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Retour vers l'objectif moyen des analystes, autour de 321 $ (+68 %)."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Résultats conformes, multiple stable : entre 186 et 220 $."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Retour sous le plus bas de 52 semaines, vers 142 $ (-26 %)."
-}
-],
-"scen5": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Bénéfice par action +22 % par an, multiple de 25 fois : autour de 667 $ dans 5 ans, soit environ 27 % par an dividende compris."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Bénéfice par action +18 % par an, multiple de 22 fois : autour de 497 $ dans 5 ans, soit environ 21 % par an dividende compris."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Bénéfice par action +4 % par an, multiple de 17 fois : autour de 204 $ dans 5 ans, soit environ 2 % par an dividende compris."
-}
-],
-"risques": [
-"Perte durable possible : retournement du cycle des centres de données, seul marché de la société",
-"Annulations ou reports de commandes",
-"Concurrents plus grands et diversifiés qui investissent le refroidissement",
-"Moindre transparence (commandes non publiées)"
-],
-"changer": "Vers le haut : prévision 2027 d'au moins 25 % de croissance en février. Vers le bas : croissance 2027 sous 15 %, marge en recul, baisse des investissements annoncés par les hyperscalers.",
-"faits": [
-{
-"d": "2026-11-04",
-"t": "−12,9 % en une séance, avec tout le secteur, après les élections de mi-mandat"
-},
-{
-"d": "2026-10-28",
-"t": "T3 2026 : CA 4,31 Md$ (+61 %), marge ajustée 25,2 %, BPA ajusté 2,21 $ ; prévision 2026 relevée à 14,45-14,85 Md$ de CA ; la société cessera de publier ses commandes ; titre +16,5 %"
-}
-],
-"dates": [
-{
-"d": "2027-02-10",
-"t": "Prochains résultats (date Yahoo, à confirmer)"
-}
-],
-"niveaux": "149,83 $ (plus bas sur 52 semaines) ; 376,23 $ (plus haut) ; objectif moyen des analystes 321 $ (fourchette 200 à 416).",
-"dividende": "Dividende symbolique (0,15 %).",
-"acces": "NYSE, en dollars. Non éligible au PEA.",
-"sensibilites": {
-"Cuivre": -1,
-"Taux d'intérêt": -1,
-"Dollar": 0,
-"Centres de données": 2,
-"Bâtiment": 0,
-"Réseaux électriques": 0,
-"Prix de l'énergie": 1,
-"Droits de douane": -1,
-"Chine": 0,
-"Réglementation": 0
-},
-"liens": [
-[
-"SU.PA",
-"concurrent"
-],
-[
-"ETN",
-"concurrent"
-],
-[
-"LR.PA",
-"concurrent"
-],
-[
-"NVDA",
-"donneur d'ordre indirect"
-],
-[
-"MSFT",
-"client final"
-],
-[
-"IREN",
-"client du même cycle"
-]
-],
-"averifier": [
-"Carnet de commandes (plus publié)",
-"Part des services récurrents",
-"Prévision 2027, attendue en février",
-"Rachats d'actions",
-"Société cotée depuis 2020 : pas d'historique sur 10 ans",
-"Confiance encore faible sur les piliers 10, 11, 15 (innovation, risques, scénarios) : peu de sources dédiées"
-],
-"sources": [
-"Vertiv : résultats du T3 2026 (28 oct. 2026, PR Newswire via Finviz)",
-"Vertiv : résultats du T3 2026 (28 oct. 2026, PR Newswire)",
-"Trefis (5 nov. 2026), Earnings Whispers, Datacenter Dynamics, Finimize",
-"Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
-]
+ "tk": "VRT",
+ "name": "Vertiv Holdings Co",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-06",
+ "type": "complète",
+ "cours": 191.54,
+ "verdict": "à surveiller, risque élevé",
+ "notes": {
+  "q": 75,
+  "p": 64,
+  "v": 63,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "aucun",
+ "structurel": "Mixte : la baisse reflète un doute sur la durée du cycle de l'IA, pas les résultats publiés. Mais ce doute touche le cœur de la thèse, puisque la société n'a qu'un seul marché.",
+ "these": "Le pari le plus direct sur les centres de données : +61 % de ventes, marge de 25 %, bilan sans dette. Divisé par deux depuis son sommet, il n'est plus cher si la croissance dure, mais c'est la valeur la plus volatile du secteur.",
+ "histoire": "Ancienne division Network Power d'Emerson, vendue au fonds Platinum Equity en 2016 et rebaptisée Vertiv ; cotée en 2020 par fusion avec une société d'acquisition. Président exécutif : David Cote (ancien patron de Honeywell) ; directeur général : Giordano Albertazzi.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Spécialiste pur de l'alimentation et du refroidissement des centres de données"
+   ],
+   "contre": []
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Amériques : 69 % des ventes, +74,5 % ; Asie +50 %",
+    "Au cœur du marché le plus dynamique"
+   ],
+   "contre": [
+    "Un seul marché final ; Europe à +23 % seulement"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Marques installées (Liebert), services de maintenance"
+   ],
+   "contre": [
+    "Concurrence frontale de Schneider, Eaton et Legrand, qui achètent tous des spécialistes du refroidissement"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Clients qui commandent 12 à 18 mois à l'avance"
+   ],
+   "contre": [
+    "Carnet « pas une promesse de ventes » selon la société elle-même"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Prévisions relevées sur tous les indicateurs"
+   ],
+   "contre": [
+    "Ne publiera plus ses commandes : moins de transparence au moment où le marché en veut plus"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "T3 2026 : CA 4,31 Md$ (+61 %, dont +55 % en organique) ; prévision 2026 : +38 % en organique, BPA ajusté 7,10-7,20 $ (+70 %)"
+   ],
+   "contre": [
+    "100 à 150 M$ de ventes du T2 décalées sur le T3"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Marge ajustée de 25,2 % (+2,9 points) ; Amériques 29,4 %, Europe 28,0 %",
+    "Prévision annuelle de 23,5 à 24,5 %"
+   ],
+   "contre": [
+    "Asie à 17 % seulement"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Cash-flow libre ajusté de 2,23 Md$ sur neuf mois, 2,6 à 2,8 Md$ visés sur l'année ; trésorerie de 3,7 Md$ pour 2,9 Md$ de dette"
+   ],
+   "contre": [
+    "Trésorerie nette modeste (environ 0,8 Md$)"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Investit dans ses capacités"
+   ],
+   "contre": [
+    "Pas de dividende significatif"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Refroidissement liquide, alimentation haute densité"
+   ],
+   "contre": []
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [],
+   "contre": [
+    "Bêta de 2,2 ; titre 49 % sous son plus haut ; annulations possibles si l'IA déçoit"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Avis moyen : achat fort ; objectif moyen 321 $ (+68 %)"
+   ],
+   "contre": [
+    "+16,5 % le jour des résultats, −12,9 % une semaine plus tard"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Rendement du cash-flow libre d'environ 3,7 % ; 49 % sous son plus haut",
+    "19 fois le bénéfice attendu pour 2027"
+   ],
+   "contre": [
+    "Près de 27 fois le bénéfice ajusté de 2026 (7,15 $)",
+    "Tout repose sur 2027, pour laquelle la direction ne donne encore aucune prévision"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Potentiel le plus élevé du groupe"
+   ],
+   "contre": [
+    "Risque le plus élevé aussi : valeur de conviction, pas de fond de portefeuille"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "26,8 fois",
+   "BPA 7,15 $ (prévision 2026 de la société, ajusté) : 30,5 fois sur le bénéfice non ajusté (6,29 $) ; cours 191,54 $. Médiane des dix : 24,7"
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "20,9 fois",
+   "(74,0 + -0,4) / 3,52 Md$. résultat opérationnel ajusté 2026, milieu de la prévision de la société (3,475 à 3,555 Md$) ; trésorerie nette (confirmée par la société au 3e trimestre, montant non revérifié). Fiabilité : prévision société."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "3,6 %",
+   "2,70 / 74,0 Md$ ; visé en 2026"
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 4,3 % par an",
+   "rendement exigé 8 % − rendement du cash-flow"
+  ],
+  [
+   "PER prévu selon Yahoo (non retenu)",
+   "19,4 fois",
+   "repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "-49 %",
+   "plus haut 376,23 $"
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 19 % par an",
+   "moyenne pondérée des trois scénarios (jugement)"
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "2,6",
+   "hausse vers l'objectif moyen / baisse sous le plus bas annuel"
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "47 %",
+   "Yahoo, 12 derniers mois"
+  ],
+  [
+   "Trésorerie nette",
+   "0,4 Md $",
+   "Yahoo, dernier bilan publié"
+  ],
+  [
+   "PER sur le bénéfice ajusté 2026",
+   "environ 27 fois",
+   "191,54 $ / 7,15 $"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Retour vers l'objectif moyen des analystes, autour de 321 $ (+68 %)."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Résultats conformes, multiple stable : entre 186 et 220 $."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Retour sous le plus bas de 52 semaines, vers 142 $ (-26 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Bénéfice par action +22 % par an, multiple de 25 fois : autour de 667 $ dans 5 ans, soit environ 27 % par an dividende compris."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Bénéfice par action +18 % par an, multiple de 22 fois : autour de 497 $ dans 5 ans, soit environ 21 % par an dividende compris."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Bénéfice par action +4 % par an, multiple de 17 fois : autour de 204 $ dans 5 ans, soit environ 2 % par an dividende compris."
+  }
+ ],
+ "risques": [
+  "Perte durable possible : retournement du cycle des centres de données, seul marché de la société",
+  "Annulations ou reports de commandes",
+  "Concurrents plus grands et diversifiés qui investissent le refroidissement",
+  "Moindre transparence (commandes non publiées)"
+ ],
+ "changer": "Vers le haut : prévision 2027 d'au moins 25 % de croissance en février. Vers le bas : croissance 2027 sous 15 %, marge en recul, baisse des investissements annoncés par les hyperscalers.",
+ "faits": [
+  {
+   "d": "2026-11-04",
+   "t": "−12,9 % en une séance, avec tout le secteur, après les élections de mi-mandat"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "T3 2026 : CA 4,31 Md$ (+61 %), marge ajustée 25,2 %, BPA ajusté 2,21 $ ; prévision 2026 relevée à 14,45-14,85 Md$ de CA ; la société cessera de publier ses commandes ; titre +16,5 %"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02-10",
+   "t": "Prochains résultats (date Yahoo, à confirmer)"
+  }
+ ],
+ "niveaux": "149,83 $ (plus bas sur 52 semaines) ; 376,23 $ (plus haut) ; objectif moyen des analystes 321 $ (fourchette 200 à 416).",
+ "dividende": "Dividende symbolique (0,15 %).",
+ "acces": "NYSE, en dollars. Non éligible au PEA.",
+ "sensibilites": {
+  "Cuivre": -1,
+  "Taux d'intérêt": -1,
+  "Dollar": 0,
+  "Centres de données": 2,
+  "Bâtiment": 0,
+  "Réseaux électriques": 0,
+  "Prix de l'énergie": 1,
+  "Droits de douane": -1,
+  "Chine": 0,
+  "Réglementation": 0
+ },
+ "liens": [
+  [
+   "SU.PA",
+   "concurrent"
+  ],
+  [
+   "ETN",
+   "concurrent"
+  ],
+  [
+   "LR.PA",
+   "concurrent"
+  ],
+  [
+   "NVDA",
+   "donneur d'ordre indirect"
+  ],
+  [
+   "MSFT",
+   "client final"
+  ],
+  [
+   "IREN",
+   "client du même cycle"
+  ]
+ ],
+ "averifier": [
+  "Carnet de commandes (plus publié)",
+  "Part des services récurrents",
+  "Prévision 2027, attendue en février",
+  "Rachats d'actions",
+  "Société cotée depuis 2020 : pas d'historique sur 10 ans",
+  "Confiance encore faible sur les piliers 10, 11, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+ ],
+ "sources": [
+  "Vertiv : résultats du T3 2026 (28 oct. 2026, PR Newswire via Finviz)",
+  "Vertiv : résultats du T3 2026 (28 oct. 2026, PR Newswire)",
+  "Trefis (5 nov. 2026), Earnings Whispers, Datacenter Dynamics, Finimize",
+  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+ ]
 }

@@ -1,377 +1,382 @@
 {
-"tk": "LR.PA",
-"name": "Legrand SA",
-"place": "Euronext Paris",
-"cur": "EUR",
-"date": "2026-12-06",
-"type": "complète",
-"cours": 132.55,
-"verdict": "à surveiller, candidate sérieuse",
-"notes": {
-"q": 76,
-"p": 72,
-"v": 66,
-"conf": "moyenne"
-},
-"eliminatoires": "aucun",
-"structurel": "Ni l'un ni l'autre : le titre est stable sur un an (+2 %) pendant que l'activité accélère. Le marché hésite entre la faiblesse du bâtiment européen et la force des centres de données.",
-"these": "Le plus régulier du secteur : marge de 21 %, cash-flow libre de 14 % du CA année après année, une quinzaine de petites acquisitions en deux ans, et des objectifs 2030 relevés à 16-18 Md€. Près de la moitié de l'activité est désormais américaine, un tiers dans les centres de données. Prix raisonnable sans être bradé.",
-"histoire": "Fondée en 1865 à Limoges (porcelaine, puis appareillage électrique). Rachetée par KKR et Wendel en 2002, réintroduite en Bourse en 2006. Stratégie constante depuis : dizaines de petites acquisitions par an. Directeur général : Benoît Coquart depuis 2018.",
-"piliers": [
-{
-"id": "02",
-"nom": "Positionnement stratégique",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Spécialiste des infrastructures électriques et numériques du bâtiment, de plus en plus présent dans les baies et l'alimentation des centres de données"
-],
-"contre": [
-"Dépend des distributeurs (Rexel, Sonepar) pour atteindre l'installateur"
-]
-},
-{
-"id": "03",
-"nom": "Marchés et expositions",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"États-Unis : 44,7 % de l'activité, +28,7 % depuis janvier ; centres de données +40 % en organique sur neuf mois, attendus à plus de 3 Md€ en 2026 (2,4 Md€ en 2025)",
-"Poids des centres de données doublé depuis 2023 (32 % des ventes)"
-],
-"contre": [
-"Europe (33,1 % du CA) : −0,9 % en organique sur neuf mois, bâtiment « toujours contrasté »",
-"Un tiers du CA dépend désormais d'un seul cycle"
-]
-},
-{
-"id": "04",
-"nom": "Avantage concurrentiel",
-"note": 4,
-"conf": "moyenne",
-"pour": [
-"Positions de numéro un ou deux sur la plupart de ses gammes, marge opérationnelle ajustée de 20,5 à 21 %"
-],
-"contre": [
-"Produits moins techniques que ceux de Schneider ou d'Eaton, plus exposés à la concurrence locale"
-]
-},
-{
-"id": "05",
-"nom": "Qualité du modèle économique",
-"note": 3.5,
-"conf": "élevée",
-"pour": [
-"Cash-flow libre de 13 à 15 % du CA chaque année, conversion du résultat supérieure à 100 %",
-"Pouvoir de prix régulier, y compris pour absorber les droits de douane américains"
-],
-"contre": [
-"Peu de carnet et peu de services : visibilité de quelques mois"
-]
-},
-{
-"id": "06",
-"nom": "Management et gouvernance",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"Objectifs 2025 atteints, objectifs 2026 relevés trois fois ; ambition 2030 portée de 12-15 Md€ à 16-18 Md€",
-"Règles d'allocation du capital publiées et stables"
-],
-"contre": [
-"Amende de l'Autorité de la concurrence en France en 2024"
-]
-},
-{
-"id": "07",
-"nom": "Qualité de la croissance",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"Neuf mois 2026 : CA 8,3 Md€ (+19,5 %), dont +12,7 % en organique et +8,3 % d'acquisitions ; résultat net de plus de 1 Md€ (+19,6 %)",
-"Objectif 2026 : +11 à 13 % en organique (contre +8 à 10 % auparavant)"
-],
-"contre": [
-"Croissance organique visée de 6 à 8 % seulement pour 2027-2030 : normalisation attendue"
-]
-},
-{
-"id": "08",
-"nom": "Performance opérationnelle",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"Marge opérationnelle ajustée de 20,8 % sur neuf mois, visée à 21-22 % pour 2027-2030",
-"EBITDA de 23,4 % des ventes en 2025"
-],
-"contre": [
-"Marge quasi stable depuis trois ans malgré les volumes"
-]
-},
-{
-"id": "09",
-"nom": "Santé financière et comptable",
-"note": 3.5,
-"conf": "élevée",
-"pour": [
-"Cash-flow libre de 1,33 Md€ en 2025 (14 % du CA, 107 % du résultat net)",
-"Dette nette d'environ 1,9 fois l'EBITDA fin 2025"
-],
-"contre": [
-"Dette nette passée de 3,0 à 4,2 Md€ en 2025 (+40 %) avec 1,5 Md€ d'acquisitions"
-]
-},
-{
-"id": "10",
-"nom": "Allocation du capital",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"Sept acquisitions depuis janvier 2026 (environ 450 M€ de CA), sept en 2025 (500 M€) : petites cibles, intégrées sans accroc",
-"Cadre clair : près de 60 % du cash-flow libre en acquisitions, 50 % du résultat en dividende, 0,5 à 1 Md€ de cessions d'ici 2030"
-],
-"contre": [
-"Les cibles liées aux centres de données se paient plus cher"
-]
-},
-{
-"id": "11",
-"nom": "Innovation et technologie",
-"note": 3,
-"conf": "faible",
-"pour": [
-"Montée dans l'alimentation et le refroidissement des baies"
-],
-"contre": []
-},
-{
-"id": "12",
-"nom": "Risques et résilience",
-"note": 3,
-"conf": "faible",
-"pour": [],
-"contre": [
-"Cycle du bâtiment, droits de douane, concentration croissante sur les centres de données"
-]
-},
-{
-"id": "13",
-"nom": "Marché financier",
-"note": 4,
-"conf": "élevée",
-"pour": [
-"Citi, Jefferies et JP Morgan saluent les objectifs 2030 ; UBS passe à l'achat avec 170 € (9 nov.)",
-"+7,5 % le 29 septembre, +5 % le 5 novembre"
-],
-"contre": [
-"Titre retombé à 132,55 €, sous son niveau d'avant la journée investisseurs"
-]
-},
-{
-"id": "14",
-"nom": "Valorisation",
-"note": 3,
-"conf": "élevée",
-"pour": [
-"Rendement du cash-flow libre d'environ 3,8 %, converti à 107 % du résultat",
-"Retombé sous 135 € alors que les objectifs ont été relevés"
-],
-"contre": [
-"PER de 24,5 fois sur les douze derniers mois : dans la moyenne du secteur, sans décote"
-]
-},
-{
-"id": "15",
-"nom": "Scénarios et décision",
-"note": 3.5,
-"conf": "faible",
-"pour": [
-"Profil régulier, peu de risque de perte durable"
-],
-"contre": [
-"Potentiel plus limité si le bâtiment européen reste atone"
-]
-}
-],
-"calculs": [
-[
-"PER calculé sur les comptes publiés",
-"24,5 fois",
-"BPA 5,41 € (12 derniers mois) : résultat net 2025 (1 245 M€) − neuf mois 2025 (≈ 893 M€) + neuf mois 2026 (≈ 1 068 M€), pour ≈ 262 M d'actions ; cours 132,55 €. Médiane des dix : 24,7"
-],
-[
-"Rendement du cash-flow libre",
-"environ 3,8 %",
-"1,33 Md€ (2025) / 34,7 Md€ de capitalisation"
-],
-[
-"Croissance que le cours suppose",
-"environ 4,2 % par an",
-"rendement exigé 8 % − rendement du cash-flow ; le plan vise 6 à 8 % en organique, plus les acquisitions"
-],
-[
-"PER prévu selon Yahoo (non retenu)",
-"18,6 fois",
-"repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
-],
-[
-"Écart au plus haut de 52 semaines",
-"-17 %",
-"plus haut 160,10 €"
-],
-[
-"Rendement attendu à 5 ans",
-"environ 12 % par an",
-"moyenne pondérée des trois scénarios (jugement)"
-],
-[
-"Asymétrie à 12 mois",
-"2,1",
-"hausse vers l'objectif moyen / baisse sous le plus bas annuel"
-],
-[
-"Rentabilité des fonds propres",
-"19 %",
-"Yahoo, 12 derniers mois"
-],
-[
-"Dette nette",
-"5,4 Md €",
-"Yahoo, dernier bilan publié"
-],
-[
-"Conversion du résultat en cash",
-"107 %",
-"publié, 2025"
-],
-[
-"Dette nette / EBITDA",
-"environ 1,9 fois",
-"4,2 Md€ fin 2025 pour 2,2 Md€ d'EBITDA"
-]
-],
-"scen12": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Retour vers l'objectif moyen des analystes, autour de 170 € (+28 %)."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Résultats conformes, multiple stable : entre 129 et 152 €."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Retour sous le plus bas de 52 semaines, vers 115 € (-13 %)."
-}
-],
-"scen5": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Bénéfice par action +13 % par an, multiple de 23 fois : autour de 302 € dans 5 ans, soit environ 19 % par an dividende compris."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Bénéfice par action +9 % par an, multiple de 20 fois : autour de 219 € dans 5 ans, soit environ 12 % par an dividende compris."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Bénéfice par action +3 % par an, multiple de 15 fois : autour de 124 € dans 5 ans, soit environ 1 % par an dividende compris."
-}
-],
-"risques": [
-"Retournement des investissements dans les centres de données (un tiers du CA)",
-"Bâtiment européen durablement faible",
-"Acquisitions payées plus cher à mesure que le secteur se valorise",
-"Droits de douane sur les produits importés aux États-Unis"
-],
-"changer": "Vers le haut : reprise du bâtiment en Europe, marge au-dessus de 21 %. Vers le bas : croissance organique sous 5 %, marge sous 20 %, acquisition de grande taille hors de ses habitudes.",
-"faits": [
-{
-"d": "2026-11-09",
-"t": "UBS relève son avis à l'achat, objectif 170 €"
-},
-{
-"d": "2026-11-05",
-"t": "Neuf mois 2026 : CA 8,33 Md€ (+19,5 %, +12,7 % en organique), résultat opérationnel ajusté 1,73 Md€ ; objectif annuel de croissance encore relevé ; titre +5 %"
-},
-{
-"d": "2026-09-29",
-"t": "Journée investisseurs : pour 2027-2030, croissance organique de 6 à 8 % par an, marge de 21 à 22 %, cash-flow libre de 13 à 15 % du CA ; titre +7,5 % à 144,95 €"
-},
-{
-"d": "2026-09-28",
-"t": "Journée investisseurs : ambition 2030 portée à 16-18 Md€ de CA ; centres de données attendus à plus de 3 Md€ en 2026"
-},
-{
-"d": "2026-07-30",
-"t": "Objectifs 2026 relevés une première fois après le semestre"
-},
-{
-"d": "2026-02-12",
-"t": "Résultats 2025 : croissance de 13 %, marge 20,7 %, résultat net 1,24 Md€, cash-flow libre 1,33 Md€, dette nette 4,2 Md€"
-}
-],
-"dates": [
-{
-"d": "2027-02-10",
-"t": "Prochains résultats (date Yahoo, à confirmer)"
-}
-],
-"niveaux": "121,25 € (plus bas sur 52 semaines) ; 160,10 € (plus haut) ; objectif moyen des analystes 170 € (fourchette 120 à 200).",
-"dividende": "Rendement de 1,8 %, environ 45 % du bénéfice distribué, dividende en hausse régulière. Éligible au PEA.",
-"acces": "Euronext Paris, en euros, éligible au PEA.",
-"sensibilites": {
-"Cuivre": -1,
-"Taux d'intérêt": -1,
-"Dollar": -1,
-"Centres de données": 2,
-"Bâtiment": 2,
-"Réseaux électriques": 1,
-"Prix de l'énergie": 0,
-"Droits de douane": -1,
-"Chine": 0,
-"Réglementation": 1
-},
-"liens": [
-[
-"SU.PA",
-"concurrent"
-],
-[
-"ETN",
-"concurrent"
-],
-[
-"RXL.PA",
-"distributeur"
-],
-[
-"VRT",
-"concurrent"
-],
-[
-"MSFT",
-"client final"
-]
-],
-"averifier": [
-"Dividende proposé au titre de 2026",
-"Dette nette à fin 2026 après sept acquisitions",
-"Rentabilité des capitaux employés, non publiée dans les sources lues",
-"Marges sur 10 ans",
-"Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
-],
-"sources": [
-"Legrand : publication annuelle 2025 (12 fév. 2026), neuf mois 2026 (5 nov. 2026), journée investisseurs (29 sept. 2026)",
-"AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse",
-"Legrand : résultats des neuf premiers mois 2026 (5 nov. 2026), journée investisseurs (28 sept. 2026)",
-"AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse, Reuters via Boursorama",
-"Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
-]
+ "tk": "LR.PA",
+ "name": "Legrand SA",
+ "place": "Euronext Paris",
+ "cur": "EUR",
+ "date": "2026-12-06",
+ "type": "complète",
+ "cours": 132.55,
+ "verdict": "à surveiller, candidate sérieuse",
+ "notes": {
+  "q": 76,
+  "p": 72,
+  "v": 66,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "aucun",
+ "structurel": "Ni l'un ni l'autre : le titre est stable sur un an (+2 %) pendant que l'activité accélère. Le marché hésite entre la faiblesse du bâtiment européen et la force des centres de données.",
+ "these": "Le plus régulier du secteur : marge de 21 %, cash-flow libre de 14 % du CA année après année, une quinzaine de petites acquisitions en deux ans, et des objectifs 2030 relevés à 16-18 Md€. Près de la moitié de l'activité est désormais américaine, un tiers dans les centres de données. Prix raisonnable sans être bradé.",
+ "histoire": "Fondée en 1865 à Limoges (porcelaine, puis appareillage électrique). Rachetée par KKR et Wendel en 2002, réintroduite en Bourse en 2006. Stratégie constante depuis : dizaines de petites acquisitions par an. Directeur général : Benoît Coquart depuis 2018.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Spécialiste des infrastructures électriques et numériques du bâtiment, de plus en plus présent dans les baies et l'alimentation des centres de données"
+   ],
+   "contre": [
+    "Dépend des distributeurs (Rexel, Sonepar) pour atteindre l'installateur"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "États-Unis : 44,7 % de l'activité, +28,7 % depuis janvier ; centres de données +40 % en organique sur neuf mois, attendus à plus de 3 Md€ en 2026 (2,4 Md€ en 2025)",
+    "Poids des centres de données doublé depuis 2023 (32 % des ventes)"
+   ],
+   "contre": [
+    "Europe (33,1 % du CA) : −0,9 % en organique sur neuf mois, bâtiment « toujours contrasté »",
+    "Un tiers du CA dépend désormais d'un seul cycle"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Positions de numéro un ou deux sur la plupart de ses gammes, marge opérationnelle ajustée de 20,5 à 21 %"
+   ],
+   "contre": [
+    "Produits moins techniques que ceux de Schneider ou d'Eaton, plus exposés à la concurrence locale"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Cash-flow libre de 13 à 15 % du CA chaque année, conversion du résultat supérieure à 100 %",
+    "Pouvoir de prix régulier, y compris pour absorber les droits de douane américains"
+   ],
+   "contre": [
+    "Peu de carnet et peu de services : visibilité de quelques mois"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Objectifs 2025 atteints, objectifs 2026 relevés trois fois ; ambition 2030 portée de 12-15 Md€ à 16-18 Md€",
+    "Règles d'allocation du capital publiées et stables"
+   ],
+   "contre": [
+    "Amende de l'Autorité de la concurrence en France en 2024"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Neuf mois 2026 : CA 8,3 Md€ (+19,5 %), dont +12,7 % en organique et +8,3 % d'acquisitions ; résultat net de plus de 1 Md€ (+19,6 %)",
+    "Objectif 2026 : +11 à 13 % en organique (contre +8 à 10 % auparavant)"
+   ],
+   "contre": [
+    "Croissance organique visée de 6 à 8 % seulement pour 2027-2030 : normalisation attendue"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Marge opérationnelle ajustée de 20,8 % sur neuf mois, visée à 21-22 % pour 2027-2030",
+    "EBITDA de 23,4 % des ventes en 2025"
+   ],
+   "contre": [
+    "Marge quasi stable depuis trois ans malgré les volumes"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Cash-flow libre de 1,33 Md€ en 2025 (14 % du CA, 107 % du résultat net)",
+    "Dette nette d'environ 1,9 fois l'EBITDA fin 2025"
+   ],
+   "contre": [
+    "Dette nette passée de 3,0 à 4,2 Md€ en 2025 (+40 %) avec 1,5 Md€ d'acquisitions"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Sept acquisitions depuis janvier 2026 (environ 450 M€ de CA), sept en 2025 (500 M€) : petites cibles, intégrées sans accroc",
+    "Cadre clair : près de 60 % du cash-flow libre en acquisitions, 50 % du résultat en dividende, 0,5 à 1 Md€ de cessions d'ici 2030"
+   ],
+   "contre": [
+    "Les cibles liées aux centres de données se paient plus cher"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Montée dans l'alimentation et le refroidissement des baies"
+   ],
+   "contre": []
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Cycle du bâtiment, droits de douane, concentration croissante sur les centres de données"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Citi, Jefferies et JP Morgan saluent les objectifs 2030 ; UBS passe à l'achat avec 170 € (9 nov.)",
+    "+7,5 % le 29 septembre, +5 % le 5 novembre"
+   ],
+   "contre": [
+    "Titre retombé à 132,55 €, sous son niveau d'avant la journée investisseurs"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Rendement du cash-flow libre d'environ 3,8 %, converti à 107 % du résultat",
+    "Retombé sous 135 € alors que les objectifs ont été relevés"
+   ],
+   "contre": [
+    "PER de 24,5 fois sur les douze derniers mois : dans la moyenne du secteur, sans décote"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Profil régulier, peu de risque de perte durable"
+   ],
+   "contre": [
+    "Potentiel plus limité si le bâtiment européen reste atone"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "24,5 fois",
+   "BPA 5,41 € (12 derniers mois) : résultat net 2025 (1 245 M€) − neuf mois 2025 (≈ 893 M€) + neuf mois 2026 (≈ 1 068 M€), pour ≈ 262 M d'actions ; cours 132,55 €. Médiane des dix : 24,7"
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "17,0 fois",
+   "(34,7 + 5,4) / 2,36 Md€. résultat opérationnel ajusté 2026 estimé : 20,75 % (milieu de l'objectif) × environ 11,35 Md€ de ventes ; dette nette publiée au 30 sept. 2026 : 5 373 M€ (+72 % en un an, acquisitions). Fiabilité : publié."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "4,2 %",
+   "1,47 / 34,7 Md€ ; 12 derniers mois : 1 330 − 871 + 1 009,5 M€"
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 4,2 % par an",
+   "rendement exigé 8 % − rendement du cash-flow ; le plan vise 6 à 8 % en organique, plus les acquisitions"
+  ],
+  [
+   "PER prévu selon Yahoo (non retenu)",
+   "18,6 fois",
+   "repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "-17 %",
+   "plus haut 160,10 €"
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 12 % par an",
+   "moyenne pondérée des trois scénarios (jugement)"
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "2,1",
+   "hausse vers l'objectif moyen / baisse sous le plus bas annuel"
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "19 %",
+   "Yahoo, 12 derniers mois"
+  ],
+  [
+   "Dette nette",
+   "5,4 Md €",
+   "Yahoo, dernier bilan publié"
+  ],
+  [
+   "Conversion du résultat en cash",
+   "107 %",
+   "publié, 2025"
+  ],
+  [
+   "Dette nette / EBITDA",
+   "environ 1,9 fois",
+   "4,2 Md€ fin 2025 pour 2,2 Md€ d'EBITDA"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Retour vers l'objectif moyen des analystes, autour de 170 € (+28 %)."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Résultats conformes, multiple stable : entre 129 et 152 €."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Retour sous le plus bas de 52 semaines, vers 115 € (-13 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Bénéfice par action +13 % par an, multiple de 23 fois : autour de 302 € dans 5 ans, soit environ 19 % par an dividende compris."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Bénéfice par action +9 % par an, multiple de 20 fois : autour de 219 € dans 5 ans, soit environ 12 % par an dividende compris."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Bénéfice par action +3 % par an, multiple de 15 fois : autour de 124 € dans 5 ans, soit environ 1 % par an dividende compris."
+  }
+ ],
+ "risques": [
+  "Retournement des investissements dans les centres de données (un tiers du CA)",
+  "Bâtiment européen durablement faible",
+  "Acquisitions payées plus cher à mesure que le secteur se valorise",
+  "Droits de douane sur les produits importés aux États-Unis"
+ ],
+ "changer": "Vers le haut : reprise du bâtiment en Europe, marge au-dessus de 21 %. Vers le bas : croissance organique sous 5 %, marge sous 20 %, acquisition de grande taille hors de ses habitudes.",
+ "faits": [
+  {
+   "d": "2026-11-09",
+   "t": "UBS relève son avis à l'achat, objectif 170 €"
+  },
+  {
+   "d": "2026-11-05",
+   "t": "Neuf mois 2026 : CA 8,33 Md€ (+19,5 %, +12,7 % en organique), résultat opérationnel ajusté 1,73 Md€ ; objectif annuel de croissance encore relevé ; titre +5 %"
+  },
+  {
+   "d": "2026-09-29",
+   "t": "Journée investisseurs : pour 2027-2030, croissance organique de 6 à 8 % par an, marge de 21 à 22 %, cash-flow libre de 13 à 15 % du CA ; titre +7,5 % à 144,95 €"
+  },
+  {
+   "d": "2026-09-28",
+   "t": "Journée investisseurs : ambition 2030 portée à 16-18 Md€ de CA ; centres de données attendus à plus de 3 Md€ en 2026"
+  },
+  {
+   "d": "2026-07-30",
+   "t": "Objectifs 2026 relevés une première fois après le semestre"
+  },
+  {
+   "d": "2026-02-12",
+   "t": "Résultats 2025 : croissance de 13 %, marge 20,7 %, résultat net 1,24 Md€, cash-flow libre 1,33 Md€, dette nette 4,2 Md€"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02-10",
+   "t": "Prochains résultats (date Yahoo, à confirmer)"
+  }
+ ],
+ "niveaux": "121,25 € (plus bas sur 52 semaines) ; 160,10 € (plus haut) ; objectif moyen des analystes 170 € (fourchette 120 à 200).",
+ "dividende": "Rendement de 1,8 %, environ 45 % du bénéfice distribué, dividende en hausse régulière. Éligible au PEA.",
+ "acces": "Euronext Paris, en euros, éligible au PEA.",
+ "sensibilites": {
+  "Cuivre": -1,
+  "Taux d'intérêt": -1,
+  "Dollar": -1,
+  "Centres de données": 2,
+  "Bâtiment": 2,
+  "Réseaux électriques": 1,
+  "Prix de l'énergie": 0,
+  "Droits de douane": -1,
+  "Chine": 0,
+  "Réglementation": 1
+ },
+ "liens": [
+  [
+   "SU.PA",
+   "concurrent"
+  ],
+  [
+   "ETN",
+   "concurrent"
+  ],
+  [
+   "RXL.PA",
+   "distributeur"
+  ],
+  [
+   "VRT",
+   "concurrent"
+  ],
+  [
+   "MSFT",
+   "client final"
+  ]
+ ],
+ "averifier": [
+  "Dividende proposé au titre de 2026",
+  "Dette nette à fin 2026 après sept acquisitions",
+  "Rentabilité des capitaux employés, non publiée dans les sources lues",
+  "Marges sur 10 ans",
+  "Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+ ],
+ "sources": [
+  "Legrand : publication annuelle 2025 (12 fév. 2026), neuf mois 2026 (5 nov. 2026), journée investisseurs (29 sept. 2026)",
+  "AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse",
+  "Legrand : résultats des neuf premiers mois 2026 (5 nov. 2026), journée investisseurs (28 sept. 2026)",
+  "AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse, Reuters via Boursorama",
+  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+ ]
 }

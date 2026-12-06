@@ -1,342 +1,347 @@
 {
-"tk": "NEX.PA",
-"name": "Nexans SA",
-"place": "Euronext Paris",
-"cur": "EUR",
-"date": "2026-12-06",
-"type": "complète",
-"cours": 123.0,
-"verdict": "attendre",
-"notes": {
-"q": 60,
-"p": 60,
-"v": 60,
-"conf": "moyenne"
-},
-"eliminatoires": "aucun",
-"structurel": "Mixte : le titre recule sur un an alors que le secteur monte, signe d'un doute propre à la société (direction, rentabilité) et non au marché des câbles.",
-"these": "Bon marché en apparence seulement : sur le bénéfice publié, le titre vaut 22 fois, pas 13. Croissance organique faible, résultat en baisse, rentabilité du capital en recul, direction changée en 2025. Reste la valeur d'entreprise la plus basse du secteur rapportée à l'EBITDA (environ 8 fois). Prysmian fait mieux sur presque tous les piliers.",
-"histoire": "Issue des activités câbles d'Alcatel, cotée en 2001. Redressée de 2018 à 2025 sous Christopher Guérin, recentrée sur l'électrification. Julien Hueber lui succède le 13 octobre 2025 (titre −8 % ce jour-là). Actionnaire de référence : le groupe chilien Quiñenco.",
-"piliers": [
-{
-"id": "02",
-"nom": "Positionnement stratégique",
-"note": 3.5,
-"conf": "moyenne",
-"pour": [
-"Recentré sur l'électrification : réseaux, raccordement, haute tension sous-marine"
-],
-"contre": []
-},
-{
-"id": "03",
-"nom": "Marchés et expositions",
-"note": 3,
-"conf": "élevée",
-"pour": [
-"Raccordement (43 % du CA) : +21,9 % sur neuf mois avec les acquisitions ; réseaux (22 %) : +8,1 % en organique",
-"Entrée aux États-Unis avec Republic Wire (juin 2026)"
-],
-"contre": [
-"Haute tension (23 % du CA) en recul de 1,4 % en organique ; le projet Great Sea Interconnector est exclu des prévisions de l'année"
-]
-},
-{
-"id": "04",
-"nom": "Avantage concurrentiel",
-"note": 3,
-"conf": "moyenne",
-"pour": [
-"Savoir-faire reconnu en haute tension"
-],
-"contre": [
-"Trois à quatre fois plus petit que Prysmian"
-]
-},
-{
-"id": "05",
-"nom": "Qualité du modèle économique",
-"note": 3,
-"conf": "élevée",
-"pour": [
-"Carnet de haute tension de 7,8 Md€, soit plusieurs années d'activité du segment"
-],
-"contre": [
-"Carnet quasi stable depuis juin ; produits courants dépendants des volumes et du cuivre"
-]
-},
-{
-"id": "06",
-"nom": "Management et gouvernance",
-"note": 2.5,
-"conf": "moyenne",
-"pour": [
-"Continuité stratégique affichée"
-],
-"contre": [
-"Directeur général écarté en octobre 2025 après sept ans de redressement ; nouveau directeur financier"
-]
-},
-{
-"id": "07",
-"nom": "Qualité de la croissance",
-"note": 3,
-"conf": "élevée",
-"pour": [
-"T3 2026 : +21,4 %, dont +9,0 % en organique"
-],
-"contre": [
-"Neuf mois : +3,9 % en organique, le reste vient des acquisitions (Republic Wire, Electro Cables, Cables RCT)"
-]
-},
-{
-"id": "08",
-"nom": "Performance opérationnelle",
-"note": 2.5,
-"conf": "élevée",
-"pour": [
-"Marge d'EBITDA ajusté de 11,9 %, 13,2 % dans l'électrification"
-],
-"contre": [
-"Rentabilité des capitaux employés en recul de 22,3 à 15,0 % ; résultat net des activités poursuivies en baisse de 14 % au premier semestre (122,8 M€)"
-]
-},
-{
-"id": "09",
-"nom": "Santé financière et comptable",
-"note": 3.5,
-"conf": "élevée",
-"pour": [
-"Dette nette de 1,04 Md€ fin juin 2026, soit environ 1,2 fois l'EBITDA ; aucune échéance avant avril 2027"
-],
-"contre": [
-"Dette passée de 0,27 à 1,04 Md€ en six mois avec les acquisitions ; cash-flow libre du semestre en baisse (165 M€ contre 309 M€)"
-]
-},
-{
-"id": "10",
-"nom": "Allocation du capital",
-"note": 3,
-"conf": "moyenne",
-"pour": [
-"Acquisitions ciblées pour sortir d'Europe ; 23 M€ de synergies attendues avec Republic Wire"
-],
-"contre": [
-"Trois acquisitions en dix-huit mois pour compenser une croissance organique faible"
-]
-},
-{
-"id": "11",
-"nom": "Innovation et technologie",
-"note": 3,
-"conf": "faible",
-"pour": [],
-"contre": []
-},
-{
-"id": "12",
-"nom": "Risques et résilience",
-"note": 3,
-"conf": "faible",
-"pour": [],
-"contre": [
-"Cuivre, exécution des projets, taille"
-]
-},
-{
-"id": "13",
-"nom": "Marché financier",
-"note": 3,
-"conf": "élevée",
-"pour": [
-"Objectif médian des analystes : 168 € (+37 %)"
-],
-"contre": [
-"−5,8 % le jour d'une publication supérieure aux attentes ; −3,4 % encore le 4 décembre"
-]
-},
-{
-"id": "14",
-"nom": "Valorisation",
-"note": 3,
-"conf": "élevée",
-"pour": [
-"Valeur d'entreprise d'environ 8 fois l'EBITDA ajusté visé (6,4 Md€ pour 805 M€) : le plus bas du secteur",
-"Rendement du cash-flow libre d'environ 5 %"
-],
-"contre": [
-"PER de 22,4 fois sur le bénéfice du premier semestre annualisé, et non 13 comme l'affiche Yahoo",
-"Rentabilité des capitaux employés tombée de 22,3 à 15,0 % en un an"
-]
-},
-{
-"id": "15",
-"nom": "Scénarios et décision",
-"note": 3,
-"conf": "faible",
-"pour": [
-"Rattrapage possible si la nouvelle direction convainc"
-],
-"contre": [
-"Prysmian offre mieux pour à peine plus cher"
-]
-}
-],
-"calculs": [
-[
-"PER calculé sur les comptes publiés",
-"22,4 fois",
-"BPA 5,50 € (S1 2026 annualisé, activités poursuivies) : BPA de base 2,75 € sur six mois × 2 ; cours 123,00 €. Médiane des dix : 24,7"
-],
-[
-"Rendement du cash-flow libre",
-"environ 5,2 %",
-"280 M€ visés (milieu de fourchette) pour 5,4 Md€ de capitalisation"
-],
-[
-"Croissance que le cours suppose",
-"environ 2,8 % par an",
-"rendement exigé 8 % − rendement du cash-flow"
-],
-[
-"PER prévu selon Yahoo (non retenu)",
-"13,1 fois",
-"repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
-],
-[
-"Écart au plus haut de 52 semaines",
-"-27 %",
-"plus haut 167,90 €"
-],
-[
-"Rendement attendu à 5 ans",
-"environ 9 % par an",
-"moyenne pondérée des trois scénarios (jugement)"
-],
-[
-"Asymétrie à 12 mois",
-"2,7",
-"hausse vers l'objectif moyen / baisse sous le plus bas annuel"
-],
-[
-"Rentabilité des fonds propres",
-"10 %",
-"Yahoo, 12 derniers mois"
-],
-[
-"Dette nette",
-"1,0 Md €",
-"Yahoo, dernier bilan publié"
-],
-[
-"Carnet de haute tension",
-"7,8 Md€",
-"+0,7 % depuis fin juin 2026"
-]
-],
-"scen12": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Retour vers l'objectif moyen des analystes, autour de 166 € (+35 %)."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Résultats conformes, multiple stable : entre 119 et 141 €."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Retour sous le plus bas de 52 semaines, vers 107 € (-13 %)."
-}
-],
-"scen5": [
-{
-"n": "Favorable",
-"p": 30,
-"t": "Bénéfice par action +11 % par an, multiple de 16 fois : autour de 253 € dans 5 ans, soit environ 17 % par an dividende compris."
-},
-{
-"n": "Central",
-"p": 50,
-"t": "Bénéfice par action +7 % par an, multiple de 13 fois : autour de 171 € dans 5 ans, soit environ 9 % par an dividende compris."
-},
-{
-"n": "Défavorable",
-"p": 20,
-"t": "Bénéfice par action +1 % par an, multiple de 8 fois : autour de 79 € dans 5 ans, soit environ -6 % par an dividende compris."
-}
-],
-"risques": [
-"Direction nouvelle, à juger sur pièces",
-"Rentabilité faible : peu de marge d'erreur",
-"Taille insuffisante face à Prysmian",
-"Cuivre et exécution des projets"
-],
-"changer": "Vers le haut : croissance organique durablement au-dessus de 7 %, objectifs relevés, offre de rachat. Vers le bas : avertissement sur résultats, cash-flow sous la fourchette.",
-"faits": [
-{
-"d": "2026-10-22",
-"t": "Neuf mois 2026 : CA 4,95 Md€ (+10,1 %, +3,9 % en organique) ; T3 +21,4 % ; objectifs 2026 confirmés (EBITDA ajusté 770-840 M€) ; titre −5,8 %"
-},
-{
-"d": "2026-09-15",
-"t": "Obligation de 500 M€ à 4,25 % (date exacte à préciser) pour refinancer l'achat de Republic Wire, consolidé depuis le 1er juin"
-},
-{
-"d": "2026-07-29",
-"t": "S1 2026 : CA standard 3,25 Md€, EBITDA ajusté 387,7 M€ (11,9 %), résultat net des activités poursuivies 122,8 M€ (−14 %), dette nette 1,04 Md€ ; carnet de haute tension 7,7 Md€ dont 1,2 Md€ pour le projet Great Sea Interconnector, bloqué"
-}
-],
-"dates": [
-{
-"d": "2027-02-24",
-"t": "Résultats annuels 2026"
-}
-],
-"niveaux": "112,60 € (plus bas sur 52 semaines) ; 167,90 € (plus haut) ; objectif moyen des analystes 166 € (fourchette 130 à 190).",
-"dividende": "Rendement de 2,4 %, mais près de 68 % du bénéfice publié.",
-"acces": "Euronext Paris, en euros, éligible au PEA.",
-"sensibilites": {
-"Cuivre": -1,
-"Taux d'intérêt": -1,
-"Dollar": 0,
-"Centres de données": 1,
-"Bâtiment": 1,
-"Réseaux électriques": 2,
-"Prix de l'énergie": 0,
-"Droits de douane": 0,
-"Chine": 0,
-"Réglementation": 1
-},
-"liens": [
-[
-"PRY.MI",
-"concurrent"
-],
-[
-"ENR.DE",
-"même cycle des réseaux"
-],
-[
-"HG=F",
-"matière première"
-]
-],
-"averifier": [
-"Dette nette et levier",
-"Objectifs 2028 du plan présenté en 2024",
-"Raisons du départ de l'ancien directeur général",
-"Part de Quiñenco au capital",
-"Sort du projet Great Sea Interconnector",
-"Marges sur 10 ans",
-"Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
-],
-"sources": [
-"Nexans : information financière des neuf premiers mois 2026 (22 oct. 2026)",
-"Idéal Investisseur (détail par segment), AFP",
-"AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse, Idéal Investisseur, BFM Bourse (oct. 2025)",
-"Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
-]
+ "tk": "NEX.PA",
+ "name": "Nexans SA",
+ "place": "Euronext Paris",
+ "cur": "EUR",
+ "date": "2026-12-06",
+ "type": "complète",
+ "cours": 123.0,
+ "verdict": "attendre",
+ "notes": {
+  "q": 60,
+  "p": 60,
+  "v": 60,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "aucun",
+ "structurel": "Mixte : le titre recule sur un an alors que le secteur monte, signe d'un doute propre à la société (direction, rentabilité) et non au marché des câbles.",
+ "these": "Bon marché en apparence seulement : sur le bénéfice publié, le titre vaut 22 fois, pas 13. Croissance organique faible, résultat en baisse, rentabilité du capital en recul, direction changée en 2025. Reste la valeur d'entreprise la plus basse du secteur rapportée à l'EBITDA (environ 8 fois). Prysmian fait mieux sur presque tous les piliers.",
+ "histoire": "Issue des activités câbles d'Alcatel, cotée en 2001. Redressée de 2018 à 2025 sous Christopher Guérin, recentrée sur l'électrification. Julien Hueber lui succède le 13 octobre 2025 (titre −8 % ce jour-là). Actionnaire de référence : le groupe chilien Quiñenco.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Recentré sur l'électrification : réseaux, raccordement, haute tension sous-marine"
+   ],
+   "contre": []
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Raccordement (43 % du CA) : +21,9 % sur neuf mois avec les acquisitions ; réseaux (22 %) : +8,1 % en organique",
+    "Entrée aux États-Unis avec Republic Wire (juin 2026)"
+   ],
+   "contre": [
+    "Haute tension (23 % du CA) en recul de 1,4 % en organique ; le projet Great Sea Interconnector est exclu des prévisions de l'année"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Savoir-faire reconnu en haute tension"
+   ],
+   "contre": [
+    "Trois à quatre fois plus petit que Prysmian"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Carnet de haute tension de 7,8 Md€, soit plusieurs années d'activité du segment"
+   ],
+   "contre": [
+    "Carnet quasi stable depuis juin ; produits courants dépendants des volumes et du cuivre"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Continuité stratégique affichée"
+   ],
+   "contre": [
+    "Directeur général écarté en octobre 2025 après sept ans de redressement ; nouveau directeur financier"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "T3 2026 : +21,4 %, dont +9,0 % en organique"
+   ],
+   "contre": [
+    "Neuf mois : +3,9 % en organique, le reste vient des acquisitions (Republic Wire, Electro Cables, Cables RCT)"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Marge d'EBITDA ajusté de 11,9 %, 13,2 % dans l'électrification"
+   ],
+   "contre": [
+    "Rentabilité des capitaux employés en recul de 22,3 à 15,0 % ; résultat net des activités poursuivies en baisse de 14 % au premier semestre (122,8 M€)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Dette nette de 1,04 Md€ fin juin 2026, soit environ 1,2 fois l'EBITDA ; aucune échéance avant avril 2027"
+   ],
+   "contre": [
+    "Dette passée de 0,27 à 1,04 Md€ en six mois avec les acquisitions ; cash-flow libre du semestre en baisse (165 M€ contre 309 M€)"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Acquisitions ciblées pour sortir d'Europe ; 23 M€ de synergies attendues avec Republic Wire"
+   ],
+   "contre": [
+    "Trois acquisitions en dix-huit mois pour compenser une croissance organique faible"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 3,
+   "conf": "faible",
+   "pour": [],
+   "contre": []
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Cuivre, exécution des projets, taille"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Objectif médian des analystes : 168 € (+37 %)"
+   ],
+   "contre": [
+    "−5,8 % le jour d'une publication supérieure aux attentes ; −3,4 % encore le 4 décembre"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Valeur d'entreprise d'environ 8 fois l'EBITDA ajusté visé (6,4 Md€ pour 805 M€) : le plus bas du secteur",
+    "Rendement du cash-flow libre d'environ 5 %"
+   ],
+   "contre": [
+    "PER de 22,4 fois sur le bénéfice du premier semestre annualisé, et non 13 comme l'affiche Yahoo",
+    "Rentabilité des capitaux employés tombée de 22,3 à 15,0 % en un an"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Rattrapage possible si la nouvelle direction convainc"
+   ],
+   "contre": [
+    "Prysmian offre mieux pour à peine plus cher"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "22,4 fois",
+   "BPA 5,50 € (S1 2026 annualisé, activités poursuivies) : BPA de base 2,75 € sur six mois × 2 ; cours 123,00 €. Médiane des dix : 24,7"
+  ],
+  [
+   "Valeur d'entreprise / EBITDA 2026",
+   "8,0 fois",
+   "(5,4 + 1,0) / 0,81 Md€. EBITDA ajusté 2026, milieu de la prévision confirmée le 22 oct. (770 à 840 M€) ; dette nette publiée 1 038 M€ au 30 juin 2026. Fiabilité : prévision société."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "5,2 %",
+   "0,28 / 5,4 Md€ ; visé en 2026 (235 à 325 M€)"
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 2,8 % par an",
+   "rendement exigé 8 % − rendement du cash-flow"
+  ],
+  [
+   "PER prévu selon Yahoo (non retenu)",
+   "13,1 fois",
+   "repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "-27 %",
+   "plus haut 167,90 €"
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 9 % par an",
+   "moyenne pondérée des trois scénarios (jugement)"
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "2,7",
+   "hausse vers l'objectif moyen / baisse sous le plus bas annuel"
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "10 %",
+   "Yahoo, 12 derniers mois"
+  ],
+  [
+   "Dette nette",
+   "1,0 Md €",
+   "Yahoo, dernier bilan publié"
+  ],
+  [
+   "Carnet de haute tension",
+   "7,8 Md€",
+   "+0,7 % depuis fin juin 2026"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Retour vers l'objectif moyen des analystes, autour de 166 € (+35 %)."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Résultats conformes, multiple stable : entre 119 et 141 €."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Retour sous le plus bas de 52 semaines, vers 107 € (-13 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Bénéfice par action +11 % par an, multiple de 16 fois : autour de 253 € dans 5 ans, soit environ 17 % par an dividende compris."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Bénéfice par action +7 % par an, multiple de 13 fois : autour de 171 € dans 5 ans, soit environ 9 % par an dividende compris."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Bénéfice par action +1 % par an, multiple de 8 fois : autour de 79 € dans 5 ans, soit environ -6 % par an dividende compris."
+  }
+ ],
+ "risques": [
+  "Direction nouvelle, à juger sur pièces",
+  "Rentabilité faible : peu de marge d'erreur",
+  "Taille insuffisante face à Prysmian",
+  "Cuivre et exécution des projets"
+ ],
+ "changer": "Vers le haut : croissance organique durablement au-dessus de 7 %, objectifs relevés, offre de rachat. Vers le bas : avertissement sur résultats, cash-flow sous la fourchette.",
+ "faits": [
+  {
+   "d": "2026-10-22",
+   "t": "Neuf mois 2026 : CA 4,95 Md€ (+10,1 %, +3,9 % en organique) ; T3 +21,4 % ; objectifs 2026 confirmés (EBITDA ajusté 770-840 M€) ; titre −5,8 %"
+  },
+  {
+   "d": "2026-09-15",
+   "t": "Obligation de 500 M€ à 4,25 % (date exacte à préciser) pour refinancer l'achat de Republic Wire, consolidé depuis le 1er juin"
+  },
+  {
+   "d": "2026-07-29",
+   "t": "S1 2026 : CA standard 3,25 Md€, EBITDA ajusté 387,7 M€ (11,9 %), résultat net des activités poursuivies 122,8 M€ (−14 %), dette nette 1,04 Md€ ; carnet de haute tension 7,7 Md€ dont 1,2 Md€ pour le projet Great Sea Interconnector, bloqué"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02-24",
+   "t": "Résultats annuels 2026"
+  }
+ ],
+ "niveaux": "112,60 € (plus bas sur 52 semaines) ; 167,90 € (plus haut) ; objectif moyen des analystes 166 € (fourchette 130 à 190).",
+ "dividende": "Rendement de 2,4 %, mais près de 68 % du bénéfice publié.",
+ "acces": "Euronext Paris, en euros, éligible au PEA.",
+ "sensibilites": {
+  "Cuivre": -1,
+  "Taux d'intérêt": -1,
+  "Dollar": 0,
+  "Centres de données": 1,
+  "Bâtiment": 1,
+  "Réseaux électriques": 2,
+  "Prix de l'énergie": 0,
+  "Droits de douane": 0,
+  "Chine": 0,
+  "Réglementation": 1
+ },
+ "liens": [
+  [
+   "PRY.MI",
+   "concurrent"
+  ],
+  [
+   "ENR.DE",
+   "même cycle des réseaux"
+  ],
+  [
+   "HG=F",
+   "matière première"
+  ]
+ ],
+ "averifier": [
+  "Dette nette et levier",
+  "Objectifs 2028 du plan présenté en 2024",
+  "Raisons du départ de l'ancien directeur général",
+  "Part de Quiñenco au capital",
+  "Sort du projet Great Sea Interconnector",
+  "Marges sur 10 ans",
+  "Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+ ],
+ "sources": [
+  "Nexans : information financière des neuf premiers mois 2026 (22 oct. 2026)",
+  "Idéal Investisseur (détail par segment), AFP",
+  "AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse, Idéal Investisseur, BFM Bourse (oct. 2025)",
+  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+ ]
 }
