@@ -25,6 +25,9 @@ jobs:
       - name: EUR/USD (BCE)
         run: python scripts/fetch_fx.py
         continue-on-error: true
+      - name: Adresses bitcoin suivies
+        run: python scripts/fetch_onchain.py
+        continue-on-error: true
       - name: Actualités
         run: python scripts/fetch_news.py
         continue-on-error: true

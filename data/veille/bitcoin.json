@@ -98,13 +98,14 @@
    "value": "Tether : aucune sortie depuis le 22 oct.",
    "date": "2026-12-05",
    "status": "watch",
-   "rule": "Alerte si une société à trésorerie ou un État transfère des bitcoins vers une plateforme d'échange : c'est souvent le prélude à une vente, avant toute déclaration.",
-   "why": "Arkham rattache les adresses à des entités. À suivre par alertes gratuites sur : Strategy, Tether, Trump Media, U.S. Government, BlackRock (IBIT). Un transfert n'est pas toujours une vente (changement de dépositaire, garantie d'un prêt).",
-   "source": "Arkham (compte gratuit) · saisie manuelle",
+   "rule": "Alerte si plus de 100 BTC sortent d'une adresse suivie entre deux relevés. Pour les autres détenteurs (Strategy, ETF, Metaplanet), alertes gratuites à régler sur Arkham.",
+   "why": "Deux adresses publiques sont relevées chaque soir : la réserve de Tether et la saisie Bitfinex du gouvernement américain. Strategy et les ETF, répartis chez des dépositaires, ne peuvent pas être suivis ainsi. Une sortie n'est pas toujours une vente (changement de dépositaire, restitution judiciaire).",
+   "source": "mempool.space · attribution Arkham",
    "link": {
     "label": "Ouvrir Arkham ↗",
     "url": "https://intel.arkm.com/"
-   }
+   },
+   "auto": "onchain"
   },
   {
    "id": "menace",
@@ -167,5 +168,20 @@
   "Kalshi",
   "Chase, FXEmpire (Fed)",
   "SEC"
- ]
+ ],
+ "onchain": [
+  {
+   "id": "tether",
+   "label": "Tether (réserve)",
+   "address": "bc1qjasf9z3h7w3jspkhtgatgpyvvzgpa2wwd2lr0eh5tx44reyn2k7sfc27a4",
+   "source": "Adresse confirmée par le dirigeant de Tether (sept. 2025) ; étiquetée par Arkham et Nansen"
+  },
+  {
+   "id": "usgov_bitfinex",
+   "label": "États-Unis (saisie Bitfinex)",
+   "address": "bc1qazcm763858nkj2dj986etajv6wquslv8uxwczt",
+   "source": "Adresse publiée par Arkham (mai 2023), saisie du FBI de 2022"
+  }
+ ],
+ "onchain_threshold": 100
 }

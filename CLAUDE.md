@@ -76,6 +76,9 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
 - `#/veille/<id>` : tableau de veille depuis `data/veille/<id>.json`. Indicateurs `auto` (below / above / value sur un
   ticker du pipeline, liste `tickers` collectée par `fetch_prices.py`) ou saisis à la main avec leur date ; `alerts` =
   seuils notifiés par `check_alerts.py`. Flux ETF, liquidations, levier, Fed : pas de source gratuite fiable, saisie.
+- `scripts/fetch_onchain.py` → `data/onchain.json` : solde quotidien d'adresses bitcoin publiques listées dans
+  `onchain` du fichier de veille (API ouvertes mempool.space / blockstream.info). N'ajouter une adresse que si son
+  attribution est confirmée par une source citée. Sortie supérieure à `onchain_threshold` BTC = notification.
 - Fiche secteur : graphique du cours en barres (30 jours, 1 an, 5 ans) quand une tuile a un champ `live`.
 - `#/douane` : droits de douane américains depuis `data/themes/douane.json` (par pays, par produit, chronologie,
   réactions passées, attentes, effet par poche, bénéficiaires). Les lignes détenues sont repérées dans le navigateur

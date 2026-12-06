@@ -33,6 +33,7 @@ def main():
             p.stem: json.loads(p.read_text(encoding="utf-8"))
             for p in sorted((DATA / "secteurs").glob("*.json"))
         },
+        "onchain": load("onchain.json") if (DATA / "onchain.json").exists() else {"entities": {}},
         "themes": {
             p.stem: json.loads(p.read_text(encoding="utf-8"))
             for p in sorted((DATA / "themes").glob("*.json"))

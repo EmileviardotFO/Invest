@@ -68,6 +68,23 @@ def main():
             if hit and key not in sent:
                 notify(al["label"], f"Clôture à {last:,.0f} $ le {s['last_date']}".replace(",", " "))
                 sent[key] = today
+    # Sorties d'adresses bitcoin suivies (data/onchain.json) : une notification par adresse et par jour
+    oc = DATA / "onchain.json"
+    if oc.exists():
+        thr = {}
+        for vf in sorted((DATA / "veille").glob("*.json")):
+            v = json.loads(vf.read_text(encoding="utf-8"))
+            for w in v.get("onchain", []):
+                thr[w["id"]] = v.get("onchain_threshold", 100)
+        for eid, e in json.loads(oc.read_text(encoding="utf-8"))["entities"].items():
+            h = e.get("history", [])
+            if len(h) < 2:
+                continue
+            delta = h[-1]["btc"] - h[-2]["btc"]
+            key = f"onchain:{eid}:{h[-1]['d']}"
+            if delta <= -thr.get(eid, 100) and key not in sent:
+                notify("Sortie de bitcoins d'un grand détenteur", f"{e['label']} : {delta:,.0f} BTC depuis le {h[-2]['d']} (reste {h[-1]['btc']:,.0f} BTC)".replace(",", " "))
+                sent[key] = today
     SENT.write_text(json.dumps(sent, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
