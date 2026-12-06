@@ -1,0 +1,317 @@
+{
+"tk": "ABBN.SW",
+"name": "ABB Ltd",
+"place": "SIX Zurich",
+"cur": "CHF",
+"date": "2026-12-06",
+"type": "complète, première passe",
+"cours": 70.52,
+"verdict": "attendre : qualité élevée, prix exigeant",
+"notes": {
+"q": 82,
+"p": 72,
+"v": 56,
+"conf": "moyenne"
+},
+"eliminatoires": "aucun",
+"structurel": "Sans objet : le titre monte (+21 % sur un an). La question est le prix, pas l'activité.",
+"these": "La meilleure exécution du secteur : marge de 21 %, rentabilité du capital de 30 %, bilan presque sans dette, commandes en hausse de 40 %. Tout cela se paie : c'est la valeur la plus chère du groupe européen.",
+"histoire": "Née en 1988 de la fusion du suédois ASEA (1883) et du suisse Brown Boveri (1891). Recentrage depuis 2018 : réseaux électriques cédés à Hitachi (2020), turbocompresseurs (Accelleron) mis en Bourse en 2022, robotique en cours de cession. Premier actionnaire : Investor AB (famille Wallenberg).",
+"piliers": [
+{
+"id": "02",
+"nom": "Positionnement stratégique",
+"note": 4,
+"conf": "moyenne",
+"pour": [
+"Numéro un ou deux mondial en électrification moyenne et basse tension, moteurs et automatismes de procédé"
+],
+"contre": []
+},
+{
+"id": "03",
+"nom": "Marchés et expositions",
+"note": 4,
+"conf": "moyenne",
+"pour": [
+"Commandes des centres de données en hausse à trois chiffres ; États-Unis premier marché"
+],
+"contre": [
+"Automatismes de procédé et industrie plus cycliques"
+]
+},
+{
+"id": "04",
+"nom": "Avantage concurrentiel",
+"note": 4,
+"conf": "moyenne",
+"pour": [
+"Base installée mondiale, avance en courant continu ; marge brute de 40,6 %"
+],
+"contre": []
+},
+{
+"id": "05",
+"nom": "Qualité du modèle économique",
+"note": 3.5,
+"conf": "élevée",
+"pour": [
+"Carnet de 32,3 Md$ (+37 %), ratio commandes sur facturation de 1,24"
+],
+"contre": [
+"Marge attendue en léger retrait au quatrième trimestre"
+]
+},
+{
+"id": "06",
+"nom": "Management et gouvernance",
+"note": 4,
+"conf": "moyenne",
+"pour": [
+"Organisation décentralisée qui a fait passer la marge de 11 à plus de 20 % en six ans"
+],
+"contre": [
+"Changement de directeur général en 2024 (Morten Wierod)"
+]
+},
+{
+"id": "07",
+"nom": "Qualité de la croissance",
+"note": 4,
+"conf": "élevée",
+"pour": [
+"T3 2026 : commandes +40 %, CA +14 % en comparable"
+],
+"contre": [
+"Bénéfice par action −2 % au trimestre (couverture de change liée à l'achat de Rotork)"
+]
+},
+{
+"id": "08",
+"nom": "Performance opérationnelle",
+"note": 5,
+"conf": "élevée",
+"pour": [
+"Marge d'EBITA opérationnel de 20,8 % (+160 points de base), rentabilité des capitaux employés de 29,9 % et en hausse"
+],
+"contre": []
+},
+{
+"id": "09",
+"nom": "Santé financière et comptable",
+"note": 5,
+"conf": "moyenne",
+"pour": [
+"Dette nette très faible (environ 2,4 Md$), cash-flow libre de 3,7 Md$ sur neuf mois (+22 %)"
+],
+"contre": []
+},
+{
+"id": "10",
+"nom": "Allocation du capital",
+"note": 4,
+"conf": "moyenne",
+"pour": [
+"Recentrage (robotique cédée, classée en activités abandonnées), coentreprise avec Mitsubishi Electric"
+],
+"contre": [
+"Achat de Rotork en cours : première acquisition de taille depuis longtemps"
+]
+},
+{
+"id": "11",
+"nom": "Innovation et technologie",
+"note": 4,
+"conf": "faible",
+"pour": [
+"Courant continu pour centres de données, électronique de puissance"
+],
+"contre": []
+},
+{
+"id": "12",
+"nom": "Risques et résilience",
+"note": 3,
+"conf": "faible",
+"pour": [],
+"contre": [
+"Franc suisse fort, cycle industriel, droits de douane"
+]
+},
+{
+"id": "13",
+"nom": "Marché financier",
+"note": 3.5,
+"conf": "moyenne",
+"pour": [
+"Commandes records"
+],
+"contre": [
+"Avis moyen des analystes : conserver ; objectif moyen à 82 CHF (+17 %)"
+]
+},
+{
+"id": "14",
+"nom": "Valorisation",
+"note": 2.5,
+"conf": "moyenne",
+"pour": [
+"20 % sous son plus haut"
+],
+"contre": [
+"PER prévu de 23 fois et cours à 9 fois l'actif net : la qualité est déjà payée"
+]
+},
+{
+"id": "15",
+"nom": "Scénarios et décision",
+"note": 3,
+"conf": "faible",
+"pour": [
+"Très peu de risque de perte durable"
+],
+"contre": [
+"Rendement attendu modeste si le multiple se normalise"
+]
+}
+],
+"calculs": [
+[
+"Rendement du cash-flow libre",
+"environ 3,2 %",
+"environ 5 Md$ annualisés pour 158 Md$ de capitalisation (estimation)"
+],
+[
+"Croissance que le cours suppose",
+"environ 4,8 % par an",
+"rendement exigé 8 % − rendement du cash-flow"
+],
+[
+"PER prévu",
+"23,1 fois",
+"Yahoo Finance, 6 déc. 2026"
+],
+[
+"Écart au plus haut de 52 semaines",
+"-20 %",
+"plus haut 88,56 CHF"
+],
+[
+"Rendement attendu à 5 ans",
+"environ 10 % par an",
+"moyenne pondérée des trois scénarios (jugement)"
+],
+[
+"Asymétrie à 12 mois",
+"0,7",
+"hausse vers l'objectif moyen / baisse sous le plus bas annuel"
+],
+[
+"Rentabilité des fonds propres",
+"31 %",
+"Yahoo, 12 derniers mois"
+],
+[
+"Dette nette",
+"2,4 Md $",
+"Yahoo, dernier bilan publié"
+]
+],
+"scen12": [
+{
+"n": "Favorable",
+"p": 30,
+"t": "Retour vers l'objectif moyen des analystes, autour de 82 CHF (+17 %)."
+},
+{
+"n": "Central",
+"p": 50,
+"t": "Résultats conformes, multiple stable : entre 68 et 81 CHF."
+},
+{
+"n": "Défavorable",
+"p": 20,
+"t": "Retour sous le plus bas de 52 semaines, vers 54 CHF (-23 %)."
+}
+],
+"scen5": [
+{
+"n": "Favorable",
+"p": 30,
+"t": "Bénéfice par action +14 % par an, multiple de 25 fois : autour de 147 CHF dans 5 ans, soit environ 17 % par an dividende compris."
+},
+{
+"n": "Central",
+"p": 50,
+"t": "Bénéfice par action +10 % par an, multiple de 22 fois : autour de 108 CHF dans 5 ans, soit environ 10 % par an dividende compris."
+},
+{
+"n": "Défavorable",
+"p": 20,
+"t": "Bénéfice par action +4 % par an, multiple de 17 fois : autour de 63 CHF dans 5 ans, soit environ -1 % par an dividende compris."
+}
+],
+"risques": [
+"Multiple élevé : toute déception sur les commandes serait sanctionnée",
+"Cycle des centres de données",
+"Intégration de Rotork",
+"Franc suisse et droits de douane"
+],
+"changer": "Vers le haut : repli du cours vers un PER de 20 sans dégradation des commandes. Vers le bas : ratio commandes sur facturation sous 1, marge sous 19 %.",
+"faits": [
+{
+"d": "2026-10-20",
+"t": "T3 2026 : commandes 12,1 Md$ (+40 %), CA 9,7 Md$ (+14 %), EBITA opérationnel 2,03 Md$ (20,8 %), carnet 32,3 Md$ ; coentreprise d'électrification avec Mitsubishi Electric"
+}
+],
+"dates": [
+{
+"d": "2027-01-28",
+"t": "Prochains résultats (date Yahoo, à confirmer)"
+}
+],
+"niveaux": "57,02 CHF (plus bas sur 52 semaines) ; 88,56 CHF (plus haut) ; objectif moyen des analystes 82 CHF (fourchette 60 à 99).",
+"dividende": "Rendement de 1,3 %, environ 42 % du bénéfice ; rachats d'actions réguliers. Retenue à la source suisse de 35 %, en partie récupérable.",
+"acces": "SIX Zurich, en francs suisses. Non éligible au PEA. Retenue suisse sur le dividende.",
+"sensibilites": {
+"Cuivre": -1,
+"Taux d'intérêt": -1,
+"Dollar": 0,
+"Centres de données": 2,
+"Bâtiment": 1,
+"Réseaux électriques": 2,
+"Prix de l'énergie": 0,
+"Droits de douane": -1,
+"Chine": 1,
+"Réglementation": 1
+},
+"liens": [
+[
+"SU.PA",
+"concurrent"
+],
+[
+"SIE.DE",
+"concurrent"
+],
+[
+"ETN",
+"concurrent"
+],
+[
+"ROK",
+"concurrent"
+]
+],
+"averifier": [
+"Prix et calendrier de l'achat de Rotork",
+"Détail de la cession de la robotique",
+"Première passe : gouvernance, innovation et risques notés d'après le contexte connu, avec moins de sources que pour Schneider",
+"Comptes sur 10 ans et ROIC recalculé"
+],
+"sources": [
+"ABB : résultats du T3 2026 (20 oct. 2026)",
+"Quartr (synthèse de la conférence)",
+"Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+]
+}
