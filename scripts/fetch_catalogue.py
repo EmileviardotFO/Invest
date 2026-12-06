@@ -1,0 +1,135 @@
+"""Catalogue élargi : composition du S&P 500 et du STOXX Europe 600, classée dans les catégories de la page Marchés.
+
+Écrit : data/catalogue.json — {items: [{tk, name, sym, pays, sub, cat, idx}], log: [...]}.
+Sources gratuites : jeu de données public des composants du S&P 500 (GitHub « datasets »), Wikipédia en secours ;
+positions de l'ETF iShares STOXX Europe 600 pour l'Europe. Si une source échoue, la liste précédente est conservée.
+Les valeurs déjà décrites à la main dans data/marches/*.json ne sont pas reprises ici.
+"""
+import csv
+import io
+import json
+import re
+import urllib.request
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "data" / "catalogue.json"
+UA = {"User-Agent": "Mozilla/5.0 (compatible; invest-outlook; +https://github.com/EmileviardotFO/Invest)"}
+SP_CSV = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
+SP_WIKI = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+EU_CSV = ("https://www.ishares.com/de/privatanleger/de/produkte/251931/ishares-stoxx-europe-600-ucits-etf-de-fund/"
+          "1478772653255.ajax?fileType=csv&fileName=EXSA_holdings&dataType=fund")
+GICS = {"information technology": "tech", "it": "tech", "informationstechnologie": "tech", "health care": "sante",
+        "gesundheitsversorgung": "sante", "gesundheitswesen": "sante", "financials": "finance", "finanzen": "finance",
+        "energy": "energie", "energie": "energie", "industrials": "electrification", "industrie": "electrification",
+        "consumer discretionary": "luxe", "zyklische konsumgüter": "luxe", "consumer staples": "alimentation",
+        "nichtzyklische konsumgüter": "alimentation", "basiskonsumgüter": "alimentation", "materials": "mines",
+        "materialien": "mines", "roh-, hilfs- & betriebsstoffe": "mines", "utilities": "services-publics",
+        "versorger": "services-publics", "real estate": "immobilier", "immobilien": "immobilier",
+        "communication services": "logiciels", "communication": "logiciels", "kommunikation": "logiciels",
+        "kommunikationsdienste": "logiciels"}
+SECT_FR = {"tech": "Technologie", "sante": "Santé", "finance": "Finance", "energie": "Énergie", "electrification": "Industrie",
+           "luxe": "Consommation discrétionnaire", "alimentation": "Consommation de base", "mines": "Matériaux",
+           "services-publics": "Services publics", "immobilier": "Immobilier", "logiciels": "Communication", "defense": "Défense"}
+EXCH = [("paris", ".PA"), ("xetra", ".DE"), ("london", ".L"), ("swiss", ".SW"), ("copenhagen", ".CO"), ("helsinki", ".HE"),
+        ("oslo", ".OL"), ("madrid", ".MC"), ("italiana", ".MI"), ("amsterdam", ".AS"), ("brussels", ".BR"), ("lisbon", ".LS"),
+        ("wiener", ".VI"), ("irish", ".IR"), ("warsaw", ".WA"), ("stockholm", ".ST"), ("nordic", ".ST")]
+LAND = {"deutschland": ("Allemagne", ".DE"), "frankreich": ("France", ".PA"), "vereinigtes königreich": ("Royaume-Uni", ".L"),
+        "schweiz": ("Suisse", ".SW"), "niederlande": ("Pays-Bas", ".AS"), "spanien": ("Espagne", ".MC"), "italien": ("Italie", ".MI"),
+        "schweden": ("Suède", ".ST"), "dänemark": ("Danemark", ".CO"), "finnland": ("Finlande", ".HE"), "norwegen": ("Norvège", ".OL"),
+        "belgien": ("Belgique", ".BR"), "portugal": ("Portugal", ".LS"), "österreich": ("Autriche", ".VI"), "irland": ("Irlande", ".IR"),
+        "polen": ("Pologne", ".WA"), "luxemburg": ("Luxembourg", ".PA")}
+
+
+def get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+        return r.read().decode("utf-8-sig", errors="replace")
+
+
+def sp500(log):
+    rows = []
+    try:
+        for r in csv.DictReader(io.StringIO(get(SP_CSV))):
+            rows.append((r["Symbol"], r["Security"], r.get("GICS Sector", ""), r.get("GICS Sub-Industry", "")))
+        log.append(f"S&P 500 : {len(rows)} lignes (jeu de données GitHub)")
+    except Exception as e:
+        log.append(f"S&P 500, jeu de données : échec ({e})")
+    if len(rows) < 400:
+        try:
+            import pandas as pd
+            t = pd.read_html(io.StringIO(get(SP_WIKI)))[0]
+            rows = [(r["Symbol"], r["Security"], r["GICS Sector"], r["GICS Sub-Industry"]) for _, r in t.iterrows()]
+            log.append(f"S&P 500 : {len(rows)} lignes (Wikipédia)")
+        except Exception as e:
+            log.append(f"S&P 500, Wikipédia : échec ({e})")
+    out = []
+    for sym, name, sector, sub in rows:
+        cat = GICS.get(sector.strip().lower(), "etats-unis")
+        if "aerospace" in sub.lower():
+            cat = "defense"
+        elif cat == "tech" and ("software" in sub.lower() or "it consulting" in sub.lower() or "internet services" in sub.lower()):
+            cat = "logiciels"
+        out.append({"tk": sym.strip().replace(".", "-"), "name": name.strip(), "sym": sym.strip(), "pays": "États-Unis",
+                    "sub": sub.strip() or sector.strip(), "cat": cat, "idx": "S&P 500"})
+    return out
+
+
+def stoxx600(log):
+    try:
+        txt = get(EU_CSV)
+    except Exception as e:
+        log.append(f"STOXX Europe 600 : échec du téléchargement ({e})")
+        return []
+    lines = txt.splitlines()
+    start = next((i for i, l in enumerate(lines) if l.lower().startswith(("emittententicker", "ticker", "issuer ticker"))), None)
+    if start is None:
+        log.append("STOXX Europe 600 : en-tête introuvable ; début du fichier : " + " | ".join(lines[:4])[:300])
+        return []
+    rd = csv.DictReader(io.StringIO("\n".join(lines[start:])))
+    f = {k.lower().strip(): k for k in rd.fieldnames}
+    col = lambda *names: next((f[n] for n in names if n in f), None)
+    c_t, c_n, c_s = col("emittententicker", "ticker", "issuer ticker"), col("name"), col("sektor", "sector")
+    c_a, c_l, c_x = col("anlageklasse", "asset class"), col("standort", "location"), col("börse", "exchange")
+    out, unknown = [], set()
+    for r in rd:
+        if not r.get(c_t) or (c_a and r[c_a].strip().lower() not in ("aktien", "equity")):
+            continue
+        land = LAND.get((r.get(c_l) or "").strip().lower())
+        ex = (r.get(c_x) or "").lower()
+        suf = next((s for k, s in EXCH if k in ex), land[1] if land else None)
+        if not suf:
+            unknown.add(r.get(c_x) or "?")
+            continue
+        sym = r[c_t].strip().rstrip(".")
+        tk = re.sub(r"[ ./]", "-", sym) + suf
+        cat = GICS.get((r.get(c_s) or "").strip().lower(), "europe")
+        out.append({"tk": tk, "name": r[c_n].strip().title(), "sym": sym, "pays": land[0] if land else (r.get(c_l) or "").strip(),
+                    "sub": SECT_FR.get(cat, (r.get(c_s) or "").strip()), "cat": cat, "idx": "STOXX Europe 600"})
+    log.append(f"STOXX Europe 600 : {len(out)} lignes ; places non reconnues : {sorted(unknown)[:8]}")
+    return out
+
+
+def main():
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"items": []}
+    curated = set()
+    for p in (ROOT / "data" / "marches").glob("*.json"):
+        c = json.loads(p.read_text(encoding="utf-8"))
+        curated |= {i["tk"] for i in c.get("etfs", []) + c.get("companies", [])}
+    log = []
+    us, eu = sp500(log), stoxx600(log)
+    keep = lambda idx: [i for i in old["items"] if i.get("idx") == idx]
+    if len(us) < 400:
+        us = keep("S&P 500"); log.append(f"S&P 500 : liste précédente conservée ({len(us)})")
+    if len(eu) < 400:
+        eu = keep("STOXX Europe 600"); log.append(f"STOXX Europe 600 : liste précédente conservée ({len(eu)})")
+    seen, items = set(curated), []
+    for it in us + eu:
+        if it["tk"] not in seen:
+            seen.add(it["tk"]); items.append(it)
+    OUT.write_text(json.dumps({"updated": date.today().isoformat(), "log": log, "items": items}, ensure_ascii=False, indent=0), encoding="utf-8")
+    print("\n".join(log)); print(f"{len(items)} valeurs au catalogue élargi")
+
+
+if __name__ == "__main__":
+    main()

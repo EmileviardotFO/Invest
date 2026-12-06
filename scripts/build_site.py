@@ -40,6 +40,7 @@ def main():
         }},
         "market": load("market.json") if (DATA / "market.json").exists() else {"t": {}},
         "analyses": load("analyses.json")["t"],
+        "catalogue": load("catalogue.json")["items"] if (DATA / "catalogue.json").exists() else [],
         "themes": {
             p.stem: json.loads(p.read_text(encoding="utf-8"))
             for p in sorted((DATA / "themes").glob("*.json"))

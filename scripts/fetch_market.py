@@ -1,6 +1,7 @@
 """Cours des catégories de la page Marchés (Yahoo Finance via yfinance, gratuit).
 
-Lit : data/marches/*.json (ETF et sociétés de chaque catégorie), data/market.json (dernier état connu)
+Lit : data/marches/*.json (ETF et sociétés décrits à la main), data/catalogue.json (indices complets, niveau allégé),
+      data/market.json (dernier état connu)
 Écrit : data/market.json — par valeur : dernière clôture, performances (1 jour, 1 semaine, 1 mois, depuis janvier,
         1 an, 5 ans), 52 clôtures hebdomadaires ; embarqué dans la page.
         docs/charts/<valeur>.json — 400 dernières séances + clôtures hebdomadaires sur 5 ans ; chargé à la demande
@@ -54,24 +55,93 @@ def history(sym):
         return []
 
 
-def profile(sym, old):
-    """Fiche d'identité (secteur, effectifs, capitalisation, résumé en anglais) : relue au plus une fois par mois."""
-    if old and old.get("at", "") > (date.today() - timedelta(days=30)).isoformat():
+PV = 3  # version de la fiche : l'augmenter force une relecture de toutes les fiches
+INFO = {"sector": "sector", "industry": "industry", "country": "country", "city": "city", "employees": "fullTimeEmployees",
+        "mcap": "marketCap", "mcur": "currency", "fcur": "financialCurrency", "web": "website", "sum": "longBusinessSummary",
+        "pe": "trailingPE", "fpe": "forwardPE", "pb": "priceToBook", "dy": "dividendYield", "payout": "payoutRatio", "beta": "beta",
+        "rev": "totalRevenue", "revg": "revenueGrowth", "earng": "earningsGrowth", "margin": "profitMargins",
+        "opm": "operatingMargins", "roe": "returnOnEquity", "debt": "totalDebt", "cash": "totalCash", "fcf": "freeCashflow",
+        "target": "targetMeanPrice", "tlow": "targetLowPrice", "thigh": "targetHighPrice", "reco": "recommendationKey",
+        "nan": "numberOfAnalystOpinions", "ins": "heldPercentInsiders", "inst": "heldPercentInstitutions",
+        "exdiv": "exDividendDate", "nextres": "earningsTimestampStart", "family": "fundFamily", "assets": "totalAssets",
+        "ipo": "firstTradeDateMilliseconds"}
+
+
+def profile(sym, old, light=False):
+    """Fiche d'identité et chiffres clés (Yahoo) : relue au plus une fois par mois. Comptes annuels pour les sociétés."""
+    if old and old.get("v") == PV and old.get("at", "") > (date.today() - timedelta(days=30)).isoformat():
         return old
     try:
-        i = yf.Ticker(sym).info or {}
+        t = yf.Ticker(sym)
+        i = t.info or {}
     except Exception as e:
         print(f"{sym} : fiche indisponible ({e})")
         return old
-    keep = {"sector": i.get("sector"), "industry": i.get("industry"), "country": i.get("country"), "employees": i.get("fullTimeEmployees"),
-            "mcap": i.get("marketCap"), "mcur": i.get("currency"), "web": i.get("website"), "sum": i.get("longBusinessSummary"),
-            "pe": i.get("trailingPE"), "dy": i.get("dividendYield"), "family": i.get("fundFamily"), "assets": i.get("totalAssets")}
-    keep = {k: v for k, v in keep.items() if v not in (None, "")}
-    return {**keep, "at": date.today().isoformat()} if keep else old
+    keep = {k: i.get(src) for k, src in INFO.items()}
+    off = i.get("companyOfficers") or []
+    if off:
+        keep["ceo"] = f"{off[0].get('name', '')} ({off[0].get('title', '')})".strip()
+    keep = {k: v for k, v in keep.items() if v not in (None, "", "()")}
+    if keep.get("rev") and not light:
+        try:  # chiffre d'affaires et résultat net des derniers exercices
+            st = t.income_stmt
+            fin = []
+            for col in list(st.columns)[:5]:
+                rev = st.at["Total Revenue", col] if "Total Revenue" in st.index else None
+                ni = st.at["Net Income", col] if "Net Income" in st.index else None
+                if rev == rev and rev is not None:
+                    fin.append({"y": int(col.year), "rev": float(rev), "ni": float(ni) if ni == ni and ni is not None else None})
+            if fin:
+                keep["fin"] = sorted(fin, key=lambda x: x["y"])
+        except Exception as e:
+            print(f"{sym} : comptes indisponibles ({e})")
+    return {**keep, "at": date.today().isoformat(), "v": PV} if keep else old
 
 
-def pct(last, ref):
-    return round((last / ref - 1) * 100, 2) if ref else None
+RSS = "https://news.google.com/rss/search?q={q}&hl=fr&gl=FR&ceid=FR:fr"
+
+
+def headlines(name):
+    """Six derniers titres de presse en français (flux Google Actualités)."""
+    import urllib.parse
+    import urllib.request
+    import xml.etree.ElementTree as ET
+    from email.utils import parsedate_to_datetime
+    url = RSS.format(q=urllib.parse.quote(f'"{name}" action OR bourse OR résultats when:30d'))
+    root = ET.fromstring(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read())
+    items = []
+    for it in root.iter("item"):
+        title = it.findtext("title", "").rsplit(" - ", 1)
+        try:
+            d = parsedate_to_datetime(it.findtext("pubDate", "")).strftime("%Y-%m-%d")
+        except Exception:
+            d = ""
+        items.append({"t": title[0].strip(), "s": it.findtext("source") or (title[1] if len(title) > 1 else ""), "d": d, "u": it.findtext("link", "")})
+    return sorted(items, key=lambda x: x["d"], reverse=True)[:6]
+
+
+def batch(tks):
+    """Clôtures de nombreuses valeurs en peu de requêtes (lots de 80). Valeur -> série, absente si rien n'est revenu."""
+    got = {}
+    for k in range(0, len(tks), 80):
+        chunk = tks[k:k + 80]
+        try:
+            df = yf.download(chunk, period="5y", interval="1d", auto_adjust=False, group_by="ticker", threads=True, progress=False)
+        except Exception as e:
+            print(f"lot {k} : échec ({e})")
+            continue
+        for tk in chunk:
+            try:
+                c = (df[tk]["Close"] if len(chunk) > 1 else df["Close"]).dropna()
+                if hasattr(c, "columns"):
+                    c = c.iloc[:, 0]
+                if len(c) >= 2:
+                    got[tk] = c
+            except Exception:
+                pass
+        print(f"lot {k} : {len(got)} valeurs reçues au total")
+        time.sleep(1)
+    return got
 
 
 def main():
@@ -80,17 +150,47 @@ def main():
     CHARTS.mkdir(parents=True, exist_ok=True)
     PF = ROOT / "data" / "profiles.json"
     profiles = json.loads(PF.read_text(encoding="utf-8")) if PF.exists() else {}
-    for tk, alts in tickers().items():
-        src, close = tk, history(tk)
-        for alt in alts:
+    curated = tickers()
+    names = {}
+    for p in sorted((ROOT / "data" / "marches").glob("*.json")):
+        for it in json.loads(p.read_text(encoding="utf-8")).get("companies", []):
+            if "=" not in it["tk"] and not it["tk"].endswith("-EUR"):
+                names.setdefault(it["tk"], it["name"])
+    NW = ROOT / "data" / "headlines.json"
+    news = json.loads(NW.read_text(encoding="utf-8")) if NW.exists() else {}
+    news_fail, stale = 0, (date.today() - timedelta(days=2)).isoformat()
+    CAT = ROOT / "data" / "catalogue.json"
+    light = [i["tk"] for i in json.loads(CAT.read_text(encoding="utf-8"))["items"]] if CAT.exists() else []
+    light = [t for t in light if t not in curated]
+    closes = batch(list(curated) + light)
+    new_profiles, fails = 0, 0
+    for tk in list(curated) + light:
+        full = tk in curated
+        src, close = tk, closes.get(tk, [])
+        if len(close) < 2 and full:
+            close = history(tk)
+        for alt in curated.get(tk, []):
             if len(close) >= 2:
                 break
             src, close = alt, history(alt)
         if len(close) < 2:
-            print(f"{tk} : aucune donnée")
             missing.append(tk)
             continue
-        close.index = close.index.tz_localize(None)
+        close.index = close.index.tz_localize(None) if close.index.tz is not None else close.index
+        # Fiche d'identité : toujours pour les valeurs décrites à la main ; par tranches de 300 nouvelles pour le catalogue
+        pf = profiles.get(tk)
+        if full or pf or (new_profiles < 300 and fails < 15):
+            fresh = profile(src, pf, light=not full)
+            if fresh is not pf:
+                new_profiles += 1
+                fails = 0 if fresh else fails + 1
+                time.sleep(0.1)
+            pf = fresh
+        if pf:
+            profiles[tk] = pf
+        cur = (pf or {}).get("mcur") or currency(src)
+        if cur == "USX":  # contrats agricoles américains cotés en cents : ramenés en dollars
+            close, cur = close / 100, "USD"
         last, d = float(close.iloc[-1]), close.index[-1]
 
         def at(day):  # dernière clôture à cette date ou avant
@@ -100,37 +200,46 @@ def main():
         five = float(close.iloc[0]) if (d - close.index[0]).days > 1750 else None  # 5 ans si l'historique les couvre
         weekly = close.resample("W-FRI").last().dropna()
         T[tk] = {
-            "cur": currency(tk), "l": round(last, 4), "d": d.strftime("%Y-%m-%d"),
+            "cur": cur, "l": round(last, 4), "d": d.strftime("%Y-%m-%d"),
             "p": {"d1": pct(last, float(close.iloc[-2])), "w1": pct(last, at(d - timedelta(days=7))),
                   "m1": pct(last, at(d - timedelta(days=30))), "ytd": pct(last, at(d.replace(month=1, day=1) - timedelta(days=1))),
                   "y1": pct(last, at(d - timedelta(days=365))), "y5": pct(last, five)},
             "hi": round(float(close.tail(252).max()), 4), "lo": round(float(close.tail(252).min()), 4),
-            "w": [round(float(v), 4) for v in weekly.tail(53)],
         }
+        if full:  # série hebdomadaire embarquée : secours du graphique quand le fichier n'est pas joignable
+            T[tk]["w"] = [round(float(v), 4) for v in weekly.tail(53)]
         if src != tk:
             T[tk]["src"] = src
-        pf = profile(src, profiles.get(tk))
-        if pf:
-            profiles[tk] = pf
-            if pf.get("mcur"):  # devise réelle de cotation, plus sûre que celle déduite du suffixe
-                T[tk]["cur"] = pf["mcur"]
-            if pf.get("mcap"):
-                T[tk]["mc"], T[tk]["mcur"] = pf["mcap"], pf.get("mcur")
-        daily = close.tail(400)
+        if pf and pf.get("mcap"):
+            T[tk]["mc"], T[tk]["mcur"] = pf["mcap"], pf.get("mcur")
+        if pf and pf.get("web"):
+            T[tk]["web"] = re.sub(r"^https?://(www\.)?", "", pf["web"]).split("/")[0]
+        if tk in names and news_fail < 10 and news.get(tk, {}).get("at", "") < stale:
+            try:
+                news[tk] = {"at": date.today().isoformat(), "items": headlines(names[tk])}
+                news_fail = 0
+            except Exception as e:
+                news_fail += 1
+                print(f"{tk} : titres indisponibles ({e})")
+            time.sleep(0.2)
+        daily = close.tail(400 if full else 130)
         older = weekly[weekly.index < daily.index[0]]
         (CHARTS / f"{safe(tk)}.json").write_text(json.dumps({
-            "t": tk, "cur": T[tk]["cur"], "info": {k: v for k, v in (profiles.get(tk) or {}).items() if k != "at"},
+            "t": tk, "cur": cur, "info": {k: v for k, v in (pf or {}).items() if k not in ("at", "v")}, "news": news.get(tk, {}).get("items", []),
             "wd": [x.strftime("%Y-%m-%d") for x in older.index], "wc": [round(float(v), 4) for v in older],
             "d": [x.strftime("%Y-%m-%d") for x in daily.index], "c": [round(float(v), 4) for v in daily],
         }, separators=(",", ":")), encoding="utf-8")
-        print(f"{tk} : {T[tk]['l']} {T[tk]['cur']} au {T[tk]['d']}")
-        time.sleep(0.15)
-    PF.write_text(json.dumps(profiles, ensure_ascii=False, indent=1), encoding="utf-8")
+    wanted = set(curated) | set(light)
+    for tk in [t for t in T if t not in wanted]:  # valeur sortie des listes : on ne la garde pas dans la page
+        del T[tk]
+    PF.write_text(json.dumps(profiles, ensure_ascii=False, indent=0), encoding="utf-8")
+    NW.write_text(json.dumps(news, ensure_ascii=False, indent=0), encoding="utf-8")
     out["updated"] = date.today().isoformat()
-    out["missing"] = missing
+    out["missing"] = [t for t in missing if t in curated]
+    out["missing_catalogue"] = [t for t in missing if t not in curated]
     out["note"] = "Généré par scripts/fetch_market.py (Yahoo Finance via yfinance). Clôtures non ajustées des dividendes, en devise de cotation."
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"{len(T)} valeurs, {len(missing)} introuvables : {missing}")
+    print(f"{len(T)} valeurs ; introuvables : {len(out['missing'])} décrites à la main {out['missing']}, {len(out['missing_catalogue'])} du catalogue ; {new_profiles} fiches relues")
 
 
 if __name__ == "__main__":
