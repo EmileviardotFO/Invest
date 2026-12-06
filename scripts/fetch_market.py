@@ -71,7 +71,7 @@ INFO = {"sector": "sector", "industry": "industry", "country": "country", "city"
         "ipo": "firstTradeDateMilliseconds"}
 
 
-SEC_UA = {"User-Agent": "Invest Outlook research (invest-outlook@users.noreply.github.com)"}
+SEC_UA = {"User-Agent": "InvestOutlook invest-outlook@users.noreply.github.com", "Accept-Encoding": "identity"}
 _SEC = {}
 
 
