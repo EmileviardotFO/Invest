@@ -77,6 +77,9 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   ticker du pipeline, liste `tickers` collectée par `fetch_prices.py`) ou saisis à la main avec leur date ; `alerts` =
   seuils notifiés par `check_alerts.py`. Flux ETF, liquidations, levier, Fed : pas de source gratuite fiable, saisie.
 - Fiche secteur : graphique du cours en barres (30 jours, 1 an, 5 ans) quand une tuile a un champ `live`.
+- `#/douane` : droits de douane américains depuis `data/themes/douane.json` (par pays, par produit, chronologie,
+  réactions passées, attentes, effet par poche, bénéficiaires). Les lignes détenues sont repérées dans le navigateur
+  (ISIN de `impacts.rows`), jamais écrites dans le dépôt. Mise à jour manuelle après chaque étape (auditions, décision).
 - Bouton « Creuser » (`digBtn(sujet, faits)`) : lien `claude.ai/new?q=…` qui ouvre une recherche approfondie avec le
   contexte public de la page (jamais le portefeuille). Fonctionne aussi sur GitHub Pages. Bloc `holders` des fiches
   secteur : grands détenteurs, statut tient / plie / sous pression.

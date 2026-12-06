@@ -1,0 +1,427 @@
+{
+ "id": "douane",
+ "name": "Droits de douane",
+ "updated": "2026-12-06",
+ "eyebrow": "États-Unis · commerce mondial · effet sur les placements",
+ "headline": "Une nouvelle vague est proposée sur 14 économies, mais rien n'entre en vigueur avant fin janvier 2027, et elle remplace en grande partie les droits annulés par la Cour suprême : le choc attendu est modeste, le vrai canal passe par l'inflation et la Fed.",
+ "insight": [
+  {
+   "dir": "flat",
+   "text": "Deux étages à distinguer : des droits par produit déjà en vigueur (acier, aluminium et cuivre à 50 %, automobiles et puces à 25 %), et des droits par pays seulement proposés le 25 novembre (15 à 35 %)."
+  },
+  {
+   "dir": "down",
+   "text": "Les taux proposés s'entendent le plus souvent « nets » des droits existants : ils ne s'ajoutent pas entièrement. Goldman Sachs chiffre le passage du taux moyen américain de 7,8 % à 9,2 %."
+  },
+  {
+   "dir": "down",
+   "text": "Le risque pour vos placements passe moins par les bénéfices des entreprises que par l'inflation : elle est à 3,8 % et la Fed remonte déjà ses taux."
+  },
+  {
+   "dir": "up",
+   "text": "Le marché réagit de moins en moins : −10,5 % en deux jours en avril 2025, −0,3 % en clôture le 25 novembre 2026. Les annonces sont désormais lues comme une position de négociation."
+  }
+ ],
+ "tiles": [
+  {
+   "l": "Économies visées",
+   "v": "14",
+   "s": "dont Chine, UE, Japon, Inde"
+  },
+  {
+   "l": "Taux proposés",
+   "v": "15 à 35 %",
+   "s": "jusqu'à 40 % pour la Chine"
+  },
+  {
+   "l": "Taux moyen américain",
+   "v": "7,8 → 9,2 %",
+   "s": "estimation Goldman Sachs"
+  },
+  {
+   "l": "Part des importations",
+   "v": "≈ 60 %",
+   "s": "couvertes par la proposition"
+  },
+  {
+   "l": "Prochaine étape",
+   "v": "5 janv. 2027",
+   "s": "fin des commentaires, auditions le 25"
+  }
+ ],
+ "countries": {
+  "title": "Par pays : les droits proposés le 25 novembre",
+  "unit": "% maximum proposé · pas encore en vigueur",
+  "rows": [
+   {
+    "n": "Vietnam",
+    "v": 35,
+    "sub": "20 % en cas d'accord commercial"
+   },
+   {
+    "n": "Inde",
+    "v": 25,
+    "sub": "17 % en cas d'accord"
+   },
+   {
+    "n": "Chine",
+    "v": 20,
+    "sub": "s'ajoute aux droits existants ; 10 % sur certains produits ; jusqu'à 40 % sinon"
+   },
+   {
+    "n": "Singapour",
+    "v": 20,
+    "sub": "10 % en cas d'accord"
+   },
+   {
+    "n": "Bangladesh",
+    "v": 18,
+    "sub": "jusqu'à 20 % si les engagements sont jugés insuffisants"
+   },
+   {
+    "n": "Cambodge, Indonésie, Malaisie, Thaïlande",
+    "v": 18,
+    "sub": "jusqu'à 25 % sinon"
+   },
+   {
+    "n": "Union européenne",
+    "v": 15,
+    "sub": "net des droits existants ; fin prévue le 1er déc. 2028 ; jusqu'à 20 % sinon"
+   },
+   {
+    "n": "Japon, Suisse",
+    "v": 15,
+    "sub": "jusqu'à 20 % sinon"
+   },
+   {
+    "n": "Corée du Sud, Taïwan",
+    "v": 15,
+    "sub": "jusqu'à 25 % sinon"
+   }
+  ],
+  "reading": "Chaque pays a son propre avis, son taux et sa liste de produits exemptés. Le Mexique et la Norvège faisaient partie de l'enquête mais sont exclus pour l'instant : leurs dossiers restent ouverts. Depuis juillet 2026, environ 60 partenaires paient déjà 10 à 12,5 % au titre d'une autre procédure ; les nouveaux taux les incluent.",
+  "note": "Les listes d'exemptions par pays ne sont pas reprises ici : elles tiennent en 14 avis distincts et peuvent changer après les auditions."
+ },
+ "products": {
+  "title": "Par produit : les droits déjà en vigueur",
+  "unit": "% · tous pays, sauf accords particuliers",
+  "rows": [
+   {
+    "n": "Médicaments brevetés",
+    "v": 100,
+    "sub": "taux par défaut depuis le 31 juillet 2026 ; paliers plus bas selon pays et sociétés"
+   },
+   {
+    "n": "Acier",
+    "v": 50,
+    "sub": "25 % pour le Royaume-Uni"
+   },
+   {
+    "n": "Aluminium",
+    "v": 50,
+    "sub": "200 % pour l'aluminium russe"
+   },
+   {
+    "n": "Cuivre",
+    "v": 50,
+    "sub": "sur la plupart des produits ; 25 % sur une liste réduite"
+   },
+   {
+    "n": "Produits dérivés contenant ces métaux",
+    "v": 25,
+    "sub": "10 % si le métal est d'origine américaine"
+   },
+   {
+    "n": "Automobiles et pièces",
+    "v": 25,
+    "sub": "depuis avril 2025"
+   },
+   {
+    "n": "Camions",
+    "v": 25,
+    "sub": "autobus : 10 %"
+   },
+   {
+    "n": "Semi-conducteurs",
+    "v": 25,
+    "sub": "depuis janvier 2026"
+   },
+   {
+    "n": "Bois et produits du bois",
+    "v": 25,
+    "sub": "de 10 à 25 % selon le produit"
+   },
+   {
+    "n": "Équipements industriels et de réseau électrique",
+    "v": 15,
+    "sub": "plafond transitoire jusqu'à fin 2027"
+   }
+  ],
+  "reading": "Ces droits par produit reposent sur la sécurité nationale et n'ont pas été touchés par la Cour suprême. Ils priment en général sur les droits par pays : un importateur d'acier paie 50 %, pas 50 % plus le taux du pays."
+ },
+ "timeline": [
+  {
+   "name": "2 avril 2025",
+   "tag": "« Liberation Day »",
+   "dir": "down",
+   "text": "Droits généralisés par pays, sur la base d'une loi d'urgence. Les marchés décrochent, puis rebondissent le 9 avril sur une pause de 90 jours."
+  },
+  {
+   "name": "20 février 2026",
+   "tag": "Cour suprême",
+   "dir": "up",
+   "text": "Par 6 voix contre 3, la Cour juge que cette loi d'urgence n'autorise pas de droits de douane. Environ 166 Md$ deviennent remboursables aux importateurs."
+  },
+  {
+   "name": "24 février au 24 juillet 2026",
+   "tag": "surtaxe de 10 %",
+   "dir": "flat",
+   "text": "Remplacement provisoire, limité à 150 jours par la loi, lui-même jugé illégal par un tribunal de commerce en mai."
+  },
+  {
+   "name": "23 juillet 2026",
+   "tag": "en vigueur",
+   "dir": "down",
+   "text": "Droits de 10 à 12,5 % sur environ 60 partenaires, au titre d'une enquête sur le travail forcé. 25 États américains les contestent en justice depuis août."
+  },
+  {
+   "name": "25 novembre 2026",
+   "tag": "proposition",
+   "dir": "down",
+   "text": "Après huit mois d'enquête sur les « surcapacités industrielles », 14 économies sont visées. C'est un avis d'intention, sans date d'effet."
+  },
+  {
+   "name": "Janvier 2027",
+   "tag": "à venir",
+   "dir": "flat",
+   "text": "Commentaires jusqu'au 5, auditions à partir du 25. La fois précédente, 51 jours ont séparé la proposition de la décision finale."
+  }
+ ],
+ "history": {
+  "title": "Ce qu'ont fait les marchés aux annonces précédentes",
+  "unit": "variation en %",
+  "rows": [
+   {
+    "n": "S&P 500, 3 et 4 avril 2025",
+    "v": -10.5,
+    "sub": "deux séances après le « Liberation Day »"
+   },
+   {
+    "n": "Bitcoin, début avril 2025",
+    "v": -12,
+    "sub": "de l'annonce au 7 avril"
+   },
+   {
+    "n": "S&P 500, 9 avril 2025",
+    "v": 9.5,
+    "sub": "pause de 90 jours : meilleure séance depuis 2008"
+   },
+   {
+    "n": "Bitcoin, 10 octobre 2025",
+    "v": -8,
+    "sub": "menace de 100 % sur la Chine, liquidations record"
+   },
+   {
+    "n": "S&P 500, 10 octobre 2025",
+    "v": -2.7,
+    "sub": "même annonce"
+   },
+   {
+    "n": "S&P 500, 25 novembre 2026",
+    "v": -0.3,
+    "sub": "en clôture ; −3,2 % au plus bas de la séance"
+   }
+  ],
+  "reading": "Trois leçons. Les chutes viennent à l'annonce, pas à l'entrée en vigueur. Elles se réduisent à chaque épisode. Et les rebonds sur une pause ou un accord sont aussi violents que les chutes : vendre après l'annonce a été, jusqu'ici, la mauvaise décision."
+ },
+ "forecast": {
+  "title": "Ce qu'en attendent les économistes",
+  "items": [
+   {
+    "dir": "flat",
+    "text": "Goldman Sachs : le taux moyen passerait de 7,8 % à 9,2 %, avec un effet supplémentaire « très faible » sur l'inflation. JPMorgan va dans le même sens."
+   },
+   {
+    "dir": "down",
+    "text": "Fed de New York : les droits de douane avaient déjà ajouté 2,9 points à l'inflation des biens en février 2026. Les prix ne redescendent pas aussi vite qu'ils montent."
+   },
+   {
+    "dir": "down",
+    "text": "Règle de Goldman Sachs : 5 points de droits en plus retirent 1 à 2 % aux bénéfices du S&P 500. Appliquée à +1,4 point, cela donne 0,3 à 0,6 % : peu. (Calcul de la plateforme à partir de cette règle.)"
+   },
+   {
+    "dir": "down",
+    "text": "Le contexte aggrave la lecture : inflation à 3,8 % en octobre, hausse de taux attendue le 9 décembre. Toute hausse de prix supplémentaire arrive au mauvais moment."
+   },
+   {
+    "dir": "up",
+    "text": "Cette fois la base juridique est plus solide que celle annulée en février : les droits ont plus de chances de durer, mais aussi d'être négociés pays par pays avant leur entrée en vigueur."
+   }
+  ]
+ },
+ "impacts": {
+  "title": "Effet sur vos poches",
+  "note": "Les lignes détenues sont lues dans votre navigateur ; rien n'est envoyé ni enregistré dans le site.",
+  "rows": [
+   {
+    "who": "ETF S&P 500",
+    "level": "modéré",
+    "dir": "down",
+    "isins": [
+     "IE00BFMXXD54",
+     "IE00B5BMR087",
+     "FR0011871128"
+    ],
+    "why": "Effet direct faible sur les bénéfices. Le risque est indirect : inflation, donc taux plus hauts, donc valorisations sous pression. 28 % du chiffre d'affaires de l'indice vient de l'étranger et s'expose aux ripostes.",
+    "watch": "Décision finale après le 25 janvier ; ripostes de l'UE et de la Chine"
+   },
+   {
+    "who": "Schneider Electric",
+    "level": "modéré",
+    "dir": "flat",
+    "isins": [
+     "FR0000121972"
+    ],
+    "why": "Société européenne visée par les 15 % sur l'UE, mais le plafond transitoire de 15 % sur les équipements de réseau électrique court jusqu'à fin 2027, et le groupe produit en partie aux États-Unis. La part réellement importée reste à vérifier dans ses résultats.",
+    "watch": "Résultats annuels : part produite localement, hausses de prix passées aux clients"
+   },
+   {
+    "who": "ETF intelligence artificielle",
+    "level": "modéré",
+    "dir": "down",
+    "isins": [
+     "IE00BGV5VN51"
+    ],
+    "why": "Les puces paient déjà 25 %. Taïwan et la Corée du Sud, d'où viennent les composants, sont visés à 15 %, 25 % sans accord.",
+    "watch": "Exemptions sur les semi-conducteurs dans les avis Taïwan et Corée"
+   },
+   {
+    "who": "Bitcoin",
+    "level": "indirect",
+    "dir": "down",
+    "isins": [
+     "BTC"
+    ],
+    "why": "Aucun droit ne le touche, mais il a perdu 12 % en avril 2025 et 8 % en octobre 2025 sur des annonces douanières : il réagit comme un actif risqué, amplifié par le levier.",
+    "watch": "Voir le tableau de veille bitcoin"
+   },
+   {
+    "who": "Saumon (Bakkafrost, Mowi, SalMar)",
+    "level": "à surveiller",
+    "dir": "flat",
+    "isins": [
+     "FO0000000179"
+    ],
+    "why": "La Norvège faisait partie de l'enquête et n'est exclue que provisoirement. Les États-Unis sont un débouché important pour le saumon frais. Le traitement des Féroé n'apparaît pas dans les sources consultées.",
+    "watch": "Suite du dossier Norvège ; statut des Féroé à vérifier"
+   },
+   {
+    "who": "Cuivre et minières",
+    "level": "déjà dans les cours",
+    "dir": "flat",
+    "isins": [],
+    "why": "Le cuivre paie 50 % à l'entrée aux États-Unis, ce qui crée un écart de prix entre New York et Londres. Un ralentissement du commerce mondial pèserait sur la demande.",
+    "watch": "Voir la fiche cuivre"
+   },
+   {
+    "who": "ETF dividendes monde",
+    "level": "faible",
+    "dir": "flat",
+    "isins": [
+     "IE00B8GKDB10"
+    ],
+    "why": "Portefeuille très diversifié, peu concentré sur les exportateurs vers les États-Unis.",
+    "watch": "Rien de spécifique"
+   },
+   {
+    "who": "Obligations longues en dollars",
+    "level": "modéré",
+    "dir": "down",
+    "bonds": true,
+    "isins": [],
+    "why": "Plus d'inflation veut dire des taux plus hauts, et le prix d'une obligation longue baisse quand les taux montent. L'effet est d'autant plus fort que l'échéance est lointaine.",
+    "watch": "Taux américain à 10 ans ; décision de la Fed du 9 décembre"
+   }
+  ]
+ },
+ "winners": {
+  "title": "Qui pourrait en bénéficier ?",
+  "intro": "Sociétés américaines qui produisent sur place et vendent sur place : les droits renchérissent leurs concurrents importés sans toucher leurs coûts. Ce sont des pistes à creuser, pas des recommandations ; plusieurs ont déjà beaucoup monté.",
+  "items": [
+   {
+    "name": "Nucor",
+    "ticker": "NUE",
+    "segment": "Acier",
+    "status": "à suivre",
+    "why": "Premier aciériste américain, fours électriques alimentés en ferraille locale. Carnet de commandes record après le passage de l'acier à 50 %.",
+    "risk": "Le titre avait déjà pris plus de 50 % en 2026 à fin août : une bonne part est dans le cours. Activité très cyclique."
+   },
+   {
+    "name": "Steel Dynamics",
+    "ticker": "STLD",
+    "segment": "Acier",
+    "status": "à suivre",
+    "why": "Même modèle que Nucor, production et clients américains.",
+    "risk": "Mêmes limites : cycle de la construction, valorisation."
+   },
+   {
+    "name": "Cleveland-Cliffs",
+    "ticker": "CLF",
+    "segment": "Acier pour l'automobile",
+    "status": "piège possible",
+    "why": "Premier fournisseur d'acier plat de l'automobile américaine, minerai intégré.",
+    "risk": "Plus endetté que Nucor, dépendant de la production automobile, elle-même pénalisée par les droits sur les pièces."
+   },
+   {
+    "name": "First Solar",
+    "ticker": "FSLR",
+    "segment": "Panneaux solaires",
+    "status": "à creuser",
+    "why": "Fabrique aux États-Unis face à des concurrents asiatiques visés (Vietnam, Malaisie, Thaïlande, Chine).",
+    "risk": "Dépend aussi des aides publiques au solaire, pas seulement des droits."
+   },
+   {
+    "name": "Intel",
+    "ticker": "INTC",
+    "segment": "Semi-conducteurs",
+    "status": "piège possible",
+    "why": "Usines américaines alors que les puces importées paient 25 %.",
+    "risk": "Le retard technologique pèse plus que l'avantage douanier ; l'essentiel des puces avancées vient encore de Taïwan."
+   },
+   {
+    "name": "PACCAR",
+    "ticker": "PCAR",
+    "segment": "Camions",
+    "status": "à creuser",
+    "why": "Assemblage en Amérique du Nord, camions importés taxés à 25 %.",
+    "risk": "Paie lui-même l'acier et l'aluminium plus cher ; cycle du transport routier."
+   },
+   {
+    "name": "Eaton",
+    "ticker": "ETN",
+    "segment": "Équipements électriques",
+    "status": "à creuser",
+    "why": "Concurrent américain de Schneider, porté par la relocalisation d'usines et les centres de données. Déjà suivi dans la plateforme.",
+    "risk": "Chaîne d'approvisionnement mondiale ; valorisation élevée."
+   },
+   {
+    "name": "Caterpillar, Deere",
+    "ticker": "CAT, DE",
+    "segment": "Machines",
+    "status": "à suivre",
+    "why": "Cités parmi les mieux placés grâce à leur production américaine.",
+    "risk": "Exportateurs : exposés aux ripostes étrangères et au coût des métaux."
+   }
+  ],
+  "losers": "À l'inverse, les perdants types sont les importateurs sans pouvoir de prix (distribution, habillement, électronique grand public), les constructeurs automobiles dépendants de pièces importées, et les exportateurs américains exposés aux ripostes."
+ },
+ "sources": [
+  "USTR (avis du 25 nov. 2026)",
+  "Legal 500, Sandler Travis, Flexport, Baker Donelson (taux par pays)",
+  "Shapiro, GingerControl (droits par produit)",
+  "American Bar Association (Cour suprême)",
+  "Marketplace, Goldman Sachs, JPMorgan, Fed de New York",
+  "Fortune, The Block, FXStreet, AP (réactions de marché)",
+  "MarketBeat, Benzinga, TipRanks (bénéficiaires)"
+ ]
+}
