@@ -25,6 +25,10 @@ CUR = {".PA": "EUR", ".DE": "EUR", ".AS": "EUR", ".MI": "EUR", ".HE": "EUR", ".B
        ".L": "GBp", ".ST": "SEK", ".OL": "NOK", ".CO": "DKK"}
 
 
+def pct(last, ref):
+    return round((last / ref - 1) * 100, 2) if ref else None
+
+
 def currency(tk):
     if tk.endswith("-EUR"):
         return "EUR"

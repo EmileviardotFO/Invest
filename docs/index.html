@@ -1159,7 +1159,7 @@ const pcell = (v, on) => `<td class="${cls(v)}${on ? '' : ' opt'}">${pct(v, 1)}<
 const perBar = (again) => `<div class="per" id="mper">${PERS.map(p => `<button data-p="${p[0]}" class="${mper() === p[0] ? 'on' : ''}">${p[1]}</button>`).join('')}</div>`;
 const bindPer = again => document.querySelectorAll('#mper button').forEach(b => b.onclick = () => { LS.set('io-mper', b.dataset.p); again(); });
 const median = a => { const s = a.filter(x => x != null).sort((x, y) => x - y); return s.length ? (s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2) : null; };
-function catItems(C) { const m = {}; [...C.companies, ...C.etfs].forEach(i => m[i.tk] = i); return m; }
+function catItems(C) { const m = {}; [...C.companies, ...C.etfs, ...catExtra(C.id)].forEach(i => m[i.tk] = allValues()[i.tk] || i); return m; }
 function marketsPage() {
   const I = S.marches.index, CATS = S.marches.cats, P = mper(), upd = (S.market || {}).updated;
   $('#main').innerHTML = header('Marchés', 'Invest Outlook') + `<div class="view hp">
@@ -1167,11 +1167,11 @@ function marketsPage() {
     <div class="chips" style="gap:8px"><a class="more" href="#/suivi">★ Mon suivi</a><a class="more" href="#/overview">Vue d'ensemble</a><a class="more" href="#/secteur/bitcoin">Bitcoin</a><a class="more" href="#/veille/bitcoin">Veille bitcoin</a><a class="more" href="#/douane">Droits de douane</a><a class="more" href="#/secteur/cuivre">Cuivre</a><a class="more" href="#/indice/SPX">S&amp;P 500</a><a class="more" href="#/opportunites">Opportunités</a></div></div>
   ${I.families.map(F => `<div><h3 class="r" style="margin:6px 4px 10px;font-size:15px;color:var(--sec);text-transform:uppercase;letter-spacing:.6px">${esc(F.name)}</h3><div class="grid3">${F.cats.map(c => {
     const C = CATS[c.id]; if (!C) return `<div class="card mcat soon"><b class="r" style="font-size:16px">${esc(c.name)}</b><small class="sec">à venir</small></div>`;
-    const rows = (C.companies.length ? C.companies : C.etfs).map(x => ({x, v: (mkT(x.tk) || {p: {}}).p[P]})).filter(r => r.v != null).sort((a, b) => b.v - a.v), med = median(rows.map(r => r.v));
+    const all = [...C.companies, ...catExtra(c.id)], rows = (all.length ? all : C.etfs).map(x => ({x, v: (mkT(x.tk) || {p: {}}).p[P]})).filter(r => r.v != null).sort((a, b) => b.v - a.v), med = median(rows.map(r => r.v));
     const dir = C.insight.dir;
     return `<a class="card mcat" href="#/marche/${c.id}"><div class="hd"><b class="r" style="font-size:16px">${esc(C.name)}</b><span class="ar ${dir}" style="flex:none">${dir === 'up' ? '▲' : dir === 'down' ? '▼' : '■'}</span></div>
       <div class="r ${cls(med)}" style="font:800 28px/1.1 var(--tight)">${rows.length ? pct(med, 1) : '—'}</div>
-      <small class="sec">${rows.length ? (C.companies.length ? C.companies.length + ' valeurs · ' : '') + C.etfs.length + ' ETF' : 'Cours au prochain passage du pipeline'}</small>
+      <small class="sec">${rows.length ? (all.length ? all.length + ' valeurs · ' : '') + C.etfs.length + ' ETF' : 'Cours au prochain passage du pipeline'}</small>
       ${rows.length ? `<div style="font-size:12px;line-height:1.5"><span class="up">▲ ${esc(rows[0].x.name)} ${pct(rows[0].v, 0)}</span><br><span class="down">▼ ${esc(rows[rows.length - 1].x.name)} ${pct(rows[rows.length - 1].v, 0)}</span></div>` : ''}
       <p style="margin:0;font-size:12.5px;line-height:1.45;color:var(--sec)">${esc(C.insight.headline)}</p></a>`; }).join('')}</div></div>`).join('')}
   <p class="note" style="text-align:center">Top et flop sont calculés parmi les sociétés suivies dans chaque catégorie, pas sur le marché entier. Pas un conseil en investissement.</p></div>`;
@@ -1183,7 +1183,9 @@ function analysesOf(tk) { return [...((S.analyses || {})[tk] || []).map(a => ({.
 function saveNote(tk, txt) { const N = getNotes(); (N[tk] = N[tk] || []).push({d: new Date().toISOString().slice(0, 10), s: txt.trim().replace(/\s+\n/g, '\n').slice(0, 1800)}); LS.set('io-notes', N); }
 function delNote(tk, d, s) { const N = getNotes(); N[tk] = (N[tk] || []).filter(a => !(a.d === d && a.s === s)); if (!N[tk].length) delete N[tk]; LS.set('io-notes', N); }
 let ALLV = null;
-function allValues() { if (!ALLV) { ALLV = {}; Object.values(S.marches.cats).forEach(C => [...C.companies, ...C.etfs].forEach(i => { if (!ALLV[i.tk]) ALLV[i.tk] = {...i, cat: C.id, catName: C.name}; })); } return ALLV; }
+function allValues() { if (!ALLV) { ALLV = {}; Object.values(S.marches.cats).forEach(C => [...C.companies, ...C.etfs].forEach(i => { if (!ALLV[i.tk]) ALLV[i.tk] = {...i, cat: C.id, catName: C.name}; }));
+  (S.catalogue || []).forEach(i => { const m = mkT(i.tk); if (m && !ALLV[i.tk]) ALLV[i.tk] = {...i, domain: m.web, catName: (S.marches.cats[i.cat] || {}).name || '', light: 1}; }); } return ALLV; }
+const catExtra = id => Object.values(allValues()).filter(v => v.light && v.cat === id);
 const LISTS0 = [{id: 'lt', name: 'Long terme', items: []}, {id: 'ct', name: 'Court terme', items: []}, {id: 'div', name: 'Dividendes', items: []}];
 const getLists = () => LS.get('io-lists', LISTS0), saveLists = L => LS.set('io-lists', L);
 const followed = tk => getLists().some(l => l.items.some(i => i.tk === tk));
@@ -1211,12 +1213,13 @@ let MSORT = null;
 function marketPage(id, open) {
   const C = (S.marches.cats || {})[id]; if (!C) return notFound();
   const P = mper(), PL = PERS.find(p => p[0] === P)[1], sortK = MSORT || P, arrow = d => d === 'up' ? '▲' : d === 'down' ? '▼' : '■';
-  const val = (x, k) => (mkT(x.tk) || {p: {}}).p[k], have = (C.companies.length ? C.companies : C.etfs).filter(x => val(x, P) != null).sort((a, b) => val(b, P) - val(a, P)), items = catItems(C);
+  const val = (x, k) => (mkT(x.tk) || {p: {}}).p[k], actors = [...C.companies, ...catExtra(id)], have = (actors.length ? actors : C.etfs).filter(x => val(x, P) != null).sort((a, b) => val(b, P) - val(a, P)), items = catItems(C);
   const top = have.slice(0, 5), flop = have.slice(-5).reverse(), max = Math.max(1, ...have.map(x => Math.abs(val(x, P))));
-  const rk = x => `<div class="rk" data-tk="${esc(x.tk)}"><div class="nm">${logo(x)}<div style="min-width:0"><b>${esc(x.name)}</b><small><span class="sym">${esc(x.sym)}</span> ${esc(x.sub || x.isin || '')}</small></div></div><div class="t"><i style="width:${Math.abs(val(x, P)) / max * 100}%;background:var(--${val(x, P) >= 0 ? 'up' : 'down'})"></i></div><div class="v ${cls(val(x, P))}">${pct(val(x, P), 1)}</div></div>`;
+  const rk = x => `<div class="rk" data-tk="${esc(x.tk)}"><div class="nm">${logo(ix[x.tk] || x)}<div style="min-width:0"><b>${esc(x.name)}</b><small><span class="sym">${esc(x.sym)}</span> ${esc(x.sub || x.isin || '')}</small></div></div><div class="t"><i style="width:${Math.abs(val(x, P)) / max * 100}%;background:var(--${val(x, P) >= 0 ? 'up' : 'down'})"></i></div><div class="v ${cls(val(x, P))}">${pct(val(x, P), 1)}</div></div>`;
   const th = (k, l, opt) => `<th data-k="${k}" class="${sortK === k ? 'on' : ''}${opt ? ' opt' : ''}">${l}${sortK === k ? ' ▾' : ''}</th>`;
-  const srt = [...C.companies].sort((a, b) => sortK === 'name' ? a.name.localeCompare(b.name) : (val(b, sortK) ?? -1e9) - (val(a, sortK) ?? -1e9));
+  const srt = [...actors].sort((a, b) => sortK === 'name' ? a.name.localeCompare(b.name) : (val(b, sortK) ?? -1e9) - (val(a, sortK) ?? -1e9));
   const missing = [...C.etfs, ...C.companies].filter(x => !mkT(x.tk)).length;
+  const ix = allValues();
   $('#main').innerHTML = header(esc(C.name), 'Marchés') + `<div class="view hp">
   <div class="insight" style="flex:none"><span class="eye">${C.insight.kind === 'reperes' ? 'Repères du secteur · actualité à venir dans l\'édition mensuelle' : 'Insight · ' + dfr(C.updated)}</span><h2 class="r" style="font-size:21px">${esc(C.insight.headline)}</h2>
     <ul class="pts">${C.insight.points.map(p => `<li><span class="ar ${p.dir}">${arrow(p.dir)}</span><span>${esc(p.text)}</span></li>`).join('')}</ul>
@@ -1228,8 +1231,8 @@ function marketPage(id, open) {
     <div class="card"><div class="hd"><h3 style="font-size:19px" class="down">Flop 5</h3><span class="note">${PL}</span></div>${flop.length ? flop.map(rk).join('') : '<p class="note">Cours au prochain passage du pipeline.</p>'}</div></div>
   ${!C.basket.length ? '' : `<div class="card" style="display:flex;flex-direction:column;gap:12px"><div class="hd"><h3 style="font-size:19px">Panier à suivre</h3><span class="note">cinq pistes à creuser, pas des recommandations</span></div>
     <div class="grid3">${C.basket.map(b => { const x = items[b.tk] || {name: b.tk, sym: b.tk}, m = mkT(b.tk); return `<div class="card" style="background:rgba(255,255,255,.5);display:flex;flex-direction:column;gap:7px"><div class="hd"><div class="nm" data-tk="${esc(b.tk)}" style="cursor:pointer">${logo(x, 32)}<div style="min-width:0"><b>${esc(x.name)}</b><small><span class="sym">${esc(x.sym)}</span> ${esc(x.pays || '')}</small></div></div><span class="${cls(val(x, P))}" style="font:800 15px var(--tight)">${pct(val(x, P), 1)}</span></div>${m ? `<small class="sec">${nf(m.l, 2)} ${curS(m.cur)} · ${PL.toLowerCase()}</small>` : ''}<p style="margin:0;font-size:13px;line-height:1.5"><b class="up">Pourquoi :</b> ${esc(b.why)}</p><p style="margin:0;font-size:13px;line-height:1.5"><b class="down">Risque :</b> ${esc(b.risk)}</p><div class="chips" style="margin-top:auto"><button class="more" data-tk="${esc(b.tk)}" style="border:0;cursor:pointer">Graphique</button>${digBtn(x.name + ' (' + x.sym + ')', b.why + ' Risque : ' + b.risk, null, x.etf ? 'etf' : 'societe')}</div></div>`; }).join('')}</div></div>`}
-  ${!C.companies.length ? '' : `<div class="card"><div class="hd"><h3 style="font-size:19px">Tous les acteurs suivis</h3><span class="note">${C.companies.length} valeurs · touchez une ligne pour le graphique, un en-tête pour trier</span></div>
-    <div style="overflow-x:auto"><table class="mk-t" id="mk-all"><thead><tr>${th('name', 'Société')}<th class="opt">Cours</th>${PERS.map(p => th(p[0], p[1], p[0] !== P && p[0] !== sortK)).join('')}</tr></thead><tbody>${srt.map(x => { const m = mkT(x.tk) || {p: {}}; return `<tr class="lk" data-tk="${esc(x.tk)}"><td><div class="nm">${logo(x)}<div style="min-width:0"><b>${followed(x.tk) ? '★ ' : ''}${esc(x.name)}</b><small><span class="sym">${esc(x.sym)}</span> ${esc(x.pays)} · ${esc(x.sub)}</small></div></div></td><td class="opt">${m.l != null ? nf(m.l, 2) + ' ' + curS(m.cur) : '—'}</td>${PERS.map(p => pcell(m.p[p[0]], p[0] === P || p[0] === sortK)).join('')}</tr>`; }).join('')}</tbody></table></div>
+  ${!actors.length ? '' : `<div class="card"><div class="hd"><h3 style="font-size:19px">Tous les acteurs</h3><span class="note">${actors.length} valeurs${actors.length > C.companies.length ? ', dont ' + (actors.length - C.companies.length) + ' issues des indices S&P 500 et STOXX Europe 600' : ''} · touchez une ligne pour le graphique, un en-tête pour trier</span></div>
+    <div style="overflow-x:auto"><table class="mk-t" id="mk-all"><thead><tr>${th('name', 'Société')}<th class="opt">Cours</th>${PERS.map(p => th(p[0], p[1], p[0] !== P && p[0] !== sortK)).join('')}</tr></thead><tbody>${srt.map(x => { const m = mkT(x.tk) || {p: {}}; return `<tr class="lk" data-tk="${esc(x.tk)}"><td><div class="nm">${logo(ix[x.tk] || x)}<div style="min-width:0"><b>${followed(x.tk) ? '★ ' : ''}${esc(x.name)}</b><small><span class="sym">${esc(x.sym)}</span> ${esc(x.pays || '')} · ${esc(x.sub || '')}</small></div></div></td><td class="opt">${m.l != null ? nf(m.l, 2) + ' ' + curS(m.cur) : '—'}</td>${PERS.map(p => pcell(m.p[p[0]], p[0] === P || p[0] === sortK)).join('')}</tr>`; }).join('')}</tbody></table></div>
     </div>`}
   ${missing ? `<p class="note" style="margin:0;text-align:center">${missing} valeur${missing > 1 ? 's' : ''} sans cours pour l'instant.</p>` : ''}
   <p class="note" style="text-align:center">Performances en devise de cotation, hors dividendes. Frais des ETF à vérifier auprès de l'émetteur. Sources de l'insight : ${C.insight.sources.map(esc).join(' · ')}. Pas un conseil en investissement.</p></div>`;
@@ -1250,6 +1253,7 @@ async function openChart(it) {
     ${it.desc ? `<p style="margin:0;padding:12px 14px;border-radius:14px;background:var(--t-co);font-size:14px;line-height:1.55">${esc(it.desc)}</p>` : ''}
     <div class="st" id="cm-id"></div>
     <div id="cm-g"><p class="note">Chargement du graphique…</p></div><div class="st" id="cm-st"></div>
+    <div id="cm-more" style="display:flex;flex-direction:column;gap:12px"></div>
     <div id="cm-en"></div>
     <div><span class="note">Mes listes de suivi</span><div class="chips" id="cm-fl" style="margin-top:6px"></div></div>
     <div id="cm-an"></div>
@@ -1270,10 +1274,11 @@ async function openChart(it) {
   ident(null);
   $('#cm-x').onclick = () => closeChart();
   let pts = [], full = true;
-  try { const r = await fetch('charts/' + it.tk.replace(/[^A-Za-z0-9]/g, '_') + '.json'); if (!r.ok) throw 0; const j = await r.json(); if ($('#cm-id')) ident(j.info); pts = j.wd.map((d, i) => ({d, c: j.wc[i]})).concat(j.d.map((d, i) => ({d, c: j.c[i]}))); }
+  try { const r = await fetch('charts/' + it.tk.replace(/[^A-Za-z0-9]/g, '_') + '.json'); if (!r.ok) throw 0; const j = await r.json(); if ($('#cm-id')) { ident(j.info); window._cmj = j; } pts = j.wd.map((d, i) => ({d, c: j.wc[i]})).concat(j.d.map((d, i) => ({d, c: j.c[i]}))); }
   catch (e) { full = false; if (m && m.w) { const end = new Date(m.d + 'T00:00:00Z'); pts = m.w.map((c, i) => ({d: new Date(end - (m.w.length - 1 - i) * 6048e5).toISOString().slice(0, 10), c})); } }
   if ($('#cm').style.display === 'none') return;
   if (!pts.length) { $('#cm-g').innerHTML = '<p class="note">Pas encore de cours pour cette valeur : au prochain passage du pipeline.</p>'; return; }
+  enrichFiche(it, full ? window._cmj : null, pts, cur);
   const draw = n => {
     document.querySelectorAll('#cm-per button').forEach(b => { b.classList.toggle('on', +b.dataset.n === n); if (!full && +b.dataset.n > 366) b.style.display = 'none'; });
     const last = new Date(pts[pts.length - 1].d), from = new Date(last - n * 864e5).toISOString().slice(0, 10); let P = pts.filter(p => p.d >= from); if (P.length < 2) P = pts.slice(-2);
@@ -1297,6 +1302,58 @@ async function openChart(it) {
   };
   document.querySelectorAll('#cm-per button').forEach(b => b.onclick = () => draw(+b.dataset.n));
   draw(366);
+}
+/* Fiche détaillée : chiffres clés, comptes, parcours boursier, histoire (Wikipédia), détention, presse. Aucun appel payant. */
+const WIKI = {};
+async function wikiFacts(it) {
+  if (WIKI[it.tk]) return WIKI[it.tk];
+  const api = (host, q) => fetch(`https://${host}/w/api.php?format=json&origin=*&${q}`).then(r => r.json());
+  const out = {};
+  try {
+    let title = it.wiki;
+    if (!title) { const kind = /-EUR$/.test(it.tk) ? 'cryptomonnaie' : /=F$/.test(it.tk) ? 'matière première' : 'entreprise'; const sr = await api('fr.wikipedia.org', 'action=query&list=search&srlimit=1&srsearch=' + encodeURIComponent(it.name.replace(/\b(Inc\.?|Corp\.?|Corporation|plc|PLC|S\.?A\.?|SE|AG|N\.?V\.?|Company|Group|Holdings?|Ltd\.?|Co\.)\b/g, '').trim() + ' ' + kind)); title = ((sr.query || {}).search || [])[0] && sr.query.search[0].title; }
+    if (!title) return WIKI[it.tk] = out;
+    const pg = Object.values((await api('fr.wikipedia.org', 'action=query&prop=extracts|pageprops&exintro=1&explaintext=1&redirects=1&titles=' + encodeURIComponent(title))).query.pages)[0];
+    out.title = pg.title; out.text = (pg.extract || '').trim(); out.url = 'https://fr.wikipedia.org/wiki/' + encodeURIComponent(pg.title.replace(/ /g, '_'));
+    const q = pg.pageprops && pg.pageprops.wikibase_item;
+    if (q) { const cl = (await api('www.wikidata.org', 'action=wbgetentities&props=claims&ids=' + q)).entities[q].claims, ids = p => (cl[p] || []).map(c => c.mainsnak.datavalue && c.mainsnak.datavalue.value.id).filter(Boolean).slice(0, 4);
+      const t = cl.P571 && cl.P571[0].mainsnak.datavalue; if (t) out.year = t.value.time.slice(1, 5);
+      const want = {fondateurs: ids('P112'), siege: ids('P159').slice(0, 1), dirigeant: ids('P169').slice(-1), parent: ids('P749'), proprietaires: ids('P127'), filiales: ids('P355')};
+      const all = [...new Set(Object.values(want).flat())];
+      if (all.length) { const lb = (await api('www.wikidata.org', 'action=wbgetentities&props=labels&languages=fr|en&ids=' + all.slice(0, 40).join('|'))).entities; Object.entries(want).forEach(([k, v]) => { const n = v.map(i => lb[i] && lb[i].labels && (lb[i].labels.fr || lb[i].labels.en || {}).value).filter(Boolean); if (n.length) out[k] = n; }); } }
+  } catch (e) { out.err = 1; }
+  return WIKI[it.tk] = out;
+}
+function enrichFiche(it, j, pts, cur) {
+  const box = $('#cm-more'); if (!box) return;
+  const I = (j && j.info) || {}, fc = curS(I.fcur || I.mcur || ''), sect = (t, h) => `<div><span class="note">${t}</span>${h}</div>`;
+  const big = (v, c) => (v < 0 ? '−' : '') + (Math.abs(v) >= 1e12 ? nf(Math.abs(v) / 1e12, 2) + ' billions ' : Math.abs(v) >= 1e9 ? nf(Math.abs(v) / 1e9, 1) + ' Md ' : nf(Math.abs(v) / 1e6, 0) + ' M ') + c;
+  const pc = (v, d = 1) => v == null ? null : pct(v * 100, d).replace('+', v > 0 ? '+' : '');
+  const RECO = {strong_buy: 'achat fort', buy: 'achat', hold: 'conserver', underperform: 'sous-performance', sell: 'vente', none: null};
+  const m = mkT(it.tk), tiles = [['Chiffre d\'affaires (12 mois)', I.rev ? big(I.rev, fc) : null], ['Croissance du chiffre d\'affaires', pc(I.revg)], ['Marge nette', I.margin != null ? nf(I.margin * 100, 1) + ' %' : null], ['Marge d\'exploitation', I.opm != null ? nf(I.opm * 100, 1) + ' %' : null],
+    ['Rentabilité des fonds propres', I.roe != null ? nf(I.roe * 100, 1) + ' %' : null], ['PER (12 mois / prévu)', I.pe ? nf(I.pe, 1) + '×' + (I.fpe ? ' / ' + nf(I.fpe, 1) + '×' : '') : null], ['Cours / actif net', I.pb ? nf(I.pb, 1) + '×' : null],
+    ['Dette nette', I.debt != null && I.cash != null ? big(I.debt - I.cash, fc) : null], ['Flux de trésorerie libre', I.fcf ? big(I.fcf, fc) : null], ['Dividende', I.dy ? nf(I.dy, 1) + ' %' + (I.payout ? ' · ' + nf(I.payout * 100, 0) + ' % du bénéfice' : '') : null],
+    ['Objectif moyen des analystes', I.target && m ? nf(I.target, 2) + ' ' + cur + ' (' + pct((I.target / m.l - 1) * 100, 0) + ')' : null], ['Fourchette des objectifs', I.tlow && I.thigh ? nf(I.tlow, 0) + ' à ' + nf(I.thigh, 0) + ' ' + cur : null], ['Avis des analystes', RECO[I.reco] ? RECO[I.reco] + (I.nan ? ' · ' + I.nan + ' analystes' : '') : null],
+    ['Sensibilité au marché (bêta)', I.beta ? nf(I.beta, 2) : null], ['Prochains résultats', I.nextres ? dfr(new Date(I.nextres * 1000).toISOString().slice(0, 10)) : null], ['Détachement du dividende', I.exdiv ? dfr(new Date(I.exdiv * 1000).toISOString().slice(0, 10)) : null],
+    ['Dirigeant', I.ceo], ['Siège', I.city ? I.city + (I.country ? ', ' + I.country : '') : null], ['Première cotation', I.ipo ? String(new Date(I.ipo).getFullYear()) : null], ['Détenu par des institutions', I.inst != null ? nf(I.inst * 100, 0) + ' %' : null], ['Détenu par les dirigeants', I.ins != null ? nf(I.ins * 100, 1) + ' %' : null]].filter(t => t[1]);
+  let h = '';
+  if (tiles.length) h += sect('Chiffres clés · source Yahoo Finance, relevés chaque mois', `<div class="st" style="margin-top:6px">${tiles.map(t => `<div>${t[0]}<b style="font-size:13px">${esc(t[1])}</b></div>`).join('')}</div>`);
+  if (I.fin && I.fin.length > 1) { const mx = Math.max(...I.fin.map(x => Math.abs(x.rev))); h += sect(`Résultats par exercice · ${fc}`, `<div class="hbars" style="margin-top:6px">${I.fin.map(x => `<div class="hr"><div class="n">${x.y}<small>${x.ni != null ? 'résultat net ' + big(x.ni, fc) + ' · marge ' + nf(x.ni / x.rev * 100, 1) + ' %' : ''}</small></div><div class="t"><i style="width:${Math.abs(x.rev) / mx * 100}%;background:var(--deep)"></i>${x.ni != null ? `<i style="width:${Math.max(0, x.ni) / mx * 100}%;background:var(--up);margin-top:-10px;opacity:.9"></i>` : ''}</div><div class="v">${big(x.rev, '')}</div></div>`).join('')}</div><p class="note" style="margin:4px 0 0">Barre bleue : chiffre d'affaires ; barre verte : résultat net.</p>`); }
+  // Parcours boursier : performance par année civile et plus fortes séances de l'année écoulée
+  const byY = {}; pts.forEach(p => byY[p.d.slice(0, 4)] = p.c); const ys = Object.keys(byY).sort(), yr = ys.slice(1).map((y, i) => ({y, v: (byY[y] / byY[ys[i]] - 1) * 100}));
+  if (yr.length) { const mx = Math.max(...yr.map(x => Math.abs(x.v))) || 1; h += sect('Parcours boursier · performance par année', `<div class="hbars" style="margin-top:6px">${yr.map(x => `<div class="hr"><div class="n">${x.y}${x.y === ys[ys.length - 1] ? '<small>année en cours</small>' : ''}</div><div class="t"><i style="width:${Math.abs(x.v) / mx * 100}%;background:var(--${x.v >= 0 ? 'up' : 'down'})"></i></div><div class="v ${cls(x.v)}">${pct(x.v, 1)}</div></div>`).join('')}</div>`); }
+  const dl = j ? j.d.map((d, i) => ({d, c: j.c[i]})) : [], mv = dl.slice(1).map((p, i) => ({d: p.d, v: (p.c / dl[i].c - 1) * 100})).sort((a, b) => Math.abs(b.v) - Math.abs(a.v)).slice(0, 5);
+  if (mv.length) h += sect('Séances les plus marquantes des 18 derniers mois', `<div class="chips" style="margin-top:6px">${mv.map(x => `<span class="chip ${cls(x.v)}" style="font-weight:700">${dfr(x.d)} : ${pct(x.v, 1)}</span>`).join('')}</div>`);
+  h += '<div id="cm-wk"></div>';
+  const nw = (j && j.news) || [];
+  if (!it.etf) h += sect('Dernières actualités', (nw.length ? `<div style="margin-top:4px">${nw.map(n => `<a href="${esc(n.u)}" target="_blank" rel="noopener" style="display:block;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit"><b style="font:600 13px Inter">${esc(n.t)}</b><br><small class="sec">${n.d ? dfr(n.d) + ' · ' : ''}${esc(n.s)}</small></a>`).join('')}</div>` : '') + `<a class="chip" target="_blank" rel="noopener" style="margin-top:8px;text-decoration:none" href="https://news.google.com/search?q=${encodeURIComponent('"' + it.name + '" action OR bourse')}&hl=fr&gl=FR&ceid=FR:fr">Toute la presse récente ↗</a>`);
+  if (I.sum) h += `<details><summary style="cursor:pointer;font:600 13px Inter;color:var(--deep)">Présentation détaillée (en anglais, source Yahoo)</summary><p style="margin:8px 0 0;font-size:13px;line-height:1.5;color:var(--sec)">${esc(I.sum)}</p></details>`;
+  box.innerHTML = h; $('#cm-en').innerHTML = '';
+  if (it.etf) return;
+  wikiFacts(it).then(w => { const el = $('#cm-wk'); if (!el || !w.title) return;
+    const rows = [['Création', w.year], ['Fondateurs', (w.fondateurs || []).join(', ')], ['Siège', (w.siege || []).join(', ')], ['Dirigeant', (w.dirigeant || []).join(', ')], ['Maison mère', (w.parent || []).join(', ')], ['Actionnaires', (w.proprietaires || []).join(', ')], ['Filiales', (w.filiales || []).join(', ')]].filter(r => r[1]);
+    const paras = w.text.split(/\n+/).filter(Boolean);
+    el.innerHTML = sect(`Histoire et détention · Wikipédia, article « ${esc(w.title)} »`, `${rows.length ? `<div class="st" style="margin-top:6px">${rows.map(r => `<div>${r[0]}<b style="font-size:13px">${esc(r[1])}</b></div>`).join('')}</div>` : ''}${paras.length ? `<p style="margin:8px 0 0;font-size:13.5px;line-height:1.55">${esc(paras[0])}</p>${paras.length > 1 ? `<details><summary style="cursor:pointer;font:600 13px Inter;color:var(--deep);margin-top:6px">Lire la suite</summary>${paras.slice(1).map(p => `<p style="margin:8px 0 0;font-size:13.5px;line-height:1.55">${esc(p)}</p>`).join('')}</details>` : ''}` : ''}<p class="note" style="margin:6px 0 0"><a href="${w.url}" target="_blank" rel="noopener">Article complet ↗</a> · Si ce n'est pas la bonne société : <a href="https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(it.name)}" target="_blank" rel="noopener">chercher ↗</a></p>`); });
 }
 function closeChart(keep) { const M = $('#cm'); if (M && M.style.display !== 'none') { M.style.display = 'none'; const h = location.hash.split('/'); if (!keep && h[1] === 'marche' && h[3]) history.replaceState(null, '', '#/marche/' + h[2]); if (!keep && location.hash.startsWith('#/suivi')) followPage(); else if (!keep && h[1] === 'marche') marketPage(h[2]); } }
 

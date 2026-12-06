@@ -15,7 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "catalogue.json"
-UA = {"User-Agent": "Mozilla/5.0 (compatible; invest-outlook; +https://github.com/EmileviardotFO/Invest)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+      "Accept-Language": "de-DE,de;q=0.9,en;q=0.8"}
 SP_CSV = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
 SP_WIKI = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 EU_CSV = ("https://www.ishares.com/de/privatanleger/de/produkte/251931/ishares-stoxx-europe-600-ucits-etf-de-fund/"
@@ -76,15 +77,20 @@ def sp500(log):
 
 
 def stoxx600(log):
-    try:
-        txt = get(EU_CSV)
-    except Exception as e:
-        log.append(f"STOXX Europe 600 : échec du téléchargement ({e})")
-        return []
-    lines = txt.splitlines()
-    start = next((i for i, l in enumerate(lines) if l.lower().startswith(("emittententicker", "ticker", "issuer ticker"))), None)
+    uk = ("https://www.ishares.com/uk/individual/en/products/251931/ishares-stoxx-europe-600-ucits-etf-de-fund/"
+          "1506575576011.ajax?fileType=csv&fileName=EXSA_holdings&dataType=fund")
+    lines = start = None
+    for i, url in enumerate([EU_CSV + "&siteEntryPassthrough=true", uk + "&siteEntryPassthrough=true", EU_CSV, uk]):
+        try:
+            lines = [l.lstrip("\ufeff").strip('"') if n < 5 else l for n, l in enumerate(get(url).splitlines())]
+        except Exception as e:
+            log.append(f"STOXX Europe 600 : adresse {i} en échec ({e})")
+            continue
+        start = next((n for n, l in enumerate(lines[:40]) if l.lower().lstrip('"').startswith(("emittententicker", "ticker", "issuer ticker"))), None)
+        if start is not None:
+            break
+        log.append(f"STOXX Europe 600 : adresse {i}, en-tête introuvable ; début : " + " | ".join(lines[:3])[:160])
     if start is None:
-        log.append("STOXX Europe 600 : en-tête introuvable ; début du fichier : " + " | ".join(lines[:4])[:300])
         return []
     rd = csv.DictReader(io.StringIO("\n".join(lines[start:])))
     f = {k.lower().strip(): k for k in rd.fieldnames}

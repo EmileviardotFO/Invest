@@ -94,6 +94,20 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   fichier de catégorie, écrite à la main), identité collectée (`data/profiles.json`, recopiée dans le fichier de
   graphique), courbe, listes de suivi. `digBtn(sujet, faits, libellé, type)` : plan d'analyse selon le type
   (`societe`, `etf`, `secteur`, sinon mouvement de marché).
+- Catalogue élargi : `scripts/fetch_catalogue.py` → `data/catalogue.json` (S&P 500 et STOXX Europe 600, classés par
+  catégorie). Niveau allégé : pas de description française ni de série embarquée ; cours, fiche Yahoo et graphique.
+- Fiche détaillée (`enrichFiche`) sans appel payant : chiffres clés et comptes annuels (`data/profiles.json`, Yahoo,
+  relus chaque mois ; changer `PV` dans `fetch_market.py` force la relecture), titres de presse des sociétés décrites
+  à la main (`data/headlines.json`, flux Google Actualités, tous les deux jours), performance par année et séances
+  marquantes (calculées dans la page), histoire et détention lues à la demande sur Wikipédia et Wikidata par le
+  navigateur (champ `wiki` d'une valeur = titre exact de l'article si la recherche se trompe).
+- Catalogue élargi : `scripts/fetch_catalogue.py` → `data/catalogue.json` (S&P 500 et STOXX Europe 600, classés par
+  catégorie). Niveau allégé : pas de description française ni de série embarquée ; cours, fiche Yahoo et graphique.
+- Fiche détaillée (`enrichFiche`) sans appel payant : chiffres clés et comptes annuels (`data/profiles.json`, Yahoo,
+  relus chaque mois ; changer `PV` dans `fetch_market.py` force la relecture), titres de presse des sociétés décrites
+  à la main (`data/headlines.json`, flux Google Actualités, tous les deux jours), performance par année et séances
+  marquantes (calculées dans la page), histoire et détention lues à la demande sur Wikipédia et Wikidata par le
+  navigateur (champ `wiki` d'une valeur = titre exact de l'article si la recherche se trompe).
 - Analyses conservées : résumés courts par valeur, pour ne jamais repartir de zéro. `data/analyses.json` (publics,
   embarqués, écrits par Claude) + `io-notes` (collés par l'utilisateur dans la fiche, navigateur). Le bouton
   « Creuser » de la fiche joint le dernier résumé et demande ce qui a changé. « Copier mes listes et analyses »
