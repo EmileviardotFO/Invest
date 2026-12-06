@@ -28,37 +28,171 @@
    "v": "43 153 €",
    "s": "6 déc. · ≈ 44 000 $",
    "dir": "down",
-   "live": "BTC-EUR"
+   "live": "BTC-EUR",
+   "pop": {
+    "title": "Cours de fin de mois, 13 mois",
+    "unit": "€",
+    "auto": "monthly",
+    "note": "Dernière barre : dernière clôture du pipeline."
+   }
   },
   {
    "l": "Record historique",
-   "v": "126 080 $",
-   "s": "octobre 2025 · −65 %",
-   "dir": "down"
+   "v": "126 198 $",
+   "s": "6 octobre 2025 · −63 %",
+   "dir": "down",
+   "pop": {
+    "title": "Le sommet de chaque cycle",
+    "unit": "$",
+    "pts": [
+     {
+      "k": "2013",
+      "v": 1150
+     },
+     {
+      "k": "2017",
+      "v": 19700
+     },
+     {
+      "k": "2021",
+      "v": 69000
+     },
+     {
+      "k": "2025",
+      "v": 126198
+     },
+     {
+      "k": "Auj.",
+      "v": 46300
+     }
+    ],
+    "note": "Après chaque sommet, le bitcoin a perdu environ 85 % (2013), 84 % (2017) puis 77 % (2021). Il en est à −63 %. Ordres de grandeur."
+   }
   },
   {
    "l": "Prix réalisé",
    "v": "≈ 52 250 $",
    "s": "cours en dessous : rare",
-   "dir": "up"
+   "dir": "up",
+   "pop": {
+    "title": "Prix de revient selon les détenteurs",
+    "unit": "$",
+    "pts": [
+     {
+      "k": "Récents",
+      "v": 69000
+     },
+     {
+      "k": "Tous",
+      "v": 52500
+     },
+     {
+      "k": "Long terme",
+      "v": 47930
+     },
+     {
+      "k": "Cours",
+      "v": 46300
+     }
+    ],
+    "note": "« Tous » = prix réalisé. Aux planchers de 2015, 2018 et 2022, le cours était passé sous les trois. Source : Glassnode."
+   }
   },
   {
    "l": "Sorties ETF en novembre",
    "v": "6,2 Md$",
    "s": "record mensuel",
-   "dir": "down"
+   "dir": "down",
+   "pop": {
+    "title": "Flux des ETF américains",
+    "unit": "Md$",
+    "signed": true,
+    "pts": [
+     {
+      "k": "Nov.",
+      "v": -6.52
+     },
+     {
+      "k": "2 déc.",
+      "v": 0.19
+     },
+     {
+      "k": "3 déc.",
+      "v": -0.72
+     },
+     {
+      "k": "4 déc.",
+      "v": -0.54
+     }
+    ],
+    "note": "Novembre = 21 séances du 2 nov. au 1er déc. Les ETF détenaient 1,289 million de BTC le 1er juin, 1,186 million le 3 déc. Source : Farside."
+   }
   },
   {
    "l": "Liquidations (3-5 déc.)",
    "v": "≈ 3,8 Md$",
    "s": "levier en grande partie purgé",
-   "dir": "flat"
+   "dir": "flat",
+   "pop": {
+    "title": "Positions ouvertes sur contrats à terme",
+    "unit": "Md$",
+    "pts": [
+     {
+      "k": "Oct. 25",
+      "v": 90
+     },
+     {
+      "k": "Juin 26",
+      "v": 65
+     },
+     {
+      "k": "Début déc.",
+      "v": 41.7
+     },
+     {
+      "k": "6 déc.",
+      "v": 36.8
+     }
+    ],
+    "note": "Le levier a été divisé par plus de deux depuis le sommet, mais il remontait déjà de 8 % le 6 décembre. Source : CoinGlass."
+   }
   },
   {
    "l": "Prochain halving",
    "v": "avril 2028",
    "s": "récompense ramenée à 1,5625 BTC",
-   "dir": "flat"
+   "dir": "flat",
+   "pop": {
+    "title": "Bitcoins créés par bloc",
+    "unit": "BTC",
+    "pts": [
+     {
+      "k": "2009",
+      "v": 50
+     },
+     {
+      "k": "2012",
+      "v": 25
+     },
+     {
+      "k": "2016",
+      "v": 12.5
+     },
+     {
+      "k": "2020",
+      "v": 6.25
+     },
+     {
+      "k": "2024",
+      "v": 3.125
+     },
+     {
+      "k": "2028",
+      "v": 1.5625
+     }
+    ],
+    "note": "La création est divisée par deux tous les quatre ans environ : 450 bitcoins par jour aujourd'hui, 225 après avril 2028."
+   }
   }
  ],
  "why_title": "Ce qui a fait tomber le bitcoin",
