@@ -94,6 +94,10 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   fichier de catégorie, écrite à la main), identité collectée (`data/profiles.json`, recopiée dans le fichier de
   graphique), courbe, listes de suivi. `digBtn(sujet, faits, libellé, type)` : plan d'analyse selon le type
   (`societe`, `etf`, `secteur`, sinon mouvement de marché).
+- Analyses conservées : résumés courts par valeur, pour ne jamais repartir de zéro. `data/analyses.json` (publics,
+  embarqués, écrits par Claude) + `io-notes` (collés par l'utilisateur dans la fiche, navigateur). Le bouton
+  « Creuser » de la fiche joint le dernier résumé et demande ce qui a changé. « Copier mes listes et analyses »
+  (page Suivi) sert à les transmettre pour les intégrer au dépôt. Garder chaque résumé sous 1 800 caractères.
 - `openChart(valeur)` : graphique de cours en courbe (1M, 6M, 1A, 5A), lecture au curseur ou au doigt.
 - `#/douane` : droits de douane américains depuis `data/themes/douane.json` (par pays, par produit, chronologie,
   réactions passées, attentes, effet par poche, bénéficiaires). Les lignes détenues sont repérées dans le navigateur

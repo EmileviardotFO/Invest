@@ -59,7 +59,12 @@
    "domain": "wisdomtree.eu",
    "ter": 0.49,
    "desc": "Titre adossé à de l'argent physique.",
-   "etf": true
+   "etf": true,
+   "alts": [
+    "VZLC.F",
+    "PHAG.MI",
+    "PHAG.L"
+   ]
   },
   {
    "name": "WisdomTree Copper",
@@ -69,7 +74,12 @@
    "domain": "wisdomtree.eu",
    "ter": 0.49,
    "desc": "Suit le cuivre par des contrats à terme.",
-   "etf": true
+   "etf": true,
+   "alts": [
+    "OD7C.F",
+    "COPA.MI",
+    "COPA.L"
+   ]
   },
   {
    "name": "iShares Diversified Commodity Swap",
