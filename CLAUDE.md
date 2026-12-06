@@ -41,7 +41,7 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
 - `data/prices.json`, `data/fx.json`, `data/news.json` : générés. On corrige le script, pas le JSON.
   On ne supprime jamais l'historique collecté.
 - `docs/index.html` : un seul fichier, interface en français, adresse `#/overview`, `#/co/<ticker>/<onglet>`
-  (apercu, cours, activite, resultats, news, fiche), `#/news`. Recherche `/` dans tout (valeurs, chiffres, CA,
+  (apercu, cours, activite, resultats, analyse, news, fiche), `#/news`. Recherche `/` dans tout (valeurs, chiffres, CA,
   régions, news, agenda). `sw.js` + `manifest.webmanifest` = app installable : changer `VERSION` dans `sw.js`
   quand la liste `SHELL` change.
 - `.github/workflows/update.yml` : lundi-vendredi 17:41 UTC, puis commit des données.

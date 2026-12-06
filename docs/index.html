@@ -576,13 +576,14 @@ function overview() {
   $('#fxbars').querySelectorAll('.lab').forEach(l => l.style.color = 'rgba(255,255,255,.8)');
 }
 
-const TABS = [['apercu', 'Aperçu'], ['cours', 'Cours'], ['activite', 'Activité'], ['resultats', 'Résultats'], ['news', 'Actualités'], ['fiche', 'Fiche']];
+const TABS = [['apercu', 'Aperçu'], ['cours', 'Cours'], ['activite', 'Activité'], ['resultats', 'Résultats'], ['analyse', 'Analyse'], ['news', 'Actualités'], ['fiche', 'Fiche']];
+function coAnalysis(co) { $('#v').innerHTML = `<div class="card" id="cm-fx"><p class="note">Chargement de l'analyse… Si rien n'apparaît, aucune analyse complète n'est encore enregistrée pour cette valeur.</p></div>`; fullFiche({tk: co.ticker}); }
 function company(tk, tab) {
   const co = S.companies[tk], st = stats(tk); if (!co || !st) return notFound();
   const tabs = `<nav class="tabs glass" id="tabs"><span class="bub"></span>${TABS.map(([id, t]) => `<a href="#/co/${tk}/${id}" class="${id === tab ? 'on' : ''}">${t}</a>`).join('')}</nav>`;
   $('#main').innerHTML = header(esc(co.name), `${esc(co.profile.sector)} · ${esc(co.profile.exchange)}`, ` <span class="chip pea">PEA</span><span class="chip">${esc(co.profile.index)}</span>`, tabs) + `<div class="view" id="v"></div>`;
   moveBub();
-  ({apercu: coOverview, cours: coPrice, activite: coBusiness, resultats: coResults, news: coNews, fiche: coSheet}[tab] || coOverview)(co, st);
+  ({apercu: coOverview, cours: coPrice, activite: coBusiness, resultats: coResults, analyse: coAnalysis, news: coNews, fiche: coSheet}[tab] || coOverview)(co, st);
 }
 function moveBub() {
   const t = $('#tabs'); if (!t) return; const a = t.querySelector('a.on'), b = t.querySelector('.bub'); if (!a) return;
