@@ -128,7 +128,7 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   par secteur (qualité × valorisation). Même contenu en bloc FICHE dans le projet claude.ai.
 - Secteur électrification : 10 analyses faites le 2026-12-06 (Schneider la plus fouillée ; les 9 autres reprises à partir des communiqués
   officiels, confiance faible restante sur innovation, risques et scénarios) ; tableau « Analyses du secteur » dans la page de catégorie (notes de `data/analyses.json`) ;
-  synthèse dans `data/synthese-electrification-2026-12-06.md` et dans le projet claude.ai. À faire : séries sur 10 ans, comparaison chiffrée des multiples, carte qualité × valorisation, résumé dans la fiche Marchés et analyse complète dans la page société.
+  synthèse dans `data/synthese-electrification-2026-12-06.md` et dans le projet claude.ai. Multiples calculés par nous (PER, valeur d'entreprise / résultat 2026, rendement du cash-flow : clés `per`, `ev`, `evk`, `fcf`, `cap` de `n`) ; carte qualité × valorisation `sectorMap(R)` sous le tableau (bulle = capitalisation en Md€, couleur = potentiel). Méthode disponible en trois skills du compte d'Emile : `analyse-societe`, `mise-a-jour-valeur`, `passe-secteur`. À faire : dettes nettes d'ABB, Siemens Energy, GE Vernova et Siemens à lire dans les rapports complets, séries sur 10 ans, piliers innovation et risques, pépites, résumé dans la fiche Marchés et analyse complète dans la page société.
 - Analyses conservées : résumés courts par valeur, pour ne jamais repartir de zéro. `data/analyses.json` (publics,
   embarqués, écrits par Claude) + `io-notes` (collés par l'utilisateur dans la fiche, navigateur). Le bouton
   « Creuser » de la fiche joint le dernier résumé et demande ce qui a changé. « Copier mes listes et analyses »
