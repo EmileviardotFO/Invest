@@ -59,7 +59,7 @@ def history(sym):
         return []
 
 
-PV = 3  # version de la fiche : l'augmenter force une relecture de toutes les fiches
+PV = 4  # version de la fiche : l'augmenter force une relecture de toutes les fiches
 INFO = {"sector": "sector", "industry": "industry", "country": "country", "city": "city", "employees": "fullTimeEmployees",
         "mcap": "marketCap", "mcur": "currency", "fcur": "financialCurrency", "web": "website", "sum": "longBusinessSummary",
         "pe": "trailingPE", "fpe": "forwardPE", "pb": "priceToBook", "dy": "dividendYield", "payout": "payoutRatio", "beta": "beta",
@@ -69,6 +69,57 @@ INFO = {"sector": "sector", "industry": "industry", "country": "country", "city"
         "nan": "numberOfAnalystOpinions", "ins": "heldPercentInsiders", "inst": "heldPercentInstitutions",
         "exdiv": "exDividendDate", "nextres": "earningsTimestampStart", "family": "fundFamily", "assets": "totalAssets",
         "ipo": "firstTradeDateMilliseconds"}
+
+
+SEC_UA = {"User-Agent": "Invest Outlook research (invest-outlook@users.noreply.github.com)"}
+_SEC = {}
+
+
+def sec_cik(sym):
+    """Numéro CIK de la SEC pour une valeur cotée aux États-Unis (liste officielle des émetteurs, lue une fois)."""
+    if "map" not in _SEC:
+        try:
+            import urllib.request
+            r = urllib.request.urlopen(urllib.request.Request("https://www.sec.gov/files/company_tickers.json", headers=SEC_UA), timeout=60)
+            _SEC["map"] = {v["ticker"].upper(): v["cik_str"] for v in json.loads(r.read()).values()}
+        except Exception as e:
+            print(f"SEC : liste des émetteurs indisponible ({e})")
+            _SEC["map"] = {}
+    return _SEC["map"].get(sym.upper().replace("-", "."), _SEC["map"].get(sym.upper()))
+
+
+def sec_facts(cik):
+    """Dépôts officiels SEC : anciens noms avec dates, État d'immatriculation, activité déclarée."""
+    import urllib.request
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(f"https://data.sec.gov/submissions/CIK{int(cik):010d}.json", headers=SEC_UA), timeout=30)
+        j = json.loads(r.read())
+        time.sleep(0.15)  # la SEC demande moins de 10 requêtes par seconde
+    except Exception as e:
+        print(f"SEC {cik} : indisponible ({e})")
+        return {}
+    out = {"cik": int(cik), "secname": j.get("name"), "sic": j.get("sicDescription"), "inc": j.get("stateOfIncorporationDescription") or j.get("stateOfIncorporation")}
+    fn = [{"n": x.get("name"), "from": (x.get("from") or "")[:4], "to": (x.get("to") or "")[:4]} for x in j.get("formerNames") or []]
+    if fn:
+        out["former"] = fn
+    return {k: v for k, v in out.items() if v}
+
+
+def history_facts(summary):
+    """Faits datés tirés de la présentation officielle (Yahoo, rédigée d'après les documents de la société)."""
+    out = {}
+    if not summary:
+        return out
+    m = re.search(r"(?:founded|incorporated|established) in (\d{4})", summary)
+    if m:
+        out["founded"] = int(m.group(1))
+    m = re.search(r"formerly known as (.+?) and changed its name to (.+?) in ([A-Z][a-z]+ )?(\d{4})", summary)
+    if m:
+        out["renamed"] = {"from": m.group(1).strip(), "to": m.group(2).strip(), "y": int(m.group(4))}
+    m = re.search(r"is a subsidiary of ([^.]+)\.", summary)
+    if m:
+        out["parent"] = m.group(1).strip()
+    return out
 
 
 def profile(sym, old, light=False):
@@ -86,6 +137,17 @@ def profile(sym, old, light=False):
     if off:
         keep["ceo"] = f"{off[0].get('name', '')} ({off[0].get('title', '')})".strip()
     keep = {k: v for k, v in keep.items() if v not in (None, "", "()")}
+    keep.update(history_facts(keep.get("sum")))
+    try:  # principaux détenteurs institutionnels (déclarations 13F pour les valeurs américaines), via Yahoo
+        ih = t.institutional_holders
+        if ih is not None and len(ih):
+            keep["holders"] = [{"n": str(r["Holder"]), "p": round(float(r["pctHeld"]), 4)} for _, r in ih.head(8).iterrows() if r.get("pctHeld") == r.get("pctHeld")]
+    except Exception as e:
+        print(f"{sym} : détenteurs indisponibles ({e})")
+    if "." not in sym and "=" not in sym and "-USD" not in sym:
+        cik = sec_cik(sym)
+        if cik:
+            keep.update(sec_facts(cik))
     if keep.get("rev") and not light:
         try:  # chiffre d'affaires et résultat net des derniers exercices
             st = t.income_stmt

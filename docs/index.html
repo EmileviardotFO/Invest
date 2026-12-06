@@ -1306,39 +1306,7 @@ async function openChart(it) {
   document.querySelectorAll('#cm-per button').forEach(b => b.onclick = () => draw(+b.dataset.n));
   draw(366);
 }
-/* Fiche détaillée : chiffres clés, comptes, parcours boursier, histoire (Wikipédia), détention, presse. Aucun appel payant. */
-const WIKI = {};
-async function wikiFacts(it, I) {
-  if (WIKI[it.tk]) return WIKI[it.tk];
-  const api = (host, q) => fetch(`https://${host}/w/api.php?format=json&origin=*&${q}`).then(r => r.json());
-  const out = {};
-  // L'article doit parler du bon pays (cinq premières lettres du pays français ou anglais) : évite les homonymes (Iren de Turin / IREN d'Australie)
-  const stems = [(it.pays || '').replace(/\(.*\)/, '').trim(), (I && I.country) || ''].map(x => x.toLowerCase().slice(0, 5)).filter(x => x.length >= 4);
-  const okText = t => !stems.length || stems.some(st => t.toLowerCase().includes(st));
-  const clean = n => n.replace(/\b(Inc\.?|Corp\.?|Corporation|plc|PLC|S\.?A\.?|SE|AG|N\.?V\.?|Company|Group|Holdings?|Ltd\.?|Limited|Co\.)\b/g, '').trim();
-  try {
-    let pg = null, host = 'fr.wikipedia.org';
-    for (const h of ['fr.wikipedia.org', 'en.wikipedia.org']) {
-      if (pg) break;
-      const kind = /-EUR$|-USD$/.test(it.tk) ? '' : /=F$/.test(it.tk) ? '' : (h[0] === 'f' ? 'entreprise' : 'company');
-      const titles = it.wiki && h[0] === 'f' ? [it.wiki] : null;
-      const r = titles ? await api(h, 'action=query&prop=extracts|pageprops&exintro=1&explaintext=1&redirects=1&titles=' + encodeURIComponent(titles[0]))
-        : await api(h, 'action=query&generator=search&gsrlimit=4&prop=extracts|pageprops&exintro=1&explaintext=1&exlimit=max&gsrsearch=' + encodeURIComponent(clean(it.name) + ' ' + kind));
-      const cands = Object.values((r.query || {}).pages || {}).sort((a, b) => (a.index || 0) - (b.index || 0));
-      const hit = cands.find(c => c.extract && (titles || okText(c.extract)));
-      if (hit) { pg = hit; host = h; }
-    }
-    if (!pg) return WIKI[it.tk] = out;
-    out.title = pg.title; out.text = (pg.extract || '').trim(); out.lang = host.slice(0, 2); out.url = `https://${host}/wiki/` + encodeURIComponent(pg.title.replace(/ /g, '_'));
-    const q = pg.pageprops && pg.pageprops.wikibase_item;
-    if (q) { const cl = (await api('www.wikidata.org', 'action=wbgetentities&props=claims&ids=' + q)).entities[q].claims, ids = p => (cl[p] || []).map(c => c.mainsnak.datavalue && c.mainsnak.datavalue.value.id).filter(Boolean).slice(0, 4);
-      const t = cl.P571 && cl.P571[0].mainsnak.datavalue; if (t) out.year = t.value.time.slice(1, 5);
-      const want = {fondateurs: ids('P112'), siege: ids('P159').slice(0, 1), dirigeant: ids('P169').slice(-1), parent: ids('P749'), proprietaires: ids('P127'), filiales: ids('P355')};
-      const all = [...new Set(Object.values(want).flat())];
-      if (all.length) { const lb = (await api('www.wikidata.org', 'action=wbgetentities&props=labels&languages=fr|en&ids=' + all.slice(0, 40).join('|'))).entities; Object.entries(want).forEach(([k, v]) => { const n = v.map(i => lb[i] && lb[i].labels && (lb[i].labels.fr || lb[i].labels.en || {}).value).filter(Boolean); if (n.length) out[k] = n; }); } }
-  } catch (e) { out.err = 1; }
-  return WIKI[it.tk] = out;
-}
+/* Fiche détaillée : chiffres clés, comptes, parcours boursier, histoire et détention (profil officiel Yahoo, dépôts SEC), presse. Aucun appel payant. */
 function enrichFiche(it, j, pts, cur) {
   const box = $('#cm-more'); if (!box) return;
   const I = (j && j.info) || {}, fc = (c => c === 'p' ? '£' : c === 'GBP' ? '£' : c)(curS(I.fcur || I.mcur || (mkT(it.tk) || {}).mcur || '')), sect = (t, h) => `<div><span class="note">${t}</span>${h}</div>`;
@@ -1350,7 +1318,7 @@ function enrichFiche(it, j, pts, cur) {
     ['Dette nette', I.debt != null && I.cash != null ? big(I.debt - I.cash, fc) : null], ['Flux de trésorerie libre', I.fcf ? big(I.fcf, fc) : null], ['Dividende', I.dy ? nf(I.dy, 1) + ' %' + (I.payout ? ' · ' + nf(I.payout * 100, 0) + ' % du bénéfice' : '') : null],
     ['Objectif moyen des analystes', I.target && m ? nf(I.target, 2) + ' ' + cur + ' (' + pct((I.target / m.l - 1) * 100, 0) + ')' : null], ['Fourchette des objectifs', I.tlow && I.thigh ? nf(I.tlow, 0) + ' à ' + nf(I.thigh, 0) + ' ' + cur : null], ['Avis des analystes', RECO[I.reco] ? RECO[I.reco] + (I.nan ? ' · ' + I.nan + ' analystes' : '') : null],
     ['Sensibilité au marché (bêta)', I.beta ? nf(I.beta, 2) : null], ['Prochains résultats', I.nextres ? dfr(new Date(I.nextres * 1000).toISOString().slice(0, 10)) : null], ['Détachement du dividende', I.exdiv ? dfr(new Date(I.exdiv * 1000).toISOString().slice(0, 10)) : null],
-    ['Dirigeant', I.ceo], ['Siège', I.city ? I.city + (I.country ? ', ' + I.country : '') : null], ['Première cotation', I.ipo ? String(new Date(I.ipo).getFullYear()) : null], ['Détenu par des institutions', I.inst != null ? nf(I.inst * 100, 0) + ' %' : null], ['Détenu par les dirigeants', I.ins != null ? nf(I.ins * 100, 1) + ' %' : null]].filter(t => t[1]);
+    ['Cours disponibles depuis', I.ipo ? String(new Date(I.ipo).getFullYear()) : null], ['Détenu par des institutions', I.inst != null ? nf(I.inst * 100, 0) + ' %' : null], ['Détenu par les dirigeants', I.ins != null ? nf(I.ins * 100, 1) + ' %' : null]].filter(t => t[1]);
   let h = '';
   if (tiles.length) h += sect('Chiffres clés · source Yahoo Finance, relevés chaque mois', `<div class="st" style="margin-top:6px">${tiles.map(t => `<div>${t[0]}<b style="font-size:13px">${esc(t[1])}</b></div>`).join('')}</div>`);
   if (I.fin && I.fin.length > 1) { const mx = Math.max(...I.fin.map(x => Math.abs(x.rev))); h += sect(`Résultats par exercice · ${fc}`, `<div class="hbars" style="margin-top:6px">${I.fin.map(x => `<div class="hr"><div class="n">${x.y}<small>${x.ni != null ? 'résultat net ' + big(x.ni, fc) + ' · marge ' + nf(x.ni / x.rev * 100, 1) + ' %' : ''}</small></div><div class="t"><i style="width:${Math.abs(x.rev) / mx * 100}%;background:var(--deep)"></i>${x.ni != null ? `<i style="width:${Math.max(0, x.ni) / mx * 100}%;background:var(--up);margin-top:-10px;opacity:.9"></i>` : ''}</div><div class="v">${big(x.rev, '')}</div></div>`).join('')}</div><p class="note" style="margin:4px 0 0">Barre bleue : chiffre d'affaires ; barre verte : résultat net.</p>`); }
@@ -1359,16 +1327,24 @@ function enrichFiche(it, j, pts, cur) {
   if (yr.length) { const mx = Math.max(...yr.map(x => Math.abs(x.v))) || 1; h += sect('Parcours boursier · performance par année', `<div class="hbars" style="margin-top:6px">${yr.map(x => `<div class="hr"><div class="n">${x.y}${x.y === ys[ys.length - 1] ? '<small>année en cours</small>' : ''}</div><div class="t"><i style="width:${Math.abs(x.v) / mx * 100}%;background:var(--${x.v >= 0 ? 'up' : 'down'})"></i></div><div class="v ${cls(x.v)}">${pct(x.v, 1)}</div></div>`).join('')}</div>`); }
   const dl = j ? j.d.map((d, i) => ({d, c: j.c[i]})) : [], mv = dl.slice(1).map((p, i) => ({d: p.d, v: (p.c / dl[i].c - 1) * 100})).sort((a, b) => Math.abs(b.v) - Math.abs(a.v)).slice(0, 5);
   if (mv.length) h += sect('Séances les plus marquantes des 18 derniers mois', `<div class="chips" style="margin-top:6px">${mv.map(x => `<span class="chip ${cls(x.v)}" style="font-weight:700">${dfr(x.d)} : ${pct(x.v, 1)}</span>`).join('')}</div>`);
-  h += '<div id="cm-wk"></div>';
+  if (!it.etf) {
+    const fm = (I.former || []).filter(x => x.n && x.n.toUpperCase() !== (I.secname || '').toUpperCase());
+    const rows = [['Création', I.founded ? String(I.founded) : null], ['Ancien nom', I.renamed ? I.renamed.from + ' (devenue ' + I.renamed.to + ' en ' + I.renamed.y + ')' : (fm.length ? fm.map(x => x.n + (x.to ? ' (jusqu\'en ' + x.to + ')' : '')).join(' · ') : null)],
+      ['Maison mère', I.parent], ['Immatriculation', I.inc], ['Activité déclarée à la SEC', I.sic], ['Dirigeant', I.ceo], ['Siège', I.city ? I.city + (I.country ? ', ' + I.country : '') : null]].filter(r => r[1]);
+    const H = I.holders || [], hm = Math.max(...H.map(x => x.p), 0.01);
+    const links = [I.web ? `<a class="chip" target="_blank" rel="noopener" style="text-decoration:none" href="${esc(I.web)}">Site officiel ↗</a>` : '', I.cik ? `<a class="chip" target="_blank" rel="noopener" style="text-decoration:none" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${I.cik}&type=10-K&dateb=&owner=include&count=40">Rapports annuels déposés à la SEC ↗</a>` : ''].join('');
+    if (rows.length || H.length || I.sum) h += sect('Histoire et détention · profil Yahoo Finance établi d\'après les documents de la société' + (I.cik ? ', registre de la SEC' : ''),
+      (rows.length ? `<div class="st" style="margin-top:6px">${rows.map(r => `<div>${r[0]}<b style="font-size:13px">${esc(r[1])}</b></div>`).join('')}</div>` : '')
+      + (I.sum ? `<p style="margin:8px 0 0;font-size:13.5px;line-height:1.55">${esc(I.sum)}</p>` : '')
+      + (H.length ? `<div style="margin-top:10px"><span class="note">Principaux actionnaires institutionnels${I.cik ? ' (déclarations 13F)' : ''}</span><div class="hbars" style="margin-top:6px">${H.map(x => `<div class="hr"><div class="n">${esc(x.n)}</div><div class="t"><i style="width:${x.p / hm * 100}%;background:var(--deep)"></i></div><div class="v">${nf(x.p * 100, 1)} %</div></div>`).join('')}</div></div>` : '')
+      + (links ? `<div class="chips" style="margin-top:8px">${links}</div>` : ''));
+  }
+
   const nw = (j && j.news) || [];
   if (!it.etf) h += sect('Dernières actualités', (nw.length ? `<div style="margin-top:4px">${nw.map(n => `<a href="${esc(n.u)}" target="_blank" rel="noopener" style="display:block;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit"><b style="font:600 13px Inter">${esc(n.t)}</b><br><small class="sec">${n.d ? dfr(n.d) + ' · ' : ''}${esc(n.s)}</small></a>`).join('')}</div>` : '') + `<a class="chip" target="_blank" rel="noopener" style="margin-top:8px;text-decoration:none" href="https://news.google.com/search?q=${encodeURIComponent('"' + it.name + '" action OR bourse')}&hl=fr&gl=FR&ceid=FR:fr">Toute la presse récente ↗</a>`);
-  if (I.sum) h += `<details><summary style="cursor:pointer;font:600 13px Inter;color:var(--deep)">Présentation détaillée (en anglais, source Yahoo)</summary><p style="margin:8px 0 0;font-size:13px;line-height:1.5;color:var(--sec)">${esc(I.sum)}</p></details>`;
+  if (it.etf && I.sum) h += `<details><summary style="cursor:pointer;font:600 13px Inter;color:var(--deep)">Présentation détaillée (en anglais, source Yahoo)</summary><p style="margin:8px 0 0;font-size:13px;line-height:1.5;color:var(--sec)">${esc(I.sum)}</p></details>`;
   box.innerHTML = h; $('#cm-en').innerHTML = '';
   if (it.etf) return;
-  wikiFacts(it, I).then(w => { const el = $('#cm-wk'); if (!el) return; if (!w.title) { el.innerHTML = `<span class="note">Histoire et détention</span><p class="note" style="margin:4px 0 0">Pas d'article Wikipédia fiable trouvé pour cette société. <a href="https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(it.name)}" target="_blank" rel="noopener">Chercher ↗</a></p>`; return; }
-    const rows = [['Création', w.year], ['Fondateurs', (w.fondateurs || []).join(', ')], ['Siège', (w.siege || []).join(', ')], ['Dirigeant', (w.dirigeant || []).join(', ')], ['Maison mère', (w.parent || []).join(', ')], ['Actionnaires', (w.proprietaires || []).join(', ')], ['Filiales', (w.filiales || []).join(', ')]].filter(r => r[1]);
-    const paras = w.text.split(/\n+/).filter(Boolean);
-    el.innerHTML = sect(`Histoire et détention · Wikipédia${w.lang === 'en' ? ' (en anglais)' : ''}, article « ${esc(w.title)} »`, `${rows.length ? `<div class="st" style="margin-top:6px">${rows.map(r => `<div>${r[0]}<b style="font-size:13px">${esc(r[1])}</b></div>`).join('')}</div>` : ''}${paras.length ? `<p style="margin:8px 0 0;font-size:13.5px;line-height:1.55">${esc(paras[0])}</p>${paras.length > 1 ? `<details><summary style="cursor:pointer;font:600 13px Inter;color:var(--deep);margin-top:6px">Lire la suite</summary>${paras.slice(1).map(p => `<p style="margin:8px 0 0;font-size:13.5px;line-height:1.55">${esc(p)}</p>`).join('')}</details>` : ''}` : ''}<p class="note" style="margin:6px 0 0"><a href="${w.url}" target="_blank" rel="noopener">Article complet ↗</a> · Si ce n'est pas la bonne société : <a href="https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(it.name)}" target="_blank" rel="noopener">chercher ↗</a></p>`); });
 }
 function closeChart(keep) { const M = $('#cm'); if (M && M.style.display !== 'none') { M.style.display = 'none'; const h = location.hash.split('/'); if (!keep && h[1] === 'marche' && h[3]) history.replaceState(null, '', '#/marche/' + h[2]); if (!keep && location.hash.startsWith('#/suivi')) followPage(); else if (!keep && h[1] === 'marche') marketPage(h[2]); } }
 

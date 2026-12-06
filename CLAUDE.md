@@ -97,20 +97,17 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
 - Veille des mouvements : `data/suivi.json` (tickers surveillés, `seuil` en %, `seuils` par valeur) lu par
   `check_alerts.py` ; une notification ntfy par valeur et par jour quand la variation depuis la clôture précédente
   dépasse le seuil, avec lien vers `#/marche/<catégorie>/<valeur>`. La liste est à synchroniser avec « Mon suivi ».
-- Catalogue élargi : `scripts/fetch_catalogue.py` → `data/catalogue.json` (S&P 500 et grands indices nationaux européens lus sur Wikipédia, classés par
-  catégorie). Niveau allégé : pas de description française ni de série embarquée ; cours, fiche Yahoo et graphique.
+- Sources : **jamais Wikipédia** (exigence d'Emile). Sources acceptées : documents des sociétés, registres officiels
+  (SEC), émetteurs d'ETF, Yahoo Finance (cours, profil rédigé d'après les documents de la société), presse.
+- Catalogue élargi : `scripts/fetch_catalogue.py` → `data/catalogue.json`. S&P 500 : positions du SPDR SPY publiées
+  par State Street (secteurs GICS complétés par le jeu de données GitHub). Europe : liste figée de symboles (environ
+  620, grands indices nationaux) à remplacer par les positions publiées d'un ETF européen. Niveau allégé : cours,
+  fiche Yahoo et graphique, pas de description française.
 - Fiche détaillée (`enrichFiche`) sans appel payant : chiffres clés et comptes annuels (`data/profiles.json`, Yahoo,
-  relus chaque mois ; changer `PV` dans `fetch_market.py` force la relecture), titres de presse des sociétés décrites
-  à la main (`data/headlines.json`, flux Google Actualités, tous les deux jours), performance par année et séances
-  marquantes (calculées dans la page), histoire et détention lues à la demande sur Wikipédia et Wikidata par le
-  navigateur (champ `wiki` d'une valeur = titre exact de l'article si la recherche se trompe).
-- Catalogue élargi : `scripts/fetch_catalogue.py` → `data/catalogue.json` (S&P 500 et grands indices nationaux européens lus sur Wikipédia, classés par
-  catégorie). Niveau allégé : pas de description française ni de série embarquée ; cours, fiche Yahoo et graphique.
-- Fiche détaillée (`enrichFiche`) sans appel payant : chiffres clés et comptes annuels (`data/profiles.json`, Yahoo,
-  relus chaque mois ; changer `PV` dans `fetch_market.py` force la relecture), titres de presse des sociétés décrites
-  à la main (`data/headlines.json`, flux Google Actualités, tous les deux jours), performance par année et séances
-  marquantes (calculées dans la page), histoire et détention lues à la demande sur Wikipédia et Wikidata par le
-  navigateur (champ `wiki` d'une valeur = titre exact de l'article si la recherche se trompe).
+  relus chaque mois ; changer `PV` dans `fetch_market.py` force la relecture) ; histoire et détention : date de
+  création, ancien nom et maison mère tirés de la présentation officielle, anciens noms et immatriculation lus dans
+  le registre de la SEC (valeurs américaines), principaux détenteurs institutionnels (13F), liens vers le site officiel
+  et les rapports annuels ; titres de presse (`data/headlines.json`, Google Actualités) ; performance par année.
 - Analyses conservées : résumés courts par valeur, pour ne jamais repartir de zéro. `data/analyses.json` (publics,
   embarqués, écrits par Claude) + `io-notes` (collés par l'utilisateur dans la fiche, navigateur). Le bouton
   « Creuser » de la fiche joint le dernier résumé et demande ce qui a changé. « Copier mes listes et analyses »

@@ -1,7 +1,7 @@
 """Catalogue élargi : composition du S&P 500 et du STOXX Europe 600, classée dans les catégories de la page Marchés.
 
 Écrit : data/catalogue.json — {items: [{tk, name, sym, pays, sub, cat, idx}], log: [...]}.
-Sources gratuites : jeu de données public des composants du S&P 500 (GitHub « datasets »), Wikipédia en secours ;
+Sources gratuites, sans Wikipédia : positions publiées du SPDR SPY (State Street), jeu de données GitHub pour les secteurs,
 positions de l'ETF iShares STOXX Europe 600 pour l'Europe. Si une source échoue, la liste précédente est conservée.
 Les valeurs déjà décrites à la main dans data/marches/*.json ne sont pas reprises ici.
 """
@@ -18,7 +18,6 @@ OUT = ROOT / "data" / "catalogue.json"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
       "Accept-Language": "de-DE,de;q=0.9,en;q=0.8"}
 SP_CSV = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
-SP_WIKI = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 EU_CSV = ("https://www.ishares.com/de/privatanleger/de/produkte/251931/ishares-stoxx-europe-600-ucits-etf-de-fund/"
           "1478772653255.ajax?fileType=csv&fileName=EXSA_holdings&dataType=fund")
 GICS = {"information technology": "tech", "it": "tech", "informationstechnologie": "tech", "health care": "sante",
@@ -52,22 +51,35 @@ def get(url):
         return r.read().decode("utf-8-sig", errors="replace")
 
 
+SPY_XLSX = "https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx"
+
+
 def sp500(log):
-    rows = []
+    rows, names = [], {}
+    try:  # source officielle : positions quotidiennes de l'ETF SPDR S&P 500 (State Street)
+        import pandas as pd
+        req = urllib.request.Request(SPY_XLSX, headers=UA)
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read()
+        t = pd.read_excel(io.BytesIO(raw), header=None)
+        h = next(i for i in range(15) if "Ticker" in [str(x).strip() for x in t.iloc[i]])
+        t.columns = [str(x).strip() for x in t.iloc[h]]
+        for _, r in t.iloc[h + 1:].iterrows():
+            tk, nm = str(r.get("Ticker", "")).strip(), str(r.get("Name", "")).strip()
+            if tk and tk not in ("nan", "-", "CASH_USD") and nm != "nan" and len(tk) <= 6:
+                names[tk] = nm
+        log.append(f"S&P 500 : {len(names)} lignes (State Street, positions du SPDR SPY)")
+    except Exception as e:
+        log.append(f"S&P 500, State Street : échec ({e})")
     try:
         for r in csv.DictReader(io.StringIO(get(SP_CSV))):
             rows.append((r["Symbol"], r["Security"], r.get("GICS Sector", ""), r.get("GICS Sub-Industry", "")))
         log.append(f"S&P 500 : {len(rows)} lignes (jeu de données GitHub)")
     except Exception as e:
         log.append(f"S&P 500, jeu de données : échec ({e})")
-    if len(rows) < 400:
-        try:
-            import pandas as pd
-            t = pd.read_html(io.StringIO(get(SP_WIKI)))[0]
-            rows = [(r["Symbol"], r["Security"], r["GICS Sector"], r["GICS Sub-Industry"]) for _, r in t.iterrows()]
-            log.append(f"S&P 500 : {len(rows)} lignes (Wikipédia)")
-        except Exception as e:
-            log.append(f"S&P 500, Wikipédia : échec ({e})")
+    if names:  # la liste officielle fait foi : on garde les secteurs GICS du jeu de données quand ils existent
+        known = {r[0].replace(".", "-"): r for r in rows}
+        rows = [known.get(tk.replace(".", "-"), (tk, nm.title(), "", "")) for tk, nm in names.items()]
     out = []
     for sym, name, sector, sub in rows:
         cat = GICS.get(sector.strip().lower(), "etats-unis")
@@ -122,60 +134,6 @@ def stoxx600(log):
     return out
 
 
-WIKI_EU = [("CAC_40", ".PA", "France"), ("CAC_Next_20", ".PA", "France"), ("DAX", ".DE", "Allemagne"), ("MDAX", ".DE", "Allemagne"),
-           ("FTSE_100_Index", ".L", "Royaume-Uni"), ("FTSE_250_Index", ".L", "Royaume-Uni"), ("Swiss_Market_Index", ".SW", "Suisse"),
-           ("AEX_index", ".AS", "Pays-Bas"), ("IBEX_35", ".MC", "Espagne"), ("FTSE_MIB", ".MI", "Italie"),
-           ("OMX_Stockholm_30", ".ST", "Suède"), ("OMX_Copenhagen_25", ".CO", "Danemark"), ("OMX_Helsinki_25", ".HE", "Finlande"),
-           ("OBX_Index", ".OL", "Norvège"), ("BEL_20", ".BR", "Belgique"), ("PSI-20", ".LS", "Portugal"), ("Austrian_Traded_Index", ".VI", "Autriche")]
-KEYS = [("defen", "defense"), ("aerospace", "defense"), ("semicond", "tech"), ("software", "logiciels"), ("techno", "tech"),
-        ("pharma", "sante"), ("health", "sante"), ("biotech", "sante"), ("medical", "sante"), ("bank", "finance"), ("insur", "finance"),
-        ("financ", "finance"), ("invest", "finance"), ("oil", "energie"), ("energy", "energie"), ("real estate", "immobilier"),
-        ("utilit", "services-publics"), ("electricity", "services-publics"), ("telecom", "logiciels"), ("media", "logiciels"),
-        ("communic", "logiciels"), ("food", "alimentation"), ("beverage", "alimentation"), ("tobacco", "alimentation"),
-        ("staples", "alimentation"), ("personal", "alimentation"), ("household", "alimentation"), ("luxury", "luxe"), ("auto", "luxe"),
-        ("retail", "luxe"), ("travel", "luxe"), ("leisure", "luxe"), ("consumer", "luxe"), ("apparel", "luxe"), ("mining", "mines"),
-        ("material", "mines"), ("chemic", "mines"), ("metal", "mines"), ("steel", "mines"), ("industr", "electrification"),
-        ("construction", "electrification"), ("engineering", "electrification"), ("electr", "electrification"), ("transport", "electrification")]
-
-
-def europe_wiki(log):
-    """Secours : composition des grands indices nationaux lue sur Wikipédia (tableau contenant une colonne « Ticker »)."""
-    import pandas as pd
-    out, seen = [], set()
-    for page, suf, pays in WIKI_EU:
-        try:
-            tabs = pd.read_html(io.StringIO(get("https://en.wikipedia.org/wiki/" + page)))
-        except Exception as e:
-            log.append(f"Europe, {page} : échec ({e})"); continue
-        n = 0
-        for t in tabs:
-            cols = {str(c[-1] if isinstance(c, tuple) else c).lower().strip(): c for c in t.columns}
-            ct = next((cols[k] for k in cols if "ticker" in k or k == "symbol" or "epic" in k), None)
-            cn = next((cols[k] for k in cols if k in ("company", "name", "company name", "constituent", "issuer") or k.startswith("company")), None)
-            if ct is None or cn is None or len(t) < 15:
-                continue
-            cs = next((cols[k] for k in cols if "sector" in k or "industry" in k), None)
-            for _, r in t.iterrows():
-                raw, name = str(r[ct]).strip(), re.sub(r"\[.*?\]", "", str(r[cn])).strip()
-                raw = re.sub(r"^[A-Za-z ]+:\s*", "", raw).split(",")[0].strip()
-                if not raw or raw.lower() == "nan" or not name or name.lower() == "nan":
-                    continue
-                m = re.fullmatch(r"([A-Z0-9][A-Z0-9 .\-]*?)\.([A-Z]{1,2})", raw.upper())
-                sym = m.group(1) if m and "." + m.group(2) == suf else raw.upper().rstrip(".")
-                tk = re.sub(r"[ ./]", "-", sym) + suf
-                if tk in seen:
-                    continue
-                sect = str(r[cs]).strip() if cs is not None else ""
-                sect = "" if sect.lower() == "nan" else sect
-                cat = next((c for k, c in KEYS if k in sect.lower()), "europe")
-                seen.add(tk); n += 1
-                out.append({"tk": tk, "name": name, "sym": sym, "pays": pays, "sub": sect or "Indice " + page.replace("_", " "), "cat": cat, "idx": "Europe"})
-            if n:
-                break
-        log.append(f"Europe, {page} : {n} lignes")
-    return out
-
-
 def main():
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"items": []}
     curated = set()
@@ -187,8 +145,6 @@ def main():
     keep = lambda idx: [i for i in old["items"] if i.get("idx") == idx]
     if len(us) < 400:
         us = keep("S&P 500"); log.append(f"S&P 500 : liste précédente conservée ({len(us)})")
-    if len(eu) < 300:
-        eu = europe_wiki(log)
     if len(eu) < 200:
         eu = keep("Europe"); log.append(f"Europe : liste précédente conservée ({len(eu)})")
     seen, items = set(curated), []
