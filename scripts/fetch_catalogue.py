@@ -40,7 +40,11 @@ LAND = {"deutschland": ("Allemagne", ".DE"), "frankreich": ("France", ".PA"), "v
         "schweiz": ("Suisse", ".SW"), "niederlande": ("Pays-Bas", ".AS"), "spanien": ("Espagne", ".MC"), "italien": ("Italie", ".MI"),
         "schweden": ("Suède", ".ST"), "dänemark": ("Danemark", ".CO"), "finnland": ("Finlande", ".HE"), "norwegen": ("Norvège", ".OL"),
         "belgien": ("Belgique", ".BR"), "portugal": ("Portugal", ".LS"), "österreich": ("Autriche", ".VI"), "irland": ("Irlande", ".IR"),
-        "polen": ("Pologne", ".WA"), "luxemburg": ("Luxembourg", ".PA")}
+        "polen": ("Pologne", ".WA"), "luxemburg": ("Luxembourg", ".PA"),
+        "germany": ("Allemagne", ".DE"), "france": ("France", ".PA"), "united kingdom": ("Royaume-Uni", ".L"),
+        "switzerland": ("Suisse", ".SW"), "netherlands": ("Pays-Bas", ".AS"), "spain": ("Espagne", ".MC"), "italy": ("Italie", ".MI"),
+        "sweden": ("Suède", ".ST"), "denmark": ("Danemark", ".CO"), "finland": ("Finlande", ".HE"), "norway": ("Norvège", ".OL"),
+        "belgium": ("Belgique", ".BR"), "austria": ("Autriche", ".VI"), "ireland": ("Irlande", ".IR"), "poland": ("Pologne", ".WA")}
 
 
 def get(url):
@@ -80,7 +84,9 @@ def stoxx600(log):
     uk = ("https://www.ishares.com/uk/individual/en/products/251931/ishares-stoxx-europe-600-ucits-etf-de-fund/"
           "1506575576011.ajax?fileType=csv&fileName=EXSA_holdings&dataType=fund")
     lines = start = None
-    for i, url in enumerate([EU_CSV + "&siteEntryPassthrough=true", uk + "&siteEntryPassthrough=true", EU_CSV, uk]):
+    us = ("https://www.ishares.com/us/products/264617/ishares-core-msci-europe-etf/1467271812596.ajax"
+          "?fileType=csv&fileName=IEUR_holdings&dataType=fund")  # secours : MSCI Europe élargi (environ 1 000 lignes)
+    for i, url in enumerate([EU_CSV + "&siteEntryPassthrough=true", us]):
         try:
             lines = [l.lstrip("\ufeff").strip('"') if n < 5 else l for n, l in enumerate(get(url).splitlines())]
         except Exception as e:
@@ -111,7 +117,7 @@ def stoxx600(log):
         tk = re.sub(r"[ ./]", "-", sym) + suf
         cat = GICS.get((r.get(c_s) or "").strip().lower(), "europe")
         out.append({"tk": tk, "name": r[c_n].strip().title(), "sym": sym, "pays": land[0] if land else (r.get(c_l) or "").strip(),
-                    "sub": SECT_FR.get(cat, (r.get(c_s) or "").strip()), "cat": cat, "idx": "STOXX Europe 600"})
+                    "sub": SECT_FR.get(cat, (r.get(c_s) or "").strip()), "cat": cat, "idx": "Europe"})
     log.append(f"STOXX Europe 600 : {len(out)} lignes ; places non reconnues : {sorted(unknown)[:8]}")
     return out
 
