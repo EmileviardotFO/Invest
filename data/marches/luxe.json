@@ -1,0 +1,324 @@
+{
+ "id": "luxe",
+ "name": "Luxe et consommation",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Le luxe dépend des clientèles chinoise et américaine ; la consommation discrétionnaire, du pouvoir d'achat.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Le luxe européen réalise une grande part de ses ventes en Asie : le moral du consommateur chinois fait le cours."
+   },
+   {
+    "dir": "flat",
+    "text": "Les marques les plus exclusives (Hermès, Ferrari) résistent mieux que les marques accessibles."
+   },
+   {
+    "dir": "flat",
+    "text": "Consommation discrétionnaire américaine : Amazon et Tesla pèsent à eux deux une grande part des indices."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "Amundi S&P Global Luxury",
+   "isin": "LU1681048630",
+   "tk": "GLUX.DE",
+   "sym": "GLUX",
+   "domain": "amundietf.com",
+   "ter": 0.25,
+   "desc": "Réplique un indice mondial de 80 sociétés du luxe.",
+   "etf": true
+  },
+  {
+   "name": "Xtrackers MSCI World Consumer Discretionary",
+   "isin": "IE00BM67HP23",
+   "tk": "XDWC.DE",
+   "sym": "XDWC",
+   "domain": "xtrackers.com",
+   "ter": 0.25,
+   "desc": "Réplique la consommation discrétionnaire des pays développés : automobile, luxe, distribution, loisirs.",
+   "etf": true
+  },
+  {
+   "name": "iShares S&P 500 Consumer Discretionary Sector",
+   "isin": "IE00B4MCHD36",
+   "tk": "QDVK.DE",
+   "sym": "QDVK",
+   "domain": "ishares.com",
+   "ter": 0.15,
+   "desc": "Réplique la consommation discrétionnaire du S&P 500, dominée par Amazon et Tesla.",
+   "etf": true
+  },
+  {
+   "name": "iShares STOXX Europe 600 Personal & Household Goods",
+   "isin": "DE000A0H08N1",
+   "tk": "EXH7.DE",
+   "sym": "EXH7",
+   "domain": "ishares.com",
+   "ter": 0.46,
+   "desc": "Réplique les biens personnels et ménagers européens, dont le luxe.",
+   "etf": true
+  },
+  {
+   "name": "iShares STOXX Europe 600 Automobiles & Parts",
+   "isin": "DE000A0Q4R28",
+   "tk": "EXV5.DE",
+   "sym": "EXV5",
+   "domain": "ishares.com",
+   "ter": 0.46,
+   "desc": "Réplique les constructeurs et équipementiers automobiles européens.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "LVMH",
+   "tk": "MC.PA",
+   "sym": "MC",
+   "pays": "France",
+   "domain": "lvmh.com",
+   "sub": "Luxe diversifié",
+   "desc": "Premier groupe mondial du luxe : Louis Vuitton, Dior, Tiffany, Sephora, vins et spiritueux."
+  },
+  {
+   "name": "Hermès",
+   "tk": "RMS.PA",
+   "sym": "RMS",
+   "pays": "France",
+   "domain": "hermes.com",
+   "sub": "Maroquinerie",
+   "desc": "Maison de luxe la plus exclusive, connue pour ses sacs et sa production volontairement limitée."
+  },
+  {
+   "name": "Kering",
+   "tk": "KER.PA",
+   "sym": "KER",
+   "pays": "France",
+   "domain": "kering.com",
+   "sub": "Mode",
+   "desc": "Propriétaire de Gucci, Saint Laurent et Bottega Veneta, en redressement."
+  },
+  {
+   "name": "L'Oréal",
+   "tk": "OR.PA",
+   "sym": "OR",
+   "pays": "France",
+   "domain": "loreal.com",
+   "sub": "Beauté",
+   "desc": "Premier groupe mondial de cosmétiques."
+  },
+  {
+   "name": "Richemont",
+   "tk": "CFR.SW",
+   "sym": "CFR",
+   "pays": "Suisse",
+   "domain": "richemont.com",
+   "sub": "Joaillerie, horlogerie",
+   "desc": "Propriétaire de Cartier et Van Cleef & Arpels."
+  },
+  {
+   "name": "Ferrari",
+   "tk": "RACE.MI",
+   "sym": "RACE",
+   "pays": "Italie",
+   "domain": "ferrari.com",
+   "sub": "Automobiles de luxe",
+   "desc": "Constructeur de voitures de sport, géré comme une maison de luxe."
+  },
+  {
+   "name": "Moncler",
+   "tk": "MONC.MI",
+   "sym": "MONC",
+   "pays": "Italie",
+   "domain": "monclergroup.com",
+   "sub": "Mode",
+   "desc": "Marque italienne de doudounes haut de gamme."
+  },
+  {
+   "name": "Brunello Cucinelli",
+   "tk": "BC.MI",
+   "sym": "BC",
+   "pays": "Italie",
+   "domain": "brunellocucinelli.com",
+   "sub": "Mode",
+   "desc": "Maison italienne de cachemire très haut de gamme."
+  },
+  {
+   "name": "Adidas",
+   "tk": "ADS.DE",
+   "sym": "ADS",
+   "pays": "Allemagne",
+   "domain": "adidas-group.com",
+   "sub": "Articles de sport",
+   "desc": "Deuxième équipementier sportif mondial."
+  },
+  {
+   "name": "Inditex",
+   "tk": "ITX.MC",
+   "sym": "ITX",
+   "pays": "Espagne",
+   "domain": "inditex.com",
+   "sub": "Habillement",
+   "desc": "Propriétaire de Zara, premier distributeur mondial d'habillement."
+  },
+  {
+   "name": "BMW",
+   "tk": "BMW.DE",
+   "sym": "BMW",
+   "pays": "Allemagne",
+   "domain": "bmwgroup.com",
+   "sub": "Automobile",
+   "desc": "Constructeur automobile haut de gamme (BMW, Mini, Rolls-Royce)."
+  },
+  {
+   "name": "Mercedes-Benz",
+   "tk": "MBG.DE",
+   "sym": "MBG",
+   "pays": "Allemagne",
+   "domain": "mercedes-benz.com",
+   "sub": "Automobile",
+   "desc": "Constructeur automobile haut de gamme."
+  },
+  {
+   "name": "Volkswagen",
+   "tk": "VOW3.DE",
+   "sym": "VOW3",
+   "pays": "Allemagne",
+   "domain": "volkswagen-group.com",
+   "sub": "Automobile",
+   "desc": "Premier constructeur européen (Volkswagen, Audi, Porsche, Skoda)."
+  },
+  {
+   "name": "Stellantis",
+   "tk": "STLAP.PA",
+   "sym": "STLAP",
+   "pays": "France / Italie / États-Unis",
+   "domain": "stellantis.com",
+   "sub": "Automobile",
+   "desc": "Constructeur né de la fusion PSA-Fiat Chrysler (Peugeot, Jeep, Fiat)."
+  },
+  {
+   "name": "Michelin",
+   "tk": "ML.PA",
+   "sym": "ML",
+   "pays": "France",
+   "domain": "michelin.com",
+   "sub": "Pneumatiques",
+   "desc": "Premier fabricant mondial de pneus."
+  },
+  {
+   "name": "Accor",
+   "tk": "AC.PA",
+   "sym": "AC",
+   "pays": "France",
+   "domain": "group.accor.com",
+   "sub": "Hôtellerie",
+   "desc": "Premier groupe hôtelier européen."
+  },
+  {
+   "name": "Tesla",
+   "tk": "TSLA",
+   "sym": "TSLA",
+   "pays": "États-Unis",
+   "domain": "tesla.com",
+   "sub": "Véhicules électriques",
+   "desc": "Constructeur de voitures électriques, présent aussi dans les batteries et les robots-taxis."
+  },
+  {
+   "name": "Home Depot",
+   "tk": "HD",
+   "sym": "HD",
+   "pays": "États-Unis",
+   "domain": "homedepot.com",
+   "sub": "Bricolage",
+   "desc": "Première chaîne américaine de bricolage."
+  },
+  {
+   "name": "McDonald's",
+   "tk": "MCD",
+   "sym": "MCD",
+   "pays": "États-Unis",
+   "domain": "mcdonalds.com",
+   "sub": "Restauration rapide",
+   "desc": "Première chaîne mondiale de restauration rapide, surtout franchisée."
+  },
+  {
+   "name": "Nike",
+   "tk": "NKE",
+   "sym": "NKE",
+   "pays": "États-Unis",
+   "domain": "nike.com",
+   "sub": "Articles de sport",
+   "desc": "Premier équipementier sportif mondial."
+  },
+  {
+   "name": "Starbucks",
+   "tk": "SBUX",
+   "sym": "SBUX",
+   "pays": "États-Unis",
+   "domain": "starbucks.com",
+   "sub": "Cafés",
+   "desc": "Première chaîne mondiale de cafés."
+  },
+  {
+   "name": "Booking",
+   "tk": "BKNG",
+   "sym": "BKNG",
+   "pays": "États-Unis",
+   "domain": "bookingholdings.com",
+   "sub": "Voyages en ligne",
+   "desc": "Premier site mondial de réservation d'hôtels."
+  },
+  {
+   "name": "Walt Disney",
+   "tk": "DIS",
+   "sym": "DIS",
+   "pays": "États-Unis",
+   "domain": "thewaltdisneycompany.com",
+   "sub": "Divertissement",
+   "desc": "Parcs d'attractions, cinéma, télévision et vidéo à la demande."
+  },
+  {
+   "name": "Lululemon",
+   "tk": "LULU",
+   "sym": "LULU",
+   "pays": "États-Unis",
+   "domain": "lululemon.com",
+   "sub": "Vêtements de sport",
+   "desc": "Marque de vêtements de sport haut de gamme."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "RMS.PA",
+   "why": "La marque la plus résistante du secteur, demande supérieure à l'offre.",
+   "risk": "La valorisation la plus élevée du luxe."
+  },
+  {
+   "tk": "MC.PA",
+   "why": "Le leader, diversifié sur toutes les catégories du luxe.",
+   "risk": "Ralentissement chinois, droits de douane américains."
+  },
+  {
+   "tk": "RACE.MI",
+   "why": "Carnet de commandes de deux ans, marges de maison de luxe.",
+   "risk": "Valorisation, passage à l'électrique."
+  },
+  {
+   "tk": "OR.PA",
+   "why": "Croissance régulière, peu cyclique pour le secteur.",
+   "risk": "Concurrence des marques locales en Chine."
+  },
+  {
+   "tk": "ITX.MC",
+   "why": "Modèle de distribution le plus efficace de l'habillement.",
+   "risk": "Concurrence des sites à très bas prix."
+  }
+ ]
+}

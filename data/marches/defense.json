@@ -1,0 +1,296 @@
+{
+ "id": "defense",
+ "name": "Défense et aéronautique",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Les budgets militaires montent partout, et l'aéronautique civile a des carnets pleins pour dix ans.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Les États européens portent leurs dépenses de défense vers 3 % du PIB et plus : carnets de commandes records."
+   },
+   {
+    "dir": "flat",
+    "text": "Aéronautique civile : Airbus et Boeing ont plus de dix ans de production en commande ; le frein est la chaîne d'approvisionnement."
+   },
+   {
+    "dir": "flat",
+    "text": "Clients publics : revenus visibles, mais dépendants des décisions politiques et des budgets."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "VanEck Defense",
+   "isin": "IE000YYE6WK5",
+   "tk": "DFEN.DE",
+   "sym": "DFEN",
+   "domain": "vaneck.com",
+   "ter": 0.55,
+   "desc": "Réplique un indice mondial de sociétés de défense.",
+   "etf": true
+  },
+  {
+   "name": "HANetf Future of Defence",
+   "isin": "IE000OJ5TQP4",
+   "tk": "ASWC.DE",
+   "sym": "ASWC",
+   "domain": "hanetf.com",
+   "ter": 0.49,
+   "desc": "Réplique un indice de sociétés de défense et de cybersécurité des pays de l'OTAN.",
+   "etf": true
+  },
+  {
+   "name": "WisdomTree Europe Defence",
+   "isin": "IE0002Y8CX98",
+   "tk": "WDEF.DE",
+   "sym": "WDEF",
+   "domain": "wisdomtree.eu",
+   "ter": 0.4,
+   "desc": "Réplique un indice de sociétés de défense européennes.",
+   "etf": true
+  },
+  {
+   "name": "Xtrackers MSCI World Industrials",
+   "isin": "IE00BM67HV82",
+   "tk": "XDWI.DE",
+   "sym": "XDWI",
+   "domain": "xtrackers.com",
+   "ter": 0.25,
+   "desc": "Réplique le secteur industriel des pays développés, dont l'aéronautique et la défense.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "RTX",
+   "tk": "RTX",
+   "sym": "RTX",
+   "pays": "États-Unis",
+   "domain": "rtx.com",
+   "sub": "Missiles, moteurs",
+   "desc": "Fabrique des missiles (Patriot), des radars et les moteurs d'avion Pratt & Whitney."
+  },
+  {
+   "name": "Lockheed Martin",
+   "tk": "LMT",
+   "sym": "LMT",
+   "pays": "États-Unis",
+   "domain": "lockheedmartin.com",
+   "sub": "Avions de combat",
+   "desc": "Premier groupe de défense mondial, constructeur du F-35."
+  },
+  {
+   "name": "Northrop Grumman",
+   "tk": "NOC",
+   "sym": "NOC",
+   "pays": "États-Unis",
+   "domain": "northropgrumman.com",
+   "sub": "Bombardiers, spatial",
+   "desc": "Construit le bombardier B-21 et des systèmes spatiaux et de missiles."
+  },
+  {
+   "name": "General Dynamics",
+   "tk": "GD",
+   "sym": "GD",
+   "pays": "États-Unis",
+   "domain": "gd.com",
+   "sub": "Sous-marins, blindés",
+   "desc": "Construit des sous-marins nucléaires, des chars et les jets d'affaires Gulfstream."
+  },
+  {
+   "name": "L3Harris",
+   "tk": "LHX",
+   "sym": "LHX",
+   "pays": "États-Unis",
+   "domain": "l3harris.com",
+   "sub": "Électronique de défense",
+   "desc": "Spécialiste des communications, capteurs et moteurs de fusée."
+  },
+  {
+   "name": "Boeing",
+   "tk": "BA",
+   "sym": "BA",
+   "pays": "États-Unis",
+   "domain": "boeing.com",
+   "sub": "Avions civils et militaires",
+   "desc": "Constructeur d'avions de ligne et d'appareils militaires, en redressement industriel."
+  },
+  {
+   "name": "GE Aerospace",
+   "tk": "GE",
+   "sym": "GE",
+   "pays": "États-Unis",
+   "domain": "geaerospace.com",
+   "sub": "Moteurs d'avion",
+   "desc": "Premier motoriste aéronautique mondial, associé de Safran."
+  },
+  {
+   "name": "Howmet",
+   "tk": "HWM",
+   "sym": "HWM",
+   "pays": "États-Unis",
+   "domain": "howmet.com",
+   "sub": "Pièces de moteurs",
+   "desc": "Fabrique des pièces forgées et moulées pour moteurs d'avion."
+  },
+  {
+   "name": "TransDigm",
+   "tk": "TDG",
+   "sym": "TDG",
+   "pays": "États-Unis",
+   "domain": "transdigm.com",
+   "sub": "Composants aéronautiques",
+   "desc": "Fabrique des composants d'avion vendus surtout en pièces de rechange."
+  },
+  {
+   "name": "Airbus",
+   "tk": "AIR.PA",
+   "sym": "AIR",
+   "pays": "France",
+   "domain": "airbus.com",
+   "sub": "Avions civils",
+   "desc": "Premier constructeur mondial d'avions de ligne, présent aussi dans la défense et l'espace."
+  },
+  {
+   "name": "Safran",
+   "tk": "SAF.PA",
+   "sym": "SAF",
+   "pays": "France",
+   "domain": "safran-group.com",
+   "sub": "Moteurs d'avion",
+   "desc": "Motoriste : fabrique avec GE les moteurs des Airbus A320 et Boeing 737, et vit de leur entretien."
+  },
+  {
+   "name": "Thales",
+   "tk": "HO.PA",
+   "sym": "HO",
+   "pays": "France",
+   "domain": "thalesgroup.com",
+   "sub": "Électronique de défense",
+   "desc": "Radars, systèmes de combat, avionique et cybersécurité."
+  },
+  {
+   "name": "Dassault Aviation",
+   "tk": "AM.PA",
+   "sym": "AM",
+   "pays": "France",
+   "domain": "dassault-aviation.com",
+   "sub": "Avions de combat",
+   "desc": "Constructeur du Rafale et des jets d'affaires Falcon."
+  },
+  {
+   "name": "Rheinmetall",
+   "tk": "RHM.DE",
+   "sym": "RHM",
+   "pays": "Allemagne",
+   "domain": "rheinmetall.com",
+   "sub": "Munitions, blindés",
+   "desc": "Premier fabricant européen de munitions et de véhicules blindés."
+  },
+  {
+   "name": "Hensoldt",
+   "tk": "HAG.DE",
+   "sym": "HAG",
+   "pays": "Allemagne",
+   "domain": "hensoldt.net",
+   "sub": "Capteurs",
+   "desc": "Fabrique des radars et capteurs militaires."
+  },
+  {
+   "name": "MTU Aero Engines",
+   "tk": "MTX.DE",
+   "sym": "MTX",
+   "pays": "Allemagne",
+   "domain": "mtu.de",
+   "sub": "Moteurs d'avion",
+   "desc": "Fabrique des modules de moteurs d'avion et assure leur maintenance."
+  },
+  {
+   "name": "Renk",
+   "tk": "R3NK.DE",
+   "sym": "R3NK",
+   "pays": "Allemagne",
+   "domain": "renk.com",
+   "sub": "Transmissions",
+   "desc": "Fabrique les transmissions des chars et navires militaires."
+  },
+  {
+   "name": "BAE Systems",
+   "tk": "BA.L",
+   "sym": "BA.",
+   "pays": "Royaume-Uni",
+   "domain": "baesystems.com",
+   "sub": "Défense",
+   "desc": "Premier groupe de défense européen : avions, navires, sous-marins."
+  },
+  {
+   "name": "Rolls-Royce",
+   "tk": "RR.L",
+   "sym": "RR.",
+   "pays": "Royaume-Uni",
+   "domain": "rolls-royce.com",
+   "sub": "Moteurs d'avion",
+   "desc": "Motoriste des gros-porteurs et des sous-marins nucléaires britanniques."
+  },
+  {
+   "name": "Leonardo",
+   "tk": "LDO.MI",
+   "sym": "LDO",
+   "pays": "Italie",
+   "domain": "leonardo.com",
+   "sub": "Hélicoptères, électronique",
+   "desc": "Groupe italien : hélicoptères, électronique de défense, avions."
+  },
+  {
+   "name": "Saab",
+   "tk": "SAAB-B.ST",
+   "sym": "SAAB B",
+   "pays": "Suède",
+   "domain": "saab.com",
+   "sub": "Avions de combat, radars",
+   "desc": "Constructeur du Gripen, de radars et de sous-marins."
+  },
+  {
+   "name": "Kongsberg",
+   "tk": "KOG.OL",
+   "sym": "KOG",
+   "pays": "Norvège",
+   "domain": "kongsberg.com",
+   "sub": "Missiles, maritime",
+   "desc": "Fabrique des missiles et des systèmes pour la marine et l'offshore."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "AIR.PA",
+   "why": "Carnet de commandes de plus de dix ans, duopole mondial.",
+   "risk": "Montée en cadence freinée par les fournisseurs."
+  },
+  {
+   "tk": "SAF.PA",
+   "why": "Vit de l'entretien de moteurs déjà en vol : revenus récurrents sur des décennies.",
+   "risk": "Valorisation élevée, dépendance au trafic aérien."
+  },
+  {
+   "tk": "RHM.DE",
+   "why": "Premier bénéficiaire du réarmement allemand et européen.",
+   "risk": "Cours déjà multiplié, sensible à toute perspective de paix en Ukraine."
+  },
+  {
+   "tk": "BA.L",
+   "why": "Le plus grand acteur européen, présent sur tous les programmes.",
+   "risk": "Dépendance aux budgets britannique et américain."
+  },
+  {
+   "tk": "RTX",
+   "why": "Missiles et défense aérienne très demandés, plus les moteurs civils.",
+   "risk": "Problèmes de qualité passés sur certains moteurs."
+  }
+ ]
+}

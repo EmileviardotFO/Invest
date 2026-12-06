@@ -1,0 +1,159 @@
+{
+ "id": "japon",
+ "name": "Japon",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Un marché porté par les réformes de gouvernance et le retour de l'inflation ; l'accès le plus simple passe par les ETF.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "La Bourse de Tokyo pousse les sociétés à mieux rémunérer leurs actionnaires."
+   },
+   {
+    "dir": "flat",
+    "text": "Le yen pèse sur la performance d'un investisseur en euros : il existe des ETF couverts contre le change."
+   },
+   {
+    "dir": "flat",
+    "text": "Les actions japonaises ne sont accessibles en direct que chez certains courtiers ; les grandes sont aussi cotées à New York."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "iShares Core MSCI Japan IMI",
+   "isin": "IE00B4L5YX21",
+   "tk": "EUNN.DE",
+   "sym": "EUNN",
+   "domain": "ishares.com",
+   "ter": 0.12,
+   "desc": "Réplique l'ensemble du marché japonais, petites sociétés comprises. Capitalisant.",
+   "etf": true
+  },
+  {
+   "name": "Xtrackers Nikkei 225",
+   "isin": "LU0839027447",
+   "tk": "XDJP.DE",
+   "sym": "XDJP",
+   "domain": "xtrackers.com",
+   "ter": 0.09,
+   "desc": "Réplique le Nikkei 225.",
+   "etf": true
+  },
+  {
+   "name": "iShares MSCI Japan EUR Hedged",
+   "isin": "IE00B42Z5J44",
+   "tk": "IBCG.DE",
+   "sym": "IBCG",
+   "domain": "ishares.com",
+   "ter": 0.64,
+   "desc": "Réplique le marché japonais en neutralisant les variations du yen face à l'euro.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "Toyota",
+   "tk": "TM",
+   "sym": "TM",
+   "pays": "Japon (coté à New York)",
+   "domain": "global.toyota",
+   "sub": "Automobile",
+   "desc": "Premier constructeur automobile mondial, leader de l'hybride."
+  },
+  {
+   "name": "Sony",
+   "tk": "SONY",
+   "sym": "SONY",
+   "pays": "Japon (coté à New York)",
+   "domain": "sony.com",
+   "sub": "Électronique, divertissement",
+   "desc": "Jeux vidéo (PlayStation), musique, cinéma et capteurs d'image."
+  },
+  {
+   "name": "Mitsubishi UFJ",
+   "tk": "MUFG",
+   "sym": "MUFG",
+   "pays": "Japon (coté à New York)",
+   "domain": "mufg.jp",
+   "sub": "Banque",
+   "desc": "Première banque japonaise, actionnaire de Morgan Stanley."
+  },
+  {
+   "name": "Sumitomo Mitsui",
+   "tk": "SMFG",
+   "sym": "SMFG",
+   "pays": "Japon (coté à New York)",
+   "domain": "smfg.co.jp",
+   "sub": "Banque",
+   "desc": "Deuxième banque japonaise."
+  },
+  {
+   "name": "Mizuho",
+   "tk": "MFG",
+   "sym": "MFG",
+   "pays": "Japon (coté à New York)",
+   "domain": "mizuhogroup.com",
+   "sub": "Banque",
+   "desc": "Troisième banque japonaise."
+  },
+  {
+   "name": "Honda",
+   "tk": "HMC",
+   "sym": "HMC",
+   "pays": "Japon (coté à New York)",
+   "domain": "global.honda",
+   "sub": "Automobile, motos",
+   "desc": "Constructeur d'automobiles et premier fabricant mondial de motos."
+  },
+  {
+   "name": "Takeda",
+   "tk": "TAK",
+   "sym": "TAK",
+   "pays": "Japon (coté à New York)",
+   "domain": "takeda.com",
+   "sub": "Pharmacie",
+   "desc": "Premier laboratoire pharmaceutique japonais."
+  },
+  {
+   "name": "Nomura",
+   "tk": "NMR",
+   "sym": "NMR",
+   "pays": "Japon (coté à New York)",
+   "domain": "nomura.com",
+   "sub": "Courtage",
+   "desc": "Première maison de titres japonaise."
+  },
+  {
+   "name": "Orix",
+   "tk": "IX",
+   "sym": "IX",
+   "pays": "Japon (coté à New York)",
+   "domain": "orix.co.jp",
+   "sub": "Services financiers",
+   "desc": "Groupe de crédit-bail, d'immobilier et d'investissement."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "TM",
+   "why": "Leader mondial, gagnant du retour en grâce de l'hybride.",
+   "risk": "Droits de douane américains, yen."
+  },
+  {
+   "tk": "SONY",
+   "why": "Divertissement et capteurs : un profil devenu moins cyclique.",
+   "risk": "Cycle des consoles."
+  },
+  {
+   "tk": "MUFG",
+   "why": "Bénéficiaire de la remontée des taux japonais.",
+   "risk": "Économie japonaise."
+  }
+ ]
+}

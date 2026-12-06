@@ -1,0 +1,133 @@
+{
+ "id": "obligations",
+ "name": "Obligations et taux",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Quand les taux montent, le prix des obligations déjà émises baisse, d'autant plus que leur échéance est lointaine.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Une obligation verse un intérêt fixe : si les taux montent, les anciennes obligations valent moins."
+   },
+   {
+    "dir": "flat",
+    "text": "Plus l'échéance est longue, plus le prix réagit : un fonds d'obligations à 20 ans bouge comme une action."
+   },
+   {
+    "dir": "flat",
+    "text": "La Fed remonte ses taux fin 2026 ; le taux américain à 10 ans est autour de 5 %."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ],
+  "links": [
+   {
+    "label": "Droits de douane",
+    "href": "#/douane"
+   }
+  ]
+ },
+ "etfs": [
+  {
+   "name": "iShares Core Euro Government Bond",
+   "isin": "IE00B4WXJJ64",
+   "tk": "EUNH.DE",
+   "sym": "EUNH",
+   "domain": "ishares.com",
+   "ter": 0.07,
+   "desc": "Obligations d'État de la zone euro, toutes échéances.",
+   "etf": true
+  },
+  {
+   "name": "iShares Core Euro Corporate Bond",
+   "isin": "IE00B3F81R35",
+   "tk": "EUN5.DE",
+   "sym": "EUN5",
+   "domain": "ishares.com",
+   "ter": 0.09,
+   "desc": "Obligations d'entreprises bien notées, en euros.",
+   "etf": true
+  },
+  {
+   "name": "iShares Euro High Yield Corporate Bond",
+   "isin": "IE00B66F4759",
+   "tk": "EUNW.DE",
+   "sym": "EUNW",
+   "domain": "ishares.com",
+   "ter": 0.5,
+   "desc": "Obligations d'entreprises moins bien notées, en euros : plus de rendement, plus de risque de défaut.",
+   "etf": true
+  },
+  {
+   "name": "iShares Euro Inflation Linked Government Bond",
+   "isin": "IE00B0M62X26",
+   "tk": "IBCI.DE",
+   "sym": "IBCI",
+   "domain": "ishares.com",
+   "ter": 0.09,
+   "desc": "Obligations d'État de la zone euro indexées sur l'inflation.",
+   "etf": true
+  },
+  {
+   "name": "iShares $ Treasury Bond 7-10yr (Acc)",
+   "isin": "IE00B3VWN518",
+   "tk": "SXRM.DE",
+   "sym": "SXRM",
+   "domain": "ishares.com",
+   "ter": 0.07,
+   "desc": "Obligations du Trésor américain à 7-10 ans, en dollars.",
+   "etf": true
+  },
+  {
+   "name": "iShares $ Treasury Bond 20+yr",
+   "isin": "IE00BSKRJZ44",
+   "tk": "IS04.DE",
+   "sym": "IS04",
+   "domain": "ishares.com",
+   "ter": 0.07,
+   "desc": "Obligations du Trésor américain à plus de 20 ans : très sensibles aux taux.",
+   "etf": true
+  },
+  {
+   "name": "Vanguard Global Aggregate Bond EUR Hedged",
+   "isin": "IE00BG47KH54",
+   "tk": "VAGF.DE",
+   "sym": "VAGF",
+   "domain": "vanguard.com",
+   "ter": 0.1,
+   "desc": "Obligations mondiales d'États et d'entreprises, couvertes contre le change.",
+   "etf": true
+  },
+  {
+   "name": "Xtrackers II EUR Overnight Rate Swap",
+   "isin": "LU0290358497",
+   "tk": "XEON.DE",
+   "sym": "XEON",
+   "domain": "xtrackers.com",
+   "ter": 0.1,
+   "desc": "Réplique le taux au jour le jour de la zone euro : un placement d'attente, sans risque de taux.",
+   "etf": true
+  }
+ ],
+ "companies": [],
+ "basket": [
+  {
+   "tk": "XEON.DE",
+   "why": "Placement d'attente rémunéré au taux court, sans risque de taux.",
+   "risk": "Rendement qui baisse si la BCE baisse ses taux."
+  },
+  {
+   "tk": "EUNH.DE",
+   "why": "Le socle obligataire en euros, sans risque de change.",
+   "risk": "Baisse si les taux européens montent."
+  },
+  {
+   "tk": "IS04.DE",
+   "why": "Le plus sensible aux taux américains : forte hausse si les taux baissent.",
+   "risk": "Forte baisse si les taux continuent de monter, plus le risque du dollar."
+  }
+ ]
+}

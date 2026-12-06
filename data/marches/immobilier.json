@@ -1,0 +1,261 @@
+{
+ "id": "immobilier",
+ "name": "Immobilier coté",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Des foncières qui reversent leurs loyers ; leur cours évolue à l'inverse des taux d'intérêt.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Les foncières distribuent l'essentiel de leurs loyers : rendements élevés."
+   },
+   {
+    "dir": "flat",
+    "text": "Très sensibles aux taux : une hausse des taux pèse sur la valeur des immeubles et le coût de la dette."
+   },
+   {
+    "dir": "flat",
+    "text": "Les spécialités divergent : centres de données et logistique progressent, bureaux en difficulté."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "iShares Developed Markets Property Yield",
+   "isin": "IE00B1FZS350",
+   "tk": "IQQ6.DE",
+   "sym": "IQQ6",
+   "domain": "ishares.com",
+   "ter": 0.59,
+   "desc": "Réplique les foncières des pays développés au rendement supérieur à 2 %.",
+   "etf": true
+  },
+  {
+   "name": "iShares European Property Yield",
+   "isin": "IE00B0M63284",
+   "tk": "IQQP.DE",
+   "sym": "IQQP",
+   "domain": "ishares.com",
+   "ter": 0.4,
+   "desc": "Réplique les foncières européennes hors Royaume-Uni.",
+   "etf": true
+  },
+  {
+   "name": "Xtrackers FTSE EPRA/NAREIT Developed Europe Real Estate",
+   "isin": "LU0489337690",
+   "tk": "D5BK.DE",
+   "sym": "D5BK",
+   "domain": "xtrackers.com",
+   "ter": 0.33,
+   "desc": "Réplique les foncières cotées européennes.",
+   "etf": true
+  },
+  {
+   "name": "VanEck Global Real Estate",
+   "isin": "NL0009690239",
+   "tk": "TRET.DE",
+   "sym": "TRET",
+   "domain": "vaneck.com",
+   "ter": 0.25,
+   "desc": "Réplique cent grandes foncières mondiales.",
+   "etf": true
+  },
+  {
+   "name": "iShares US Property Yield",
+   "isin": "IE00B1FZSF77",
+   "tk": "IQQ7.DE",
+   "sym": "IQQ7",
+   "domain": "ishares.com",
+   "ter": 0.4,
+   "desc": "Réplique les foncières américaines.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "Vonovia",
+   "tk": "VNA.DE",
+   "sym": "VNA",
+   "pays": "Allemagne",
+   "domain": "vonovia.com",
+   "sub": "Logement",
+   "desc": "Premier bailleur résidentiel privé d'Europe, surtout en Allemagne."
+  },
+  {
+   "name": "Unibail-Rodamco-Westfield",
+   "tk": "URW.PA",
+   "sym": "URW",
+   "pays": "France",
+   "domain": "urw.com",
+   "sub": "Centres commerciaux",
+   "desc": "Propriétaire de grands centres commerciaux en Europe et aux États-Unis."
+  },
+  {
+   "name": "Klépierre",
+   "tk": "LI.PA",
+   "sym": "LI",
+   "pays": "France",
+   "domain": "klepierre.com",
+   "sub": "Centres commerciaux",
+   "desc": "Propriétaire de centres commerciaux en Europe continentale."
+  },
+  {
+   "name": "Gecina",
+   "tk": "GFC.PA",
+   "sym": "GFC",
+   "pays": "France",
+   "domain": "gecina.fr",
+   "sub": "Bureaux parisiens",
+   "desc": "Foncière de bureaux à Paris."
+  },
+  {
+   "name": "Covivio",
+   "tk": "COV.PA",
+   "sym": "COV",
+   "pays": "France",
+   "domain": "covivio.eu",
+   "sub": "Bureaux, logements, hôtels",
+   "desc": "Foncière diversifiée en France, Allemagne et Italie."
+  },
+  {
+   "name": "Segro",
+   "tk": "SGRO.L",
+   "sym": "SGRO",
+   "pays": "Royaume-Uni",
+   "domain": "segro.com",
+   "sub": "Logistique",
+   "desc": "Propriétaire d'entrepôts et de parcs d'activités en Europe."
+  },
+  {
+   "name": "LEG Immobilien",
+   "tk": "LEG.DE",
+   "sym": "LEG",
+   "pays": "Allemagne",
+   "domain": "leg-wohnen.de",
+   "sub": "Logement",
+   "desc": "Bailleur résidentiel allemand."
+  },
+  {
+   "name": "Swiss Prime Site",
+   "tk": "SPSN.SW",
+   "sym": "SPSN",
+   "pays": "Suisse",
+   "domain": "sps.swiss",
+   "sub": "Immobilier suisse",
+   "desc": "Première foncière suisse."
+  },
+  {
+   "name": "Prologis",
+   "tk": "PLD",
+   "sym": "PLD",
+   "pays": "États-Unis",
+   "domain": "prologis.com",
+   "sub": "Logistique",
+   "desc": "Premier propriétaire mondial d'entrepôts logistiques."
+  },
+  {
+   "name": "Equinix",
+   "tk": "EQIX",
+   "sym": "EQIX",
+   "pays": "États-Unis",
+   "domain": "equinix.com",
+   "sub": "Centres de données",
+   "desc": "Premier exploitant mondial de centres de données d'interconnexion."
+  },
+  {
+   "name": "Digital Realty",
+   "tk": "DLR",
+   "sym": "DLR",
+   "pays": "États-Unis",
+   "domain": "digitalrealty.com",
+   "sub": "Centres de données",
+   "desc": "Propriétaire de centres de données loués aux géants du cloud."
+  },
+  {
+   "name": "American Tower",
+   "tk": "AMT",
+   "sym": "AMT",
+   "pays": "États-Unis",
+   "domain": "americantower.com",
+   "sub": "Tours télécoms",
+   "desc": "Propriétaire d'antennes-relais louées aux opérateurs."
+  },
+  {
+   "name": "Realty Income",
+   "tk": "O",
+   "sym": "O",
+   "pays": "États-Unis",
+   "domain": "realtyincome.com",
+   "sub": "Commerces",
+   "desc": "Foncière de murs de commerces, qui verse son dividende chaque mois."
+  },
+  {
+   "name": "Welltower",
+   "tk": "WELL",
+   "sym": "WELL",
+   "pays": "États-Unis",
+   "domain": "welltower.com",
+   "sub": "Résidences seniors",
+   "desc": "Propriétaire de résidences pour seniors et de cliniques."
+  },
+  {
+   "name": "Simon Property",
+   "tk": "SPG",
+   "sym": "SPG",
+   "pays": "États-Unis",
+   "domain": "simon.com",
+   "sub": "Centres commerciaux",
+   "desc": "Premier propriétaire américain de centres commerciaux."
+  },
+  {
+   "name": "Public Storage",
+   "tk": "PSA",
+   "sym": "PSA",
+   "pays": "États-Unis",
+   "domain": "publicstorage.com",
+   "sub": "Garde-meubles",
+   "desc": "Premier exploitant de garde-meubles."
+  },
+  {
+   "name": "AvalonBay",
+   "tk": "AVB",
+   "sym": "AVB",
+   "pays": "États-Unis",
+   "domain": "avalonbay.com",
+   "sub": "Logement",
+   "desc": "Propriétaire d'immeubles locatifs dans les grandes villes américaines."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "PLD",
+   "why": "Leader mondial de la logistique, porté par le commerce en ligne.",
+   "risk": "Sensible aux taux et au commerce mondial."
+  },
+  {
+   "tk": "EQIX",
+   "why": "Les centres de données où se connectent les réseaux : loyers en hausse.",
+   "risk": "Investissements lourds, valorisation."
+  },
+  {
+   "tk": "O",
+   "why": "Dividende mensuel, baux très longs.",
+   "risk": "Croissance faible, taux."
+  },
+  {
+   "tk": "VNA.DE",
+   "why": "Logement allemand, forte décote sur la valeur des immeubles.",
+   "risk": "Dette élevée, réglementation des loyers."
+  },
+  {
+   "tk": "URW.PA",
+   "why": "Centres commerciaux de premier plan, désendettement en cours.",
+   "risk": "Dette, avenir du commerce physique."
+  }
+ ]
+}

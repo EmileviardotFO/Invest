@@ -1,0 +1,203 @@
+{
+ "id": "or-matieres",
+ "name": "Or et matières premières",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "L'or sert de protection, le pétrole et les métaux industriels suivent la conjoncture ; on s'y expose par des titres adossés au métal ou par des contrats à terme.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "L'or ne rapporte rien : il monte quand les taux réels baissent ou quand la confiance recule."
+   },
+   {
+    "dir": "flat",
+    "text": "Les titres adossés à de l'or physique suivent le cours du métal ; les produits sur pétrole ou gaz utilisent des contrats à terme, dont le renouvellement coûte."
+   },
+   {
+    "dir": "flat",
+    "text": "Les cours ci-dessous sont ceux des contrats à terme américains, en dollars."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ],
+  "links": [
+   {
+    "label": "Fiche Cuivre",
+    "href": "#/secteur/cuivre"
+   }
+  ]
+ },
+ "etfs": [
+  {
+   "name": "Xetra-Gold",
+   "isin": "DE000A0S9GB0",
+   "tk": "4GLD.DE",
+   "sym": "4GLD",
+   "domain": "xetra-gold.com",
+   "ter": 0.0,
+   "desc": "Titre adossé à de l'or physique conservé à Francfort, livrable sur demande.",
+   "etf": true
+  },
+  {
+   "name": "iShares Physical Gold ETC",
+   "isin": "IE00B4ND3602",
+   "tk": "PPFB.DE",
+   "sym": "PPFB",
+   "domain": "ishares.com",
+   "ter": 0.12,
+   "desc": "Titre adossé à de l'or physique conservé à Londres.",
+   "etf": true
+  },
+  {
+   "name": "WisdomTree Physical Silver",
+   "isin": "JE00B1VS3333",
+   "tk": "VZLC.DE",
+   "sym": "VZLC",
+   "domain": "wisdomtree.eu",
+   "ter": 0.49,
+   "desc": "Titre adossé à de l'argent physique.",
+   "etf": true
+  },
+  {
+   "name": "WisdomTree Copper",
+   "isin": "GB00B15KXQ89",
+   "tk": "OD7C.DE",
+   "sym": "OD7C",
+   "domain": "wisdomtree.eu",
+   "ter": 0.49,
+   "desc": "Suit le cuivre par des contrats à terme.",
+   "etf": true
+  },
+  {
+   "name": "iShares Diversified Commodity Swap",
+   "isin": "IE00BDFL4P12",
+   "tk": "SXRS.DE",
+   "sym": "SXRS",
+   "domain": "ishares.com",
+   "ter": 0.19,
+   "desc": "Réplique un panier diversifié de matières premières : énergie, métaux, produits agricoles.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "Or",
+   "tk": "GC=F",
+   "sym": "GC",
+   "pays": "Contrat à terme (New York)",
+   "domain": "gold.org",
+   "sub": "Métal précieux · $ l'once",
+   "desc": "Valeur refuge par excellence, détenue par les banques centrales."
+  },
+  {
+   "name": "Argent",
+   "tk": "SI=F",
+   "sym": "SI",
+   "pays": "Contrat à terme (New York)",
+   "domain": "silverinstitute.org",
+   "sub": "Métal précieux · $ l'once",
+   "desc": "Métal précieux aussi utilisé dans l'industrie, notamment le solaire."
+  },
+  {
+   "name": "Platine",
+   "tk": "PL=F",
+   "sym": "PL",
+   "pays": "Contrat à terme (New York)",
+   "domain": "platinuminvestment.com",
+   "sub": "Métal précieux · $ l'once",
+   "desc": "Métal précieux utilisé dans les pots catalytiques et la joaillerie."
+  },
+  {
+   "name": "Cuivre",
+   "tk": "HG=F",
+   "sym": "HG",
+   "pays": "Contrat à terme (New York)",
+   "domain": "copper.org",
+   "sub": "Métal industriel · $ la livre",
+   "desc": "Métal de l'électrification : câbles, moteurs, réseaux."
+  },
+  {
+   "name": "Pétrole Brent",
+   "tk": "BZ=F",
+   "sym": "BZ",
+   "pays": "Contrat à terme (Londres)",
+   "domain": "theice.com",
+   "sub": "Énergie · $ le baril",
+   "desc": "Référence mondiale du prix du pétrole."
+  },
+  {
+   "name": "Pétrole WTI",
+   "tk": "CL=F",
+   "sym": "CL",
+   "pays": "Contrat à terme (New York)",
+   "domain": "cmegroup.com",
+   "sub": "Énergie · $ le baril",
+   "desc": "Référence américaine du prix du pétrole."
+  },
+  {
+   "name": "Gaz naturel américain",
+   "tk": "NG=F",
+   "sym": "NG",
+   "pays": "Contrat à terme (New York)",
+   "domain": "eia.gov",
+   "sub": "Énergie · $ le million de BTU",
+   "desc": "Prix du gaz aux États-Unis, très saisonnier."
+  },
+  {
+   "name": "Blé",
+   "tk": "ZW=F",
+   "sym": "ZW",
+   "pays": "Contrat à terme (Chicago)",
+   "domain": "cmegroup.com",
+   "sub": "Agricole · cents le boisseau",
+   "desc": "Céréale la plus échangée au monde."
+  },
+  {
+   "name": "Maïs",
+   "tk": "ZC=F",
+   "sym": "ZC",
+   "pays": "Contrat à terme (Chicago)",
+   "domain": "cmegroup.com",
+   "sub": "Agricole · cents le boisseau",
+   "desc": "Céréale destinée surtout à l'alimentation animale et à l'éthanol."
+  },
+  {
+   "name": "Café arabica",
+   "tk": "KC=F",
+   "sym": "KC",
+   "pays": "Contrat à terme (New York)",
+   "domain": "ico.org",
+   "sub": "Agricole · cents la livre",
+   "desc": "Référence mondiale du prix du café."
+  },
+  {
+   "name": "Cacao",
+   "tk": "CC=F",
+   "sym": "CC",
+   "pays": "Contrat à terme (New York)",
+   "domain": "icco.org",
+   "sub": "Agricole · $ la tonne",
+   "desc": "Référence mondiale du prix du cacao."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "GC=F",
+   "why": "La protection classique d'un portefeuille en période d'incertitude.",
+   "risk": "Ne verse aucun revenu, baisse quand les taux réels montent."
+  },
+  {
+   "tk": "HG=F",
+   "why": "Le métal de l'électrification, après son pire mois en quinze ans.",
+   "risk": "Conjoncture chinoise, stocks américains élevés."
+  },
+  {
+   "tk": "BZ=F",
+   "why": "Le baromètre de l'énergie et de l'inflation.",
+   "risk": "Décisions de l'OPEP, géopolitique."
+  }
+ ]
+}

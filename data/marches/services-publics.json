@@ -1,0 +1,297 @@
+{
+ "id": "services-publics",
+ "name": "Services publics et renouvelables",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Des revenus régulés et des dividendes ; la demande d'électricité repart à la hausse avec les centres de données.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Tarifs en partie fixés par les régulateurs : revenus prévisibles, mais endettement élevé et sensibilité aux taux."
+   },
+   {
+    "dir": "flat",
+    "text": "Après quinze ans de stagnation, la consommation d'électricité repart, tirée par les centres de données et l'électrification."
+   },
+   {
+    "dir": "flat",
+    "text": "Renouvelables : dépendants des taux d'intérêt et des aides publiques."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "Xtrackers MSCI World Utilities",
+   "isin": "IE00BM67HQ30",
+   "tk": "XDWU.DE",
+   "sym": "XDWU",
+   "domain": "xtrackers.com",
+   "ter": 0.25,
+   "desc": "Réplique les services publics des pays développés : électricité, gaz, eau.",
+   "etf": true
+  },
+  {
+   "name": "iShares S&P 500 Utilities Sector",
+   "isin": "IE00B4KBBD01",
+   "tk": "2B7A.DE",
+   "sym": "2B7A",
+   "domain": "ishares.com",
+   "ter": 0.15,
+   "desc": "Réplique les services publics du S&P 500.",
+   "etf": true
+  },
+  {
+   "name": "iShares STOXX Europe 600 Utilities",
+   "isin": "DE000A0Q4R02",
+   "tk": "EXH9.DE",
+   "sym": "EXH9",
+   "domain": "ishares.com",
+   "ter": 0.46,
+   "desc": "Réplique les services publics européens.",
+   "etf": true
+  },
+  {
+   "name": "iShares Global Clean Energy",
+   "isin": "IE00B1XNHC34",
+   "tk": "IQQH.DE",
+   "sym": "IQQH",
+   "domain": "ishares.com",
+   "ter": 0.65,
+   "desc": "Réplique un indice mondial de sociétés d'énergies propres. Distribue ses dividendes.",
+   "etf": true
+  },
+  {
+   "name": "iShares Global Water",
+   "isin": "IE00B1TXK627",
+   "tk": "IQQQ.DE",
+   "sym": "IQQQ",
+   "domain": "ishares.com",
+   "ter": 0.65,
+   "desc": "Réplique un indice mondial de sociétés de l'eau.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "Iberdrola",
+   "tk": "IBE.MC",
+   "sym": "IBE",
+   "pays": "Espagne",
+   "domain": "iberdrola.com",
+   "sub": "Électricité, réseaux",
+   "desc": "Premier électricien européen par la capitalisation : réseaux et renouvelables en Espagne, au Royaume-Uni et aux États-Unis."
+  },
+  {
+   "name": "Enel",
+   "tk": "ENEL.MI",
+   "sym": "ENEL",
+   "pays": "Italie",
+   "domain": "enel.com",
+   "sub": "Électricité",
+   "desc": "Électricien italien, très présent en Espagne et en Amérique latine."
+  },
+  {
+   "name": "Engie",
+   "tk": "ENGI.PA",
+   "sym": "ENGI",
+   "pays": "France",
+   "domain": "engie.com",
+   "sub": "Gaz, électricité",
+   "desc": "Énergéticien français : gaz, renouvelables, réseaux."
+  },
+  {
+   "name": "Veolia",
+   "tk": "VIE.PA",
+   "sym": "VIE",
+   "pays": "France",
+   "domain": "veolia.com",
+   "sub": "Eau, déchets",
+   "desc": "Premier groupe mondial des services à l'environnement : eau, déchets, énergie."
+  },
+  {
+   "name": "RWE",
+   "tk": "RWE.DE",
+   "sym": "RWE",
+   "pays": "Allemagne",
+   "domain": "rwe.com",
+   "sub": "Électricité",
+   "desc": "Premier producteur d'électricité allemand, en transition vers les renouvelables."
+  },
+  {
+   "name": "E.ON",
+   "tk": "EOAN.DE",
+   "sym": "EOAN",
+   "pays": "Allemagne",
+   "domain": "eon.com",
+   "sub": "Réseaux",
+   "desc": "Exploite les réseaux de distribution d'électricité en Allemagne."
+  },
+  {
+   "name": "National Grid",
+   "tk": "NG.L",
+   "sym": "NG.",
+   "pays": "Royaume-Uni",
+   "domain": "nationalgrid.com",
+   "sub": "Réseaux",
+   "desc": "Exploite le réseau de transport d'électricité britannique et des réseaux aux États-Unis."
+  },
+  {
+   "name": "SSE",
+   "tk": "SSE.L",
+   "sym": "SSE",
+   "pays": "Royaume-Uni",
+   "domain": "sse.com",
+   "sub": "Réseaux, éolien",
+   "desc": "Électricien britannique : réseaux et éolien."
+  },
+  {
+   "name": "Ørsted",
+   "tk": "ORSTED.CO",
+   "sym": "ORSTED",
+   "pays": "Danemark",
+   "domain": "orsted.com",
+   "sub": "Éolien en mer",
+   "desc": "Premier développeur mondial d'éolien en mer, en difficulté."
+  },
+  {
+   "name": "Vestas",
+   "tk": "VWS.CO",
+   "sym": "VWS",
+   "pays": "Danemark",
+   "domain": "vestas.com",
+   "sub": "Éoliennes",
+   "desc": "Premier fabricant mondial d'éoliennes."
+  },
+  {
+   "name": "EDP Renováveis",
+   "tk": "EDPR.LS",
+   "sym": "EDPR",
+   "pays": "Portugal",
+   "domain": "edpr.com",
+   "sub": "Renouvelables",
+   "desc": "Développeur d'éolien et de solaire en Europe et en Amérique."
+  },
+  {
+   "name": "Terna",
+   "tk": "TRN.MI",
+   "sym": "TRN",
+   "pays": "Italie",
+   "domain": "terna.it",
+   "sub": "Réseaux",
+   "desc": "Exploite le réseau italien de transport d'électricité."
+  },
+  {
+   "name": "Fortum",
+   "tk": "FORTUM.HE",
+   "sym": "FORTUM",
+   "pays": "Finlande",
+   "domain": "fortum.com",
+   "sub": "Électricité",
+   "desc": "Électricien nordique, nucléaire et hydraulique."
+  },
+  {
+   "name": "NextEra Energy",
+   "tk": "NEE",
+   "sym": "NEE",
+   "pays": "États-Unis",
+   "domain": "nexteraenergy.com",
+   "sub": "Électricité, renouvelables",
+   "desc": "Premier électricien américain et premier producteur mondial d'éolien et de solaire."
+  },
+  {
+   "name": "Southern Company",
+   "tk": "SO",
+   "sym": "SO",
+   "pays": "États-Unis",
+   "domain": "southerncompany.com",
+   "sub": "Électricité",
+   "desc": "Électricien du sud-est américain, exploitant de nucléaire."
+  },
+  {
+   "name": "Duke Energy",
+   "tk": "DUK",
+   "sym": "DUK",
+   "pays": "États-Unis",
+   "domain": "duke-energy.com",
+   "sub": "Électricité",
+   "desc": "Électricien régulé du sud-est américain."
+  },
+  {
+   "name": "Vistra",
+   "tk": "VST",
+   "sym": "VST",
+   "pays": "États-Unis",
+   "domain": "vistracorp.com",
+   "sub": "Électricité",
+   "desc": "Producteur d'électricité texan, porté par la demande des centres de données."
+  },
+  {
+   "name": "American Electric Power",
+   "tk": "AEP",
+   "sym": "AEP",
+   "pays": "États-Unis",
+   "domain": "aep.com",
+   "sub": "Réseaux",
+   "desc": "Exploite le plus grand réseau de transport d'électricité des États-Unis."
+  },
+  {
+   "name": "Dominion Energy",
+   "tk": "D",
+   "sym": "D",
+   "pays": "États-Unis",
+   "domain": "dominionenergy.com",
+   "sub": "Électricité",
+   "desc": "Électricien de Virginie, première concentration mondiale de centres de données."
+  },
+  {
+   "name": "First Solar",
+   "tk": "FSLR",
+   "sym": "FSLR",
+   "pays": "États-Unis",
+   "domain": "firstsolar.com",
+   "sub": "Panneaux solaires",
+   "desc": "Premier fabricant américain de panneaux solaires."
+  },
+  {
+   "name": "American Water Works",
+   "tk": "AWK",
+   "sym": "AWK",
+   "pays": "États-Unis",
+   "domain": "amwater.com",
+   "sub": "Eau",
+   "desc": "Premier distributeur d'eau coté aux États-Unis."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "IBE.MC",
+   "why": "Réseaux régulés et renouvelables sur trois continents.",
+   "risk": "Endettement, taux d'intérêt."
+  },
+  {
+   "tk": "VIE.PA",
+   "why": "Leader mondial de l'eau et des déchets, activités peu cycliques.",
+   "risk": "Croissance modérée."
+  },
+  {
+   "tk": "NEE",
+   "why": "Premier acteur américain de l'électricité propre.",
+   "risk": "Aides fédérales remises en cause, taux."
+  },
+  {
+   "tk": "VST",
+   "why": "Bénéficiaire direct de la demande d'électricité de l'IA.",
+   "risk": "Cours très lié au thème de l'IA."
+  },
+  {
+   "tk": "NG.L",
+   "why": "Réseaux à moderniser : un plan d'investissement de long terme, dividende régulier.",
+   "risk": "Régulateur britannique, dette."
+  }
+ ]
+}

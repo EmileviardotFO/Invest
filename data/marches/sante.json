@@ -1,0 +1,333 @@
+{
+ "id": "sante",
+ "name": "Santé et pharmacie",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Secteur défensif porté par le vieillissement, où tout se joue sur les brevets, les essais cliniques et le prix des médicaments.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Les revenus dépendent de brevets à durée limitée : chaque laboratoire doit renouveler son portefeuille."
+   },
+   {
+    "dir": "flat",
+    "text": "Les traitements de l'obésité (Novo Nordisk, Eli Lilly) ont créé le plus gros marché nouveau de la décennie."
+   },
+   {
+    "dir": "flat",
+    "text": "Droits de douane américains de 100 % par défaut sur les médicaments brevetés, avec des paliers négociés par pays et par société."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "Xtrackers MSCI World Health Care",
+   "isin": "IE00BM67HK77",
+   "tk": "XDWH.DE",
+   "sym": "XDWH",
+   "domain": "xtrackers.com",
+   "ter": 0.25,
+   "desc": "Réplique le secteur de la santé des pays développés : laboratoires, biotechnologies, équipements médicaux.",
+   "etf": true
+  },
+  {
+   "name": "iShares S&P 500 Health Care Sector",
+   "isin": "IE00B43HR379",
+   "tk": "QDVG.DE",
+   "sym": "QDVG",
+   "domain": "ishares.com",
+   "ter": 0.15,
+   "desc": "Réplique le secteur de la santé du S&P 500.",
+   "etf": true
+  },
+  {
+   "name": "iShares STOXX Europe 600 Health Care",
+   "isin": "DE000A0Q4R36",
+   "tk": "EXV4.DE",
+   "sym": "EXV4",
+   "domain": "ishares.com",
+   "ter": 0.46,
+   "desc": "Réplique le secteur de la santé des 600 plus grandes sociétés européennes.",
+   "etf": true
+  },
+  {
+   "name": "iShares Healthcare Innovation",
+   "isin": "IE00BYZK4776",
+   "tk": "2B78.DE",
+   "sym": "2B78",
+   "domain": "ishares.com",
+   "ter": 0.4,
+   "desc": "Réplique un indice de sociétés innovantes de la santé (génomique, robots, santé numérique).",
+   "etf": true
+  },
+  {
+   "name": "iShares Nasdaq US Biotechnology",
+   "isin": "IE00BYXG2H39",
+   "tk": "2B70.DE",
+   "sym": "2B70",
+   "domain": "ishares.com",
+   "ter": 0.35,
+   "desc": "Réplique l'indice des biotechnologies cotées au Nasdaq.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "Eli Lilly",
+   "tk": "LLY",
+   "sym": "LLY",
+   "pays": "États-Unis",
+   "domain": "lilly.com",
+   "sub": "Obésité, diabète",
+   "desc": "Laboratoire leader des traitements de l'obésité et du diabète (Mounjaro, Zepbound)."
+  },
+  {
+   "name": "Johnson & Johnson",
+   "tk": "JNJ",
+   "sym": "JNJ",
+   "pays": "États-Unis",
+   "domain": "jnj.com",
+   "sub": "Pharmacie, dispositifs médicaux",
+   "desc": "Groupe diversifié : médicaments (cancer, immunologie) et dispositifs médicaux."
+  },
+  {
+   "name": "Merck & Co",
+   "tk": "MRK",
+   "sym": "MRK",
+   "pays": "États-Unis",
+   "domain": "merck.com",
+   "sub": "Oncologie, vaccins",
+   "desc": "Laboratoire dont l'anticancéreux Keytruda est le médicament le plus vendu au monde."
+  },
+  {
+   "name": "AbbVie",
+   "tk": "ABBV",
+   "sym": "ABBV",
+   "pays": "États-Unis",
+   "domain": "abbvie.com",
+   "sub": "Immunologie",
+   "desc": "Laboratoire spécialisé en immunologie (Skyrizi, Rinvoq) et en esthétique (Botox)."
+  },
+  {
+   "name": "Pfizer",
+   "tk": "PFE",
+   "sym": "PFE",
+   "pays": "États-Unis",
+   "domain": "pfizer.com",
+   "sub": "Pharmacie",
+   "desc": "Grand laboratoire généraliste : vaccins, oncologie, maladies rares."
+  },
+  {
+   "name": "Amgen",
+   "tk": "AMGN",
+   "sym": "AMGN",
+   "pays": "États-Unis",
+   "domain": "amgen.com",
+   "sub": "Biotechnologie",
+   "desc": "Pionnier des biotechnologies : traitements des maladies osseuses, inflammatoires et du cancer."
+  },
+  {
+   "name": "Gilead",
+   "tk": "GILD",
+   "sym": "GILD",
+   "pays": "États-Unis",
+   "domain": "gilead.com",
+   "sub": "VIH, hépatites",
+   "desc": "Leader des traitements du VIH."
+  },
+  {
+   "name": "Vertex",
+   "tk": "VRTX",
+   "sym": "VRTX",
+   "pays": "États-Unis",
+   "domain": "vrtx.com",
+   "sub": "Mucoviscidose",
+   "desc": "Détient un quasi-monopole sur les traitements de la mucoviscidose."
+  },
+  {
+   "name": "Regeneron",
+   "tk": "REGN",
+   "sym": "REGN",
+   "pays": "États-Unis",
+   "domain": "regeneron.com",
+   "sub": "Biotechnologie",
+   "desc": "Biotechnologie connue pour Eylea (ophtalmologie) et Dupixent (avec Sanofi)."
+  },
+  {
+   "name": "UnitedHealth",
+   "tk": "UNH",
+   "sym": "UNH",
+   "pays": "États-Unis",
+   "domain": "unitedhealthgroup.com",
+   "sub": "Assurance santé",
+   "desc": "Premier assureur santé américain, également gestionnaire de soins et de pharmacie."
+  },
+  {
+   "name": "Thermo Fisher",
+   "tk": "TMO",
+   "sym": "TMO",
+   "pays": "États-Unis",
+   "domain": "thermofisher.com",
+   "sub": "Équipements de laboratoire",
+   "desc": "Premier fournisseur d'instruments et de consommables pour laboratoires de recherche."
+  },
+  {
+   "name": "Abbott",
+   "tk": "ABT",
+   "sym": "ABT",
+   "pays": "États-Unis",
+   "domain": "abbott.com",
+   "sub": "Dispositifs, diagnostics",
+   "desc": "Dispositifs médicaux (capteurs de glycémie), diagnostics et nutrition."
+  },
+  {
+   "name": "Intuitive Surgical",
+   "tk": "ISRG",
+   "sym": "ISRG",
+   "pays": "États-Unis",
+   "domain": "intuitive.com",
+   "sub": "Robots chirurgicaux",
+   "desc": "Fabrique les robots chirurgicaux da Vinci et vend les instruments associés."
+  },
+  {
+   "name": "Danaher",
+   "tk": "DHR",
+   "sym": "DHR",
+   "pays": "États-Unis",
+   "domain": "danaher.com",
+   "sub": "Sciences de la vie",
+   "desc": "Équipements de bioproduction et de diagnostic."
+  },
+  {
+   "name": "Novo Nordisk",
+   "tk": "NOVO-B.CO",
+   "sym": "NOVO B",
+   "pays": "Danemark",
+   "domain": "novonordisk.com",
+   "sub": "Obésité, diabète",
+   "desc": "Laboratoire danois, pionnier des traitements de l'obésité et du diabète (Ozempic, Wegovy)."
+  },
+  {
+   "name": "Roche",
+   "tk": "ROG.SW",
+   "sym": "ROG",
+   "pays": "Suisse",
+   "domain": "roche.com",
+   "sub": "Oncologie, diagnostics",
+   "desc": "Laboratoire suisse leader en oncologie et premier acteur mondial du diagnostic."
+  },
+  {
+   "name": "Novartis",
+   "tk": "NOVN.SW",
+   "sym": "NOVN",
+   "pays": "Suisse",
+   "domain": "novartis.com",
+   "sub": "Pharmacie",
+   "desc": "Laboratoire suisse recentré sur les médicaments innovants."
+  },
+  {
+   "name": "AstraZeneca",
+   "tk": "AZN.L",
+   "sym": "AZN",
+   "pays": "Royaume-Uni",
+   "domain": "astrazeneca.com",
+   "sub": "Oncologie",
+   "desc": "Laboratoire britannique à forte croissance, surtout en oncologie."
+  },
+  {
+   "name": "GSK",
+   "tk": "GSK.L",
+   "sym": "GSK",
+   "pays": "Royaume-Uni",
+   "domain": "gsk.com",
+   "sub": "Vaccins, VIH",
+   "desc": "Laboratoire britannique spécialisé dans les vaccins et le VIH."
+  },
+  {
+   "name": "Sanofi",
+   "tk": "SAN.PA",
+   "sym": "SAN",
+   "pays": "France",
+   "domain": "sanofi.com",
+   "sub": "Immunologie, vaccins",
+   "desc": "Laboratoire français porté par Dupixent et les vaccins."
+  },
+  {
+   "name": "EssilorLuxottica",
+   "tk": "EL.PA",
+   "sym": "EL",
+   "pays": "France",
+   "domain": "essilorluxottica.com",
+   "sub": "Optique",
+   "desc": "Premier fabricant mondial de verres et de montures, propriétaire de Ray-Ban."
+  },
+  {
+   "name": "Bayer",
+   "tk": "BAYN.DE",
+   "sym": "BAYN",
+   "pays": "Allemagne",
+   "domain": "bayer.com",
+   "sub": "Pharmacie, agrochimie",
+   "desc": "Groupe allemand présent dans les médicaments et les semences et pesticides."
+  },
+  {
+   "name": "Siemens Healthineers",
+   "tk": "SHL.DE",
+   "sym": "SHL",
+   "pays": "Allemagne",
+   "domain": "siemens-healthineers.com",
+   "sub": "Imagerie médicale",
+   "desc": "Fabrique des scanners, IRM et équipements de diagnostic."
+  },
+  {
+   "name": "Lonza",
+   "tk": "LONN.SW",
+   "sym": "LONN",
+   "pays": "Suisse",
+   "domain": "lonza.com",
+   "sub": "Sous-traitance pharmaceutique",
+   "desc": "Fabrique des médicaments biologiques pour le compte des laboratoires."
+  },
+  {
+   "name": "Argenx",
+   "tk": "ARGX.BR",
+   "sym": "ARGX",
+   "pays": "Belgique",
+   "domain": "argenx.com",
+   "sub": "Biotechnologie",
+   "desc": "Biotechnologie spécialisée dans les maladies auto-immunes."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "LLY",
+   "why": "Leader du marché de l'obésité, le plus dynamique du secteur.",
+   "risk": "Valorisation très élevée, pression politique sur les prix."
+  },
+  {
+   "tk": "NOVO-B.CO",
+   "why": "Pionnier de l'obésité, valorisé bien moins cher que son concurrent américain.",
+   "risk": "Parts de marché perdues face à Lilly, concurrence des copies."
+  },
+  {
+   "tk": "AZN.L",
+   "why": "Portefeuille de nouveaux médicaments parmi les plus fournis.",
+   "risk": "Exposition à la Chine et aux droits de douane américains."
+  },
+  {
+   "tk": "ISRG",
+   "why": "Quasi-monopole de la chirurgie robotisée, revenus récurrents sur les instruments.",
+   "risk": "Valorisation élevée, concurrents qui arrivent."
+  },
+  {
+   "tk": "EL.PA",
+   "why": "Position dominante dans l'optique, pari sur les lunettes connectées.",
+   "risk": "Valorisation tendue après un beau parcours."
+  }
+ ]
+}

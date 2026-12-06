@@ -1,0 +1,297 @@
+{
+ "id": "energie",
+ "name": "Énergie (pétrole, gaz)",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Les pétroliers suivent le cours du baril et reversent l'essentiel de leurs profits aux actionnaires.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Résultats directement liés au prix du pétrole et du gaz, décidé largement par l'OPEP et la géopolitique."
+   },
+   {
+    "dir": "flat",
+    "text": "Dividendes et rachats d'actions parmi les plus élevés du marché."
+   },
+   {
+    "dir": "flat",
+    "text": "Le nucléaire et l'uranium reviennent en grâce avec la demande d'électricité des centres de données."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "Xtrackers MSCI World Energy",
+   "isin": "IE00BM67HM91",
+   "tk": "XDW0.DE",
+   "sym": "XDW0",
+   "domain": "xtrackers.com",
+   "ter": 0.25,
+   "desc": "Réplique le secteur de l'énergie des pays développés, dominé par les grands pétroliers.",
+   "etf": true
+  },
+  {
+   "name": "iShares S&P 500 Energy Sector",
+   "isin": "IE00B42NKQ00",
+   "tk": "QDVF.DE",
+   "sym": "QDVF",
+   "domain": "ishares.com",
+   "ter": 0.15,
+   "desc": "Réplique le secteur de l'énergie du S&P 500.",
+   "etf": true
+  },
+  {
+   "name": "iShares STOXX Europe 600 Oil & Gas",
+   "isin": "DE000A0H08M3",
+   "tk": "EXH1.DE",
+   "sym": "EXH1",
+   "domain": "ishares.com",
+   "ter": 0.46,
+   "desc": "Réplique les pétroliers et parapétroliers européens.",
+   "etf": true
+  },
+  {
+   "name": "VanEck Uranium and Nuclear Technologies",
+   "isin": "IE000M7V94E1",
+   "tk": "NUKL.DE",
+   "sym": "NUKL",
+   "domain": "vaneck.com",
+   "ter": 0.55,
+   "desc": "Réplique un indice de sociétés de l'uranium et du nucléaire.",
+   "etf": true
+  },
+  {
+   "name": "Global X Uranium",
+   "isin": "IE000NDWFGA5",
+   "tk": "URNU.DE",
+   "sym": "URNU",
+   "domain": "globalxetfs.eu",
+   "ter": 0.65,
+   "desc": "Réplique un indice de producteurs d'uranium.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "ExxonMobil",
+   "tk": "XOM",
+   "sym": "XOM",
+   "pays": "États-Unis",
+   "domain": "exxonmobil.com",
+   "sub": "Pétrolier intégré",
+   "desc": "Premier pétrolier occidental, de l'exploration au raffinage et à la chimie."
+  },
+  {
+   "name": "Chevron",
+   "tk": "CVX",
+   "sym": "CVX",
+   "pays": "États-Unis",
+   "domain": "chevron.com",
+   "sub": "Pétrolier intégré",
+   "desc": "Deuxième pétrolier américain, renforcé par le rachat de Hess."
+  },
+  {
+   "name": "ConocoPhillips",
+   "tk": "COP",
+   "sym": "COP",
+   "pays": "États-Unis",
+   "domain": "conocophillips.com",
+   "sub": "Exploration-production",
+   "desc": "Premier producteur indépendant de pétrole et de gaz."
+  },
+  {
+   "name": "EOG Resources",
+   "tk": "EOG",
+   "sym": "EOG",
+   "pays": "États-Unis",
+   "domain": "eogresources.com",
+   "sub": "Pétrole de schiste",
+   "desc": "Producteur américain de pétrole et de gaz de schiste."
+  },
+  {
+   "name": "Occidental",
+   "tk": "OXY",
+   "sym": "OXY",
+   "pays": "États-Unis",
+   "domain": "oxy.com",
+   "sub": "Exploration-production",
+   "desc": "Producteur américain, dont Berkshire Hathaway est le premier actionnaire."
+  },
+  {
+   "name": "SLB",
+   "tk": "SLB",
+   "sym": "SLB",
+   "pays": "États-Unis",
+   "domain": "slb.com",
+   "sub": "Services pétroliers",
+   "desc": "Premier prestataire de services pétroliers (ex-Schlumberger)."
+  },
+  {
+   "name": "Cheniere",
+   "tk": "LNG",
+   "sym": "LNG",
+   "pays": "États-Unis",
+   "domain": "cheniere.com",
+   "sub": "Gaz liquéfié",
+   "desc": "Premier exportateur américain de gaz naturel liquéfié."
+  },
+  {
+   "name": "Kinder Morgan",
+   "tk": "KMI",
+   "sym": "KMI",
+   "pays": "États-Unis",
+   "domain": "kindermorgan.com",
+   "sub": "Gazoducs",
+   "desc": "Exploite le plus grand réseau de gazoducs des États-Unis."
+  },
+  {
+   "name": "Marathon Petroleum",
+   "tk": "MPC",
+   "sym": "MPC",
+   "pays": "États-Unis",
+   "domain": "marathonpetroleum.com",
+   "sub": "Raffinage",
+   "desc": "Premier raffineur américain."
+  },
+  {
+   "name": "Constellation Energy",
+   "tk": "CEG",
+   "sym": "CEG",
+   "pays": "États-Unis",
+   "domain": "constellationenergy.com",
+   "sub": "Nucléaire",
+   "desc": "Premier exploitant de centrales nucléaires aux États-Unis, fournisseur de centres de données."
+  },
+  {
+   "name": "Cameco",
+   "tk": "CCJ",
+   "sym": "CCJ",
+   "pays": "Canada (coté à New York)",
+   "domain": "cameco.com",
+   "sub": "Uranium",
+   "desc": "L'un des premiers producteurs mondiaux d'uranium, copropriétaire de Westinghouse."
+  },
+  {
+   "name": "Shell",
+   "tk": "SHEL.L",
+   "sym": "SHEL",
+   "pays": "Royaume-Uni",
+   "domain": "shell.com",
+   "sub": "Pétrolier intégré",
+   "desc": "Premier pétrolier européen et premier négociant mondial de gaz liquéfié."
+  },
+  {
+   "name": "BP",
+   "tk": "BP.L",
+   "sym": "BP",
+   "pays": "Royaume-Uni",
+   "domain": "bp.com",
+   "sub": "Pétrolier intégré",
+   "desc": "Pétrolier britannique revenu vers le pétrole et le gaz après un détour par les renouvelables."
+  },
+  {
+   "name": "TotalEnergies",
+   "tk": "TTE.PA",
+   "sym": "TTE",
+   "pays": "France",
+   "domain": "totalenergies.com",
+   "sub": "Pétrolier intégré",
+   "desc": "Pétrolier français, très présent dans le gaz liquéfié et l'électricité."
+  },
+  {
+   "name": "Eni",
+   "tk": "ENI.MI",
+   "sym": "ENI",
+   "pays": "Italie",
+   "domain": "eni.com",
+   "sub": "Pétrolier intégré",
+   "desc": "Pétrolier italien, fort en Afrique et dans le gaz."
+  },
+  {
+   "name": "Equinor",
+   "tk": "EQNR.OL",
+   "sym": "EQNR",
+   "pays": "Norvège",
+   "domain": "equinor.com",
+   "sub": "Pétrole, gaz",
+   "desc": "Groupe public norvégien, premier fournisseur de gaz de l'Europe."
+  },
+  {
+   "name": "Repsol",
+   "tk": "REP.MC",
+   "sym": "REP",
+   "pays": "Espagne",
+   "domain": "repsol.com",
+   "sub": "Pétrolier intégré",
+   "desc": "Pétrolier espagnol, important raffineur."
+  },
+  {
+   "name": "Aker BP",
+   "tk": "AKRBP.OL",
+   "sym": "AKRBP",
+   "pays": "Norvège",
+   "domain": "akerbp.com",
+   "sub": "Exploration-production",
+   "desc": "Producteur de pétrole et de gaz en mer de Norvège."
+  },
+  {
+   "name": "Technip Energies",
+   "tk": "TE.PA",
+   "sym": "TE",
+   "pays": "France",
+   "domain": "ten.com",
+   "sub": "Ingénierie",
+   "desc": "Conçoit et construit des usines de gaz liquéfié et de décarbonation."
+  },
+  {
+   "name": "Vallourec",
+   "tk": "VK.PA",
+   "sym": "VK",
+   "pays": "France",
+   "domain": "vallourec.com",
+   "sub": "Tubes",
+   "desc": "Fabrique des tubes sans soudure pour les puits de pétrole et de gaz."
+  },
+  {
+   "name": "Subsea 7",
+   "tk": "SUBC.OL",
+   "sym": "SUBC",
+   "pays": "Norvège",
+   "domain": "subsea7.com",
+   "sub": "Services en mer",
+   "desc": "Installe les équipements sous-marins des champs pétroliers et les câbles des parcs éoliens."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "TTE.PA",
+   "why": "Dividende élevé, forte position dans le gaz liquéfié, cotation à Paris.",
+   "risk": "Prix du baril, décote persistante face aux américains."
+  },
+  {
+   "tk": "XOM",
+   "why": "Le plus solide des pétroliers, coûts de production parmi les plus bas.",
+   "risk": "Dépend du cycle pétrolier, peu de croissance."
+  },
+  {
+   "tk": "LNG",
+   "why": "Contrats de vente de gaz sur vingt ans, revenus prévisibles.",
+   "risk": "Dette importante, politique d'exportation américaine."
+  },
+  {
+   "tk": "CEG",
+   "why": "Électricité nucléaire vendue directement aux centres de données.",
+   "risk": "Valorisation élevée, liée à la demande de l'IA."
+  },
+  {
+   "tk": "CCJ",
+   "why": "Exposition directe au renouveau du nucléaire.",
+   "risk": "Prix de l'uranium volatil."
+  }
+ ]
+}

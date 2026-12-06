@@ -1,0 +1,271 @@
+{
+ "id": "emergents",
+ "name": "Émergents",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Chine, Inde, Taïwan, Corée, Brésil : plus de croissance, plus de risque politique et de change.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Taïwan, la Chine et l'Inde pèsent à elles trois plus de la moitié des indices émergents."
+   },
+   {
+    "dir": "flat",
+    "text": "Les grandes sociétés sont accessibles par leurs titres cotés à New York."
+   },
+   {
+    "dir": "flat",
+    "text": "Risques propres : monnaies, contrôle des capitaux, interventions de l'État, droits de douane américains (Vietnam, Inde, Chine)."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "iShares Core MSCI EM IMI",
+   "isin": "IE00BKM4GZ66",
+   "tk": "IS3N.DE",
+   "sym": "IS3N",
+   "domain": "ishares.com",
+   "ter": 0.18,
+   "desc": "Réplique l'ensemble des marchés émergents, petites sociétés comprises. Capitalisant.",
+   "etf": true
+  },
+  {
+   "name": "Xtrackers MSCI Emerging Markets",
+   "isin": "IE00BTJRMP35",
+   "tk": "XMME.DE",
+   "sym": "XMME",
+   "domain": "xtrackers.com",
+   "ter": 0.18,
+   "desc": "Réplique les grandes et moyennes sociétés des marchés émergents.",
+   "etf": true
+  },
+  {
+   "name": "iShares MSCI India",
+   "isin": "IE00BZCQB185",
+   "tk": "QDV5.DE",
+   "sym": "QDV5",
+   "domain": "ishares.com",
+   "ter": 0.65,
+   "desc": "Réplique le marché indien.",
+   "etf": true
+  },
+  {
+   "name": "iShares MSCI China A",
+   "isin": "IE00BQT3WG13",
+   "tk": "36BZ.DE",
+   "sym": "36BZ",
+   "domain": "ishares.com",
+   "ter": 0.4,
+   "desc": "Réplique les actions chinoises cotées à Shanghai et Shenzhen.",
+   "etf": true
+  },
+  {
+   "name": "iShares MSCI Brazil",
+   "isin": "IE00B0M63516",
+   "tk": "IQQB.DE",
+   "sym": "IQQB",
+   "domain": "ishares.com",
+   "ter": 0.74,
+   "desc": "Réplique le marché brésilien.",
+   "etf": true
+  },
+  {
+   "name": "Franklin FTSE Korea",
+   "isin": "IE00BHZRR030",
+   "tk": "FLXK.DE",
+   "sym": "FLXK",
+   "domain": "franklintempleton.com",
+   "ter": 0.09,
+   "desc": "Réplique le marché sud-coréen, dominé par Samsung et SK Hynix.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "TSMC",
+   "tk": "TSM",
+   "sym": "TSM",
+   "pays": "Taïwan (coté à New York)",
+   "domain": "tsmc.com",
+   "sub": "Fonderie",
+   "desc": "Premier fondeur mondial : fabrique pour le compte d'autres (Nvidia, Apple, AMD) la quasi-totalité des puces les plus avancées."
+  },
+  {
+   "name": "Alibaba",
+   "tk": "BABA",
+   "sym": "BABA",
+   "pays": "Chine (coté à New York)",
+   "domain": "alibabagroup.com",
+   "sub": "Commerce en ligne, cloud",
+   "desc": "Premier groupe chinois de commerce en ligne et de cloud."
+  },
+  {
+   "name": "PDD",
+   "tk": "PDD",
+   "sym": "PDD",
+   "pays": "Chine (coté à New York)",
+   "domain": "pddholdings.com",
+   "sub": "Commerce en ligne",
+   "desc": "Propriétaire de Pinduoduo et de Temu."
+  },
+  {
+   "name": "JD.com",
+   "tk": "JD",
+   "sym": "JD",
+   "pays": "Chine (coté à New York)",
+   "domain": "jd.com",
+   "sub": "Commerce en ligne",
+   "desc": "Distributeur en ligne chinois, avec sa propre logistique."
+  },
+  {
+   "name": "Baidu",
+   "tk": "BIDU",
+   "sym": "BIDU",
+   "pays": "Chine (coté à New York)",
+   "domain": "baidu.com",
+   "sub": "Recherche, IA",
+   "desc": "Premier moteur de recherche chinois, actif dans l'IA et les robots-taxis."
+  },
+  {
+   "name": "Infosys",
+   "tk": "INFY",
+   "sym": "INFY",
+   "pays": "Inde (coté à New York)",
+   "domain": "infosys.com",
+   "sub": "Services informatiques",
+   "desc": "Deuxième société indienne de services informatiques."
+  },
+  {
+   "name": "HDFC Bank",
+   "tk": "HDB",
+   "sym": "HDB",
+   "pays": "Inde (coté à New York)",
+   "domain": "hdfcbank.com",
+   "sub": "Banque",
+   "desc": "Première banque privée indienne."
+  },
+  {
+   "name": "ICICI Bank",
+   "tk": "IBN",
+   "sym": "IBN",
+   "pays": "Inde (coté à New York)",
+   "domain": "icicibank.com",
+   "sub": "Banque",
+   "desc": "Deuxième banque privée indienne."
+  },
+  {
+   "name": "Vale",
+   "tk": "VALE",
+   "sym": "VALE",
+   "pays": "Brésil (coté à New York)",
+   "domain": "vale.com",
+   "sub": "Minerai de fer",
+   "desc": "L'un des premiers producteurs mondiaux de minerai de fer et de nickel."
+  },
+  {
+   "name": "Petrobras",
+   "tk": "PBR",
+   "sym": "PBR",
+   "pays": "Brésil (coté à New York)",
+   "domain": "petrobras.com.br",
+   "sub": "Pétrole",
+   "desc": "Compagnie pétrolière publique brésilienne."
+  },
+  {
+   "name": "Itaú Unibanco",
+   "tk": "ITUB",
+   "sym": "ITUB",
+   "pays": "Brésil (coté à New York)",
+   "domain": "itau.com.br",
+   "sub": "Banque",
+   "desc": "Première banque privée d'Amérique latine."
+  },
+  {
+   "name": "Nu Holdings",
+   "tk": "NU",
+   "sym": "NU",
+   "pays": "Brésil (coté à New York)",
+   "domain": "nu.com.br",
+   "sub": "Banque en ligne",
+   "desc": "Première banque en ligne d'Amérique latine (Nubank)."
+  },
+  {
+   "name": "MercadoLibre",
+   "tk": "MELI",
+   "sym": "MELI",
+   "pays": "Argentine (coté à New York)",
+   "domain": "mercadolibre.com",
+   "sub": "Commerce en ligne, paiements",
+   "desc": "Premier site de commerce en ligne et de paiement d'Amérique latine."
+  },
+  {
+   "name": "Sea",
+   "tk": "SE",
+   "sym": "SE",
+   "pays": "Singapour (coté à New York)",
+   "domain": "sea.com",
+   "sub": "Commerce en ligne, jeux",
+   "desc": "Propriétaire de Shopee, premier site de commerce en ligne d'Asie du Sud-Est."
+  },
+  {
+   "name": "Coupang",
+   "tk": "CPNG",
+   "sym": "CPNG",
+   "pays": "Corée du Sud (coté à New York)",
+   "domain": "aboutcoupang.com",
+   "sub": "Commerce en ligne",
+   "desc": "Premier site de commerce en ligne sud-coréen."
+  },
+  {
+   "name": "KB Financial",
+   "tk": "KB",
+   "sym": "KB",
+   "pays": "Corée du Sud (coté à New York)",
+   "domain": "kbfg.com",
+   "sub": "Banque",
+   "desc": "Premier groupe bancaire sud-coréen."
+  },
+  {
+   "name": "América Móvil",
+   "tk": "AMX",
+   "sym": "AMX",
+   "pays": "Mexique (coté à New York)",
+   "domain": "americamovil.com",
+   "sub": "Télécoms",
+   "desc": "Premier opérateur télécoms d'Amérique latine."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "TSM",
+   "why": "Le pilier des indices émergents : la fonderie des puces avancées.",
+   "risk": "Taïwan, droits de douane."
+  },
+  {
+   "tk": "MELI",
+   "why": "Commerce en ligne et paiements sur un continent encore peu équipé.",
+   "risk": "Monnaies latino-américaines, valorisation."
+  },
+  {
+   "tk": "HDB",
+   "why": "Exposition à la croissance du crédit en Inde.",
+   "risk": "Valorisation du marché indien."
+  },
+  {
+   "tk": "BABA",
+   "why": "Valorisation basse pour un leader du commerce et du cloud chinois.",
+   "risk": "Risque politique chinois, tensions avec les États-Unis."
+  },
+  {
+   "tk": "NU",
+   "why": "Banque en ligne à croissance rapide, coûts très bas.",
+   "risk": "Risque de crédit au Brésil."
+  }
+ ]
+}

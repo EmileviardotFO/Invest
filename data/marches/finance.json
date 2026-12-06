@@ -1,0 +1,342 @@
+{
+ "id": "finance",
+ "name": "Banques et assurance",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Les banques gagnent quand les taux montent et que les défauts restent bas ; les assureurs encaissent des primes en hausse.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "La marge d'intérêt des banques s'élargit avec des taux longs plus hauts ; le risque est la qualité des crédits."
+   },
+   {
+    "dir": "flat",
+    "text": "Secteur généreux en dividendes et rachats d'actions, surtout en Europe."
+   },
+   {
+    "dir": "flat",
+    "text": "Les réseaux de paiement (Visa, Mastercard) sont à part : pas de risque de crédit, marges très élevées."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "Xtrackers MSCI World Financials",
+   "isin": "IE00BM67HL84",
+   "tk": "XDWF.DE",
+   "sym": "XDWF",
+   "domain": "xtrackers.com",
+   "ter": 0.25,
+   "desc": "Réplique le secteur financier des pays développés : banques, assurance, paiements.",
+   "etf": true
+  },
+  {
+   "name": "iShares S&P 500 Financials Sector",
+   "isin": "IE00B4JNQZ49",
+   "tk": "QDVH.DE",
+   "sym": "QDVH",
+   "domain": "ishares.com",
+   "ter": 0.15,
+   "desc": "Réplique le secteur financier du S&P 500.",
+   "etf": true
+  },
+  {
+   "name": "iShares STOXX Europe 600 Banks",
+   "isin": "DE000A0F5UJ7",
+   "tk": "EXV1.DE",
+   "sym": "EXV1",
+   "domain": "ishares.com",
+   "ter": 0.46,
+   "desc": "Réplique les banques des 600 plus grandes sociétés européennes.",
+   "etf": true
+  },
+  {
+   "name": "iShares STOXX Europe 600 Insurance",
+   "isin": "DE000A0H08K7",
+   "tk": "EXH5.DE",
+   "sym": "EXH5",
+   "domain": "ishares.com",
+   "ter": 0.46,
+   "desc": "Réplique les assureurs des 600 plus grandes sociétés européennes.",
+   "etf": true
+  },
+  {
+   "name": "iShares EURO STOXX Banks 30-15",
+   "isin": "DE0006289309",
+   "tk": "EXX1.DE",
+   "sym": "EXX1",
+   "domain": "ishares.com",
+   "ter": 0.51,
+   "desc": "Réplique les grandes banques de la zone euro.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "JPMorgan Chase",
+   "tk": "JPM",
+   "sym": "JPM",
+   "pays": "États-Unis",
+   "domain": "jpmorganchase.com",
+   "sub": "Banque universelle",
+   "desc": "Première banque américaine : banque de détail, d'investissement et gestion d'actifs."
+  },
+  {
+   "name": "Bank of America",
+   "tk": "BAC",
+   "sym": "BAC",
+   "pays": "États-Unis",
+   "domain": "bankofamerica.com",
+   "sub": "Banque universelle",
+   "desc": "Deuxième banque américaine, très sensible aux taux d'intérêt."
+  },
+  {
+   "name": "Wells Fargo",
+   "tk": "WFC",
+   "sym": "WFC",
+   "pays": "États-Unis",
+   "domain": "wellsfargo.com",
+   "sub": "Banque de détail",
+   "desc": "Grande banque de détail américaine."
+  },
+  {
+   "name": "Goldman Sachs",
+   "tk": "GS",
+   "sym": "GS",
+   "pays": "États-Unis",
+   "domain": "goldmansachs.com",
+   "sub": "Banque d'investissement",
+   "desc": "Banque d'affaires : fusions-acquisitions, marchés, gestion d'actifs."
+  },
+  {
+   "name": "Morgan Stanley",
+   "tk": "MS",
+   "sym": "MS",
+   "pays": "États-Unis",
+   "domain": "morganstanley.com",
+   "sub": "Banque d'investissement, gestion de fortune",
+   "desc": "Banque d'affaires recentrée sur la gestion de fortune."
+  },
+  {
+   "name": "Citigroup",
+   "tk": "C",
+   "sym": "C",
+   "pays": "États-Unis",
+   "domain": "citigroup.com",
+   "sub": "Banque internationale",
+   "desc": "Banque américaine la plus internationale, en restructuration."
+  },
+  {
+   "name": "Berkshire Hathaway",
+   "tk": "BRK-B",
+   "sym": "BRK.B",
+   "pays": "États-Unis",
+   "domain": "berkshirehathaway.com",
+   "sub": "Holding, assurance",
+   "desc": "Holding fondée par Warren Buffett : assurance, chemins de fer, énergie et un vaste portefeuille d'actions."
+  },
+  {
+   "name": "Visa",
+   "tk": "V",
+   "sym": "V",
+   "pays": "États-Unis",
+   "domain": "visa.com",
+   "sub": "Paiements",
+   "desc": "Premier réseau mondial de paiement par carte ; perçoit une commission sur chaque transaction."
+  },
+  {
+   "name": "Mastercard",
+   "tk": "MA",
+   "sym": "MA",
+   "pays": "États-Unis",
+   "domain": "mastercard.com",
+   "sub": "Paiements",
+   "desc": "Deuxième réseau mondial de paiement par carte."
+  },
+  {
+   "name": "American Express",
+   "tk": "AXP",
+   "sym": "AXP",
+   "pays": "États-Unis",
+   "domain": "americanexpress.com",
+   "sub": "Cartes, crédit",
+   "desc": "Émetteur de cartes haut de gamme, qui prête aussi à ses clients."
+  },
+  {
+   "name": "BlackRock",
+   "tk": "BLK",
+   "sym": "BLK",
+   "pays": "États-Unis",
+   "domain": "blackrock.com",
+   "sub": "Gestion d'actifs",
+   "desc": "Premier gestionnaire d'actifs mondial, propriétaire des ETF iShares."
+  },
+  {
+   "name": "S&P Global",
+   "tk": "SPGI",
+   "sym": "SPGI",
+   "pays": "États-Unis",
+   "domain": "spglobal.com",
+   "sub": "Notation, indices",
+   "desc": "Agence de notation et fournisseur d'indices boursiers et de données."
+  },
+  {
+   "name": "HSBC",
+   "tk": "HSBA.L",
+   "sym": "HSBA",
+   "pays": "Royaume-Uni",
+   "domain": "hsbc.com",
+   "sub": "Banque Asie-Europe",
+   "desc": "Première banque européenne, tournée vers l'Asie."
+  },
+  {
+   "name": "BNP Paribas",
+   "tk": "BNP.PA",
+   "sym": "BNP",
+   "pays": "France",
+   "domain": "group.bnpparibas",
+   "sub": "Banque universelle",
+   "desc": "Première banque de la zone euro."
+  },
+  {
+   "name": "Société Générale",
+   "tk": "GLE.PA",
+   "sym": "GLE",
+   "pays": "France",
+   "domain": "societegenerale.com",
+   "sub": "Banque universelle",
+   "desc": "Banque française en redressement."
+  },
+  {
+   "name": "Crédit Agricole",
+   "tk": "ACA.PA",
+   "sym": "ACA",
+   "pays": "France",
+   "domain": "credit-agricole.com",
+   "sub": "Banque, assurance",
+   "desc": "Entité cotée du groupe mutualiste, propriétaire d'Amundi."
+  },
+  {
+   "name": "Santander",
+   "tk": "SAN.MC",
+   "sym": "SAN",
+   "pays": "Espagne",
+   "domain": "santander.com",
+   "sub": "Banque de détail",
+   "desc": "Banque espagnole très présente en Amérique latine."
+  },
+  {
+   "name": "UniCredit",
+   "tk": "UCG.MI",
+   "sym": "UCG",
+   "pays": "Italie",
+   "domain": "unicreditgroup.eu",
+   "sub": "Banque",
+   "desc": "Banque italienne présente en Allemagne et en Europe centrale."
+  },
+  {
+   "name": "Intesa Sanpaolo",
+   "tk": "ISP.MI",
+   "sym": "ISP",
+   "pays": "Italie",
+   "domain": "group.intesasanpaolo.com",
+   "sub": "Banque",
+   "desc": "Première banque italienne, au dividende élevé."
+  },
+  {
+   "name": "ING",
+   "tk": "INGA.AS",
+   "sym": "INGA",
+   "pays": "Pays-Bas",
+   "domain": "ing.com",
+   "sub": "Banque de détail",
+   "desc": "Banque néerlandaise très présente en ligne en Europe."
+  },
+  {
+   "name": "UBS",
+   "tk": "UBSG.SW",
+   "sym": "UBSG",
+   "pays": "Suisse",
+   "domain": "ubs.com",
+   "sub": "Gestion de fortune",
+   "desc": "Premier gestionnaire de fortune mondial, qui a repris Credit Suisse."
+  },
+  {
+   "name": "Deutsche Bank",
+   "tk": "DBK.DE",
+   "sym": "DBK",
+   "pays": "Allemagne",
+   "domain": "db.com",
+   "sub": "Banque universelle",
+   "desc": "Première banque allemande."
+  },
+  {
+   "name": "Allianz",
+   "tk": "ALV.DE",
+   "sym": "ALV",
+   "pays": "Allemagne",
+   "domain": "allianz.com",
+   "sub": "Assurance",
+   "desc": "Premier assureur européen, propriétaire du gestionnaire PIMCO."
+  },
+  {
+   "name": "AXA",
+   "tk": "CS.PA",
+   "sym": "CS",
+   "pays": "France",
+   "domain": "axa.com",
+   "sub": "Assurance",
+   "desc": "Assureur français recentré sur l'assurance dommages et santé."
+  },
+  {
+   "name": "Munich Re",
+   "tk": "MUV2.DE",
+   "sym": "MUV2",
+   "pays": "Allemagne",
+   "domain": "munichre.com",
+   "sub": "Réassurance",
+   "desc": "Premier réassureur mondial : assure les assureurs."
+  },
+  {
+   "name": "Zurich Insurance",
+   "tk": "ZURN.SW",
+   "sym": "ZURN",
+   "pays": "Suisse",
+   "domain": "zurich.com",
+   "sub": "Assurance",
+   "desc": "Assureur suisse au dividende régulier."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "JPM",
+   "why": "La banque de référence, la plus rentable des grandes.",
+   "risk": "Cycle du crédit, valorisation au-dessus de ses pairs."
+  },
+  {
+   "tk": "BNP.PA",
+   "why": "Première banque de la zone euro, décotée face aux américaines, dividende élevé.",
+   "risk": "Économie européenne atone, exposition à la dette publique."
+  },
+  {
+   "tk": "V",
+   "why": "Aucun risque de crédit et des marges exceptionnelles sur chaque paiement.",
+   "risk": "Pression des régulateurs sur les commissions, stablecoins."
+  },
+  {
+   "tk": "ALV.DE",
+   "why": "Dividende solide et régulier, primes d'assurance en hausse.",
+   "risk": "Catastrophes naturelles, marchés financiers."
+  },
+  {
+   "tk": "UBSG.SW",
+   "why": "Leader de la gestion de fortune après l'absorption de Credit Suisse.",
+   "risk": "Exigences de fonds propres durcies en Suisse."
+  }
+ ]
+}

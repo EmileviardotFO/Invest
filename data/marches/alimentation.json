@@ -1,0 +1,286 @@
+{
+ "id": "alimentation",
+ "name": "Alimentation et produits de la mer",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Valeurs défensives à dividende, peu sensibles au cycle ; le saumon y fait exception, avec un cours qui suit le prix du poisson.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Demande stable quelle que soit la conjoncture : croissance faible mais dividendes réguliers."
+   },
+   {
+    "dir": "flat",
+    "text": "Les marques sont concurrencées par les marques de distributeurs quand les prix montent."
+   },
+   {
+    "dir": "flat",
+    "text": "Saumon : les résultats des éleveurs suivent le prix du saumon, les coûts biologiques et la fiscalité norvégienne."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "Xtrackers MSCI World Consumer Staples",
+   "isin": "IE00BM67HN09",
+   "tk": "XDWS.DE",
+   "sym": "XDWS",
+   "domain": "xtrackers.com",
+   "ter": 0.25,
+   "desc": "Réplique la consommation de base des pays développés : alimentation, boissons, hygiène, distribution alimentaire.",
+   "etf": true
+  },
+  {
+   "name": "iShares S&P 500 Consumer Staples Sector",
+   "isin": "IE00B40B8R38",
+   "tk": "2B7D.DE",
+   "sym": "2B7D",
+   "domain": "ishares.com",
+   "ter": 0.15,
+   "desc": "Réplique la consommation de base du S&P 500.",
+   "etf": true
+  },
+  {
+   "name": "iShares STOXX Europe 600 Food & Beverage",
+   "isin": "DE000A0H08H3",
+   "tk": "EXH3.DE",
+   "sym": "EXH3",
+   "domain": "ishares.com",
+   "ter": 0.46,
+   "desc": "Réplique les groupes européens de l'alimentation et des boissons.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "Nestlé",
+   "tk": "NESN.SW",
+   "sym": "NESN",
+   "pays": "Suisse",
+   "domain": "nestle.com",
+   "sub": "Agroalimentaire",
+   "desc": "Premier groupe alimentaire mondial : Nescafé, Nespresso, KitKat, nutrition infantile, aliments pour animaux."
+  },
+  {
+   "name": "Danone",
+   "tk": "BN.PA",
+   "sym": "BN",
+   "pays": "France",
+   "domain": "danone.com",
+   "sub": "Produits laitiers, eaux",
+   "desc": "Produits laitiers et végétaux, eaux (Evian) et nutrition médicale."
+  },
+  {
+   "name": "Unilever",
+   "tk": "ULVR.L",
+   "sym": "ULVR",
+   "pays": "Royaume-Uni",
+   "domain": "unilever.com",
+   "sub": "Hygiène, alimentation",
+   "desc": "Groupe de grande consommation : Dove, Knorr, Hellmann's."
+  },
+  {
+   "name": "Diageo",
+   "tk": "DGE.L",
+   "sym": "DGE",
+   "pays": "Royaume-Uni",
+   "domain": "diageo.com",
+   "sub": "Spiritueux",
+   "desc": "Premier groupe mondial de spiritueux : Johnnie Walker, Guinness."
+  },
+  {
+   "name": "Pernod Ricard",
+   "tk": "RI.PA",
+   "sym": "RI",
+   "pays": "France",
+   "domain": "pernod-ricard.com",
+   "sub": "Spiritueux",
+   "desc": "Deuxième groupe mondial de spiritueux : Absolut, Jameson, Martell."
+  },
+  {
+   "name": "AB InBev",
+   "tk": "ABI.BR",
+   "sym": "ABI",
+   "pays": "Belgique",
+   "domain": "ab-inbev.com",
+   "sub": "Bière",
+   "desc": "Premier brasseur mondial : Budweiser, Stella Artois, Corona."
+  },
+  {
+   "name": "Heineken",
+   "tk": "HEIA.AS",
+   "sym": "HEIA",
+   "pays": "Pays-Bas",
+   "domain": "theheinekencompany.com",
+   "sub": "Bière",
+   "desc": "Deuxième brasseur mondial."
+  },
+  {
+   "name": "Carrefour",
+   "tk": "CA.PA",
+   "sym": "CA",
+   "pays": "France",
+   "domain": "carrefour.com",
+   "sub": "Distribution alimentaire",
+   "desc": "Distributeur français présent en Europe et au Brésil."
+  },
+  {
+   "name": "Ahold Delhaize",
+   "tk": "AD.AS",
+   "sym": "AD",
+   "pays": "Pays-Bas",
+   "domain": "aholddelhaize.com",
+   "sub": "Distribution alimentaire",
+   "desc": "Distributeur néerlandais, dont la majorité des ventes se fait aux États-Unis."
+  },
+  {
+   "name": "Mowi",
+   "tk": "MOWI.OL",
+   "sym": "MOWI",
+   "pays": "Norvège",
+   "domain": "mowi.com",
+   "sub": "Saumon",
+   "desc": "Premier éleveur mondial de saumon atlantique, intégré de l'aliment à la transformation."
+  },
+  {
+   "name": "SalMar",
+   "tk": "SALM.OL",
+   "sym": "SALM",
+   "pays": "Norvège",
+   "domain": "salmar.no",
+   "sub": "Saumon",
+   "desc": "Deuxième éleveur norvégien de saumon, aux coûts parmi les plus bas."
+  },
+  {
+   "name": "Bakkafrost",
+   "tk": "BAKKA.OL",
+   "sym": "BAKKA",
+   "pays": "Îles Féroé",
+   "domain": "bakkafrost.com",
+   "sub": "Saumon",
+   "desc": "Éleveur de saumon aux Féroé et en Écosse, positionné haut de gamme."
+  },
+  {
+   "name": "Lerøy Seafood",
+   "tk": "LSG.OL",
+   "sym": "LSG",
+   "pays": "Norvège",
+   "domain": "leroyseafood.com",
+   "sub": "Saumon, pêche",
+   "desc": "Éleveur de saumon et de truite, présent aussi dans la pêche de poisson blanc."
+  },
+  {
+   "name": "Coca-Cola",
+   "tk": "KO",
+   "sym": "KO",
+   "pays": "États-Unis",
+   "domain": "coca-colacompany.com",
+   "sub": "Boissons",
+   "desc": "Premier groupe mondial de boissons sans alcool, au dividende relevé chaque année depuis des décennies."
+  },
+  {
+   "name": "PepsiCo",
+   "tk": "PEP",
+   "sym": "PEP",
+   "pays": "États-Unis",
+   "domain": "pepsico.com",
+   "sub": "Boissons, snacks",
+   "desc": "Boissons et produits de grignotage (Lay's, Doritos)."
+  },
+  {
+   "name": "Procter & Gamble",
+   "tk": "PG",
+   "sym": "PG",
+   "pays": "États-Unis",
+   "domain": "pg.com",
+   "sub": "Hygiène, entretien",
+   "desc": "Premier groupe mondial de produits d'hygiène et d'entretien : Pampers, Ariel, Gillette."
+  },
+  {
+   "name": "Walmart",
+   "tk": "WMT",
+   "sym": "WMT",
+   "pays": "États-Unis",
+   "domain": "walmart.com",
+   "sub": "Grande distribution",
+   "desc": "Premier distributeur mondial."
+  },
+  {
+   "name": "Costco",
+   "tk": "COST",
+   "sym": "COST",
+   "pays": "États-Unis",
+   "domain": "costco.com",
+   "sub": "Clubs-entrepôts",
+   "desc": "Chaîne d'entrepôts réservés aux adhérents, qui vit des cotisations."
+  },
+  {
+   "name": "Mondelez",
+   "tk": "MDLZ",
+   "sym": "MDLZ",
+   "pays": "États-Unis",
+   "domain": "mondelezinternational.com",
+   "sub": "Biscuits, chocolat",
+   "desc": "Biscuits et chocolats : Oreo, Milka, LU."
+  },
+  {
+   "name": "Philip Morris",
+   "tk": "PM",
+   "sym": "PM",
+   "pays": "États-Unis",
+   "domain": "pmi.com",
+   "sub": "Tabac",
+   "desc": "Cigarettier hors États-Unis, en transition vers les produits sans combustion."
+  },
+  {
+   "name": "Colgate-Palmolive",
+   "tk": "CL",
+   "sym": "CL",
+   "pays": "États-Unis",
+   "domain": "colgatepalmolive.com",
+   "sub": "Hygiène",
+   "desc": "Dentifrices et produits d'hygiène."
+  },
+  {
+   "name": "Tyson Foods",
+   "tk": "TSN",
+   "sym": "TSN",
+   "pays": "États-Unis",
+   "domain": "tysonfoods.com",
+   "sub": "Viande",
+   "desc": "Premier producteur américain de volaille, bœuf et porc."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "NESN.SW",
+   "why": "Le leader mondial, décoté après plusieurs années difficiles.",
+   "risk": "Volumes faibles, endettement, changement de direction."
+  },
+  {
+   "tk": "MOWI.OL",
+   "why": "Premier éleveur mondial de saumon : un secteur que vous connaissez de l'intérieur.",
+   "risk": "Prix du saumon, biologie, fiscalité norvégienne."
+  },
+  {
+   "tk": "BAKKA.OL",
+   "why": "Le voisin féroïen coté, positionné haut de gamme.",
+   "risk": "Aléas biologiques en Écosse, société de petite taille."
+  },
+  {
+   "tk": "KO",
+   "why": "Dividende augmenté chaque année, marque mondiale.",
+   "risk": "Croissance lente, effet des médicaments contre l'obésité sur la consommation."
+  },
+  {
+   "tk": "COST",
+   "why": "Fidélité exceptionnelle des adhérents, croissance régulière.",
+   "risk": "Valorisation très élevée pour un distributeur."
+  }
+ ]
+}

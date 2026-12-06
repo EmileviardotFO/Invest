@@ -1,0 +1,349 @@
+{
+ "id": "etats-unis",
+ "name": "États-Unis",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Le premier marché du monde, de plus en plus concentré : une dizaine de sociétés technologiques pèsent plus du tiers du S&P 500.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Le S&P 500 regroupe les 500 plus grandes sociétés américaines ; ses dix premières lignes en font plus du tiers."
+   },
+   {
+    "dir": "flat",
+    "text": "Pour un investisseur en euros, la performance dépend aussi du dollar."
+   },
+   {
+    "dir": "flat",
+    "text": "La version à poids égaux et les petites capitalisations donnent une image moins dépendante des géants de la technologie."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ],
+  "links": [
+   {
+    "label": "Fiche S&P 500",
+    "href": "#/indice/SPX"
+   }
+  ]
+ },
+ "etfs": [
+  {
+   "name": "iShares Core S&P 500",
+   "isin": "IE00B5BMR087",
+   "tk": "SXR8.DE",
+   "sym": "SXR8",
+   "domain": "ishares.com",
+   "ter": 0.07,
+   "desc": "Réplique le S&P 500. Capitalisant.",
+   "etf": true
+  },
+  {
+   "name": "Vanguard S&P 500 (Acc)",
+   "isin": "IE00BFMXXD54",
+   "tk": "VUAA.DE",
+   "sym": "VUAA",
+   "domain": "vanguard.com",
+   "ter": 0.07,
+   "desc": "Réplique le S&P 500. Capitalisant.",
+   "etf": true
+  },
+  {
+   "name": "Amundi PEA S&P 500",
+   "isin": "FR0011871128",
+   "tk": "PSP5.PA",
+   "sym": "PSP5",
+   "domain": "amundietf.com",
+   "ter": 0.15,
+   "desc": "Réplique le S&P 500 par échange de performance, ce qui le rend éligible au PEA.",
+   "etf": true
+  },
+  {
+   "name": "Xtrackers S&P 500 Equal Weight",
+   "isin": "IE00BLNMYC90",
+   "tk": "XDEW.DE",
+   "sym": "XDEW",
+   "domain": "xtrackers.com",
+   "ter": 0.2,
+   "desc": "Réplique le S&P 500 en donnant le même poids à chaque société.",
+   "etf": true
+  },
+  {
+   "name": "iShares Nasdaq 100",
+   "isin": "IE00B53SZB19",
+   "tk": "SXRV.DE",
+   "sym": "SXRV",
+   "domain": "ishares.com",
+   "ter": null,
+   "desc": "Réplique le Nasdaq 100 : les cent plus grandes sociétés non financières du Nasdaq. Capitalisant.",
+   "etf": true
+  },
+  {
+   "name": "iShares MSCI USA Small Cap ESG Enhanced",
+   "isin": "IE00B3VWM098",
+   "tk": "SXRG.DE",
+   "sym": "SXRG",
+   "domain": "ishares.com",
+   "ter": 0.43,
+   "desc": "Réplique les petites capitalisations américaines.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "Nvidia",
+   "tk": "NVDA",
+   "sym": "NVDA",
+   "pays": "États-Unis",
+   "domain": "nvidia.com",
+   "sub": "Puces IA",
+   "desc": "Conçoit les processeurs graphiques devenus la référence pour entraîner et faire tourner l'intelligence artificielle ; vend aussi les logiciels et réseaux qui vont avec."
+  },
+  {
+   "name": "Apple",
+   "tk": "AAPL",
+   "sym": "AAPL",
+   "pays": "États-Unis",
+   "domain": "apple.com",
+   "sub": "Matériel grand public",
+   "desc": "Conçoit l'iPhone, le Mac, l'iPad et leurs services (App Store, iCloud, paiements) ; conçoit aussi ses propres puces."
+  },
+  {
+   "name": "Microsoft",
+   "tk": "MSFT",
+   "sym": "MSFT",
+   "pays": "États-Unis",
+   "domain": "microsoft.com",
+   "sub": "Cloud, bureautique",
+   "desc": "Édite Windows et Office, exploite le cloud Azure et distribue les modèles d'OpenAI dans ses produits."
+  },
+  {
+   "name": "Alphabet",
+   "tk": "GOOGL",
+   "sym": "GOOGL",
+   "pays": "États-Unis",
+   "domain": "abc.xyz",
+   "sub": "Recherche, cloud, publicité",
+   "desc": "Maison mère de Google : recherche et publicité en ligne, YouTube, cloud, et ses propres modèles d'IA (Gemini)."
+  },
+  {
+   "name": "Amazon",
+   "tk": "AMZN",
+   "sym": "AMZN",
+   "pays": "États-Unis",
+   "domain": "amazon.com",
+   "sub": "Commerce en ligne, cloud",
+   "desc": "Premier site de commerce en ligne et premier fournisseur de cloud (AWS), qui fait l'essentiel de ses profits."
+  },
+  {
+   "name": "Meta",
+   "tk": "META",
+   "sym": "META",
+   "pays": "États-Unis",
+   "domain": "meta.com",
+   "sub": "Réseaux sociaux, publicité",
+   "desc": "Exploite Facebook, Instagram et WhatsApp, financés par la publicité ; investit massivement dans l'IA."
+  },
+  {
+   "name": "Broadcom",
+   "tk": "AVGO",
+   "sym": "AVGO",
+   "pays": "États-Unis",
+   "domain": "broadcom.com",
+   "sub": "Puces sur mesure, réseau",
+   "desc": "Conçoit des puces de réseau et des puces sur mesure pour les géants du cloud, et édite des logiciels d'infrastructure (VMware)."
+  },
+  {
+   "name": "Tesla",
+   "tk": "TSLA",
+   "sym": "TSLA",
+   "pays": "États-Unis",
+   "domain": "tesla.com",
+   "sub": "Véhicules électriques",
+   "desc": "Constructeur de voitures électriques, présent aussi dans les batteries et les robots-taxis."
+  },
+  {
+   "name": "Berkshire Hathaway",
+   "tk": "BRK-B",
+   "sym": "BRK.B",
+   "pays": "États-Unis",
+   "domain": "berkshirehathaway.com",
+   "sub": "Holding, assurance",
+   "desc": "Holding fondée par Warren Buffett : assurance, chemins de fer, énergie et un vaste portefeuille d'actions."
+  },
+  {
+   "name": "Eli Lilly",
+   "tk": "LLY",
+   "sym": "LLY",
+   "pays": "États-Unis",
+   "domain": "lilly.com",
+   "sub": "Obésité, diabète",
+   "desc": "Laboratoire leader des traitements de l'obésité et du diabète (Mounjaro, Zepbound)."
+  },
+  {
+   "name": "JPMorgan Chase",
+   "tk": "JPM",
+   "sym": "JPM",
+   "pays": "États-Unis",
+   "domain": "jpmorganchase.com",
+   "sub": "Banque universelle",
+   "desc": "Première banque américaine : banque de détail, d'investissement et gestion d'actifs."
+  },
+  {
+   "name": "Visa",
+   "tk": "V",
+   "sym": "V",
+   "pays": "États-Unis",
+   "domain": "visa.com",
+   "sub": "Paiements",
+   "desc": "Premier réseau mondial de paiement par carte ; perçoit une commission sur chaque transaction."
+  },
+  {
+   "name": "ExxonMobil",
+   "tk": "XOM",
+   "sym": "XOM",
+   "pays": "États-Unis",
+   "domain": "exxonmobil.com",
+   "sub": "Pétrolier intégré",
+   "desc": "Premier pétrolier occidental, de l'exploration au raffinage et à la chimie."
+  },
+  {
+   "name": "Walmart",
+   "tk": "WMT",
+   "sym": "WMT",
+   "pays": "États-Unis",
+   "domain": "walmart.com",
+   "sub": "Grande distribution",
+   "desc": "Premier distributeur mondial."
+  },
+  {
+   "name": "Mastercard",
+   "tk": "MA",
+   "sym": "MA",
+   "pays": "États-Unis",
+   "domain": "mastercard.com",
+   "sub": "Paiements",
+   "desc": "Deuxième réseau mondial de paiement par carte."
+  },
+  {
+   "name": "Oracle",
+   "tk": "ORCL",
+   "sym": "ORCL",
+   "pays": "États-Unis",
+   "domain": "oracle.com",
+   "sub": "Bases de données, cloud",
+   "desc": "Éditeur de bases de données et de logiciels de gestion, devenu un grand loueur de capacité de calcul pour l'IA."
+  },
+  {
+   "name": "Costco",
+   "tk": "COST",
+   "sym": "COST",
+   "pays": "États-Unis",
+   "domain": "costco.com",
+   "sub": "Clubs-entrepôts",
+   "desc": "Chaîne d'entrepôts réservés aux adhérents, qui vit des cotisations."
+  },
+  {
+   "name": "Johnson & Johnson",
+   "tk": "JNJ",
+   "sym": "JNJ",
+   "pays": "États-Unis",
+   "domain": "jnj.com",
+   "sub": "Pharmacie, dispositifs médicaux",
+   "desc": "Groupe diversifié : médicaments (cancer, immunologie) et dispositifs médicaux."
+  },
+  {
+   "name": "Home Depot",
+   "tk": "HD",
+   "sym": "HD",
+   "pays": "États-Unis",
+   "domain": "homedepot.com",
+   "sub": "Bricolage",
+   "desc": "Première chaîne américaine de bricolage."
+  },
+  {
+   "name": "Procter & Gamble",
+   "tk": "PG",
+   "sym": "PG",
+   "pays": "États-Unis",
+   "domain": "pg.com",
+   "sub": "Hygiène, entretien",
+   "desc": "Premier groupe mondial de produits d'hygiène et d'entretien : Pampers, Ariel, Gillette."
+  },
+  {
+   "name": "Netflix",
+   "tk": "NFLX",
+   "sym": "NFLX",
+   "pays": "États-Unis",
+   "domain": "netflix.com",
+   "sub": "Vidéo à la demande",
+   "desc": "Premier service mondial de vidéo par abonnement."
+  },
+  {
+   "name": "Bank of America",
+   "tk": "BAC",
+   "sym": "BAC",
+   "pays": "États-Unis",
+   "domain": "bankofamerica.com",
+   "sub": "Banque universelle",
+   "desc": "Deuxième banque américaine, très sensible aux taux d'intérêt."
+  },
+  {
+   "name": "Coca-Cola",
+   "tk": "KO",
+   "sym": "KO",
+   "pays": "États-Unis",
+   "domain": "coca-colacompany.com",
+   "sub": "Boissons",
+   "desc": "Premier groupe mondial de boissons sans alcool, au dividende relevé chaque année depuis des décennies."
+  },
+  {
+   "name": "Palantir",
+   "tk": "PLTR",
+   "sym": "PLTR",
+   "pays": "États-Unis",
+   "domain": "palantir.com",
+   "sub": "Analyse de données",
+   "desc": "Vend des plateformes d'analyse de données et d'IA aux États et aux grandes entreprises."
+  },
+  {
+   "name": "GE Aerospace",
+   "tk": "GE",
+   "sym": "GE",
+   "pays": "États-Unis",
+   "domain": "geaerospace.com",
+   "sub": "Moteurs d'avion",
+   "desc": "Premier motoriste aéronautique mondial, associé de Safran."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "BRK-B",
+   "why": "Une holding diversifiée qui tient lieu de fonds : assurance, industrie, trésorerie abondante.",
+   "risk": "Succession de Warren Buffett."
+  },
+  {
+   "tk": "MSFT",
+   "why": "Le géant le plus équilibré entre logiciels, cloud et IA.",
+   "risk": "Investissements en IA très lourds."
+  },
+  {
+   "tk": "JPM",
+   "why": "La banque de référence du premier marché mondial.",
+   "risk": "Cycle du crédit."
+  },
+  {
+   "tk": "COST",
+   "why": "Croissance régulière, peu sensible à la conjoncture.",
+   "risk": "Valorisation élevée."
+  },
+  {
+   "tk": "XOM",
+   "why": "Contrepoids aux valeurs technologiques, dividende solide.",
+   "risk": "Prix du pétrole."
+  }
+ ]
+}

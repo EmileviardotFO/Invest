@@ -1,0 +1,352 @@
+{
+ "id": "europe",
+ "name": "Europe",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Un marché moins cher et moins technologique que les États-Unis, dominé par la santé, le luxe, l'industrie et les banques.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Les grandes sociétés européennes réalisent l'essentiel de leurs ventes hors d'Europe."
+   },
+   {
+    "dir": "flat",
+    "text": "Valorisations inférieures à celles des États-Unis, dividendes plus élevés."
+   },
+   {
+    "dir": "flat",
+    "text": "Éligibilité au PEA pour les actions de l'Union européenne, pas pour les suisses ni les britanniques."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "iShares STOXX Europe 600",
+   "isin": "DE0002635307",
+   "tk": "EXSA.DE",
+   "sym": "EXSA",
+   "domain": "ishares.com",
+   "ter": 0.2,
+   "desc": "Réplique les 600 plus grandes sociétés européennes, Royaume-Uni et Suisse compris.",
+   "etf": true
+  },
+  {
+   "name": "iShares Core MSCI Europe (Acc)",
+   "isin": "IE00B4K48X80",
+   "tk": "EUNK.DE",
+   "sym": "EUNK",
+   "domain": "ishares.com",
+   "ter": 0.12,
+   "desc": "Réplique les grandes et moyennes sociétés de quinze pays européens. Capitalisant.",
+   "etf": true
+  },
+  {
+   "name": "iShares Core EURO STOXX 50",
+   "isin": "IE00B53L3W79",
+   "tk": "SXRT.DE",
+   "sym": "SXRT",
+   "domain": "ishares.com",
+   "ter": 0.1,
+   "desc": "Réplique les cinquante plus grandes sociétés de la zone euro. Capitalisant.",
+   "etf": true
+  },
+  {
+   "name": "Amundi CAC 40",
+   "isin": "FR0007052782",
+   "tk": "CAC.PA",
+   "sym": "CAC",
+   "domain": "amundietf.com",
+   "ter": 0.25,
+   "desc": "Réplique le CAC 40. Éligible au PEA.",
+   "etf": true
+  },
+  {
+   "name": "iShares Core DAX",
+   "isin": "DE0005933931",
+   "tk": "EXS1.DE",
+   "sym": "EXS1",
+   "domain": "ishares.com",
+   "ter": 0.16,
+   "desc": "Réplique le DAX, les quarante plus grandes sociétés allemandes.",
+   "etf": true
+  },
+  {
+   "name": "Xtrackers MSCI Europe Small Cap",
+   "isin": "LU0322253906",
+   "tk": "XXSC.DE",
+   "sym": "XXSC",
+   "domain": "xtrackers.com",
+   "ter": 0.3,
+   "desc": "Réplique les petites capitalisations européennes.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "ASML",
+   "tk": "ASML.AS",
+   "sym": "ASML",
+   "pays": "Pays-Bas",
+   "domain": "asml.com",
+   "sub": "Lithographie",
+   "desc": "Seul fabricant des machines de lithographie à ultraviolet extrême, indispensables pour graver les puces les plus fines."
+  },
+  {
+   "name": "SAP",
+   "tk": "SAP.DE",
+   "sym": "SAP",
+   "pays": "Allemagne",
+   "domain": "sap.com",
+   "sub": "Gestion d'entreprise",
+   "desc": "Premier éditeur européen : logiciels de gestion intégrée qui font tourner la comptabilité et la logistique des grands groupes."
+  },
+  {
+   "name": "Novo Nordisk",
+   "tk": "NOVO-B.CO",
+   "sym": "NOVO B",
+   "pays": "Danemark",
+   "domain": "novonordisk.com",
+   "sub": "Obésité, diabète",
+   "desc": "Laboratoire danois, pionnier des traitements de l'obésité et du diabète (Ozempic, Wegovy)."
+  },
+  {
+   "name": "LVMH",
+   "tk": "MC.PA",
+   "sym": "MC",
+   "pays": "France",
+   "domain": "lvmh.com",
+   "sub": "Luxe diversifié",
+   "desc": "Premier groupe mondial du luxe : Louis Vuitton, Dior, Tiffany, Sephora, vins et spiritueux."
+  },
+  {
+   "name": "Nestlé",
+   "tk": "NESN.SW",
+   "sym": "NESN",
+   "pays": "Suisse",
+   "domain": "nestle.com",
+   "sub": "Agroalimentaire",
+   "desc": "Premier groupe alimentaire mondial : Nescafé, Nespresso, KitKat, nutrition infantile, aliments pour animaux."
+  },
+  {
+   "name": "Roche",
+   "tk": "ROG.SW",
+   "sym": "ROG",
+   "pays": "Suisse",
+   "domain": "roche.com",
+   "sub": "Oncologie, diagnostics",
+   "desc": "Laboratoire suisse leader en oncologie et premier acteur mondial du diagnostic."
+  },
+  {
+   "name": "AstraZeneca",
+   "tk": "AZN.L",
+   "sym": "AZN",
+   "pays": "Royaume-Uni",
+   "domain": "astrazeneca.com",
+   "sub": "Oncologie",
+   "desc": "Laboratoire britannique à forte croissance, surtout en oncologie."
+  },
+  {
+   "name": "Novartis",
+   "tk": "NOVN.SW",
+   "sym": "NOVN",
+   "pays": "Suisse",
+   "domain": "novartis.com",
+   "sub": "Pharmacie",
+   "desc": "Laboratoire suisse recentré sur les médicaments innovants."
+  },
+  {
+   "name": "Shell",
+   "tk": "SHEL.L",
+   "sym": "SHEL",
+   "pays": "Royaume-Uni",
+   "domain": "shell.com",
+   "sub": "Pétrolier intégré",
+   "desc": "Premier pétrolier européen et premier négociant mondial de gaz liquéfié."
+  },
+  {
+   "name": "HSBC",
+   "tk": "HSBA.L",
+   "sym": "HSBA",
+   "pays": "Royaume-Uni",
+   "domain": "hsbc.com",
+   "sub": "Banque Asie-Europe",
+   "desc": "Première banque européenne, tournée vers l'Asie."
+  },
+  {
+   "name": "Hermès",
+   "tk": "RMS.PA",
+   "sym": "RMS",
+   "pays": "France",
+   "domain": "hermes.com",
+   "sub": "Maroquinerie",
+   "desc": "Maison de luxe la plus exclusive, connue pour ses sacs et sa production volontairement limitée."
+  },
+  {
+   "name": "L'Oréal",
+   "tk": "OR.PA",
+   "sym": "OR",
+   "pays": "France",
+   "domain": "loreal.com",
+   "sub": "Beauté",
+   "desc": "Premier groupe mondial de cosmétiques."
+  },
+  {
+   "name": "Siemens",
+   "tk": "SIE.DE",
+   "sym": "SIE",
+   "pays": "Allemagne",
+   "domain": "siemens.com",
+   "sub": "Automatismes, infrastructures",
+   "desc": "Conglomérat industriel : automatismes d'usine, équipements de bâtiments et de réseaux, trains, et une participation dans l'imagerie médicale."
+  },
+  {
+   "name": "TotalEnergies",
+   "tk": "TTE.PA",
+   "sym": "TTE",
+   "pays": "France",
+   "domain": "totalenergies.com",
+   "sub": "Pétrolier intégré",
+   "desc": "Pétrolier français, très présent dans le gaz liquéfié et l'électricité."
+  },
+  {
+   "name": "Schneider Electric",
+   "tk": "SU.PA",
+   "sym": "SU",
+   "pays": "France",
+   "domain": "se.com",
+   "sub": "Distribution électrique, automatismes",
+   "desc": "Spécialiste de la gestion de l'énergie et des automatismes : tableaux électriques, disjoncteurs, équipements et logiciels pour bâtiments, usines, réseaux et centres de données."
+  },
+  {
+   "name": "Allianz",
+   "tk": "ALV.DE",
+   "sym": "ALV",
+   "pays": "Allemagne",
+   "domain": "allianz.com",
+   "sub": "Assurance",
+   "desc": "Premier assureur européen, propriétaire du gestionnaire PIMCO."
+  },
+  {
+   "name": "Airbus",
+   "tk": "AIR.PA",
+   "sym": "AIR",
+   "pays": "France",
+   "domain": "airbus.com",
+   "sub": "Avions civils",
+   "desc": "Premier constructeur mondial d'avions de ligne, présent aussi dans la défense et l'espace."
+  },
+  {
+   "name": "Safran",
+   "tk": "SAF.PA",
+   "sym": "SAF",
+   "pays": "France",
+   "domain": "safran-group.com",
+   "sub": "Moteurs d'avion",
+   "desc": "Motoriste : fabrique avec GE les moteurs des Airbus A320 et Boeing 737, et vit de leur entretien."
+  },
+  {
+   "name": "Sanofi",
+   "tk": "SAN.PA",
+   "sym": "SAN",
+   "pays": "France",
+   "domain": "sanofi.com",
+   "sub": "Immunologie, vaccins",
+   "desc": "Laboratoire français porté par Dupixent et les vaccins."
+  },
+  {
+   "name": "Air Liquide",
+   "tk": "AI.PA",
+   "sym": "AI",
+   "pays": "France",
+   "domain": "airliquide.com",
+   "sub": "Gaz industriels",
+   "desc": "Numéro deux mondial des gaz industriels et médicaux, vendus sous contrats de long terme."
+  },
+  {
+   "name": "Iberdrola",
+   "tk": "IBE.MC",
+   "sym": "IBE",
+   "pays": "Espagne",
+   "domain": "iberdrola.com",
+   "sub": "Électricité, réseaux",
+   "desc": "Premier électricien européen par la capitalisation : réseaux et renouvelables en Espagne, au Royaume-Uni et aux États-Unis."
+  },
+  {
+   "name": "Inditex",
+   "tk": "ITX.MC",
+   "sym": "ITX",
+   "pays": "Espagne",
+   "domain": "inditex.com",
+   "sub": "Habillement",
+   "desc": "Propriétaire de Zara, premier distributeur mondial d'habillement."
+  },
+  {
+   "name": "BNP Paribas",
+   "tk": "BNP.PA",
+   "sym": "BNP",
+   "pays": "France",
+   "domain": "group.bnpparibas",
+   "sub": "Banque universelle",
+   "desc": "Première banque de la zone euro."
+  },
+  {
+   "name": "Rheinmetall",
+   "tk": "RHM.DE",
+   "sym": "RHM",
+   "pays": "Allemagne",
+   "domain": "rheinmetall.com",
+   "sub": "Munitions, blindés",
+   "desc": "Premier fabricant européen de munitions et de véhicules blindés."
+  },
+  {
+   "name": "Unilever",
+   "tk": "ULVR.L",
+   "sym": "ULVR",
+   "pays": "Royaume-Uni",
+   "domain": "unilever.com",
+   "sub": "Hygiène, alimentation",
+   "desc": "Groupe de grande consommation : Dove, Knorr, Hellmann's."
+  },
+  {
+   "name": "EssilorLuxottica",
+   "tk": "EL.PA",
+   "sym": "EL",
+   "pays": "France",
+   "domain": "essilorluxottica.com",
+   "sub": "Optique",
+   "desc": "Premier fabricant mondial de verres et de montures, propriétaire de Ray-Ban."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "ASML.AS",
+   "why": "La première capitalisation technologique d'Europe, en position de monopole.",
+   "risk": "Cyclicité, restrictions vers la Chine."
+  },
+  {
+   "tk": "SU.PA",
+   "why": "Votre point de départ, fiche complète dans la plateforme.",
+   "risk": "Valorisation, exposition aux centres de données."
+  },
+  {
+   "tk": "AI.PA",
+   "why": "Croissance régulière et dividende en hausse depuis des décennies.",
+   "risk": "Valorisation."
+  },
+  {
+   "tk": "SAF.PA",
+   "why": "Revenus récurrents sur l'entretien des moteurs d'avion.",
+   "risk": "Trafic aérien."
+  },
+  {
+   "tk": "IBE.MC",
+   "why": "Réseaux et renouvelables, dividende régulier.",
+   "risk": "Dette, taux."
+  }
+ ]
+}

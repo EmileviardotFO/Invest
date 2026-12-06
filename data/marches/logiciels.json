@@ -1,0 +1,324 @@
+{
+ "id": "logiciels",
+ "name": "Logiciels et IA",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "kind": "reperes",
+  "headline": "Les éditeurs vivent d'abonnements récurrents ; la question est de savoir qui profite de l'IA et qui se fait remplacer par elle.",
+  "points": [
+   {
+    "dir": "flat",
+    "text": "Modèle à l'abonnement : revenus prévisibles et marges élevées, mais valorisations sensibles aux taux d'intérêt."
+   },
+   {
+    "dir": "flat",
+    "text": "Les géants du cloud (Microsoft, Amazon, Alphabet) financent l'essentiel des investissements en IA et en captent les premiers revenus."
+   },
+   {
+    "dir": "flat",
+    "text": "Risque nouveau : des assistants d'IA capables de remplacer des logiciels vendus au poste."
+   }
+  ],
+  "sources": [
+   "repères généraux du secteur, hors actualité"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "Xtrackers Artificial Intelligence & Big Data",
+   "isin": "IE00BGV5VN51",
+   "tk": "XAIX.DE",
+   "sym": "XAIX",
+   "domain": "xtrackers.com",
+   "ter": 0.35,
+   "desc": "Réplique un indice de sociétés exposées à l'intelligence artificielle et au traitement des données.",
+   "etf": true
+  },
+  {
+   "name": "iShares Automation & Robotics",
+   "isin": "IE00BYZK4552",
+   "tk": "2B76.DE",
+   "sym": "2B76",
+   "domain": "ishares.com",
+   "ter": 0.4,
+   "desc": "Réplique un indice mondial de sociétés d'automatisation et de robotique.",
+   "etf": true
+  },
+  {
+   "name": "iShares Digital Security",
+   "isin": "IE00BG0J4C88",
+   "tk": "L0CK.DE",
+   "sym": "L0CK",
+   "domain": "ishares.com",
+   "ter": 0.4,
+   "desc": "Réplique un indice de sociétés de cybersécurité et d'infrastructures numériques.",
+   "etf": true
+  },
+  {
+   "name": "L&G Cyber Security",
+   "isin": "IE00BYPLS672",
+   "tk": "USPY.DE",
+   "sym": "USPY",
+   "domain": "lgim.com",
+   "ter": 0.69,
+   "desc": "Réplique un indice de spécialistes de la cybersécurité.",
+   "etf": true
+  },
+  {
+   "name": "WisdomTree Cloud Computing",
+   "isin": "IE00BJGWQN72",
+   "tk": "WTEJ.DE",
+   "sym": "WTEJ",
+   "domain": "wisdomtree.eu",
+   "ter": 0.4,
+   "desc": "Réplique un indice d'éditeurs de logiciels vendus dans le cloud, à poids égaux.",
+   "etf": true
+  }
+ ],
+ "companies": [
+  {
+   "name": "Microsoft",
+   "tk": "MSFT",
+   "sym": "MSFT",
+   "pays": "États-Unis",
+   "domain": "microsoft.com",
+   "sub": "Cloud, bureautique",
+   "desc": "Édite Windows et Office, exploite le cloud Azure et distribue les modèles d'OpenAI dans ses produits."
+  },
+  {
+   "name": "Alphabet",
+   "tk": "GOOGL",
+   "sym": "GOOGL",
+   "pays": "États-Unis",
+   "domain": "abc.xyz",
+   "sub": "Recherche, cloud, publicité",
+   "desc": "Maison mère de Google : recherche et publicité en ligne, YouTube, cloud, et ses propres modèles d'IA (Gemini)."
+  },
+  {
+   "name": "Amazon",
+   "tk": "AMZN",
+   "sym": "AMZN",
+   "pays": "États-Unis",
+   "domain": "amazon.com",
+   "sub": "Commerce en ligne, cloud",
+   "desc": "Premier site de commerce en ligne et premier fournisseur de cloud (AWS), qui fait l'essentiel de ses profits."
+  },
+  {
+   "name": "Meta",
+   "tk": "META",
+   "sym": "META",
+   "pays": "États-Unis",
+   "domain": "meta.com",
+   "sub": "Réseaux sociaux, publicité",
+   "desc": "Exploite Facebook, Instagram et WhatsApp, financés par la publicité ; investit massivement dans l'IA."
+  },
+  {
+   "name": "Oracle",
+   "tk": "ORCL",
+   "sym": "ORCL",
+   "pays": "États-Unis",
+   "domain": "oracle.com",
+   "sub": "Bases de données, cloud",
+   "desc": "Éditeur de bases de données et de logiciels de gestion, devenu un grand loueur de capacité de calcul pour l'IA."
+  },
+  {
+   "name": "Salesforce",
+   "tk": "CRM",
+   "sym": "CRM",
+   "pays": "États-Unis",
+   "domain": "salesforce.com",
+   "sub": "Relation client",
+   "desc": "Premier éditeur de logiciels de gestion de la relation client, vendus à l'abonnement."
+  },
+  {
+   "name": "Adobe",
+   "tk": "ADBE",
+   "sym": "ADBE",
+   "pays": "États-Unis",
+   "domain": "adobe.com",
+   "sub": "Création, documents",
+   "desc": "Édite Photoshop, Acrobat et des outils de marketing numérique."
+  },
+  {
+   "name": "ServiceNow",
+   "tk": "NOW",
+   "sym": "NOW",
+   "pays": "États-Unis",
+   "domain": "servicenow.com",
+   "sub": "Processus d'entreprise",
+   "desc": "Édite une plateforme qui automatise les processus internes des grandes entreprises (informatique, RH)."
+  },
+  {
+   "name": "Palantir",
+   "tk": "PLTR",
+   "sym": "PLTR",
+   "pays": "États-Unis",
+   "domain": "palantir.com",
+   "sub": "Analyse de données",
+   "desc": "Vend des plateformes d'analyse de données et d'IA aux États et aux grandes entreprises."
+  },
+  {
+   "name": "Intuit",
+   "tk": "INTU",
+   "sym": "INTU",
+   "pays": "États-Unis",
+   "domain": "intuit.com",
+   "sub": "Comptabilité, impôts",
+   "desc": "Édite TurboTax et QuickBooks, logiciels de déclaration fiscale et de comptabilité pour particuliers et PME."
+  },
+  {
+   "name": "Palo Alto Networks",
+   "tk": "PANW",
+   "sym": "PANW",
+   "pays": "États-Unis",
+   "domain": "paloaltonetworks.com",
+   "sub": "Cybersécurité",
+   "desc": "Premier éditeur de cybersécurité : pare-feu, protection du cloud et des postes."
+  },
+  {
+   "name": "CrowdStrike",
+   "tk": "CRWD",
+   "sym": "CRWD",
+   "pays": "États-Unis",
+   "domain": "crowdstrike.com",
+   "sub": "Cybersécurité",
+   "desc": "Protège les postes de travail et serveurs contre les intrusions, via une plateforme dans le cloud."
+  },
+  {
+   "name": "Snowflake",
+   "tk": "SNOW",
+   "sym": "SNOW",
+   "pays": "États-Unis",
+   "domain": "snowflake.com",
+   "sub": "Données",
+   "desc": "Entrepôt de données dans le cloud, facturé à l'usage."
+  },
+  {
+   "name": "Datadog",
+   "tk": "DDOG",
+   "sym": "DDOG",
+   "pays": "États-Unis",
+   "domain": "datadoghq.com",
+   "sub": "Supervision",
+   "desc": "Surveille en temps réel les applications et infrastructures informatiques des entreprises."
+  },
+  {
+   "name": "Workday",
+   "tk": "WDAY",
+   "sym": "WDAY",
+   "pays": "États-Unis",
+   "domain": "workday.com",
+   "sub": "RH, finance",
+   "desc": "Édite des logiciels de ressources humaines et de finance pour grandes entreprises."
+  },
+  {
+   "name": "Netflix",
+   "tk": "NFLX",
+   "sym": "NFLX",
+   "pays": "États-Unis",
+   "domain": "netflix.com",
+   "sub": "Vidéo à la demande",
+   "desc": "Premier service mondial de vidéo par abonnement."
+  },
+  {
+   "name": "IBM",
+   "tk": "IBM",
+   "sym": "IBM",
+   "pays": "États-Unis",
+   "domain": "ibm.com",
+   "sub": "Services, logiciels",
+   "desc": "Services informatiques, logiciels d'infrastructure (Red Hat) et conseil en IA pour grandes entreprises."
+  },
+  {
+   "name": "SAP",
+   "tk": "SAP.DE",
+   "sym": "SAP",
+   "pays": "Allemagne",
+   "domain": "sap.com",
+   "sub": "Gestion d'entreprise",
+   "desc": "Premier éditeur européen : logiciels de gestion intégrée qui font tourner la comptabilité et la logistique des grands groupes."
+  },
+  {
+   "name": "Dassault Systèmes",
+   "tk": "DSY.PA",
+   "sym": "DSY",
+   "pays": "France",
+   "domain": "3ds.com",
+   "sub": "Conception 3D",
+   "desc": "Édite les logiciels de conception et de simulation 3D utilisés par l'aéronautique, l'automobile et la pharmacie."
+  },
+  {
+   "name": "Capgemini",
+   "tk": "CAP.PA",
+   "sym": "CAP",
+   "pays": "France",
+   "domain": "capgemini.com",
+   "sub": "Services informatiques",
+   "desc": "Société de conseil et de services informatiques."
+  },
+  {
+   "name": "Adyen",
+   "tk": "ADYEN.AS",
+   "sym": "ADYEN",
+   "pays": "Pays-Bas",
+   "domain": "adyen.com",
+   "sub": "Paiements",
+   "desc": "Plateforme de paiement pour grands commerçants, en ligne et en magasin."
+  },
+  {
+   "name": "Wolters Kluwer",
+   "tk": "WKL.AS",
+   "sym": "WKL",
+   "pays": "Pays-Bas",
+   "domain": "wolterskluwer.com",
+   "sub": "Information professionnelle",
+   "desc": "Vend des bases d'information et logiciels aux professions du droit, de la santé et de la fiscalité."
+  },
+  {
+   "name": "Sage",
+   "tk": "SGE.L",
+   "sym": "SGE",
+   "pays": "Royaume-Uni",
+   "domain": "sage.com",
+   "sub": "Comptabilité",
+   "desc": "Édite des logiciels de comptabilité et de paie pour PME."
+  },
+  {
+   "name": "Nemetschek",
+   "tk": "NEM.DE",
+   "sym": "NEM",
+   "pays": "Allemagne",
+   "domain": "nemetschek.com",
+   "sub": "Construction",
+   "desc": "Édite des logiciels de conception pour l'architecture et la construction."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "MSFT",
+   "why": "Présent à tous les étages : bureautique, cloud et distribution de l'IA auprès des entreprises.",
+   "risk": "Montants investis en IA très élevés, rentabilité encore à démontrer."
+  },
+  {
+   "tk": "SAP.DE",
+   "why": "Leader européen, en pleine bascule de ses clients vers l'abonnement cloud.",
+   "risk": "Valorisation élevée, migration longue."
+  },
+  {
+   "tk": "GOOGL",
+   "why": "Ses propres modèles d'IA, ses propres puces et une trésorerie considérable.",
+   "risk": "La recherche en ligne, sa vache à lait, est directement concurrencée par les assistants."
+  },
+  {
+   "tk": "PANW",
+   "why": "La cybersécurité est la dépense que les entreprises coupent en dernier.",
+   "risk": "Concurrence vive, consolidation du secteur."
+  },
+  {
+   "tk": "DSY.PA",
+   "why": "Position dominante dans la conception 3D industrielle, clients captifs.",
+   "risk": "Croissance ralentie, dépendance à l'automobile."
+  }
+ ]
+}
