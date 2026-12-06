@@ -1,0 +1,304 @@
+{
+ "id": "electrification",
+ "name": "Électrification et industrie",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "down",
+  "headline": "Le secteur a été vendu avec l'IA : il dépend désormais autant des centres de données que des réseaux électriques.",
+  "points": [
+   {
+    "dir": "down",
+    "text": "Entre fin octobre et le 5 novembre, les fournisseurs d'infrastructures de centres de données (alimentation, refroidissement) ont perdu de 16 à 47 % avec les puces. Schneider recule d'environ 21 % sur trois mois."
+   },
+   {
+    "dir": "up",
+    "text": "Le fond reste porteur : réseaux à moderniser, relocalisation d'usines, demande d'électricité en hausse. Les carnets de commandes sont élevés."
+   },
+   {
+    "dir": "flat",
+    "text": "Droits de douane : l'Union européenne est visée à 15 %, mais les équipements industriels et de réseau électrique restent plafonnés à 15 % jusqu'à fin 2027."
+   },
+   {
+    "dir": "flat",
+    "text": "Le cuivre, premier coût des câbles et transformateurs, a perdu 17 % depuis septembre : favorable aux marges des fabricants."
+   }
+  ],
+  "sources": [
+   "Unbiased Alpha",
+   "fiche Schneider Electric",
+   "page Droits de douane",
+   "fiche Cuivre de la plateforme"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "Xtrackers MSCI World Industrials",
+   "isin": "IE00BM67HV82",
+   "tk": "XDWI.DE",
+   "sym": "XDWI",
+   "domain": "xtrackers.com",
+   "ter": 0.25
+  },
+  {
+   "name": "iShares Global Clean Energy",
+   "isin": "IE00B1XNHC34",
+   "tk": "IQQH.DE",
+   "sym": "IQQH",
+   "domain": "ishares.com",
+   "ter": 0.65
+  },
+  {
+   "name": "L&G Battery Value-Chain",
+   "isin": "IE00BF0M2Z96",
+   "tk": "BATE.DE",
+   "sym": "BATE",
+   "domain": "lgim.com",
+   "ter": 0.49
+  },
+  {
+   "name": "iShares Electric Vehicles and Driving Technology",
+   "isin": "IE00BGL86Z12",
+   "tk": "IEVD.DE",
+   "sym": "IEVD",
+   "domain": "ishares.com",
+   "ter": 0.4
+  },
+  {
+   "name": "Xtrackers Artificial Intelligence & Big Data",
+   "isin": "IE00BGV5VN51",
+   "tk": "XAIX.DE",
+   "sym": "XAIX",
+   "domain": "xtrackers.com",
+   "ter": 0.35
+  }
+ ],
+ "companies": [
+  {
+   "name": "Schneider Electric",
+   "tk": "SU.PA",
+   "sym": "SU",
+   "pays": "France",
+   "domain": "se.com",
+   "sub": "Distribution électrique, automatismes"
+  },
+  {
+   "name": "Legrand",
+   "tk": "LR.PA",
+   "sym": "LR",
+   "pays": "France",
+   "domain": "legrand.com",
+   "sub": "Équipements du bâtiment"
+  },
+  {
+   "name": "ABB",
+   "tk": "ABBN.SW",
+   "sym": "ABBN",
+   "pays": "Suisse",
+   "domain": "abb.com",
+   "sub": "Électrification, robotique"
+  },
+  {
+   "name": "Siemens",
+   "tk": "SIE.DE",
+   "sym": "SIE",
+   "pays": "Allemagne",
+   "domain": "siemens.com",
+   "sub": "Automatismes, infrastructures"
+  },
+  {
+   "name": "Siemens Energy",
+   "tk": "ENR.DE",
+   "sym": "ENR",
+   "pays": "Allemagne",
+   "domain": "siemens-energy.com",
+   "sub": "Turbines, réseaux"
+  },
+  {
+   "name": "Prysmian",
+   "tk": "PRY.MI",
+   "sym": "PRY",
+   "pays": "Italie",
+   "domain": "prysmian.com",
+   "sub": "Câbles"
+  },
+  {
+   "name": "Nexans",
+   "tk": "NEX.PA",
+   "sym": "NEX",
+   "pays": "France",
+   "domain": "nexans.com",
+   "sub": "Câbles"
+  },
+  {
+   "name": "Rexel",
+   "tk": "RXL.PA",
+   "sym": "RXL",
+   "pays": "France",
+   "domain": "rexel.com",
+   "sub": "Distribution de matériel"
+  },
+  {
+   "name": "Alstom",
+   "tk": "ALO.PA",
+   "sym": "ALO",
+   "pays": "France",
+   "domain": "alstom.com",
+   "sub": "Ferroviaire"
+  },
+  {
+   "name": "Saint-Gobain",
+   "tk": "SGO.PA",
+   "sym": "SGO",
+   "pays": "France",
+   "domain": "saint-gobain.com",
+   "sub": "Matériaux du bâtiment"
+  },
+  {
+   "name": "Sandvik",
+   "tk": "SAND.ST",
+   "sym": "SAND",
+   "pays": "Suède",
+   "domain": "home.sandvik",
+   "sub": "Outillage, mines"
+  },
+  {
+   "name": "Atlas Copco",
+   "tk": "ATCO-A.ST",
+   "sym": "ATCO A",
+   "pays": "Suède",
+   "domain": "atlascopcogroup.com",
+   "sub": "Compresseurs"
+  },
+  {
+   "name": "Kone",
+   "tk": "KNEBV.HE",
+   "sym": "KNEBV",
+   "pays": "Finlande",
+   "domain": "kone.com",
+   "sub": "Ascenseurs"
+  },
+  {
+   "name": "Eaton",
+   "tk": "ETN",
+   "sym": "ETN",
+   "pays": "États-Unis",
+   "domain": "eaton.com",
+   "sub": "Distribution électrique"
+  },
+  {
+   "name": "GE Vernova",
+   "tk": "GEV",
+   "sym": "GEV",
+   "pays": "États-Unis",
+   "domain": "gevernova.com",
+   "sub": "Turbines, réseaux"
+  },
+  {
+   "name": "Vertiv",
+   "tk": "VRT",
+   "sym": "VRT",
+   "pays": "États-Unis",
+   "domain": "vertiv.com",
+   "sub": "Alimentation et refroidissement des centres de données"
+  },
+  {
+   "name": "Hubbell",
+   "tk": "HUBB",
+   "sym": "HUBB",
+   "pays": "États-Unis",
+   "domain": "hubbell.com",
+   "sub": "Réseaux électriques"
+  },
+  {
+   "name": "Quanta Services",
+   "tk": "PWR",
+   "sym": "PWR",
+   "pays": "États-Unis",
+   "domain": "quantaservices.com",
+   "sub": "Construction de réseaux"
+  },
+  {
+   "name": "nVent",
+   "tk": "NVT",
+   "sym": "NVT",
+   "pays": "États-Unis",
+   "domain": "nvent.com",
+   "sub": "Raccordement électrique"
+  },
+  {
+   "name": "Emerson",
+   "tk": "EMR",
+   "sym": "EMR",
+   "pays": "États-Unis",
+   "domain": "emerson.com",
+   "sub": "Automatismes"
+  },
+  {
+   "name": "Rockwell Automation",
+   "tk": "ROK",
+   "sym": "ROK",
+   "pays": "États-Unis",
+   "domain": "rockwellautomation.com",
+   "sub": "Automatismes"
+  },
+  {
+   "name": "Honeywell",
+   "tk": "HON",
+   "sym": "HON",
+   "pays": "États-Unis",
+   "domain": "honeywell.com",
+   "sub": "Conglomérat industriel"
+  },
+  {
+   "name": "Parker Hannifin",
+   "tk": "PH",
+   "sym": "PH",
+   "pays": "États-Unis",
+   "domain": "parker.com",
+   "sub": "Composants industriels"
+  },
+  {
+   "name": "Caterpillar",
+   "tk": "CAT",
+   "sym": "CAT",
+   "pays": "États-Unis",
+   "domain": "caterpillar.com",
+   "sub": "Engins, groupes électrogènes"
+  },
+  {
+   "name": "Deere",
+   "tk": "DE",
+   "sym": "DE",
+   "pays": "États-Unis",
+   "domain": "deere.com",
+   "sub": "Machines agricoles"
+  }
+ ],
+ "basket": [
+  {
+   "tk": "SU.PA",
+   "why": "Votre point de départ : numéro un de la distribution électrique, fiche complète dans la plateforme.",
+   "risk": "Valorisation, intégration des acquisitions, exposition aux centres de données."
+  },
+  {
+   "tk": "ENR.DE",
+   "why": "Turbines à gaz et équipements de réseau, deux marchés où l'offre manque.",
+   "risk": "Activité éolienne déficitaire par le passé."
+  },
+  {
+   "tk": "PRY.MI",
+   "why": "Leader mondial des câbles haute tension, indispensable aux interconnexions et à l'éolien en mer.",
+   "risk": "Exécution de très grands projets, prix du cuivre."
+  },
+  {
+   "tk": "GEV",
+   "why": "Turbines à gaz très demandées pour alimenter les centres de données américains.",
+   "risk": "Valorisation élevée, dépendance au cycle d'investissement de l'IA."
+  },
+  {
+   "tk": "VRT",
+   "why": "Alimentation et refroidissement des centres de données : l'un des titres les plus touchés par la correction.",
+   "risk": "Presque entièrement lié aux dépenses d'IA."
+  }
+ ]
+}

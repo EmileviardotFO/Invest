@@ -1,0 +1,283 @@
+{
+ "id": "crypto",
+ "name": "Crypto",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "down",
+  "headline": "Le bitcoin a perdu un quart en une semaine sur une alerte cryptographique ; le levier a amplifié la chute, et tout le secteur a suivi.",
+  "points": [
+   {
+    "dir": "down",
+    "text": "Du 2 au 5 décembre, le bitcoin est passé d'environ 58 900 $ à 40 833 $, à 63 % sous son record d'octobre 2025. Les ETF vendaient déjà depuis un mois."
+   },
+   {
+    "dir": "down",
+    "text": "Les sociétés qui détiennent du bitcoin sont en perte : Strategy d'environ 25 Md$, Metaplanet s'autorise à vendre, Trump Media a reçu un appel de marge."
+   },
+   {
+    "dir": "up",
+    "text": "Rebond d'environ 12 % le 6 décembre. Le cours est passé sous le prix de revient des détenteurs de long terme, zone des planchers passés."
+   },
+   {
+    "dir": "flat",
+    "text": "Trois rendez-vous : réouverture des ETF, décision de la Fed le 9 décembre, propositions des développeurs fin janvier 2027."
+   }
+  ],
+  "sources": [
+   "fiche Bitcoin, page Détenteurs et tableau de veille de la plateforme"
+  ],
+  "links": [
+   {
+    "label": "Fiche Bitcoin",
+    "href": "#/secteur/bitcoin"
+   },
+   {
+    "label": "Qui détient",
+    "href": "#/detenteurs/bitcoin"
+   },
+   {
+    "label": "Tableau de veille",
+    "href": "#/veille/bitcoin"
+   }
+  ]
+ },
+ "etfs": [
+  {
+   "name": "iShares Bitcoin ETP",
+   "isin": "XS2940466316",
+   "tk": "IB1T.DE",
+   "sym": "IB1T",
+   "domain": "ishares.com",
+   "ter": 0.15
+  },
+  {
+   "name": "CoinShares Physical Bitcoin",
+   "isin": "GB00BLD4ZL17",
+   "tk": "BITC.DE",
+   "sym": "BITC",
+   "domain": "coinshares.com",
+   "ter": 0.25
+  },
+  {
+   "name": "VanEck Bitcoin ETN",
+   "isin": "DE000A28M8D0",
+   "tk": "VBTC.DE",
+   "sym": "VBTC",
+   "domain": "vaneck.com",
+   "ter": null
+  },
+  {
+   "name": "VanEck Ethereum ETN",
+   "isin": "DE000A3GPSP7",
+   "tk": "VETH.DE",
+   "sym": "VETH",
+   "domain": "vaneck.com",
+   "ter": null
+  },
+  {
+   "name": "VanEck Crypto and Blockchain Innovators",
+   "isin": "IE00BMDKNW35",
+   "tk": "DAVV.DE",
+   "sym": "DAVV",
+   "domain": "vaneck.com",
+   "ter": 0.65
+  }
+ ],
+ "companies": [
+  {
+   "name": "Bitcoin",
+   "tk": "BTC-EUR",
+   "sym": "BTC",
+   "pays": "Crypto-actif",
+   "domain": "bitcoin.org",
+   "sub": "Réserve de valeur"
+  },
+  {
+   "name": "Ethereum",
+   "tk": "ETH-EUR",
+   "sym": "ETH",
+   "pays": "Crypto-actif",
+   "domain": "ethereum.org",
+   "sub": "Contrats intelligents"
+  },
+  {
+   "name": "Solana",
+   "tk": "SOL-EUR",
+   "sym": "SOL",
+   "pays": "Crypto-actif",
+   "domain": "solana.com",
+   "sub": "Contrats intelligents"
+  },
+  {
+   "name": "XRP",
+   "tk": "XRP-EUR",
+   "sym": "XRP",
+   "pays": "Crypto-actif",
+   "domain": "ripple.com",
+   "sub": "Paiements"
+  },
+  {
+   "name": "BNB",
+   "tk": "BNB-EUR",
+   "sym": "BNB",
+   "pays": "Crypto-actif",
+   "domain": "bnbchain.org",
+   "sub": "Jeton de plateforme"
+  },
+  {
+   "name": "Cardano",
+   "tk": "ADA-EUR",
+   "sym": "ADA",
+   "pays": "Crypto-actif",
+   "domain": "cardano.org",
+   "sub": "Contrats intelligents"
+  },
+  {
+   "name": "Dogecoin",
+   "tk": "DOGE-EUR",
+   "sym": "DOGE",
+   "pays": "Crypto-actif",
+   "domain": "dogecoin.com",
+   "sub": "Jeton communautaire"
+  },
+  {
+   "name": "Chainlink",
+   "tk": "LINK-EUR",
+   "sym": "LINK",
+   "pays": "Crypto-actif",
+   "domain": "chain.link",
+   "sub": "Données pour blockchains"
+  },
+  {
+   "name": "Avalanche",
+   "tk": "AVAX-EUR",
+   "sym": "AVAX",
+   "pays": "Crypto-actif",
+   "domain": "avax.network",
+   "sub": "Contrats intelligents"
+  },
+  {
+   "name": "Litecoin",
+   "tk": "LTC-EUR",
+   "sym": "LTC",
+   "pays": "Crypto-actif",
+   "domain": "litecoin.org",
+   "sub": "Paiements"
+  },
+  {
+   "name": "Strategy",
+   "tk": "MSTR",
+   "sym": "MSTR",
+   "pays": "États-Unis",
+   "domain": "strategy.com",
+   "sub": "Trésorerie bitcoin"
+  },
+  {
+   "name": "Coinbase",
+   "tk": "COIN",
+   "sym": "COIN",
+   "pays": "États-Unis",
+   "domain": "coinbase.com",
+   "sub": "Plateforme d'échange"
+  },
+  {
+   "name": "Robinhood",
+   "tk": "HOOD",
+   "sym": "HOOD",
+   "pays": "États-Unis",
+   "domain": "robinhood.com",
+   "sub": "Courtier"
+  },
+  {
+   "name": "Circle",
+   "tk": "CRCL",
+   "sym": "CRCL",
+   "pays": "États-Unis",
+   "domain": "circle.com",
+   "sub": "Stablecoin USDC"
+  },
+  {
+   "name": "Galaxy Digital",
+   "tk": "GLXY",
+   "sym": "GLXY",
+   "pays": "États-Unis",
+   "domain": "galaxy.com",
+   "sub": "Banque d'affaires crypto"
+  },
+  {
+   "name": "MARA",
+   "tk": "MARA",
+   "sym": "MARA",
+   "pays": "États-Unis",
+   "domain": "mara.com",
+   "sub": "Minage"
+  },
+  {
+   "name": "Riot Platforms",
+   "tk": "RIOT",
+   "sym": "RIOT",
+   "pays": "États-Unis",
+   "domain": "riotplatforms.com",
+   "sub": "Minage"
+  },
+  {
+   "name": "CleanSpark",
+   "tk": "CLSK",
+   "sym": "CLSK",
+   "pays": "États-Unis",
+   "domain": "cleanspark.com",
+   "sub": "Minage"
+  },
+  {
+   "name": "IREN",
+   "tk": "IREN",
+   "sym": "IREN",
+   "pays": "Australie (coté à New York)",
+   "domain": "iren.com",
+   "sub": "Minage, calcul IA"
+  },
+  {
+   "name": "Core Scientific",
+   "tk": "CORZ",
+   "sym": "CORZ",
+   "pays": "États-Unis",
+   "domain": "corescientific.com",
+   "sub": "Minage, hébergement IA"
+  },
+  {
+   "name": "Trump Media",
+   "tk": "DJT",
+   "sym": "DJT",
+   "pays": "États-Unis",
+   "domain": "tmtgcorp.com",
+   "sub": "Trésorerie bitcoin"
+  }
+ ],
+ "basket": [
+  {
+   "tk": "BTC-EUR",
+   "why": "L'actif de référence : tout le secteur suit son cours.",
+   "risk": "Question cryptographique non tranchée, levier, sorties des ETF."
+  },
+  {
+   "tk": "ETH-EUR",
+   "why": "Deuxième crypto-actif, support de la plupart des applications et des stablecoins.",
+   "risk": "Amplifie les mouvements du bitcoin, concurrence d'autres réseaux."
+  },
+  {
+   "tk": "COIN",
+   "why": "Première plateforme américaine : ses revenus dépendent des volumes, pas du sens du marché.",
+   "risk": "Volumes qui s'effondrent en marché baissier, pression sur les commissions."
+  },
+  {
+   "tk": "MSTR",
+   "why": "Détient 4 % des bitcoins : un pari à levier sur le cours, à suivre comme risque de marché.",
+   "risk": "Action sous la valeur de ses bitcoins, dette et dividendes préférentiels à financer."
+  },
+  {
+   "tk": "CRCL",
+   "why": "Émetteur du stablecoin USDC : gagne les intérêts sur ses réserves, sans exposition directe au cours.",
+   "risk": "Revenus liés aux taux d'intérêt, partage avec Coinbase."
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "id": "tech",
+ "name": "Technologie et semi-conducteurs",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "flat",
+  "headline": "Après la pire semaine des puces depuis 2001, le secteur rebondit, mais reste loin de son record de juin.",
+  "points": [
+   {
+    "dir": "down",
+    "text": "Le 5 novembre, l'indice des semi-conducteurs de Philadelphie a perdu 12,2 % en une séance, sa deuxième pire journée depuis mars 2020. Il avait doublé entre janvier et son record du 22 juin."
+   },
+   {
+    "dir": "down",
+    "text": "Sur novembre, l'indice recule de 11,7 % et Nvidia de 25,5 %, son pire mois depuis avril 2022. Ce sont les fournisseurs de l'IA (puces, serveurs, alimentation) qui ont été vendus, pas les géants du logiciel."
+   },
+   {
+    "dir": "up",
+    "text": "Rebond depuis fin novembre : meilleur début de décembre depuis 1997 (+4,7 % le 1er), indice repassé au-dessus de 10 000 points le 3. Les mémoires (Micron) mènent, Nvidia suit moins."
+   },
+   {
+    "dir": "flat",
+    "text": "À surveiller : les droits de douane (puces déjà taxées à 25 %, Taïwan et Corée visés), les contrôles à l'exportation, et le rythme des investissements des géants du cloud."
+   }
+  ],
+  "sources": [
+   "Fox Business",
+   "Yahoo Finance",
+   "Kalkine",
+   "Unbiased Alpha",
+   "Wisevoter (nov.-déc. 2026)"
+  ]
+ },
+ "etfs": [
+  {
+   "name": "iShares S&P 500 Information Technology Sector",
+   "isin": "IE00B3WJKG14",
+   "tk": "QDVE.DE",
+   "sym": "QDVE",
+   "domain": "ishares.com",
+   "ter": 0.15
+  },
+  {
+   "name": "VanEck Semiconductor",
+   "isin": "IE00BMC38736",
+   "tk": "VVSM.DE",
+   "sym": "VVSM",
+   "domain": "vaneck.com",
+   "ter": 0.35
+  },
+  {
+   "name": "iShares MSCI Global Semiconductors",
+   "isin": "IE000I8KRLL9",
+   "tk": "SEC0.DE",
+   "sym": "SEC0",
+   "domain": "ishares.com",
+   "ter": 0.35
+  },
+  {
+   "name": "Xtrackers MSCI World Information Technology",
+   "isin": "IE00BM67HT60",
+   "tk": "XDWT.DE",
+   "sym": "XDWT",
+   "domain": "xtrackers.com",
+   "ter": 0.25
+  },
+  {
+   "name": "iShares Nasdaq 100",
+   "isin": "IE00B53SZB19",
+   "tk": "SXRV.DE",
+   "sym": "SXRV",
+   "domain": "ishares.com",
+   "ter": null
+  }
+ ],
+ "companies": [
+  {
+   "name": "Nvidia",
+   "tk": "NVDA",
+   "sym": "NVDA",
+   "pays": "États-Unis",
+   "domain": "nvidia.com",
+   "sub": "Puces IA"
+  },
+  {
+   "name": "Broadcom",
+   "tk": "AVGO",
+   "sym": "AVGO",
+   "pays": "États-Unis",
+   "domain": "broadcom.com",
+   "sub": "Puces sur mesure, réseau"
+  },
+  {
+   "name": "TSMC",
+   "tk": "TSM",
+   "sym": "TSM",
+   "pays": "Taïwan (coté à New York)",
+   "domain": "tsmc.com",
+   "sub": "Fonderie"
+  },
+  {
+   "name": "AMD",
+   "tk": "AMD",
+   "sym": "AMD",
+   "pays": "États-Unis",
+   "domain": "amd.com",
+   "sub": "Processeurs, puces IA"
+  },
+  {
+   "name": "Micron",
+   "tk": "MU",
+   "sym": "MU",
+   "pays": "États-Unis",
+   "domain": "micron.com",
+   "sub": "Mémoire"
+  },
+  {
+   "name": "Intel",
+   "tk": "INTC",
+   "sym": "INTC",
+   "pays": "États-Unis",
+   "domain": "intel.com",
+   "sub": "Processeurs, fonderie"
+  },
+  {
+   "name": "Qualcomm",
+   "tk": "QCOM",
+   "sym": "QCOM",
+   "pays": "États-Unis",
+   "domain": "qualcomm.com",
+   "sub": "Puces mobiles"
+  },
+  {
+   "name": "Texas Instruments",
+   "tk": "TXN",
+   "sym": "TXN",
+   "pays": "États-Unis",
+   "domain": "ti.com",
+   "sub": "Analogique"
+  },
+  {
+   "name": "Analog Devices",
+   "tk": "ADI",
+   "sym": "ADI",
+   "pays": "États-Unis",
+   "domain": "analog.com",
+   "sub": "Analogique"
+  },
+  {
+   "name": "Marvell",
+   "tk": "MRVL",
+   "sym": "MRVL",
+   "pays": "États-Unis",
+   "domain": "marvell.com",
+   "sub": "Réseau, puces sur mesure"
+  },
+  {
+   "name": "Applied Materials",
+   "tk": "AMAT",
+   "sym": "AMAT",
+   "pays": "États-Unis",
+   "domain": "appliedmaterials.com",
+   "sub": "Équipements"
+  },
+  {
+   "name": "Lam Research",
+   "tk": "LRCX",
+   "sym": "LRCX",
+   "pays": "États-Unis",
+   "domain": "lamresearch.com",
+   "sub": "Équipements"
+  },
+  {
+   "name": "KLA",
+   "tk": "KLAC",
+   "sym": "KLAC",
+   "pays": "États-Unis",
+   "domain": "kla.com",
+   "sub": "Équipements"
+  },
+  {
+   "name": "Arm",
+   "tk": "ARM",
+   "sym": "ARM",
+   "pays": "Royaume-Uni (coté à New York)",
+   "domain": "arm.com",
+   "sub": "Architecture de puces"
+  },
+  {
+   "name": "Apple",
+   "tk": "AAPL",
+   "sym": "AAPL",
+   "pays": "États-Unis",
+   "domain": "apple.com",
+   "sub": "Matériel grand public"
+  },
+  {
+   "name": "Dell",
+   "tk": "DELL",
+   "sym": "DELL",
+   "pays": "États-Unis",
+   "domain": "dell.com",
+   "sub": "Serveurs, PC"
+  },
+  {
+   "name": "Super Micro",
+   "tk": "SMCI",
+   "sym": "SMCI",
+   "pays": "États-Unis",
+   "domain": "supermicro.com",
+   "sub": "Serveurs IA"
+  },
+  {
+   "name": "Arista",
+   "tk": "ANET",
+   "sym": "ANET",
+   "pays": "États-Unis",
+   "domain": "arista.com",
+   "sub": "Réseau"
+  },
+  {
+   "name": "Cisco",
+   "tk": "CSCO",
+   "sym": "CSCO",
+   "pays": "États-Unis",
+   "domain": "cisco.com",
+   "sub": "Réseau"
+  },
+  {
+   "name": "ASML",
+   "tk": "ASML.AS",
+   "sym": "ASML",
+   "pays": "Pays-Bas",
+   "domain": "asml.com",
+   "sub": "Lithographie"
+  },
+  {
+   "name": "ASM International",
+   "tk": "ASM.AS",
+   "sym": "ASM",
+   "pays": "Pays-Bas",
+   "domain": "asm.com",
+   "sub": "Équipements"
+  },
+  {
+   "name": "BE Semiconductor",
+   "tk": "BESI.AS",
+   "sym": "BESI",
+   "pays": "Pays-Bas",
+   "domain": "besi.com",
+   "sub": "Assemblage"
+  },
+  {
+   "name": "Infineon",
+   "tk": "IFX.DE",
+   "sym": "IFX",
+   "pays": "Allemagne",
+   "domain": "infineon.com",
+   "sub": "Puces de puissance"
+  },
+  {
+   "name": "STMicroelectronics",
+   "tk": "STMPA.PA",
+   "sym": "STMPA",
+   "pays": "France / Italie",
+   "domain": "st.com",
+   "sub": "Auto, industrie"
+  },
+  {
+   "name": "Soitec",
+   "tk": "SOI.PA",
+   "sym": "SOI",
+   "pays": "France",
+   "domain": "soitec.com",
+   "sub": "Substrats"
+  },
+  {
+   "name": "Aixtron",
+   "tk": "AIXA.DE",
+   "sym": "AIXA",
+   "pays": "Allemagne",
+   "domain": "aixtron.com",
+   "sub": "Équipements"
+  },
+  {
+   "name": "Nokia",
+   "tk": "NOKIA.HE",
+   "sym": "NOKIA",
+   "pays": "Finlande",
+   "domain": "nokia.com",
+   "sub": "Réseaux télécoms"
+  },
+  {
+   "name": "Ericsson",
+   "tk": "ERIC-B.ST",
+   "sym": "ERIC B",
+   "pays": "Suède",
+   "domain": "ericsson.com",
+   "sub": "Réseaux télécoms"
+  }
+ ],
+ "basket": [
+  {
+   "tk": "NVDA",
+   "why": "Le fournisseur central des puces d'IA ; son repli de novembre est le plus fort depuis 2022.",
+   "risk": "Contrôles à l'exportation, gouvernance mouvementée, dépendance à quelques clients."
+  },
+  {
+   "tk": "ASML.AS",
+   "why": "Seul fabricant des machines de lithographie nécessaires aux puces les plus avancées.",
+   "risk": "Restrictions de vente vers la Chine, commandes cycliques."
+  },
+  {
+   "tk": "TSM",
+   "why": "Fabrique la quasi-totalité des puces avancées du monde, pour Nvidia, Apple ou AMD.",
+   "risk": "Risque géopolitique autour de Taïwan, droits de douane américains."
+  },
+  {
+   "tk": "AVGO",
+   "why": "Puces sur mesure pour les géants du cloud et équipements de réseau des centres de données.",
+   "risk": "Chiffre d'affaires concentré sur quelques très gros clients."
+  },
+  {
+   "tk": "IFX.DE",
+   "why": "Puces de puissance pour l'automobile et l'électrification : une exposition européenne, moins liée à l'IA.",
+   "risk": "Marché automobile faible, concurrence chinoise."
+  }
+ ]
+}

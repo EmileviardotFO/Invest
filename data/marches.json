@@ -1,0 +1,115 @@
+{
+ "note": "Catégories de la page Marchés. status « pilote » = fiche active (data/marches/<id>.json) ; « à venir » = prévue.",
+ "families": [
+  {
+   "name": "Actions par secteur",
+   "cats": [
+    {
+     "id": "tech",
+     "name": "Technologie et semi-conducteurs",
+     "status": "pilote"
+    },
+    {
+     "id": "logiciels",
+     "name": "Logiciels et IA",
+     "status": "à venir"
+    },
+    {
+     "id": "sante",
+     "name": "Santé et pharmacie",
+     "status": "à venir"
+    },
+    {
+     "id": "finance",
+     "name": "Banques et assurance",
+     "status": "à venir"
+    },
+    {
+     "id": "energie",
+     "name": "Énergie (pétrole, gaz)",
+     "status": "à venir"
+    },
+    {
+     "id": "electrification",
+     "name": "Électrification et industrie",
+     "status": "pilote"
+    },
+    {
+     "id": "defense",
+     "name": "Défense et aéronautique",
+     "status": "à venir"
+    },
+    {
+     "id": "luxe",
+     "name": "Luxe et consommation",
+     "status": "à venir"
+    },
+    {
+     "id": "alimentation",
+     "name": "Alimentation et produits de la mer",
+     "status": "à venir"
+    },
+    {
+     "id": "mines",
+     "name": "Mines et matériaux",
+     "status": "pilote"
+    },
+    {
+     "id": "services-publics",
+     "name": "Services publics et renouvelables",
+     "status": "à venir"
+    },
+    {
+     "id": "immobilier",
+     "name": "Immobilier coté",
+     "status": "à venir"
+    }
+   ]
+  },
+  {
+   "name": "Actions par région",
+   "cats": [
+    {
+     "id": "etats-unis",
+     "name": "États-Unis",
+     "status": "à venir"
+    },
+    {
+     "id": "europe",
+     "name": "Europe",
+     "status": "à venir"
+    },
+    {
+     "id": "japon",
+     "name": "Japon",
+     "status": "à venir"
+    },
+    {
+     "id": "emergents",
+     "name": "Émergents",
+     "status": "à venir"
+    }
+   ]
+  },
+  {
+   "name": "Autres actifs",
+   "cats": [
+    {
+     "id": "crypto",
+     "name": "Crypto",
+     "status": "pilote"
+    },
+    {
+     "id": "obligations",
+     "name": "Obligations et taux",
+     "status": "à venir"
+    },
+    {
+     "id": "or-matieres",
+     "name": "Or et matières premières",
+     "status": "à venir"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+{
+ "id": "mines",
+ "name": "Mines et matériaux",
+ "updated": "2026-12-06",
+ "insight": {
+  "dir": "down",
+  "headline": "Le cuivre vient de connaître son pire mois en quinze ans, et les mineurs avec lui ; l'acier américain profite des droits de douane.",
+  "points": [
+   {
+    "dir": "down",
+    "text": "Le cuivre a perdu 17 % depuis son record du 10 septembre (14 875 $/t). Il a été vendu comme une valeur d'IA, alors que la Chine manque de métal."
+   },
+   {
+    "dir": "down",
+    "text": "Les stocks s'accumulent aux États-Unis (plus d'un million de tonnes) après le stockage de précaution lié aux droits de douane."
+   },
+   {
+    "dir": "up",
+    "text": "Les mineurs se paient 1,03 fois la valeur de leurs actifs, contre 1,43 en moyenne sur trois ans : c'est là que se trouve la décote."
+   },
+   {
+    "dir": "up",
+    "text": "Acier et aluminium américains protégés par des droits de 50 % : Nucor avait pris plus de 50 % en 2026 à fin août."
+   }
+  ],
+  "sources": [
+   "fiche Cuivre et page Droits de douane de la plateforme"
+  ],
+  "links": [
+   {
+    "label": "Fiche Cuivre",
+    "href": "#/secteur/cuivre"
+   },
+   {
+    "label": "Droits de douane",
+    "href": "#/douane"
+   }
+  ]
+ },
+ "etfs": [
+  {
+   "name": "Global X Copper Miners",
+   "isin": "IE0003Z9E2Y3",
+   "tk": "4COP.DE",
+   "sym": "4COP",
+   "domain": "globalxetfs.eu",
+   "ter": 0.65
+  },
+  {
+   "name": "VanEck Global Mining",
+   "isin": "IE00BDFBTQ78",
+   "tk": "WMIN.DE",
+   "sym": "WMIN",
+   "domain": "vaneck.com",
+   "ter": 0.5
+  },
+  {
+   "name": "VanEck Gold Miners",
+   "isin": "IE00BQQP9F84",
+   "tk": "G2X.DE",
+   "sym": "G2X",
+   "domain": "vaneck.com",
+   "ter": 0.53
+  },
+  {
+   "name": "iShares STOXX Europe 600 Basic Resources",
+   "isin": "DE000A0F5UK5",
+   "tk": "EXV6.DE",
+   "sym": "EXV6",
+   "domain": "ishares.com",
+   "ter": 0.46
+  },
+  {
+   "name": "Xtrackers MSCI World Materials",
+   "isin": "IE00BM67HS53",
+   "tk": "XDWM.DE",
+   "sym": "XDWM",
+   "domain": "xtrackers.com",
+   "ter": 0.25
+  }
+ ],
+ "companies": [
+  {
+   "name": "Freeport-McMoRan",
+   "tk": "FCX",
+   "sym": "FCX",
+   "pays": "États-Unis",
+   "domain": "fcx.com",
+   "sub": "Cuivre"
+  },
+  {
+   "name": "Southern Copper",
+   "tk": "SCCO",
+   "sym": "SCCO",
+   "pays": "États-Unis",
+   "domain": "southerncoppercorp.com",
+   "sub": "Cuivre"
+  },
+  {
+   "name": "Newmont",
+   "tk": "NEM",
+   "sym": "NEM",
+   "pays": "États-Unis",
+   "domain": "newmont.com",
+   "sub": "Or"
+  },
+  {
+   "name": "Barrick Mining",
+   "tk": "B",
+   "sym": "B",
+   "pays": "Canada (coté à New York)",
+   "domain": "barrick.com",
+   "sub": "Or, cuivre"
+  },
+  {
+   "name": "Agnico Eagle",
+   "tk": "AEM",
+   "sym": "AEM",
+   "pays": "Canada (coté à New York)",
+   "domain": "agnicoeagle.com",
+   "sub": "Or"
+  },
+  {
+   "name": "Teck Resources",
+   "tk": "TECK",
+   "sym": "TECK",
+   "pays": "Canada (coté à New York)",
+   "domain": "teck.com",
+   "sub": "Cuivre, zinc"
+  },
+  {
+   "name": "Nucor",
+   "tk": "NUE",
+   "sym": "NUE",
+   "pays": "États-Unis",
+   "domain": "nucor.com",
+   "sub": "Acier"
+  },
+  {
+   "name": "Steel Dynamics",
+   "tk": "STLD",
+   "sym": "STLD",
+   "pays": "États-Unis",
+   "domain": "steeldynamics.com",
+   "sub": "Acier"
+  },
+  {
+   "name": "Cleveland-Cliffs",
+   "tk": "CLF",
+   "sym": "CLF",
+   "pays": "États-Unis",
+   "domain": "clevelandcliffs.com",
+   "sub": "Acier"
+  },
+  {
+   "name": "Alcoa",
+   "tk": "AA",
+   "sym": "AA",
+   "pays": "États-Unis",
+   "domain": "alcoa.com",
+   "sub": "Aluminium"
+  },
+  {
+   "name": "Albemarle",
+   "tk": "ALB",
+   "sym": "ALB",
+   "pays": "États-Unis",
+   "domain": "albemarle.com",
+   "sub": "Lithium"
+  },
+  {
+   "name": "MP Materials",
+   "tk": "MP",
+   "sym": "MP",
+   "pays": "États-Unis",
+   "domain": "mpmaterials.com",
+   "sub": "Terres rares"
+  },
+  {
+   "name": "Linde",
+   "tk": "LIN",
+   "sym": "LIN",
+   "pays": "États-Unis",
+   "domain": "linde.com",
+   "sub": "Gaz industriels"
+  },
+  {
+   "name": "CRH",
+   "tk": "CRH",
+   "sym": "CRH",
+   "pays": "Irlande (coté à New York)",
+   "domain": "crh.com",
+   "sub": "Ciment, granulats"
+  },
+  {
+   "name": "Rio Tinto",
+   "tk": "RIO.L",
+   "sym": "RIO",
+   "pays": "Royaume-Uni",
+   "domain": "riotinto.com",
+   "sub": "Fer, cuivre, aluminium"
+  },
+  {
+   "name": "BHP",
+   "tk": "BHP.L",
+   "sym": "BHP",
+   "pays": "Australie (coté à Londres)",
+   "domain": "bhp.com",
+   "sub": "Fer, cuivre"
+  },
+  {
+   "name": "Glencore",
+   "tk": "GLEN.L",
+   "sym": "GLEN",
+   "pays": "Suisse (coté à Londres)",
+   "domain": "glencore.com",
+   "sub": "Négoce, cuivre, charbon"
+  },
+  {
+   "name": "Anglo American",
+   "tk": "AAL.L",
+   "sym": "AAL",
+   "pays": "Royaume-Uni",
+   "domain": "angloamerican.com",
+   "sub": "Cuivre, fer"
+  },
+  {
+   "name": "Antofagasta",
+   "tk": "ANTO.L",
+   "sym": "ANTO",
+   "pays": "Chili (coté à Londres)",
+   "domain": "antofagasta.co.uk",
+   "sub": "Cuivre"
+  },
+  {
+   "name": "Boliden",
+   "tk": "BOL.ST",
+   "sym": "BOL",
+   "pays": "Suède",
+   "domain": "boliden.com",
+   "sub": "Cuivre, zinc"
+  },
+  {
+   "name": "Norsk Hydro",
+   "tk": "NHY.OL",
+   "sym": "NHY",
+   "pays": "Norvège",
+   "domain": "hydro.com",
+   "sub": "Aluminium"
+  },
+  {
+   "name": "ArcelorMittal",
+   "tk": "MT.AS",
+   "sym": "MT",
+   "pays": "Luxembourg",
+   "domain": "arcelormittal.com",
+   "sub": "Acier"
+  },
+  {
+   "name": "Air Liquide",
+   "tk": "AI.PA",
+   "sym": "AI",
+   "pays": "France",
+   "domain": "airliquide.com",
+   "sub": "Gaz industriels"
+  },
+  {
+   "name": "BASF",
+   "tk": "BAS.DE",
+   "sym": "BAS",
+   "pays": "Allemagne",
+   "domain": "basf.com",
+   "sub": "Chimie"
+  },
+  {
+   "name": "Sika",
+   "tk": "SIKA.SW",
+   "sym": "SIKA",
+   "pays": "Suisse",
+   "domain": "sika.com",
+   "sub": "Chimie du bâtiment"
+  },
+  {
+   "name": "Holcim",
+   "tk": "HOLN.SW",
+   "sym": "HOLN",
+   "pays": "Suisse",
+   "domain": "holcim.com",
+   "sub": "Ciment"
+  }
+ ],
+ "basket": [
+  {
+   "tk": "FCX",
+   "why": "Premier producteur de cuivre coté aux États-Unis, mines américaines protégées par les droits de douane.",
+   "risk": "Remise en route de la mine de Grasberg, ventes en baisse."
+  },
+  {
+   "tk": "RIO.L",
+   "why": "Géant diversifié (fer, cuivre, aluminium) au dividende élevé.",
+   "risk": "Dépendance au minerai de fer et à la demande chinoise."
+  },
+  {
+   "tk": "ANTO.L",
+   "why": "Le plus pur des grands producteurs de cuivre.",
+   "risk": "Objectifs de production 2026 et 2027 abaissés, concentration au Chili."
+  },
+  {
+   "tk": "NUE",
+   "why": "Acier produit et vendu aux États-Unis, à l'abri de droits de 50 %.",
+   "risk": "Forte hausse déjà acquise, activité très cyclique."
+  },
+  {
+   "tk": "AI.PA",
+   "why": "Gaz industriels : contrats longs, peu sensible aux cours des matières premières.",
+   "risk": "Valorisation élevée pour une croissance modérée."
+  }
+ ]
+}

@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: "41 17 * * 1-5"
   workflow_dispatch:
+  # Un changement des catégories de la page Marchés relance la collecte, sans attendre le soir
+  push:
+    branches: [main]
+    paths: ["data/marches/**", "data/marches.json", "scripts/fetch_market.py"]
 
 permissions:
   contents: write
@@ -21,6 +25,9 @@ jobs:
       - run: pip install yfinance pandas
       - name: Cours
         run: python scripts/fetch_prices.py
+        continue-on-error: true
+      - name: Marchés (catégories)
+        run: python scripts/fetch_market.py
         continue-on-error: true
       - name: EUR/USD (BCE)
         run: python scripts/fetch_fx.py
@@ -44,4 +51,5 @@ jobs:
           git config user.email "invest-bot@users.noreply.github.com"
           git add data docs
           git diff --cached --quiet || git commit -m "Données du $(date +%F)"
+          git pull --rebase -q origin main
           git push
