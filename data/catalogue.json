@@ -1,26 +1,11 @@
 {
 "updated": "2026-12-06",
 "log": [
+"S&P 500, State Street : échec (`Import openpyxl` failed.  Use pip, conda, or your preferred package management tool to install the openpyxl package.)",
 "S&P 500 : 503 lignes (jeu de données GitHub)",
 "STOXX Europe 600 : adresse 0, en-tête introuvable ; début : <!doctype html> | <html lang=\"de-DE\"> |   <head>",
 "STOXX Europe 600 : adresse 1, en-tête introuvable ; début : <!DOCTYPE html> | <html xmlns=\"http://www.w3.org/1999/xhtml\" prefix=\"og: http://ogp.me/ns#\" lang=\"en-US\" xml:lang=\"en-US\"> | <head>",
-"Europe, CAC_40 : 40 lignes",
-"Europe, CAC_Next_20 : échec (HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde))",
-"Europe, DAX : 40 lignes",
-"Europe, MDAX : 47 lignes",
-"Europe, FTSE_100_Index : 100 lignes",
-"Europe, FTSE_250_Index : 250 lignes",
-"Europe, Swiss_Market_Index : 20 lignes",
-"Europe, AEX_index : 25 lignes",
-"Europe, IBEX_35 : 35 lignes",
-"Europe, FTSE_MIB : 40 lignes",
-"Europe, OMX_Stockholm_30 : 30 lignes",
-"Europe, OMX_Copenhagen_25 : 25 lignes",
-"Europe, OMX_Helsinki_25 : 25 lignes",
-"Europe, OBX_Index : 25 lignes",
-"Europe, BEL_20 : 20 lignes",
-"Europe, PSI-20 : 18 lignes",
-"Europe, Austrian_Traded_Index : 0 lignes"
+"Europe : liste précédente conservée (617)"
 ],
 "items": [
 {
