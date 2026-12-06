@@ -1317,6 +1317,36 @@ async function openChart(it) {
 }
 /* Fiche détaillée : chiffres clés, comptes, parcours boursier, histoire et détention (profil officiel Yahoo, dépôts SEC), presse. Aucun appel payant. */
 /* Analyse complète (référentiel des 15 piliers) : fichier docs/fiches/<valeur>.json, chargé à la demande. */
+function s10(F, det) {
+  const S = F.series10; if (!S || !Array.isArray(S.rows) || S.rows.length < 3) return '';
+  const R = S.rows, u = S.unit || '', cur = curS(F.cur);
+  const chart = (key, title, unit, dec) => {
+    const vs = R.map(r => (r[key] === null || r[key] === undefined) ? null : +r[key]);
+    if (!vs.some(v => v !== null)) return '';
+    const ok = vs.filter(v => v !== null);
+    const hi = Math.max(0, ...ok), lo = Math.min(0, ...ok), sp = (hi - lo) || 1;
+    const W = 620, T = 20, PH = 96, B = 20, H = T + PH + B, n = R.length;
+    const bw = Math.min(46, (W - 8) / n * 0.62), step = (W - 8) / n;
+    const Y = v => T + (hi - v) / sp * PH;
+    const z = Y(0);
+    let g = `<line x1="0" x2="${W}" y1="${z}" y2="${z}" stroke="#dbd0bd" stroke-width="1"/>`;
+    R.forEach((r, i) => {
+      const cx = 4 + step * i + step / 2, v = vs[i];
+      g += `<text x="${cx}" y="${H - 6}" text-anchor="middle" font-size="10.5" fill="#7a7466">${esc(String(r.y).slice(-2))}</text>`;
+      if (v === null) return;
+      const y = Y(v), h = Math.max(1.5, Math.abs(z - y)), top = v >= 0 ? y : z;
+      const c = v >= 0 ? (i === n - 1 ? 'var(--deep)' : 'rgba(29,79,110,.55)') : 'var(--down)';
+      g += `<rect x="${cx - bw / 2}" y="${top}" width="${bw}" height="${h}" rx="2" fill="${c}"><title>${esc(String(r.y))} : ${nf(v, dec)} ${esc(unit)}</title></rect>`;
+      g += `<text x="${cx}" y="${v >= 0 ? y - 5 : y + 11}" text-anchor="middle" font-size="10" font-weight="700" fill="#16221c">${nf(v, dec)}</text>`;
+    });
+    return `<div style="margin-top:10px"><div class="note" style="margin-bottom:2px"><b style="color:#16221c">${esc(title)}</b> · ${esc(unit)}</div><svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block" role="img" aria-label="${esc(title)} par exercice">${g}</svg></div>`;
+  };
+  const body = chart('ca', "Chiffre d'affaires", u, 1) + chart('mop', 'Marge opérationnelle', '%', 1)
+    + chart('rn', 'Résultat net', u, 2) + chart('fcf', 'Cash-flow libre', u, 2)
+    + chart('div', 'Dividende par action', cur, 2);
+  if (!body) return '';
+  return det('Dix ans de comptes', body + `<p class="note" style="margin:8px 0 0">${esc(S.note || '')} Barre foncée : dernier exercice. Chiffres relevés dans les rapports publiés par la société.</p>`);
+}
 async function fullFiche(it) {
   let F; try { const r = await fetch('fiches/' + it.tk.replace(/[^A-Za-z0-9]/g, '_') + '.json'); if (!r.ok) return; F = await r.json(); } catch (e) { return; }
   const el = $('#cm-fx'); if (!el) return;
@@ -1333,6 +1363,7 @@ async function fullFiche(it) {
     <p style="margin:0;font-size:14px;line-height:1.55"><b>Structurel ou passager.</b> ${esc(F.structurel)}</p>
     ${det('Les piliers, notés de 0 à 5', `<div class="hbars">${F.piliers.map(p => bar(p.id + ' ' + p.nom, p.note, 5, p.note >= 4 ? 'var(--up)' : p.note >= 3 ? 'var(--deep)' : 'var(--down)', 'confiance ' + p.conf)).join('')}</div>${F.piliers.map(p => `<details style="margin-top:6px"><summary style="cursor:pointer;font:600 13px Inter;color:var(--deep)">${p.id} ${esc(p.nom)} : pour et contre</summary><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px"><div><span class="note up">Pour</span>${li(p.pour)}</div><div><span class="note down">Contre</span>${li(p.contre)}</div></div></details>`).join('')}`, true)}
     ${det('Calculs', `<div class="st">${F.calculs.map(c => `<div>${esc(c[0])}<b style="font-size:13px">${esc(c[1])}</b><small class="sec" style="display:block;font-size:11px">${esc(c[2])}</small></div>`).join('')}</div>`)}
+    ${s10(F, det)}
     ${det('Scénarios à 12 mois et à 5 ans', `<span class="note">12 mois</span>${sc(F.scen12)}<span class="note" style="display:block;margin-top:10px">5 ans</span>${sc(F.scen5)}<p class="note" style="margin:8px 0 0">Probabilités et cours cibles sont des jugements, pas des prévisions.</p>`)}
     ${det('Risques et ce qui ferait changer d\'avis', li(F.risques) + `<p style="margin:8px 0 0;font-size:13px;line-height:1.5">${esc(F.changer)}</p><p style="margin:8px 0 0;font-size:13px;line-height:1.5"><b>Niveaux repères.</b> ${esc(F.niveaux)}</p>`)}
     ${det('Faits récents et prochaines dates', F.faits.map(x => `<div style="padding:6px 0;border-bottom:1px solid var(--line);font-size:13px"><b>${dfr(x.d)}</b> · ${esc(x.t)}</div>`).join('') + `<span class="note" style="display:block;margin-top:10px">À venir</span>` + F.dates.map(x => `<div style="padding:6px 0;font-size:13px"><b>${dfr(x.d)}</b> · ${esc(x.t)}</div>`).join(''))}
