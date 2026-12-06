@@ -59,10 +59,10 @@ def history(sym):
         return []
 
 
-PV = 4  # version de la fiche : l'augmenter force une relecture de toutes les fiches
+PV = 5  # version de la fiche : l'augmenter force une relecture de toutes les fiches
 INFO = {"sector": "sector", "industry": "industry", "country": "country", "city": "city", "employees": "fullTimeEmployees",
         "mcap": "marketCap", "mcur": "currency", "fcur": "financialCurrency", "web": "website", "sum": "longBusinessSummary",
-        "pe": "trailingPE", "fpe": "forwardPE", "pb": "priceToBook", "dy": "dividendYield", "payout": "payoutRatio", "beta": "beta",
+        "pe": "trailingPE", "fpe": "forwardPE", "peg": "trailingPegRatio", "eps": "trailingEps", "feps": "forwardEps", "pb": "priceToBook", "dy": "dividendYield", "payout": "payoutRatio", "beta": "beta",
         "rev": "totalRevenue", "revg": "revenueGrowth", "earng": "earningsGrowth", "margin": "profitMargins",
         "opm": "operatingMargins", "roe": "returnOnEquity", "debt": "totalDebt", "cash": "totalCash", "fcf": "freeCashflow",
         "target": "targetMeanPrice", "tlow": "targetLowPrice", "thigh": "targetHighPrice", "reco": "recommendationKey",
@@ -278,6 +278,9 @@ def main():
             T[tk]["src"] = src
         if pf and pf.get("mcap"):
             T[tk]["mc"], T[tk]["mcur"] = pf["mcap"], pf.get("mcur")
+        for k in ("pe", "fpe", "peg"):  # valorisation embarquée dans la page (médianes par catégorie, alertes)
+            if pf and isinstance(pf.get(k), (int, float)) and 0 < pf[k] < 1000:
+                T[tk][k] = round(pf[k], 2)
         if pf and pf.get("web"):
             T[tk]["web"] = re.sub(r"^https?://(www\.)?", "", pf["web"]).split("/")[0]
         if tk in names and news_fail < 10 and news.get(tk, {}).get("at", "") < stale:

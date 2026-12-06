@@ -1,9 +1,17 @@
 {
- "note": "Valeurs surveillées par le robot : une notification ntfy quand le cours varie d'au moins le seuil (en %) par rapport à la dernière clôture. Liste à tenir à jour (copie de « Mon suivi »).",
+ "note": "Valeurs surveillées par le robot : une notification ntfy quand le cours varie d'au moins le seuil (en %) par rapport à la dernière clôture. Liste à tenir à jour (copie de « Mon suivi »). « valo » : seuils de valorisation par valeur (fpe_max = PER prévu, pe_max = PER 12 mois, peg_max = PEG) ; notification une fois par mois quand le multiple passe sous le seuil.",
  "seuil": 8,
  "seuils": {},
  "tickers": [
   "IREN",
   "SU.PA"
- ]
+ ],
+ "valo": {
+  "GOOGL": {
+   "fpe_max": 17
+  },
+  "SU.PA": {
+   "fpe_max": 18
+  }
+ }
 }

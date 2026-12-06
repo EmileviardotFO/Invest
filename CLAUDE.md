@@ -96,7 +96,9 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   (`societe`, `etf`, `secteur`, sinon mouvement de marché).
 - Veille des mouvements : `data/suivi.json` (tickers surveillés, `seuil` en %, `seuils` par valeur) lu par
   `check_alerts.py` ; une notification ntfy par valeur et par jour quand la variation depuis la clôture précédente
-  dépasse le seuil, avec lien vers `#/marche/<catégorie>/<valeur>`. La liste est à synchroniser avec « Mon suivi ».
+  dépasse le seuil, avec lien vers `#/marche/<catégorie>/<valeur>`. La liste est à synchroniser avec « Mon suivi ». `valo` : seuils de valorisation par valeur
+  (`fpe_max`, `pe_max`, `peg_max`), une notification par mois. PER, PER prévu et PEG sont embarqués dans `market.json`
+  (médiane du PER prévu par catégorie affichée dans la fiche).
 - Sources : **jamais Wikipédia** (exigence d'Emile). Sources acceptées : documents des sociétés, registres officiels
   (SEC), émetteurs d'ETF, Yahoo Finance (cours, profil rédigé d'après les documents de la société), presse.
 - Catalogue élargi : `scripts/fetch_catalogue.py` → `data/catalogue.json`. S&P 500 : positions du SPDR SPY publiées
@@ -110,7 +112,8 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   et les rapports annuels ; titres de presse (`data/headlines.json`, Google Actualités) ; performance par année.
 - Projet claude.ai « Investissement » : base de connaissance des analyses. `methode/01-methode-analyse.md` (plan et
   bloc « === FICHE INVEST OUTLOOK === … === FIN === »), `methode/02-sources.md`, `methode/03-profil.md`,
-  `fiches/<SYMBOLE>.md` (socle factuel puis blocs FICHE, le plus récent en haut), `claude/valeurs-suivies.md`,
+  `fiches/<SYMBOLE>.md` (socle factuel puis blocs FICHE, le plus récent en haut),
+  `methode/secteurs/<secteur>.md` (plan d'analyse de base par secteur ; électrification-énergie fait, Schneider testé), `claude/valeurs-suivies.md`,
   `claude/00-mode-emploi.md`. Quand Emile transmet un bloc FICHE : l'ajouter à `fiches/<SYMBOLE>.md` (outil Projects)
   et à `data/analyses.json`. Le prompt de `digBtn` renvoie à cette méthode et demande le bloc FICHE.
 - Analyses conservées : résumés courts par valeur, pour ne jamais repartir de zéro. `data/analyses.json` (publics,

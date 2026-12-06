@@ -80,6 +80,18 @@ def main():
                 cats.setdefault(i["tk"], (i["cat"], i["name"]))
         except Exception:
             pass
+        # Seuils de valorisation (data/suivi.json « valo ») : PER prévu ou PEG sous le seuil choisi, une notification par mois
+        for tk, rule in (cfg.get("valo") or {}).items():
+            t = T.get(tk) or {}
+            cat, name = cats.get(tk, ("etats-unis", tk))
+            for k, lab in (("fpe", "PER prévu"), ("pe", "PER 12 mois"), ("peg", "PEG")):
+                lim = rule.get(k + "_max")
+                if lim is not None and t.get(k) is not None and t[k] <= lim:
+                    key = f"valo:{tk}:{k}:{t['d'][:7]}"
+                    if key not in sent:
+                        notify_click(f"{name} : {lab} {t[k]:.1f}", f"{name} : {lab} à {t[k]:.1f}, sous ton seuil de {lim} (cours {t['l']} {t.get('cur', '')}). Vérifier que la baisse du multiple ne vient pas d'un bénéfice exceptionnel avant d'agir.",
+                                     f"https://emileviardotfo.github.io/Invest/#/marche/{cat}/{urllib.parse.quote(tk)}")
+                        sent[key] = today
         for tk in cfg.get("tickers", []):
             t = T.get(tk)
             if not t or not t.get("p") or t["p"].get("d1") is None:
