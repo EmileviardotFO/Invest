@@ -2,7 +2,10 @@
 "updated": "2026-12-06",
 "log": [
 "S&P 500 : 503 lignes (jeu de données GitHub)",
-"STOXX Europe 600 : en-tête introuvable ; début du fichier : <!doctype html> | <html lang=\"de-DE\"> |   <head> |     <meta charset=\"UTF-8\" />",
+"STOXX Europe 600 : adresse 0, en-tête introuvable ; début : <!doctype html> | <html lang=\"de-DE\"> |   <head>",
+"STOXX Europe 600 : adresse 1 en échec (HTTP Error 500: Internal Server Error)",
+"STOXX Europe 600 : adresse 2, en-tête introuvable ; début : <!doctype html> | <html lang=\"de-DE\"> |   <head>",
+"STOXX Europe 600 : adresse 3 en échec (HTTP Error 500: Internal Server Error)",
 "STOXX Europe 600 : liste précédente conservée (0)"
 ],
 "items": [
