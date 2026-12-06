@@ -10,12 +10,12 @@
 "notes": {
 "q": 60,
 "p": 60,
-"v": 74,
+"v": 60,
 "conf": "moyenne"
 },
 "eliminatoires": "aucun",
 "structurel": "Mixte : le titre recule sur un an alors que le secteur monte, signe d'un doute propre à la société (direction, rentabilité) et non au marché des câbles.",
-"these": "Le moins cher du secteur, et il y a des raisons : croissance organique faible, marge mince, direction changée brutalement en 2025. À surveiller pour un rattrapage, mais Prysmian fait mieux sur presque tous les piliers.",
+"these": "Bon marché en apparence seulement : sur le bénéfice publié, le titre vaut 22 fois, pas 13. Croissance organique faible, résultat en baisse, rentabilité du capital en recul, direction changée en 2025. Reste la valeur d'entreprise la plus basse du secteur rapportée à l'EBITDA (environ 8 fois). Prysmian fait mieux sur presque tous les piliers.",
 "histoire": "Issue des activités câbles d'Alcatel, cotée en 2001. Redressée de 2018 à 2025 sous Christopher Guérin, recentrée sur l'électrification. Julien Hueber lui succède le 13 octobre 2025 (titre −8 % ce jour-là). Actionnaire de référence : le groupe chilien Quiñenco.",
 "piliers": [
 {
@@ -93,12 +93,12 @@
 "id": "08",
 "nom": "Performance opérationnelle",
 "note": 2.5,
-"conf": "moyenne",
+"conf": "élevée",
 "pour": [
-"EBITDA ajusté visé entre 770 et 840 M€"
+"Marge d'EBITDA ajusté de 11,9 %, 13,2 % dans l'électrification"
 ],
 "contre": [
-"Marge nette proche de 1 % sur douze mois"
+"Rentabilité des capitaux employés en recul de 22,3 à 15,0 % ; résultat net des activités poursuivies en baisse de 14 % au premier semestre (122,8 M€)"
 ]
 },
 {
@@ -107,11 +107,10 @@
 "note": 3.5,
 "conf": "élevée",
 "pour": [
-"Obligation de 500 M€ à 4,25 % sur cinq ans pour refinancer l'achat de Republic Wire",
-"Cash-flow libre de 235 à 325 M€ visé"
+"Dette nette de 1,04 Md€ fin juin 2026, soit environ 1,2 fois l'EBITDA ; aucune échéance avant avril 2027"
 ],
 "contre": [
-"Dette totale non détaillée dans les sources lues"
+"Dette passée de 0,27 à 1,04 Md€ en six mois avec les acquisitions ; cash-flow libre du semestre en baisse (165 M€ contre 309 M€)"
 ]
 },
 {
@@ -159,13 +158,15 @@
 {
 "id": "14",
 "nom": "Valorisation",
-"note": 4,
-"conf": "moyenne",
+"note": 3,
+"conf": "élevée",
 "pour": [
-"PER prévu de 13,1 fois, le plus bas du secteur"
+"Valeur d'entreprise d'environ 8 fois l'EBITDA ajusté visé (6,4 Md€ pour 805 M€) : le plus bas du secteur",
+"Rendement du cash-flow libre d'environ 5 %"
 ],
 "contre": [
-"Bon marché pour une raison : rentabilité et gouvernance en retrait"
+"PER de 22,4 fois sur le bénéfice du premier semestre annualisé, et non 13 comme l'affiche Yahoo",
+"Rentabilité des capitaux employés tombée de 22,3 à 15,0 % en un an"
 ]
 },
 {
@@ -183,6 +184,11 @@
 ],
 "calculs": [
 [
+"PER calculé sur les comptes publiés",
+"22,4 fois",
+"BPA 5,50 € (S1 2026 annualisé, activités poursuivies) : BPA de base 2,75 € sur six mois × 2 ; cours 123,00 €. Médiane des dix : 24,7"
+],
+[
 "Rendement du cash-flow libre",
 "environ 5,2 %",
 "280 M€ visés (milieu de fourchette) pour 5,4 Md€ de capitalisation"
@@ -193,9 +199,9 @@
 "rendement exigé 8 % − rendement du cash-flow"
 ],
 [
-"PER prévu",
+"PER prévu selon Yahoo (non retenu)",
 "13,1 fois",
-"Yahoo Finance, 6 déc. 2026"
+"repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
 ],
 [
 "Écart au plus haut de 52 semaines",
@@ -226,11 +232,6 @@
 "Carnet de haute tension",
 "7,8 Md€",
 "+0,7 % depuis fin juin 2026"
-],
-[
-"PER sur le bénéfice 2027 (base commune du secteur)",
-"13,1 fois",
-"Yahoo ; médiane des dix : 20,9"
 ]
 ],
 "scen12": [
@@ -282,6 +283,10 @@
 {
 "d": "2026-09-15",
 "t": "Obligation de 500 M€ à 4,25 % (date exacte à préciser) pour refinancer l'achat de Republic Wire, consolidé depuis le 1er juin"
+},
+{
+"d": "2026-07-29",
+"t": "S1 2026 : CA standard 3,25 Md€, EBITDA ajusté 387,7 M€ (11,9 %), résultat net des activités poursuivies 122,8 M€ (−14 %), dette nette 1,04 Md€ ; carnet de haute tension 7,7 Md€ dont 1,2 Md€ pour le projet Great Sea Interconnector, bloqué"
 }
 ],
 "dates": [

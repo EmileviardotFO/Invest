@@ -10,7 +10,7 @@
 "notes": {
 "q": 76,
 "p": 72,
-"v": 73,
+"v": 66,
 "conf": "moyenne"
 },
 "eliminatoires": "aucun",
@@ -170,14 +170,14 @@
 {
 "id": "14",
 "nom": "Valorisation",
-"note": 3.5,
+"note": 3,
 "conf": "élevée",
 "pour": [
-"PER prévu de 18,6 fois ; rendement du cash-flow libre d'environ 3,8 %",
+"Rendement du cash-flow libre d'environ 3,8 %, converti à 107 % du résultat",
 "Retombé sous 135 € alors que les objectifs ont été relevés"
 ],
 "contre": [
-"Pas de décote franche : le marché paie la régularité"
+"PER de 24,5 fois sur les douze derniers mois : dans la moyenne du secteur, sans décote"
 ]
 },
 {
@@ -195,6 +195,11 @@
 ],
 "calculs": [
 [
+"PER calculé sur les comptes publiés",
+"24,5 fois",
+"BPA 5,41 € (12 derniers mois) : résultat net 2025 (1 245 M€) − neuf mois 2025 (≈ 893 M€) + neuf mois 2026 (≈ 1 068 M€), pour ≈ 262 M d'actions ; cours 132,55 €. Médiane des dix : 24,7"
+],
+[
 "Rendement du cash-flow libre",
 "environ 3,8 %",
 "1,33 Md€ (2025) / 34,7 Md€ de capitalisation"
@@ -205,9 +210,9 @@
 "rendement exigé 8 % − rendement du cash-flow ; le plan vise 6 à 8 % en organique, plus les acquisitions"
 ],
 [
-"PER prévu",
+"PER prévu selon Yahoo (non retenu)",
 "18,6 fois",
-"Yahoo Finance, 6 déc. 2026"
+"repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
 ],
 [
 "Écart au plus haut de 52 semaines",
@@ -243,11 +248,6 @@
 "Dette nette / EBITDA",
 "environ 1,9 fois",
 "4,2 Md€ fin 2025 pour 2,2 Md€ d'EBITDA"
-],
-[
-"PER sur le bénéfice 2027 (base commune du secteur)",
-"18,6 fois",
-"Yahoo ; médiane des dix : 20,9"
 ]
 ],
 "scen12": [

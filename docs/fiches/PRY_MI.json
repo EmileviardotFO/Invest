@@ -10,12 +10,12 @@
 "notes": {
 "q": 76,
 "p": 74,
-"v": 77,
+"v": 70,
 "conf": "moyenne"
 },
 "eliminatoires": "aucun",
 "structurel": "Passager : le titre n'a pas perdu la moitié de sa valeur mais 32 % depuis son record du 11 mai (156,90 €), après avoir presque triplé en un an. Il reste en hausse de 24 % depuis janvier. La baisse s'est faite par à-coups, chaque fois avec les valeurs de l'IA (7 juillet, 4, 20 et 24 novembre), jamais sur une mauvaise nouvelle de la société : sur la même période, elle a relevé trois fois ses prévisions. Deux éléments propres à la société ont pesé à la marge : l'augmentation de capital de 847 M€ et l'achat d'Atkore en partie financé par actions.",
-"these": "Le meilleur trimestre de son histoire, des objectifs 2028 atteints deux ans plus tôt, une position forte sur les centres de données américains, et des acquisitions payées à des prix raisonnables (Atkore à 9,8 fois l'EBITDA). À 16 fois les bénéfices et 5,6 % de rendement du cash-flow, c'est le meilleur rapport qualité-prix du secteur à ce stade.",
+"these": "Le meilleur trimestre de son histoire, des objectifs 2028 atteints deux ans plus tôt, une position forte sur les centres de données américains, et des acquisitions payées à des prix raisonnables (Atkore à 9,8 fois l'EBITDA). Sur le bénéfice publié, le titre vaut environ 25 fois, comme le secteur ; c'est son rendement du cash-flow (5,6 %) qui le distingue.",
 "histoire": "Héritière de Pirelli Cavi (1879), détachée de Pirelli en 2005 et cotée en 2007. Construite par acquisitions : Draka (2011), General Cable (2018), Encore Wire (2024), Channell (2025), Atkore et Xtera (2026). Capital dispersé. Directeur général : Massimo Battaini depuis 2024.",
 "piliers": [
 {
@@ -171,14 +171,15 @@
 {
 "id": "14",
 "nom": "Valorisation",
-"note": 4,
-"conf": "moyenne",
+"note": 3.5,
+"conf": "élevée",
 "pour": [
-"PER prévu de 16,4 fois ; rendement du cash-flow libre d'environ 5,6 %",
-"32 % sous son plus haut malgré deux relèvements de prévisions"
+"Rendement du cash-flow libre d'environ 5,6 %, le plus élevé des dix ; valeur d'entreprise d'environ 11 fois l'EBITDA 2026 (estimation, Atkore compris)",
+"32 % sous son record malgré trois relèvements de prévisions"
 ],
 "contre": [
-"Dette et intégration d'Atkore à digérer"
+"PER de 24,7 fois sur le bénéfice publié (neuf mois annualisés) : dans la moyenne du secteur, pas en dessous",
+"Les « 16 fois » affichés par Yahoo supposent un bénéfice en hausse de moitié en 2027"
 ]
 },
 {
@@ -196,6 +197,11 @@
 ],
 "calculs": [
 [
+"PER calculé sur les comptes publiés",
+"24,7 fois",
+"BPA 4,32 € (neuf mois 2026 annualisés) : résultat net part du groupe 977 M€ × 4/3, pour 301,8 M d'actions ; cours 106,85 €. Médiane des dix : 24,7"
+],
+[
 "Rendement du cash-flow libre",
 "environ 5,6 %",
 "1,8 Md€ visés en 2026 / 32 Md€ de capitalisation"
@@ -206,9 +212,9 @@
 "rendement exigé 8 % − rendement du cash-flow"
 ],
 [
-"PER prévu",
+"PER prévu selon Yahoo (non retenu)",
 "16,4 fois",
-"Yahoo Finance, 6 déc. 2026"
+"repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
 ],
 [
 "Écart au plus haut de 52 semaines",
@@ -254,11 +260,6 @@
 "Dividende",
 "0,90 € par action",
 "versé en 2026, rendement de 0,8 %"
-],
-[
-"PER sur le bénéfice 2027 (base commune du secteur)",
-"16,4 fois",
-"Yahoo ; médiane des dix : 20,9"
 ]
 ],
 "scen12": [

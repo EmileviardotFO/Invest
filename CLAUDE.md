@@ -99,6 +99,9 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   dépasse le seuil, avec lien vers `#/marche/<catégorie>/<valeur>`. La liste est à synchroniser avec « Mon suivi ». `valo` : seuils de valorisation par valeur
   (`fpe_max`, `pe_max`, `peg_max`), une notification par mois. PER, PER prévu et PEG sont embarqués dans `market.json`
   (médiane du PER prévu par catégorie affichée dans la fiche).
+- Calculs : **tout ratio comptable ou de valorisation est calculé par nous** à partir des chiffres publiés par la
+  société (communiqués, rapports) et du cours ; noter la base et le détail du calcul. Yahoo ne sert qu'au cours et
+  comme point de comparaison signalé : ses PER prévus se sont révélés trompeurs (Nexans 13 contre 22 calculé).
 - Sources : **jamais Wikipédia** (exigence d'Emile). Sources acceptées : documents des sociétés, registres officiels
   (SEC), émetteurs d'ETF, Yahoo Finance (cours, profil rédigé d'après les documents de la société), presse.
 - Catalogue élargi : `scripts/fetch_catalogue.py` → `data/catalogue.json`. S&P 500 : positions du SPDR SPY publiées
