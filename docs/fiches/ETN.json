@@ -10,7 +10,7 @@
  "notes": {
   "q": 74,
   "p": 77,
-  "v": 66,
+  "v": 59,
   "conf": "moyenne"
  },
  "eliminatoires": "aucun",
@@ -164,12 +164,13 @@
   {
    "id": "14",
    "nom": "Valorisation",
-   "note": 3,
+   "note": 2.5,
    "conf": "moyenne",
    "pour": [
     "PER prévu de 20,8 fois après la baisse"
    ],
    "contre": [
+    "Le PER de 24,9 repose sur le bénéfice ajusté ; sur le bénéfice comptable visé (10,44 $) il monte à 32,8. Rendement du cash-flow le plus faible des dix (2,5 %) avec 19,3 Md$ de dette nette après Boyd",
     "PEG de 1,8 ; rendement du cash-flow d'environ 2,5 %"
    ]
   },
@@ -191,6 +192,11 @@
    "PER calculé sur les comptes publiés",
    "24,9 fois",
    "BPA 13,75 $ (prévision 2026 de la société, ajusté) : milieu de la fourchette 13,70-13,80 $ ; cours 342,78 $. Médiane des dix : 24,7"
+  ],
+  [
+   "PER sur le bénéfice comptable 2026",
+   "32,8 fois",
+   "342,78 $ / 10,44 $ (milieu de la prévision 10,39-10,49 $) ; l'écart avec l'ajusté vient surtout de l'amortissement des acquisitions"
   ],
   [
    "Valeur d'entreprise / résultat d'exploitation 2026",
