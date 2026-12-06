@@ -4,7 +4,23 @@
 "S&P 500 : 503 lignes (jeu de données GitHub)",
 "STOXX Europe 600 : adresse 0, en-tête introuvable ; début : <!doctype html> | <html lang=\"de-DE\"> |   <head>",
 "STOXX Europe 600 : adresse 1, en-tête introuvable ; début : <!DOCTYPE html> | <html xmlns=\"http://www.w3.org/1999/xhtml\" prefix=\"og: http://ogp.me/ns#\" lang=\"en-US\" xml:lang=\"en-US\"> | <head>",
-"STOXX Europe 600 : liste précédente conservée (0)"
+"Europe, CAC_40 : 40 lignes",
+"Europe, CAC_Next_20 : échec (HTTP Error 429: We suspect this request is automated: if so, please respect our robot policy. If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde))",
+"Europe, DAX : 40 lignes",
+"Europe, MDAX : 47 lignes",
+"Europe, FTSE_100_Index : 100 lignes",
+"Europe, FTSE_250_Index : 250 lignes",
+"Europe, Swiss_Market_Index : 20 lignes",
+"Europe, AEX_index : 25 lignes",
+"Europe, IBEX_35 : 35 lignes",
+"Europe, FTSE_MIB : 40 lignes",
+"Europe, OMX_Stockholm_30 : 30 lignes",
+"Europe, OMX_Copenhagen_25 : 25 lignes",
+"Europe, OMX_Helsinki_25 : 25 lignes",
+"Europe, OBX_Index : 25 lignes",
+"Europe, BEL_20 : 20 lignes",
+"Europe, PSI-20 : 18 lignes",
+"Europe, Austrian_Traded_Index : 0 lignes"
 ],
 "items": [
 {
@@ -3363,6 +3379,5559 @@
 "sub": "Pharmaceuticals",
 "cat": "sante",
 "idx": "S&P 500"
+},
+{
+"tk": "MT-AS.PA",
+"name": "ArcelorMittal",
+"sym": "MT.AS",
+"pays": "France",
+"sub": "Basic Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "EN.PA",
+"name": "Bouygues",
+"sym": "EN",
+"pays": "France",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "BVI.PA",
+"name": "Bureau Veritas",
+"sym": "BVI",
+"pays": "France",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "FGR.PA",
+"name": "Eiffage",
+"sym": "FGR",
+"pays": "France",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "ERF.PA",
+"name": "Eurofins Scientific",
+"sym": "ERF",
+"pays": "France",
+"sub": "Healthcare",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "ENX.PA",
+"name": "Euronext",
+"sym": "ENX",
+"pays": "France",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ORA.PA",
+"name": "Orange",
+"sym": "ORA",
+"pays": "France",
+"sub": "Communication Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "PUB.PA",
+"name": "Publicis",
+"sym": "PUB",
+"pays": "France",
+"sub": "Communication Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "RNO.PA",
+"name": "Renault",
+"sym": "RNO",
+"pays": "France",
+"sub": "Consumer Cyclical",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "DG.PA",
+"name": "Vinci",
+"sym": "DG",
+"pays": "France",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "AIR-PA.DE",
+"name": "Airbus",
+"sym": "AIR.PA",
+"pays": "Allemagne",
+"sub": "Aerospace & Defence",
+"cat": "defense",
+"idx": "Europe"
+},
+{
+"tk": "BEI.DE",
+"name": "Beiersdorf",
+"sym": "BEI",
+"pays": "Allemagne",
+"sub": "Consumer goods",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "BNR.DE",
+"name": "Brenntag",
+"sym": "BNR",
+"pays": "Allemagne",
+"sub": "Distribution",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "CBK.DE",
+"name": "Commerzbank",
+"sym": "CBK",
+"pays": "Allemagne",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "CON.DE",
+"name": "Continental",
+"sym": "CON",
+"pays": "Allemagne",
+"sub": "Automotive",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "DTG.DE",
+"name": "Daimler Truck",
+"sym": "DTG",
+"pays": "Allemagne",
+"sub": "Automotive",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "DB1.DE",
+"name": "Deutsche Börse",
+"sym": "DB1",
+"pays": "Allemagne",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "DHL.DE",
+"name": "Deutsche Post",
+"sym": "DHL",
+"pays": "Allemagne",
+"sub": "Logistics",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "DTE.DE",
+"name": "Deutsche Telekom",
+"sym": "DTE",
+"pays": "Allemagne",
+"sub": "Telecommunication",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "FRE.DE",
+"name": "Fresenius",
+"sym": "FRE",
+"pays": "Allemagne",
+"sub": "Healthcare",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "FME.DE",
+"name": "Fresenius Medical Care",
+"sym": "FME",
+"pays": "Allemagne",
+"sub": "Healthcare",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "G1A.DE",
+"name": "GEA Group",
+"sym": "G1A",
+"pays": "Allemagne",
+"sub": "Mechanical Engineering",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "HNR1.DE",
+"name": "Hannover Re",
+"sym": "HNR1",
+"pays": "Allemagne",
+"sub": "Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HEI.DE",
+"name": "Heidelberg Materials",
+"sym": "HEI",
+"pays": "Allemagne",
+"sub": "Construction Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "HEN3.DE",
+"name": "Henkel",
+"sym": "HEN3",
+"pays": "Allemagne",
+"sub": "Consumer Goods",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "MRK.DE",
+"name": "Merck",
+"sym": "MRK",
+"pays": "Allemagne",
+"sub": "Pharmaceuticals",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "PAH3.DE",
+"name": "Porsche SE",
+"sym": "PAH3",
+"pays": "Allemagne",
+"sub": "Automotive",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "QIA.DE",
+"name": "Qiagen",
+"sym": "QIA",
+"pays": "Allemagne",
+"sub": "Biotech",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "G24.DE",
+"name": "Scout24",
+"sym": "G24",
+"pays": "Allemagne",
+"sub": "E-Commerce",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "SY1.DE",
+"name": "Symrise",
+"sym": "SY1",
+"pays": "Allemagne",
+"sub": "Chemicals",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "ZAL.DE",
+"name": "Zalando",
+"sym": "ZAL",
+"pays": "Allemagne",
+"sub": "E-Commerce",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "AT1.DE",
+"name": "Aroundtown",
+"sym": "AT1",
+"pays": "Allemagne",
+"sub": "Real estate",
+"cat": "immobilier",
+"idx": "Europe"
+},
+{
+"tk": "NDA.DE",
+"name": "Aurubis",
+"sym": "NDA",
+"pays": "Allemagne",
+"sub": "Metals",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "BC8.DE",
+"name": "Bechtle",
+"sym": "BC8",
+"pays": "Allemagne",
+"sub": "IT services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "BFSA.DE",
+"name": "Befesa",
+"sym": "BFSA",
+"pays": "Allemagne",
+"sub": "Waste management",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "GBF.DE",
+"name": "Bilfinger",
+"sym": "GBF",
+"pays": "Allemagne",
+"sub": "Indice MDAX",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "AFX.DE",
+"name": "Carl Zeiss Meditec",
+"sym": "AFX",
+"pays": "Allemagne",
+"sub": "Medical technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "EVD.DE",
+"name": "CTS Eventim",
+"sym": "EVD",
+"pays": "Allemagne",
+"sub": "Leisure-events",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "DHER.DE",
+"name": "Delivery Hero",
+"sym": "DHER",
+"pays": "Allemagne",
+"sub": "Delivery service",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "LHA.DE",
+"name": "Lufthansa",
+"sym": "LHA",
+"pays": "Allemagne",
+"sub": "Airlines",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "ECV.DE",
+"name": "Encavis",
+"sym": "ECV",
+"pays": "Allemagne",
+"sub": "Renewable energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "EVK.DE",
+"name": "Evonik",
+"sym": "EVK",
+"pays": "Allemagne",
+"sub": "Chemistry",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "EVT.DE",
+"name": "Evotec",
+"sym": "EVT",
+"pays": "Allemagne",
+"sub": "Biotechnology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "FRA.DE",
+"name": "Fraport",
+"sym": "FRA",
+"pays": "Allemagne",
+"sub": "Airport operator",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "FNTN.DE",
+"name": "Freenet",
+"sym": "FNTN",
+"pays": "Allemagne",
+"sub": "Telecommunications",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "FPE3.DE",
+"name": "Fuchs Petrolub",
+"sym": "FPE3",
+"pays": "Allemagne",
+"sub": "Chemistry",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "GXI.DE",
+"name": "Gerresheimer",
+"sym": "GXI",
+"pays": "Allemagne",
+"sub": "Packaging",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "HLE.DE",
+"name": "Hella",
+"sym": "HLE",
+"pays": "Allemagne",
+"sub": "Automotive",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "HFG.DE",
+"name": "HelloFresh",
+"sym": "HFG",
+"pays": "Allemagne",
+"sub": "Meal kit",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "HOT.DE",
+"name": "Hochtief",
+"sym": "HOT",
+"pays": "Allemagne",
+"sub": "Construction",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "BOSS.DE",
+"name": "Hugo Boss",
+"sym": "BOSS",
+"pays": "Allemagne",
+"sub": "Clothing, Accessories",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "JEN.DE",
+"name": "Jenoptik",
+"sym": "JEN",
+"pays": "Allemagne",
+"sub": "Indice MDAX",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "JUN3.DE",
+"name": "Jungheinrich",
+"sym": "JUN3",
+"pays": "Allemagne",
+"sub": "Intralogistics, Mechanical engineering",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "SDF.DE",
+"name": "K+S",
+"sym": "SDF",
+"pays": "Allemagne",
+"sub": "Mining (fertilizer and salt)",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "KGX.DE",
+"name": "KION Group",
+"sym": "KGX",
+"pays": "Allemagne",
+"sub": "Handling equipment",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "KBX.DE",
+"name": "Knorr-Bremse",
+"sym": "KBX",
+"pays": "Allemagne",
+"sub": "Manufacturing",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "KRN.DE",
+"name": "Krones",
+"sym": "KRN",
+"pays": "Allemagne",
+"sub": "Indice MDAX",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "LXS.DE",
+"name": "Lanxess",
+"sym": "LXS",
+"pays": "Allemagne",
+"sub": "Chemistry",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "NDX1.DE",
+"name": "Nordex",
+"sym": "NDX1",
+"pays": "Allemagne",
+"sub": "Indice MDAX",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "PUM.DE",
+"name": "Puma",
+"sym": "PUM",
+"pays": "Allemagne",
+"sub": "Sports equipment",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "RAA.DE",
+"name": "Rational",
+"sym": "RAA",
+"pays": "Allemagne",
+"sub": "Manufacturing",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "RDC.DE",
+"name": "Redcare Pharmacy",
+"sym": "RDC",
+"pays": "Allemagne",
+"sub": "Pharmacy",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "RRTL.DE",
+"name": "RTL Group",
+"sym": "RRTL",
+"pays": "Allemagne",
+"sub": "Media",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "WAF.DE",
+"name": "Siltronic",
+"sym": "WAF",
+"pays": "Allemagne",
+"sub": "Semiconductor industry",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "STM.DE",
+"name": "Stabilus",
+"sym": "STM",
+"pays": "Allemagne",
+"sub": "Automotive",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "SAX.DE",
+"name": "Ströer",
+"sym": "SAX",
+"pays": "Allemagne",
+"sub": "Media",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "TEG.DE",
+"name": "TAG Tegernsee Immobilien und Beteiligung",
+"sym": "TEG",
+"pays": "Allemagne",
+"sub": "Real estate",
+"cat": "immobilier",
+"idx": "Europe"
+},
+{
+"tk": "TLX.DE",
+"name": "Talanx",
+"sym": "TLX",
+"pays": "Allemagne",
+"sub": "Real Estate",
+"cat": "immobilier",
+"idx": "Europe"
+},
+{
+"tk": "TMV.DE",
+"name": "TeamViewer",
+"sym": "TMV",
+"pays": "Allemagne",
+"sub": "Software",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "TKA.DE",
+"name": "ThyssenKrupp",
+"sym": "TKA",
+"pays": "Allemagne",
+"sub": "Conglomerate",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "8TRA.DE",
+"name": "Traton",
+"sym": "8TRA",
+"pays": "Allemagne",
+"sub": "Indice MDAX",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "TUI1.DE",
+"name": "TUI",
+"sym": "TUI1",
+"pays": "Allemagne",
+"sub": "Tourism",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "UTDI.DE",
+"name": "United Internet",
+"sym": "UTDI",
+"pays": "Allemagne",
+"sub": "Telecommunications",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "WCH.DE",
+"name": "Wacker Chemie",
+"sym": "WCH",
+"pays": "Allemagne",
+"sub": "Chemistry",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "III.L",
+"name": "3i",
+"sym": "III",
+"pays": "Royaume-Uni",
+"sub": "Investment Banking and Brokerage Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ABDN.L",
+"name": "Aberdeen Group",
+"sym": "ABDN",
+"pays": "Royaume-Uni",
+"sub": "Investment Banking and Brokerage Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ADM.L",
+"name": "Admiral Group",
+"sym": "ADM",
+"pays": "Royaume-Uni",
+"sub": "Non-life Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "AAF.L",
+"name": "Airtel Africa",
+"sym": "AAF",
+"pays": "Royaume-Uni",
+"sub": "Telecommunications Service Providers",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "ALW.L",
+"name": "Alliance Witan",
+"sym": "ALW",
+"pays": "Royaume-Uni",
+"sub": "Closed End Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ABF.L",
+"name": "Associated British Foods",
+"sym": "ABF",
+"pays": "Royaume-Uni",
+"sub": "Food Producers",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "AUTO.L",
+"name": "Autotrader Group",
+"sym": "AUTO",
+"pays": "Royaume-Uni",
+"sub": "Software and Computer Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "AV.L",
+"name": "Aviva",
+"sym": "AV",
+"pays": "Royaume-Uni",
+"sub": "Life Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BAB.L",
+"name": "Babcock International",
+"sym": "BAB",
+"pays": "Royaume-Uni",
+"sub": "Aerospace and Defense",
+"cat": "defense",
+"idx": "Europe"
+},
+{
+"tk": "BBY.L",
+"name": "Balfour Beatty",
+"sym": "BBY",
+"pays": "Royaume-Uni",
+"sub": "Construction and Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "BARC.L",
+"name": "Barclays",
+"sym": "BARC",
+"pays": "Royaume-Uni",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BTRW.L",
+"name": "Barratt Redrow",
+"sym": "BTRW",
+"pays": "Royaume-Uni",
+"sub": "Household Goods and Home Construction",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "BATS.L",
+"name": "British American Tobacco",
+"sym": "BATS",
+"pays": "Royaume-Uni",
+"sub": "Tobacco",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "BLND.L",
+"name": "British Land",
+"sym": "BLND",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BT-A.L",
+"name": "BT Group",
+"sym": "BT.A",
+"pays": "Royaume-Uni",
+"sub": "Telecommunications Service Providers",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "BNZL.L",
+"name": "Bunzl",
+"sym": "BNZL",
+"pays": "Royaume-Uni",
+"sub": "General Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "BRBY.L",
+"name": "Burberry Group",
+"sym": "BRBY",
+"pays": "Royaume-Uni",
+"sub": "Personal Goods",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "CNA.L",
+"name": "Centrica",
+"sym": "CNA",
+"pays": "Royaume-Uni",
+"sub": "Gas, Water and Multi-utilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "CCEP.L",
+"name": "Coca-Cola Europacific Partners",
+"sym": "CCEP",
+"pays": "Royaume-Uni",
+"sub": "Beverages",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "CCH.L",
+"name": "Coca-Cola HBC",
+"sym": "CCH",
+"pays": "Royaume-Uni",
+"sub": "Beverages",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "CPG.L",
+"name": "Compass Group",
+"sym": "CPG",
+"pays": "Royaume-Uni",
+"sub": "Consumer Services",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "CCC.L",
+"name": "Computacenter",
+"sym": "CCC",
+"pays": "Royaume-Uni",
+"sub": "Software and Computer Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "CTEC.L",
+"name": "Convatec",
+"sym": "CTEC",
+"pays": "Royaume-Uni",
+"sub": "Medical Equipment and Services",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "CRDA.L",
+"name": "Croda International",
+"sym": "CRDA",
+"pays": "Royaume-Uni",
+"sub": "Chemicals",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "DCC.L",
+"name": "DCC Energy",
+"sym": "DCC",
+"pays": "Royaume-Uni",
+"sub": "Industrial Support Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "DPLM.L",
+"name": "Diploma",
+"sym": "DPLM",
+"pays": "Royaume-Uni",
+"sub": "Industrial Support Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "EZJ.L",
+"name": "EasyJet",
+"sym": "EZJ",
+"pays": "Royaume-Uni",
+"sub": "Travel and Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "EDV.L",
+"name": "Endeavour Mining",
+"sym": "EDV",
+"pays": "Royaume-Uni",
+"sub": "Precious Metals and Mining",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "EXPN.L",
+"name": "Experian",
+"sym": "EXPN",
+"pays": "Royaume-Uni",
+"sub": "Industrial Support Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "FCIT.L",
+"name": "F & C Investment Trust",
+"sym": "FCIT",
+"pays": "Royaume-Uni",
+"sub": "Closed End Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FRES.L",
+"name": "Fresnillo plc",
+"sym": "FRES",
+"pays": "Royaume-Uni",
+"sub": "Precious Metals and Mining",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "GAW.L",
+"name": "Games Workshop",
+"sym": "GAW",
+"pays": "Royaume-Uni",
+"sub": "Leisure Goods",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "HLN.L",
+"name": "Haleon",
+"sym": "HLN",
+"pays": "Royaume-Uni",
+"sub": "Pharmaceuticals, Biotechnology and Marijuana Producers",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "HLMA.L",
+"name": "Halma plc",
+"sym": "HLMA",
+"pays": "Royaume-Uni",
+"sub": "Electronic and Electrical Equipment",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "HSX.L",
+"name": "Hiscox",
+"sym": "HSX",
+"pays": "Royaume-Uni",
+"sub": "Non-life Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HWDN.L",
+"name": "Howdens Joinery",
+"sym": "HWDN",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "ICG.L",
+"name": "ICG",
+"sym": "ICG",
+"pays": "Royaume-Uni",
+"sub": "Investment Banking and Brokerage Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "IGG.L",
+"name": "IG Group",
+"sym": "IGG",
+"pays": "Royaume-Uni",
+"sub": "Investment Banking and Brokerage Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "IHG.L",
+"name": "IHG Hotels & Resorts",
+"sym": "IHG",
+"pays": "Royaume-Uni",
+"sub": "Travel and Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "IMI.L",
+"name": "IMI",
+"sym": "IMI",
+"pays": "Royaume-Uni",
+"sub": "Electronic and Electrical Equipment",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "IMB.L",
+"name": "Imperial Brands",
+"sym": "IMB",
+"pays": "Royaume-Uni",
+"sub": "Tobacco",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "INF.L",
+"name": "Informa",
+"sym": "INF",
+"pays": "Royaume-Uni",
+"sub": "Media",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "IAG.L",
+"name": "International Airlines Group",
+"sym": "IAG",
+"pays": "Royaume-Uni",
+"sub": "Travel and Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "ITRK.L",
+"name": "Intertek",
+"sym": "ITRK",
+"pays": "Royaume-Uni",
+"sub": "Industrial Support Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "INVP.L",
+"name": "Investec",
+"sym": "INVP",
+"pays": "Royaume-Uni",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ITH.L",
+"name": "Ithaca Energy",
+"sym": "ITH",
+"pays": "Royaume-Uni",
+"sub": "Non-Renewable Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "JD.L",
+"name": "JD Sports",
+"sym": "JD",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "BGEO.L",
+"name": "Lion Finance Group",
+"sym": "BGEO",
+"pays": "Royaume-Uni",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "KGF.L",
+"name": "Kingfisher plc",
+"sym": "KGF",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "LAND.L",
+"name": "Land Securities",
+"sym": "LAND",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "LGEN.L",
+"name": "Legal & General",
+"sym": "LGEN",
+"pays": "Royaume-Uni",
+"sub": "Life Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "LLOY.L",
+"name": "Lloyds Banking Group",
+"sym": "LLOY",
+"pays": "Royaume-Uni",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "LMP.L",
+"name": "LondonMetric Property",
+"sym": "LMP",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "LSEG.L",
+"name": "London Stock Exchange Group",
+"sym": "LSEG",
+"pays": "Royaume-Uni",
+"sub": "Finance and Credit Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "MNG.L",
+"name": "M&G",
+"sym": "MNG",
+"pays": "Royaume-Uni",
+"sub": "Investment Banking and Brokerage Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "MKS.L",
+"name": "Marks & Spencer",
+"sym": "MKS",
+"pays": "Royaume-Uni",
+"sub": "Personal Care, Drug and Grocery Stores",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "MRO.L",
+"name": "Melrose Industries",
+"sym": "MRO",
+"pays": "Royaume-Uni",
+"sub": "Aerospace and Defense",
+"cat": "defense",
+"idx": "Europe"
+},
+{
+"tk": "MTLN.L",
+"name": "Metlen Energy & Metals",
+"sym": "MTLN",
+"pays": "Royaume-Uni",
+"sub": "Gas, Water and Multi-utilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "NWG.L",
+"name": "NatWest Group",
+"sym": "NWG",
+"pays": "Royaume-Uni",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "NXT.L",
+"name": "Next plc",
+"sym": "NXT",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "PSON.L",
+"name": "Pearson plc",
+"sym": "PSON",
+"pays": "Royaume-Uni",
+"sub": "Media",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "PSH.L",
+"name": "Pershing Square Holdings",
+"sym": "PSH",
+"pays": "Royaume-Uni",
+"sub": "Closed End Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PCT.L",
+"name": "Polar Capital Technology Trust",
+"sym": "PCT",
+"pays": "Royaume-Uni",
+"sub": "Closed End Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PRU.L",
+"name": "Prudential plc",
+"sym": "PRU",
+"pays": "Royaume-Uni",
+"sub": "Life Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "RKT.L",
+"name": "Reckitt",
+"sym": "RKT",
+"pays": "Royaume-Uni",
+"sub": "Personal Care, Drug and Grocery Stores",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "REL.L",
+"name": "RELX",
+"sym": "REL",
+"pays": "Royaume-Uni",
+"sub": "Software and Computer Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "RTO.L",
+"name": "Rentokil Initial",
+"sym": "RTO",
+"pays": "Royaume-Uni",
+"sub": "Industrial Support Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "SBRY.L",
+"name": "Sainsbury's",
+"sym": "SBRY",
+"pays": "Royaume-Uni",
+"sub": "Personal Care, Drug and Grocery Stores",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "SMT.L",
+"name": "Scottish Mortgage Investment Trust",
+"sym": "SMT",
+"pays": "Royaume-Uni",
+"sub": "Closed End Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SVT.L",
+"name": "Severn Trent",
+"sym": "SVT",
+"pays": "Royaume-Uni",
+"sub": "Gas, Water and Multi-utilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "SMIN.L",
+"name": "Smiths Group",
+"sym": "SMIN",
+"pays": "Royaume-Uni",
+"sub": "General Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "SN.L",
+"name": "Smith & Nephew",
+"sym": "SN",
+"pays": "Royaume-Uni",
+"sub": "Medical Equipment and Services",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "SPX.L",
+"name": "Spirax Group",
+"sym": "SPX",
+"pays": "Royaume-Uni",
+"sub": "Industrial Engineering",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "STAN.L",
+"name": "Standard Chartered",
+"sym": "STAN",
+"pays": "Royaume-Uni",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SDLF.L",
+"name": "Standard Life",
+"sym": "SDLF",
+"pays": "Royaume-Uni",
+"sub": "Life Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "STJ.L",
+"name": "St. James's Place",
+"sym": "STJ",
+"pays": "Royaume-Uni",
+"sub": "Investment Banking and Brokerage Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "TSCO.L",
+"name": "Tesco",
+"sym": "TSCO",
+"pays": "Royaume-Uni",
+"sub": "Personal Care, Drug and Grocery Stores",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "BBOX.L",
+"name": "Tritax Big Box REIT",
+"sym": "BBOX",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "UU.L",
+"name": "United Utilities",
+"sym": "UU",
+"pays": "Royaume-Uni",
+"sub": "Gas, Water and Multi-utilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "VOD.L",
+"name": "Vodafone Group",
+"sym": "VOD",
+"pays": "Royaume-Uni",
+"sub": "Telecommunications Service Providers",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "WEIR.L",
+"name": "Weir",
+"sym": "WEIR",
+"pays": "Royaume-Uni",
+"sub": "Industrial Engineering",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "WTB.L",
+"name": "Whitbread",
+"sym": "WTB",
+"pays": "Royaume-Uni",
+"sub": "Travel and Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "WPP.L",
+"name": "WPP",
+"sym": "WPP",
+"pays": "Royaume-Uni",
+"sub": "Media",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "3IN.L",
+"name": "3i Infrastructure",
+"sym": "3IN",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FOUR.L",
+"name": "4imprint",
+"sym": "FOUR",
+"pays": "Royaume-Uni",
+"sub": "Media",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "AAS.L",
+"name": "Aberdeen Asia Focus",
+"sym": "AAS",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ASL.L",
+"name": "Aberforth Smaller Companies Trust",
+"sym": "ASL",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "AEP.L",
+"name": "AEP Plantations",
+"sym": "AEP",
+"pays": "Royaume-Uni",
+"sub": "Food Producers",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "ALFA.L",
+"name": "Alfa Financial Software",
+"sym": "ALFA",
+"pays": "Royaume-Uni",
+"sub": "Software and Computer Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "ATT.L",
+"name": "Allianz Technology Trust",
+"sym": "ATT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "AMRQ.L",
+"name": "Amaroq",
+"sym": "AMRQ",
+"pays": "Royaume-Uni",
+"sub": "Industrial Metals and Mining",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "AO.L",
+"name": "AO World",
+"sym": "AO",
+"pays": "Royaume-Uni",
+"sub": "Retail",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "APN.L",
+"name": "Applied Nutrition",
+"sym": "APN",
+"pays": "Royaume-Uni",
+"sub": "Food Producers",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "ASHM.L",
+"name": "Ashmore Group",
+"sym": "ASHM",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "AIE.L",
+"name": "Ashoka India Equity Investment Trust",
+"sym": "AIE",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ASC.L",
+"name": "ASOS",
+"sym": "ASC",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "ATYM.L",
+"name": "Atalaya Mining",
+"sym": "ATYM",
+"pays": "Royaume-Uni",
+"sub": "Industrial Metals and Mining",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "ATG.L",
+"name": "Auction Technology Group",
+"sym": "ATG",
+"pays": "Royaume-Uni",
+"sub": "Software and Computer Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "AGT.L",
+"name": "AVI Global Trust",
+"sym": "AGT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "AVON.L",
+"name": "Avon Technologies",
+"sym": "AVON",
+"pays": "Royaume-Uni",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "BME.L",
+"name": "B&M",
+"sym": "BME",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "BGFD.L",
+"name": "Baillie Gifford Japan Trust",
+"sym": "BGFD",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "USA.L",
+"name": "Baillie Gifford US Growth Trust",
+"sym": "USA",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BCG.L",
+"name": "Baltic Classifieds",
+"sym": "BCG",
+"pays": "Royaume-Uni",
+"sub": "Consumer Digital Services",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "BNKR.L",
+"name": "Bankers Investment Trust",
+"sym": "BNKR",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BAG.L",
+"name": "A.G. Barr",
+"sym": "BAG",
+"pays": "Royaume-Uni",
+"sub": "Beverages",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "AJB.L",
+"name": "AJ Bell",
+"sym": "AJB",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BWY.L",
+"name": "Bellway",
+"sym": "BWY",
+"pays": "Royaume-Uni",
+"sub": "Home Construction",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "BKG.L",
+"name": "Berkeley Group Holdings",
+"sym": "BKG",
+"pays": "Royaume-Uni",
+"sub": "Household goods & home construction",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "BHMG.L",
+"name": "BH Macro",
+"sym": "BHMG",
+"pays": "Royaume-Uni",
+"sub": "Hedge Funds",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "BYG.L",
+"name": "Big Yellow Group",
+"sym": "BYG",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BPCR.L",
+"name": "Biopharma Credit",
+"sym": "BPCR",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BRGE.L",
+"name": "BlackRock Greater Europe Investment Trust",
+"sym": "BRGE",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BRSC.L",
+"name": "BlackRock Smaller Companies Trust",
+"sym": "BRSC",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BRWM.L",
+"name": "BlackRock World Mining Trust",
+"sym": "BRWM",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BMY.L",
+"name": "Bloomsbury Publishing",
+"sym": "BMY",
+"pays": "Royaume-Uni",
+"sub": "Media",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "BOY.L",
+"name": "Bodycote",
+"sym": "BOY",
+"pays": "Royaume-Uni",
+"sub": "Industrial Engineering",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "BREE.L",
+"name": "Breedon Group",
+"sym": "BREE",
+"pays": "Royaume-Uni",
+"sub": "Construction & Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "BPT.L",
+"name": "Bridgepoint Group",
+"sym": "BPT",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BUT.L",
+"name": "Brunner Investment Trust",
+"sym": "BUT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BYIT.L",
+"name": "Bytes Technology Group",
+"sym": "BYIT",
+"pays": "Royaume-Uni",
+"sub": "Aerospace & Defence",
+"cat": "defense",
+"idx": "Europe"
+},
+{
+"tk": "CLDN.L",
+"name": "Caledonia Investments",
+"sym": "CLDN",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "CGT.L",
+"name": "Capital Gearing Trust",
+"sym": "CGT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "CWR.L",
+"name": "Ceres Power",
+"sym": "CWR",
+"pays": "Royaume-Uni",
+"sub": "Alternative Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "CHG.L",
+"name": "Chemring Group",
+"sym": "CHG",
+"pays": "Royaume-Uni",
+"sub": "Aerospace & Defence",
+"cat": "defense",
+"idx": "Europe"
+},
+{
+"tk": "CSN.L",
+"name": "Chesnara",
+"sym": "CSN",
+"pays": "Royaume-Uni",
+"sub": "Life Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "CTY.L",
+"name": "City of London Investment Trust",
+"sym": "CTY",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "CKN.L",
+"name": "Clarkson",
+"sym": "CKN",
+"pays": "Royaume-Uni",
+"sub": "Industrial Transportation",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "CBG.L",
+"name": "Close Brothers Group",
+"sym": "CBG",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "CMCX.L",
+"name": "CMC Markets",
+"sym": "CMCX",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "COA.L",
+"name": "Coats Group",
+"sym": "COA",
+"pays": "Royaume-Uni",
+"sub": "Consumer Staples",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "CORD.L",
+"name": "Cordiant Digital Infrastructure",
+"sym": "CORD",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "COST.L",
+"name": "Costain Group",
+"sym": "COST",
+"pays": "Royaume-Uni",
+"sub": "Engineering and Construction",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "CWK.L",
+"name": "Cranswick",
+"sym": "CWK",
+"pays": "Royaume-Uni",
+"sub": "Food Producers",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "CURY.L",
+"name": "Currys",
+"sym": "CURY",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "CVSG.L",
+"name": "CVS Group",
+"sym": "CVSG",
+"pays": "Royaume-Uni",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "DLN.L",
+"name": "Derwent London",
+"sym": "DLN",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "DSCV.L",
+"name": "discoverIE",
+"sym": "DSCV",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "DOM.L",
+"name": "Domino's Pizza",
+"sym": "DOM",
+"pays": "Royaume-Uni",
+"sub": "Travel & Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "DRX.L",
+"name": "Drax Group",
+"sym": "DRX",
+"pays": "Royaume-Uni",
+"sub": "Electricity",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "DOCS.L",
+"name": "Dr. Martens",
+"sym": "DOCS",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "DNLM.L",
+"name": "Dunelm Group",
+"sym": "DNLM",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "EDIN.L",
+"name": "Edinburgh Investment Trust",
+"sym": "EDIN",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "EWI.L",
+"name": "Edinburgh Worldwide Investment Trust",
+"sym": "EWI",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ELM.L",
+"name": "Elementis",
+"sym": "ELM",
+"pays": "Royaume-Uni",
+"sub": "Chemicals",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "ENOG.L",
+"name": "Energean",
+"sym": "ENOG",
+"pays": "Royaume-Uni",
+"sub": "Oil & Gas Producers",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "ENQ.L",
+"name": "EnQuest",
+"sym": "ENQ",
+"pays": "Royaume-Uni",
+"sub": "Oil & Gas Producers",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "ENT.L",
+"name": "Entain",
+"sym": "ENT",
+"pays": "Royaume-Uni",
+"sub": "Travel & leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "ESCT.L",
+"name": "European Smaller Companies Trust",
+"sym": "ESCT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "EWG.L",
+"name": "Eurowag",
+"sym": "EWG",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FCSS.L",
+"name": "Fidelity China Special Situations",
+"sym": "FCSS",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FEML.L",
+"name": "Fidelity Emerging Markets",
+"sym": "FEML",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FEV.L",
+"name": "Fidelity European Trust",
+"sym": "FEV",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FSV.L",
+"name": "Fidelity Special Values",
+"sym": "FSV",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FGT.L",
+"name": "Finsbury Growth & Income Trust",
+"sym": "FGT",
+"pays": "Royaume-Uni",
+"sub": "Equity Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FGP.L",
+"name": "FirstGroup",
+"sym": "FGP",
+"pays": "Royaume-Uni",
+"sub": "Travel & Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "FGEN.L",
+"name": "Foresight Environmental Infrastructure",
+"sym": "FGEN",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FSG.L",
+"name": "Foresight Group",
+"sym": "FSG",
+"pays": "Royaume-Uni",
+"sub": "Investment Banking and Brokerage Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FRAS.L",
+"name": "Frasers Group",
+"sym": "FRAS",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "FCH.L",
+"name": "Funding Circle",
+"sym": "FCH",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "GFRD.L",
+"name": "Galliford Try",
+"sym": "GFRD",
+"pays": "Royaume-Uni",
+"sub": "Construction",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "GAMA.L",
+"name": "Gamma Communications",
+"sym": "GAMA",
+"pays": "Royaume-Uni",
+"sub": "Telecommunications",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "GCP.L",
+"name": "GCP Infrastructure Investments",
+"sym": "GCP",
+"pays": "Royaume-Uni",
+"sub": "General Financial",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "GEN.L",
+"name": "Genuit Group",
+"sym": "GEN",
+"pays": "Royaume-Uni",
+"sub": "Construction & Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "GNS.L",
+"name": "Genus",
+"sym": "GNS",
+"pays": "Royaume-Uni",
+"sub": "Pharmaceuticals & Biotechnology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "DATA.L",
+"name": "GlobalData",
+"sym": "DATA",
+"pays": "Royaume-Uni",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "GSCT.L",
+"name": "Global Smaller Companies Trust",
+"sym": "GSCT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "GDWN.L",
+"name": "Goodwin",
+"sym": "GDWN",
+"pays": "Royaume-Uni",
+"sub": "General Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "GFTU.L",
+"name": "Grafton Group",
+"sym": "GFTU",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "GRI.L",
+"name": "Grainger",
+"sym": "GRI",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment & Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "GPE.L",
+"name": "Great Portland Estates",
+"sym": "GPE",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "UKW.L",
+"name": "Greencoat UK Wind",
+"sym": "UKW",
+"pays": "Royaume-Uni",
+"sub": "Gas, Water & Multiutilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "GNC.L",
+"name": "Greencore",
+"sym": "GNC",
+"pays": "Royaume-Uni",
+"sub": "Food, Beverage and Tobacco",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "GRG.L",
+"name": "Greggs",
+"sym": "GRG",
+"pays": "Royaume-Uni",
+"sub": "Food & Drug Retailers",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "HFD.L",
+"name": "Halfords",
+"sym": "HFD",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "HMSO.L",
+"name": "Hammerson",
+"sym": "HMSO",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HANA.L",
+"name": "Hansa Investment Company",
+"sym": "HANA",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HBR.L",
+"name": "Harbour Energy",
+"sym": "HBR",
+"pays": "Royaume-Uni",
+"sub": "Oil & Gas Producers",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "HVPE.L",
+"name": "HarbourVest Global Private Equity",
+"sym": "HVPE",
+"pays": "Royaume-Uni",
+"sub": "Equity Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HAS.L",
+"name": "Hays",
+"sym": "HAS",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "HTWS.L",
+"name": "Helios Towers",
+"sym": "HTWS",
+"pays": "Royaume-Uni",
+"sub": "Telecomms",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "HFEL.L",
+"name": "Henderson Far East Income",
+"sym": "HFEL",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HSL.L",
+"name": "Henderson Smaller Companies Investment Trust",
+"sym": "HSL",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HRI.L",
+"name": "Herald Investment Trust",
+"sym": "HRI",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HGT.L",
+"name": "Hg Capital Trust",
+"sym": "HGT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HICL.L",
+"name": "HICL Infrastructure Company",
+"sym": "HICL",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HIK.L",
+"name": "Hikma Pharmaceuticals",
+"sym": "HIK",
+"pays": "Royaume-Uni",
+"sub": "Pharmaceuticals and Biotechnology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "HILS.L",
+"name": "Hill & Smith",
+"sym": "HILS",
+"pays": "Royaume-Uni",
+"sub": "Industrial Engineering",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "HFG.L",
+"name": "Hilton Food Group",
+"sym": "HFG",
+"pays": "Royaume-Uni",
+"sub": "Food Producers",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "HOC.L",
+"name": "Hochschild Mining",
+"sym": "HOC",
+"pays": "Royaume-Uni",
+"sub": "Basic Resources",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "BOWL.L",
+"name": "Hollywood Bowl Group",
+"sym": "BOWL",
+"pays": "Royaume-Uni",
+"sub": "Travel and leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "HTG.L",
+"name": "Hunting",
+"sym": "HTG",
+"pays": "Royaume-Uni",
+"sub": "Oil, Gas and Coal",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "ICGT.L",
+"name": "ICG Enterprise Trust",
+"sym": "ICGT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "INCH.L",
+"name": "Inchcape",
+"sym": "INCH",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "IHP.L",
+"name": "IntegraFin Holdings",
+"sym": "IHP",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "INPP.L",
+"name": "International Public Partnerships",
+"sym": "INPP",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "IWG.L",
+"name": "International Workplace Group",
+"sym": "IWG",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "IAD.L",
+"name": "Invesco Asia Dragon Trust",
+"sym": "IAD",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "IGET.L",
+"name": "Invesco Global Equity Income Trust",
+"sym": "IGET",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "IPO.L",
+"name": "IP Group",
+"sym": "IPO",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ITV.L",
+"name": "ITV",
+"sym": "ITV",
+"pays": "Royaume-Uni",
+"sub": "Media",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "JMAT.L",
+"name": "Johnson Matthey",
+"sym": "JMAT",
+"pays": "Royaume-Uni",
+"sub": "Chemicals",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "JSG.L",
+"name": "Johnson Service Group",
+"sym": "JSG",
+"pays": "Royaume-Uni",
+"sub": "Industrial Support Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "JAM.L",
+"name": "JPMorgan American Investment Trust",
+"sym": "JAM",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "JCH.L",
+"name": "JPMorgan Claverhouse Investment Trust",
+"sym": "JCH",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "JEMI.L",
+"name": "JPMorgan Emerging Markets Dividend Income",
+"sym": "JEMI",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "JMGI.L",
+"name": "JPMorgan Emerging Markets Growth & Income",
+"sym": "JMGI",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "JEDT.L",
+"name": "JPMorgan European Discovery",
+"sym": "JEDT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "JEGI.L",
+"name": "JPMorgan European Growth & Income",
+"sym": "JEGI",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "JGGI.L",
+"name": "JPMorgan Global Growth & Income",
+"sym": "JGGI",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "JFJ.L",
+"name": "JPMorgan Japanese Investment Trust",
+"sym": "JFJ",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "JUP.L",
+"name": "Jupiter Fund Management",
+"sym": "JUP",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "KNOS.L",
+"name": "Kainos",
+"sym": "KNOS",
+"pays": "Royaume-Uni",
+"sub": "Software & Computer Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "KLR.L",
+"name": "Keller Group",
+"sym": "KLR",
+"pays": "Royaume-Uni",
+"sub": "Construction & Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "KIE.L",
+"name": "Kier Group",
+"sym": "KIE",
+"pays": "Royaume-Uni",
+"sub": "Construction & Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "LRE.L",
+"name": "Lancashire Holdings",
+"sym": "LRE",
+"pays": "Royaume-Uni",
+"sub": "Nonlife Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "LWDB.L",
+"name": "Law Debenture",
+"sym": "LWDB",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "EMG.L",
+"name": "Man Group",
+"sym": "EMG",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "MEGP.L",
+"name": "ME Group International",
+"sym": "MEGP",
+"pays": "Royaume-Uni",
+"sub": "Leisure Goods",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "MRC.L",
+"name": "Mercantile Investment Trust",
+"sym": "MRC",
+"pays": "Royaume-Uni",
+"sub": "Collective Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "MRCH.L",
+"name": "Merchants Trust",
+"sym": "MRCH",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "MNO.L",
+"name": "Meridian Mining",
+"sym": "MNO",
+"pays": "Royaume-Uni",
+"sub": "Industrial Metals and Mining",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "MTRO.L",
+"name": "Metro Bank",
+"sym": "MTRO",
+"pays": "Royaume-Uni",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PAGE.L",
+"name": "Michael Page",
+"sym": "PAGE",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "MAB.L",
+"name": "Mitchells & Butlers",
+"sym": "MAB",
+"pays": "Royaume-Uni",
+"sub": "Travel & Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "MTO.L",
+"name": "Mitie",
+"sym": "MTO",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "GROW.L",
+"name": "Molten Ventures",
+"sym": "GROW",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "MNDI.L",
+"name": "Mondi",
+"sym": "MNDI",
+"pays": "Royaume-Uni",
+"sub": "Containers & packaging",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "MNKS.L",
+"name": "Monks Investment Trust",
+"sym": "MNKS",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "MONY.L",
+"name": "MONY Group",
+"sym": "MONY",
+"pays": "Royaume-Uni",
+"sub": "Media",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "MOON.L",
+"name": "Moonpig",
+"sym": "MOON",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "MGAM.L",
+"name": "Morgan Advanced Materials",
+"sym": "MGAM",
+"pays": "Royaume-Uni",
+"sub": "Electronic & Electrical Equipment",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "MGNS.L",
+"name": "Morgan Sindall Group",
+"sym": "MGNS",
+"pays": "Royaume-Uni",
+"sub": "Construction & Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "MUT.L",
+"name": "Murray Income Trust",
+"sym": "MUT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "MYI.L",
+"name": "Murray International Trust",
+"sym": "MYI",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "NCC.L",
+"name": "NCC Group",
+"sym": "NCC",
+"pays": "Royaume-Uni",
+"sub": "Software and Computer Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "NBPE.L",
+"name": "Neuberger Private Equity Partners",
+"sym": "NBPE",
+"pays": "Royaume-Uni",
+"sub": "Collective Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "N91.L",
+"name": "Ninety One",
+"sym": "N91",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "NAIT.L",
+"name": "North American Income Trust",
+"sym": "NAIT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "NAS.L",
+"name": "North Atlantic Smaller Companies Investment Trust",
+"sym": "NAS",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "OCI.L",
+"name": "Oakley Capital Investments",
+"sym": "OCI",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "OCDO.L",
+"name": "Ocado Group",
+"sym": "OCDO",
+"pays": "Royaume-Uni",
+"sub": "Food & drug retailers",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "OSB.L",
+"name": "OSB Group",
+"sym": "OSB",
+"pays": "Royaume-Uni",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "OXB.L",
+"name": "Oxford Biomedica",
+"sym": "OXB",
+"pays": "Royaume-Uni",
+"sub": "Pharmaceuticals and Biotechnology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "OXIG.L",
+"name": "Oxford Instruments",
+"sym": "OXIG",
+"pays": "Royaume-Uni",
+"sub": "Electronic & Electrical Equipment",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "ONT.L",
+"name": "Oxford Nanopore Technologies",
+"sym": "ONT",
+"pays": "Royaume-Uni",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "PHI.L",
+"name": "Pacific Horizon Investment Trust",
+"sym": "PHI",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PAF.L",
+"name": "Pan African Resources",
+"sym": "PAF",
+"pays": "Royaume-Uni",
+"sub": "Precious Metals and Mining",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "PINT.L",
+"name": "Pantheon Infrastructure",
+"sym": "PINT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PIN.L",
+"name": "Pantheon International",
+"sym": "PIN",
+"pays": "Royaume-Uni",
+"sub": "Equity Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PAG.L",
+"name": "Paragon Banking Group",
+"sym": "PAG",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PEY.L",
+"name": "Partners Group Private Equity",
+"sym": "PEY",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PPET.L",
+"name": "Patria Private Equity Trust",
+"sym": "PPET",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PNN.L",
+"name": "Pennon Group",
+"sym": "PNN",
+"pays": "Royaume-Uni",
+"sub": "Gas, Water & Multiutilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "PSN.L",
+"name": "Persimmon",
+"sym": "PSN",
+"pays": "Royaume-Uni",
+"sub": "Household goods & home construction",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "PNL.L",
+"name": "Personal Assets Trust",
+"sym": "PNL",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PETS.L",
+"name": "Pets at Home",
+"sym": "PETS",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "PTEC.L",
+"name": "Playtech",
+"sym": "PTEC",
+"pays": "Royaume-Uni",
+"sub": "Software & Computer Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "PLUS.L",
+"name": "Plus500",
+"sym": "PLUS",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PCGH.L",
+"name": "Polar Capital Global Healthcare Trust",
+"sym": "PCGH",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "POLN.L",
+"name": "Pollen Street Group",
+"sym": "POLN",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PPH.L",
+"name": "PPHE Hotel Group",
+"sym": "PPH",
+"pays": "Royaume-Uni",
+"sub": "Travel and Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "PFD.L",
+"name": "Premier Foods",
+"sym": "PFD",
+"pays": "Royaume-Uni",
+"sub": "Food & Drug Retailers",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "PHP.L",
+"name": "Primary Health Properties",
+"sym": "PHP",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PRN.L",
+"name": "Princes Group",
+"sym": "PRN",
+"pays": "Royaume-Uni",
+"sub": "Food and drink",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "QQ.L",
+"name": "Qinetiq",
+"sym": "QQ",
+"pays": "Royaume-Uni",
+"sub": "Aerospace & Defence",
+"cat": "defense",
+"idx": "Europe"
+},
+{
+"tk": "QLT.L",
+"name": "Quilter",
+"sym": "QLT",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "RNK.L",
+"name": "Rank Group",
+"sym": "RNK",
+"pays": "Royaume-Uni",
+"sub": "Travel and Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "RPI.L",
+"name": "Raspberry Pi Holdings",
+"sym": "RPI",
+"pays": "Royaume-Uni",
+"sub": "Technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "RAT.L",
+"name": "Rathbones",
+"sym": "RAT",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "RSW.L",
+"name": "Renishaw",
+"sym": "RSW",
+"pays": "Royaume-Uni",
+"sub": "Electronic & Electrical Equipment",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "RHIM.L",
+"name": "RHI Magnesita",
+"sym": "RHIM",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "RMV.L",
+"name": "Rightmove",
+"sym": "RMV",
+"pays": "Royaume-Uni",
+"sub": "Media",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "RCP.L",
+"name": "RIT Capital Partners",
+"sym": "RCP",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ROSE.L",
+"name": "Rosebank Industries",
+"sym": "ROSE",
+"pays": "Royaume-Uni",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "ROR.L",
+"name": "Rotork",
+"sym": "ROR",
+"pays": "Royaume-Uni",
+"sub": "Industrial Engineering",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "RS1.L",
+"name": "RS Group",
+"sym": "RS1",
+"pays": "Royaume-Uni",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "RTW.L",
+"name": "RTW Biotech Opportunities",
+"sym": "RTW",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "RICA.L",
+"name": "Ruffer Investment Company",
+"sym": "RICA",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SAFE.L",
+"name": "Safestore",
+"sym": "SAFE",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SAGA.L",
+"name": "Saga",
+"sym": "SAGA",
+"pays": "Royaume-Uni",
+"sub": "Travel and Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "SVS.L",
+"name": "Savills",
+"sym": "SVS",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment & Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "MNTN.L",
+"name": "Schiehallion Fund",
+"sym": "MNTN",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ATR.L",
+"name": "Schroder Asian Total Return Investment Company",
+"sym": "ATR",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SDP.L",
+"name": "Schroder AsiaPacific Fund",
+"sym": "SDP",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SOI.L",
+"name": "Schroder Oriental Income Fund",
+"sym": "SOI",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SAIN.L",
+"name": "Scottish American Investment Company",
+"sym": "SAIN",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SEIT.L",
+"name": "SDCL Efficiency Income Trust",
+"sym": "SEIT",
+"pays": "Royaume-Uni",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "SEQI.L",
+"name": "Sequoia Economic Infrastructure Income Fund",
+"sym": "SEQI",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SSIT.L",
+"name": "Seraphim Space Investment Trust",
+"sym": "SSIT",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SRP.L",
+"name": "Serco",
+"sym": "SRP",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "SHC.L",
+"name": "Shaftesbury Capital",
+"sym": "SHC",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SHAW.L",
+"name": "Shawbrook Bank",
+"sym": "SHAW",
+"pays": "Royaume-Uni",
+"sub": "Banking",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SRE.L",
+"name": "Sirius Real Estate",
+"sym": "SRE",
+"pays": "Royaume-Uni",
+"sub": "Real Estate",
+"cat": "immobilier",
+"idx": "Europe"
+},
+{
+"tk": "SCT.L",
+"name": "Softcat",
+"sym": "SCT",
+"pays": "Royaume-Uni",
+"sub": "Software & Computer Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "SSPG.L",
+"name": "SSP Group",
+"sym": "SSPG",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "SUPR.L",
+"name": "Supermarket Income REIT",
+"sym": "SUPR",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SYNC.L",
+"name": "Syncona",
+"sym": "SYNC",
+"pays": "Royaume-Uni",
+"sub": "Pharmaceuticals & Biotechnology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "THRL.L",
+"name": "Target Healthcare REIT",
+"sym": "THRL",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "TATE.L",
+"name": "Tate & Lyle",
+"sym": "TATE",
+"pays": "Royaume-Uni",
+"sub": "Food Producers",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "TW.L",
+"name": "Taylor Wimpey",
+"sym": "TW",
+"pays": "Royaume-Uni",
+"sub": "Household goods & home construction",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "TBCG.L",
+"name": "TBC Bank",
+"sym": "TBCG",
+"pays": "Royaume-Uni",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "TEP.L",
+"name": "Telecom Plus",
+"sym": "TEP",
+"pays": "Royaume-Uni",
+"sub": "Telecomms",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "TMPL.L",
+"name": "Temple Bar Investment Trust",
+"sym": "TMPL",
+"pays": "Royaume-Uni",
+"sub": "Collective Investments",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "TEM.L",
+"name": "Templeton Emerging Markets Investment Trust",
+"sym": "TEM",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "TRIG.L",
+"name": "The Renewables Infrastructure Group",
+"sym": "TRIG",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "THG.L",
+"name": "THG",
+"sym": "THG",
+"pays": "Royaume-Uni",
+"sub": "Personal Products",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "TCAP.L",
+"name": "TP ICAP",
+"sym": "TCAP",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "TRN.L",
+"name": "Trainline",
+"sym": "TRN",
+"pays": "Royaume-Uni",
+"sub": "Industrial Transportation",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "TPK.L",
+"name": "Travis Perkins",
+"sym": "TPK",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "TRY.L",
+"name": "TR Property Investment Trust",
+"sym": "TRY",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "TRST.L",
+"name": "Trustpilot",
+"sym": "TRST",
+"pays": "Royaume-Uni",
+"sub": "Technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "TFIF.L",
+"name": "Twentyfour Income Fund",
+"sym": "TFIF",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "UTG.L",
+"name": "Unite Group",
+"sym": "UTG",
+"pays": "Royaume-Uni",
+"sub": "Real estate investment trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "UEM.L",
+"name": "Utilico Emerging Markets",
+"sym": "UEM",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "VSVS.L",
+"name": "Vesuvius",
+"sym": "VSVS",
+"pays": "Royaume-Uni",
+"sub": "General Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "VCT.L",
+"name": "Victrex",
+"sym": "VCT",
+"pays": "Royaume-Uni",
+"sub": "Chemicals",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "VEIL.L",
+"name": "Vietnam Enterprise Investments",
+"sym": "VEIL",
+"pays": "Royaume-Uni",
+"sub": "General Financial",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "VOF.L",
+"name": "VinaCapital Vietnam Opportunity Fund",
+"sym": "VOF",
+"pays": "Royaume-Uni",
+"sub": "General Financial",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "VTY.L",
+"name": "Vistry Group",
+"sym": "VTY",
+"pays": "Royaume-Uni",
+"sub": "Home Construction",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "VLX.L",
+"name": "Volex",
+"sym": "VLX",
+"pays": "Royaume-Uni",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "FAN.L",
+"name": "Volution Group",
+"sym": "FAN",
+"pays": "Royaume-Uni",
+"sub": "Construction & Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "WOSG.L",
+"name": "Watches of Switzerland",
+"sym": "WOSG",
+"pays": "Royaume-Uni",
+"sub": "Personal Goods",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "JDW.L",
+"name": "Wetherspoons",
+"sym": "JDW",
+"pays": "Royaume-Uni",
+"sub": "Travel & Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "SMWH.L",
+"name": "WHSmith",
+"sym": "SMWH",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "WIX.L",
+"name": "Wickes",
+"sym": "WIX",
+"pays": "Royaume-Uni",
+"sub": "Retailers",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "WIZZ.L",
+"name": "Wizz Air",
+"sym": "WIZZ",
+"pays": "Royaume-Uni",
+"sub": "Travel & Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "WKP.L",
+"name": "Workspace Group",
+"sym": "WKP",
+"pays": "Royaume-Uni",
+"sub": "Real Estate Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "WWH.L",
+"name": "Worldwide Healthcare Trust",
+"sym": "WWH",
+"pays": "Royaume-Uni",
+"sub": "Investment Trusts",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "XPP.L",
+"name": "XP Power",
+"sym": "XPP",
+"pays": "Royaume-Uni",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "XPS.L",
+"name": "XPS Pensions",
+"sym": "XPS",
+"pays": "Royaume-Uni",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "YNGA.L",
+"name": "Young's",
+"sym": "YNGA",
+"pays": "Royaume-Uni",
+"sub": "Travel and Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "ZIG.L",
+"name": "Zigup",
+"sym": "ZIG",
+"pays": "Royaume-Uni",
+"sub": "Support Services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "ROP.SW",
+"name": "Roche Holding AG",
+"sym": "ROP",
+"pays": "Suisse",
+"sub": "Health care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "SREN.SW",
+"name": "Swiss Reinsurance Company Ltd",
+"sym": "SREN",
+"pays": "Suisse",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SDZ.SW",
+"name": "Sandoz",
+"sym": "SDZ",
+"pays": "Suisse",
+"sub": "Healthcare",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "GIVN.SW",
+"name": "Givaudan SA",
+"sym": "GIVN",
+"pays": "Suisse",
+"sub": "Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "ALC.SW",
+"name": "Alcon Inc",
+"sym": "ALC",
+"pays": "Suisse",
+"sub": "Health care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "AMRZ.SW",
+"name": "Amrize AG",
+"sym": "AMRZ",
+"pays": "Suisse",
+"sub": "Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "SLHN.SW",
+"name": "Swiss Life Holding AG",
+"sym": "SLHN",
+"pays": "Suisse",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "GALD.SW",
+"name": "Galderma",
+"sym": "GALD",
+"pays": "Suisse",
+"sub": "Healthcare",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "GEBN.SW",
+"name": "Geberit AG",
+"sym": "GEBN",
+"pays": "Suisse",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "PGHN.SW",
+"name": "Partners Group Holding AG",
+"sym": "PGHN",
+"pays": "Suisse",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "LOGN.SW",
+"name": "Logitech International SA",
+"sym": "LOGN",
+"pays": "Suisse",
+"sub": "Information technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "ABN.AS",
+"name": "ABN AMRO",
+"sym": "ABN",
+"pays": "Pays-Bas",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "AGN.AS",
+"name": "Aegon",
+"sym": "AGN",
+"pays": "Pays-Bas",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "AKZA.AS",
+"name": "AkzoNobel",
+"sym": "AKZA",
+"pays": "Pays-Bas",
+"sub": "Basic Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "ASRNL.AS",
+"name": "ASR Nederland",
+"sym": "ASRNL",
+"pays": "Pays-Bas",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "DSFIR.AS",
+"name": "DSM Firmenich AG",
+"sym": "DSFIR",
+"pays": "Pays-Bas",
+"sub": "Consumer Staples",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "EXO.AS",
+"name": "Exor",
+"sym": "EXO",
+"pays": "Pays-Bas",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "IMCD.AS",
+"name": "IMCD",
+"sym": "IMCD",
+"pays": "Pays-Bas",
+"sub": "Basic Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "KPN.AS",
+"name": "KPN",
+"sym": "KPN",
+"pays": "Pays-Bas",
+"sub": "Telecommunications",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "NN.AS",
+"name": "NN Group",
+"sym": "NN",
+"pays": "Pays-Bas",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "PHIA.AS",
+"name": "Philips",
+"sym": "PHIA",
+"pays": "Pays-Bas",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "PRX.AS",
+"name": "Prosus",
+"sym": "PRX",
+"pays": "Pays-Bas",
+"sub": "Technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "RAND.AS",
+"name": "Randstad",
+"sym": "RAND",
+"pays": "Pays-Bas",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "REN.AS",
+"name": "RELX",
+"sym": "REN",
+"pays": "Pays-Bas",
+"sub": "Consumer Discretionary",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "SHELL.AS",
+"name": "Shell plc",
+"sym": "SHELL",
+"pays": "Pays-Bas",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "UMG.AS",
+"name": "Universal Music Group",
+"sym": "UMG",
+"pays": "Pays-Bas",
+"sub": "Consumer Discretionary",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "UNA.AS",
+"name": "Unilever",
+"sym": "UNA",
+"pays": "Pays-Bas",
+"sub": "Consumer Staples",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "ACS.MC",
+"name": "ACS",
+"sym": "ACS",
+"pays": "Espagne",
+"sub": "Construction",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "ACX.MC",
+"name": "Acerinox",
+"sym": "ACX",
+"pays": "Espagne",
+"sub": "Steel",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "AMS.MC",
+"name": "Amadeus IT Group",
+"sym": "AMS",
+"pays": "Espagne",
+"sub": "Tourism",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "ANA.MC",
+"name": "Acciona",
+"sym": "ANA",
+"pays": "Espagne",
+"sub": "Construction",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "ANE.MC",
+"name": "Acciona Energía",
+"sym": "ANE",
+"pays": "Espagne",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "BBVA.MC",
+"name": "BBVA",
+"sym": "BBVA",
+"pays": "Espagne",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BKT.MC",
+"name": "Bankinter",
+"sym": "BKT",
+"pays": "Espagne",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "CABK.MC",
+"name": "CaixaBank",
+"sym": "CABK",
+"pays": "Espagne",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "CLNX.MC",
+"name": "Cellnex Telecom",
+"sym": "CLNX",
+"pays": "Espagne",
+"sub": "Telecommunications",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "COL.MC",
+"name": "Inmobiliaria Colonial",
+"sym": "COL",
+"pays": "Espagne",
+"sub": "Real Estate",
+"cat": "immobilier",
+"idx": "Europe"
+},
+{
+"tk": "AENA.MC",
+"name": "AENA",
+"sym": "AENA",
+"pays": "Espagne",
+"sub": "Aviation",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "ELE.MC",
+"name": "Endesa",
+"sym": "ELE",
+"pays": "Espagne",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "ENG.MC",
+"name": "Enagás",
+"sym": "ENG",
+"pays": "Espagne",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "FDR.MC",
+"name": "Fluidra",
+"sym": "FDR",
+"pays": "Espagne",
+"sub": "Manufacturing",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "FER.MC",
+"name": "Ferrovial",
+"sym": "FER",
+"pays": "Espagne",
+"sub": "Infrastructure",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "GRF.MC",
+"name": "Grifols",
+"sym": "GRF",
+"pays": "Espagne",
+"sub": "Pharmaceuticals",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "IAG.MC",
+"name": "International Airlines Group",
+"sym": "IAG",
+"pays": "Espagne",
+"sub": "Aviation",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "IDR.MC",
+"name": "Indra",
+"sym": "IDR",
+"pays": "Espagne",
+"sub": "Information Technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "LOG.MC",
+"name": "Logista",
+"sym": "LOG",
+"pays": "Espagne",
+"sub": "Logistics",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "MAP.MC",
+"name": "Mapfre",
+"sym": "MAP",
+"pays": "Espagne",
+"sub": "Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "MRL.MC",
+"name": "Merlin Properties",
+"sym": "MRL",
+"pays": "Espagne",
+"sub": "Real Estate",
+"cat": "immobilier",
+"idx": "Europe"
+},
+{
+"tk": "MTS.MC",
+"name": "ArcelorMittal",
+"sym": "MTS",
+"pays": "Espagne",
+"sub": "Steel",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "NTGY.MC",
+"name": "Naturgy",
+"sym": "NTGY",
+"pays": "Espagne",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "PUIG.MC",
+"name": "Puig",
+"sym": "PUIG",
+"pays": "Espagne",
+"sub": "Clothes and Cosmetics",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "RED.MC",
+"name": "Redeia Corporación",
+"sym": "RED",
+"pays": "Espagne",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "ROVI.MC",
+"name": "Laboratorios Rovi",
+"sym": "ROVI",
+"pays": "Espagne",
+"sub": "Pharmaceuticals",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "SAB.MC",
+"name": "Banco Sabadell",
+"sym": "SAB",
+"pays": "Espagne",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SCYR.MC",
+"name": "Sacyr",
+"sym": "SCYR",
+"pays": "Espagne",
+"sub": "Construction",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "SLR.MC",
+"name": "Solaria",
+"sym": "SLR",
+"pays": "Espagne",
+"sub": "Solar Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "TEF.MC",
+"name": "Telefónica",
+"sym": "TEF",
+"pays": "Espagne",
+"sub": "Telecommunications",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "UNI.MC",
+"name": "Unicaja",
+"sym": "UNI",
+"pays": "Espagne",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "A2A.MI",
+"name": "A2A",
+"sym": "A2A",
+"pays": "Italie",
+"sub": "Utilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "AMP.MI",
+"name": "Amplifon",
+"sym": "AMP",
+"pays": "Italie",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "AVIO.MI",
+"name": "Avio",
+"sym": "AVIO",
+"pays": "Italie",
+"sub": "Aerospace",
+"cat": "defense",
+"idx": "Europe"
+},
+{
+"tk": "AZM.MI",
+"name": "Azimut",
+"sym": "AZM",
+"pays": "Italie",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BGN.MI",
+"name": "Banca Generali",
+"sym": "BGN",
+"pays": "Italie",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BMED.MI",
+"name": "Banca Mediolanum",
+"sym": "BMED",
+"pays": "Italie",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BMPS.MI",
+"name": "Banca Monte dei Paschi di Siena",
+"sym": "BMPS",
+"pays": "Italie",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BAMI.MI",
+"name": "Banco BPM",
+"sym": "BAMI",
+"pays": "Italie",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BPE.MI",
+"name": "BPER Banca",
+"sym": "BPE",
+"pays": "Italie",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "BZU.MI",
+"name": "Buzzi",
+"sym": "BZU",
+"pays": "Italie",
+"sub": "Construction and Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "CPR.MI",
+"name": "Campari",
+"sym": "CPR",
+"pays": "Italie",
+"sub": "Food, Beverage and Tobacco",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "FCT.MI",
+"name": "Fincantieri",
+"sym": "FCT",
+"pays": "Italie",
+"sub": "Shipbuilding",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "FBK.MI",
+"name": "FinecoBank",
+"sym": "FBK",
+"pays": "Italie",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "G.MI",
+"name": "Generali",
+"sym": "G",
+"pays": "Italie",
+"sub": "Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HER.MI",
+"name": "Hera",
+"sym": "HER",
+"pays": "Italie",
+"sub": "Utilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "INW.MI",
+"name": "INWIT",
+"sym": "INW",
+"pays": "Italie",
+"sub": "Telecommunications",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "IG.MI",
+"name": "Italgas",
+"sym": "IG",
+"pays": "Italie",
+"sub": "Utilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "LTMC.MI",
+"name": "Lottomatica Group",
+"sym": "LTMC",
+"pays": "Italie",
+"sub": "Gambling",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "MB.MI",
+"name": "Mediobanca",
+"sym": "MB",
+"pays": "Italie",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "NEXI.MI",
+"name": "Nexi",
+"sym": "NEXI",
+"pays": "Italie",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "PIRC.MI",
+"name": "Pirelli & C.",
+"sym": "PIRC",
+"pays": "Italie",
+"sub": "Automobiles and Parts",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "PST.MI",
+"name": "Poste italiane",
+"sym": "PST",
+"pays": "Italie",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SPM.MI",
+"name": "Saipem",
+"sym": "SPM",
+"pays": "Italie",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "SRG.MI",
+"name": "Snam",
+"sym": "SRG",
+"pays": "Italie",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "STLAM.MI",
+"name": "Stellantis",
+"sym": "STLAM",
+"pays": "Italie",
+"sub": "Automobiles and Parts",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "STMMI.MI",
+"name": "STMicroelectronics",
+"sym": "STMMI",
+"pays": "Italie",
+"sub": "Technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "TPRO.MI",
+"name": "Technoprobe",
+"sym": "TPRO",
+"pays": "Italie",
+"sub": "Technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "TIT.MI",
+"name": "Telecom Italia",
+"sym": "TIT",
+"pays": "Italie",
+"sub": "Telecommunications",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "TEN.MI",
+"name": "Tenaris",
+"sym": "TEN",
+"pays": "Italie",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "UNI.MI",
+"name": "Unipol",
+"sym": "UNI",
+"pays": "Italie",
+"sub": "Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ABB.ST",
+"name": "ABB Ltd",
+"sym": "ABB",
+"pays": "Suède",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "ADDT-B.ST",
+"name": "Addtech B",
+"sym": "ADDT-B",
+"pays": "Suède",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "ALFA.ST",
+"name": "Alfa Laval",
+"sym": "ALFA",
+"pays": "Suède",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "ASSA-B.ST",
+"name": "Assa Abloy B",
+"sym": "ASSA-B",
+"pays": "Suède",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "AZN.ST",
+"name": "AstraZeneca",
+"sym": "AZN",
+"pays": "Suède",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "EPI-A.ST",
+"name": "Epiroc A",
+"sym": "EPI-A",
+"pays": "Suède",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "EQT.ST",
+"name": "EQT",
+"sym": "EQT",
+"pays": "Suède",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ESSITY-B.ST",
+"name": "Essity B",
+"sym": "ESSITY-B",
+"pays": "Suède",
+"sub": "Consumer Staples",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "EVO.ST",
+"name": "Evolution",
+"sym": "EVO",
+"pays": "Suède",
+"sub": "Consumer Discretionary",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "SHB-A.ST",
+"name": "Handelsbanken A",
+"sym": "SHB-A",
+"pays": "Suède",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "HM-B.ST",
+"name": "Hennes & Mauritz B",
+"sym": "HM-B",
+"pays": "Suède",
+"sub": "Consumer Discretionary",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "HEXA-B.ST",
+"name": "Hexagon B",
+"sym": "HEXA-B",
+"pays": "Suède",
+"sub": "Information Technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "INDU-C.ST",
+"name": "Industrivärden C",
+"sym": "INDU-C",
+"pays": "Suède",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "INVE-B.ST",
+"name": "Investor B",
+"sym": "INVE-B",
+"pays": "Suède",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "LIFCO-B.ST",
+"name": "Lifco B",
+"sym": "LIFCO-B",
+"pays": "Suède",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "NIBE-B.ST",
+"name": "Nibe Industrier B",
+"sym": "NIBE-B",
+"pays": "Suède",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "NDA-SE.ST",
+"name": "Nordea Bank Abp",
+"sym": "NDA-SE",
+"pays": "Suède",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SCA-B.ST",
+"name": "SCA B",
+"sym": "SCA-B",
+"pays": "Suède",
+"sub": "Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "SEB-A.ST",
+"name": "SEB A",
+"sym": "SEB-A",
+"pays": "Suède",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SKA-B.ST",
+"name": "Skanska B",
+"sym": "SKA-B",
+"pays": "Suède",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "SKF-B.ST",
+"name": "SKF B",
+"sym": "SKF-B",
+"pays": "Suède",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "SWED-A.ST",
+"name": "Swedbank A",
+"sym": "SWED-A",
+"pays": "Suède",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "TEL2-B.ST",
+"name": "Tele2 B",
+"sym": "TEL2-B",
+"pays": "Suède",
+"sub": "Communication Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "TELIA.ST",
+"name": "Telia Company",
+"sym": "TELIA",
+"pays": "Suède",
+"sub": "Communication Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "VOLV-B.ST",
+"name": "Volvo B",
+"sym": "VOLV-B",
+"pays": "Suède",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "MAERSK-A.CO",
+"name": "A.P. Møller-Mærsk (class A)",
+"sym": "MAERSK A",
+"pays": "Danemark",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "MAERSK-B.CO",
+"name": "A.P. Møller-Mærsk (class B)",
+"sym": "MAERSK B",
+"pays": "Danemark",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "ALSYDB.CO",
+"name": "AL Sydbank",
+"sym": "ALSYDB",
+"pays": "Danemark",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "AMBU-B.CO",
+"name": "Ambu",
+"sym": "AMBU B",
+"pays": "Danemark",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "CARL-B.CO",
+"name": "Carlsberg Group",
+"sym": "CARL B",
+"pays": "Danemark",
+"sub": "Food, Beverage and Tobacco",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "COLO-B.CO",
+"name": "Coloplast",
+"sym": "COLO B",
+"pays": "Danemark",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "DANSKE.CO",
+"name": "Danske Bank",
+"sym": "DANSKE",
+"pays": "Danemark",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "DEMANT.CO",
+"name": "Demant",
+"sym": "DEMANT",
+"pays": "Danemark",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "DSV.CO",
+"name": "DSV",
+"sym": "DSV",
+"pays": "Danemark",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "FLS.CO",
+"name": "FLSmidth & Co.",
+"sym": "FLS",
+"pays": "Danemark",
+"sub": "Construction and Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "GMAB.CO",
+"name": "Genmab",
+"sym": "GMAB",
+"pays": "Danemark",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "GN.CO",
+"name": "GN Store Nord",
+"sym": "GN",
+"pays": "Danemark",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "ISS.CO",
+"name": "ISS",
+"sym": "ISS",
+"pays": "Danemark",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "JYSK.CO",
+"name": "Jyske Bank",
+"sym": "JYSK",
+"pays": "Danemark",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "NKT.CO",
+"name": "NKT",
+"sym": "NKT",
+"pays": "Danemark",
+"sub": "Industrial Goods and Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "NDA.CO",
+"name": "Nordea Bank Abp",
+"sym": "NDA",
+"pays": "Danemark",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "NSIS-B.CO",
+"name": "Novonesis",
+"sym": "NSIS B",
+"pays": "Danemark",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "PNDORA.CO",
+"name": "Pandora",
+"sym": "PNDORA",
+"pays": "Danemark",
+"sub": "Consumer Products and Services",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "ROCK-B.CO",
+"name": "Rockwool International",
+"sym": "ROCK B",
+"pays": "Danemark",
+"sub": "Construction and Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "RBREW.CO",
+"name": "Royal Unibrew",
+"sym": "RBREW",
+"pays": "Danemark",
+"sub": "Food, Beverage and Tobacco",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "TRYG.CO",
+"name": "Tryg",
+"sym": "TRYG",
+"pays": "Danemark",
+"sub": "Insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ZEAL.CO",
+"name": "Zealand Pharma",
+"sym": "ZEAL",
+"pays": "Danemark",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "ELISA.HE",
+"name": "Elisa",
+"sym": "ELISA",
+"pays": "Finlande",
+"sub": "Communication Services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "HIAB.HE",
+"name": "Hiab",
+"sym": "HIAB",
+"pays": "Finlande",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "HUH1V.HE",
+"name": "Huhtamäki",
+"sym": "HUH1V",
+"pays": "Finlande",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "KALMAR.HE",
+"name": "Kalmar  B",
+"sym": "KALMAR",
+"pays": "Finlande",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "KEMIRA.HE",
+"name": "Kemira",
+"sym": "KEMIRA",
+"pays": "Finlande",
+"sub": "Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "KESKOB.HE",
+"name": "Kesko B",
+"sym": "KESKOB",
+"pays": "Finlande",
+"sub": "Consumer Staples",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "KOJAMO.HE",
+"name": "Kojamo",
+"sym": "KOJAMO",
+"pays": "Finlande",
+"sub": "Real Estate",
+"cat": "immobilier",
+"idx": "Europe"
+},
+{
+"tk": "KCR.HE",
+"name": "Konecranes",
+"sym": "KCR",
+"pays": "Finlande",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "MANTA.HE",
+"name": "Mandatum",
+"sym": "MANTA",
+"pays": "Finlande",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "METSO.HE",
+"name": "Metso",
+"sym": "METSO",
+"pays": "Finlande",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "NESTE.HE",
+"name": "Neste",
+"sym": "NESTE",
+"pays": "Finlande",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "TYRES.HE",
+"name": "Nokian Tyres",
+"sym": "TYRES",
+"pays": "Finlande",
+"sub": "Consumer Discretionary",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "NDA-FI.HE",
+"name": "Nordea",
+"sym": "NDA-FI",
+"pays": "Finlande",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "ORNBV.HE",
+"name": "Orion",
+"sym": "ORNBV",
+"pays": "Finlande",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "OUT1V.HE",
+"name": "Outokumpu",
+"sym": "OUT1V",
+"pays": "Finlande",
+"sub": "Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "QTCOM.HE",
+"name": "Qt Group",
+"sym": "QTCOM",
+"pays": "Finlande",
+"sub": "Information Technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "SAMPO.HE",
+"name": "Sampo A",
+"sym": "SAMPO",
+"pays": "Finlande",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "STERV.HE",
+"name": "Stora Enso R",
+"sym": "STERV",
+"pays": "Finlande",
+"sub": "Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "TIETO.HE",
+"name": "TietoEVRY",
+"sym": "TIETO",
+"pays": "Finlande",
+"sub": "Information Technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "UPM.HE",
+"name": "UPM-Kymmene",
+"sym": "UPM",
+"pays": "Finlande",
+"sub": "Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "VALMT.HE",
+"name": "Valmet",
+"sym": "VALMT",
+"pays": "Finlande",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "WRT1V.HE",
+"name": "Wärtsilä",
+"sym": "WRT1V",
+"pays": "Finlande",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "BWLPG.OL",
+"name": "BW LPG",
+"sym": "BWLPG",
+"pays": "Norvège",
+"sub": "marine transportation",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "DNB.OL",
+"name": "DNB Bank",
+"sym": "DNB",
+"pays": "Norvège",
+"sub": "banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "FRO.OL",
+"name": "Frontline",
+"sym": "FRO",
+"pays": "Norvège",
+"sub": "marine transportation",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "GJF.OL",
+"name": "Gjensidige Forsikring",
+"sym": "GJF",
+"pays": "Norvège",
+"sub": "full line insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "GOGL.OL",
+"name": "Golden Ocean Group",
+"sym": "GOGL",
+"pays": "Norvège",
+"sub": "marine transportation",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "HAFNI.OL",
+"name": "Hafnia Limited",
+"sym": "HAFNI",
+"pays": "Norvège",
+"sub": "marine transportation",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "HAUTO.OL",
+"name": "Höegh Autoliners ASA",
+"sym": "HAUTO",
+"pays": "Norvège",
+"sub": "marine transportation",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "MPCC.OL",
+"name": "MPC Container Ships",
+"sym": "MPCC",
+"pays": "Norvège",
+"sub": "marine transportation",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "NOD.OL",
+"name": "Nordic Semiconductor",
+"sym": "NOD",
+"pays": "Norvège",
+"sub": "semiconductors",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "NAS.OL",
+"name": "Norwegian Air Shuttle",
+"sym": "NAS",
+"pays": "Norvège",
+"sub": "airlines",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "ORK.OL",
+"name": "Orkla",
+"sym": "ORK",
+"pays": "Norvège",
+"sub": "food products",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "STB.OL",
+"name": "Storebrand",
+"sym": "STB",
+"pays": "Norvège",
+"sub": "life insurance",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "TEL.OL",
+"name": "Telenor",
+"sym": "TEL",
+"pays": "Norvège",
+"sub": "telecommunications services",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "TGS.OL",
+"name": "TGS ASA",
+"sym": "TGS",
+"pays": "Norvège",
+"sub": "oil equipment and services",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "TOM.OL",
+"name": "Tomra Systems",
+"sym": "TOM",
+"pays": "Norvège",
+"sub": "machinery: industrial",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "VAR.OL",
+"name": "Vår Energi ASA",
+"sym": "VAR",
+"pays": "Norvège",
+"sub": "offshore drilling and other services",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "WAWI.OL",
+"name": "Wallenius Wilhelmsen",
+"sym": "WAWI",
+"pays": "Norvège",
+"sub": "marine transportation",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "YAR.OL",
+"name": "Yara International",
+"sym": "YAR",
+"pays": "Norvège",
+"sub": "fertilizers",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "ACKB.BR",
+"name": "Ackermans & van Haaren",
+"sym": "ACKB",
+"pays": "Belgique",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "AED.BR",
+"name": "Aedifica",
+"sym": "AED",
+"pays": "Belgique",
+"sub": "Real Estate",
+"cat": "immobilier",
+"idx": "Europe"
+},
+{
+"tk": "AGS.BR",
+"name": "Ageas",
+"sym": "AGS",
+"pays": "Belgique",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "APAM.BR",
+"name": "Aperam",
+"sym": "APAM",
+"pays": "Belgique",
+"sub": "Basic Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "AZE.BR",
+"name": "Azelis Group",
+"sym": "AZE",
+"pays": "Belgique",
+"sub": "Industrials",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "DIE.BR",
+"name": "D'Ieteren",
+"sym": "DIE",
+"pays": "Belgique",
+"sub": "Consumer Discretionary",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "ELI.BR",
+"name": "Elia Group",
+"sym": "ELI",
+"pays": "Belgique",
+"sub": "Utilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "GBLB.BR",
+"name": "GBL",
+"sym": "GBLB",
+"pays": "Belgique",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "KBC.BR",
+"name": "KBC",
+"sym": "KBC",
+"pays": "Belgique",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "LOTB.BR",
+"name": "Lotus Bakeries",
+"sym": "LOTB",
+"pays": "Belgique",
+"sub": "Consumer Staples",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "MELE.BR",
+"name": "Melexis",
+"sym": "MELE",
+"pays": "Belgique",
+"sub": "Electronic Equipment",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "MONT.BR",
+"name": "Montea",
+"sym": "MONT",
+"pays": "Belgique",
+"sub": "Real Estate",
+"cat": "immobilier",
+"idx": "Europe"
+},
+{
+"tk": "SOF.BR",
+"name": "Sofina",
+"sym": "SOF",
+"pays": "Belgique",
+"sub": "Financials",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "SOLB.BR",
+"name": "Solvay",
+"sym": "SOLB",
+"pays": "Belgique",
+"sub": "Basic Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "SYENS.BR",
+"name": "Syensqo",
+"sym": "SYENS",
+"pays": "Belgique",
+"sub": "Basic Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "UCB.BR",
+"name": "UCB",
+"sym": "UCB",
+"pays": "Belgique",
+"sub": "Health Care",
+"cat": "sante",
+"idx": "Europe"
+},
+{
+"tk": "UMI.BR",
+"name": "Umicore",
+"sym": "UMI",
+"pays": "Belgique",
+"sub": "Basic Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "WDP.BR",
+"name": "WDP",
+"sym": "WDP",
+"pays": "Belgique",
+"sub": "Real Estate",
+"cat": "immobilier",
+"idx": "Europe"
+},
+{
+"tk": "ALTR.LS",
+"name": "Altri",
+"sym": "ALTR",
+"pays": "Portugal",
+"sub": "Basic Resources",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "BCP.LS",
+"name": "Banco Comercial Português",
+"sym": "BCP",
+"pays": "Portugal",
+"sub": "Banks",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "COR.LS",
+"name": "Corticeira Amorim",
+"sym": "COR",
+"pays": "Portugal",
+"sub": "Industrial Goods & Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "CTT.LS",
+"name": "CTT Correios de Portugal",
+"sym": "CTT",
+"pays": "Portugal",
+"sub": "Industrial Goods & Services",
+"cat": "electrification",
+"idx": "Europe"
+},
+{
+"tk": "EDP.LS",
+"name": "Energias de Portugal",
+"sym": "EDP",
+"pays": "Portugal",
+"sub": "Utilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "GALP.LS",
+"name": "Galp Energia",
+"sym": "GALP",
+"pays": "Portugal",
+"sub": "Energy",
+"cat": "energie",
+"idx": "Europe"
+},
+{
+"tk": "IBS.LS",
+"name": "Ibersol",
+"sym": "IBS",
+"pays": "Portugal",
+"sub": "Travel & Leisure",
+"cat": "luxe",
+"idx": "Europe"
+},
+{
+"tk": "JMT.LS",
+"name": "Jerónimo Martins",
+"sym": "JMT",
+"pays": "Portugal",
+"sub": "Personal Care, Drug & Grocery Stores",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "EGL.LS",
+"name": "Mota-Engil",
+"sym": "EGL",
+"pays": "Portugal",
+"sub": "Construction & Materials",
+"cat": "mines",
+"idx": "Europe"
+},
+{
+"tk": "NOS.LS",
+"name": "NOS",
+"sym": "NOS",
+"pays": "Portugal",
+"sub": "Telecommunications",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "NBA.LS",
+"name": "Novabase",
+"sym": "NBA",
+"pays": "Portugal",
+"sub": "Technology",
+"cat": "tech",
+"idx": "Europe"
+},
+{
+"tk": "PHR.LS",
+"name": "Pharol",
+"sym": "PHR",
+"pays": "Portugal",
+"sub": "Telecommunications",
+"cat": "logiciels",
+"idx": "Europe"
+},
+{
+"tk": "RENE.LS",
+"name": "Redes Energéticas Nacionais",
+"sym": "RENE",
+"pays": "Portugal",
+"sub": "Utilities",
+"cat": "services-publics",
+"idx": "Europe"
+},
+{
+"tk": "SEM.LS",
+"name": "Semapa",
+"sym": "SEM",
+"pays": "Portugal",
+"sub": "Basic Resources",
+"cat": "europe",
+"idx": "Europe"
+},
+{
+"tk": "SON.LS",
+"name": "Sonae",
+"sym": "SON",
+"pays": "Portugal",
+"sub": "Personal Care, Drug & Grocery Stores",
+"cat": "alimentation",
+"idx": "Europe"
+},
+{
+"tk": "SONC.LS",
+"name": "Sonae Capital",
+"sym": "SONC",
+"pays": "Portugal",
+"sub": "Financial Services",
+"cat": "finance",
+"idx": "Europe"
+},
+{
+"tk": "NVG.LS",
+"name": "The Navigator Company",
+"sym": "NVG",
+"pays": "Portugal",
+"sub": "Basic Resources",
+"cat": "europe",
+"idx": "Europe"
 }
 ]
 }
