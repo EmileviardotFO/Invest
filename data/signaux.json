@@ -5,6 +5,78 @@
   {
    "d": "2026-12-07",
    "src": "Instagram",
+   "sujet": "Intuitive Surgical — « seule au monde sur son marché, et son action est à −25 % »",
+   "tk": [
+    "ISRG"
+   ],
+   "verdict": "mixte",
+   "claims": [
+    {
+     "t": "Il n'y a qu'elle qui fait ces robots : une boîte quasiment sans concurrent.",
+     "v": "faux",
+     "why": "Vrai il y a deux ans, plus aujourd'hui. Le Hugo de Medtronic a été autorisé par la FDA en urologie en décembre 2025, l'Ottava de Johnson & Johnson a obtenu une autorisation De Novo en juillet 2026 et sa première installation commerciale en novembre 2026 à Houston, le Versius Plus de CMR Surgical a été autorisé en décembre 2025. Et le 21 octobre 2026, Intuitive a accepté de payer 450 M$ pour clore une action de groupe d'hôpitaux : un tribunal fédéral californien avait jugé qu'elle détenait un pouvoir de monopole sur la réparation de ses instruments EndoWrist. Le règlement l'oblige, cinq ans durant, à ne plus bloquer les réparateurs tiers."
+    },
+    {
+     "t": "10 milliards de dollars de chiffre d'affaires en 2025, en hausse de 20 %.",
+     "v": "vrai",
+     "why": "10,07 Md$ sur l'exercice 2025, en hausse de 21 %. Le quatrième trimestre 2025 a fait 2,87 Md$, +19 %."
+    },
+    {
+     "t": "2,9 milliards de bénéfices nets.",
+     "v": "vrai",
+     "why": "2,86 Md$ de résultat net comptable 2025. Le chiffre non ajusté, pas une version arrangée."
+    },
+    {
+     "t": "À Strasbourg, deux chirurgiens séparés de plus de 6 000 km ont piloté la même intervention, avec le retour de force, sur un modèle de tissu et pas sur un patient.",
+     "v": "vrai",
+     "why": "Exact dans le détail : démonstration sur un da Vinci 5 à double console, plus de 6 500 km, retour de force, modèle tissulaire. Le logiciel n'a ni autorisation FDA ni marquage CE et n'est pas commercialisable."
+    },
+    {
+     "t": "C'est ce qui vient d'être démontré.",
+     "v": "trompeur",
+     "why": "Le communiqué d'Intuitive date du 22 juillet 2025 : dix-sept mois, pas une nouvelle. Et la chirurgie transatlantique à distance sur un vrai patient a été faite en septembre 2001 (opération Lindbergh, New York vers Strasbourg). Ce qui est neuf, c'est le retour de force et le passage de main entre deux consoles."
+    },
+    {
+     "t": "Un seul chirurgien pourra opérer dans 10 hôpitaux, et chacun devra acheter la machine.",
+     "v": "non vérifiable",
+     "why": "Hypothèse présentée comme une conséquence. Rien n'est autorisé, et l'argument se retourne : si un chirurgien suffit pour dix blocs, c'est du temps de chirurgien qu'on économise, pas des robots qu'on vend en plus. Le parc croît avec le nombre de procédures, pas avec le nombre d'opérateurs."
+    },
+    {
+     "t": "Un marché qui n'a même pas encore commencé.",
+     "v": "trompeur",
+     "why": "3,15 millions de procédures da Vinci en 2025 et 12 094 systèmes installés au 30 septembre 2026, après vingt ans d'existence. La pénétration reste faible, mais le marché a commencé."
+    },
+    {
+     "t": "L'action a perdu 25 % cette année.",
+     "v": "vrai",
+     "why": "421,63 $ au 4 décembre 2026 contre 566,36 $ au 1er janvier, soit −25,6 %. Et −30,9 % depuis le plus haut historique du 22 janvier 2025."
+    },
+    {
+     "t": "Ce genre de configuration, la plupart le découvrent trois ans trop tard.",
+     "v": "trompeur",
+     "why": "Ce qu'il ne dit jamais, c'est le prix payé. Au cours du 4 décembre : 39 fois le bénéfice ajusté des douze derniers mois, 51 fois le bénéfice comptable, 43 fois le résultat d'exploitation en valeur d'entreprise, 1,7 % de rendement du cash-flow libre. À 8 % d'exigence de rendement, ce prix suppose déjà 6,3 % de croissance du cash-flow par an, pour toujours. Une action qui baisse de 25 % depuis un multiple extrême n'est pas bon marché : elle est moins chère."
+    }
+   ],
+   "cours": [
+    {
+     "tk": "ISRG",
+     "v": 421.63,
+     "d": "2026-12-04",
+     "note": "−25,6 % depuis le 1er janvier, −28,9 % sous notre plus haut à 52 semaines (592,85 $), capitalisation 146 Md$"
+    }
+   ],
+   "retenu": "Ouverture du dossier médecine comme secteur de suivi. Deux signaux à mettre dans la fiche : Intuitive elle-même a annoncé au troisième trimestre 2026 des baisses de prix de 3 à 5 % sur les instruments des procédures à gros volumes — ce que fait une société quand la concurrence arrive — et sa marge d'exploitation comptable sur neuf mois est passée de 28,9 % à 27,8 %.",
+   "averifier": [
+    "Part de marché réelle d'Intuitive en procédures de tissus mous aux États-Unis et hors États-Unis, fin 2026",
+    "Approbation définitive du règlement de 450 M$ (audience du 1er avril 2027) et effet des réparateurs tiers sur la marge du récurrent",
+    "Deuxième procédure antitrust toujours ouverte (Surgical Instrument Service Co. contre Intuitive)",
+    "Effet plein des baisses de prix sur le revenu d'instruments par procédure en 2027",
+    "Rythme réel des placements du Hugo et de l'Ottava : systèmes installés et procédures, pas annonces"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "src": "Instagram",
    "sujet": "Informatique quantique — « la prochaine révolution, trois sociétés à acheter »",
    "tk": [
     "IONQ",
