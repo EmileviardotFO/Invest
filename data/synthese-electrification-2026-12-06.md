@@ -7,14 +7,14 @@ Dix sociétés notées avec `methode/04-referentiel-15-piliers.md` et `methode/s
 | Société | Symbole | Qualité | Potentiel | Valorisation | PER calculé | VE / résultat 2026 | Cash-flow libre / capitalisation | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | Prysmian S.p.A. | PRY.MI | 76 | 74 | 70 | 24,7 | 11,3 (EBITDA) | 5,6 % | à surveiller, candidate sérieuse |
-| Siemens Energy AG | ENR.DE | 81 | 78 | 63 | 29,3 | 18,7 (exploitation) | 7,9 % | à surveiller, candidate sérieuse |
+| Siemens Energy AG | ENR.DE | 81 | 78 | 63 | 29,3 | 18,8 (exploitation) | 7,9 % | à surveiller, candidate sérieuse |
 | Legrand SA | LR.PA | 76 | 72 | 66 | 24,5 | 17,0 (exploitation) | 4,2 % | à surveiller, candidate sérieuse |
 | Vertiv Holdings Co | VRT | 75 | 64 | 63 | 26,8 | 21,2 (exploitation) | 3,6 % | à surveiller, risque élevé |
-| ABB Ltd | ABBN.SW | 81 | 72 | 56 | 30,0 | 18,8 (exploitation) | 3,5 % | attendre : qualité élevée, prix exigeant |
+| ABB Ltd | ABBN.SW | 81 | 72 | 56 | 30,0 | 18,7 (exploitation) | 3,5 % | attendre : qualité élevée, prix exigeant |
 | Eaton Corporation plc | ETN | 74 | 77 | 59 | 24,9 | 18,4 (exploitation) | 2,5 % | à surveiller |
-| Siemens AG | SIE.DE | 73 | 82 | 59 | 22,8 | 17,9 (exploitation) | 5,9 % | à surveiller, attendre la scission |
+| Siemens AG | SIE.DE | 73 | 82 | 62 | 22,8 | 15,8 (exploitation) | 5,9 % | à surveiller, attendre la scission |
 | Schneider Electric SE | SU.PA | 68 | 76 | 63 | 24,6 | 16,3 (exploitation) | 3,5 % | à surveiller, biais renforcer par tranches |
-| GE Vernova Inc. | GEV | 82 | 72 | 49 | 40,8 | 30,2 (EBITDA) | 7,8 % | attendre : prix exigeant |
+| GE Vernova Inc. | GEV | 82 | 72 | 49 | 40,8 | 30,0 (EBITDA) | 7,8 % | attendre : prix exigeant |
 | Nexans SA | NEX.PA | 60 | 60 | 60 | 22,4 | 8,0 (EBITDA) | 5,2 % | attendre |
 
 VE = capitalisation + dette nette. Les lignes « EBITDA » (câbliers, GE Vernova) ne se comparent pas directement aux lignes « exploitation » (EBITA ou résultat opérationnel ajusté).
@@ -86,3 +86,25 @@ VE = capitalisation + dette nette. Les lignes « EBITDA » (câbliers, GE Vernov
 - Thèse : Bon marché en apparence seulement : sur le bénéfice publié, le titre vaut 22 fois, pas 13. Croissance organique faible, résultat en baisse, rentabilité du capital en recul, direction changée en 2025. Reste la valeur d'entreprise la plus basse du secteur rapportée à l'EBITDA (environ 8 fois). Prysmian fait mieux sur presque tous les piliers.
 - Structurel ou passager : Mixte : le titre recule sur un an alors que le secteur monte, signe d'un doute propre à la société (direction, rentabilité) et non au marché des câbles.
 - Ferait changer d'avis : Vers le haut : croissance organique durablement au-dessus de 7 %, objectifs relevés, offre de rachat. Vers le bas : avertissement sur résultats, cash-flow sous la fourchette.
+
+
+## Dettes nettes lues au bilan — correction du 2026-12-07
+
+Les quatre dettes nettes qui venaient encore d'un relevé Yahoo ont été lues dans les documents des sociétés, au 30 septembre 2026.
+
+- **Siemens** : dette nette **industrielle** de 4 782 M€, hors Siemens Financial Services, pour un ratio de 0,3 fois l'EBITDA, contre 12 160 M€ et 0,9 fois un an plus tôt. Les 33,3 Md€ utilisés jusqu'ici incluaient les 29,3 Md€ de dette de la banque interne. La valeur d'entreprise rapportée au résultat industriel tombe de 17,9 à **15,8 fois**, soit près de 12 % : au-delà du seuil de 10 %, la note de valorisation passe donc de 59 à **62**. Siemens n'est pas l'exception chèrement valorisée que le relevé laissait croire, c'est le bilan le plus propre du groupe des dix.
+- **GE Vernova** : trésorerie nette de **13,9 Md$** et non 12,6 (16 764 M$ de trésorerie − 31 de dettes courtes − 2 795 de dettes longues). Multiple quasi inchangé, 30,0 contre 30,2. À noter : la dette longue est passée de 265 M$ fin 2025 à 2 795 M$, une émission de 2026.
+- **ABB** : dette nette de **1 332 M$** et non 2,4 Md$ (dette totale 7 620 − trésorerie et titres négociables 6 288), conforme à la réconciliation publiée par ABB. Multiple 18,7 contre 18,8.
+- **Siemens Energy** : trésorerie nette ajustée **publiée** de 7 800 M€ (et non 8,2 Md€), contre 4 790 M€ un an plus tôt. En lecture de bilan simple, 11 156 − 2 975 = 8 181 M€ ; l'écart de 381 M€ vient des ajustements du calcul « ajusté », non détaillés dans la publication trimestrielle. Multiple 18,8 contre 18,7.
+
+Seul Siemens bouge donc d'une note. Les trois autres corrections sont de confort, mais elles ferment la dernière porte par laquelle un chiffre d'agrégateur entrait encore dans les calculs du secteur.
+
+## Dix ans de comptes — ce que les séries révèlent
+
+Chaque fiche porte désormais un champ `series10` : chiffre d'affaires, marge, résultat net, cash-flow libre et dividende, exercice par exercice, repris des communiqués et rapports des sociétés. Une seule définition de marge par série, nommée dans la note de chaque fiche. Cinq enseignements.
+
+- **La décennie a été celle des marges, pas des volumes.** Schneider passe de 14,3 à 18,7 % d'EBITA ajusté, ABB de 11,2 à 19,0 % d'EBITA opérationnel, Eaton de 11,4 à 19,0 % sur notre calcul maison. Le chiffre d'affaires de Schneider progresse de 64 % sur dix ans, sa marge de 4,4 points : l'essentiel du bénéfice supplémentaire vient du prix et du mix, pas du tonnage. C'est ce qui rend la question de la valorisation si tendue aujourd'hui — on paie une marge historiquement haute comme si elle était le nouveau plancher.
+- **Legrand est la seule machine vraiment régulière.** Sa marge opérationnelle ajustée tient entre 19,0 et 21,0 % sur dix exercices, sans jamais sortir de cette bande, Covid compris. Aucune autre société du groupe ne fait cela. À l'autre bout, Siemens Energy va de −8,9 % (exercice 2023) à +12,4 % (exercice 2026) : le même secteur, deux métiers de nature différente.
+- **Les câbliers ne sont pas chers, ils sont structurellement peu margés — et ça change.** Sur la base à prix des métaux courants, Prysmian passe de 9,4 à 12,2 % d'EBITDA ajusté et Nexans de 6,4 à 9,3 %. La progression est réelle, mais le niveau reste la moitié de celui de Schneider ou d'ABB, parce que le cuivre est refacturé. Attention au piège : Prysmian met en avant une marge « à prix des métaux constants » de 14,2 % pour 2025, et Nexans 11,9 % — deux points de plus, par le seul effet du dénominateur. Nos séries retiennent partout la base courante.
+- **Le cash-flow libre raconte une autre histoire que le résultat.** Chez Siemens Energy il explose, de 0,8 Md€ à l'exercice 2023 à 8,8 Md€ à l'exercice 2026, bien plus vite que le résultat : ce sont les acomptes de clients d'un carnet de près de quatre ans, pas la rentabilité. Même phénomène chez GE Vernova. À l'inverse, ABB n'a publié aucun cash-flow libre de 2019 à 2022 et il a fallu le calculer — avec un trou à 0,57 Md$ en 2022 que la marge ne laissait pas deviner.
+- **Les séries sont pleines de ruptures de périmètre, et c'est le principal risque de lecture.** Le chiffre d'affaires d'ABB tombe de 33,8 à 25,2 Md$ entre 2016 et 2017 : c'est la sortie de Power Grids, pas une crise. Celui de Siemens passe de 86,8 à 57,1 Md€ entre 2019 et 2020 : c'est la scission de Siemens Energy. Celui de Nexans recule de 8,5 à 7,8 Md€ en 2025 alors que l'activité progresse de 12,9 % à périmètre comparable. Chaque note de série nomme ces ruptures année par année ; aucune n'a été lissée. Pour ABB, la série n'est comparable que sur 2017-2023 puis 2024-2025, et pour Siemens que sur 2021-2025.
