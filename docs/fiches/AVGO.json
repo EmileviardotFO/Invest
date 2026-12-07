@@ -1,0 +1,434 @@
+{
+ "tk": "AVGO",
+ "name": "Broadcom",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-07",
+ "type": "complète",
+ "cours": 317.18,
+ "verdict": "à surveiller — résultats le 9 décembre, analyse à refaire juste après",
+ "notes": {
+  "q": 80,
+  "p": 70,
+  "v": 60,
+  "conf": "faible"
+ },
+ "eliminatoires": "Aucun. Vigilance sur le pilier 03 : six clients font l'essentiel des 58 Md$ de chiffre d'affaires d'intelligence artificielle attendus en 2026, et les objectifs 2027-2028 annoncés (115 puis 230 Md$) reposent sur des engagements de ces mêmes clients.",
+ "structurel": "Mixte, et c'est tout l'intérêt du dossier. Le chiffre d'affaires a progressé de 86 % sur un an au 3e trimestre, et pourtant l'action perd 8,4 % depuis janvier et 16,8 % sur un an : le multiple se dégonfle plus vite que les bénéfices ne montent. La baisse du 4 décembre (−7,8 % en séance) vient d'un article sur la stagnation du chiffre d'affaires d'OpenAI, pas de la société. Passager sur les comptes, structurel sur la question de fond : le marché cesse de payer la croissance de l'IA d'avance.",
+ "these": "Seul vrai concurrent de Nvidia sur l'accélérateur sur mesure, et en même temps fournisseur du réseau qui relie ces machines. L'activité IA passe de 20 à 58 Md$ en un an et la société annonce 115 Md$ pour 2027. En face : six clients concentrent presque tout, le groupe porte 35,4 Md$ de dette nette héritée de VMware, et il se paie encore 27 fois le bénéfice ajusté 2026 pour un rendement du cash-flow libre de 2,7 %. Les résultats du 9 décembre valident ou cassent la trajectoire.",
+ "histoire": "Né de la fusion en 2016 entre Avago Technologies, lui-même issu de la division semi-conducteurs de Hewlett-Packard puis d'Agilent, et de Broadcom Corporation. Dirigé depuis 2006 par Hock Tan, qui a construit le groupe par acquisitions successives : LSI (2014), Brocade (2017), CA Technologies (2018), la division sécurité de Symantec (2019), puis VMware en novembre 2023 pour environ 69 Md$, ce qui a créé le pôle logiciel d'infrastructure. Siège à Palo Alto, 33 000 salariés. L'exercice se clôture début novembre.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4.5,
+   "conf": "moyenne",
+   "pour": [
+    "Deux maillons à la fois : l'accélérateur sur mesure conçu avec le client, et les commutateurs réseau qui relient les machines entre elles",
+    "Seule alternative crédible à Nvidia pour un hyperscaler qui veut sa propre puce",
+    "Co-conception : une fois le silicium d'un client dessiné avec Broadcom, en changer coûte des années"
+   ],
+   "contre": [
+    "Sans usine : dépend entièrement de TSMC pour la fabrication et de l'assemblage avancé pour la mise en boîtier",
+    "Marvell a décroché un contrat de puce sur mesure chez Google : la position n'est pas exclusive"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "L'intelligence artificielle fait 55 % du chiffre d'affaires 2026 et croît de 186 %",
+    "Le logiciel d'infrastructure pèse 30 % du chiffre d'affaires du 3e trimestre : contrepoids récurrent et très rentable",
+    "Visibilité annoncée jusqu'en 2028 : plus de 10 gigawatts chez Anthropic, plus de 5 chez OpenAI, 3 chez Meta"
+   ],
+   "contre": [
+    "Six clients font presque toute l'activité IA : Google, Meta, OpenAI, Anthropic et deux autres",
+    "Les engagements en gigawatts ne sont pas des commandes fermes au sens comptable",
+    "Le semi-conducteur hors IA stagne : la croissance est concentrée sur un seul moteur"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Propriété intellectuelle réseau difficile à répliquer : le commutateur Tomahawk 6 atteint 102 térabits par seconde",
+    "Les livraisons d'accélérateurs sur mesure ont été multipliées par 3,5 en un an et font 73 % du chiffre d'affaires IA",
+    "Le logiciel VMware donne une base installée que les entreprises ne quittent pas facilement"
+   ],
+   "contre": [
+    "Marvell et les équipes internes des hyperscalers attaquent le même marché",
+    "Les hausses de prix VMware ont fait partir une partie des clients vers des solutions libres",
+    "Marge brute en baisse : les ventes de systèmes complets rapportent moins que les puces seules"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Capex dérisoire : 1,0 Md$ sur neuf mois pour 71,1 Md$ de ventes, contre 60 Md$ chez TSMC",
+    "Cash-flow libre de 46 % du chiffre d'affaires au 3e trimestre",
+    "30 % du chiffre d'affaires en logiciel sous abonnement"
+   ],
+   "contre": [
+    "Le reste dépend de commandes de matériel, par nature cycliques",
+    "La part croissante des systèmes complets dilue la marge brute, passée sous 70 %",
+    "Aucun carnet contractuel publié trimestre après trimestre de façon comparable"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Prévisions dépassées à chaque trimestre de l'exercice 2026 sur l'activité IA",
+    "Intégration de VMware menée vite : le pôle logiciel est très rentable",
+    "Dividende en hausse quinze années de suite"
+   ],
+   "contre": [
+    "Objectifs 2027 et 2028 exceptionnellement engageants (115 puis 230 Md$, bénéfice par action visé au-dessus de 30 $) : la direction se lie les mains",
+    "Historique d'acquisitions à fort levier et de hausses de prix brutales après rachat",
+    "La direction a annoncé qu'elle ne réviserait plus ses perspectives IA 2027 chaque trimestre : moins de transparence"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "+86 % de chiffre d'affaires sur un an au 3e trimestre, essentiellement organique",
+    "Le résultat d'exploitation comptable croît de 171 %, bien plus vite que les ventes",
+    "Prévision du 4e trimestre à 34,8 Md$, soit +93 %"
+   ],
+   "contre": [
+    "La base 2027 sera extrêmement exigeante",
+    "Une partie de la croissance vient de la vente de systèmes complets, à marge plus faible : le chiffre d'affaires grossit plus vite que la valeur ajoutée"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Marge d'exploitation comptable de 53,9 % au 3e trimestre, marge ajustée de 68 %",
+    "Cash-flow libre de 31,9 Md$ sur neuf mois, soit 45 % du chiffre d'affaires",
+    "Marge brute comptable de 69,1 % malgré la montée des systèmes"
+   ],
+   "contre": [
+    "L'écart entre résultat comptable et ajusté reste de 4 Md$ par trimestre, essentiellement l'amortissement des acquisitions",
+    "La marge brute recule à mesure que les systèmes prennent de la place"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Dette nette de 35,4 Md$ pour un cash-flow libre annualisé de plus de 40 Md$ : moins d'un an de remboursement théorique",
+    "Trésorerie de 24,0 Md$ au 2 août 2026",
+    "Le cash-flow libre couvre largement le dividende de 2,60 $ par action"
+   ],
+   "contre": [
+    "59,4 Md$ de dette brute, héritage du rachat de VMware",
+    "L'écart permanent entre résultat comptable et ajusté impose de regarder les deux",
+    "Échéancier de la dette non vérifié dans cette analyse"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "VMware tient ses promesses financières trois ans après",
+    "Dividende relevé chaque année depuis quinze ans",
+    "Capex négligeable : la croissance ne coûte presque rien en immobilisations"
+   ],
+   "contre": [
+    "69 Md$ payés pour VMware, financés par la dette : le groupe a mis trois ans à se désendetter",
+    "La stratégie repose sur l'acquisition puis la hausse des prix, qui use la relation client",
+    "Rendement du dividende de 0,8 % : l'essentiel du cash sert la dette et les rachats"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4.5,
+   "conf": "moyenne",
+   "pour": [
+    "A livré Jalapeño, le premier accélérateur sur mesure d'OpenAI, et commencé les livraisons du TPU v8i de Google",
+    "Livraisons de l'accélérateur MTIA de Meta prévues au 4e trimestre",
+    "Commutateur Tomahawk 6 : avance réelle sur le réseau Ethernet pour l'IA"
+   ],
+   "contre": [
+    "L'innovation est largement portée par les clients, qui conçoivent eux-mêmes l'architecture",
+    "Une rupture chez Nvidia ou une puce maison réussie chez un hyperscaler supprimerait un client d'un coup"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Diversification par le logiciel, qui amortit un retournement du matériel",
+    "Pas de contentieux majeur connu à ce jour"
+   ],
+   "contre": [
+    "Concentration clients extrême : la perte d'un des six clients IA coûterait des dizaines de milliards de chiffre d'affaires",
+    "Dépendance totale à TSMC pour la fabrication, donc au risque taïwanais",
+    "Contrôles à l'export américains et droits de douane sur les semi-conducteurs",
+    "Exposition directe à la santé financière d'OpenAI et d'Anthropic, qui ne sont pas rentables"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Révisions de bénéfices en hausse tout au long de l'exercice 2026",
+    "Le titre a déjà perdu 36 % depuis son plus haut de 495 $ : une partie des attentes est sortie du prix"
+   ],
+   "contre": [
+    "Résultats du 4e trimestre le 9 décembre 2026 : risque binaire à deux jours",
+    "Le titre baisse alors que les bénéfices montent, signe que le marché doute de la durée",
+    "La direction a cessé de réviser son objectif IA 2027 chaque trimestre"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "26,9 fois le bénéfice ajusté 2026 estimé pour une croissance de 86 %",
+    "Le titre a perdu 36 % depuis son record : le multiple s'est déjà fortement comprimé",
+    "22,4 fois le résultat d'exploitation ajusté, dette comprise"
+   ],
+   "contre": [
+    "33,8 fois le bénéfice comptable, qui est le vrai bénéfice",
+    "Rendement du cash-flow libre de 2,7 % seulement malgré un capex minuscule : c'est le prix qui est élevé, pas l'investissement",
+    "Plus cher que TSMC, qui a une position plus défendable"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Si les objectifs 2027 sont tenus, le multiple actuel devient bas",
+    "Le cash-flow libre finance tout sans dilution"
+   ],
+   "contre": [
+    "La fourchette des résultats possibles est très large à deux jours des comptes",
+    "Le scénario défavorable n'est pas un simple ralentissement : un client qui recule et c'est 20 % du chiffre d'affaires IA"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER sur le bénéfice ajusté 2026 estimé",
+   "26,9 fois",
+   "BPA ajusté 11,81 $ : neuf mois publiés (38 631 M$ / 4 945 M d'actions = 7,81 $) + 4e trimestre calculé sur la prévision (34,8 Md$ × 66 % de marge ajustée − 0,55 Md$ d'intérêts, × 88 % après impôt). Cours 317,18 $."
+  ],
+  [
+   "PER sur le bénéfice comptable 2026 estimé",
+   "33,8 fois",
+   "BPA comptable 9,39 $ : neuf mois publiés 6,09 $ + 4e trimestre estimé. L'écart avec l'ajusté vient de l'amortissement des acquisitions, environ 4 Md$ par trimestre."
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "22,4 fois (ajusté) · 29,3 fois (comptable)",
+   "(1 550 + 35,4) / 70,8 Md$ ajusté, ou / 54,2 Md$ comptable. Capitalisation : 4 887 M d'actions diluées × 317,18 $. Dette nette : 59 419 − 23 975 = 35 444 M$ au 2 août 2026. Fiabilité : bilan publié, résultat du 4e trimestre estimé sur la prévision de la société."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "2,7 %",
+   "Neuf mois : 31 937 M$ (exploitation 32 950 − capex 1 013), annualisé 42,6 Md$ pour 1 550 Md$ de capitalisation."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 5,3 % par an",
+   "Rendement exigé de 8 % − rendement du cash-flow libre de 2,7 %."
+  ],
+  [
+   "Intensité capitalistique",
+   "1,4 % du chiffre d'affaires",
+   "1 013 M$ de capex sur neuf mois pour 71 089 M$ de ventes. À comparer aux 34 % de TSMC : ce sont deux métiers opposés."
+  ],
+  [
+   "Part de l'intelligence artificielle",
+   "55 % du chiffre d'affaires 2026",
+   "58 Md$ sur environ 105,9 Md$. Au 3e trimestre : 16,7 Md$ sur 29,6, soit 56 %, contre 49 % au trimestre précédent."
+  ],
+  [
+   "Répartition par pôle",
+   "semi-conducteurs 70 % · logiciel 30 %",
+   "3e trimestre 2026 : 20 839 M$ et 8 752 M$."
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "−36 %",
+   "Plus haut 495 $, plus bas 278 $ sur douze mois ; cours 317,18 $ au 4 décembre."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 11 % par an",
+   "Moyenne pondérée des trois scénarios, dividende compris. Jugement."
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "1,3",
+   "Hausse du scénario favorable / baisse du scénario défavorable. Faible : les résultats du 9 décembre peuvent faire basculer les deux côtés."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 35,
+   "t": "Le 9 décembre, l'activité IA du 4e trimestre atteint ou dépasse 21,7 Md$ et la prévision du 1er trimestre 2027 est de l'ordre de 25 Md$ : retour vers 400-450 $."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "Chiffres conformes mais marge brute encore diluée par les systèmes, et prudence sur 2027 : 290-350 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Activité IA sous la prévision, ou un des six clients qui décale ses déploiements, dans un marché qui doute déjà d'OpenAI : 220-270 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Les 115 Md$ d'activité IA en 2027 et les 230 Md$ en 2028 sont approchés, le bénéfice par action dépasse 30 $ : environ 25 % par an."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "L'activité IA atteint les deux tiers des objectifs annoncés, la marge se tasse avec les systèmes, le multiple reste autour de 25 : environ 10 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Le cycle d'investissement des laboratoires d'IA se retourne, un ou deux clients internalisent : chute du chiffre d'affaires IA et du multiple, perte durable de 40 à 60 %."
+  }
+ ],
+ "risques": [
+  "Concentration clients extrême : six clients font l'essentiel de l'activité IA ; perdre ou voir reculer l'un d'eux coûterait des dizaines de milliards.",
+  "Solidité financière des clients : OpenAI et Anthropic ne sont pas rentables, et c'est précisément un article sur la stagnation du chiffre d'affaires d'OpenAI qui a fait chuter le titre de 8,4 % le 4 décembre.",
+  "Dilution de la marge brute par la vente de systèmes complets plutôt que de puces : le chiffre d'affaires grossit plus vite que la valeur ajoutée.",
+  "Dépendance totale à TSMC pour la fabrication, donc au risque taïwanais.",
+  "35,4 Md$ de dette nette et un historique d'acquisitions à fort levier."
+ ],
+ "changer": "Vers le haut : activité IA du 4e trimestre 2026 au-dessus de 21,7 Md$ avec une prévision 2027 confirmée autour de 115 Md$ ; marge brute stabilisée ; septième client d'accélérateur sur mesure annoncé. Vers le bas : activité IA sous la prévision ; recul ou report annoncé par un des six clients ; marge d'exploitation ajustée sous 60 % ; nouvelle grosse acquisition financée par la dette.",
+ "faits": [
+  {
+   "d": "2026-12-04",
+   "t": "Le titre perd 8,4 % en séance après un article sur la stagnation du chiffre d'affaires d'OpenAI, qui frappe l'ensemble des valeurs de puces IA. Fourchette du jour 312,81 à 328,92 $. Même cause que la chute d'IREN la veille."
+  },
+  {
+   "d": "2026-11-05",
+   "t": "Chute de 10 % dans une correction générale des puces après les élections américaines, sans nouvelle propre à la société."
+  },
+  {
+   "d": "2026-09-02",
+   "t": "3e trimestre 2026 (clos le 2 août) : CA 29,59 Md$ (+86 %), dont semi-conducteurs 20,84 et logiciel 8,75 ; résultat d'exploitation comptable 15,96 Md$ (+171 %), ajusté 20,10 ; résultat net comptable 13,09 Md$ ; BPA 2,68 $ comptable, 3,32 $ ajusté ; cash-flow libre 13,67 Md$, soit 46 % du CA."
+  },
+  {
+   "d": "2026-09-02",
+   "t": "Activité IA du trimestre : 16,7 Md$, +221 % sur un an et +54 % sur le trimestre, soit 56 % du chiffre d'affaires. Livraisons d'accélérateurs sur mesure multipliées par 3,5 ; 73 % de l'activité IA. Livraison de Jalapeño, premier accélérateur sur mesure d'OpenAI, et du TPU v8i de Google."
+  },
+  {
+   "d": "2026-09-02",
+   "t": "Objectifs annoncés : 4e trimestre à 34,8 Md$ (+93 %) dont 21,7 Md$ d'IA ; exercice 2026 à 58 Md$ d'IA (+186 %) ; exercice 2027 à environ 115 Md$ ; exercice 2028 à environ 230 Md$ avec un bénéfice par action visé au-dessus de 30 $."
+  },
+  {
+   "d": "2026-09-02",
+   "t": "Commande supplémentaire de 11 Md$ d'Anthropic pour livraison fin 2026, après 10 Md$ au trimestre précédent."
+  },
+  {
+   "d": "2026-10",
+   "t": "Accord pluriannuel avec OpenAI pour concevoir et déployer 10 gigawatts d'accélérateurs sur mesure ; le titre avait gagné 9,9 % à l'annonce."
+  },
+  {
+   "d": "2025-12-11",
+   "t": "4e trimestre 2025 : CA 18,02 Md$ (+28 %), activité IA 6,5 Md$ (+74 %), carnet IA supérieur à 73 Md$. Le titre avait perdu plus de 17 % en trois séances sur l'avertissement de marge."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-09",
+   "t": "Résultats du 4e trimestre et de l'exercice 2026, et première prévision 2027 : l'échéance qui décide du dossier"
+  },
+  {
+   "d": "2027-03",
+   "t": "Résultats du 1er trimestre 2027 (date à confirmer)"
+  }
+ ],
+ "niveaux": "317,18 $ au 4 décembre 2026, soit −36 % depuis le plus haut de 495 $ sur douze mois. Plus bas de la période : 278 $. Le titre a perdu 8,4 % depuis janvier et 16,8 % sur un an alors que le chiffre d'affaires a presque doublé. Repère : 25 fois le bénéfice ajusté 2026 correspond à environ 295 $.",
+ "dividende": "2,60 $ par an, versés par trimestres de 0,65 $, en hausse quinze années de suite. Rendement de 0,8 % au cours actuel. Le versement du 3e trimestre a coûté 3,1 Md$, soit environ 23 % du cash-flow libre du trimestre : largement couvert. Retenue à la source américaine de 30 %, ramenée à 15 % par convention fiscale selon le pays de résidence, à vérifier auprès du courtier.",
+ "acces": "Nasdaq, en dollars, non éligible au PEA. Exercice clos début novembre : les résultats annuels tombent en décembre, décalés par rapport aux autres valeurs du secteur.",
+ "sensibilites": {
+  "intelligence artificielle": 2,
+  "centres de données": 2,
+  "logiciel d'entreprise": 1,
+  "taux d'intérêt": -1,
+  "dollar": 1,
+  "droits de douane": -1,
+  "Chine": -1,
+  "Taïwan": -2,
+  "réglementation": -1,
+  "santé financière des laboratoires d'IA": -2
+ },
+ "liens": [
+  [
+   "TSM",
+   "fournisseur unique de fabrication"
+  ],
+  [
+   "AMKR",
+   "fournisseur de services d'assemblage"
+  ],
+  [
+   "NVDA",
+   "concurrent"
+  ],
+  [
+   "AAPL",
+   "client"
+  ],
+  [
+   "GOOGL",
+   "client et partenaire TPU"
+  ]
+ ],
+ "averifier": [
+  "Carnet de commandes IA au 3e trimestre 2026 : les sources citent 73 Md$, chiffre qui remonte à l'exercice 2025 et doit être confirmé",
+  "Échéancier de la dette de 59,4 Md$ et coût moyen",
+  "Part exacte de chaque client dans le chiffre d'affaires (document annuel 10-K)",
+  "Chiffre d'affaires et résultat du 4e trimestre, publiés le 9 décembre : toute cette analyse est à reprendre ensuite",
+  "Nombre d'actions après rachats au 4e trimestre",
+  "Séries sur dix ans"
+ ],
+ "sources": [
+  "Broadcom, communiqué de résultats du 3e trimestre 2026 déposé en 8-K auprès de la SEC (2026-09-02)",
+  "Compte rendu de la conférence de résultats du 3e trimestre 2026 (objectifs IA 2026-2028, clients, Jalapeño)",
+  "Broadcom, communiqué du 4e trimestre 2025 (2025-12-11)",
+  "Unusual Whales, séance du 2026-12-04 (fourchette du jour, plus haut et plus bas de 52 semaines, date des résultats)",
+  "Cours relevé par le pipeline Invest Outlook le 2026-12-04"
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "tk": "TSM",
+ "name": "Taiwan Semiconductor Manufacturing",
+ "place": "NYSE (ADR)",
+ "cur": "USD",
+ "date": "2026-12-07",
+ "type": "complète",
+ "cours": 358.41,
+ "verdict": "à surveiller — qualité exceptionnelle, prix raisonnable, risque pays non payé",
+ "notes": {
+  "q": 91,
+  "p": 80,
+  "v": 70,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère comptable ou financier déclenché. Mais le pilier 12 est noté 2 sur 5 : la concentration de la production à Taïwan est une menace de perte définitive, pas un risque de cours. C'est le seul vrai débat sur cette valeur.",
+ "structurel": "Sans objet pour la baisse : le titre gagne 17,9 % depuis janvier et 22,4 % sur un an, et il n'a reculé que de 9,4 % sur un mois dans la correction générale de l'IA. L'activité, elle, accélère : six trimestres de bénéfice record d'affilée. La seule question est le prix payé et le risque géopolitique.",
+ "these": "Monopole de fait sur la gravure avancée : 79 % du chiffre d'affaires des plaques vient du 7 nanomètres et en dessous, et personne d'autre ne produit du 2 nanomètres en volume. Marge d'exploitation de 58,7 %, trésorerie nette d'environ 100 Md$, bénéfice par action multiplié par 1,7 en un an. Se paie 20 fois l'exercice 2026 et 17 fois le résultat d'exploitation une fois la trésorerie déduite — modéré pour cette position. Deux freins : un capex de 60 à 64 Md$ qui ramène le rendement du cash-flow libre à 2,5 %, et Taïwan.",
+ "histoire": "Fondée en 1987 à Hsinchu par Morris Chang, qui invente le modèle de la fonderie pure : fabriquer les puces conçues par d'autres, sans jamais concevoir les siennes. Cotée à Taipei (2330) et au NYSE depuis 1997 sous forme d'ADR, un ADR valant cinq actions ordinaires. 76 907 salariés. 305 technologies de fabrication déployées et 12 682 produits fabriqués pour 534 clients en 2025. Usines à Taïwan, au Japon (Kumamoto), en Allemagne (Dresde) et aux États-Unis (Arizona), où le programme total annoncé atteint 265 Md$ après une rallonge de 100 Md$ en juillet 2026.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Seul fabricant capable de produire en volume les puces les plus avancées : 2 nm 8 % des plaques, 3 nm 33 %, 5 nm 28 % au 3e trimestre 2026",
+    "Le 7 nm et en dessous représente 79 % du chiffre d'affaires des plaques : la société est positionnée exactement là où la valeur se crée",
+    "Ne conçoit aucune puce pour son compte : n'est jamais le concurrent de ses clients, ce qui est la raison d'être du modèle"
+   ],
+   "contre": [
+    "Dépend des équipementiers, ASML en tête, pour les machines de lithographie",
+    "Environ 90 % de la capacité avancée reste à Taïwan malgré Arizona, Kumamoto et Dresde"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Le calcul haute performance fait 68 % du chiffre d'affaires du 3e trimestre : le marché qui croît le plus vite",
+    "Prévision de croissance 2026 relevée à environ 44 % en dollars",
+    "Clients répartis entre concepteurs de puces, hyperscalers et fabricants d'appareils"
+   ],
+   "contre": [
+    "Concentration clients élevée mais non chiffrée ici : à lire dans le document annuel 20-F",
+    "68 % du CA dépend d'un seul moteur, l'investissement dans l'intelligence artificielle",
+    "Le smartphone, deuxième marché, ne croît plus que faiblement"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Avance technologique d'au moins un nœud sur Samsung et Intel, maintenue depuis dix ans",
+    "Coûts de changement considérables : une conception est faite pour un procédé précis",
+    "La marge brute de 66,4 % est hors d'atteinte des concurrents de fonderie"
+   ],
+   "contre": [
+    "Intel Foundry et Samsung sont subventionnés par leurs États et ne disparaîtront pas",
+    "Le gouvernement américain pousse ses champions à produire sur le sol américain"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Pouvoir de prix démontré : hausses de tarifs passées sans perte de volume, marge brute passée de 59,5 % à 66,4 % en un an",
+    "Visibilité donnée par les feuilles de route des clients, qui engagent leurs conceptions plusieurs années à l'avance",
+    "Le chiffre d'affaires mensuel est publié : visibilité rare pour l'actionnaire"
+   ],
+   "contre": [
+    "Intensité capitalistique extrême : 60 à 64 Md$ de capex pour environ 176 Md$ de ventes",
+    "Aucun revenu récurrent au sens contractuel : chaque plaque se revend",
+    "Le résultat est sensible au change dollar contre dollar taïwanais"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 4.5,
+   "conf": "moyenne",
+   "pour": [
+    "Prévisions tenues ou dépassées : le 3e trimestre sort à 46,72 Md$ contre une fourchette de 44,6 à 45,8",
+    "Six trimestres de bénéfice record consécutifs",
+    "Le dirigeant annonce lui-même de la prudence pour 2027 plutôt que de surpromettre"
+   ],
+   "contre": [
+    "Budget d'investissement relevé de 52-56 à 60-64 Md$ en cours d'année : la discipline dépend du cycle",
+    "Pas de prévision de capex 2027 donnée, ce que le marché attendait"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Croissance entièrement organique : +41,2 % en dollars sur un an au 3e trimestre",
+    "Le bénéfice par action croît plus vite que le chiffre d'affaires : +68,7 % contre +50,9 % en dollars taïwanais",
+    "Croissance tirée par le mix, pas seulement par le volume : le 2 nm est passé de 3 % à 8 % des plaques en un trimestre"
+   ],
+   "contre": [
+    "Base de comparaison qui devient très exigeante pour 2027",
+    "Les stocks progressent de 48 % sur un an, à surveiller"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Marge d'exploitation de 58,7 % au 3e trimestre, contre 50,6 % un an plus tôt",
+    "Rentabilité des fonds propres de 45,9 % au 2e trimestre 2026, chiffre publié par la société",
+    "Les immobilisations nettes représentent 45 % du bilan et tournent vite"
+   ],
+   "contre": [
+    "La marge brute a reculé de 1,3 point sur le trimestre : la montée en puissance du 2 nm et les usines étrangères coûtent cher",
+    "Les usines d'Arizona, du Japon et d'Allemagne produisent à un coût supérieur à Taïwan"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Trésorerie et placements de NT$4 017 Md contre NT$818 Md de dettes financières à long terme : environ 100 Md$ de trésorerie nette",
+    "Capitaux propres à 70,1 % du bilan",
+    "Comptes audités selon les normes taïwanaises alignées sur l'IFRS, aucun ajustement récurrent"
+   ],
+   "contre": [
+    "La part à moins d'un an de la dette n'est pas détaillée dans la présentation trimestrielle : la trésorerie nette réelle est un peu inférieure",
+    "Exposition de change importante, les ventes étant en dollars et une partie des coûts en dollars taïwanais"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Dividende trimestriel relevé de NT$7,00 à NT$9,00",
+    "Le capex est allé là où la rentabilité est la plus forte : 70 à 80 % vers les procédés avancés en 2026",
+    "Pas d'acquisition hasardeuse : la croissance est interne"
+   ],
+   "contre": [
+    "265 Md$ engagés en Arizona, dont 100 Md$ annoncés en juillet 2026 : montant énorme sur des usines moins rentables qu'à Taïwan",
+    "Pas de rachat d'actions significatif",
+    "Capex 2026-2028 annoncé comme nettement supérieur aux trois années précédentes, sans chiffre"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 5,
+   "conf": "moyenne",
+   "pour": [
+    "Le 2 nm est passé de 3 % à 8 % des plaques en un trimestre : montée en cadence rapide",
+    "Près de vingt sites en construction ou en développement",
+    "L'assemblage avancé (CoWoS) est devenu un goulot d'étranglement que la société contrôle"
+   ],
+   "contre": [
+    "Le coût de chaque nœud augmente plus vite que le gain de performance",
+    "Une architecture plus sobre en calcul réduirait la demande de plaques avancées"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Diversification géographique engagée : Arizona, Kumamoto, Dresde",
+    "Statut de fournisseur indispensable qui dissuade toute partie de couper la chaîne"
+   ],
+   "contre": [
+    "L'essentiel de la capacité avancée est à Taïwan : conflit, blocus ou sanction signifierait une perte définitive, pas une baisse de cours",
+    "Droits de douane américains sur les semi-conducteurs, dossier ouvert",
+    "Dépendance à l'énergie et à l'eau de l'île",
+    "Contrôles américains à l'export vers la Chine"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Révisions de bénéfices en hausse : prévision de croissance 2026 relevée à environ 44 %",
+    "Le cours suppose environ 5,5 % de croissance par an à l'infini, ce qui est en dessous de la trajectoire réelle"
+   ],
+   "contre": [
+    "Le titre a déjà pris 22,4 % sur un an et 200,8 % sur cinq ans",
+    "Le rendement du cash-flow libre de 2,5 % laisse peu de marge si le capex monte encore",
+    "Prudence annoncée par la direction pour 2027"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "20,3 fois le bénéfice 2026 estimé, pour une croissance du bénéfice par action de 69 % sur un an",
+    "17,2 fois le résultat d'exploitation une fois les 100 Md$ de trésorerie nette déduits",
+    "Moins cher que Broadcom (27 fois) pour une position concurrentielle plus solide"
+   ],
+   "contre": [
+    "Rendement du cash-flow libre de 2,5 % seulement : le capex absorbe tout",
+    "Le multiple ne contient aucune décote pour le risque taïwanais",
+    "23,2 fois les douze derniers mois, au-dessus de sa moyenne historique"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Asymétrie favorable tant que le cycle IA tient",
+    "Le bilan permet d'absorber deux années de baisse sans difficulté"
+   ],
+   "contre": [
+    "Le scénario défavorable n'est pas un ralentissement mais un événement géopolitique, de probabilité faible et de gravité maximale",
+    "Rendement attendu limité par le multiple de départ"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "23,2 fois",
+   "BPA 12 mois 15,45 $/ADR : somme des BPA publiés 4T25 NT$19,50 + 1T26 NT$22,08 + 2T26 NT$27,25 + 3T26 NT$29,43 = NT$98,25 par action, ×5 par ADR, ÷31,8 (change retenu par TSMC pour le 4T26). Cours 358,41 $."
+  ],
+  [
+   "PER sur l'exercice 2026 estimé",
+   "20,3 fois",
+   "BPA 2026 17,62 $/ADR : trois trimestres publiés + 4e trimestre calculé au milieu de la prévision de CA (53,3 Md$) avec 51 % de marge nette."
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "17,2 fois",
+   "(1 859 − 100,6) / 102,0 Md$. Capitalisation : 5 186 M ADR × 358,41 $. Trésorerie nette : NT$4 017,0 Md de trésorerie et placements − NT$818,4 Md de dettes à long terme, ÷31,8. Résultat d'exploitation : CA 2026 estimé 175,9 Md$ × 58 %. Fiabilité : publié en partie, la dette à moins d'un an n'est pas détaillée."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "2,5 %",
+   "Neuf mois 2026 : cash-flow d'exploitation NT$2 400 Md − capex NT$1 300 Md = NT$1 100 Md, soit 34,5 Md$ ; annualisé 46,0 Md$ pour 1 859 Md$ de capitalisation."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 5,5 % par an",
+   "Rendement exigé de 8 % − rendement du cash-flow libre de 2,5 %. La société a crû de 41 % en 2026 : le cours ne suppose pas grand-chose, le capex est le frein."
+  ],
+  [
+   "Marge d'exploitation",
+   "58,7 %",
+   "3e trimestre 2026, contre 50,6 % un an plus tôt. Marge brute 66,4 %, marge nette 51,1 %."
+  ],
+  [
+   "Trésorerie nette",
+   "environ 100,6 Md$",
+   "NT$3 198,6 Md au 30 sept. 2026."
+  ],
+  [
+   "Intensité capitalistique",
+   "34 % du chiffre d'affaires",
+   "Capex 2026 de 60 à 64 Md$ pour environ 176 Md$ de ventes. Relevé en cours d'année depuis 52-56 Md$."
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "à vérifier",
+   "Le pipeline ne collecte pas encore les extrêmes annuels pour cette valeur."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 13 % par an",
+   "Moyenne pondérée des trois scénarios, dividende compris. Jugement."
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "1,6",
+   "Hausse du scénario favorable / baisse du scénario défavorable."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 35,
+   "t": "Le 4e trimestre sort au-dessus de 54,3 Md$, le budget d'investissement 2027 est annoncé sans dérapage et la marge brute tient au-dessus de 66 % : retour vers 430-460 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance qui décélère vers 20-25 % en 2027 comme la direction le laisse entendre, marge brute autour de 65 % à cause des usines étrangères : 340-400 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Pause de l'investissement des hyperscalers, ou capex 2027 annoncé très au-dessus des attentes sans visibilité : 250-290 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Le 2 nm puis le A16 confirment l'avance, la part de marché de la fonderie avancée dépasse 75 %, le capex se normalise et le cash-flow libre remonte : environ 20 % par an."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance de 15 à 20 % par an, marge d'exploitation ramenée vers 50-55 % par les usines étrangères, multiple stable : environ 12 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Événement géopolitique à Taïwan, ou rupture technologique qui réduit le besoin de plaques avancées : perte définitive possible de plus de la moitié."
+  }
+ ],
+ "risques": [
+  "Taïwan : conflit, blocus ou sanctions. Seul risque de perte définitive, non reflété dans le multiple.",
+  "Capex de 60 à 64 Md$ par an, relevé en cours d'année : le rendement du cash-flow libre n'est que de 2,5 % et dépend entièrement de ce rythme.",
+  "Concentration : 68 % du chiffre d'affaires vient du calcul haute performance, donc du cycle d'investissement dans l'IA.",
+  "Usines étrangères (Arizona 265 Md$, Kumamoto, Dresde) moins rentables : dilution progressive de la marge.",
+  "Droits de douane américains sur les semi-conducteurs, dossier ouvert."
+ ],
+ "changer": "Vers le haut : budget d'investissement 2027 annoncé en dessous de 70 Md$ avec une marge brute tenue, ce qui libérerait du cash-flow ; part de marché du 2 nm confirmée. Vers le bas : marge brute sous 60 % ; report de la montée en cadence du 2 nm ; capex 2027 au-dessus de 80 Md$ ; tout durcissement du dossier taïwanais.",
+ "faits": [
+  {
+   "d": "2026-10-15",
+   "t": "3e trimestre 2026 : CA 46,72 Md$ (+41,2 % sur un an, au-dessus de la fourchette de 44,6 à 45,8), marge brute 66,4 %, marge d'exploitation 58,7 %, résultat net NT$763,06 Md, BPA NT$29,43 soit 4,60 $ par ADR. Sixième trimestre de bénéfice record d'affilée."
+  },
+  {
+   "d": "2026-10-15",
+   "t": "Prévision du 4e trimestre : CA de 52,3 à 54,3 Md$, marge brute de 65 à 67 %, marge d'exploitation de 56,5 à 58,5 %, change retenu 1 $ = NT$31,8. Prévision de croissance 2026 relevée à environ 44 % en dollars."
+  },
+  {
+   "d": "2026-10-15",
+   "t": "Budget d'investissement 2026 maintenu à 60-64 Md$ (relevé depuis 52-56 Md$ en cours d'année) ; dividende trimestriel porté de NT$7,00 à NT$9,00 ; capex 2026-2028 annoncé nettement supérieur aux trois années précédentes, sans chiffre. Le dirigeant se dit « prudent » pour 2027."
+  },
+  {
+   "d": "2026-10-15",
+   "t": "Deuxième usine d'Arizona achevée, production de masse visée au 3e trimestre 2027, en avance sur le calendrier. Programme américain total porté à 265 Md$ après une rallonge de 100 Md$ annoncée en juillet."
+  },
+  {
+   "d": "2026-07",
+   "t": "2e trimestre 2026 : CA 40,20 Md$, marge brute 67,7 %, marge d'exploitation 60,3 %, BPA NT$27,25 dont NT$2,24 de plus-value sur les titres Vanguard, rentabilité des fonds propres 45,9 %."
+  },
+  {
+   "d": "2026-04-16",
+   "t": "1er trimestre 2026 : CA 35,90 Md$, marge brute 66,2 %, BPA NT$22,08 soit 3,49 $ par ADR."
+  },
+  {
+   "d": "2026-01-15",
+   "t": "4e trimestre 2025 : BPA NT$19,50 soit 3,14 $ par ADR ; budget d'investissement 2026 annoncé à 52-56 Md$."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01-15",
+   "t": "Résultats du 4e trimestre 2026 et budget d'investissement 2027 : le chiffre le plus attendu de l'année (date à confirmer)"
+  },
+  {
+   "d": "2027-07",
+   "t": "Démarrage visé de la production de masse de la deuxième usine d'Arizona"
+  }
+ ],
+ "niveaux": "358,41 $ au 4 décembre 2026. Le titre a reculé de 9,4 % sur un mois dans la correction générale de l'IA, mais reste en hausse de 17,9 % depuis janvier et de 200,8 % sur cinq ans. Repère de valorisation : 20 fois le bénéfice 2026 correspond à environ 352 $.",
+ "dividende": "Dividende trimestriel relevé de NT$7,00 à NT$9,00 par action en octobre 2026, soit NT$36 par an et par action, environ 5,66 $ par ADR au change de 31,8 : rendement d'environ 1,6 % au cours actuel. Taux de distribution d'environ 24 % selon le relevé du 4 décembre, à recalculer sur les comptes. Retenue à la source taïwanaise de 21 % sur les dividendes versés aux non-résidents, à confirmer auprès du courtier.",
+ "acces": "NYSE, en dollars, sous forme d'ADR (1 ADR = 5 actions ordinaires) : non éligible au PEA, détention en compte-titres. L'action ordinaire 2330 se traite à Taipei en dollars taïwanais, rarement accessible depuis l'Europe.",
+ "sensibilites": {
+  "intelligence artificielle": 2,
+  "centres de données": 2,
+  "smartphone": 1,
+  "taux d'intérêt": -1,
+  "dollar": 1,
+  "droits de douane": -1,
+  "Chine": -1,
+  "Taïwan": -2,
+  "réglementation": -1,
+  "prix de l'énergie": -1
+ },
+ "liens": [
+  [
+   "AVGO",
+   "client"
+  ],
+  [
+   "NVDA",
+   "client"
+  ],
+  [
+   "AAPL",
+   "client"
+  ],
+  [
+   "AMKR",
+   "fournisseur de services d'assemblage et partenaire en Arizona"
+  ],
+  [
+   "ASML",
+   "fournisseur"
+  ],
+  [
+   "INTC",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Concentration clients exacte : à lire dans le document annuel 20-F (le premier client pèserait environ un quart du chiffre d'affaires)",
+  "Part à moins d'un an de la dette au 30 septembre 2026, pour affiner la trésorerie nette",
+  "Part du chiffre d'affaires produite hors de Taïwan",
+  "Séries sur dix ans : chiffre d'affaires, marge, résultat net, cash-flow libre, dividende",
+  "Plus haut et plus bas de 52 semaines, non encore collectés par le pipeline",
+  "Retenue à la source taïwanaise applicable à un résident des Féroé"
+ ],
+ "sources": [
+  "TSMC, communiqué de résultats du 3e trimestre 2026 déposé en 6-K auprès de la SEC (2026-10-15)",
+  "TSMC, présentation aux investisseurs du 3e trimestre 2026, bilan et indices clés (2026-10-15)",
+  "TSMC, communiqués du 1er trimestre 2026 (2026-04-16) et du 4e trimestre 2025 (2026-01-15)",
+  "TSMC, rapport de chiffre d'affaires de septembre 2026 déposé en 6-K (2026-10-08)",
+  "Compte rendu de la conférence de résultats du 3e trimestre 2026 (capex, Arizona, prudence 2027)",
+  "Cours relevé par le pipeline Invest Outlook le 2026-12-04"
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "tk": "AMKR",
+ "name": "Amkor Technology",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-07",
+ "type": "complète",
+ "cours": 0,
+ "verdict": "attendre — valorisation non notée faute de cours fiable, et dépendance client trop forte",
+ "notes": {
+  "q": 57,
+  "p": 55,
+  "v": null,
+  "conf": "faible"
+ },
+ "eliminatoires": "Aucun critère déclenché au sens strict. Deux points qui en approchent : Apple pèse 29,8 % du chiffre d'affaires 2025, au-delà du seuil de 30 % qui vaut la note la plus basse dans la grille ; et le cash-flow libre est négatif de 368,5 M$ sur neuf mois pendant que le capex est multiplié par 3,2.",
+ "structurel": "Mixte. L'amélioration des marges est structurelle : la marge brute passe de 14,3 % à 18,3 % en un an parce que l'assemblage avancé remplace l'assemblage ordinaire. Mais le titre est l'un des plus volatils du secteur — plus haut historique à 96,68 $ le 16 juin 2026, plus bas de 52 semaines à 29,50 $ — et la prévision du 4e trimestre est sortie sous le consensus. Le dossier se joue sur l'exécution d'un investissement, pas sur une tendance de fond acquise.",
+ "these": "Maillon indispensable et peu rentable de la chaîne : récupère les plaques des fondeurs, découpe, encapsule, teste, livre la puce finie. Deuxième mondial derrière le taïwanais ASE, premier parmi les sociétés de droit américain. La marge brute progresse vite grâce à l'assemblage avancé, et le partenariat de dix ans signé avec TSMC en juin 2026 pour l'Arizona lui donne une place dans la relocalisation américaine. En face : Apple fait 29,8 % des ventes, la marge brute reste à 18 % contre 66 % chez TSMC, et les 2,5 Md$ de capex 2026 vident le cash-flow libre avant de produire quoi que ce soit.",
+ "histoire": "Fondée en 1968, siège à Tempe en Arizona, environ 31 000 salariés. Cotée au Nasdaq sous AMKR. Premier prestataire d'assemblage et de test de puces de droit américain, deuxième mondial. Usines en Chine, en Corée, au Japon, en Malaisie, aux Philippines, à Taïwan, au Vietnam et au Portugal. Kevin Engel dirige la société. En juin 2026, partenariat de dix ans avec TSMC pour accélérer la chaîne américaine, avec une usine d'assemblage avancé en Arizona. Une ligne AMKR23 existe à la bourse de Thaïlande : ce n'est pas le même instrument.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Étape obligatoire : aucune puce ne part chez le client sans être encapsulée et testée",
+    "Seul acteur de taille mondiale de droit américain, ce qui compte dans la relocalisation de la chaîne",
+    "Le partenariat TSMC d'Arizona lui donne une place dans l'assemblage avancé américain"
+   ],
+   "contre": [
+    "Maillon remplaçable : ASE, JCET, PTI font le même métier",
+    "Les fondeurs internalisent l'assemblage avancé — TSMC fait son propre CoWoS, qui est le goulot du moment",
+    "Positionné en aval : subit les décisions de ses clients et de ses fournisseurs"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2,
+   "conf": "élevée",
+   "pour": [
+    "Mix 2026 en amélioration : le calcul passe de 20 à 26 % du chiffre d'affaires, l'automobile et l'industrie à 22 %",
+    "Record de ventes au 3e trimestre dans le calcul et dans l'automobile-industrie"
+   ],
+   "contre": [
+    "Apple fait 29,8 % du chiffre d'affaires 2025 et Qualcomm 11,1 % : les dix premiers clients pèsent 72 %",
+    "Les communications, 37 % du chiffre d'affaires du 3e trimestre, sont en recul",
+    "Production presque entièrement en Asie : exposition directe aux tensions commerciales et aux contrôles à l'export américains"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Base installée et qualifications chez les grands clients : changer d'assembleur demande de requalifier chaque boîtier",
+    "Capacité en assemblage avancé, où les prix tiennent mieux",
+    "Avantage de souveraineté : seul grand assembleur américain, au moment où les États-Unis financent la relocalisation"
+   ],
+   "contre": [
+    "Marge brute de 18,3 % contre 66,4 % chez TSMC : le pouvoir de négociation est du côté du client",
+    "ASE est nettement plus gros et investit autant",
+    "Aucune technologie propriétaire décisive : le métier est une industrie de capacité"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Mix en amélioration réelle : l'assemblage avancé fait 1 632 M$ sur 1 991 au 3e trimestre",
+    "Les coûts matières baissent en proportion des ventes, de 57,5 % à 50,7 % en un an"
+   ],
+   "contre": [
+    "Aucun revenu récurrent : chaque boîtier se revend, aucun carnet contractuel publié",
+    "Intensité capitalistique forte et croissante : 2,5 Md$ de capex 2026 pour 7,5 Md$ de ventes, soit un tiers du chiffre d'affaires",
+    "Dépend entièrement du volume et du cycle de ses clients : la prévision du 1er trimestre 2026 était tombée à 1,6-1,7 Md$ avant de remonter à 2,0"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Prévisions tenues ou dépassées sur 2025 et 2026",
+    "Montée des marges conduite avec méthode : quatre points de marge brute gagnés en un an",
+    "Dividende relevé régulièrement, même symboliquement"
+   ],
+   "contre": [
+    "Direction récemment changée : à juger sur pièces",
+    "Le pari de l'Arizona engage la société bien au-delà de sa taille habituelle",
+    "Prévision du 4e trimestre sortie sous le consensus"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Chiffre d'affaires des neuf mois à 5 573 M$ contre 4 820 un an plus tôt, soit +15,6 %, entièrement organique",
+    "Le résultat net des neuf mois double presque : 447,7 M$ contre 203,6"
+   ],
+   "contre": [
+    "Le chiffre d'affaires du 3e trimestre est stable sur un an à 1 991 M$ : la croissance vient du premier semestre",
+    "Croissance de l'exercice 2026 d'environ 12 %, loin des 86 % de Broadcom ou des 41 % de TSMC"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Marge d'exploitation passée de 8,0 % à 11,3 % en un an",
+    "Marge brute de 18,3 %, plus haut niveau depuis des années",
+    "EBITDA de 435 M$ au 3e trimestre"
+   ],
+   "contre": [
+    "Rentabilité structurellement faible : 11 % de marge d'exploitation dans un secteur où les autres font 50 %",
+    "Les amortissements pèsent 8,6 % du chiffre d'affaires et vont monter avec le capex",
+    "Rentabilité du capital employé non calculée ici, mais nécessairement basse vu l'intensité capitalistique"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Dette nette quasi nulle au 30 septembre 2026 : 2 467,2 M$ de dette contre 2 376,2 de trésorerie et placements, soit 91 M$",
+    "Comptes simples, pas d'ajustement récurrent significatif",
+    "Le résultat net des neuf mois (447,7 M$) est de bonne qualité"
+   ],
+   "contre": [
+    "Cash-flow libre négatif de 368,5 M$ sur neuf mois : exploitation 868,3 moins investissements 1 236,8",
+    "Capex 2026 d'environ 2,5 Md$ contre 788 M$ en 2025 : la dette nette va monter nettement en 2027",
+    "Le dividende est versé alors que le cash-flow libre est négatif"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Le capex va vers l'assemblage avancé et l'Arizona, c'est-à-dire là où les marges sont les meilleures",
+    "Pas d'acquisition coûteuse : la croissance est interne",
+    "Dividende modeste, donc peu contraignant"
+   ],
+   "contre": [
+    "2,5 Md$ engagés pour une société qui dégage 1,1 Md$ de cash-flow d'exploitation par an : le pari est disproportionné",
+    "Dividende maintenu malgré un cash-flow libre négatif",
+    "Rendement des investissements d'Arizona non démontré"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Assemblage avancé : 82 % du chiffre d'affaires du 3e trimestre",
+    "Partenariat de dix ans avec TSMC : validation technique par le meilleur du secteur",
+    "Positionné sur les boîtiers pour l'IA, segment le plus demandé"
+   ],
+   "contre": [
+    "La technologie décisive, l'assemblage de type CoWoS, reste contrôlée par TSMC",
+    "Dépense de recherche de 39,8 M$ au 3e trimestre, soit 2 % du chiffre d'affaires : très peu"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Diversification géographique réelle entre huit pays",
+    "Bilan sain au départ du cycle d'investissement"
+   ],
+   "contre": [
+    "Production presque entièrement en Asie, exposée aux contrôles à l'export américains et aux droits de douane",
+    "Dépendance à Apple : un changement de fournisseur coûterait près d'un tiers du chiffre d'affaires",
+    "Cycle : l'activité suit le capex et les volumes des clients, sans carnet pour amortir"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Le titre a déjà beaucoup corrigé depuis son record de 96,68 $",
+    "Le marché a bien accueilli le 3e trimestre malgré un chiffre d'affaires et un bénéfice sous le consensus"
+   ],
+   "contre": [
+    "Prévision du 4e trimestre inférieure aux attentes : 1,95 Md$ contre 2,01 attendus, bénéfice par action 0,70 $ contre 0,77",
+    "Volatilité extrême : de 29,50 à 96,68 $ en douze mois",
+    "Aucun cours fiable disponible ce jour pour mesurer les attentes implicites"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": null,
+   "conf": "faible",
+   "pour": [
+    "Non notée : aucun cours fiable au 7 décembre 2026. Les pages consultées donnent 32,82 $ au 6 novembre, 53,61 $ au 25 septembre et 55,27 $ sans date."
+   ],
+   "contre": [
+    "Repères pour quand le cours sera connu : bénéfice par action de 2,48 $ sur douze mois et 2,49 $ estimé pour 2026. À 40 $ le titre vaut 16,1 fois ; à 55 $, 22,1 fois.",
+    "AMKR a été ajouté au pipeline Invest Outlook le 7 décembre : le cours sera collecté au prochain passage."
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Le bilan de départ permet d'absorber deux années de cash-flow libre négatif",
+    "Si l'Arizona tient ses promesses, la marge structurelle monte d'un cran"
+   ],
+   "contre": [
+    "Trois inconnues qui se cumulent : le cours, le rendement de l'Arizona, et la fidélité d'Apple",
+    "Peu de marge d'erreur à 18 % de marge brute"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "non calculé",
+   "Aucun cours fiable au 7 décembre 2026. Base disponible : BPA dilué des douze derniers mois 2,48 $ (4e trimestre 2025 0,69 + neuf mois 2026 1,79) ; BPA 2026 estimé 2,49 $ au milieu de la prévision du 4e trimestre."
+  ],
+  [
+   "Repères de valorisation selon le cours",
+   "33 $ → 13,3 fois · 40 $ → 16,1 · 50 $ → 20,2 · 55 $ → 22,2",
+   "PER sur les douze derniers mois, 247,81 M d'actions au 20 octobre 2026. Valeur d'entreprise quasiment égale à la capitalisation, la dette nette n'étant que de 91 M$."
+  ],
+  [
+   "Dette nette",
+   "91 M$",
+   "Au 30 septembre 2026 : dette totale 2 467,2 M$ (149,5 à moins d'un an + 2 317,7 à long terme) moins trésorerie et placements 2 376,2 M$ (1 603,0 de trésorerie + 773,2 de placements). Source : communiqué du 3e trimestre."
+  ],
+  [
+   "Cash-flow libre",
+   "−368,5 M$ sur neuf mois",
+   "Exploitation 868,3 M$ moins investissements 1 236,8 M$. En 2025 : exploitation 1 096 M$, capex 788 M$, cash-flow libre 308 M$."
+  ],
+  [
+   "Investissements",
+   "788 M$ en 2025 → environ 2 500 M$ en 2026",
+   "Multiplié par 3,2. Soit environ un tiers du chiffre d'affaires de l'exercice."
+  ],
+  [
+   "Marge brute",
+   "14,3 % → 16,8 % → 18,3 %",
+   "3e trimestre 2025, 2e trimestre 2026, 3e trimestre 2026. Les matières passent de 57,5 % à 50,7 % du chiffre d'affaires sur la même période."
+  ],
+  [
+   "Marge d'exploitation",
+   "11,3 %",
+   "3e trimestre 2026, contre 8,0 % un an plus tôt. Exercice 2025 : 7,0 %."
+  ],
+  [
+   "Chiffre d'affaires",
+   "7 461 M$ sur douze mois",
+   "Neuf mois 2026 5 573,2 + 4e trimestre 2025 1 888. Exercice 2025 : 6 708 M$ (+6 %). Exercice 2026 estimé : environ 7 523 M$ (+12 %)."
+  ],
+  [
+   "Concentration clients",
+   "Apple 29,8 % · Qualcomm 11,1 % · dix premiers 72 %",
+   "Chiffre d'affaires 2025, document annuel déposé auprès de la SEC."
+  ],
+  [
+   "Part de l'assemblage avancé",
+   "82 % du chiffre d'affaires",
+   "3e trimestre 2026 : 1 632 M$ d'avancé contre 359 M$ d'ordinaire."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "non calculé",
+   "Dépend du cours d'entrée, inconnu à ce jour."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Marge brute au-dessus de 19 % au 4e trimestre, prévision 2027 de croissance à deux chiffres et premiers éléments chiffrés sur l'Arizona : le marché paie l'inflexion de marge."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Chiffre d'affaires autour de 1,95 Md$ au 4e trimestre comme annoncé, capex 2027 encore élevé, cash-flow libre négatif sur l'année : le titre suit le secteur sans prime."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Ralentissement des communications, report de commandes d'Apple ou capex 2027 relevé sans visibilité : retour vers le plus bas annuel."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "L'Arizona tourne, l'assemblage avancé porte la marge brute au-dessus de 22 %, la dépendance à Apple se dilue : environ 18 % par an."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Marge brute stabilisée autour de 19-20 %, croissance de 8 à 10 % par an, multiple inchangé : environ 9 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Apple internalise ou change de fournisseur, ou les fondeurs reprennent l'assemblage avancé : perte durable de 40 à 50 %."
+  }
+ ],
+ "risques": [
+  "Dépendance à Apple, 29,8 % du chiffre d'affaires 2025 : un changement de fournisseur serait une perte durable, pas un trou d'air.",
+  "Capex de 2,5 Md$ pour une société qui dégage 1,1 Md$ de cash-flow d'exploitation par an : le financement passera par la dette si le cycle se retourne avant que l'Arizona produise.",
+  "Internalisation de l'assemblage avancé par les fondeurs, TSMC en tête, qui est à la fois partenaire et concurrent potentiel.",
+  "Marge brute de 18 % : peu de marge d'erreur sur les prix ou l'utilisation des usines.",
+  "Production presque entièrement en Asie : contrôles à l'export américains, droits de douane, tensions commerciales."
+ ],
+ "changer": "Vers le haut : marge brute durablement au-dessus de 20 % ; premiers revenus de l'Arizona avec leur rentabilité ; cash-flow libre repassé positif ; part d'Apple descendue sous 25 %. Vers le bas : capex 2027 encore relevé sans visibilité sur le chiffre d'affaires ; dette nette au-dessus de 1,5 fois l'EBITDA ; perte ou recul d'un client majeur ; marge brute repassée sous 16 %.",
+ "faits": [
+  {
+   "d": "2026-10-26",
+   "t": "3e trimestre 2026 : CA 1 990,6 M$ (stable sur un an, +4,9 % sur le trimestre), marge brute 18,3 % contre 14,3 % un an plus tôt, résultat d'exploitation 224,7 M$ (11,3 %), résultat net 190,6 M$, BPA dilué 0,76 $, EBITDA 435 M$."
+  },
+  {
+   "d": "2026-10-26",
+   "t": "Prévision du 4e trimestre : CA de 1,9 à 2,0 Md$, marge brute de 18 à 19 %, résultat net de 160 à 185 M$, BPA de 0,65 à 0,75 $. En dessous du consensus, qui attendait 2,01 Md$ et 0,77 $. Capex 2026 relevé à environ 2,5 Md$."
+  },
+  {
+   "d": "2026-10-26",
+   "t": "Mix du trimestre : communications 37 % (en recul), calcul 26 % (record), automobile et industrie 22 % (record), grand public 15 %. Assemblage avancé 1 632 M$ sur 1 991."
+  },
+  {
+   "d": "2026-06-16",
+   "t": "Partenariat de dix ans avec TSMC pour accélérer la chaîne américaine de semi-conducteurs : assemblage avancé en Arizona. Le titre avait progressé à l'annonce."
+  },
+  {
+   "d": "2026-02-09",
+   "t": "Exercice 2025 : CA 6 708 M$ (+6 %), marge brute 14,0 %, résultat d'exploitation 467 M$ (7,0 %), résultat net 374 M$, BPA 1,50 $, EBITDA 1 162 M$, cash-flow d'exploitation 1 096 M$, cash-flow libre 308 M$. 4e trimestre : CA 1 888 M$ (+16 %), BPA 0,69 $ dont environ 30 M$ de plus-value de cession."
+  },
+  {
+   "d": "2025-11-12",
+   "t": "Dividende trimestriel relevé de 1 %, de 0,08269 à 0,08352 $ par action."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats du 4e trimestre et de l'exercice 2026, prévision 2027 et surtout capex 2027 (date à confirmer)"
+  }
+ ],
+ "niveaux": "Plus haut historique 96,68 $ le 16 juin 2026 ; plus bas de 52 semaines 29,50 $. Aucun cours fiable au 7 décembre 2026 : les sources consultées se contredisent. AMKR a été ajouté au pipeline Invest Outlook, le cours sera relevé au prochain passage.",
+ "dividende": "0,08352 $ par trimestre, soit 0,334 $ par an, relevé de 1 % en novembre 2025. Le dividende est versé alors que le cash-flow libre est négatif de 368,5 M$ sur neuf mois : il est financé par la trésorerie, pas par l'exploitation. Retenue à la source américaine de 30 %, ramenée à 15 % par convention selon le pays de résidence, à vérifier auprès du courtier.",
+ "acces": "Nasdaq, en dollars, non éligible au PEA. Attention à la ligne AMKR23 cotée à la bourse de Thaïlande, qui n'est pas le même instrument.",
+ "sensibilites": {
+  "intelligence artificielle": 1,
+  "centres de données": 1,
+  "smartphone": 2,
+  "automobile": 1,
+  "taux d'intérêt": -1,
+  "dollar": 0,
+  "droits de douane": -2,
+  "Chine": -2,
+  "Taïwan": -1,
+  "réglementation": -1
+ },
+ "liens": [
+  [
+   "AAPL",
+   "premier client, 29,8 % du chiffre d'affaires 2025"
+  ],
+  [
+   "QCOM",
+   "deuxième client, 11,1 %"
+  ],
+  [
+   "TSM",
+   "partenaire et concurrent potentiel sur l'assemblage avancé"
+  ],
+  [
+   "AVGO",
+   "client"
+  ]
+ ],
+ "averifier": [
+  "COURS DU JOUR, indispensable pour noter la valorisation : le pipeline le collectera au prochain passage",
+  "Concentration clients 2026 : le document annuel de février 2027 donnera la part d'Apple à jour",
+  "Montant investi en Arizona et calendrier de production",
+  "Échéancier des 2 467 M$ de dette et coût moyen",
+  "Rentabilité du capital employé, à calculer sur le bilan complet",
+  "Séries sur dix ans",
+  "Prévision de capex 2027, attendue en février"
+ ],
+ "sources": [
+  "Amkor, communiqué de résultats du 3e trimestre 2026 déposé en 8-K auprès de la SEC (2026-10-26)",
+  "Amkor, communiqué du 4e trimestre et de l'exercice 2025 (2026-02-09)",
+  "Amkor, document annuel 10-K de l'exercice 2025 déposé auprès de la SEC (2026-02-20), concentration clients",
+  "Morningstar / Dow Jones, partenariat avec TSMC (2026-06-16)"
+ ]
+}
