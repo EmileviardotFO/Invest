@@ -5,17 +5,17 @@
  "cur": "USD",
  "date": "2026-12-07",
  "type": "complète",
- "cours": 0,
- "verdict": "attendre — valorisation non notée faute de cours fiable, et dépendance client trop forte",
+ "cours": 33.31,
+ "verdict": "à surveiller — le moins cher des trois, mais le prix paie une qualité moindre et un cash-flow libre négatif",
  "notes": {
   "q": 57,
   "p": 55,
-  "v": null,
+  "v": 64,
   "conf": "faible"
  },
  "eliminatoires": "Aucun critère déclenché au sens strict. Deux points qui en approchent : Apple pèse 29,8 % du chiffre d'affaires 2025, au-delà du seuil de 30 % qui vaut la note la plus basse dans la grille ; et le cash-flow libre est négatif de 368,5 M$ sur neuf mois pendant que le capex est multiplié par 3,2.",
- "structurel": "Mixte. L'amélioration des marges est structurelle : la marge brute passe de 14,3 % à 18,3 % en un an parce que l'assemblage avancé remplace l'assemblage ordinaire. Mais le titre est l'un des plus volatils du secteur — plus haut historique à 96,68 $ le 16 juin 2026, plus bas de 52 semaines à 29,50 $ — et la prévision du 4e trimestre est sortie sous le consensus. Le dossier se joue sur l'exécution d'un investissement, pas sur une tendance de fond acquise.",
- "these": "Maillon indispensable et peu rentable de la chaîne : récupère les plaques des fondeurs, découpe, encapsule, teste, livre la puce finie. Deuxième mondial derrière le taïwanais ASE, premier parmi les sociétés de droit américain. La marge brute progresse vite grâce à l'assemblage avancé, et le partenariat de dix ans signé avec TSMC en juin 2026 pour l'Arizona lui donne une place dans la relocalisation américaine. En face : Apple fait 29,8 % des ventes, la marge brute reste à 18 % contre 66 % chez TSMC, et les 2,5 Md$ de capex 2026 vident le cash-flow libre avant de produire quoi que ce soit.",
+ "structurel": "Mixte, et le cours a tranché avant nous : −22,9 % sur un an et −15,6 % depuis janvier, soit la pire performance des trois valeurs de ce lot, alors que la marge brute passait de 14,3 % à 18,3 %. Le marché ne paie pas l'amélioration des marges parce qu'il regarde le cash : 2,5 Md$ de capex pour 7,5 Md$ de ventes, et un cash-flow libre négatif. L'amélioration de la marge est structurelle ; la défiance sur le financement l'est aussi.",
+ "these": "Maillon indispensable et peu rentable de la chaîne : récupère les plaques des fondeurs, découpe, encapsule, teste, livre la puce finie. Deuxième mondial derrière ASE, premier de droit américain. Se paie 13,4 fois le bénéfice des douze derniers mois, contre 20 pour TSMC et 27 pour Broadcom — mais la décote est méritée : Apple fait 29,8 % des ventes, la marge brute est de 18 % contre 66 % chez TSMC, et les 2,5 Md$ de capex 2026 rendent le cash-flow libre négatif d'environ 1,3 Md$ sur l'année. Pari sur l'exécution d'Arizona, pas sur une rente.",
  "histoire": "Fondée en 1968, siège à Tempe en Arizona, environ 31 000 salariés. Cotée au Nasdaq sous AMKR. Premier prestataire d'assemblage et de test de puces de droit américain, deuxième mondial. Usines en Chine, en Corée, au Japon, en Malaisie, aux Philippines, à Taïwan, au Vietnam et au Portugal. Kevin Engel dirige la société. En juin 2026, partenariat de dix ans avec TSMC pour accélérer la chaîne américaine, avec une usine d'assemblage avancé en Arizona. Une ligne AMKR23 existe à la bourse de Thaïlande : ce n'est pas le même instrument.",
  "piliers": [
   {
@@ -194,26 +194,29 @@
    "note": 2.5,
    "conf": "faible",
    "pour": [
-    "Le titre a déjà beaucoup corrigé depuis son record de 96,68 $",
-    "Le marché a bien accueilli le 3e trimestre malgré un chiffre d'affaires et un bénéfice sous le consensus"
+    "Le titre a perdu 65 % depuis son record du 16 juin 2026 : les attentes sont largement purgées",
+    "Le marché avait bien accueilli le 3e trimestre malgré un chiffre d'affaires et un bénéfice sous le consensus"
    ],
    "contre": [
     "Prévision du 4e trimestre inférieure aux attentes : 1,95 Md$ contre 2,01 attendus, bénéfice par action 0,70 $ contre 0,77",
     "Volatilité extrême : de 29,50 à 96,68 $ en douze mois",
-    "Aucun cours fiable disponible ce jour pour mesurer les attentes implicites"
+    "Pire performance des trois valeurs du lot sur un an : le marché doute du financement, pas des marges"
    ]
   },
   {
    "id": "14",
    "nom": "Valorisation",
-   "note": null,
-   "conf": "faible",
+   "note": 3.5,
+   "conf": "moyenne",
    "pour": [
-    "Non notée : aucun cours fiable au 7 décembre 2026. Les pages consultées donnent 32,82 $ au 6 novembre, 53,61 $ au 25 septembre et 55,27 $ sans date."
+    "13,4 fois le bénéfice des douze derniers mois, contre 20,3 pour TSMC et 26,9 pour Broadcom : de loin le moins cher du lot",
+    "11,3 fois le résultat d'exploitation 2026 estimé, dette comprise ; environ 5 fois l'EBITDA",
+    "Le titre a perdu 22,9 % sur un an et 65 % depuis son record de juin : une bonne partie du pari Arizona est sortie du prix"
    ],
    "contre": [
-    "Repères pour quand le cours sera connu : bénéfice par action de 2,48 $ sur douze mois et 2,49 $ estimé pour 2026. À 40 $ le titre vaut 16,1 fois ; à 55 $, 22,1 fois.",
-    "AMKR a été ajouté au pipeline Invest Outlook le 7 décembre : le cours sera collecté au prochain passage."
+    "La décote est méritée : marge brute de 18 % contre 66 % chez TSMC, dépendance de 29,8 % à Apple, aucun carnet",
+    "Rendement du cash-flow libre négatif, de l'ordre de −16 % en 2026 : la société consomme du cash, elle n'en rend pas",
+    "Le PER de 13 porte sur un bénéfice qui n'est pas encore amputé par les amortissements des 2,5 Md$ investis : la marge de demain sera plus basse à chiffre d'affaires égal"
    ]
   },
   {
@@ -234,13 +237,18 @@
  "calculs": [
   [
    "PER calculé sur les comptes publiés",
-   "non calculé",
-   "Aucun cours fiable au 7 décembre 2026. Base disponible : BPA dilué des douze derniers mois 2,48 $ (4e trimestre 2025 0,69 + neuf mois 2026 1,79) ; BPA 2026 estimé 2,49 $ au milieu de la prévision du 4e trimestre."
+   "13,4 fois",
+   "BPA dilué 12 mois 2,48 $ (4e trimestre 2025 0,69 + neuf mois 2026 1,79) ; cours 33,31 $ au 4 décembre 2026. Sur l'exercice 2026 estimé (2,49 $) : 13,4 fois également."
   ],
   [
-   "Repères de valorisation selon le cours",
-   "33 $ → 13,3 fois · 40 $ → 16,1 · 50 $ → 20,2 · 55 $ → 22,2",
-   "PER sur les douze derniers mois, 247,81 M d'actions au 20 octobre 2026. Valeur d'entreprise quasiment égale à la capitalisation, la dette nette n'étant que de 91 M$."
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "11,3 fois",
+   "(8 255 + 91) / 740 M$. Capitalisation : 247,81 M d'actions × 33,31 $. Dette nette 91 M$ au 30 sept. 2026. Résultat d'exploitation : 524,9 M$ sur neuf mois + environ 215 au 4e trimestre (1 950 M$ × 11 %). Environ 5 fois l'EBITDA. Fiabilité : bilan publié, 4e trimestre estimé sur la prévision de la société."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "environ −16 %",
+   "Exercice 2026 estimé : cash-flow d'exploitation d'environ 1 160 M$ moins 2 500 M$ de capex, soit environ −1 340 M$, pour 8 255 M$ de capitalisation. En 2025, le cash-flow libre était positif de 308 M$."
   ],
   [
    "Dette nette",
@@ -286,6 +294,16 @@
    "Rendement attendu à 5 ans",
    "non calculé",
    "Dépend du cours d'entrée, inconnu à ce jour."
+  ],
+  [
+   "Écart au plus haut",
+   "−65 %",
+   "Plus haut historique 96,68 $ le 16 juin 2026 ; cours 33,31 $ au 4 décembre. Plus bas de 52 semaines 29,50 $."
+  ],
+  [
+   "Capitalisation",
+   "8,3 Md$",
+   "247,81 M d'actions × 33,31 $. À comparer : TSMC 1 859 Md$, Broadcom 1 550 Md$."
   ]
  ],
  "scen12": [
@@ -362,8 +380,8 @@
    "t": "Résultats du 4e trimestre et de l'exercice 2026, prévision 2027 et surtout capex 2027 (date à confirmer)"
   }
  ],
- "niveaux": "Plus haut historique 96,68 $ le 16 juin 2026 ; plus bas de 52 semaines 29,50 $. Aucun cours fiable au 7 décembre 2026 : les sources consultées se contredisent. AMKR a été ajouté au pipeline Invest Outlook, le cours sera relevé au prochain passage.",
- "dividende": "0,08352 $ par trimestre, soit 0,334 $ par an, relevé de 1 % en novembre 2025. Le dividende est versé alors que le cash-flow libre est négatif de 368,5 M$ sur neuf mois : il est financé par la trésorerie, pas par l'exploitation. Retenue à la source américaine de 30 %, ramenée à 15 % par convention selon le pays de résidence, à vérifier auprès du courtier.",
+ "niveaux": "33,31 $ au 4 décembre 2026, soit −65 % depuis le plus haut historique de 96,68 $ du 16 juin 2026, et tout près du plus bas de 52 semaines (29,50 $). Le titre perd 15,6 % depuis janvier et 22,9 % sur un an. Repère : 16 fois le bénéfice 2026 correspond à environ 40 $.",
+ "dividende": "0,08352 $ par trimestre, soit 0,334 $ par an, relevé de 1 % en novembre 2025. Rendement de 1,0 % au cours de 33,31 $. Le dividende est versé alors que le cash-flow libre est négatif : il est financé par la trésorerie, pas par l'exploitation. Retenue à la source américaine de 30 %, ramenée à 15 % par convention selon le pays de résidence, à vérifier auprès du courtier.",
  "acces": "Nasdaq, en dollars, non éligible au PEA. Attention à la ligne AMKR23 cotée à la bourse de Thaïlande, qui n'est pas le même instrument.",
  "sensibilites": {
   "intelligence artificielle": 1,
@@ -396,7 +414,7 @@
   ]
  ],
  "averifier": [
-  "COURS DU JOUR, indispensable pour noter la valorisation : le pipeline le collectera au prochain passage",
+  "Les sources de cours consultées se contredisaient le 7 décembre (32,82 $ au 6 nov., 53,61 $ au 25 sept.) : le cours retenu, 33,31 $, vient du pipeline Invest Outlook, clôture du 4 décembre 2026",
   "Concentration clients 2026 : le document annuel de février 2027 donnera la part d'Apple à jour",
   "Montant investi en Arizona et calendrier de production",
   "Échéancier des 2 467 M$ de dette et coût moyen",
@@ -408,6 +426,7 @@
   "Amkor, communiqué de résultats du 3e trimestre 2026 déposé en 8-K auprès de la SEC (2026-10-26)",
   "Amkor, communiqué du 4e trimestre et de l'exercice 2025 (2026-02-09)",
   "Amkor, document annuel 10-K de l'exercice 2025 déposé auprès de la SEC (2026-02-20), concentration clients",
-  "Morningstar / Dow Jones, partenariat avec TSMC (2026-06-16)"
+  "Morningstar / Dow Jones, partenariat avec TSMC (2026-06-16)",
+  "Cours relevé par le pipeline Invest Outlook le 2026-12-04 (passage du 2026-12-07)"
  ]
 }
