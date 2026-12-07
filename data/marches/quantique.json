@@ -1,0 +1,139 @@
+{
+ "id": "quantique",
+ "name": "Informatique quantique",
+ "updated": "2026-12-07",
+ "insight": {
+  "dir": "down",
+  "headline": "Technologie réelle, marché minuscule, valorisations extrêmes : les trois pure-players valent ensemble plus de vingt fois le marché qu'ils servent.",
+  "points": [
+   {
+    "dir": "up",
+    "text": "Septembre 2026 : le département du Commerce américain a signé des accords d'environ 2 Md$ avec neuf sociétés, en prenant une participation minoritaire dans chacune. IBM touche 1 Md$ à lui seul, soit plus que les trois pure-players réunis (100 M$ chacun pour D-Wave, Rigetti et Quantinuum)."
+   },
+   {
+    "dir": "up",
+    "text": "IonQ est la première société cotée du secteur à dépasser 100 M$ de chiffre d'affaires annuel : 130 M$ en 2025, contre 24,6 M$ pour D-Wave et environ 13 M$ pour Rigetti."
+   },
+   {
+    "dir": "down",
+    "text": "Prix payé : environ 90 fois les ventes pour IonQ, 260 fois pour D-Wave, plus de 600 fois pour Rigetti. Aucune n'est bénéficiaire. Le PER ne veut rien dire ici : on note sur la valeur d'entreprise rapportée aux ventes, les années de trésorerie et la dilution."
+   },
+   {
+    "dir": "down",
+    "text": "Juin 2026 : Quantinuum est entrée en bourse (1,68 Md$ levés, plus de 15 Md$ de valorisation). Adossée à Honeywell, mieux financée que les trois autres : la concurrence s'est durcie d'un coup."
+   },
+   {
+    "dir": "down",
+    "text": "La démonstration la plus citée (un calcul en 200 secondes contre 10 000 ans sur un supercalculateur) date de Google en 2019 et a été contestée par IBM, qui l'a ramenée à deux jours et demi sur une machine classique. Rien de tout cela n'a d'usage commercial à ce jour."
+   }
+  ],
+  "note": "Secteur de suivi, pas de conviction. Page ouverte le 7 décembre 2026 parce qu'un thème dont tout le monde parle mérite d'être mesuré, pas suivi."
+ },
+ "etfs": [
+  {
+   "name": "VanEck Quantum Computing UCITS ETF",
+   "isin": "à vérifier",
+   "tk": "",
+   "sym": "",
+   "domain": "vaneck.com",
+   "etf": true,
+   "desc": "Panier de sociétés exposées au quantique. Composition et frais à vérifier avant tout usage : les ETF thématiques récents sont souvent concentrés et chers."
+  }
+ ],
+ "companies": [
+  {
+   "name": "IonQ",
+   "tk": "IONQ",
+   "sym": "IONQ",
+   "pays": "États-Unis",
+   "domain": "ionq.com",
+   "sub": "Ions piégés",
+   "desc": "La plus avancée commercialement des trois pure-players : 130 M$ de chiffre d'affaires en 2025, la première du secteur à passer les 100 M$. Technologie à ions piégés, vendue aussi via les clouds d'Amazon et Microsoft."
+  },
+  {
+   "name": "Rigetti Computing",
+   "tk": "RGTI",
+   "sym": "RGTI",
+   "pays": "États-Unis",
+   "domain": "rigetti.com",
+   "sub": "Supraconducteurs",
+   "desc": "Fabrique ses propres puces supraconductrices, de la fonderie au service cloud. Chiffre d'affaires le plus faible des trois pour une capitalisation comparable : la valorisation la plus tendue du secteur."
+  },
+  {
+   "name": "D-Wave Quantum",
+   "tk": "QBTS",
+   "sym": "QBTS",
+   "pays": "États-Unis",
+   "domain": "dwavequantum.com",
+   "sub": "Recuit quantique",
+   "desc": "Seule à vendre du recuit quantique, une approche limitée à l'optimisation mais utilisable aujourd'hui. Finance ses pertes en vendant des actions au fil de l'eau : dilution permanente à surveiller."
+  },
+  {
+   "name": "Quantinuum",
+   "tk": "QNT",
+   "sym": "QNT",
+   "pays": "États-Unis",
+   "domain": "quantinuum.com",
+   "sub": "Ions piégés",
+   "desc": "Entrée en bourse en juin 2026 (1,68 Md$ levés, plus de 15 Md$ de valorisation). Adossée à Honeywell, la mieux financée du secteur."
+  },
+  {
+   "name": "IBM",
+   "tk": "IBM",
+   "sym": "IBM",
+   "pays": "États-Unis",
+   "domain": "ibm.com",
+   "sub": "Quantique dans un groupe",
+   "desc": "Premier bénéficiaire du programme fédéral avec 1 Md$. Le quantique y est une activité parmi d'autres : exposition au thème sans le risque de survie des pure-players."
+  },
+  {
+   "name": "Alphabet",
+   "tk": "GOOGL",
+   "sym": "GOOGL",
+   "pays": "États-Unis",
+   "domain": "abc.xyz",
+   "sub": "Quantique dans un groupe",
+   "desc": "Auteur des démonstrations les plus médiatisées (Sycamore, Willow). Comme IBM, le quantique n'y pèse rien dans les comptes."
+  },
+  {
+   "name": "Honeywell",
+   "tk": "HON",
+   "sym": "HON",
+   "pays": "États-Unis",
+   "domain": "honeywell.com",
+   "sub": "Quantique dans un groupe",
+   "desc": "Actionnaire de référence de Quantinuum après son introduction en bourse : la façon la moins volatile de s'exposer à cette technologie."
+  },
+  {
+   "name": "GlobalFoundries",
+   "tk": "GFS",
+   "sym": "GFS",
+   "pays": "États-Unis",
+   "domain": "gf.com",
+   "sub": "Fabrication",
+   "desc": "Fonderie retenue pour fabriquer des puces quantiques sur le sol américain, avec 375 M$ du programme fédéral. Vend des pelles, pas de l'or."
+  }
+ ],
+ "basket": [
+  {
+   "tk": "IONQ",
+   "why": "Le seul chiffre d'affaires significatif du secteur et la trésorerie la plus confortable.",
+   "risk": "Environ 90 fois les ventes, aucune rentabilité, dépendance aux clouds tiers pour distribuer."
+  },
+  {
+   "tk": "QBTS",
+   "why": "Le recuit quantique a des clients qui paient aujourd'hui, pas dans dix ans.",
+   "risk": "Approche limitée à l'optimisation ; dilution continue par ventes d'actions au fil de l'eau."
+  },
+  {
+   "tk": "IBM",
+   "why": "Premier bénéficiaire du programme fédéral, sans le risque de survie d'un pure-player.",
+   "risk": "Le quantique ne changera rien aux comptes avant longtemps : exposition diluée."
+  },
+  {
+   "tk": "GFS",
+   "why": "Fournisseur de la chaîne plutôt que pari sur une technologie gagnante.",
+   "risk": "Dépend du cycle des semi-conducteurs bien plus que du quantique."
+  }
+ ]
+}
