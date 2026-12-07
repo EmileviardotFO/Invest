@@ -42,7 +42,7 @@
     "Demande des centres de données en hausse à trois chiffres, visibilité 2027-2028 selon la direction"
    ],
    "contre": [
-    "Dépendance indirecte à une poignée d'hyperscalers (part exacte des centres de données à vérifier ; 19 % des commandes fin 2023)",
+    "Dépendance indirecte à une poignée d'hyperscalers (part exacte des centres de données à vérifier ; 21 % des commandes en 2023)",
     "Bâtiment résidentiel faible (Amérique du Nord, Chine, France)"
    ]
   },
@@ -524,6 +524,111 @@
     "rn": 4.16,
     "fcf": 4.64,
     "div": 4.2
+   }
+  ]
+ },
+ "demande": {
+  "note": "Demande et coût de revient, 2016-2025. CE QUE SCHNEIDER NE PUBLIE PAS : aucune décomposition prix/volume de la croissance organique, et aucun ratio commandes sur facturation — px, vol et bb sont donc nuls par ABSENCE DE PUBLICATION, pas par défaut de collecte. Substitut publié : la ligne « prix net » de la passerelle d'EBITA ajusté, en millions d'euros — +102 (2016), +1 348 (2022), +1 391 (2023), +67 (2024), −179 (2025, dont −255 de matières et de droits de douane) et +280 M€ de prix produits au 1er semestre 2026. mb = MARGE BRUTE PUBLIÉE, le meilleur miroir public du coût de revient : 38,0 % en 2016, 42,1 % en 2025, soit +4,1 points, avec seulement deux reculs, 2022 (fret et composants) et 2025. carnet publié depuis l'exercice 2022 seulement (environ sept mois de ventes en 2024, chiffre non redonné pour 2025). conc = part des CENTRES DE DONNÉES dans les COMMANDES, mesure de débouché et non de client : 16 % en 2021, 21 % en 2023 (et non 19 % comme indiqué précédemment dans cette fiche), 24 % en 2024, 30 % en 2025. Aucune part du premier client n'est publiée ; le seul élément est verbal, environ 200 clients centres de données dont « deux ou trois représentent une large part de l'opportunité ». RÉGIONS, en % du chiffre d'affaires : Amérique du Nord 27,9 (2016), 34,0 (2023), 39 (2025), 44 au 3e trimestre 2026 ; Europe de l'Ouest 27,4 puis 22-23 ; Asie-Pacifique 27,1 puis 26 ; reste du monde 17,6 puis 12. Le dossier devient américain, ce qui fait du change et du risque douanier des risques de premier rang. INTRANTS : le cuivre est le seul nommé et chiffré dans la durée (environ la moitié des −200 M€ attendus en 2018), avec le plomb et le plastique ; les composants électroniques et le fret forment la seconde famille (−605 M€ en 2022) ; l'argent apparaît en 2026 à côté du cuivre. L'aluminium et l'acier ne sont jamais nommés. BAISSE DU COÛT DE REVIENT, le levier le mieux documenté : productivité industrielle publiée de +331 M€ (2019), +148 (2023), +331 (2024), +596 (2025, record), +535 au seul 1er semestre 2026, et objectif de 2,0 à 2,5 Md€ cumulés sur 2026-2030. Avertissement de la société : plus de 70 % de la productivité 2025 a été délivrée au 2e semestre, la base se durcit. MARCHÉ ADRESSABLE, communication d'entreprise : plus de 600 Md€ à +6 ou +7 % par an jusqu'en 2030, avec plus de 10 % par an pour les centres de données ; la prévision pour l'industrie a été RÉVISÉE EN BAISSE entre les éditions 2023 et 2025. SATURATION : centres de données en expansion franche, aucun signe de saturation, mais concentration croissante ; bâtiment résidentiel le seul débouché que la société qualifie elle-même de modéré, mûr en Europe et en voie de saturation en Chine ; tertiaire mûr ; industrie à deux vitesses et seul marché dont la société a abaissé sa propre prévision ; réseaux et infrastructures en expansion, et c'est la diversification la plus crédible face au risque centres de données. LECTURE PRIX CONTRE COÛT : le recul de marge brute de 2025 n'est PAS structurel — le prix net devient négatif pour la première fois depuis 2016 sous l'effet des matières et des douanes, et le mix bascule vers les systèmes, alors que la productivité atteint un record et que la demande est en expansion (+8,9 % organique, carnet +18 %) ; le 1er semestre 2026 confirme le retournement. CE QUI RESTE INTRANCHABLE : sans volumes ni coût unitaire publiés, la marge brute mélange l'évolution du coût et la dilution par le mix centres de données ; les deux lectures restent ouvertes, et le point de vérification est le prix net, qui doit redevenir durablement positif. Le vrai point de fragilité n'est pas la marge mais la dépendance croisée Amérique du Nord × centres de données × poignée de clients.",
+  "rows": [
+   {
+    "y": 2016,
+    "org": -0.9,
+    "px": null,
+    "vol": null,
+    "mb": 38.0,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2017,
+    "org": 3.2,
+    "px": null,
+    "vol": null,
+    "mb": 38.4,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2018,
+    "org": 6.6,
+    "px": null,
+    "vol": null,
+    "mb": 39.0,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2019,
+    "org": 4.2,
+    "px": null,
+    "vol": null,
+    "mb": 39.5,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2020,
+    "org": -4.7,
+    "px": null,
+    "vol": null,
+    "mb": 40.4,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2021,
+    "org": 12.7,
+    "px": null,
+    "vol": null,
+    "mb": 41.0,
+    "carnet": null,
+    "bb": null,
+    "conc": 16
+   },
+   {
+    "y": 2022,
+    "org": 12.2,
+    "px": null,
+    "vol": null,
+    "mb": 40.6,
+    "carnet": 16.5,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2023,
+    "org": 12.7,
+    "px": null,
+    "vol": null,
+    "mb": 41.8,
+    "carnet": 19.2,
+    "bb": null,
+    "conc": 21
+   },
+   {
+    "y": 2024,
+    "org": 8.4,
+    "px": null,
+    "vol": null,
+    "mb": 42.6,
+    "carnet": 21.4,
+    "bb": null,
+    "conc": 24
+   },
+   {
+    "y": 2025,
+    "org": 8.9,
+    "px": null,
+    "vol": null,
+    "mb": 42.1,
+    "carnet": 25.4,
+    "bb": null,
+    "conc": 30
    }
   ]
  }

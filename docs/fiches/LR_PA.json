@@ -464,5 +464,110 @@
     "div": 2.38
    }
   ]
+ },
+ "demande": {
+  "note": "Demande et coût de revient, 2016-2025. CE QUE LEGRAND NE PUBLIE PAS : aucune décomposition prix/volume, AUCUN CARNET DE COMMANDES et aucun ratio commandes sur facturation, aucune année. Ce n'est pas une lacune, c'est cohérent avec son modèle — vente en flux à plus de 100 000 distributeurs professionnels, visibilité de quelques semaines à quelques mois. CONSÉQUENCE POUR L'ANALYSE : il n'existe AUCUN indicateur avancé publié chez Legrand ; le seul signal est la croissance organique trimestrielle par région. Le seul repère de prix est longue période et il est décisif : la société revendique une hausse de ses prix de vente moyens d'ENVIRON 2 % PAR AN EN MOYENNE ENTRE 2010 ET 2025. mb = complément de la ligne « coût des ventes » du compte de résultat, calculé par nous (la société publie le coût des ventes, pas la marge brute) : 52,6 % en 2016, 50,8 % en 2025, point bas à 49,7 % en 2022. conc = part des CENTRES DE DONNÉES dans le chiffre d'affaires, mesure de débouché : plus de 10 % en 2020 (environ 0,7 Md€), environ 20 % en 2024, 26 % en 2025 (environ 2,4 Md€), 32 % au 1er semestre 2026, plus de 3 Md€ attendus sur 2026. Aucun client ne dépasse 10 % du chiffre d'affaires consolidé. RÉGIONS, en % : Europe environ 41 % de 2018 à 2024 puis 38,0 en 2025 et 33,1 sur neuf mois 2026 ; Amérique du Nord et centrale de 29,2 (2016) à 47,3 (neuf mois 2026), États-Unis seuls 44,7. Croissance organique par zone : Europe −2,3 % (2024), +1,9 (2025), −0,9 (neuf mois 2026) contre +4,5, +16,0 et +26,6 en Amérique du Nord. LE CIRCUIT DE VENTE, point aveugle à assumer : Legrand vend à l'installateur par la distribution professionnelle et ne publie ni la part de ses premiers distributeurs, ni les noms de Rexel ou Sonepar, ni la part du chiffre d'affaires passant par le canal. La concentration comptable est faible, mais sur une base juridique (entités facturées) et non économique : un distributeur mondial peut peser lourd par l'agrégation de ses filiales sans jamais apparaître au-delà de 10 %. Le pouvoir de prix revendiqué s'exerce face à ce canal, dont la capacité de négociation n'est pas documentée. INTRANTS : plastiques et métaux (acier, cuivre, laiton, aluminium) ; le cuivre n'est qu'un intrant parmi d'autres, contrairement à un câblier. Matières premières seules : environ 526 M€ en 2017, 589 en 2019, 694 en 2021, soit 9 à 10 % du chiffre d'affaires ; matières ET composants réunis : 2 876 M€ en 2024 et 3 253 en 2025, soit environ 34 % du chiffre d'affaires — les composants électroniques pèsent plus que les matières brutes. Inflation décrite : plus de +11 % en 2021 (près de +17 % au 4e trimestre), environ +12 % en 2022, la société reconnaissant alors que l'inflation a DÉPASSÉ ses hausses de prix. Droits de douane américains : environ +100 M$ de base de coûts en 2025, part répercutée non chiffrée. LECTURE, et c'est le cœur du dossier : la stabilité remarquable de la marge opérationnelle de Legrand NE VIENT PAS d'une expansion de la marge brute, qui s'est au contraire contractée de 1,8 point en dix ans. Elle vient du levier d'exploitation sur des frais qui croissent moins vite que le chiffre d'affaires, et du mix. Le prix à +2 % par an a couvert l'inflation sur longue période mais PAS année par année : en retard en 2021-2022 et de nouveau en 2025. Le pouvoir de prix est réel mais DÉCALÉ — il reconstitue la marge avec un à deux ans de retard, il ne la protège pas dans l'année du choc. CE QUI RESTE INTRANCHABLE : sans décomposition prix/volume, impossible de dire quelle part de la croissance 2025-2026 est du prix et quelle part est du volume de centres de données, donc impossible de dire si la marge tiendra à 21-22 % en 2027-2030 par le prix ou seulement par le volume. SATURATION : centres de données en expansion violente et presque entièrement américaine, mais sans carnet publié, c'est-à-dire sans l'indicateur qu'on voudrait sur un débouché de projets ; résidentiel mûr et probablement saturé en Europe de l'Ouest sur le neuf, le relais étant la rénovation et le contenu électrique par logement, pas le volume de logements ; tertiaire mixte, le classique cyclique et le spécialisé en expansion, les deux mélangés dans un même agrégat. Le basculement à surveiller, bien plus que la marge : Legrand devient un dossier centres de données américains avec un socle européen mûr.",
+  "rows": [
+   {
+    "y": 2016,
+    "org": 1.8,
+    "px": null,
+    "vol": null,
+    "mb": 52.6,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2017,
+    "org": 3.1,
+    "px": null,
+    "vol": null,
+    "mb": 52.4,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2018,
+    "org": 4.9,
+    "px": null,
+    "vol": null,
+    "mb": 52.2,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2019,
+    "org": 2.6,
+    "px": null,
+    "vol": null,
+    "mb": 51.9,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2020,
+    "org": -8.7,
+    "px": null,
+    "vol": null,
+    "mb": 52.2,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2021,
+    "org": 13.6,
+    "px": null,
+    "vol": null,
+    "mb": 50.8,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2022,
+    "org": 9.7,
+    "px": null,
+    "vol": null,
+    "mb": 49.7,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2023,
+    "org": 2.7,
+    "px": null,
+    "vol": null,
+    "mb": 52.3,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2024,
+    "org": 1.0,
+    "px": null,
+    "vol": null,
+    "mb": 51.6,
+    "carnet": null,
+    "bb": null,
+    "conc": 20
+   },
+   {
+    "y": 2025,
+    "org": 7.7,
+    "px": null,
+    "vol": null,
+    "mb": 50.8,
+    "carnet": null,
+    "bb": null,
+    "conc": 26
+   }
+  ]
  }
 }

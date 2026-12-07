@@ -131,6 +131,12 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   Attention : `fullFiche` exige `notes` et `piliers`, donc le bloc « Dix ans de comptes » de ces quatre valeurs NE S'AFFICHE PAS encore (le message « aucune analyse complète enregistrée » apparaît à la place).
   La donnée est en place, le rendu attendra l'analyse complète ou un garde dans `fullFiche`. Marge retenue pour les quatre : EBIT opérationnel hors réévaluation de la biomasse (IAS 41),
   chacune dans sa devise de publication (Mowi en Md€, SalMar et Grieg en Md NOK, Bakkafrost en Md DKK) ; volume abattu et EBIT par kilo dans la note. Grieg ne garde que Rogaland : le Finnmark est parti avec le Canada chez Cermaq.
+- Dimension demande et coût de revient : champ `demande` {note, rows[{y, org, px, vol, mb, carnet, bb, conc}]} d'une fiche, écrit le 2026-12-07 pour les dix de l'électrification.
+  `org` croissance organique publiée en %, `px`/`vol` contributions prix et volume en points, `mb` marge brute en % (miroir du coût de revient), `carnet` dans l'unité des comptes, `bb` commandes sur facturation, `conc` part du débouché dominant en %.
+  CONSTAT CENTRAL : **aucune des dix sociétés ne publie la décomposition prix/volume** — `px` et `vol` sont nuls partout sauf Vertiv 2022. ABB va jusqu'à regrouper prix et volume en un seul poste dans son propre pont de résultat.
+  Les substituts publiés sont la marge brute, le carnet et sa couverture, le ratio commandes sur facturation, la part du débouché dominant et la répartition régionale ; les notes portent aussi le jugement sur la saturation par débouché et par région, et ce qui reste intranchable.
+  Legrand ne publie AUCUN carnet (vente en flux par la distribution) et Prysmian AUCUNE marge brute (compte de résultat par nature). Vertiv a cessé de publier commandes et carnet au trimestre le 2026-02-11 : observation annuelle seulement, via le 10-K.
+  Pas encore de rendu dans `docs/index.html` : la donnée est en place, le bloc d'affichage reste à écrire.
 - Analyses complètes : `docs/fiches/<valeur>.json` (symbole avec `_` à la place des caractères spéciaux), chargées à
   la demande par `fullFiche` dans la fiche (environ 15 Ko chacune, hors de la page). Champs : notes {q,p,v,conf},
   piliers[{id,nom,note,conf,pour,contre}], calculs, scen12, scen5, risques, changer, faits, dates, sensibilites, liens,

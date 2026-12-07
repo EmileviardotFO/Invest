@@ -427,5 +427,110 @@
     "div": 0.94
    }
   ]
+ },
+ "demande": {
+  "note": "Demande et coût de revient, 2016-2025, en dollars (devise des comptes). DEUX RUPTURES DE BASE, non lissées : 2016 et 2017 sont publiés AVEC Power Grids et 2016 n'a jamais été retraité, de sorte que le saut de marge brute entre 2017 (29,9 %) et 2018 (30,9 %) mesure surtout la sortie du réseau électrique ; à partir de 2024 la Robotique sort et seul 2024 a été retraité — la ligne 2024 retient la base retraitée (39,2 %) pour être comparable à 2025, les chiffres d'origine étant 37,4 % et un carnet d'environ 21,6 Md$. CE QU'ABB NE PUBLIE PAS : aucune décomposition prix/volume — la société va jusqu'à regrouper les deux dans son propre pont de résultat, un seul poste « volume/prix » de +328 M$ face à « opérations » de −107 M$ au 4e trimestre 2025, ce qui met la productivité en NÉGATIF sur ce trimestre. Le discours qualitatif est en revanche hiérarchisé et il est le fait le plus utile du dossier : le prix domine en 2021-2022 (« strong pricing execution » compensant l'inflation), puis « mainly price and leverage on higher volumes » en 2023, puis « operating leverage on higher volumes with additional support from price » en 2024, puis « higher volumes with support from positive pricing » en 2025, et au 3e trimestre 2026 le prix n'est plus qu'« a low single-digit rate ». LE MOTEUR EST DONC PASSÉ DU PRIX AU VOLUME ENTRE 2022 ET 2025. C'est exactement pourquoi la marge brute recule de 60 points de base au 3e trimestre 2026 (40,6 contre 41,2 %) alors que les volumes montent de 14 % : le prix ne couvre plus la totalité de l'inflation des intrants et des droits de douane. mb = marge brute publiée, de 28,8 % en 2016 à 41,1 % en 2025. conc = part du débouché dominant, l'industrie, en % du chiffre d'affaires 2025 (estimation de la direction : industrie 52 %, bâtiments 19 %, services aux collectivités 16 %, transport et infrastructures 14 %) ; aucune part du premier client n'est publiée, et le seuil de 10 % que mentionne la note géographique porte sur des PAYS, pas sur des clients. RÉGIONS, en % du chiffre d'affaires : Amériques de 29 (2018) à 37 (2025), première région dès 2024 ; Asie-Moyen-Orient-Afrique de 34 à 28 ; Europe stable à 34-36. États-Unis de 6 397 M$ (2021) à 9 660 (2025), soit 29 % du groupe. CHINE : baisse en valeur absolue cinq ans de suite, 4 932 M$ (2021) à 3 650 (2025), soit −26 %, alors qu'ABB y produit environ 85 % en local pour local et ne peut donc l'imputer ni au change ni aux douanes — cela ressemble à une perte de marché structurelle, pas à un passage à vide. DIVISIONS ET NATURE DE LA DEMANDE : Électrification 17 357 M$ en 2025 (52 % du groupe, +11 % comparable), portée structurellement par les centres de données et les réseaux, marge d'EBITA opérationnel de 13,3 % en 2019 à 23,5 % en 2025 ; Mouvement 8 247 M$ (25 %, +4 %), hybride, avec une partie courte cycle qui a stagné à 0 % en 2024 puis repart d'une base basse ; Automatisme 8 084 M$ (24 %, +3 %), le segment franchement cyclique, qui vit de carnet (10,1 Md$, davantage que l'Électrification à 9,4) et dont la marge RECULE de 15,1 à 14,0 %. INTRANTS : acier, cuivre, aluminium et pétrole, avec deux aveux constants dans les facteurs de risque — « nous ne couvrons pas entièrement » et le risque d'être « incapable de relever les prix » pour compenser. Chronologie : pénuries et inflation en 2021-2022, coûts salariaux en 2023, retour des matières en 2025 avec « rising copper and silver prices as well as tariffs ». Aucun volume acheté, aucune part des matières dans le coût des ventes, aucune couverture chiffrée. CE QU'ABB ATTRIBUE À SA PROGRESSION DE MARGE, et c'est décevant : la trajectoire est incontestable (marge d'EBITA opérationnel de 11,2 % en 2017 à 19,0 % en 2025 et 20,8 % au 3e trimestre 2026, marge brute +11 points en cinq ans), mais la société ne fournit AUCUNE décomposition quantifiée prix/volume/mix/productivité, ni au Capital Markets Day 2025, ni dans le rapport intégré. La hausse combine donc un effet de périmètre massif — sortie de Power Grids puis de la Robotique, deux activités à marge inférieure —, un rattrapage de prix en 2021-2023 et un levier d'exploitation sur des volumes records. La part de productivité pure n'est PAS démontrée. SATURATION : Électrification sur centres de données et réseaux, aucun signe de saturation (commandes +40 %, carnet 32,3 Md$ en hausse de 37 %, ratio 1,24) mais le carnet n'est livré qu'à 26 % en 2026 et 41 % en 2027, donc le chiffre d'affaires de 2028-2030 dépend de commandes pas encore prises ; bâtiments mûrs et saturés en Europe ; services aux collectivités portés par le renouvellement ; automatisme de procédé en bas de cycle, pas saturé mais pas moteur, marge déjà en recul ; Mouvement courte cycle, plafond atteint sur le cycle précédent ; Robotique, ABB a elle-même tranché en s'en séparant. Chine, seul vrai point de bascule. INTRANCHABLE : la soutenabilité d'une marge brute à 41 %. La demande est démontrée, le prix est démontré jusqu'en 2023 et faible aujourd'hui, mais le coût de revient unitaire n'est publié sous aucune forme. Le recul de 60 points de base au 3e trimestre 2026 avec des volumes en hausse de 14 % est le premier signal que l'inflation mord plus vite que le prix ne suit. Tant qu'ABB ne chiffre pas sa productivité, cette marge doit être lue comme le produit d'un périmètre assaini et d'un pic de volumes, non comme un acquis industriel.",
+  "rows": [
+   {
+    "y": 2016,
+    "org": -1,
+    "px": null,
+    "vol": null,
+    "mb": 28.8,
+    "carnet": 23.0,
+    "bb": 0.99,
+    "conc": null
+   },
+   {
+    "y": 2017,
+    "org": 1,
+    "px": null,
+    "vol": null,
+    "mb": 29.9,
+    "carnet": 22.41,
+    "bb": 0.97,
+    "conc": null
+   },
+   {
+    "y": 2018,
+    "org": 4,
+    "px": null,
+    "vol": null,
+    "mb": 30.9,
+    "carnet": 13.08,
+    "bb": 1.03,
+    "conc": null
+   },
+   {
+    "y": 2019,
+    "org": 1,
+    "px": null,
+    "vol": null,
+    "mb": 31.8,
+    "carnet": 13.32,
+    "bb": 1.02,
+    "conc": null
+   },
+   {
+    "y": 2020,
+    "org": -5,
+    "px": null,
+    "vol": null,
+    "mb": 30.1,
+    "carnet": 14.3,
+    "bb": 1.01,
+    "conc": null
+   },
+   {
+    "y": 2021,
+    "org": 8,
+    "px": null,
+    "vol": null,
+    "mb": 32.7,
+    "carnet": 16.61,
+    "bb": 1.1,
+    "conc": null
+   },
+   {
+    "y": 2022,
+    "org": 12,
+    "px": null,
+    "vol": null,
+    "mb": 33.0,
+    "carnet": 19.87,
+    "bb": 1.15,
+    "conc": null
+   },
+   {
+    "y": 2023,
+    "org": 14,
+    "px": null,
+    "vol": null,
+    "mb": 34.8,
+    "carnet": 21.6,
+    "bb": 1.05,
+    "conc": null
+   },
+   {
+    "y": 2024,
+    "org": 3,
+    "px": null,
+    "vol": null,
+    "mb": 39.2,
+    "carnet": 19.98,
+    "bb": 1.03,
+    "conc": null
+   },
+   {
+    "y": 2025,
+    "org": 7,
+    "px": null,
+    "vol": null,
+    "mb": 41.1,
+    "carnet": 25.28,
+    "bb": 1.11,
+    "conc": 52
+   }
+  ]
  }
 }
