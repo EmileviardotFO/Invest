@@ -292,35 +292,40 @@
   ],
   [
    "Rendement attendu à 5 ans",
-   "non calculé",
-   "Dépend du cours d'entrée, inconnu à ce jour."
+   "environ 7 % par an",
+   "Moyenne pondérée des trois scénarios à cinq ans : 30 % × 18 % + 45 % × 9 % + 25 % × (−11 %). Jugement, pas une prévision."
   ],
   [
-   "Écart au plus haut",
-   "−65 %",
-   "Plus haut historique 96,68 $ le 16 juin 2026 ; cours 33,31 $ au 4 décembre. Plus bas de 52 semaines 29,50 $."
+   "Écart au plus haut de 52 semaines",
+   "−64,4 %",
+   "Plus haut 93,55 $ en clôture le 22 juin 2026, plus bas 30,24 $ le 20 novembre 2026 ; cours 33,31 $ au 4 décembre. Le plus bas est à 9 % seulement sous le cours actuel."
   ],
   [
    "Capitalisation",
    "8,3 Md$",
    "247,81 M d'actions × 33,31 $. À comparer : TSMC 1 859 Md$, Broadcom 1 550 Md$."
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "2,6",
+   "Hausse du scénario favorable (45 $, soit +35 %) rapportée à la baisse du scénario défavorable (29 $, soit −13 %). L'asymétrie est bonne parce que le titre est déjà tout près de son plus bas annuel, pas parce que la société est solide."
   ]
  ],
  "scen12": [
   {
    "n": "favorable",
    "p": 30,
-   "t": "Marge brute au-dessus de 19 % au 4e trimestre, prévision 2027 de croissance à deux chiffres et premiers éléments chiffrés sur l'Arizona : le marché paie l'inflexion de marge."
+   "t": "Marge brute au-dessus de 19 % au 4e trimestre, prévision 2027 de croissance à deux chiffres et premiers éléments chiffrés sur l'Arizona : retour vers 42-48 $, soit 17 à 19 fois les bénéfices."
   },
   {
    "n": "central",
    "p": 45,
-   "t": "Chiffre d'affaires autour de 1,95 Md$ au 4e trimestre comme annoncé, capex 2027 encore élevé, cash-flow libre négatif sur l'année : le titre suit le secteur sans prime."
+   "t": "Chiffre d'affaires autour de 1,95 Md$ au 4e trimestre comme annoncé, capex 2027 encore élevé, cash-flow libre négatif sur l'année : 31-38 $, le titre suit le secteur sans prime."
   },
   {
    "n": "défavorable",
    "p": 25,
-   "t": "Ralentissement des communications, report de commandes d'Apple ou capex 2027 relevé sans visibilité : retour vers le plus bas annuel."
+   "t": "Ralentissement des communications, report de commandes d'Apple ou capex 2027 relevé sans visibilité : retour sur le plus bas annuel, 29-30 $."
   }
  ],
  "scen5": [
@@ -376,11 +381,15 @@
  ],
  "dates": [
   {
+   "d": "2027-01",
+   "t": "Publication du calendrier des résultats annuels (date à confirmer)"
+  },
+  {
    "d": "2027-02",
    "t": "Résultats du 4e trimestre et de l'exercice 2026, prévision 2027 et surtout capex 2027 (date à confirmer)"
   }
  ],
- "niveaux": "33,31 $ au 4 décembre 2026, soit −65 % depuis le plus haut historique de 96,68 $ du 16 juin 2026, et tout près du plus bas de 52 semaines (29,50 $). Le titre perd 15,6 % depuis janvier et 22,9 % sur un an. Repère : 16 fois le bénéfice 2026 correspond à environ 40 $.",
+ "niveaux": "33,31 $ au 4 décembre 2026, soit −64,4 % depuis le plus haut de 93,55 $ du 22 juin 2026. Le plus bas de 52 semaines, 30,24 $ le 20 novembre, n'est qu'à 9 % sous le cours : le marché a déjà largement sanctionné. Le titre perd 15,6 % depuis janvier et 22,9 % sur un an. Repère : 16 fois le bénéfice 2026 correspond à environ 40 $.",
  "dividende": "0,08352 $ par trimestre, soit 0,334 $ par an, relevé de 1 % en novembre 2025. Rendement de 1,0 % au cours de 33,31 $. Le dividende est versé alors que le cash-flow libre est négatif : il est financé par la trésorerie, pas par l'exploitation. Retenue à la source américaine de 30 %, ramenée à 15 % par convention selon le pays de résidence, à vérifier auprès du courtier.",
  "acces": "Nasdaq, en dollars, non éligible au PEA. Attention à la ligne AMKR23 cotée à la bourse de Thaïlande, qui n'est pas le même instrument.",
  "sensibilites": {
