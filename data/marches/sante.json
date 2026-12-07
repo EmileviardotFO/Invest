@@ -1,7 +1,7 @@
 {
  "id": "sante",
  "name": "Santé et pharmacie",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "insight": {
   "dir": "flat",
   "kind": "reperes",
@@ -306,6 +306,70 @@
    "domain": "argenx.com",
    "sub": "Biotechnologie",
    "desc": "Biotechnologie spécialisée dans les maladies auto-immunes."
+  },
+  {
+   "name": "Medtronic",
+   "tk": "MDT",
+   "sym": "MDT",
+   "pays": "Irlande",
+   "domain": "medtronic.com",
+   "sub": "Dispositifs médicaux",
+   "desc": "Premier fabricant mondial de dispositifs médicaux (cardiologie, diabète, chirurgie). Son robot Hugo a été autorisé par la FDA en urologie en décembre 2025 : premier concurrent sérieux d'Intuitive Surgical."
+  },
+  {
+   "name": "Stryker",
+   "tk": "SYK",
+   "sym": "SYK",
+   "pays": "États-Unis",
+   "domain": "stryker.com",
+   "sub": "Orthopédie, robotique",
+   "desc": "Prothèses de hanche et de genou, blocs opératoires. Son robot Mako domine la robotique orthopédique, un marché distinct de celui des tissus mous."
+  },
+  {
+   "name": "Boston Scientific",
+   "tk": "BSX",
+   "sym": "BSX",
+   "pays": "États-Unis",
+   "domain": "bostonscientific.com",
+   "sub": "Cardiologie interventionnelle",
+   "desc": "Dispositifs de cardiologie et d'électrophysiologie. La croissance la plus rapide des grands fabricants de matériel médical."
+  },
+  {
+   "name": "Becton Dickinson",
+   "tk": "BDX",
+   "sym": "BDX",
+   "pays": "États-Unis",
+   "domain": "bd.com",
+   "sub": "Consommables médicaux",
+   "desc": "Seringues, cathéters, automates de laboratoire. Le consommable hospitalier à l'état pur : peu de brevets, beaucoup de volume."
+  },
+  {
+   "name": "Sartorius Stedim Biotech",
+   "tk": "DIM.PA",
+   "sym": "DIM",
+   "pays": "France",
+   "domain": "sartorius.com",
+   "sub": "Équipements de bioproduction",
+   "desc": "Matériel à usage unique pour produire les médicaments biologiques. Éligible au PEA. Dépend des budgets de ses clients, pas de la maladie.",
+   "pea": true
+  },
+  {
+   "name": "Qiagen",
+   "tk": "QIA.DE",
+   "sym": "QIA",
+   "pays": "Pays-Bas",
+   "domain": "qiagen.com",
+   "sub": "Diagnostic moléculaire",
+   "desc": "Réactifs et automates de préparation d'échantillons, vendus aux laboratoires et aux hôpitaux."
+  },
+  {
+   "name": "McKesson",
+   "tk": "MCK",
+   "sym": "MCK",
+   "pays": "États-Unis",
+   "domain": "mckesson.com",
+   "sub": "Distribution pharmaceutique",
+   "desc": "Distribue les médicaments aux pharmacies et aux hôpitaux américains. Marge nette d'environ 1 % : un métier de logistique, pas de brevet."
   }
  ],
  "basket": [
