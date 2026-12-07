@@ -343,5 +343,91 @@
   "Idéal Investisseur (détail par segment), AFP",
   "AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse, Idéal Investisseur, BFM Bourse (oct. 2025)",
   "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
- ]
+ ],
+ "series10": {
+  "unit": "Md€",
+  "note": "Dix exercices civils 2016-2025, en milliards d'euros. Chiffre d'affaires : une seule base sur toute la série, celui À COURS DES MÉTAUX COURANTS, c'est-à-dire du compte de résultat. La seconde base publiée par Nexans (« à cours des métaux constants »), qu'elle suit pour sa croissance organique, n'est pas utilisée : elle donne 1,4 à 1,7 Md€ de moins, et elle a elle-même changé de convention de cuivre (environ 1 500 €/t jusqu'en 2019, 5 000 €/t depuis 2020), ce qui rend ses deux périodes incomparables. Marge = EBITDA rapporté à ce même chiffre d'affaires à cours courants, donc CALCULÉE PAR NOUS et volontairement différente du taux publié par Nexans, qui rapporte l'EBITDA au chiffre d'affaires standard (11,9 % publié pour 2025 contre 9,3 % ici). L'EBITDA retenu est celui mis en avant par la société pour l'exercice : « EBITDA » de 2016 à 2022, « EBITDA ajusté » de 2023 à 2025, seule mesure publiée en tête ensuite ; l'écart entre les deux notions est faible là où les deux existent. Ce n'est PAS une marge d'exploitation. Résultat net part du groupe, et non le résultat net consolidé souvent mis en avant. Cash-flow libre publié et NON normalisé pour 2019, 2020, 2022, 2023, 2024 et 2025 — le flux « normalisé » mis en avant par la société est écarté car très supérieur (454 M€ pour 2023 et 2024 contre 234 et 313 publiés) ; pour 2016, 2017, 2018 et 2021 aucun flux n'est publié et le chiffre est calculé par nous, d'où deux exercices légèrement négatifs. Dividende au titre de l'exercice, à null en 2019 : la proposition de 0,40 € a été retirée en mars 2020 et rien n'a été versé. RUPTURE MAJEURE EN 2025 : les comptes sont établis sur les activités poursuivies après classement en cours de cession des métiers Industry & Solutions (AmerCable, Lynxeo, Autoelectric). Le recul apparent de 8,546 Md€ en 2024 à 7,810 Md€ en 2025 N'EST PAS une baisse d'activité : à périmètre retraité, 2024 vaut 6,917 Md€ et 2025 progresse de 12,9 %. Les lignes 2024 et 2025 ne sont donc pas comparables entre elles. Plus largement, la transformation « New Nexans » annoncée en février 2019 rétrécit le périmètre par cessions successives, chaque exercice portant un périmètre un peu plus étroit que le précédent.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 5.814,
+    "mop": 6.4,
+    "rn": 0.061,
+    "fcf": -0.016,
+    "div": 0.5
+   },
+   {
+    "y": 2017,
+    "ca": 6.37,
+    "mop": 6.5,
+    "rn": 0.125,
+    "fcf": -0.004,
+    "div": 0.7
+   },
+   {
+    "y": 2018,
+    "ca": 6.49,
+    "mop": 5.0,
+    "rn": 0.014,
+    "fcf": 0.056,
+    "div": 0.3
+   },
+   {
+    "y": 2019,
+    "ca": 6.735,
+    "mop": 6.1,
+    "rn": -0.122,
+    "fcf": 0.025,
+    "div": null
+   },
+   {
+    "y": 2020,
+    "ca": 5.979,
+    "mop": 5.8,
+    "rn": 0.078,
+    "fcf": 0.157,
+    "div": 0.7
+   },
+   {
+    "y": 2021,
+    "ca": 7.374,
+    "mop": 6.3,
+    "rn": 0.164,
+    "fcf": 0.195,
+    "div": 1.2
+   },
+   {
+    "y": 2022,
+    "ca": 8.369,
+    "mop": 7.2,
+    "rn": 0.245,
+    "fcf": 0.271,
+    "div": 2.1
+   },
+   {
+    "y": 2023,
+    "ca": 7.79,
+    "mop": 8.5,
+    "rn": 0.221,
+    "fcf": 0.234,
+    "div": 2.3
+   },
+   {
+    "y": 2024,
+    "ca": 8.546,
+    "mop": 9.4,
+    "rn": 0.279,
+    "fcf": 0.313,
+    "div": 2.6
+   },
+   {
+    "y": 2025,
+    "ca": 7.81,
+    "mop": 9.3,
+    "rn": 0.352,
+    "fcf": 0.344,
+    "div": 2.9
+   }
+  ]
+ }
 }

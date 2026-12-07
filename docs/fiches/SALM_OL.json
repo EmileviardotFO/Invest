@@ -1,0 +1,92 @@
+{
+ "tk": "SALM.OL",
+ "name": "SalMar ASA",
+ "place": "Oslo Børs",
+ "cur": "NOK",
+ "series10": {
+  "unit": "Md NOK",
+  "note": "SalMar ASA, Norvège, comptes publiés en couronnes norvégiennes : la série est en milliards de NOK, sans aucune conversion. Exercice civil. Marge = EBIT OPÉRATIONNEL publié par SalMar (avant réévaluation de la biomasse à la juste valeur, IAS 41, et avant éléments non récurrents) rapporté au chiffre d'affaires, même définition sur les dix exercices. Le résultat net est part des actionnaires de SalMar ASA mais reste COMPTABLE : il intègre IAS 41 et les variations de valeur des contrats, et peut donc monter quand l'EBIT opérationnel baisse — c'est le cas de 2016 contre 2017. Ne pas le lire comme du cash. Cash-flow libre non publié, calculé par nous (flux d'exploitation − paiements d'immobilisations corporelles ET incorporelles, licences comprises) ; il est négatif en 2020 parce que SalMar a payé 2 026 MNOK de licences acquises aux enchères de capacité en plus de 1 730 MNOK d'investissements corporels. Dividende par action rattaché à l'exercice, proposé par le conseil et versé l'année suivante ; à null et non à zéro pour 2019 : les 21,00 NOK annoncés ont été annulés le 17 mars 2020 (pandémie) et rien n'a été versé au titre de cet exercice. RUPTURE DE PÉRIMÈTRE : SalMar a absorbé NTS ASA, et donc SalmoNor ainsi que Norway Royal Salmon ; le contrôle a été obtenu à la clôture de l'offre le 10 novembre 2022 et la consolidation prend effet au 1er novembre 2022. L'exercice 2022 ne porte donc que deux mois du nouvel ensemble et 2023 est le premier exercice en périmètre plein, d'où le saut du chiffre d'affaires de 20,2 à 28,2 Md NOK et du volume de 194 à 254 milliers de tonnes : toute comparaison avant/après 2022 doit en tenir compte. Le groupe inclut aussi SalMar Aker Ocean (élevage au large) et la participation dans Icelandic Salmon ; Scottish Sea Farms (Norskott Havbruk, 50 %) est une coentreprise mise en équivalence et n'est PAS dans les volumes. VOLUME ABATTU (milliers de tonnes équivalent poids vidé) et EBIT OPÉRATIONNEL PAR KILO publiés : 2016 115,6 kt et 21,03 NOK/kg ; 2017 135,2 kt et 23,40 ; 2018 142,5 kt et 24,29 ; 2019 153,1 kt et 20,04 ; 2020 161,5 kt et 18,62 ; 2021 182,1 kt et 16,08 ; 2022 193,7 kt et 23,05 ; 2023 254,1 kt et 31,8 ; 2024 231,8 kt et 23,4 ; 2025 284,5 kt et 13,6. Vérification faite : l'EBIT opérationnel divisé par le volume redonne bien le chiffre par kilo publié sur les dix exercices. Le volume consolidé 2025 publié est de 284,5 kt ; les reprises de presse évoquant plus de 300 000 tonnes ajoutent des volumes hors consolidation et n'ont pas été utilisées. Sources : rapports du 4e trimestre et rapports annuels de SalMar.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 9.03,
+    "mop": 26.9,
+    "rn": 2.64,
+    "fcf": null,
+    "div": 12.0
+   },
+   {
+    "y": 2017,
+    "ca": 10.82,
+    "mop": 29.2,
+    "rn": 2.27,
+    "fcf": 2.44,
+    "div": 19.0
+   },
+   {
+    "y": 2018,
+    "ca": 11.34,
+    "mop": 30.5,
+    "rn": 3.57,
+    "fcf": 1.84,
+    "div": 23.0
+   },
+   {
+    "y": 2019,
+    "ca": 12.24,
+    "mop": 25.1,
+    "rn": 2.49,
+    "fcf": 1.68,
+    "div": null
+   },
+   {
+    "y": 2020,
+    "ca": 12.91,
+    "mop": 23.3,
+    "rn": 1.98,
+    "fcf": -0.58,
+    "div": 20.0
+   },
+   {
+    "y": 2021,
+    "ca": 15.04,
+    "mop": 19.5,
+    "rn": 2.62,
+    "fcf": 0.68,
+    "div": 20.0
+   },
+   {
+    "y": 2022,
+    "ca": 20.16,
+    "mop": 22.1,
+    "rn": 3.31,
+    "fcf": 1.77,
+    "div": 20.0
+   },
+   {
+    "y": 2023,
+    "ca": 28.22,
+    "mop": 28.7,
+    "rn": 3.2,
+    "fcf": 6.63,
+    "div": 35.0
+   },
+   {
+    "y": 2024,
+    "ca": 26.43,
+    "mop": 20.5,
+    "rn": 2.97,
+    "fcf": 2.86,
+    "div": 22.0
+   },
+   {
+    "y": 2025,
+    "ca": 27.39,
+    "mop": 14.1,
+    "rn": 1.11,
+    "fcf": 1.26,
+    "div": 10.0
+   }
+  ]
+ }
+}

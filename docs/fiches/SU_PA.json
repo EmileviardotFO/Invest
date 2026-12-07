@@ -440,5 +440,91 @@
   "Quartr (ROCE 2025)",
   "Rendement Bourse, Divaltis (historique du dividende)",
   "Yahoo Finance (cours, capitalisation, 6 déc. 2026)"
- ]
+ ],
+ "series10": {
+  "unit": "Md€",
+  "note": "Dix exercices civils 2016-2025, en milliards d'euros. Marge = MARGE D'EBITA AJUSTÉ publiée par Schneider Electric (EBITA ajusté / chiffre d'affaires), la mesure que la société suit elle-même, une seule définition sur les dix exercices, jamais le résultat d'exploitation comptable. Résultat net part du groupe. Cash-flow libre tel que publié par la société. Dividende par action proposé au titre de l'exercice et versé l'année suivante (4,20 € au titre de 2025, soumis à l'assemblée du 7 mai 2026). Exercice 2016 : chiffre d'affaires, marge et résultat net sont les comparatifs retraités de la déconsolidation de l'activité solaire, tels que présentés dans les comptes 2017 ; le cash-flow libre de 2016 (2,21 Md€) n'existe en revanche que sur la base publiée à l'époque, solaire compris — seule entorse à l'homogénéité de la série, signalée ici. Sources : communiqués de résultats annuels et comptes consolidés de Schneider Electric.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 24.46,
+    "mop": 14.3,
+    "rn": 1.75,
+    "fcf": 2.21,
+    "div": 2.04
+   },
+   {
+    "y": 2017,
+    "ca": 24.74,
+    "mop": 14.8,
+    "rn": 2.15,
+    "fcf": 2.25,
+    "div": 2.2
+   },
+   {
+    "y": 2018,
+    "ca": 25.72,
+    "mop": 15.1,
+    "rn": 2.33,
+    "fcf": 2.1,
+    "div": 2.35
+   },
+   {
+    "y": 2019,
+    "ca": 27.16,
+    "mop": 15.6,
+    "rn": 2.41,
+    "fcf": 3.48,
+    "div": 2.55
+   },
+   {
+    "y": 2020,
+    "ca": 25.16,
+    "mop": 15.6,
+    "rn": 2.13,
+    "fcf": 3.67,
+    "div": 2.6
+   },
+   {
+    "y": 2021,
+    "ca": 28.91,
+    "mop": 17.3,
+    "rn": 3.2,
+    "fcf": 2.8,
+    "div": 2.9
+   },
+   {
+    "y": 2022,
+    "ca": 34.18,
+    "mop": 17.6,
+    "rn": 3.48,
+    "fcf": 3.33,
+    "div": 3.15
+   },
+   {
+    "y": 2023,
+    "ca": 35.9,
+    "mop": 17.9,
+    "rn": 4.0,
+    "fcf": 4.59,
+    "div": 3.5
+   },
+   {
+    "y": 2024,
+    "ca": 38.15,
+    "mop": 18.6,
+    "rn": 4.27,
+    "fcf": 4.22,
+    "div": 3.9
+   },
+   {
+    "y": 2025,
+    "ca": 40.15,
+    "mop": 18.7,
+    "rn": 4.16,
+    "fcf": 4.64,
+    "div": 4.2
+   }
+  ]
+ }
 }

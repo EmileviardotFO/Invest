@@ -378,5 +378,91 @@
   "Legrand : résultats des neuf premiers mois 2026 (5 nov. 2026), journée investisseurs (28 sept. 2026)",
   "AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse, Reuters via Boursorama",
   "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
- ]
+ ],
+ "series10": {
+  "unit": "Md€",
+  "note": "Dix exercices civils 2016-2025, en milliards d'euros. Marge = MARGE OPÉRATIONNELLE AJUSTÉE publiée par Legrand, la mesure que la société suit elle-même, une seule définition sur les dix exercices. Sa stabilité autour de 20 % est la signature du dossier. Résultat net part du groupe. Cash-flow libre publié (non normalisé). Dividende par action au titre de l'exercice, proposé par le conseil et effectivement versé, sauf au titre de 2019 : la proposition de 1,42 € a été ramenée à 1,34 € au printemps 2020 (Covid) et c'est 1,34 € qui est retenu. Avertissement de méthode : le graphique historique 2012-2025 du document d'enregistrement universel 2025 s'extrait avec un décalage d'un an et donne des valeurs fausses ; la série vient des communiqués de résultats annuels, chacun recoupé avec son comparatif.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 5.019,
+    "mop": 19.5,
+    "rn": 0.629,
+    "fcf": 0.673,
+    "div": 1.19
+   },
+   {
+    "y": 2017,
+    "ca": 5.521,
+    "mop": 20.0,
+    "rn": 0.711,
+    "fcf": 0.696,
+    "div": 1.26
+   },
+   {
+    "y": 2018,
+    "ca": 5.997,
+    "mop": 20.2,
+    "rn": 0.772,
+    "fcf": 0.746,
+    "div": 1.34
+   },
+   {
+    "y": 2019,
+    "ca": 6.622,
+    "mop": 20.0,
+    "rn": 0.835,
+    "fcf": 1.044,
+    "div": 1.34
+   },
+   {
+    "y": 2020,
+    "ca": 6.1,
+    "mop": 19.0,
+    "rn": 0.681,
+    "fcf": 1.029,
+    "div": 1.42
+   },
+   {
+    "y": 2021,
+    "ca": 6.994,
+    "mop": 20.5,
+    "rn": 0.905,
+    "fcf": 0.952,
+    "div": 1.65
+   },
+   {
+    "y": 2022,
+    "ca": 8.339,
+    "mop": 20.4,
+    "rn": 1.0,
+    "fcf": 1.036,
+    "div": 1.9
+   },
+   {
+    "y": 2023,
+    "ca": 8.417,
+    "mop": 21.0,
+    "rn": 1.149,
+    "fcf": 1.585,
+    "div": 2.09
+   },
+   {
+    "y": 2024,
+    "ca": 8.649,
+    "mop": 20.5,
+    "rn": 1.166,
+    "fcf": 1.291,
+    "div": 2.2
+   },
+   {
+    "y": 2025,
+    "ca": 9.481,
+    "mop": 20.7,
+    "rn": 1.245,
+    "fcf": 1.331,
+    "div": 2.38
+   }
+  ]
+ }
 }

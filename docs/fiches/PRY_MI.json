@@ -398,5 +398,91 @@
   "Prysmian : communiqué du T3 2026 (29 oct. 2026)",
   "Il Sole 24 Ore, Milano Finanza, Teleborsa, Websim",
   "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
- ]
+ ],
+ "series10": {
+  "unit": "Md€",
+  "note": "Dix exercices civils 2016-2025, en milliards d'euros. Chiffre d'affaires : une seule base sur toute la série, celui PUBLIÉ AU COMPTE DE RÉSULTAT, À PRIX DES MÉTAUX COURANTS. Marge = MARGE D'EBITDA AJUSTÉ (EBITDA ajusté publié ÷ ce chiffre d'affaires) : ce n'est PAS une marge d'exploitation et elle n'est donc pas comparable à celles de Schneider, Legrand ou ABB. Attention : depuis 2024 Prysmian met en avant une marge d'EBITDA ajusté « à prix des métaux constants », mécaniquement plus élevée car le dénominateur exclut l'effet cuivre (14,2 % en 2025 contre 12,2 % ici) ; nous retenons la version à prix courants, publiée elle aussi. Cash-flow libre publié, ligne hors acquisitions et cessions, même définition sur dix ans. RUPTURES DE PÉRIMÈTRE, non lissées : 2018 est le premier exercice avec General Cable, consolidé de juin à décembre seulement, d'où un chiffre d'affaires qui bondit de 7,9 à 10,2 Md€ et une marge diluée à 7,5 % par l'intégration d'un acteur nord-américain peu rentable ; 2019 est le premier exercice complet avec General Cable ; 2021-2022 montent surtout sous l'effet du PRIX DU CUIVRE refacturé, ce qui gonfle le chiffre d'affaires et comprime mécaniquement la marge en pourcentage ; 2024 intègre Encore Wire sur une partie de l'année (saut de marge, Encore Wire étant bien plus rentable que la moyenne) et 2025 est le premier exercice complet avec elle. Le résultat net 2025 de 1,27 Md€ inclut environ 346 M€ de plus-value nette d'impôt sur la cession de la participation YOFC. Le dividende au titre de 2019 a été ramené de 0,50 à 0,25 € (Covid) : c'est 0,25 € qui est retenu.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 7.567,
+    "mop": 9.4,
+    "rn": 0.246,
+    "fcf": 0.331,
+    "div": 0.43
+   },
+   {
+    "y": 2017,
+    "ca": 7.901,
+    "mop": 9.3,
+    "rn": 0.227,
+    "fcf": 0.318,
+    "div": 0.43
+   },
+   {
+    "y": 2018,
+    "ca": 10.158,
+    "mop": 7.5,
+    "rn": 0.13,
+    "fcf": 0.1,
+    "div": 0.43
+   },
+   {
+    "y": 2019,
+    "ca": 11.519,
+    "mop": 8.7,
+    "rn": 0.292,
+    "fcf": 0.433,
+    "div": 0.25
+   },
+   {
+    "y": 2020,
+    "ca": 10.016,
+    "mop": 8.4,
+    "rn": 0.178,
+    "fcf": 0.375,
+    "div": 0.5
+   },
+   {
+    "y": 2021,
+    "ca": 12.736,
+    "mop": 7.7,
+    "rn": 0.308,
+    "fcf": 0.365,
+    "div": 0.55
+   },
+   {
+    "y": 2022,
+    "ca": 16.067,
+    "mop": 9.3,
+    "rn": 0.504,
+    "fcf": 0.559,
+    "div": 0.6
+   },
+   {
+    "y": 2023,
+    "ca": 15.354,
+    "mop": 10.6,
+    "rn": 0.529,
+    "fcf": 0.724,
+    "div": 0.7
+   },
+   {
+    "y": 2024,
+    "ca": 17.026,
+    "mop": 11.3,
+    "rn": 0.729,
+    "fcf": 1.011,
+    "div": 0.8
+   },
+   {
+    "y": 2025,
+    "ca": 19.65,
+    "mop": 12.2,
+    "rn": 1.27,
+    "fcf": 1.171,
+    "div": 0.9
+   }
+  ]
+ }
 }

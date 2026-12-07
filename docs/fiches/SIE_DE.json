@@ -336,5 +336,91 @@
   "Siemens : communiqué des résultats de l'exercice 2026 et perspectives 2027 (12 nov. 2026)",
   "Siemens : communiqué des résultats de l'exercice 2026 (12 nov. 2026)",
   "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
- ]
+ ],
+ "series10": {
+  "unit": "Md€",
+  "note": "Dix exercices 2016-2025, en milliards d'euros. EXERCICE DÉCALÉ, clos le 30 SEPTEMBRE : l'exercice 2025 couvre octobre 2024 à septembre 2025. L'exercice 2026, clos le 30 septembre 2026 et déjà publié, n'est pas encore dans la série (à ajouter). Marge = MARGE DES ACTIVITÉS INDUSTRIELLES publiée, mais l'intitulé a changé : résultat opérationnel sectoriel type EBIT pour 2016-2017, EBITA ajusté des activités industrielles pour 2018-2021, « Industrial Business profit margin » (même indicateur renommé) pour 2022-2025. Il y a donc UNE RUPTURE DE DÉFINITION entre 2017 et 2018 ; de 2018 à 2025 la définition est unique. Résultat net part du groupe (et non le résultat net total des plaquettes de synthèse). Cash-flow libre du GROUPE, activités poursuivies et abandonnées, même base sur dix exercices : ce n'est pas celui des seules activités industrielles, sensiblement plus élevé (11,89 Md€ en 2025 contre 10,81 pour le groupe). RUPTURES DE PÉRIMÈTRE, non lissées : la scission de Siemens Energy (28 septembre 2020) explique la chute du chiffre d'affaires de 86,85 Md€ en 2019 à 57,14 Md€ en 2020 — une sortie de périmètre, pas un effondrement d'activité ; la participation résiduelle dans Siemens Energy, mise en équivalence puis réduite, rend le résultat net de 2021 à 2023 très bruité (3,72 Md€ en 2022 plombé par les dépréciations, 7,95 Md€ en 2023 au contraire gonflé) ; le classement d'Innomotics en activités abandonnées en 2024 explique un chiffre d'affaires 2024 (75,93) inférieur à celui de 2023 (77,77) sans baisse réelle. Seuls les exercices 2021-2025 forment une série homogène. Siemens ne publie aucun tableau pluriannuel sur dix ans : la série a été reconstituée document par document.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 79.644,
+    "mop": 10.8,
+    "rn": 5.45,
+    "fcf": 5.476,
+    "div": 3.6
+   },
+   {
+    "y": 2017,
+    "ca": 83.049,
+    "mop": 11.2,
+    "rn": 6.046,
+    "fcf": 4.769,
+    "div": 3.7
+   },
+   {
+    "y": 2018,
+    "ca": 83.044,
+    "mop": 11.1,
+    "rn": 5.807,
+    "fcf": 5.824,
+    "div": 3.8
+   },
+   {
+    "y": 2019,
+    "ca": 86.849,
+    "mop": 10.9,
+    "rn": 5.174,
+    "fcf": 5.845,
+    "div": 3.9
+   },
+   {
+    "y": 2020,
+    "ca": 57.139,
+    "mop": 14.3,
+    "rn": 4.03,
+    "fcf": 6.404,
+    "div": 3.5
+   },
+   {
+    "y": 2021,
+    "ca": 62.265,
+    "mop": 15.0,
+    "rn": 6.161,
+    "fcf": 8.237,
+    "div": 4.0
+   },
+   {
+    "y": 2022,
+    "ca": 71.977,
+    "mop": 15.1,
+    "rn": 3.723,
+    "fcf": 8.157,
+    "div": 4.25
+   },
+   {
+    "y": 2023,
+    "ca": 77.769,
+    "mop": 15.4,
+    "rn": 7.949,
+    "fcf": 10.021,
+    "div": 4.7
+   },
+   {
+    "y": 2024,
+    "ca": 75.93,
+    "mop": 15.5,
+    "rn": 8.301,
+    "fcf": 9.494,
+    "div": 5.2
+   },
+   {
+    "y": 2025,
+    "ca": 78.914,
+    "mop": 15.4,
+    "rn": 9.62,
+    "fcf": 10.812,
+    "div": 5.35
+   }
+  ]
+ }
 }

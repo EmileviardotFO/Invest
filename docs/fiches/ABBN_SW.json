@@ -341,5 +341,91 @@
   "ABB : résultats du T3 2026 (20 oct. 2026)",
   "Quartr (synthèse de la conférence)",
   "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
- ]
+ ],
+ "series10": {
+  "unit": "Md$",
+  "note": "Dix exercices civils 2016-2025, en MILLIARDS DE DOLLARS : ABB publie ses comptes en dollars, bien que l'action soit cotée en francs suisses à Zurich. Aucune conversion. Marge = MARGE D'EBITA OPÉRATIONNEL publiée par ABB, une seule définition sur les dix exercices. Résultat net part du groupe, activités abandonnées comprises : 2020 est gonflé par la plus-value sur Power Grids et 2021 par celle sur Dodge. Dividende par action en FRANCS SUISSES, devise différente de celle des comptes (0,94 CHF au titre de 2025, soumis à l'assemblée du 19 mars 2026). DEUX RUPTURES DE BASE, non lissées. Première : à partir de 2017 les comptes sont retraités de la cession de 80,1 % de Power Grids à Hitachi (finalisée le 1er juillet 2020) ; 2017 ressort à 25,20 Md$ retraité contre 34,31 Md$ publié à l'origine, et 2016 n'a JAMAIS été retraité — il reste Power Grids compris. La chute apparente de 33,83 à 25,20 Md$ entre 2016 et 2017 est un changement de périmètre comptable, pas une chute d'activité. Seconde : à partir de 2024 les comptes excluent la Robotique (cession à SoftBank convenue en octobre 2025, présentée en activité abandonnée avec seul 2024 retraité) ; 2024 ressort à 30,58 Md$ contre 32,85 Md$ publié en février 2025, et le recul apparent de 32,24 à 30,58 Md$ entre 2023 et 2024 est là encore un changement de périmètre. La série est comparable sur 2017-2023, puis sur 2024-2025, 2016 restant isolé. Cash-flow libre publié par ABB pour 2016, 2017, 2018, 2023, 2024 et 2025 ; ABB n'en a publié AUCUN de 2019 à 2022, ces quatre valeurs sont calculées par nous (flux d'exploitation des activités poursuivies − achats d'immobilisations) et ne sont donc pas strictement comparables aux autres années.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 33.83,
+    "mop": 12.4,
+    "rn": 1.9,
+    "fcf": 3.07,
+    "div": 0.76
+   },
+   {
+    "y": 2017,
+    "ca": 25.2,
+    "mop": 11.2,
+    "rn": 2.21,
+    "fcf": 2.93,
+    "div": 0.78
+   },
+   {
+    "y": 2018,
+    "ca": 27.66,
+    "mop": 10.9,
+    "rn": 2.17,
+    "fcf": 2.02,
+    "div": 0.8
+   },
+   {
+    "y": 2019,
+    "ca": 27.98,
+    "mop": 11.1,
+    "rn": 1.44,
+    "fcf": 1.14,
+    "div": 0.8
+   },
+   {
+    "y": 2020,
+    "ca": 26.13,
+    "mop": 11.1,
+    "rn": 5.15,
+    "fcf": 1.18,
+    "div": 0.8
+   },
+   {
+    "y": 2021,
+    "ca": 28.95,
+    "mop": 14.2,
+    "rn": 4.55,
+    "fcf": 2.52,
+    "div": 0.82
+   },
+   {
+    "y": 2022,
+    "ca": 29.45,
+    "mop": 15.3,
+    "rn": 2.48,
+    "fcf": 0.57,
+    "div": 0.84
+   },
+   {
+    "y": 2023,
+    "ca": 32.24,
+    "mop": 16.9,
+    "rn": 3.75,
+    "fcf": 3.67,
+    "div": 0.87
+   },
+   {
+    "y": 2024,
+    "ca": 30.58,
+    "mop": 18.2,
+    "rn": 3.94,
+    "fcf": 3.94,
+    "div": 0.9
+   },
+   {
+    "y": 2025,
+    "ca": 33.22,
+    "mop": 19.0,
+    "rn": 4.73,
+    "fcf": 4.57,
+    "div": 0.94
+   }
+  ]
+ }
 }

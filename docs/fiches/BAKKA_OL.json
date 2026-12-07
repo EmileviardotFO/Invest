@@ -1,0 +1,92 @@
+{
+ "tk": "BAKKA.OL",
+ "name": "P/F Bakkafrost",
+ "place": "Oslo Børs",
+ "cur": "NOK",
+ "series10": {
+  "unit": "Md DKK",
+  "note": "P/F Bakkafrost, société féroïenne (Glyvrar), cotée en couronnes norvégiennes à Oslo mais COMPTES PUBLIÉS EN COURONNES DANOISES : la série est en milliards de DKK, sans aucune conversion. Exercice civil. Marge = EBIT OPÉRATIONNEL publié (hors réévaluation de la biomasse à la juste valeur, IAS 41) rapporté au chiffre d'affaires. Le résultat net reste comptable, donc touché par IAS 41, et peut s'écarter très fortement de l'EBIT opérationnel : en 2016 l'EBIT comptable monte à 1,67 Md pour un EBIT opérationnel de 1,16 Md, et en 2017 c'est l'inverse (0,65 contre 1,38). Cash-flow libre non publié, calculé par nous (flux d'exploitation − achats d'immobilisations corporelles) ; l'acquisition de The Scottish Salmon Company en 2019 en est exclue, c'est une acquisition et non un investissement corporel. Le capex lourd assumé par la société (écloseries, Bakkafrost Scotland, navire de service, usine) explique un cash-flow libre négatif en 2022 et 2023 et très faible en 2018-2019. Dividende par action proposé au titre de l'exercice, en DKK (un équivalent indicatif en NOK est publié en parallèle). RUPTURE D'ÉCHELLE EN 2019 : The Scottish Salmon Company est consolidée à partir du 8 octobre 2019, d'où le saut du chiffre d'affaires de 3,18 à 4,51 Md DKK ; à partir de 2020 l'Écosse pèse 25 à 40 % du volume et tire la rentabilité du groupe vers le bas. VOLUME ABATTU (milliers de tonnes équivalent poids vidé) et EBIT OPÉRATIONNEL PAR KILO : 2016 47,5 kt (Féroé seules), Farming publié 27,65 DKK/kg, Farming+VAP 23,43, groupe calculé 24,50 ; 2017 54,6 kt, Farming 23,95, Farming+VAP 22,57, groupe 25,23 ; 2018 44,6 kt, Farming 21,66, Farming+VAP 21,15, groupe 24,11 ; 2019 65,1 kt dont Féroé 57,2 et Écosse 7,9 (Écosse sur environ trois mois), Farming Féroé 19,29, Farming Écosse 2,29, groupe 20,35 ; 2020 85,7 kt dont Féroé 50,7 et Écosse 35,0, Farming Féroé 8,83, Farming Écosse −0,69, groupe 7,25 ; 2021 96,9 kt dont Féroé 67,2 et Écosse 29,7, Farming+VAP Féroé 15,22 calculé, Farming Écosse −249 M DKK ; 2022 90,6 kt dont Féroé 66,7 et Écosse 23,9, Farming+VAP Féroé 27,92 calculé, groupe 18,82 ; 2023 73,0 kt dont Féroé 52,4 et Écosse 20,6, Farming Féroé 16,10, Farming Écosse −11,53, groupe 21,15 ; 2024 90,7 kt dont Féroé 62,8 et Écosse 27,9, Farming Féroé 18,60, Farming Écosse −5,54, groupe 17,10 ; 2025 106,8 kt dont Féroé 83,6 et Écosse 23,2 — record de volume porté par une biologie féroïenne exceptionnelle — groupe calculé 8,31, l'Écosse restant déficitaire. Le chiffre par kilo « groupe » rapporte l'EBIT opérationnel total, Havsbrún et les ventes comprises, au volume abattu : utile pour la série mais moins propre que le chiffre Farming publié par segment. Chiffre d'affaires 2025 : la société ne publie dans son communiqué qu'un arrondi à 7,0 Md DKK, la marge de 12,7 % est donc calculée sur cet arrondi. Champs à null : plusieurs rapports du 4e trimestre (2021, 2024, 2025) n'étaient pas atteignables depuis cette session, leur domaine de diffusion étant refusé par le filtre réseau — voir le compte rendu. Sources : rapports du 4e trimestre et rapports annuels de Bakkafrost diffusés à Oslo Børs.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 3.2,
+    "mop": 36.4,
+    "rn": 1.34,
+    "fcf": 0.16,
+    "div": null
+   },
+   {
+    "y": 2017,
+    "ca": 3.77,
+    "mop": 36.6,
+    "rn": 0.51,
+    "fcf": 0.82,
+    "div": 10.5
+   },
+   {
+    "y": 2018,
+    "ca": 3.18,
+    "mop": 33.8,
+    "rn": 0.96,
+    "fcf": 0.4,
+    "div": 8.25
+   },
+   {
+    "y": 2019,
+    "ca": 4.51,
+    "mop": 29.4,
+    "rn": 0.8,
+    "fcf": 0.33,
+    "div": 8.31
+   },
+   {
+    "y": 2020,
+    "ca": 4.65,
+    "mop": 13.4,
+    "rn": 0.46,
+    "fcf": null,
+    "div": 3.65
+   },
+   {
+    "y": 2021,
+    "ca": null,
+    "mop": null,
+    "rn": 0.96,
+    "fcf": null,
+    "div": 5.14
+   },
+   {
+    "y": 2022,
+    "ca": 7.13,
+    "mop": 23.9,
+    "rn": 1.34,
+    "fcf": -0.03,
+    "div": 10.0
+   },
+   {
+    "y": 2023,
+    "ca": 7.14,
+    "mop": 21.6,
+    "rn": 0.96,
+    "fcf": -0.04,
+    "div": 8.7
+   },
+   {
+    "y": 2024,
+    "ca": 7.48,
+    "mop": 20.7,
+    "rn": 0.65,
+    "fcf": null,
+    "div": 8.44
+   },
+   {
+    "y": 2025,
+    "ca": 7.0,
+    "mop": 12.7,
+    "rn": null,
+    "fcf": null,
+    "div": 3.45
+   }
+  ]
+ }
+}

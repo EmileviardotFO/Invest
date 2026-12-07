@@ -1,0 +1,92 @@
+{
+ "tk": "MOWI.OL",
+ "name": "Mowi ASA",
+ "place": "Oslo Børs",
+ "cur": "NOK",
+ "series10": {
+  "unit": "Md€",
+  "note": "Mowi ASA, premier producteur mondial de saumon d'Atlantique, cotée en couronnes norvégiennes à Oslo mais COMPTES PUBLIÉS EN EUROS : la série est en milliards d'euros, sans aucune conversion. Marine Harvest jusqu'en 2019, Mowi ensuite. Exercice civil. Marge = EBIT OPÉRATIONNEL publié par Mowi (hors réévaluation de la biomasse à la juste valeur, IAS 41) rapporté au chiffre d'affaires : jamais le résultat d'exploitation comptable, qui n'est pas du cash. Le résultat net, lui, reste comptable, donc gonflé ou amputé par IAS 41 — c'est ce qui explique qu'il s'écarte de l'EBIT opérationnel, par exemple en 2023 (EBIT opérationnel 1 027 M€ mais résultat 440 M€). Cash-flow libre non publié, calculé par nous (flux d'exploitation − investissements corporels et incorporels) ; deux réserves : la ligne d'investissement n'est pas la même pour 2016-2019 que pour 2020-2025, et IFRS 16 à partir de 2019 remonte mécaniquement le flux d'exploitation, la rupture 2018/2019 n'est donc pas entièrement opérationnelle. Dividende en COURONNES NORVÉGIENNES, base de caisse : Mowi verse des acomptes trimestriels et la ligne retenue est la somme des acomptes effectivement VERSÉS pendant l'année civile, l'acompte du 4e trimestre étant encaissé l'année suivante — les acomptes n'ont pas été rattachés à l'exercice de résultat. VOLUME ABATTU (milliers de tonnes équivalent poids vidé) et EBIT OPÉRATIONNEL PAR KILO publiés par Mowi : 2016 380,6 kt et 1,84 €/kg ; 2017 370,3 kt et 2,14 ; 2018 375,2 kt et 2,01 ; 2019 435,9 kt et 1,65 ; 2020 439,8 kt et 0,77 ; 2021 465,6 kt et 1,12 ; 2022 463,6 kt et 2,17 ; 2023 474,7 kt et 2,16 ; 2024 501,5 kt et 1,65 ; 2025 558,9 kt et 1,30. Deux avertissements de lecture : le record de volume de 2025 intègre la consolidation de Nova Sea, ce n'est pas de la seule croissance interne ; et cet EBIT par kilo est le chiffre GROUPE, dilué par la transformation et la vente (Consumer Products, Markets), structurellement plus bas qu'un EBIT par kilo de ferme norvégienne seule — il ne doit pas être comparé à un chiffre d'élevage pur. Les deux creux, 0,77 €/kg en 2020 et 1,30 €/kg en 2025 malgré un volume record, viennent du prix du saumon et non du volume ; 2022 et 2023 sont les deux meilleurs millésimes. Sources : tableaux « Key figures » des rapports annuels 2019 et 2025 et rapports du 4e trimestre de Mowi.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 3.51,
+    "mop": 20.0,
+    "rn": 0.539,
+    "fcf": 0.482,
+    "div": 8.6
+   },
+   {
+    "y": 2017,
+    "ca": 3.649,
+    "mop": 21.7,
+    "rn": 0.463,
+    "fcf": 0.378,
+    "div": 12.4
+   },
+   {
+    "y": 2018,
+    "ca": 3.812,
+    "mop": 19.7,
+    "rn": 0.567,
+    "fcf": 0.275,
+    "div": 10.4
+   },
+   {
+    "y": 2019,
+    "ca": 4.136,
+    "mop": 17.4,
+    "rn": 0.476,
+    "fcf": 0.466,
+    "div": 10.4
+   },
+   {
+    "y": 2020,
+    "ca": 3.76,
+    "mop": 9.0,
+    "rn": 0.119,
+    "fcf": 0.187,
+    "div": 2.6
+   },
+   {
+    "y": 2021,
+    "ca": 4.202,
+    "mop": 12.4,
+    "rn": 0.488,
+    "fcf": 0.588,
+    "div": 4.45
+   },
+   {
+    "y": 2022,
+    "ca": 4.941,
+    "mop": 20.3,
+    "rn": 0.785,
+    "fcf": 0.31,
+    "div": 7.35
+   },
+   {
+    "y": 2023,
+    "ca": 5.506,
+    "mop": 18.7,
+    "rn": 0.44,
+    "fcf": 0.596,
+    "div": 7.2
+   },
+   {
+    "y": 2024,
+    "ca": 5.604,
+    "mop": 14.8,
+    "rn": 0.475,
+    "fcf": 0.542,
+    "div": 6.6
+   },
+   {
+    "y": 2025,
+    "ca": 5.72,
+    "mop": 12.7,
+    "rn": 0.707,
+    "fcf": 0.495,
+    "div": 6.65
+   }
+  ]
+ }
+}
