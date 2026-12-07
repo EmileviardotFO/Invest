@@ -63,6 +63,12 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
 - `#/indice/<id>` : fiche indice depuis `data/indices/<id>.json` (pourquoi il a monté, pourquoi il monterait /
   baisserait, historique annuel, grandes baisses, objectifs des banques, effet change). Premier : SPX.
 
+- `#/signaux` : journal des signaux (`data/signaux.json`, rendu par `sigPage()`). Ce qu'Emile entend passer ailleurs
+  (réseaux sociaux, lettres d'information) et ce que la vérification en a fait : affirmation par affirmation, verdict
+  (vrai / en partie vrai / trompeur / faux / non vérifiable / écarté), le pourquoi, **le cours au jour du signal**, ce que
+  ça a changé dans les fiches, et la liste à double-checker. Principe : quand une idée circule, l'écart de prix est déjà
+  fait ; le journal mesure donc ce que le public croyait et à quel cours, pas ce qu'il faut acheter. Les affirmations et
+  les points à vérifier sont indexés dans la recherche (`buildIndex`).
 - `#/opportunites/<AAAA-MM>` : rubrique mensuelle (`data/opportunites/*.json`, la plus récente en premier) :
   thèmes (IA, cuivre, saumon…), sociétés classées « à creuser / à suivre / piège possible », poche dividendes avec
   calculette de revenu. Une tâche planifiée (le 1er du mois, 7 h 37 heure des Féroé) ajoute l'édition directement

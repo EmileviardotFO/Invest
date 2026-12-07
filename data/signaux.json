@@ -1,0 +1,112 @@
+{
+ "note": "Journal des signaux : ce qu'on entend passer (réseaux sociaux, lettres d'information, discussions) et ce que la vérification en a fait. Tenu depuis le 7 décembre 2026.",
+ "principe": "À partir du moment où une idée circule sur les réseaux, l'écart de prix est généralement déjà fait. Ce journal ne sert donc pas à acheter : il sert à savoir ce que le public croit, à quel moment, et à quel cours. Chaque entrée garde le cours du jour où le signal a été entendu, pour mesurer après coup ce qu'il valait.",
+ "items": [
+  {
+   "d": "2026-12-07",
+   "src": "Instagram",
+   "sujet": "Informatique quantique — « la prochaine révolution, trois sociétés à acheter »",
+   "tk": [
+    "IONQ",
+    "RGTI",
+    "QBTS",
+    "IBM"
+   ],
+   "verdict": "mixte",
+   "claims": [
+    {
+     "t": "Les États-Unis ont pris des participations dans les sociétés de quantique.",
+     "v": "vrai",
+     "why": "Accords d'environ 2 Md$ signés en septembre 2026 avec neuf sociétés, l'État prenant une participation minoritaire. Mais la répartition contredit le récit du vidéaste : IBM touche 1 Md$, les trois pure-players 100 M$ chacun."
+    },
+    {
+     "t": "Un calcul en 200 secondes contre 10 000 ans sur un supercalculateur.",
+     "v": "trompeur",
+     "why": "Démonstration de Google en 2019, contestée par IBM qui l'a ramenée à deux jours et demi sur une machine classique. Aucun usage commercial à ce jour, et ce n'est pas une des trois sociétés citées."
+    },
+    {
+     "t": "Le secteur est au début de sa courbe de revenus.",
+     "v": "vrai",
+     "why": "IonQ 130 M$ en 2025, D-Wave 24,6 M$, Rigetti environ 13 M$. Le marché servi est de l'ordre du milliard de dollars."
+    },
+    {
+     "t": "C'est le moment d'entrer.",
+     "v": "non vérifiable",
+     "why": "Les trois pure-players valent ensemble environ 25 Md$, soit plus de vingt fois le marché qu'ils servent : 90 fois les ventes pour IonQ, 260 pour D-Wave, plus de 600 pour Rigetti. Aucune n'est bénéficiaire. Le prix ne dit rien du calendrier, mais il dit que l'adoption doit être massive et rapide pour être justifiée."
+    }
+   ],
+   "cours": [
+    {
+     "tk": "IBM",
+     "v": 270.61,
+     "d": "2026-12-04",
+     "note": "IONQ, RGTI et QBTS n'étaient pas encore collectés : relevé au prochain passage"
+    }
+   ],
+   "retenu": "Création de la page « Informatique quantique » : huit valeurs, quatre pure-players et quatre expositions diluées (IBM, Alphabet, Honeywell, GlobalFoundries). Angle retenu : le rapport entre la capitalisation du secteur et son marché réel.",
+   "averifier": [
+    "Chiffre d'affaires 2026 des trois pure-players et respect de la prévision d'IonQ (225 à 245 M$)",
+    "Rythme de dilution de D-Wave (ventes d'actions au fil de l'eau) et de Rigetti",
+    "Comptes de Quantinuum depuis son entrée en bourse de juin 2026",
+    "Part des revenus venant de contrats publics plutôt que de clients commerciaux"
+   ]
+  },
+  {
+   "d": "2026-12-06",
+   "src": "Instagram",
+   "sujet": "IREN — « Nvidia vend une fois, IREN loue encore et encore »",
+   "tk": [
+    "IREN"
+   ],
+   "verdict": "mixte",
+   "claims": [
+    {
+     "t": "Nvidia vend une fois, IREN encaisse un loyer récurrent.",
+     "v": "vrai",
+     "why": "C'est bien le modèle : contrats de location de capacité de calcul pluriannuels, revenus récurrents contre vente de matériel."
+    },
+    {
+     "t": "IREN finance sa dette à 1 %.",
+     "v": "trompeur",
+     "why": "Le 1 % est le coupon d'obligations convertibles, pas le coût de la dette. Une convertible est payée en actions si le cours monte : le vrai coût est la dilution, pas le coupon. Les emprunts classiques de la société sont à des taux sans rapport."
+    },
+    {
+     "t": "La société avait ses centres de données avant la demande.",
+     "v": "vrai en partie",
+     "why": "Les sites existaient, convertis du minage de bitcoin, mais l'équipement de calcul, lui, est acheté à mesure que les contrats arrivent."
+    }
+   ],
+   "cours": [
+    {
+     "tk": "IREN",
+     "v": 14.48,
+     "d": "2026-12-04",
+     "note": "−68,8 % sur un an et −61,7 % depuis le 1er janvier à cette date : le constat du vidéaste arrive après la chute, pas avant"
+    }
+   ],
+   "retenu": "Règle de méthode ajoutée : ne jamais confondre le coupon d'une obligation convertible avec le coût de la dette ; donner le prix de conversion et le taux des emprunts classiques.",
+   "averifier": [
+    "Échéancier de la dette et prix de conversion des convertibles",
+    "Durée moyenne restante des contrats de location et part du premier client",
+    "Dilution cumulée depuis deux ans"
+   ]
+  },
+  {
+   "d": "2026-12-06",
+   "src": "Instagram",
+   "sujet": "Outils d'intelligence artificielle « pour trader » vendus comme plus efficaces",
+   "tk": [],
+   "verdict": "écarté",
+   "claims": [
+    {
+     "t": "Ces outils feraient mieux que la méthode suivie ici.",
+     "v": "faux",
+     "why": "Ils répondent à une autre question : quand acheter dans la journée. La méthode d'Invest Outlook répond à « cette société vaudra-t-elle plus dans deux à cinq ans ». Les signaux techniques sont muets sur les comptes, la dette et les objectifs."
+    }
+   ],
+   "cours": [],
+   "retenu": "Rien. Signal conservé pour mémoire : la promesse d'un outil n'est pas une méthode.",
+   "averifier": []
+  }
+ ]
+}
