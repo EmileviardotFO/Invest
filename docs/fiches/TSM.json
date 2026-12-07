@@ -427,5 +427,91 @@
   "TSMC, rapport de chiffre d'affaires de septembre 2026 déposé en 6-K (2026-10-08)",
   "Compte rendu de la conférence de résultats du 3e trimestre 2026 (capex, Arizona, prudence 2027)",
   "Cours relevé par le pipeline Invest Outlook le 2026-12-04"
- ]
+ ],
+ "series10": {
+  "unit": "Md NT$",
+  "note": "Dix exercices civils 2016-2025, en MILLIARDS DE NOUVEAUX DOLLARS DE TAÏWAN, unité réelle de publication des comptes consolidés de TSMC (normes IFRS). Aucune conversion en dollars : une série convertie au taux du jour serait fausse sur dix ans. Marge opérationnelle = résultat d'exploitation publié / chiffre d'affaires net, une seule définition ; les taux de 2024 (45,7 %) et 2025 (50,8 %) recoupent exactement ceux annoncés par la société. Résultat net part du groupe. Cash-flow libre calculé par nous : flux net de trésorerie d'exploitation − acquisitions d'immobilisations corporelles (TSMC ne publie pas de cash-flow libre ; l'investissement dépasse 1 000 Md NT$ en 2025). Dividende en espèces par ACTION ORDINAIRE rattaché à l'exercice de résultat, jamais par certificat américain : dividende annuel unique jusqu'à 2018, puis somme des quatre acomptes trimestriels de l'exercice à partir de 2019 (le passage au trimestriel explique les 9,5 NT$ de 2019). Attention : le tableau de synthèse du rapport annuel affiche 14,0 pour 2024 et 18,0 pour 2025, qui sont les dividendes VERSÉS pendant l'année civile, et non ceux rattachés à l'exercice. Sources : états financiers consolidés trimestriels et rapports annuels de TSMC.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 947.94,
+    "mop": 39.9,
+    "rn": 334.25,
+    "fcf": 211.79,
+    "div": 7.0
+   },
+   {
+    "y": 2017,
+    "ca": 977.45,
+    "mop": 39.4,
+    "rn": 343.11,
+    "fcf": 254.73,
+    "div": 8.0
+   },
+   {
+    "y": 2018,
+    "ca": 1031.47,
+    "mop": 37.2,
+    "rn": 351.13,
+    "fcf": 258.37,
+    "div": 8.0
+   },
+   {
+    "y": 2019,
+    "ca": 1069.99,
+    "mop": 34.8,
+    "rn": 345.26,
+    "fcf": 154.72,
+    "div": 9.5
+   },
+   {
+    "y": 2020,
+    "ca": 1339.25,
+    "mop": 42.3,
+    "rn": 517.89,
+    "fcf": 315.43,
+    "div": 10.0
+   },
+   {
+    "y": 2021,
+    "ca": 1587.42,
+    "mop": 40.9,
+    "rn": 596.54,
+    "fcf": 272.97,
+    "div": 11.0
+   },
+   {
+    "y": 2022,
+    "ca": 2263.89,
+    "mop": 49.5,
+    "rn": 1016.53,
+    "fcf": 527.93,
+    "div": 11.0
+   },
+   {
+    "y": 2023,
+    "ca": 2161.74,
+    "mop": 42.6,
+    "rn": 838.5,
+    "fcf": 292.15,
+    "div": 13.0
+   },
+   {
+    "y": 2024,
+    "ca": 2894.31,
+    "mop": 45.7,
+    "rn": 1173.27,
+    "fcf": 870.17,
+    "div": 17.0
+   },
+   {
+    "y": 2025,
+    "ca": 3809.05,
+    "mop": 50.8,
+    "rn": 1717.88,
+    "fcf": 1002.57,
+    "div": 22.0
+   }
+  ]
+ }
 }

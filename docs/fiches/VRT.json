@@ -353,5 +353,75 @@
   "Vertiv : résultats du T3 2026 (28 oct. 2026, PR Newswire)",
   "Trefis (5 nov. 2026), Earnings Whispers, Datacenter Dynamics, Finimize",
   "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
- ]
+ ],
+ "series10": {
+  "unit": "Md$",
+  "note": "Série 2018-2025, en milliards de dollars : Vertiv est entrée en bourse par fusion avec une société d'acquisition en février 2020 et ses documents publiés ne remontent pas au-delà de 2018. Marge opérationnelle = résultat d'exploitation publié au compte de résultat consolidé / chiffre d'affaires, une seule définition, jamais la marge ajustée. Elle est à null en 2018 et 2019 : les comptes publiés de ces deux exercices ne comportent aucune ligne de résultat d'exploitation (seule une mesure de résultat avant intérêts et impôts apparaissait dans la réconciliation sectorielle : 0,4 % en 2018 et 4,7 % en 2019, non retenue pour ne pas mélanger deux définitions). Résultat net 2020 retenu à −0,327 Md$, chiffre retraité au titre des bons de souscription issus de l'opération d'introduction, contre −0,184 Md$ dans le communiqué initial. Cash-flow libre tel que publié par la société. Dividende : aucun avant 2020 (null), premier dividende annuel de 0,01 $ déclaré le 28 octobre 2020, passage au rythme trimestriel en 2024. Sources : communiqués annuels de Vertiv et dépôts à la SEC.",
+  "rows": [
+   {
+    "y": 2018,
+    "ca": 4.286,
+    "mop": null,
+    "rn": -0.314,
+    "fcf": -0.31,
+    "div": null
+   },
+   {
+    "y": 2019,
+    "ca": 4.431,
+    "mop": null,
+    "rn": -0.141,
+    "fcf": -0.008,
+    "div": null
+   },
+   {
+    "y": 2020,
+    "ca": 4.371,
+    "mop": 4.9,
+    "rn": -0.327,
+    "fcf": 0.163,
+    "div": 0.01
+   },
+   {
+    "y": 2021,
+    "ca": 4.998,
+    "mop": 5.2,
+    "rn": 0.12,
+    "fcf": 0.136,
+    "div": 0.01
+   },
+   {
+    "y": 2022,
+    "ca": 5.692,
+    "mop": 3.9,
+    "rn": 0.077,
+    "fcf": -0.26,
+    "div": 0.01
+   },
+   {
+    "y": 2023,
+    "ca": 6.863,
+    "mop": 12.7,
+    "rn": 0.46,
+    "fcf": 0.778,
+    "div": 0.025
+   },
+   {
+    "y": 2024,
+    "ca": 8.012,
+    "mop": 17.1,
+    "rn": 0.496,
+    "fcf": 1.135,
+    "div": 0.1125
+   },
+   {
+    "y": 2025,
+    "ca": 10.23,
+    "mop": 17.9,
+    "rn": 1.333,
+    "fcf": 1.887,
+    "div": 0.175
+   }
+  ]
+ }
 }

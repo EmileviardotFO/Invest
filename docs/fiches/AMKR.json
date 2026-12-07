@@ -437,5 +437,91 @@
   "Amkor, document annuel 10-K de l'exercice 2025 déposé auprès de la SEC (2026-02-20), concentration clients",
   "Morningstar / Dow Jones, partenariat avec TSMC (2026-06-16)",
   "Cours relevé par le pipeline Invest Outlook le 2026-12-04 (passage du 2026-12-07)"
- ]
+ ],
+ "series10": {
+  "unit": "M$",
+  "note": "Dix exercices civils 2016-2025, en MILLIONS de dollars (Amkor pèse quelques milliards : l'unité est le million sur toute la série). Marge opérationnelle = résultat d'exploitation publié / ventes nettes, une seule définition sur les dix exercices. Résultat net part du groupe. Cash-flow libre tel que publié par Amkor (sa définition : flux d'exploitation − paiements d'immobilisations corporelles, augmentés le cas échéant des produits de cession, indemnités d'assurance et subventions sur immobilisations) ; le simple flux d'exploitation moins investissements donnerait 79 (2016), 67 (2017), 116 (2018), 91 (2019), 217 (2020), 342 (2021), 191 (2022), 521 (2023), 345 (2024) et 191 (2025) — l'écart vient des cessions et subventions, important en 2016, 2017 et 2025. Dividende : somme des dividendes par action déclarés dans l'année ; aucun avant le premier déclaré le 26 octobre 2020 (null), et 2024 inclut un dividende exceptionnel de 0,405 $ (part régulière seule : 0,319 $). Sources : communiqués annuels d'Amkor et dépôts à la SEC.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 3893.6,
+    "mop": 7.6,
+    "rn": 164.2,
+    "fcf": 140,
+    "div": null
+   },
+   {
+    "y": 2017,
+    "ca": 4186.5,
+    "mop": 9.6,
+    "rn": 260.7,
+    "fcf": 209,
+    "div": null
+   },
+   {
+    "y": 2018,
+    "ca": 4316.5,
+    "mop": 6.0,
+    "rn": 127.1,
+    "fcf": 120,
+    "div": null
+   },
+   {
+    "y": 2019,
+    "ca": 4052.7,
+    "mop": 5.8,
+    "rn": 120.9,
+    "fcf": 104,
+    "div": null
+   },
+   {
+    "y": 2020,
+    "ca": 5050.6,
+    "mop": 9.1,
+    "rn": 338.1,
+    "fcf": 221,
+    "div": 0.04
+   },
+   {
+    "y": 2021,
+    "ca": 6138.3,
+    "mop": 12.4,
+    "rn": 643.0,
+    "fcf": 344,
+    "div": 0.17
+   },
+   {
+    "y": 2022,
+    "ca": 7091.6,
+    "mop": 12.7,
+    "rn": 765.8,
+    "fcf": 194,
+    "div": 0.225
+   },
+   {
+    "y": 2023,
+    "ca": 6503.1,
+    "mop": 7.2,
+    "rn": 359.8,
+    "fcf": 534,
+    "div": 0.304
+   },
+   {
+    "y": 2024,
+    "ca": 6317.7,
+    "mop": 6.9,
+    "rn": 354.0,
+    "fcf": 359,
+    "div": 0.724
+   },
+   {
+    "y": 2025,
+    "ca": 6708.0,
+    "mop": 7.0,
+    "rn": 373.9,
+    "fcf": 308,
+    "div": 0.332
+   }
+  ]
+ }
 }

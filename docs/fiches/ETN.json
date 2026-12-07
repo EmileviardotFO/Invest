@@ -365,5 +365,91 @@
   "Eaton : résultats du T3 2026 (3 nov. 2026, Business Wire)",
   "Zacks, MarketBeat (conférence), Trefis",
   "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
- ]
+ ],
+ "series10": {
+  "unit": "Md$",
+  "note": "Dix exercices civils 2016-2025, en milliards de dollars. Marge opérationnelle CALCULÉE PAR NOUS avec une seule définition sur toute la série : (ventes − coût des produits vendus − frais commerciaux et administratifs − recherche et développement) / ventes, les quatre lignes reprises au compte de résultat publié. Eaton ne publie aucune ligne de résultat d'exploitation à son compte de résultat : la marge n'est donc pas un chiffre publié. Ce n'est pas non plus le « résultat des segments » mis en avant par la société (6 713 M$ et 24,5 % en 2025), qui exclut les frais de siège et n'est jamais mélangé ici. Cash-flow libre = flux de trésorerie d'exploitation publié − investissements en immobilisations corporelles ; la méthode redonne exactement les montants publiés par Eaton pour 2022, 2023 et 2025. Rupture de périmètre : les cessions de l'Éclairage (Signify, mars 2020) et de l'Hydraulique (Danfoss, août 2021) n'ont pas été retraitées en activités abandonnées, ce qui explique la chute des ventes de 21,4 à 17,9 Md$ entre 2019 et 2020 (Covid compris). Résultat net gonflé en 2017 par la réforme fiscale américaine et en 2021 par la plus-value sur l'Hydraulique. Dividende : dividende déclaré par action ordinaire de l'exercice. Sources : communiqués annuels et 10-K d'Eaton.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 19.75,
+    "mop": 11.4,
+    "rn": 1.92,
+    "fcf": 2.06,
+    "div": 2.28
+   },
+   {
+    "y": 2017,
+    "ca": 20.4,
+    "mop": 12.4,
+    "rn": 2.99,
+    "fcf": 2.15,
+    "div": 2.4
+   },
+   {
+    "y": 2018,
+    "ca": 21.61,
+    "mop": 13.7,
+    "rn": 2.15,
+    "fcf": 2.09,
+    "div": 2.64
+   },
+   {
+    "y": 2019,
+    "ca": 21.39,
+    "mop": 13.4,
+    "rn": 2.21,
+    "fcf": 2.86,
+    "div": 2.84
+   },
+   {
+    "y": 2020,
+    "ca": 17.86,
+    "mop": 10.2,
+    "rn": 1.41,
+    "fcf": 2.56,
+    "div": 2.92
+   },
+   {
+    "y": 2021,
+    "ca": 19.63,
+    "mop": 12.5,
+    "rn": 2.14,
+    "fcf": 1.59,
+    "div": 3.04
+   },
+   {
+    "y": 2022,
+    "ca": 20.75,
+    "mop": 14.4,
+    "rn": 2.46,
+    "fcf": 1.94,
+    "div": 3.24
+   },
+   {
+    "y": 2023,
+    "ca": 23.2,
+    "mop": 16.8,
+    "rn": 3.22,
+    "fcf": 2.87,
+    "div": 3.44
+   },
+   {
+    "y": 2024,
+    "ca": 24.88,
+    "mop": 18.6,
+    "rn": 3.79,
+    "fcf": 3.52,
+    "div": 3.76
+   },
+   {
+    "y": 2025,
+    "ca": 27.45,
+    "mop": 19.0,
+    "rn": 4.09,
+    "fcf": 3.55,
+    "div": 4.16
+   }
+  ]
+ }
 }

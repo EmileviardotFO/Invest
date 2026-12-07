@@ -195,8 +195,8 @@
   ],
   [
    "Valeur d'entreprise / EBITDA 2026",
-   "30,2 fois",
-   "(211,2 − 12,6) / 6,58 Md$. EBITDA ajusté 2026 : 14 % (milieu de la prévision relevée) × 47,0 Md$ de ventes ; 4,09 Md$ déjà réalisés sur neuf mois ; trésorerie nette 12,6 Md$ (caisse 16,8 Md$ publiée, dette non revérifiée) ; environ 269 M d'actions. Fiabilité : prévision société."
+   "30,0 fois",
+   "(211,2 − 13,9) / 6,58 Md$. EBITDA ajusté 2026 : 14 % (milieu de la prévision relevée) × 47,0 Md$ de ventes ; 4,09 Md$ déjà réalisés sur neuf mois ; environ 269 M d'actions. Trésorerie nette LUE AU BILAN du 10-Q du 3e trimestre 2026 (30 septembre 2026) : 16 764 M$ de trésorerie, équivalents et trésorerie affectée − 31 M$ de dettes à moins d'un an − 2 795 M$ de dettes à long terme = 13 938 M$, et non 12,6 Md$ comme le relevé Yahoo le laissait croire. La dette à long terme est passée de 265 M$ au 31 décembre 2025 à 2 795 M$ : émission de 2026. Fiabilité : bilan publié, EBITDA sur prévision société."
   ],
   [
    "Rendement du cash-flow libre",
@@ -230,8 +230,8 @@
   ],
   [
    "Trésorerie nette",
-   "12,6 Md $",
-   "Yahoo, dernier bilan publié"
+   "13,9 Md $",
+   "Au 30 septembre 2026, bilan du 10-Q du 3e trimestre 2026 : 16 764 − 31 − 2 795 = 13 938 M$. Inclut la trésorerie affectée, non isolée au bilan."
   ],
   [
    "Croissance que le cours suppose",
@@ -336,5 +336,51 @@
   "GE Vernova : communiqué du T3 2026 (dépôt SEC, 28 oct. 2026)",
   "Benzinga, Motley Fool, Utility Dive",
   "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
- ]
+ ],
+ "series10": {
+  "unit": "Md$",
+  "note": "Série 2021-2025, en milliards de dollars. GE Vernova a été séparée de General Electric le 2 avril 2024 : les exercices 2021 à 2023 sont des comptes COMBINÉS de scission (reconstitués à partir des comptes de GE, avec réallocation de frais de siège), publiés dans le document d'information de la séparation ; 2024 est un exercice hybride, combiné jusqu'au 1er avril puis consolidé ; 2025 est le premier exercice complet consolidé et audité en tant que société indépendante. Les années antérieures à 2024 ne sont donc pas strictement comparables. Marge opérationnelle = résultat d'exploitation publié aux normes américaines / chiffre d'affaires total, une seule définition sur toute la série. Ce n'est PAS la marge d'EBITDA ajusté que la société met en avant : les deux ne sont jamais mélangées. Cash-flow libre tel que publié par la société (hors normes comptables) ; le montant de 2021 intègre un effet de 2,1 Md$ lié à l'arrêt des programmes d'affacturage. Dividende : aucun avant la séparation ; 1,25 $ en 2025 correspond à cinq déclarations, dont celle du 1er trimestre 2026 à 0,50 $ annoncée le 9 décembre 2025 — le taux effectivement versé sur 2025 est de 1,00 $. Sources : document d'information de la séparation, 10-K 2024 et 2025.",
+  "rows": [
+   {
+    "y": 2021,
+    "ca": 33.01,
+    "mop": -2.7,
+    "rn": -0.63,
+    "fcf": -0.12,
+    "div": null
+   },
+   {
+    "y": 2022,
+    "ca": 29.65,
+    "mop": -9.7,
+    "rn": -2.74,
+    "fcf": -0.63,
+    "div": null
+   },
+   {
+    "y": 2023,
+    "ca": 33.24,
+    "mop": -2.8,
+    "rn": -0.44,
+    "fcf": 0.44,
+    "div": null
+   },
+   {
+    "y": 2024,
+    "ca": 34.94,
+    "mop": 1.3,
+    "rn": 1.55,
+    "fcf": 1.7,
+    "div": 0.25
+   },
+   {
+    "y": 2025,
+    "ca": 38.07,
+    "mop": 3.6,
+    "rn": 4.88,
+    "fcf": 3.71,
+    "div": 1.25
+   }
+  ]
+ }
 }
