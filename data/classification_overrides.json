@@ -1,0 +1,12 @@
+{
+"note": "Corrections à la main du classement automatique, par symbole (celui du registre SEC, ou Yahoo hors États-Unis). maillon : remplace le maillon déduit du code SIC ; themes : étiquettes ajoutées (cas évidents seulement). Ce fichier l'emporte toujours sur classification.json.",
+"tickers": {
+"V": {"maillon": "paiements"}, "MA": {"maillon": "paiements"}, "PYPL": {"maillon": "paiements"}, "FI": {"maillon": "paiements"}, "FIS": {"maillon": "paiements"}, "GPN": {"maillon": "paiements"}, "AXP": {"maillon": "paiements"},
+"AMAT": {"maillon": "semi-equipement"}, "LRCX": {"maillon": "semi-equipement"}, "KLAC": {"maillon": "semi-equipement"}, "TER": {"maillon": "semi-equipement"}, "ASML": {"maillon": "semi-equipement"},
+"LHX": {"maillon": "aeronautique-defense"}, "HII": {"maillon": "aeronautique-defense"}, "TDG": {"maillon": "aeronautique-defense"},
+"FSLR": {"maillon": "renouvelables"}, "ENPH": {"maillon": "renouvelables"},
+"HON": {"maillon": "conglomerats"}, "MMM": {"maillon": "conglomerats"}, "GE": {"maillon": "aeronautique-defense"},
+"NVDA": {"themes": ["IA"]}, "AMD": {"themes": ["IA"]}, "AVGO": {"themes": ["IA"]}, "TSM": {"themes": ["IA"]}, "MU": {"themes": ["IA"]}, "ANET": {"themes": ["IA"]}, "SMCI": {"themes": ["IA"]}, "PLTR": {"themes": ["IA"]},
+"VRT": {"maillon": "equipement-electrique", "themes": ["IA", "électrification"]}, "GEV": {"maillon": "equipement-electrique", "themes": ["électrification", "transition énergétique"]}, "PWR": {"themes": ["électrification"]}, "ETN": {"themes": ["électrification"]}
+}
+}
