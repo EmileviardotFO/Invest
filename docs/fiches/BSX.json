@@ -1,0 +1,326 @@
+{
+ "tk": "BSX",
+ "name": "Boston Scientific Corporation",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-08",
+ "type": "rapide",
+ "cours": 43.845,
+ "verdict": "à surveiller — la baisse de 54 % est documentée et justifiée, et la société annonce elle-même que 2027 sera le point bas",
+ "notes": {
+  "q": 67,
+  "p": 50,
+  "v": 80,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère de refinancement : la dette est obligataire, sans papier commercial ni tirage de ligne au 31 décembre 2025. Mais un point mérite d'être écrit en clair au titre du pilier 12, non noté dans cette passe : un rappel de classe I (le niveau le plus grave) sur 29 modèles de stimulateurs cardiaques des familles ACCOLADE, PROPONENT, ESSENTIO, ALTRUA 2 et VALITUDE-VISIONIST, avec 4 décès et 2 557 blessures graves déclarés au 18 mars 2026, correction urgente du 19 mars 2026. Et une cyberattaque du 25 août 2026 qui a empêché la société de traiter et d'expédier ses commandes pendant huit jours ouvrés, assez grave pour justifier un dépôt 8-K au titre de l'Item 1.05.",
+ "structurel": "Structurel, et c'est la société qui le dit. Il n'y a eu ni division du nominal ni scission : le nombre d'actions diluées est passé de 1 494,5 millions en 2025 à 1 452,0 au 3e trimestre 2026, donc en baisse. La baisse de 54 % du cours est une vraie baisse de valeur, construite par trois révisions de prévision à la baisse sur l'année — de 10,5-11,5 % de croissance en février à environ 3,75 % en octobre — sur deux moteurs cassés : l'électrophysiologie, où la part se perd face à Medtronic, Johnson & Johnson et Abbott alors que l'ablation par champ pulsé représente déjà 80 à 85 % des procédures aux États-Unis, et Watchman, dont le marché s'est retourné et dont un concurrent d'Edwards a été autorisé fin juin 2026. Le directeur général l'a formulé le 29 juillet 2026 : « nous avons sous-estimé les pressions concurrentielles aux États-Unis en termes de prise de parts ». La société décrit 2027 comme le point bas, sans amélioration supposée de Watchman, et attend le retour de la croissance en 2028.",
+ "these": "20,1 Md$ de chiffre d'affaires en 2025 et +15,8 % de croissance organique — puis +1,5 % au 3e trimestre 2026. La marge brute, elle, n'a pas bougé : 68,6 à 69,5 % sur cinq exercices. Ce qui a bougé, c'est la part de marché sur les deux lignes qui portaient la croissance. Le titre se paie 13,7 fois le bénéfice ajusté des douze derniers mois et 5,75 % de rendement du cash-flow libre : c'est la valeur la moins chère du maillon, et le marché a raison de la payer moins. Deux inconnues : l'acquisition de Penumbra à 14,5 Md$ de valeur d'entreprise, financée à 73 % en numéraire par dette nouvelle et dilutive la première année, dont la clôture est attendue début 2027 ; et le fait que la société ne donne aucune prévision chiffrée pour 2027.",
+ "histoire": "Fondée en 1979 à Watertown (Massachusetts) par John Abele et Pete Nicholas, autour du cathéter à ballonnet. Introduite en bourse en 1992. Croissance par acquisitions : Schneider Worldwide (1998), Guidant (2006, qui apporte le défibrillateur implantable et qui a longtemps pesé sur le bilan), puis une série d'opérations en urologie, neuromodulation et électrophysiologie. Rachat de Farapulse en 2021, qui donne à la société l'avance initiale sur l'ablation par champ pulsé. Deux segments depuis le 4e trimestre 2025 : MedSurg et Cardiovascular, l'ancienne ligne Peripheral Interventions ayant été fondue dans la seconde. Acquisition de Penumbra annoncée le 15 janvier 2026, clôture attendue début 2027.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Positions de premier ou deuxième rang en cardiologie interventionnelle (4 639 M$ en 2025), endoscopie (2 916 M$), urologie (2 709 M$) et neuromodulation (1 199 M$)",
+    "Première sur l'ablation par champ pulsé avec Farapulse : la société a créé le marché, ce qui est une position de départ rare",
+    "64,1 % du chiffre d'affaires aux États-Unis en 2025 : une exposition forte au prix américain, mais moins concentrée que Stryker"
+   ],
+   "contre": [
+    "Le positionnement de pionnier ne s'est pas transformé en position défendable : électrophysiologie −5 % au total et −8 % aux États-Unis au 3e trimestre 2026, contre +74,6 % en 2025",
+    "Watchman −7 % aux États-Unis au 3e trimestre 2026, les procédures autonomes reculant « de l'ordre de 15 à 20 % », avec un concurrent d'Edwards autorisé fin juin 2026",
+    "Aucun dividende : le titre n'offre aucun soutien de rendement pendant la traversée"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Marge brute remarquablement stable : 68,8 / 68,8 / 69,5 / 68,6 / 69,0 % de 2021 à 2025 — la société n'a pas cassé ses prix pour défendre ses volumes",
+    "Un brevet gagné : la condamnation de 42 M$ au profit de l'University of Texas sur le stent Synergy a été annulée par la Federal Circuit le 27 juillet 2026, réexamen refusé le 7 octobre",
+    "L'endoscopie et l'urologie restent des positions solides, même si elles reculent au 3e trimestre"
+   ],
+   "contre": [
+    "La barrière a cédé là où elle comptait : l'aveu du 29 juillet 2026 sur la prise de parts aux États-Unis est l'élément le plus lourd de la fiche",
+    "Trois concurrents intégrés sur l'ablation par champ pulsé, dans un marché où elle fait déjà 80 à 85 % des procédures américaines : il n'y a plus de terrain neuf à prendre",
+    "Rappel de classe I sur les stimulateurs cardiaques, avec 4 décès et 2 557 blessures graves déclarés : une barrière de réputation qui joue à l'envers"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Les produits sont des dispositifs à usage unique par nature : cathéters, stents, ballons, électrodes. La récurrence est portée par le volume d'actes",
+    "Marge brute de 69 %, au niveau d'Intuitive, ce qui est le signe d'un consommable propriétaire",
+    "Aucune ligne de service, donc aucun contrat de maintenance à renégocier"
+   ],
+   "contre": [
+    "LA PART RÉCURRENTE N'EST PAS PUBLIÉE. Vérifié dans le 10-K 2025 et les communiqués : aucun pourcentage de chiffre d'affaires récurrent ni de consommables à usage unique, et aucune ligne service. Confiance faible sur ce pilier",
+    "La marge brute ajustée a reculé de 300 points de base au 3e trimestre 2026, à 68,0 %, par sous-absorption industrielle pendant l'arrêt informatique : le modèle est sensible au taux d'utilisation",
+    "Pas de carnet de commandes publié"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Dette entièrement obligataire au 31 décembre 2025 : 11 343 M$ d'obligations senior, zéro papier commercial, zéro tirage de ligne",
+    "Cash-flow libre de 3 658 M$ en 2025 et 2 318 M$ sur neuf mois 2026 : la génération de cash n'a pas cassé",
+    "Capitaux propres de 25 873 M$ au 30 septembre 2026, en hausse"
+   ],
+   "contre": [
+    "La trésorerie fond : 1 965 M$ au 31 décembre 2025, 609 M$ au 30 septembre 2026, alors que le cash-flow libre des neuf mois est positif — l'explication (rachats d'actions, acquisitions, préfinancement de Penumbra) n'a pas été relevée dans le tableau de flux",
+    "Dette nette portée de 9 471 à 11 344 M$ en neuf mois, et environ 11 Md$ de dette nouvelle à venir pour financer la part en numéraire de Penumbra : la dette nette passerait à plus de 22 Md$",
+    "Provision pour litiges portée de 242 à 370 M$ ; 157 M$ de charges nettes de litiges sur neuf mois 2026 contre zéro un an plus tôt ; et un bénéfice fiscal ponctuel de 383 M$ qui gonfle le résultat net comptable des neuf mois"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "13,7 fois le bénéfice ajusté des douze derniers mois et 13,8 fois la prévision 2026 : de très loin le multiple le plus bas du maillon",
+    "5,75 % de rendement du cash-flow libre sur l'exercice 2025 : le meilleur du maillon",
+    "Capitalisation de 63,7 Md$ pour 20 Md$ de chiffre d'affaires et 69 % de marge brute : un actif de qualité à un prix de société en difficulté"
+   ],
+   "contre": [
+    "Le multiple est bas parce que la base de bénéfices est contestée : la société guide le 4e trimestre 2026 en recul de 3,0 % à +1,0 % et décrit 2027 comme le point bas, avec un chiffre d'affaires et un bénéfice ajusté « mis à l'épreuve » hors Penumbra",
+    "22,6 fois le bénéfice comptable de 2025 et 20,8 fois le résultat d'exploitation de 2025 en valeur d'entreprise : sur les comptes publiés, ce n'est pas bon marché",
+    "Aucun dividende, et environ 11 Md$ de dette nouvelle à absorber : le rendement du cash-flow libre sera mécaniquement dilué par les intérêts"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Les mauvaises nouvelles sont sorties : trois révisions à la baisse, une cyberattaque chiffrée à environ 150 M$ de chiffre d'affaires et 0,07 $ de bénéfice au 3e trimestre, un rappel de classe I, et un aveu public de perte de parts",
+    "La marge brute n'a pas bougé en cinq ans : si les volumes reviennent, la rentabilité revient avec",
+    "Penumbra apporte environ 1,4 Md$ de chiffre d'affaires en croissance de plus de 17 %, ce qui masquera une partie du trou de 2027"
+   ],
+   "contre": [
+    "La société elle-même ne donne aucune prévision chiffrée pour 2027, ne suppose aucune amélioration de Watchman et attend une érosion de part supplémentaire avec l'arrivée d'un concurrent : c'est rare et c'est à prendre au sérieux",
+    "Le retour à la croissance n'est pas annoncé avant 2028 : deux ans d'attente, sans dividende",
+    "La clôture de Penumbra, repoussée à début 2027, superpose une intégration lourde à une année de point bas"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "63,7 Md$",
+   "43,845 $ (clôture du 2026-12-07, notre pipeline) × 1 452,0 millions d'actions diluées du 3e trimestre 2026. Vérification du soupçon de division du nominal : aucune. Le nombre d'actions diluées BAISSE (1 494,5 millions en 2025 → 1 452,0 au 3e trimestre 2026), et la série de clôtures hebdomadaires décroît continûment de 92 à 44 $ : une division aurait fait doubler le nombre d'actions et aurait été retraitée dans l'historique. La baisse de 54 % est réelle."
+  ],
+  [
+   "Dette nette",
+   "11 344 M$",
+   "(1 044 de dette courante + 10 909 de dette à long terme) − 609 de trésorerie au 30 septembre 2026. Les placements à court terme n'ont pas été relevés au bilan : la dette nette pourrait être légèrement inférieure."
+  ],
+  [
+   "Valeur d'entreprise",
+   "75,0 Md$",
+   "63 663 + 11 344 M$. À retraiter dès la clôture de Penumbra : environ 11 Md$ de dette nouvelle annoncés."
+  ],
+  [
+   "BPA ajusté douze mois glissants",
+   "3,19 $",
+   "3,06 (2025) + 2,39 (9M 2026) − 2,26 (9M 2025)."
+  ],
+  [
+   "PER ajusté",
+   "13,7 fois sur douze mois, 13,8 fois sur la prévision 2026",
+   "43,845 / 3,19 et / 3,17 $ (point médian de 3,16-3,18 $). Le PER comptable des douze mois glissants n'a pas pu être calculé : le bénéfice par action comptable des neuf mois 2025 n'a pas été relevé. Sur l'exercice 2025 seul, le PER comptable est de 22,6 fois (43,845 / 1,94)."
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2025",
+   "20,8 fois",
+   "75 007 / 3 613 M$ (résultat d'exploitation comptable de l'exercice 2025). Base 2025 et non douze mois glissants, le résultat d'exploitation des neuf mois 2025 n'ayant pas été relevé. Attention : 2025 est une année de croissance organique de 15,8 %, elle n'est plus représentative — le multiple sur une base 2026 serait plus élevé."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "5,75 %",
+   "3 658 M$ de cash-flow libre 2025 (4 534 d'exploitation − 876 d'investissements corporels et logiciels internes) / 63 663 M$."
+  ],
+  [
+   "Dette nette / (résultat d'exploitation + amortissement des incorporels)",
+   "2,52 fois",
+   "11 344 / (3 613 + 897) de l'exercice 2025. Ce n'est PAS un dette nette / EBITDA : la dotation aux amortissements corporels n'a pas pu être relevée dans le tableau de flux du 10-K. Le vrai ratio dette nette / EBITDA est donc plus bas, probablement entre 2,1 et 2,3 fois. À corriger une fois le chiffre relevé."
+  ],
+  [
+   "Marge brute, cinq exercices",
+   "68,8 → 68,8 → 69,5 → 68,6 → 69,0 %",
+   "Marge brute publiée / chiffre d'affaires, 2021 à 2025. Aucune anomalie, aucune dérive : la société n'a pas défendu ses volumes par le prix. Marge brute comptable des neuf mois 2026 : 69,0 % ; mais 66,7 % au seul 3e trimestre, et 68,0 % en ajusté, soit −300 points de base."
+  ],
+  [
+   "Part du chiffre d'affaires aux États-Unis",
+   "64,1 % en 2025",
+   "12 864 / 20 074 M$ (note géographique du 10-K). Au 3e trimestre 2026 les États-Unis font 3 309 M$ (+0,5 %) sur 5 138 M$, soit 64,4 %, mais ne croissent plus."
+  ],
+  [
+   "Part récurrente",
+   "non publiée",
+   "Aucun pourcentage de chiffre d'affaires récurrent ni de consommables à usage unique dans le 10-K 2025 ni dans les communiqués. Laissée à null."
+  ],
+  [
+   "Effet chiffré de la cyberattaque",
+   "environ 150 M$ de chiffre d'affaires et 0,07 $ de bénéfice au 3e trimestre",
+   "Chiffres donnés par le directeur financier le 2026-10-28 : environ 300 points de base de croissance organique au 3e trimestre, et 200 à 300 points de base de vent contraire résiduel au 4e trimestre avec 0,04 à 0,05 $ de bénéfice."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "L'électrophysiologie se stabilise au 1er semestre 2027, Penumbra clôture sans accroc et la prévision 2027 sort au-dessus de 5 % de croissance publiée : retour vers 58-65 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "2027 est bien le point bas annoncé : croissance organique de 1 à 3 %, bénéfice ajusté autour de 3,20-3,35 $ avec Penumbra, multiple stable à 13-15 fois : 42-50 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "La part continue de se perdre en électrophysiologie et Watchman, les intérêts de la dette Penumbra mangent le bénéfice, ou un nouveau rappel : 30-36 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Le retour à la croissance en 2028 se confirme, Penumbra apporte le vasculaire neurologique, la marge brute de 69 % se retrouve sur une base de chiffre d'affaires plus large et le multiple se re-note vers 18 fois : environ 18 % par an."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance de 5 à 7 % par an à partir de 2028, bénéfice ajusté en hausse de 8 à 10 %, multiple stable : environ 9 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "L'électrophysiologie devient un marché de prix à quatre offres, Watchman plafonne, Penumbra est dépréciée : environ −3 % par an."
+  }
+ ],
+ "risques": [
+  "Perte de parts durable en électrophysiologie et sur Watchman : c'est le risque principal, reconnu par la société.",
+  "Acquisition de Penumbra à 14,5 Md$ de valeur d'entreprise, financée à 73 % en numéraire par dette nouvelle d'environ 11 Md$, dilutive de 0,06 à 0,08 $ la première année pleine, clôture début 2027.",
+  "Rappel de classe I sur 29 modèles de stimulateurs cardiaques, 4 décès et 2 557 blessures graves déclarés au 18 mars 2026 ; actions de groupe en valeurs mobilières et actions dérivées déposées en 2026 dans le Massachusetts.",
+  "Cyberattaque du 25 août 2026 : huit jours ouvrés d'arrêt, environ 150 M$ de chiffre d'affaires perdus au 3e trimestre, calendrier de rétablissement complet déclaré « incertain » le 7 septembre.",
+  "Aucun dividende et aucune prévision 2027 chiffrée : l'investisseur attend deux ans sans rémunération ni visibilité.",
+  "Rappel de classe II sur environ 776 000 gaines orientables Faradrive utilisées avec les cathéters Farapulse, sans décès ni blessure déclarés."
+ ],
+ "changer": "Vers le haut : électrophysiologie de nouveau en croissance aux États-Unis sur deux trimestres ; Watchman stabilisé ; prévision 2027 chiffrée et au-dessus de 5 % ; clôture de Penumbra au prix annoncé. Vers le bas : nouvelle révision à la baisse ; Watchman en recul de plus de 10 % aux États-Unis ; dette nette au-dessus de 2,8 fois l'EBITDA après Penumbra ; nouveau rappel de classe I ; marge brute ajustée sous 67 %.",
+ "faits": [
+  {
+   "d": "2026-01-15",
+   "t": "Annonce de l'acquisition de Penumbra : environ 14,5 Md$ de valeur d'entreprise, 374 $ par action au choix en numéraire ou en 3,8721 actions BSX, mix d'environ 73 % numéraire et 27 % actions, les 11 Md$ de numéraire financés par trésorerie et dette nouvelle. Dilutive de 0,06 à 0,08 $ sur le bénéfice ajusté la première année pleine. Chiffre d'affaires 2025 de Penumbra attendu à environ 1,4 Md$ (+17,3 à 17,5 %)."
+  },
+  {
+   "d": "2026-02-04",
+   "t": "Exercice 2025 : chiffre d'affaires 20 074 M$ (+19,9 % publié, +15,8 % organique), marge brute 69,0 %, résultat d'exploitation 3 613 M$, résultat net 2 898 M$, BPA 1,94 $ comptable et 3,06 $ ajusté, cash-flow libre 3 658 M$. Électrophysiologie 3 325 M$ (+74,6 %), Watchman 1 958 M$ (+29,2 %). Prévision 2026 : croissance de 10,5 à 11,5 %, BPA ajusté 3,43 à 3,49 $. Le titre perd 17,6 % dans la séance, à 75,50 $."
+  },
+  {
+   "d": "2026-03-19",
+   "t": "Correction urgente sur 29 modèles de stimulateurs cardiaques et CRT-P (ACCOLADE, PROPONENT, ESSENTIO, ALTRUA 2, VALITUDE-VISIONIST) : impédance de batterie élevée pouvant déclencher un mode de sécurité irréversible. Page FDA publiée le 7 mai 2026, rappel de classe I. 4 décès et 2 557 blessures graves déclarés au 18 mars 2026. Antécédent : premier courrier du 12 décembre 2024."
+  },
+  {
+   "d": "2026-04-22",
+   "t": "Première révision à la baisse de la prévision 2026 : croissance de 7 à 8,5 %, BPA ajusté 3,34 à 3,41 $."
+  },
+  {
+   "d": "2026-07-23",
+   "t": "Rappel de classe II sur environ 776 000 gaines orientables Faradrive 13 French (4 lots) utilisées avec les cathéters Farapulse : risque d'endommagement de la valve hémostatique et d'embolie gazeuse. Aucun décès ni blessure déclarés. Les cathéters eux-mêmes ne sont pas concernés."
+  },
+  {
+   "d": "2026-07-29",
+   "t": "Deuxième révision à la baisse et restructuration : croissance organique 2026 ramenée à 5-6 %, BPA ajusté 3,28 à 3,32 $, charges de restructuration de 700 à 800 M$ avant impôt pour environ 500 M$ d'économies annuelles à l'horizon 2029. Le directeur général : « nous avons sous-estimé les pressions concurrentielles aux États-Unis en termes de prise de parts »."
+  },
+  {
+   "d": "2026-08-26",
+   "t": "Dépôt 8-K Item 8.01 : incident informatique identifié le 25 août, perturbation mondiale des systèmes, impossibilité de traiter et d'expédier les commandes clients."
+  },
+  {
+   "d": "2026-09-07",
+   "t": "Dépôt 8-K Item 1.05 (incident de cybersécurité important) : la société déclare qu'elle n'atteindra probablement pas ses prévisions de croissance et de bénéfice ajusté du 3e trimestre ni de l'exercice. Opérations rétablies le 8 septembre, après huit jours ouvrés."
+  },
+  {
+   "d": "2026-10-28",
+   "t": "3e trimestre 2026 : chiffre d'affaires 5 138 M$ (+1,5 % organique), marge brute comptable 66,7 % et ajustée 68,0 % (−300 points de base), résultat d'exploitation 828 M$ contre 1 048 M$, BPA 0,40 $ comptable et 0,73 $ ajusté. Électrophysiologie −5 % au total et −8 % aux États-Unis ; Watchman −7 % aux États-Unis. Troisième révision : croissance 2026 ramenée à environ 3,75 % organique, BPA ajusté 3,16 à 3,18 $, 4e trimestre guidé de −3,0 % à +1,0 %. 2027 décrit comme le point bas, retour à la croissance attendu en 2028."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats de l'exercice 2026 et première prévision 2027 chiffrée : l'échéance qui compte (date à confirmer)"
+  },
+  {
+   "d": "2027-T1",
+   "t": "Clôture attendue de l'acquisition de Penumbra"
+  }
+ ],
+ "niveaux": "43,845 $ au 7 décembre 2026 : −54,02 % depuis le 1er janvier, −55,04 % sur un an, +5,91 % sur cinq ans. Plus haut de 52 semaines 98,65 $, plus bas 41,58 $ — le cours est à 5,4 % de son plus bas. Repères calculés par nous sur un bénéfice ajusté de 3,17 $ (prévision 2026) : 12 fois correspond à environ 38 $, 16 fois à environ 51 $, 20 fois à environ 63 $.",
+ "dividende": "Aucun. Le 10-K 2025 est explicite : « nous n'avons versé aucun dividende en numéraire en 2025, 2024 ni 2023 » et « nous n'avons pas l'intention, à ce jour, de verser de dividende ». Les priorités d'allocation du capital citées au 3e trimestre 2026 sont les rachats d'actions opportunistes et les acquisitions d'appoint, sans montant.",
+ "acces": "NYSE, en dollars, société américaine : non éligible au PEA, détention en compte-titres.",
+ "sensibilites": {
+  "prix américains et Medicare": -1,
+  "droits de douane": -1,
+  "dollar": 1,
+  "taux d'intérêt": -2,
+  "traitements de l'obésité": 0,
+  "volumes d'actes hospitaliers": 2,
+  "biosimilaires et génériques": 0,
+  "contentieux": -2,
+  "financement de la biotechnologie": 0,
+  "réglementation": -1
+ },
+ "liens": [
+  [
+   "MDT",
+   "concurrent en électrophysiologie et rythme cardiaque"
+  ],
+  [
+   "ABT",
+   "concurrent en électrophysiologie et cardiovasculaire"
+  ],
+  [
+   "JNJ",
+   "concurrent en électrophysiologie"
+  ],
+  [
+   "ISRG",
+   "pair du maillon"
+  ]
+ ],
+ "averifier": [
+  "Part récurrente du chiffre d'affaires : non publiée, laissée à null",
+  "Dotation aux amortissements corporels de l'exercice 2025 : non relevée dans le tableau de flux du 10-K, ce qui empêche un vrai dette nette / EBITDA",
+  "Placements à court terme au bilan aux deux dates, et explication de la baisse de trésorerie de 1 965 à 609 M$",
+  "Croissance organique des neuf mois 2026 telle que publiée : non retrouvée",
+  "Bénéfice par action comptable des neuf mois 2025, pour un PER comptable sur douze mois glissants",
+  "Chiffre d'affaires de Farapulse : jamais isolé dans les comptes",
+  "Piliers 03, 06, 07, 08, 10, 11, 12 et 13 : non traités dans cette passe rapide — le pilier 12 mériterait une analyse complète, vu le rappel de classe I et la cyberattaque"
+ ],
+ "sources": [
+  "Boston Scientific, 10-K au 31 décembre 2025 déposé le 2026-02-17 (comptes, bilan, note des gammes de produits, note géographique, Item 5 dividende)",
+  "Boston Scientific, communiqué de résultats de l'exercice 2025 du 2026-02-04",
+  "Boston Scientific, 10-Q au 30 septembre 2026 et communiqué du 2026-10-28 (3e trimestre, prévision révisée, provisions de litige)",
+  "Boston Scientific, 8-K du 2026-08-26 (Item 8.01) et du 2026-09-07 (Item 1.05) sur l'incident de cybersécurité",
+  "Boston Scientific, communiqué du 2026-01-15 et formulaire S-4 sur l'acquisition de Penumbra",
+  "Boston Scientific, communiqués de résultats des exercices 2022 et 2023 (marges brutes 2021 à 2023)",
+  "FDA, pages de rappel des stimulateurs ACCOLADE (2026-05-07) et du rappel antérieur du 2024-12-12",
+  "Compte rendu de la conférence de résultats du 2026-10-28 pour les propos de la direction et les chiffres de l'effet de la cyberattaque",
+  "Cours relevé par le pipeline Invest Outlook le 2026-12-07"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche. Un soupçon de division du nominal non retraitée dans notre collecte de cours a été levé : il n'y a eu aucune division, le nombre d'actions diluées baisse et la série de clôtures décroît continûment. La baisse de 54 % est réelle et documentée.",
+ "note_methode": "Passe rapide du maillon matériel médical : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète."
+}
