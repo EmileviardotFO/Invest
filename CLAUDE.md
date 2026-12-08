@@ -177,6 +177,44 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   `live` lit le cours du pipeline —, « investir maintenant ? » pour/contre, 3 scénarios à 8 mois avec signaux à
   guetter, jauge de risque, prévisions en barres, causes, comment s'exposer). Cuivre et bitcoin pour commencer.
 
+## Couverture large — étage 1 (ratios SEC, sans tokens) et étage 2 (file d'attente des analyses)
+
+Plan décidé le 2026-12-07 : le point de vue le plus large possible, avec de vraies données. Étage 1 = calcul automatique
+de nos ratios pour toutes les sociétés américaines ; étage 2 = passes Claude (01 h 13 et 04 h 47, 1 complète + 6 rapides)
+qui prennent la suite de `data/queue.json`. Revue le dimanche 21 h 19 ; extension à l'Europe (ESEF) prévue le 14 décembre.
+
+- `scripts/fundamentals_us.py` (workflow `.github/workflows/fundamentals.yml`, chaque nuit à 02:03 UTC et à la demande) :
+  télécharge les fichiers en masse de la SEC (`companyfacts.zip`, `submissions.zip`, `company_tickers_exchange.json`),
+  garde les déposants cotés NYSE / Nasdaq / CBOE qui déposent 10-K, 10-Q ou 20-F, lit 10 ans d'exercices et les douze
+  mois glissants (dernier exercice + cumul 10-Q − même cumul un an plus tôt), calcule PER, VE/EBIT, VE/EBITDA, rendement
+  du cash-flow libre, dette nette/EBITDA, marges, ROIC, croissance 1/3/5 ans, stabilité de marge, dilution, distribution ;
+  financières (SIC 6000-6499) : cours/fonds propres, rentabilité des fonds propres, PER, pas de VE. Paramètres en tête du
+  script (`MIN_MCAP` = 2 Md$, `MIN_YEARS` = 3, `YEARS` = 10). User-Agent SEC : **secret `SEC_USER_AGENT` uniquement**,
+  jamais dans le code (le workflow s'arrête avec un message clair s'il manque).
+  Cours : Yahoo via yfinance, clôtures seulement (quotidiennes sur 1 an, mensuelles sur 11 ans pour l'historique) ;
+  actions en circulation : `dei:EntityCommonStockSharesOutstanding` (repli : actions diluées du dernier trimestre si
+  absente ou < 60 % de celles-ci, cas des catégories multiples). Capitalisation et VE calculées par nous.
+  Limites connues : émetteurs 20-F exclus de l'univers (ADR, ratio inconnu : on ne calcule pas leur capitalisation) ;
+  Berkshire (actions A / B) à vérifier ; historique sectoriel biaisé par les survivants.
+- Sorties : `data/fundamentals/us.json` (une ligne par société, montants en M$), `data/fundamentals/us_series.json`
+  (séries annuelles, PER et VE/EBIT à chaque clôture d'exercice), `data/sectors.json` (par secteur et par maillon :
+  médianes, historique 10 ans des médianes de PER et VE/EBIT, `prime_pe` / `prime_ev` = écart à cet historique),
+  `data/fundamentals_meta.json` (balises par ordre de préférence, balises effectivement retenues, formules, contrôle des
+  cinq grandes sociétés AAPL MSFT JNJ XOM JPM, alertes de ratios aberrants, journal). Non embarqués dans la page.
+  On corrige le script, jamais le JSON.
+- `data/classification.json` : code SIC → maillon (la plage la plus étroite l'emporte), industrie Yahoo → maillon
+  (sociétés sans SIC), maillon → secteur (catégories de la page Marchés + `telecoms-medias`), `fin`, thèmes évidents.
+  On compare à l'intérieur d'un maillon, jamais entre maillons. Corrections : `data/classification_overrides.json`
+  (par symbole : `maillon`, `themes`), qui l'emporte toujours.
+- `scripts/radar.py` → `data/radar.json` : note = 100 × qualité × décote + signaux (définitions et paramètres en tête du
+  script), drapeau `piege` (haut de cycle, bénéfices en chute). Dit où regarder, ne recommande rien.
+- `scripts/build_queue.py` → `data/queue.json` : `items[{symbol, name, place, pays, secteur, maillon, type complete|rapide,
+  source emile|promotion|leader|radar, priority (ordre de passage, le plus petit d'abord), reason, added, status
+  todo|en_cours|fait, started, done}]`. N'efface jamais une ligne ; exclut `docs/fiches/` et la passe santé du 2026-12-08 ;
+  complète quand il reste moins de 120 « todo » ; reconstruit l'ordre des « todo » la première fois que le radar existe.
+  Tant que l'étage 1 n'a pas tourné, la file vient du catalogue de la page Marchés (valeurs américaines, capitalisation
+  Yahoo pour le seul classement). Les passes mettent `status`, `started`, `done` à jour et poussent le fichier.
+
 ## Charte (reprise de Salmon Outlook)
 
 Fond Sand `#ebe4d6`, cartes `rgba(251,247,239,.95)`, filets `#dbd0bd`. Encre propre à la plateforme :

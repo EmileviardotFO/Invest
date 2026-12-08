@@ -1,0 +1,63 @@
+name: Étage 1 — ratios SEC, radar, file d'attente
+
+# Chaque nuit vers 02:00 UTC (après la mise à jour des comptes en masse de la SEC), et à la demande.
+# Comptes XBRL de la SEC -> data/fundamentals/, data/sectors.json, data/radar.json ; puis complément de data/queue.json.
+on:
+  schedule:
+    - cron: "3 2 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: fundamentals
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  fundamentals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Secret SEC_USER_AGENT
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          if [ -z "$SEC_USER_AGENT" ]; then
+            echo "::error::Secret SEC_USER_AGENT absent. Le créer dans Settings → Secrets and variables → Actions, valeur « Invest Outlook prénom.nom@exemple.com » (vraie adresse). La SEC refuse les requêtes sans cet en-tête."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas
+      - name: Comptes SEC et ratios
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          SEC_CACHE: ${{ runner.temp }}/sec
+        run: python scripts/fundamentals_us.py
+      - name: Radar
+        run: python scripts/radar.py
+      - name: Publier les ratios
+        run: |
+          git config user.name "invest-bot"
+          git config user.email "invest-bot@users.noreply.github.com"
+          git add data/fundamentals data/sectors.json data/radar.json data/fundamentals_meta.json
+          git diff --cached --quiet || git commit -q -m "Étage 1 : ratios SEC du $(date +%F)"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q && break
+            sleep 15
+          done
+      - name: Compléter la file d'attente
+        # Les passes Claude modifient aussi data/queue.json : on repart toujours de la dernière version poussée.
+        run: |
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python scripts/build_queue.py
+            git add data/queue.json
+            git diff --cached --quiet && break
+            git commit -q -m "File d'attente des analyses : complément du $(date +%F)"
+            git push -q && break
+            sleep 20
+          done
