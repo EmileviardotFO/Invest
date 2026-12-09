@@ -115,7 +115,11 @@
  },
  "A2A.MI": {
   "domain": "gruppoa2a.it",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.gruppoa2a.it/images/favicon-a2a.ico",
+  "w": 48,
+  "h": 48,
   "name": "A2A",
   "d": "2026-12-09"
  },
@@ -183,7 +187,11 @@
  },
  "ABDN.L": {
   "domain": "abrdn.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=abrdn.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Aberdeen Group",
   "d": "2026-12-09"
  },
@@ -195,7 +203,11 @@
  },
  "ABI.BR": {
   "domain": "ab-inbev.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=ab-inbev.com&sz=128",
+  "w": 46,
+  "h": 46,
   "name": "AB InBev",
   "d": "2026-12-09"
  },
@@ -277,7 +289,11 @@
  },
  "ACS.MC": {
   "domain": "grupoacs.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.grupoacs.com/favicons/acs/favicon.ico",
+  "w": 48,
+  "h": 48,
   "name": "ACS",
   "d": "2026-12-09"
  },
@@ -324,10 +340,10 @@
  "ADDT-B.ST": {
   "domain": "addtech.com",
   "status": "ok",
-  "src": "google",
-  "url": "https://www.google.com/s2/favicons?domain=addtech.com&sz=128",
-  "w": 128,
-  "h": 128,
+  "src": "site",
+  "url": "https://www.addtech.com/typo3conf/ext/theme_addtech/Resources/Public/assets/Favicons/apple-touch-icon.png?v=0bbefa1",
+  "w": 180,
+  "h": 180,
   "name": "Addtech B",
   "d": "2026-12-09"
  },
@@ -897,13 +913,17 @@
  },
  "AOS": {
   "domain": "aosmith.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "A. O. Smith",
   "d": "2026-12-09"
  },
  "APA": {
   "domain": "apacorp.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=apacorp.com&sz=128",
+  "w": 32,
+  "h": 32,
   "name": "APA Corporation",
   "d": "2026-12-09"
  },
@@ -1193,7 +1213,7 @@
  },
  "AWK": {
   "domain": "amwater.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "American Water Works",
   "d": "2026-12-09"
  },
@@ -1305,7 +1325,11 @@
  },
  "BABA": {
   "domain": "alibabagroup.com",
-  "status": "image refusée",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=alibabagroup.com&sz=128",
+  "w": 32,
+  "h": 32,
   "name": "Alibaba",
   "d": "2026-12-09"
  },
@@ -1321,7 +1345,11 @@
  },
  "BAG.L": {
   "domain": "agbarr.co.uk",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.agbarr.co.uk/apple-touch-icon-152x152.png",
+  "w": 152,
+  "h": 152,
   "name": "A.G. Barr",
   "d": "2026-12-09"
  },
@@ -1373,7 +1401,7 @@
  },
  "BATE.DE": {
   "domain": "lgim.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "L&G Battery Value-Chain",
   "d": "2026-12-09"
  },
@@ -1469,7 +1497,11 @@
  },
  "BCP.LS": {
   "domain": "millenniumbcp.pt",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.millenniumbcp.pt/media/kq1jrxfx/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "Banco Comercial Português",
   "d": "2026-12-09"
  },
@@ -1673,7 +1705,7 @@
  },
  "BME.L": {
   "domain": "bandmretail.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "B&M",
   "d": "2026-12-09"
  },
@@ -1689,13 +1721,21 @@
  },
  "BMPS.MI": {
   "domain": "gruppomps.it",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://gruppomps.it/includes/icons/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "Banca Monte dei Paschi di Siena",
   "d": "2026-12-09"
  },
  "BMW.DE": {
   "domain": "bmwgroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=bmwgroup.com&sz=128",
+  "w": 48,
+  "h": 48,
   "name": "BMW",
   "d": "2026-12-09"
  },
@@ -1731,7 +1771,11 @@
  },
  "BNB-EUR": {
   "domain": "bnbchain.org",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=bnbchain.org&sz=128",
+  "w": 32,
+  "h": 32,
   "name": "BNB",
   "d": "2026-12-09"
  },
@@ -1757,7 +1801,11 @@
  },
  "BNY": {
   "domain": "bny.com",
-  "status": "image refusée",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=bny.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "BNY Mellon",
   "d": "2026-12-09"
  },
@@ -1871,7 +1919,11 @@
  },
  "BRO": {
   "domain": "bbrown.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://us.bbrown.com/hubfs/favicon.ico",
+  "w": 48,
+  "h": 48,
   "name": "Brown & Brown",
   "d": "2026-12-09"
  },
@@ -1887,7 +1939,11 @@
  },
  "BT-A.L": {
   "domain": "bt.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=bt.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "BT Group",
   "d": "2026-12-09"
  },
@@ -1978,9 +2034,7 @@
   "d": "2026-12-09"
  },
  "BZ=F": {
-  "domain": "theice.com",
-  "status": "nom≠domaine",
-  "name": "Pétrole Brent",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "BZU.MI": {
@@ -2136,9 +2190,7 @@
   "d": "2026-12-09"
  },
  "CC=F": {
-  "domain": "icco.org",
-  "status": "nom≠domaine",
-  "name": "Cacao",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "CCC.L": {
@@ -2267,7 +2319,11 @@
  },
  "CHRW": {
   "domain": "chrobinson.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.chrobinson.com/-/media/chrglobal/logos/chr-logos/fav-icon-48x48.png",
+  "w": 48,
+  "h": 48,
   "name": "C.H. Robinson",
   "d": "2026-12-09"
  },
@@ -2283,7 +2339,11 @@
  },
  "CI": {
   "domain": "thecignagroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=thecignagroup.com&sz=128",
+  "w": 32,
+  "h": 32,
   "name": "Cigna",
   "d": "2026-12-09"
  },
@@ -2299,7 +2359,7 @@
  },
  "CINF": {
   "domain": "cinfin.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "Cincinnati Financial",
   "d": "2026-12-09"
  },
@@ -2324,9 +2384,7 @@
   "d": "2026-12-09"
  },
  "CL=F": {
-  "domain": "cmegroup.com",
-  "status": "nom≠domaine",
-  "name": "Pétrole WTI",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "CLF": {
@@ -2357,7 +2415,11 @@
  },
  "CLX": {
   "domain": "thecloroxcompany.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.thecloroxcompany.com/apple-touch-icon.png",
+  "w": 192,
+  "h": 192,
   "name": "Clorox",
   "d": "2026-12-09"
  },
@@ -2383,7 +2445,11 @@
  },
  "CME": {
   "domain": "cmegroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=cmegroup.com&sz=128",
+  "w": 48,
+  "h": 48,
   "name": "CME Group",
   "d": "2026-12-09"
  },
@@ -2473,7 +2539,11 @@
  },
  "COL.MC": {
   "domain": "inmocolonial.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=inmocolonial.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Inmobiliaria Colonial",
   "d": "2026-12-09"
  },
@@ -2605,7 +2675,11 @@
  },
  "CPNG": {
   "domain": "aboutcoupang.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.aboutcoupang.com/wp-content/uploads/2025/05/Coupang_Vector-300x300.png",
+  "w": 300,
+  "h": 300,
   "name": "Coupang",
   "d": "2026-12-09"
  },
@@ -2671,7 +2745,11 @@
  },
  "CRL": {
   "domain": "criver.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=criver.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Charles River Laboratories",
   "d": "2026-12-09"
  },
@@ -2805,7 +2883,11 @@
  },
  "CVSG.L": {
   "domain": "cvsukltd.co.uk",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=cvsukltd.co.uk&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "CVS Group",
   "d": "2026-12-09"
  },
@@ -3051,7 +3133,11 @@
  },
  "DIE.BR": {
   "domain": "dieterengroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.dieterengroup.com/favicon.ico",
+  "w": 256,
+  "h": 256,
   "name": "D'Ieteren",
   "d": "2026-12-09"
  },
@@ -3063,13 +3149,21 @@
  },
  "DIS": {
   "domain": "thewaltdisneycompany.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://thewaltdisneycompany.com/app/uploads/2026/01/icon-512x512-1.png",
+  "w": 512,
+  "h": 512,
   "name": "Walt Disney",
   "d": "2026-12-09"
  },
  "DJT": {
   "domain": "tmtgcorp.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://tmtgcorp.com/assets/images/seo/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "Trump Media",
   "d": "2026-12-09"
  },
@@ -3135,7 +3229,11 @@
  },
  "DOCS.L": {
   "domain": "drmartensplc.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=drmartensplc.com&sz=128",
+  "w": 32,
+  "h": 32,
   "name": "Dr. Martens",
   "d": "2026-12-09"
  },
@@ -3239,7 +3337,11 @@
  },
  "DSY.PA": {
   "domain": "3ds.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.3ds.com/asset/img/favicon/apple/apple-touch-icon-180x180.png",
+  "w": 180,
+  "h": 180,
   "name": "Dassault Systèmes",
   "d": "2026-12-09"
  },
@@ -3337,7 +3439,11 @@
  },
  "ED": {
   "domain": "conedison.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://edge-c-dcxprod-web-enfbhbfkb2fghhey.a03.azurefd.net/-/media/images/conedison/common/apple-touch-icon.png?rev=72095ad8ef2f4d07851169335f091d64",
+  "w": 180,
+  "h": 180,
   "name": "Consolidated Edison",
   "d": "2026-12-09"
  },
@@ -3349,7 +3455,7 @@
  },
  "EDPR.LS": {
   "domain": "edpr-investors.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "EDP Renováveis",
   "d": "2026-12-09"
  },
@@ -3405,7 +3511,7 @@
  },
  "EL": {
   "domain": "elcompanies.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "Estée Lauder Companies (The)",
   "d": "2026-12-09"
  },
@@ -3645,7 +3751,11 @@
  },
  "EQT.ST": {
   "domain": "eqtgroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://eqtgroup.com/favicon.ico?favicon.2b5qy-nf862hs.ico?dpl=1796369171424",
+  "w": 48,
+  "h": 48,
   "name": "EQT",
   "d": "2026-12-09"
  },
@@ -4154,9 +4264,7 @@
   "d": "2026-12-09"
  },
  "FEML.L": {
-  "domain": "genesisemf.com",
-  "status": "nom≠domaine",
-  "name": "Fidelity Emerging Markets",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "FER.MC": {
@@ -4177,7 +4285,11 @@
  },
  "FFIV": {
   "domain": "f5.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=f5.com&sz=128",
+  "w": 32,
+  "h": 32,
   "name": "F5, Inc.",
   "d": "2026-12-09"
  },
@@ -4219,13 +4331,21 @@
  },
  "FIS": {
   "domain": "fisglobal.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=fisglobal.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Fidelity National Information Services",
   "d": "2026-12-09"
  },
  "FITB": {
   "domain": "53.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=53.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Fifth Third Bancorp",
   "d": "2026-12-09"
  },
@@ -4303,13 +4423,21 @@
  },
  "FOX": {
   "domain": "foxcorporation.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.foxcorporation.com/wp-content/themes/foxcorporation/images/icon/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "Fox Corporation (Class B)",
   "d": "2026-12-09"
  },
  "FOXA": {
   "domain": "foxcorporation.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.foxcorporation.com/wp-content/themes/foxcorporation/images/icon/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "Fox Corporation (Class A)",
   "d": "2026-12-09"
  },
@@ -4508,15 +4636,11 @@
   "d": "2026-12-09"
  },
  "GC=F": {
-  "domain": "gold.org",
-  "status": "nom≠domaine",
-  "name": "Or",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "GCP.L": {
-  "domain": "graviscapital.com",
-  "status": "nom≠domaine",
-  "name": "GCP Infrastructure Investments",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "GD": {
@@ -4627,7 +4751,11 @@
  },
  "GFS": {
   "domain": "gf.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://gf.com/wp-content/themes/gf-2025/favicon/apple-touch-icon.png?v=2026",
+  "w": 180,
+  "h": 180,
   "name": "GlobalFoundries",
   "d": "2026-12-09"
  },
@@ -4803,7 +4931,11 @@
  },
  "GPC": {
   "domain": "genpt.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=genpt.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Genuine Parts Company",
   "d": "2026-12-09"
  },
@@ -5027,7 +5159,7 @@
  },
  "HEIA.AS": {
   "domain": "theheinekencompany.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "Heineken",
   "d": "2026-12-09"
  },
@@ -5043,7 +5175,11 @@
  },
  "HER.MI": {
   "domain": "gruppohera.it",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=gruppohera.it&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Hera",
   "d": "2026-12-09"
  },
@@ -5098,9 +5234,7 @@
   "d": "2026-12-09"
  },
  "HG=F": {
-  "domain": "copper.org",
-  "status": "nom≠domaine",
-  "name": "Cuivre",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "HIAB.HE": {
@@ -5115,7 +5249,11 @@
  },
  "HIG": {
   "domain": "thehartford.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=thehartford.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Hartford (The)",
   "d": "2026-12-09"
  },
@@ -5141,7 +5279,11 @@
  },
  "HILS.L": {
   "domain": "hsgroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://hsgroup.com/favicons/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "Hill & Smith",
   "d": "2026-12-09"
  },
@@ -5183,7 +5325,11 @@
  },
  "HM-B.ST": {
   "domain": "hmgroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=hmgroup.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Hennes & Mauritz B",
   "d": "2026-12-09"
  },
@@ -5295,7 +5441,11 @@
  },
  "HPQ": {
   "domain": "hp.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=hp.com&sz=128",
+  "w": 32,
+  "h": 32,
   "name": "HP Inc.",
   "d": "2026-12-09"
  },
@@ -5347,7 +5497,11 @@
  },
  "HSY": {
   "domain": "thehersheycompany.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.thehersheycompany.com/etc.clientlibs/hershey/clientlibs/clientlib-site-revised/resources/apple-touch-icon-180x180.png",
+  "w": 107,
+  "h": 108,
   "name": "Hershey Company (The)",
   "d": "2026-12-09"
  },
@@ -5399,7 +5553,11 @@
  },
  "HVPE.L": {
   "domain": "hvgpe.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.hvpe.com/media/_favicon/535d68d7-ba97-4b4a-8b12-e17cd747527c/apple-touch-icon.png?v=639050333238130000",
+  "w": 180,
+  "h": 180,
   "name": "HarbourVest Global Private Equity",
   "d": "2026-12-09"
  },
@@ -5425,13 +5583,21 @@
  },
  "IAG.L": {
   "domain": "iairgroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.iairgroup.com/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "International Airlines Group",
   "d": "2026-12-09"
  },
  "IAG.MC": {
   "domain": "iairgroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.iairgroup.com/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "International Airlines Group",
   "d": "2026-12-09"
  },
@@ -5523,7 +5689,11 @@
  },
  "ICG.L": {
   "domain": "icgam.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.icgam.com/wp-content/themes/icg/assets/images/apple-touch-icon.png",
+  "w": 144,
+  "h": 144,
   "name": "ICG",
   "d": "2026-12-09"
  },
@@ -5599,13 +5769,17 @@
  },
  "IGG.L": {
   "domain": "iggroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=iggroup.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "IG Group",
   "d": "2026-12-09"
  },
  "IHG.L": {
   "domain": "ihgplc.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "IHG Hotels & Resorts",
   "d": "2026-12-09"
  },
@@ -5647,7 +5821,11 @@
  },
  "IMI.L": {
   "domain": "imiplc.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=imiplc.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "IMI",
   "d": "2026-12-09"
  },
@@ -5705,7 +5883,11 @@
  },
  "INPP.L": {
   "domain": "internationalpublicpartnerships.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.internationalpublicpartnerships.com/assets/favicon/apple-touch-icon-152x152.png",
+  "w": 152,
+  "h": 152,
   "name": "International Public Partnerships",
   "d": "2026-12-09"
  },
@@ -5781,13 +5963,17 @@
  },
  "IP": {
   "domain": "internationalpaper.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.internationalpaper.com/themes/custom/themekit/favicon.ico",
+  "w": 48,
+  "h": 48,
   "name": "International Paper",
   "d": "2026-12-09"
  },
  "IPO.L": {
   "domain": "ipgroupplc.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "IP Group",
   "d": "2026-12-09"
  },
@@ -5863,7 +6049,11 @@
  },
  "IR": {
   "domain": "irco.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=irco.com&sz=128",
+  "w": 100,
+  "h": 100,
   "name": "Ingersoll Rand",
   "d": "2026-12-09"
  },
@@ -5925,7 +6115,11 @@
  },
  "ISS.CO": {
   "domain": "issworld.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.issworld.com/hubfs/Small-ISS_logo_edge_CMYK_2020.png",
+  "w": 400,
+  "h": 400,
   "name": "ISS",
   "d": "2026-12-09"
  },
@@ -5971,7 +6165,11 @@
  },
  "ITV.L": {
   "domain": "itvplc.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.itvplc.com/~/media/8814AC71DE1D4AC0B4558AA033765DD5.ico",
+  "w": 48,
+  "h": 48,
   "name": "ITV",
   "d": "2026-12-09"
  },
@@ -6003,7 +6201,11 @@
  },
  "IWG.L": {
   "domain": "iwgplc.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.iwgplc.com/ark-assets/iwg-apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "International Workplace Group",
   "d": "2026-12-09"
  },
@@ -6021,7 +6223,11 @@
  },
  "JBHT": {
   "domain": "jbhunt.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.jbhunt.com/etc.clientlibs/jbhunt/clientlibs/clientlib-site/resources/apple-touch-icon-180x180.png",
+  "w": 180,
+  "h": 180,
   "name": "J.B. Hunt",
   "d": "2026-12-09"
  },
@@ -6047,23 +6253,27 @@
  },
  "JD": {
   "domain": "jd.com",
-  "status": "ok",
-  "src": "google",
-  "url": "https://www.google.com/s2/favicons?domain=jd.com&sz=128",
-  "w": 48,
-  "h": 48,
+  "status": "image refusée",
   "name": "JD.com",
   "d": "2026-12-09"
  },
  "JD.L": {
   "domain": "jdplc.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=jdplc.com&sz=128",
+  "w": 32,
+  "h": 32,
   "name": "JD Sports",
   "d": "2026-12-09"
  },
  "JDW.L": {
   "domain": "jdwetherspoon.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.jdwetherspoon.com/wp-content/uploads/2024/02/wetherspoon_favicon_400-300x300.png",
+  "w": 300,
+  "h": 300,
   "name": "Wetherspoons",
   "d": "2026-12-09"
  },
@@ -6177,7 +6387,11 @@
  },
  "KB": {
   "domain": "kbfg.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=kbfg.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "KB Financial",
   "d": "2026-12-09"
  },
@@ -6202,9 +6416,7 @@
   "d": "2026-12-09"
  },
  "KC=F": {
-  "domain": "ico.org",
-  "status": "nom≠domaine",
-  "name": "Café arabica",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "KCR.HE": {
@@ -6417,7 +6629,11 @@
  },
  "KR": {
   "domain": "thekrogerco.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.thekrogerco.com/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "Kroger",
   "d": "2026-12-09"
  },
@@ -6483,7 +6699,11 @@
  },
  "LEG.DE": {
   "domain": "leg-wohnen.de",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.leg-wohnen.de/_assets/566471ce26a1b124b6323a51831bf012/Assets/Images/Favicon/apple-touch-icon-180x180.jpg",
+  "w": 180,
+  "h": 180,
   "name": "LEG Immobilien",
   "d": "2026-12-09"
  },
@@ -6729,7 +6949,11 @@
  },
  "LSG.OL": {
   "domain": "leroyseafood.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.leroyseafood.com/favicons/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "Lerøy Seafood",
   "d": "2026-12-09"
  },
@@ -6827,19 +7051,31 @@
  },
  "MAB.L": {
   "domain": "mbplc.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=mbplc.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Mitchells & Butlers",
   "d": "2026-12-09"
  },
  "MAERSK-A.CO": {
   "domain": "maersk.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.maersk.com/Assets_sc9/Maersk/favicon.ico?v=1",
+  "w": 64,
+  "h": 64,
   "name": "A.P. Møller-Mærsk (class A)",
   "d": "2026-12-09"
  },
  "MAERSK-B.CO": {
   "domain": "maersk.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.maersk.com/Assets_sc9/Maersk/favicon.ico?v=1",
+  "w": 64,
+  "h": 64,
   "name": "A.P. Møller-Mærsk (class B)",
   "d": "2026-12-09"
  },
@@ -6985,7 +7221,11 @@
  },
  "MEGP.L": {
   "domain": "me-group.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=me-group.com&sz=128",
+  "w": 75,
+  "h": 48,
   "name": "ME Group International",
   "d": "2026-12-09"
  },
@@ -7113,7 +7353,11 @@
  },
  "MMM": {
   "domain": "3m.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=3m.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "3M",
   "d": "2026-12-09"
  },
@@ -7129,7 +7373,11 @@
  },
  "MNG.L": {
   "domain": "group.mandg.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://group.mandg.com/~/media/C185FDC3DD4049EAA7B648F64040BE4F.png",
+  "w": 256,
+  "h": 256,
   "name": "M&G",
   "d": "2026-12-09"
  },
@@ -7150,9 +7398,7 @@
   "d": "2026-12-09"
  },
  "MNTN.L": {
-  "domain": "bailliegifford.com",
-  "status": "nom≠domaine",
-  "name": "Schiehallion Fund",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "MO": {
@@ -7515,19 +7761,31 @@
  },
  "NBPE.L": {
   "domain": "nbprivateequitypartners.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=nbprivateequitypartners.com&sz=128",
+  "w": 48,
+  "h": 48,
   "name": "Neuberger Private Equity Partners",
   "d": "2026-12-09"
  },
  "NCC.L": {
   "domain": "nccgroupplc.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=nccgroupplc.com&sz=128",
+  "w": 32,
+  "h": 32,
   "name": "NCC Group",
   "d": "2026-12-09"
  },
  "NCLH": {
   "domain": "nclhltd.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://d1io3yog0oux5.cloudfront.net/_f1c0c698d5551375aacf2255e6e7136a/nclhltd/files/theme/images/favicons/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "Norwegian Cruise Line Holdings",
   "d": "2026-12-09"
  },
@@ -7656,8 +7914,8 @@
  "NFLX": {
   "domain": "netflix.com",
   "status": "ok",
-  "src": "google",
-  "url": "https://www.google.com/s2/favicons?domain=netflix.com&sz=128",
+  "src": "site",
+  "url": "https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2016.png",
   "w": 64,
   "h": 64,
   "name": "Netflix",
@@ -7670,9 +7928,7 @@
   "d": "2026-12-09"
  },
  "NG=F": {
-  "domain": "eia.gov",
-  "status": "nom≠domaine",
-  "name": "Gaz naturel américain",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "NHY.OL": {
@@ -7729,7 +7985,11 @@
  },
  "NN.AS": {
   "domain": "nn-group.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.nn-group.com/fecms/assets/favicon.ico",
+  "w": 256,
+  "h": 256,
   "name": "NN Group",
   "d": "2026-12-09"
  },
@@ -7857,7 +8117,11 @@
  },
  "NU": {
   "domain": "nubank.com.br",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=nubank.com.br&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Nu Holdings",
   "d": "2026-12-09"
  },
@@ -7889,13 +8153,17 @@
  },
  "NVG.LS": {
   "domain": "thenavigatorcompany.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://thenavigatorcompany.com/wp-content/uploads/2024/03/cropped-navigator-180x180.jpg",
+  "w": 180,
+  "h": 180,
   "name": "The Navigator Company",
   "d": "2026-12-09"
  },
  "NVR": {
   "domain": "nvrinc.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "NVR, Inc.",
   "d": "2026-12-09"
  },
@@ -8111,7 +8379,7 @@
   "domain": "orsted.com",
   "status": "ok",
   "src": "site",
-  "url": "https://cdn.orsted.com/-/media/www/images/corp/graphics/icons/favicons/web-tab-icon_2026.png?h=768&w=1440&rev=dd30dfeb68394e3cb41ff1d3502ec889",
+  "url": "https://cdn.orsted.com/-/media/www/images/corp/graphics/icons/favicons/web-tab-icon_2026.png?h=894&w=1118&rev=dd30dfeb68394e3cb41ff1d3502ec889",
   "w": 128,
   "h": 128,
   "name": "Ørsted",
@@ -8147,7 +8415,11 @@
  },
  "OXIG.L": {
   "domain": "oxinst.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.oxinst.com/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "Oxford Instruments",
   "d": "2026-12-09"
  },
@@ -8249,19 +8521,23 @@
  },
  "PCG": {
   "domain": "pgecorp.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "PG&E Corporation",
   "d": "2026-12-09"
  },
  "PDD": {
   "domain": "pddholdings.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "PDD",
   "d": "2026-12-09"
  },
  "PEG": {
   "domain": "investor.pseg.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://s24.q4cdn.com/601515617/files/favicon.ico",
+  "w": 48,
+  "h": 48,
   "name": "Public Service Enterprise Group",
   "d": "2026-12-09"
  },
@@ -8286,9 +8562,7 @@
   "d": "2026-12-09"
  },
  "PEY.L": {
-  "domain": "princess-privateequity.net",
-  "status": "nom≠domaine",
-  "name": "Partners Group Private Equity",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "PFD.L": {
@@ -8323,7 +8597,11 @@
  },
  "PG": {
   "domain": "pginvestor.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://s204.q4cdn.com/332108499/files/favicon.ico",
+  "w": 256,
+  "h": 256,
   "name": "Procter & Gamble",
   "d": "2026-12-09"
  },
@@ -8379,7 +8657,11 @@
  },
  "PHP.L": {
   "domain": "phpgroup.co.uk",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=phpgroup.co.uk&sz=128",
+  "w": 48,
+  "h": 48,
   "name": "Primary Health Properties",
   "d": "2026-12-09"
  },
@@ -8451,7 +8733,11 @@
  },
  "PM": {
   "domain": "pmi.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.pmi.com:443/etc.clientlibs/pmicom/clientlibs/clientlib-site/resources/icons/apple-icon-512x512.png",
+  "w": 512,
+  "h": 512,
   "name": "Philip Morris",
   "d": "2026-12-09"
  },
@@ -8549,7 +8835,7 @@
  },
  "PPL": {
   "domain": "pplweb.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "PPL Corporation",
   "d": "2026-12-09"
  },
@@ -8863,7 +9149,11 @@
  },
  "QTCOM.HE": {
   "domain": "qt.io",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=qt.io&sz=128",
+  "w": 32,
+  "h": 32,
   "name": "Qt Group",
   "d": "2026-12-09"
  },
@@ -8929,7 +9219,7 @@
  },
  "RCL": {
   "domain": "rclinvestor.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "Royal Caribbean Group",
   "d": "2026-12-09"
  },
@@ -8951,7 +9241,11 @@
  },
  "RED.MC": {
   "domain": "ree.es",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.ree.es/themes/custom/ree/favicon.ico",
+  "w": 133,
+  "h": 133,
   "name": "Redeia Corporación",
   "d": "2026-12-09"
  },
@@ -9305,7 +9599,11 @@
  },
  "RS1.L": {
   "domain": "rsgroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=rsgroup.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "RS Group",
   "d": "2026-12-09"
  },
@@ -9337,7 +9635,11 @@
  },
  "RTW.L": {
   "domain": "rtwfunds.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=rtwfunds.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "RTW Biotech Opportunities",
   "d": "2026-12-09"
  },
@@ -9389,7 +9691,7 @@
  },
  "SAB.MC": {
   "domain": "grupbancsabadell.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "Banco Sabadell",
   "d": "2026-12-09"
  },
@@ -9491,7 +9793,11 @@
  },
  "SBAC": {
   "domain": "sbasite.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.sbasite.com/wp-content/themes/sba-communications/assets/img/site-icon-512.png",
+  "w": 512,
+  "h": 512,
   "name": "SBA Communications",
   "d": "2026-12-09"
  },
@@ -9537,7 +9843,7 @@
  },
  "SCHW": {
   "domain": "aboutschwab.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "Charles Schwab Corporation",
   "d": "2026-12-09"
  },
@@ -9563,7 +9869,11 @@
  },
  "SDF.DE": {
   "domain": "kpluss.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.kpluss.com:443/system/modules/com.kpluss.websites.design.kpluss_2019/resources/images/favicons/favicon.png?__scale=w:180,h:180,t:0,c:FFFFFF",
+  "w": 180,
+  "h": 180,
   "name": "K+S",
   "d": "2026-12-09"
  },
@@ -9599,7 +9909,11 @@
  },
  "SEB-A.ST": {
   "domain": "sebgroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://sebgroup.com/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "SEB A",
   "d": "2026-12-09"
  },
@@ -9716,9 +10030,7 @@
   "d": "2026-12-09"
  },
  "SI=F": {
-  "domain": "silverinstitute.org",
-  "status": "nom≠domaine",
-  "name": "Argent",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "SIE.DE": {
@@ -10077,7 +10389,11 @@
  },
  "SSPG.L": {
   "domain": "foodtravelexperts.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.foodtravelexperts.com/favicon.ico?v=9SfVd0BW5acU9yaXRMaPjiYmDnu5nUOGEkE7jczqE3M",
+  "w": 256,
+  "h": 256,
   "name": "SSP Group",
   "d": "2026-12-09"
  },
@@ -10119,7 +10435,11 @@
  },
  "STJ.L": {
   "domain": "sjp.co.uk",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.sjp.co.uk/sites/sjp-corp/files/sjp-favicon.png",
+  "w": 60,
+  "h": 48,
   "name": "St. James's Place",
   "d": "2026-12-09"
  },
@@ -10165,13 +10485,21 @@
  },
  "STMMI.MI": {
   "domain": "st.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=st.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "STMicroelectronics",
   "d": "2026-12-09"
  },
  "STMPA.PA": {
   "domain": "st.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=st.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "STMicroelectronics",
   "d": "2026-12-09"
  },
@@ -10193,7 +10521,11 @@
  },
  "STZ": {
   "domain": "cbrands.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://cdn.shopify.com/s/files/1/0614/2797/4201/files/logo-48.png",
+  "w": 48,
+  "h": 48,
   "name": "Constellation Brands",
   "d": "2026-12-09"
  },
@@ -10423,7 +10755,11 @@
  },
  "TBCG.L": {
   "domain": "tbcbankgroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://tbcbankgroup.com/apple-touch-icon.png?v=2",
+  "w": 180,
+  "h": 180,
   "name": "TBC Bank",
   "d": "2026-12-09"
  },
@@ -10455,7 +10791,11 @@
  },
  "TE.PA": {
   "domain": "ten.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.ten.com/themes/custom/energies_radix/favicon.png",
+  "w": 96,
+  "h": 96,
   "name": "Technip Energies",
   "d": "2026-12-09"
  },
@@ -10481,13 +10821,17 @@
  },
  "TEG.DE": {
   "domain": "tag-ag.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.tag-ag.com/_assets/6a448973cc28de4921116dcc61610115/Icons/Favicon/apple-touch-icon.png",
+  "w": 180,
+  "h": 180,
   "name": "TAG Tegernsee Immobilien und Beteiligung",
   "d": "2026-12-09"
  },
  "TEL": {
   "domain": "te.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "TE Connectivity",
   "d": "2026-12-09"
  },
@@ -10609,7 +10953,7 @@
  },
  "TIT.MI": {
   "domain": "gruppotim.it",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "Telecom Italia",
   "d": "2026-12-09"
  },
@@ -10631,7 +10975,11 @@
  },
  "TKO": {
   "domain": "tkogrp.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://tkogrp.com/wp-content/themes/tko-theme/dist/images/tko-browser-favicon.png",
+  "w": 750,
+  "h": 750,
   "name": "TKO Group Holdings",
   "d": "2026-12-09"
  },
@@ -10745,7 +11093,11 @@
  },
  "TRIG.L": {
   "domain": "trig-ltd.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.trig-ltd.com/wp-content/uploads/2025/10/cropped-Presentation2-180x180.png",
+  "w": 180,
+  "h": 180,
   "name": "The Renewables Infrastructure Group",
   "d": "2026-12-09"
  },
@@ -10881,7 +11233,11 @@
  },
  "TUI1.DE": {
   "domain": "tuigroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.tuigroup.com:443/favicons/tui-apple-touch-icon-180x180.png",
+  "w": 180,
+  "h": 180,
   "name": "TUI",
   "d": "2026-12-09"
  },
@@ -11141,13 +11497,17 @@
  },
  "USB": {
   "domain": "usbank.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://www.usbank.com/apple-touch-icon.png",
+  "w": 120,
+  "h": 120,
   "name": "U.S. Bancorp",
   "d": "2026-12-09"
  },
  "USPY.DE": {
   "domain": "lgim.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "L&G Cyber Security",
   "d": "2026-12-09"
  },
@@ -11603,7 +11963,7 @@
  },
  "WEC": {
   "domain": "wecenergygroup.com",
-  "status": "nom≠domaine",
+  "status": "image refusée",
   "name": "WEC Energy Group",
   "d": "2026-12-09"
  },
@@ -11715,7 +12075,11 @@
  },
  "WOSG.L": {
   "domain": "thewosgroupplc.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=thewosgroupplc.com&sz=128",
+  "w": 128,
+  "h": 128,
   "name": "Watches of Switzerland",
   "d": "2026-12-09"
  },
@@ -11751,11 +12115,7 @@
  },
  "WSM": {
   "domain": "williams-sonomainc.com",
-  "status": "ok",
-  "src": "google",
-  "url": "https://www.google.com/s2/favicons?domain=williams-sonomainc.com&sz=128",
-  "w": 128,
-  "h": 128,
+  "status": "image refusée",
   "name": "Williams-Sonoma, Inc.",
   "d": "2026-12-09"
  },
@@ -11791,7 +12151,11 @@
  },
  "WTW": {
   "domain": "wtwco.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "google",
+  "url": "https://www.google.com/s2/favicons?domain=wtwco.com&sz=128",
+  "w": 48,
+  "h": 48,
   "name": "Willis Towers Watson",
   "d": "2026-12-09"
  },
@@ -11923,13 +12287,21 @@
  },
  "XPS.L": {
   "domain": "xpsgroup.com",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://xps-13503-s3.s3.eu-west-2.amazonaws.com/files/9317/3270/3651/favicon-57_1.png",
+  "w": 57,
+  "h": 57,
   "name": "XPS Pensions",
   "d": "2026-12-09"
  },
  "XRP-EUR": {
   "domain": "xrpl.org",
-  "status": "nom≠domaine",
+  "status": "ok",
+  "src": "site",
+  "url": "https://xrpl.org/assets/favicon.16698f9bee80e5687493ed116f24a6633bb5eaa3071414d64b3bed30c3db1d1d.8a5edab2.ico",
+  "w": 48,
+  "h": 48,
   "name": "XRP",
   "d": "2026-12-09"
  },
@@ -12020,9 +12392,7 @@
   "d": "2026-12-09"
  },
  "ZC=F": {
-  "domain": "cmegroup.com",
-  "status": "nom≠domaine",
-  "name": "Maïs",
+  "status": "exclu",
   "d": "2026-12-09"
  },
  "ZEAL.CO": {
@@ -12066,9 +12436,7 @@
   "d": "2026-12-09"
  },
  "ZW=F": {
-  "domain": "cmegroup.com",
-  "status": "nom≠domaine",
-  "name": "Blé",
+  "status": "exclu",
   "d": "2026-12-09"
  }
 }
