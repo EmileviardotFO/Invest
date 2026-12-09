@@ -1,0 +1,230 @@
+import SwiftUI
+
+struct Card<Content: View>: View {
+    var tint: Color?
+    let content: Content
+
+    init(tint: Color? = nil, @ViewBuilder content: () -> Content) {
+        self.tint = tint
+        self.content = content()
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) { content }
+            .padding(16)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background {
+                ZStack {
+                    RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.cardBg)
+                    RoundedRectangle(cornerRadius: 22, style: .continuous).fill(tint ?? Color.clear)
+                }
+            }
+            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Color.rule, lineWidth: 1))
+    }
+}
+
+struct CardTitle: View {
+    var title: String
+    var note: String?
+
+    var body: some View {
+        HStack(alignment: .firstTextBaseline) {
+            Text(title).font(.system(size: 18, weight: .bold)).foregroundStyle(Color.ink)
+            Spacer()
+            if let note = note { Text(note).font(.caption).foregroundStyle(Color.sec) }
+        }
+    }
+}
+
+struct Eyebrow: View {
+    var text: String
+    var body: some View {
+        Text(text.uppercased()).font(.system(size: 12, weight: .semibold)).kerning(0.7).foregroundStyle(Color.sec)
+    }
+}
+
+struct ChangeBadge: View {
+    var value: Double?
+    var body: some View {
+        Text(Fmt.pct(value))
+            .font(.system(size: 13, weight: .bold).monospacedDigit())
+            .foregroundStyle(.white)
+            .padding(.horizontal, 7).padding(.vertical, 3)
+            .frame(minWidth: 64)
+            .background(RoundedRectangle(cornerRadius: 8).fill(Fmt.color(value)))
+    }
+}
+
+struct NotePill: View {
+    var value: Double?
+    var body: some View {
+        let c = Fmt.noteColor(value)
+        Text(value.map { String(Int($0.rounded())) } ?? "–")
+            .font(.system(size: 13, weight: .bold).monospacedDigit())
+            .foregroundStyle(c.1)
+            .frame(width: 34).padding(.vertical, 3)
+            .background(RoundedRectangle(cornerRadius: 8).fill(c.0))
+    }
+}
+
+struct Chip: View {
+    var text: String
+    var on: Bool = false
+    var body: some View {
+        Text(text)
+            .font(.system(size: 13, weight: .semibold))
+            .padding(.horizontal, 12).padding(.vertical, 7)
+            .foregroundStyle(on ? Color.white : Color.deep)
+            .background(Capsule().fill(on ? Color.deep : Color.deep.opacity(0.09)))
+    }
+}
+
+struct Logo: View {
+    var item: Item
+    var domain: String?
+    var size: CGFloat = 34
+
+    var initials: String {
+        String((item.sym.isEmpty ? item.name : item.sym).filter { $0.isLetter || $0.isNumber }.prefix(3)).uppercased()
+    }
+
+    var body: some View {
+        let dom = (domain ?? item.domain)?
+            .replacingOccurrences(of: "https://", with: "")
+            .replacingOccurrences(of: "http://", with: "")
+            .split(separator: "/").first.map(String.init)
+        ZStack {
+            RoundedRectangle(cornerRadius: size * 0.27).fill(Color.white)
+            RoundedRectangle(cornerRadius: size * 0.27).stroke(Color.rule)
+            if let dom = dom, let url = URL(string: "https://www.google.com/s2/favicons?domain=\(dom)&sz=64") {
+                AsyncImage(url: url) { phase in
+                    if let img = phase.image {
+                        img.resizable().scaledToFit().padding(size * 0.12)
+                    } else {
+                        Text(initials).font(.system(size: size * 0.3, weight: .heavy)).foregroundStyle(Color.deep)
+                    }
+                }
+            } else {
+                Text(initials).font(.system(size: size * 0.3, weight: .heavy)).foregroundStyle(Color.deep)
+            }
+        }
+        .frame(width: size, height: size)
+    }
+}
+
+/// Ligne d'une valeur (logo, nom, sous-titre, cours, variation ou contenu à droite).
+struct ValueRow<Trailing: View>: View {
+    @EnvironmentObject var store: Store
+    var tk: String
+    var sub: String?
+    var dot: Color?
+    let trailing: Trailing
+
+    init(_ tk: String, sub: String? = nil, dot: Color? = nil, @ViewBuilder trailing: () -> Trailing) {
+        self.tk = tk
+        self.sub = sub
+        self.dot = dot
+        self.trailing = trailing()
+    }
+
+    var body: some View {
+        let it = store.item(tk)
+        HStack(spacing: 11) {
+            Logo(item: it, domain: store.quote(tk)?.web)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(it.name).font(.system(size: 15, weight: .semibold)).foregroundStyle(Color.ink).lineLimit(1)
+                HStack(spacing: 4) {
+                    if let dot = dot { Circle().fill(dot).frame(width: 7, height: 7) }
+                    Text(sub ?? [it.sym, it.sub.isEmpty ? it.pays : it.sub].filter { !$0.isEmpty }.joined(separator: " · "))
+                        .font(.caption).foregroundStyle(Color.sec).lineLimit(1)
+                }
+            }
+            Spacer(minLength: 6)
+            trailing
+        }
+        .padding(.vertical, 6)
+        .contentShape(Rectangle())
+    }
+}
+
+extension ValueRow where Trailing == PriceChange {
+    init(_ tk: String, sub: String? = nil, dot: Color? = nil) {
+        self.init(tk, sub: sub, dot: dot) { PriceChange(tk: tk) }
+    }
+}
+
+struct PriceChange: View {
+    @EnvironmentObject var store: Store
+    var tk: String
+    var period: String = "d1"
+
+    var body: some View {
+        let p = store.lastPrice(tk)
+        let ch: Double? = period == "d1" ? store.dayChange(tk) : store.quote(tk)?.perf[period]
+        VStack(alignment: .trailing, spacing: 3) {
+            Text(p.map { Fmt.money($0.0, $0.1) } ?? "–").font(.system(size: 15, weight: .bold).monospacedDigit()).foregroundStyle(Color.ink)
+            ChangeBadge(value: ch)
+        }
+    }
+}
+
+struct Notes3: View {
+    var q: Double?
+    var p: Double?
+    var v: Double?
+    var body: some View {
+        HStack(spacing: 3) { NotePill(value: q); NotePill(value: p); NotePill(value: v) }
+    }
+}
+
+/// Barre signée centrée sur zéro (performances, sensibilités).
+struct SignedBar: View {
+    var label: String
+    var value: Double?
+    var maxAbs: Double
+    var text: String
+    var labelWidth: CGFloat = 46
+
+    var body: some View {
+        HStack(spacing: 8) {
+            Text(label).font(.caption).foregroundStyle(Color.sec).frame(width: labelWidth, alignment: .leading).lineLimit(1)
+            GeometryReader { g in
+                let half = g.size.width / 2
+                let w = value.map { min(half, abs($0) / max(maxAbs, 0.0001) * half) } ?? 0
+                ZStack(alignment: .leading) {
+                    RoundedRectangle(cornerRadius: 6).fill(Color.deep.opacity(0.06))
+                    Rectangle().fill(Color.rule).frame(width: 1).offset(x: half)
+                    if let v = value {
+                        RoundedRectangle(cornerRadius: 6).fill(v >= 0 ? Color.up : Color.down)
+                            .frame(width: w)
+                            .offset(x: v >= 0 ? half : half - w)
+                    }
+                }
+            }
+            .frame(height: 12)
+            Text(text).font(.system(size: 13, weight: .bold).monospacedDigit()).foregroundStyle(Fmt.color(value))
+                .frame(width: 66, alignment: .trailing)
+        }
+    }
+}
+
+struct Bullets: View {
+    var items: [String]
+    var color: Color = .flat
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            ForEach(Array(items.enumerated()), id: \.offset) { _, t in
+                HStack(alignment: .firstTextBaseline, spacing: 9) {
+                    RoundedRectangle(cornerRadius: 2).fill(color).frame(width: 8, height: 8)
+                    Text(t).font(.subheadline).foregroundStyle(Color.ink).fixedSize(horizontal: false, vertical: true)
+                }
+            }
+        }
+    }
+}
+
+extension View {
+    func sandBackground() -> some View {
+        self.background(Color.sand.ignoresSafeArea())
+    }
+}

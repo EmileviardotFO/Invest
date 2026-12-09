@@ -90,7 +90,7 @@ def main():
                     key = f"valo:{tk}:{k}:{t['d'][:7]}"
                     if key not in sent:
                         notify_click(f"{name} : {lab} {t[k]:.1f}", f"{name} : {lab} à {t[k]:.1f}, sous ton seuil de {lim} (cours {t['l']} {t.get('cur', '')}). Vérifier que la baisse du multiple ne vient pas d'un bénéfice exceptionnel avant d'agir.",
-                                     f"https://emileviardotfo.github.io/Invest/app/#/v/{urllib.parse.quote(tk)}")
+                                     f"https://emileviardotfo.github.io/Invest/#/marche/{cat}/{urllib.parse.quote(tk)}")
                         sent[key] = today
         for tk in cfg.get("tickers", []):
             t = T.get(tk)
@@ -101,7 +101,7 @@ def main():
             if abs(ch) >= thr and key not in sent:
                 cat, name = cats.get(tk, ("etats-unis", tk))
                 notify_click(f"{name} {ch:+.1f} %", f"{name} : {ch:+.1f} % depuis la clôture précédente ({t['l']} {t.get('cur', '')}). Ouvrir la fiche, puis « Creuser avec Claude » pour comprendre pourquoi.",
-                             f"https://emileviardotfo.github.io/Invest/app/#/v/{urllib.parse.quote(tk)}", up=ch > 0)
+                             f"https://emileviardotfo.github.io/Invest/#/marche/{cat}/{urllib.parse.quote(tk)}", up=ch > 0)
                 sent[key] = today
     # Seuils des tableaux de veille (data/veille/*.json) : une notification par franchissement et par mois
     for vf in sorted((DATA / "veille").glob("*.json")):
@@ -132,6 +132,18 @@ def main():
             if delta <= -thr.get(eid, 100) and key not in sent:
                 notify("Sortie de bitcoins d'un grand détenteur", f"{e['label']} : {delta:,.0f} BTC depuis le {h[-2]['d']} (reste {h[-1]['btc']:,.0f} BTC)".replace(",", " "))
                 sent[key] = today
+    # Récapitulatif des news « à la une » (data/news.json, champ top) : une notification par soir, titres pas encore envoyés
+    nf_ = DATA / "news.json"
+    if nf_.exists():
+        recent = sorted({n["date"] for n in json.loads(nf_.read_text(encoding="utf-8"))["items"]}, reverse=True)[:2]
+        tops = [n for n in json.loads(nf_.read_text(encoding="utf-8"))["items"]
+                if n.get("top") and n["date"] in recent and f"news:{n['url']}" not in sent]
+        if tops:
+            body = "\n".join(f"• {n['title']}" for n in tops[:5]) + (f"\n… et {len(tops) - 5} autres" if len(tops) > 5 else "")
+            notify_click(f"{len(tops)} nouvelle{'s' if len(tops) > 1 else ''} à la une", body,
+                         "https://emileviardotfo.github.io/Invest/#/news")
+            for n in tops:
+                sent[f"news:{n['url']}"] = today
     SENT.write_text(json.dumps(sent, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

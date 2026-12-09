@@ -12,7 +12,7 @@ Site statique (GitHub Pages) installable comme une app, mis à jour automatiquem
    dans l'app ntfy (gratuite) pour recevoir les alertes.
 5. Onglet Actions → « Mise à jour quotidienne » → Run workflow, pour le premier remplissage.
 
-Application mobile : https://emileviardotfo.github.io/Invest/app/ — sur iPhone, l'ouvrir dans Safari → Partager → « Sur l'écran d'accueil ».
+Application iPhone : projet Xcode dans `ios/` (voir `ios/README.md`).
 
 En local : `python3 scripts/build_site.py`, puis ouvrir `docs/index.html`.
 
