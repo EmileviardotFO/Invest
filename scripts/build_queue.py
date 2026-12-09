@@ -157,7 +157,8 @@ def main():
     def excluded(sym):
         return sym in EXCLUS or safe(sym) in done_fiches
 
-    kept = [i for i in items if i.get("status") != "todo"] if rebuild else items
+    # Les demandes d'Emile et les promotions ne sont jamais retirées par une reconstruction.
+    kept = [i for i in items if i.get("status") != "todo" or i.get("source") in ("emile", "promotion")] if rebuild else items
     old_todo = {i["symbol"]: i for i in items if i.get("status") == "todo"} if rebuild else {}
     present = {i["symbol"] for i in kept}
     todo_n = sum(1 for i in kept if i.get("status") == "todo")
