@@ -19,6 +19,7 @@ import io
 import json
 import re
 import sys
+import time
 import unicodedata
 import urllib.parse
 import urllib.request
@@ -147,17 +148,21 @@ def google_default_hash():
 def fetch_one(tk, name, sym, host, gdef):
     # Vérification 2 : d'abord les icônes déclarées par le site officiel
     cands = []
-    try:
-        html, final = get(f"https://{host}/", 800_000)
+    for base in (f"https://{host}/", f"https://www.{host}/"):
+        try:
+            html, final = get(base, 800_000)
+        except Exception:
+            continue
         p = Icons()
         p.feed(html.decode("utf-8", "ignore"))
         for rank, size, href in sorted(p.found, key=lambda x: (-x[0], -x[1])):
             if not href.lower().endswith(".svg"):
                 cands.append(("site", urllib.parse.urljoin(final, href)))
         cands.append(("site", urllib.parse.urljoin(final, "/apple-touch-icon.png")))
-    except Exception:
-        pass
-    for src, url in cands[:5]:
+        break
+    cands.append(("site", f"https://{host}/apple-touch-icon.png"))
+    cands.append(("site", f"https://www.{host}/apple-touch-icon.png"))
+    for src, url in cands[:7]:
         try:
             data, _ = get(url)
         except Exception:
@@ -166,15 +171,18 @@ def fetch_one(tk, name, sym, host, gdef):
         if im and min(im.size) >= 48 and not plain(im):
             return src, url, im
     # À défaut : l'icône relevée par Google sur ce domaine précis (jamais l'icône générique)
-    try:
-        data, _ = get(GOOGLE.format(d=host))
+    for attempt in range(3):  # le service de Google limite le débit : on réessaie posément
+        try:
+            data, _ = get(GOOGLE.format(d=host))
+        except Exception:
+            time.sleep(2 + 3 * attempt)
+            continue
         if gdef and hashlib.sha1(data).hexdigest() == gdef:
             return None, None, None
         im = load_image(data)
         if im and min(im.size) >= 32 and not plain(im):
             return "google", GOOGLE.format(d=host), im
-    except Exception:
-        pass
+        return None, None, None
     return None, None, None
 
 
@@ -262,7 +270,7 @@ def main():
         save(im, OUT / f"{fname(tk)}.png")
         return tk, {"domain": host, "status": "ok", "src": src, "url": url, "w": w, "h": h, "name": name, "d": date.today().isoformat()}
 
-    with ThreadPoolExecutor(16) as ex:
+    with ThreadPoolExecutor(8) as ex:
         for tk, r in ex.map(run, jobs):
             index[tk] = r
     INDEX.write_text(json.dumps(dict(sorted(index.items())), ensure_ascii=False, indent=1), encoding="utf-8")

@@ -86,6 +86,7 @@ final class Store: ObservableObject {
         }
         loaded = true
         await syncLists()
+        await syncTransactions()
         await refreshLive()
     }
 
@@ -252,6 +253,19 @@ final class Store: ObservableObject {
             }
         } catch {
             syncStatus = "Synchronisation impossible : \(error.localizedDescription)"
+        }
+    }
+
+    /// Transactions de placement tenues dans le dépôt privé (transactions-placements.csv, même format que l'export
+    /// Trade Republic, complété chaque jour par le relevé des mails). Remplace l'import manuel dès qu'il existe.
+    func syncTransactions() async {
+        guard let t = syncToken, !t.isEmpty else { return }
+        guard let r = try? await GitHubSync.get("transactions-placements.csv", token: t),
+              let text = String(data: r.data, encoding: .utf8),
+              let p = try? PortfolioIO.importTR(text) else { return }
+        if p.tx.count != portfolio?.tx.count || p.meta.to != portfolio?.meta.to {
+            PortfolioIO.save(p)
+            portfolio = p
         }
     }
 

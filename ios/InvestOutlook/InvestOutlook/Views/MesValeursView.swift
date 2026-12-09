@@ -106,7 +106,7 @@ struct PortfolioView: View {
         }
         .listStyle(.insetGrouped)
         .scrollContentBackground(.hidden)
-        .refreshable { await store.refreshLive() }
+        .refreshable { await store.syncTransactions(); await store.refreshLive() }
         .task {
             // Cours en direct toutes les minutes tant que l'écran est ouvert
             while !Task.isCancelled {
