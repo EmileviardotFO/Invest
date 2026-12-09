@@ -90,7 +90,7 @@ def main():
                     key = f"valo:{tk}:{k}:{t['d'][:7]}"
                     if key not in sent:
                         notify_click(f"{name} : {lab} {t[k]:.1f}", f"{name} : {lab} à {t[k]:.1f}, sous ton seuil de {lim} (cours {t['l']} {t.get('cur', '')}). Vérifier que la baisse du multiple ne vient pas d'un bénéfice exceptionnel avant d'agir.",
-                                     f"https://emileviardotfo.github.io/Invest/#/marche/{cat}/{urllib.parse.quote(tk)}")
+                                     f"https://emileviardotfo.github.io/Invest/app/#/v/{urllib.parse.quote(tk)}")
                         sent[key] = today
         for tk in cfg.get("tickers", []):
             t = T.get(tk)
@@ -101,7 +101,7 @@ def main():
             if abs(ch) >= thr and key not in sent:
                 cat, name = cats.get(tk, ("etats-unis", tk))
                 notify_click(f"{name} {ch:+.1f} %", f"{name} : {ch:+.1f} % depuis la clôture précédente ({t['l']} {t.get('cur', '')}). Ouvrir la fiche, puis « Creuser avec Claude » pour comprendre pourquoi.",
-                             f"https://emileviardotfo.github.io/Invest/#/marche/{cat}/{urllib.parse.quote(tk)}", up=ch > 0)
+                             f"https://emileviardotfo.github.io/Invest/app/#/v/{urllib.parse.quote(tk)}", up=ch > 0)
                 sent[key] = today
     # Seuils des tableaux de veille (data/veille/*.json) : une notification par franchissement et par mois
     for vf in sorted((DATA / "veille").glob("*.json")):

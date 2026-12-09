@@ -177,6 +177,26 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   `live` lit le cours du pipeline —, « investir maintenant ? » pour/contre, 3 scénarios à 8 mois avec signaux à
   guetter, jauge de risque, prévisions en barres, causes, comment s'exposer). Cuivre et bitcoin pour commencer.
 
+## Application mobile (`docs/app/`, https://emileviardotfo.github.io/Invest/app/)
+
+Lancée le 2026-12-09. App PWA pensée pour le téléphone (390 px), même charte, même origine que le site : les listes
+(`io-lists`) et notes (`io-notes`) du navigateur sont partagées avec le site sur un même appareil (pas entre appareils).
+- Données : `scripts/build_app.py` (appelé à la fin de `build_site.py`, donc à chaque passage du soir) écrit
+  `docs/app/data/core.json` (cours allégés en tableau — ordre documenté dans le script —, catégories, analyses,
+  liste des fiches complètes et des graphiques, 80 news, veille `suivi.json`, avancement de la file) et
+  `docs/app/data/search.json` (catalogue, chargé à la première recherche). Graphiques et analyses complètes : lus à la
+  demande dans `docs/charts/` et `docs/fiches/` (rien de dupliqué). On corrige le script, jamais le JSON.
+- Pages (adresse `#/…`) : `` Aujourd'hui (seuils de mouvement et de valorisation de `suivi.json`, mes valeurs, dernières
+  analyses, news) · `marches` · `m/<cat>/<onglet notes|societes|etf|panier>` · `v/<valeur>` (cours en courbe au doigt,
+  dernière analyse, analyse complète en tiroirs, performances en barres, chiffres clés, présentation, presse, « Creuser
+  avec Claude ») · `suivi` · `cherche[/<liste>]` · `plus` (renvoie aux pages du site pas encore portées).
+  Les anciennes adresses `#/marche/<cat>/<valeur>` et `#/co/<valeur>` sont redirigées.
+- Notifications ntfy (`check_alerts.py`) : ouvrent `app/#/v/<valeur>`. Sur iPhone, un lien ouvre Safari, pas l'app
+  installée (limite d'iOS) ; la page est la même.
+- `docs/app/sw.js` : cache `io-app-*` (le service worker du site ne supprime que ses caches `io-v*`). Changer `VERSION`
+  quand `SHELL` change.
+- À porter ensuite dans l'app : stratégie, portefeuille, opportunités, signaux, douane, secteurs, carte qualité × valorisation.
+
 ## Couverture large — étage 1 (ratios SEC, sans tokens) et étage 2 (file d'attente des analyses)
 
 Plan décidé le 2026-12-07 : le point de vue le plus large possible, avec de vraies données. Étage 1 = calcul automatique

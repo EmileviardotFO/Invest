@@ -71,6 +71,8 @@ def main():
     html = pat.sub(lambda m: m.group(1) + blob + m.group(3), html, count=1)
     PAGE.write_text(html, encoding="utf-8")
     print(f"Site mis à jour : {len(blob) // 1024} Ko de données embarquées")
+    import build_app  # données de l'application mobile (docs/app/data)
+    build_app.main()
 
 
 if __name__ == "__main__":
