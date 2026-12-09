@@ -450,14 +450,17 @@ def _ovr(tk):
 
 def shares_used(c, tk):
     """Actions retenues pour la capitalisation : page de garde, sinon nombre dilué quand la page de garde est
-    incohérente (moins de 0,6 fois ou plus de 3 fois le nombre dilué : erreur d'échelle fréquente dans les dépôts,
-    vue sur Repay, Taboola, Shattuck le 2026-12-09). actions_par_titre (ADR) et exclu viennent des corrections à la main."""
+    incohérente (moins de 0,6 fois ou plus de 3 fois le nombre dilué). Si le nombre dilué dépasse 50 fois la page de garde,
+    c'est lui qui est faux (erreur d'échelle vue sur Repay, Taboola, Shattuck le 2026-12-09) et la page de garde est gardée. actions_par_titre (ADR) et exclu viennent des corrections à la main."""
     o = _ovr(tk)
     if o.get("exclu"):
         return None, "exclu"
     sh, src = c["so"], "garde"
-    if c["sd"] and (sh is None or sh < 0.6 * c["sd"] or sh > 3 * c["sd"]):
-        sh, src = c["sd"], "diluees"
+    sd = c["sd"]
+    if sd and sh and sd > 50 * sh:
+        pass  # nombre dilué faux d'un facteur 100 ou 1 000 (erreur d'échelle du dépôt) : la page de garde fait foi
+    elif sd and (sh is None or sh < 0.6 * sd or sh > 3 * sd):
+        sh, src = sd, "diluees"  # plusieurs classes d'actions (Meta, Mastercard) ou page de garde aberrante
     if sh and o.get("actions_par_titre"):
         sh, src = sh / o["actions_par_titre"], src + "/adr"
     return sh, src
