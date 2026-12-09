@@ -145,6 +145,16 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
 - Secteur électrification : 10 analyses faites le 2026-12-06 (Schneider la plus fouillée ; les 9 autres reprises à partir des communiqués
   officiels, confiance faible restante sur innovation, risques et scénarios) ; tableau « Analyses du secteur » dans la page de catégorie (notes de `data/analyses.json`) ;
   synthèse dans `data/synthese-electrification-2026-12-06.md` et dans le projet claude.ai. Multiples calculés par nous (PER, valeur d'entreprise / résultat 2026, rendement du cash-flow : clés `per`, `ev`, `evk`, `fcf`, `cap` de `n`) ; carte qualité × valorisation `sectorMap(R)` sous le tableau (bulle = capitalisation en Md€, couleur = potentiel). Méthode disponible en trois skills du compte d'Emile : `analyse-societe`, `mise-a-jour-valeur`, `passe-secteur`. Séries longues : champ `series10` {unit, note, rows[{y, ca, mop, rn, fcf, div}]} d'une fiche `docs/fiches/<valeur>.json`, rendu en barres par `s10(F, det)` dans le bloc « Dix ans de comptes » (absent si le champ manque ; `ca`, `rn`, `fcf` dans l'unité `unit`, `mop` en %, `div` par action dans la devise). Dettes nettes d'ABB, Siemens Energy, GE Vernova et Siemens lues au bilan le 2026-12-07 (voir la section du fichier de synthèse) : Siemens tombe de 17,9 à 15,8 fois, sa note de valorisation passe à 62. Séries longues `series10` écrites le 2026-12-07 pour les dix du secteur, les trois semi-conducteurs et les quatre saumoniers. À faire : piliers innovation et risques, pépites, résumé dans la fiche Marchés et analyse complète dans la page société ; exercice 2026 de Siemens à ajouter à sa série ; voir la liste des documents restant à relever à la main dans le fichier de synthèse.
+- Double contrôle : tâche planifiée chaque matin à 7 h 23 (heure des Féroé). Relit à la source primaire chaque fiche écrite
+  depuis le contrôle précédent (identité, chiffres clés à 2 %, calculs refaits, notes = pondérations, cohérence entre
+  docs/fiches, data/analyses.json, projet claude.ai et file). Champ `controle` {date, statut ok | corrigé | à revoir | à refaire,
+  ecarts[{champ, avant, apres, source}], note} dans chaque fiche ; journal dans `data/controles/<date>.json` avec les erreurs
+  récurrentes. Une fiche « à refaire » repart en « todo » dans la file.
+- Classement : `data/classification_overrides.json` l'emporte sur le code SIC. Révision du 2026-12-09 : 171 reclassements
+  (plateformes en ligne, agences de notation, paiements, crypto…), maillon `crypto` créé, `exclu` et `actions_par_titre` (ADR).
+  Nombre d'actions : page de garde, sinon nombre dilué si l'écart dépasse 0,6 à 3 fois ; si le dilué dépasse 50 fois la page de
+  garde, c'est une erreur d'échelle du dépôt et la page de garde fait foi.
+- File : `scripts/build_queue.py --rebuild` réordonne les « todo » ; les éléments `emile` et `promotion` ne sont jamais retirés.
 - Secteur santé, maillon MATÉRIEL MÉDICAL : passe du 2026-12-08. Une analyse complète (Intuitive Surgical, ISRG) et sept rapides
   (MDT, SYK, BSX, ABT, BDX, SHL.DE, EL.PA), couche sectorielle `methode/secteurs/sante.md` dans le projet claude.ai. Synthèse dans
   `data/synthese-sante-materiel-2026-12-08.md` et dans le projet (`fiches/_secteur-sante-materiel-2026-12-08.md`). Notes d'une passe
