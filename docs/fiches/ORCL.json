@@ -1,0 +1,406 @@
+{
+ "tk": "ORCL",
+ "name": "Oracle Corporation",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-09",
+ "type": "rapide",
+ "cours": 94.8,
+ "verdict": "à surveiller — piège possible : un multiple bas sur des bénéfices qui ne se convertissent pas en cash, et un bilan adossé à un seul client",
+ "notes": {
+  "q": 46,
+  "p": 50,
+  "v": 50,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Refinancement incertain à 24 mois : examiné, NON déclenché au sens strict, mais en limite. Les échéances obligataires de décembre 2026 à décembre 2028 (environ 14 à 20 Md$ selon l'échéancier du 10-K) sont couvertes par 37,1 Md$ de trésorerie au 31 août 2026 et par les 20 Md$ d'actions et d'obligations placés le 2 novembre 2026, et les marchés sont restés ouverts. Ce qui n'est pas couvert par des fonds propres, c'est le programme d'investissement : cash-flow libre de −28,7 Md$ sur douze mois, 288 Md$ de loyers non commencés, notation à un cran de la catégorie spéculative et rendements obligataires de 8,5 à 8,9 % le 2026-12-04. Le refinancement dépend donc de la notation et des paiements d'OpenAI. Aucune anomalie comptable relevée, mais une plainte de porteurs d'obligations pour information trompeuse est recevable depuis le 2026-12-02. Gouvernance : fondateur président et premier actionnaire, à documenter. Pas de menace existentielle sur le socle de logiciels.",
+ "structurel": "Les deux à la fois. Passager pour la part qui tient au sentiment sur l'IA : le 2026-12-04, une seule information de presse sur OpenAI a fait perdre 9,5 % au titre et toutes les valeurs du calcul pour l'IA ont baissé ensemble. Structurel pour le reste : en un an, Oracle est passée d'un éditeur de logiciels qui rendait du cash à un loueur de centres de données qui en consomme (cash-flow libre de −28,7 Md$), avec 10 % d'actions en plus, une notation abaissée à BBB- et une dette qui coûte 7 à 9 %. Ces changements ne s'effaceront pas avec un bon trimestre. Piège possible : le PER de 11,7 fois paraît bas, mais il porte sur des bénéfices que l'amortissement des investissements et les loyers à venir vont réduire.",
+ "these": "Oracle a parié son bilan sur l'infrastructure de l'IA. Le carnet de 664 Md$ au 31 août 2026, dont au moins 45 % viendrait d'OpenAI, promet un chiffre d'affaires de 225 Md$ sur l'exercice 2030 contre 67,4 Md$ sur l'exercice 2026. Pour le livrer, il faut 75,7 Md$ d'investissements sur douze mois, 288 Md$ de loyers à venir et 30 Md$ d'actions nouvelles. Le cours de 94,80 $ (11,7 fois le bénéfice non-GAAP) ne croit plus au plan : soit OpenAI paie et le titre est très bon marché, soit le client faiblit et le multiple bas est un piège. La qualité du socle (base de données) ne compense pas un bilan devenu le plus faible des grands du cloud.",
+ "histoire": "Fondée en 1977 en Californie sous le nom de Software Development Laboratories par Larry Ellison, Bob Miner et Ed Oates, devenue Oracle en 1982 du nom de sa base de données relationnelle. Société du Delaware (registre SEC CIK 1341439, structure actuelle créée lors du rachat de PeopleSoft en 2005), siège à Austin (Texas). Grandes acquisitions : PeopleSoft (2005), Sun Microsystems (2010), NetSuite (2016), Cerner (2022). Exercice décalé : clos le 31 mai ; l'exercice 2027 court du 1er juin 2026 au 31 mai 2027. Deux co-directeurs généraux, Clay Magouyrk et Mike Sicilia ; Larry Ellison préside le conseil et reste le premier actionnaire. Homonymes : Oracle Financial Services Software (Bombay) et Oracle Corporation Japan (Tokyo) sont des filiales cotées séparément ; cette fiche porte sur la société mère, ORCL au NYSE.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Quatrième fournisseur d'infrastructure cloud en forte accélération : 7,4 Md$ de revenus d'infrastructure (OCI) au 1er trimestre de l'exercice 2027 clos le 31 août 2026, +121 %, et 18,1 Md$ sur l'exercice 2026 (+77 %) selon les communiqués du 2026-06-10 et du 2026-09-10",
+    "Le socle historique reste en place : base de données et applications de gestion, 4,2 Md$ de logiciels en ligne (SaaS, +10 %) et 5,5 Md$ de licences et maintenance au 1er trimestre de l'exercice 2027",
+    "Carnet contractuel (obligations de prestation restantes, RPO) de 664 Md$ au 31 août 2026, environ neuf fois le chiffre d'affaires annuel"
+   ],
+   "contre": [
+    "Le carnet est concentré : 300 Md$ sur cinq ans signés avec OpenAI en septembre 2025, soit environ 66 % des 455 Md$ de RPO d'août 2025 selon la plainte des porteurs d'obligations, et au moins 45 % des 664 Md$ actuels si le contrat n'a pas bougé. Oracle ne publie pas la part d'OpenAI",
+    "Dans l'infrastructure, Oracle arrive face à Amazon, Microsoft et Alphabet, dont la dette nette est inférieure à une fois l'EBITDA (Reuters, 2026-08-04) : elle se bat avec un bilan bien plus faible",
+    "Licences et maintenance reculent (5 550 M$ au 1er trimestre de l'exercice 2027 contre 5 721 M$ un an plus tôt, −3 %) : le métier qui finance tout le reste s'érode lentement"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "La base de données Oracle reste un actif d'enracinement : changer de base pour une grande entreprise coûte des années de projets, ce qui explique une marge d'exploitation non-GAAP de 43 % sur l'exercice 2026 (28,9 / 67,4 Md$)",
+    "Rendement du capital investi d'environ 13 % par notre calcul sur douze mois glissants (10 % en comptant les loyers capitalisés), au-dessus d'un coût du capital de 8 à 9 %",
+    "Partenariats de base de données installés dans les centres de Microsoft, Google et Amazon : Oracle vend sa base chez ses concurrents"
+   ],
+   "contre": [
+    "La location de puissance de calcul pour l'IA n'est pas un métier à barrière : le client (OpenAI) achète des processeurs graphiques et de l'électricité, le fournisseur se distingue par sa capacité à financer et à livrer vite, donc par son bilan, qui est le plus faible du groupe",
+    "Le rendement du capital va baisser mécaniquement : 75,7 Md$ de dépenses d'investissement sur douze mois et 288 Md$ de loyers de centres de données pas encore commencés au 31 août 2026, contre un résultat d'exploitation de 23,1 Md$",
+    "Le coût de la dette d'Oracle est désormais celui d'une société mal notée : obligations émises le 2 novembre 2026 entre 7,06 % et 8,67 % de rendement, soit 240 à 335 points au-dessus des emprunts d'État — un désavantage de coût direct face aux trois grands"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Contrats pluriannuels fermes : 13 % des 664 Md$ de RPO doivent être reconnus dans les douze mois suivant le 31 août 2026, soit environ 86 Md$, et 34 % dans les mois 13 à 36 selon le 10-K au 31 mai 2026",
+    "Une partie du financement est reportée sur les clients : 11,4 Md$ de paiements d'avance reçus au 1er trimestre de l'exercice 2027 (10-Q), et la direction annonce matériel fourni par les clients et financement fournisseurs (journée investisseurs du 2026-10-28)",
+    "Objectifs publiés le 2026-10-28 : chiffre d'affaires d'au moins 225 Md$ et bénéfice par action non-GAAP d'au moins 21 $ sur l'exercice 2030, cash-flow libre positif au 2e semestre de l'exercice 2028 et supérieur à 30 Md$ sur l'exercice 2029"
+   ],
+   "contre": [
+    "Le modèle a changé de nature : un éditeur de logiciels très rentable en capital devient un loueur d'équipements lourds. Dépenses d'investissement de 75,7 Md$ sur douze mois glissants pour environ 71,8 Md$ de chiffre d'affaires",
+    "Cash-flow libre négatif de 28,7 Md$ sur douze mois glissants à fin août 2026, et de 40,1 Md$ si l'on retire les 11,4 Md$ de paiements d'avance que le 10-Q qualifie lui-même de « composante de financement significative » — c'est-à-dire un prêt du client",
+    "Aucun client ne dépasse 10 % du chiffre d'affaires de l'exercice 2026 (10-K), mais le carnet, lui, dépend d'un seul client non coté et déficitaire, dont le Wall Street Journal rapporte le 2026-12-04 qu'il manque son objectif interne de chiffre d'affaires du 4e trimestre"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 1,
+   "conf": "élevée",
+   "pour": [
+    "Échéances obligataires couvertes à court terme : environ 4,1 Md$ restant dus sur l'exercice 2027 (7,2 Md$ prévus, 3,1 Md$ déjà remboursés au 1er trimestre) et 10,1 Md$ sur l'exercice 2028, contre 37,1 Md$ de trésorerie et placements au 31 août 2026",
+    "Le marché reste ouvert : 30 Md$ d'actions (20 Md$ par le programme au fil de l'eau au 1er trimestre, 10 Md$ à 116 $ le 2 novembre 2026) et 10 Md$ d'obligations placées le 2 novembre 2026 ; 19,7 Md$ de lignes de crédit et billets de trésorerie disponibles",
+    "Oracle se dit « entièrement financée » pour le contrat OpenAI et plafonne ses levées supplémentaires à 20 Md$ (10 d'actions, 10 de dette brute hors refinancement) jusqu'à l'exercice 2030 (2026-10-28 et 2026-11-20)"
+   ],
+   "contre": [
+    "Dette financière de 125,3 Md$ au bilan du 31 août 2026, dette nette de 88,3 Md$ et de 132,1 Md$ avec 43,8 Md$ de loyers capitalisés : 4,4 fois l'EBITDA de l'exercice 2026 par notre calcul, au-dessus du seuil de 3,5. Et 288 Md$ de loyers de centres de données non encore commencés, sur 15 à 19 ans, n'y figurent pas encore",
+    "Notation au bord de la catégorie spéculative : BBB- chez S&P depuis juillet 2026 (une note au-dessus), Baa2 perspective négative chez Moody's. Le 2026-12-04, la protection contre le défaut à cinq ans a atteint 384,87 points et l'obligation 2036 un rendement de 8,91 % (Reuters, données Markit et Tradeweb)",
+    "Contentieux : le 2026-12-02, un juge de la Cour suprême de l'État de New York a rejeté la demande d'Oracle de classer la plainte des porteurs des 18 Md$ d'obligations de septembre 2025, qui l'accusent d'avoir caché sa dépendance à OpenAI et ses besoins d'emprunt"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "11,7 fois le bénéfice par action non-GAAP des douze derniers mois (8,08 $) et 11,7 fois la prévision de l'exercice 2027 (8,10 $), contre 25,4 fois pour Microsoft et 28,0 fois pour SAP sur la même base ajustée calculée par nous",
+    "14,9 fois le bénéfice comptable des douze derniers mois (6,38 $), 16,8 fois hors plus-value de cession d'Ampere",
+    "16,6 fois le résultat d'exploitation comptable des douze derniers mois en valeur d'entreprise (18,5 fois loyers compris) : le titre a perdu 61,8 % depuis son plus haut de 52 semaines de 248,15 $"
+   ],
+   "contre": [
+    "Rendement du cash-flow libre de −9,7 % (−13,6 % hors paiements d'avance des clients) : l'action ne se paie pas sur du cash, mais sur la promesse d'un cash-flow libre de plus de 30 Md$ sur l'exercice 2029",
+    "Le bénéfice comptable sous-estime la charge future : les 288 Md$ de loyers non commencés et l'amortissement des 75,7 Md$ de dépenses d'investissement annuelles n'ont pas encore traversé le compte de résultat (amortissement du 1er trimestre de l'exercice 2027 : 3 156 M$, plus du double d'un an plus tôt)",
+    "Un multiple bas sur des bénéfices qui ne se transforment pas en cash est le profil type du piège : ici le bénéfice par action est en hausse, mais la dilution (3 110 millions d'actions contre 2 826 millions de moyenne un an plus tôt) et le coût de la dette rognent le bénéfice par action futur"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Si OpenAI paie ce qu'elle a signé, les objectifs du 2026-10-28 (bénéfice non-GAAP d'au moins 21 $ sur l'exercice 2030) mettent le titre à 4,5 fois ce bénéfice : le cours ne croit plus du tout au plan",
+    "Le financement annoncé est bouclé jusqu'en 2030 selon la société, avec un plafond de levées publié : la dilution future est bornée si la parole est tenue",
+    "Le socle de logiciels (environ 9,7 Md$ par trimestre entre SaaS et licences) ne dépend pas d'OpenAI et suffit à servir la dette existante"
+   ],
+   "contre": [
+    "Toute la valeur au-delà du socle dépend de la capacité d'un seul client déficitaire à lever des capitaux : la nouvelle du 2026-12-04 a suffi pour faire perdre 9,5 % au titre en une séance",
+    "Une note de plus chez S&P et Oracle passe en catégorie spéculative : coût de la dette encore plus haut, garanties supplémentaires (10-K) et clauses de loyers liées à la notation",
+    "La baisse du cours est à la fois passagère (sentiment sur l'IA) et structurelle (bilan transformé, dilution de 10 % en un an) : le rendement attendu pondéré à 5 ans, d'environ 7,7 % par an par notre calcul, ne rémunère pas une distribution aussi large"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "294,8 Md$",
+   "94,80 $ (clôture relevée par notre pipeline le 2026-12-07) × 3 109,9 millions d'actions : 3 023,7 millions au 31 août 2026 + 86,2 millions émises le 4 novembre 2026 (prospectus 424B5 du 2026-11-02). N'inclut pas les 31,2 millions d'actions au plus issues de la conversion des actions de préférence obligatoirement convertibles (6,50 % série D)."
+  ],
+  [
+   "Dette financière brute",
+   "125,3 Md$",
+   "7 625 M$ courants + 117 712 M$ non courants au 31 août 2026 (10-Q). Hors 10 Md$ d'obligations émises le 4 novembre 2026. Le prospectus du 2026-11-02 cite un « endettement consolidé » de 236,1 Md$ au 31 août 2026, dont le contenu n'est pas détaillé : écart à éclaircir."
+  ],
+  [
+   "Dette nette (hors loyers)",
+   "88,3 Md$",
+   "125 337 − (36 369 de trésorerie + 708 de placements) au 31 août 2026."
+  ],
+  [
+   "Dette nette loyers compris",
+   "132,1 Md$",
+   "88 260 + 34 621 de loyers simples + 9 185 de loyers financiers capitalisés au 31 août 2026. Les 288 Md$ de loyers non commencés (centres de données, 15 à 19 ans) ne sont PAS inclus. Oracle inclut les loyers et le financement fournisseurs dans sa propre définition de dette nette (2026-10-28)."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "2,95 fois hors loyers ; 4,42 fois loyers compris",
+   "EBITDA de l'exercice 2026 = 20 600 M$ de résultat d'exploitation comptable (arrondi publié) + 7 623 d'amortissements corporels + 1 671 d'amortissements d'incorporels = 29 894 M$. 88 260 / 29 894 et 132 066 / 29 894. En ajoutant les 11,4 Md$ de paiements d'avance à composante de financement : 4,80 fois. S&P a fixé son seuil de dégradation à 4,5 fois (Reuters, 2026-08-04)."
+  ],
+  [
+   "Valeur d'entreprise",
+   "383,1 Md$ (426,9 Md$ loyers compris)",
+   "294 822 + 88 260 M$ ; + 43 806 M$ de loyers."
+  ],
+  [
+   "Résultat d'exploitation douze mois glissants",
+   "23,1 Md$",
+   "20 600 (exercice 2026, arrondi du communiqué) − 4 277 (1er trimestre de l'exercice 2026) + 6 728 (1er trimestre de l'exercice 2027)."
+  ],
+  [
+   "VE / résultat d'exploitation (EBIT)",
+   "16,6 fois (18,5 fois loyers compris)",
+   "383 082 / 23 051 et 426 888 / 23 051. Résultat d'exploitation comptable, douze mois glissants à fin août 2026."
+  ],
+  [
+   "Bénéfice par action comptable douze mois",
+   "6,38 $",
+   "5,83 (exercice 2026) − 1,01 (1er trimestre de l'exercice 2026) + 1,56 (1er trimestre de l'exercice 2027). Contient la plus-value de 2,7 Md$ avant impôt sur la cession d'Ampere au 2e trimestre de l'exercice 2026, d'environ 0,72 $ par action par notre calcul (déduit de la prévision du 2e trimestre de l'exercice 2027 : 1,89 $ au point médian = +23 % hors plus-value, donc base d'environ 1,54 $ contre 2,26 $ publiés)."
+  ],
+  [
+   "PER comptable douze mois",
+   "14,9 fois (16,8 fois hors Ampere)",
+   "94,80 / 6,38 et 94,80 / 5,66."
+  ],
+  [
+   "PER non-GAAP douze mois",
+   "11,7 fois",
+   "94,80 / 8,08 $ (7,631 − 1,47 + 1,92). Non-GAAP au sens d'Oracle : hors rémunération en actions, amortissement d'incorporels et restructurations. Inclut lui aussi la plus-value Ampere : 12,9 fois hors plus-value."
+  ],
+  [
+   "PER non-GAAP sur la prévision de l'exercice 2027",
+   "11,7 fois",
+   "94,80 / 8,10 $ (prévision réaffirmée le 2026-10-28). Base de prévision, dite explicitement."
+  ],
+  [
+   "Cash-flow libre douze mois glissants",
+   "−28,7 Md$",
+   "Flux opérationnel 46 940 M$ (2 066 + 7 151 + 14 620 + 23 103) − dépenses d'investissement 75 660 M$ (12 033 + 18 635 + 16 493 + 28 499), du 2e trimestre de l'exercice 2026 au 1er trimestre de l'exercice 2027. Exercice 2026 seul : 31 977 − 55 663 = −23 686 M$."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "−9,7 % (−13,6 % hors paiements d'avance)",
+   "−28 720 / 294 822 ; (−28 720 − 11 363) / 294 822. Les 11 363 M$ sont les paiements d'avance « à composante de financement significative » du 1er trimestre de l'exercice 2027 (10-Q)."
+  ],
+  [
+   "Conversion du résultat en cash",
+   "−153 %",
+   "−28 720 / 18 752 M$ de résultat net part des actionnaires ordinaires sur douze mois (17 000 − 2 927 + 4 679)."
+  ],
+  [
+   "Rendement du capital investi",
+   "environ 13 % (10 % loyers compris)",
+   "23 051 × (1 − 12,6 % de taux d'impôt effectif de l'exercice 2026) = 20 147 M$ ; / (67 196 de capitaux propres + 88 260 de dette nette) = 13,0 % ; / (155 456 + 43 806) = 10,1 %. Contre un coût du capital de 8 à 9 % pour une grande valeur, qui est plus élevé ici vu un coût de la dette de 7 à 9 %. Le capital investi grossit beaucoup plus vite que le résultat."
+  ],
+  [
+   "Couverture des intérêts",
+   "4,7 fois",
+   "6 728 de résultat d'exploitation / 1 428 M$ de charges d'intérêts au 1er trimestre de l'exercice 2027 (923 M$ un an plus tôt, +55 %)."
+  ],
+  [
+   "Échéances obligataires à 24 mois",
+   "environ 14 à 20 Md$",
+   "Échéancier du 10-K au 31 mai 2026 : 7 210 M$ sur l'exercice 2027 (dont 3,1 Md$ déjà remboursés au 1er trimestre), 10 145 M$ sur l'exercice 2028, 5 500 M$ sur l'exercice 2029. De décembre 2026 à décembre 2028 : entre 14,3 Md$ (jusqu'à mai 2028) et 19,8 Md$ (exercice 2029 entier). Contre 37,1 Md$ de trésorerie au 31 août 2026, plus environ 19,9 Md$ levés début novembre, mais un cash-flow libre de −28,7 Md$ par an."
+  ],
+  [
+   "Part d'OpenAI dans le carnet",
+   "au moins 45 % (non publiée)",
+   "300 Md$ (contrat de cinq ans signé en septembre 2025, montant repris dans la plainte des porteurs d'obligations et par Investing.com le 2026-11-20) / 664 Md$ de RPO au 31 août 2026 = 45,2 % ; / 455,3 Md$ en août 2025 = 65,9 %. Reuters (2026-08-04) écrit « près de la moitié » des 638 Md$. Oracle ne publie pas ce chiffre."
+  ],
+  [
+   "Croissance implicite",
+   "non calculable",
+   "La formule 8 % − rendement du cash-flow libre donnerait 17,7 % par an, ce qui n'a pas de sens avec un cash-flow négatif : le cours suppose que le cash-flow libre devienne positif au 2e semestre de l'exercice 2028, comme promis."
+  ],
+  [
+   "Rendement attendu à 5 ans pondéré",
+   "environ 7,7 % par an",
+   "Favorable (20 %) : bénéfice non-GAAP de 21 $ en 2030 × 12 = 252 $, +21,6 % par an + 2,1 % de dividende. Central (45 %) : 13,5 $ × 12 = 162 $, +11,3 % + 2,1 %. Défavorable (35 %) : 8 $ × 7,5 = 60 $, −8,7 % par an, dividende supposé coupé. 0,20 × 23,7 + 0,45 × 13,4 + 0,35 × (−8,7) = 7,7 %."
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "+42 % / −31 %",
+   "Haut de la fourchette favorable 135 $ contre bas défavorable 65 $, depuis 94,80 $ ; espérance pondérée d'environ 97 $ (25 % × 135 + 45 % × 97 + 30 % × 65), soit +2 %."
+  ],
+  [
+   "PER des pairs (douze mois, calculés par nous)",
+   "MSFT 23,9 / 25,4 ; GOOGL 15,0 / 22,3 ; CRM 16,1 / 10,2 ; SAP 27,0 / 28,0",
+   "Microsoft : 458,57 $ / (17,95 − 3,72 + 4,92 = 19,15 $ comptable) et / (17,28 − 4,13 + 4,89 = 18,04 $ non-GAAP), exercice clos fin juin. Alphabet : 287,75 $ / (10,81 − 7,99 + 16,36 = 19,18 $) comptable, et 22,3 fois hors la plus-value latente de 6,26 $ par action sur titres du 2e trimestre 2026. Salesforce : 180,21 $ / (7,80 − 5,73 + 9,15 = 11,22 $) comptable et / (12,52 − 8,72 + 13,88 = 17,68 $) non-GAAP, exercice clos fin janvier. SAP : 191,06 € / (6,28 − 4,70 + 5,50 = 7,08 €) IFRS et / (6,15 − 4,53 + 5,20 = 6,82 €) non-IFRS. Cours : pipeline au 2026-12-07 (SAP.DE au 2026-12-04). Le bénéfice du 1er trimestre de l'exercice 2026 de Microsoft (3,72 $ comptable, 4,13 $ non-GAAP) est déduit des hausses publiées de 32 % et 18 %."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Le 2e trimestre de l'exercice 2027 tient la prévision (chiffre d'affaires +30 à 34 %, bénéfice non-GAAP de 1,85 à 1,93 $), OpenAI boucle un nouveau financement, S&P maintient BBB- et la protection contre le défaut se resserre sous 250 points : retour vers 120-135 $ (15 à 17 fois la prévision)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Résultats conformes mais cash-flow libre toujours très négatif, doute persistant sur OpenAI, notation inchangée : 85-110 $ (10,5 à 13,5 fois le bénéfice non-GAAP de 8,10 $)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "OpenAI réduit, étale ou renégocie ses engagements, S&P passe Oracle en catégorie spéculative, nouvelle levée d'actions au-delà du plafond annoncé : 55-75 $ (7 à 9 fois)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 20,
+   "t": "Objectifs de l'exercice 2030 atteints (225 Md$ de chiffre d'affaires, 21 $ de bénéfice non-GAAP), cash-flow libre supérieur à 30 Md$ dès l'exercice 2029, dette nette sous 3,5 fois : 12 fois 21 $ = 252 $, environ 23 % par an dividende compris."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Plan livré avec retard et une partie du carnet étalée : bénéfice non-GAAP d'environ 13,5 $ en 2030, multiple de 12 fois : environ 162 $, environ 13 % par an dividende compris."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "OpenAI ne tient pas ses engagements, centres de données sous-utilisés, dépréciations, notation spéculative, dividende coupé : bénéfice de 8 $ et 7,5 fois, environ 60 $, soit −9 % par an."
+  }
+ ],
+ "risques": [
+  "Concentration : au moins 45 % du carnet de 664 Md$ lié à OpenAI, société non cotée et déficitaire qui manquerait son objectif de chiffre d'affaires du 4e trimestre (Wall Street Journal, 2026-12-04).",
+  "Notation : BBB- chez S&P, un cran au-dessus de la catégorie spéculative ; seuil de dégradation fixé à 4,5 fois la dette sur EBITDA, que nous estimons déjà à 4,4 fois loyers compris.",
+  "Coût de la dette : obligations à 7,06-8,67 % le 2026-11-02, puis 8,47 % à 8,91 % sur les obligations 2031 et 2036 le 2026-12-04 ; protection contre le défaut à 384,87 points.",
+  "Engagements hors bilan : 288 Md$ de loyers de centres de données non commencés au 31 août 2026, à démarrer entre le 2e trimestre de l'exercice 2027 et l'exercice 2029, sur 15 à 19 ans.",
+  "Dilution : environ 227 millions d'actions émises en un an (programme au fil de l'eau et placement du 2 novembre 2026), plus jusqu'à 31,2 millions issues des actions de préférence convertibles.",
+  "Contentieux : action collective des porteurs des obligations de septembre 2025, jugée recevable le 2026-12-02 à New York."
+ ],
+ "changer": "Vers le haut : part d'OpenAI dans le carnet enfin publiée et en baisse ; OpenAI qui lève de nouveaux capitaux ; cash-flow libre trimestriel qui se rapproche de zéro hors paiements d'avance ; notation confirmée par S&P et perspective de Moody's ramenée à stable ; protection contre le défaut sous 250 points. Vers le bas : dégradation en catégorie spéculative ; renégociation ou étalement du contrat OpenAI ; nouvelle émission d'actions au-delà du plafond de 10 Md$ annoncé le 2026-10-28 ; dette nette loyers compris au-dessus de 4,5 fois l'EBITDA ; baisse du dividende.",
+ "faits": [
+  {
+   "d": "2025-09",
+   "t": "Contrat de calcul de 300 Md$ sur cinq ans avec OpenAI ; le carnet passe à 455 Md$ au 31 août 2025. Deux semaines plus tard, Oracle place 18 Md$ d'obligations (prospectus du 2025-09-24), aujourd'hui objet d'une action collective."
+  },
+  {
+   "d": "2026-02-05",
+   "t": "Émission de 5,0 Md$ nets d'actions de préférence obligatoirement convertibles (6,50 %, série D) ; programme d'émission d'actions au fil de l'eau de 20 Md$ signé le 2026-02-02."
+  },
+  {
+   "d": "2026-06-10",
+   "t": "Exercice 2026 clos le 31 mai : chiffre d'affaires 67,4 Md$ (+17 %), infrastructure cloud 18,1 Md$ (+77 %), résultat d'exploitation 20,6 Md$, bénéfice par action 5,83 $ comptable et 7,63 $ non-GAAP, dépenses d'investissement 55,7 Md$, cash-flow libre −23,7 Md$, carnet 638 Md$."
+  },
+  {
+   "d": "2026-07",
+   "t": "S&P abaisse Oracle à BBB-, un cran au-dessus de la catégorie spéculative ; Moody's reste à Baa2 avec perspective négative (Reuters, 2026-08-04)."
+  },
+  {
+   "d": "2026-09-10",
+   "t": "1er trimestre de l'exercice 2027 : chiffre d'affaires 19,3 Md$ (+30 %), infrastructure cloud 7,4 Md$ (+121 %), bénéfice par action 1,56 $ comptable et 1,92 $ non-GAAP, carnet 664 Md$, dépenses d'investissement 28,5 Md$, programme de 20 Md$ d'actions entièrement utilisé."
+  },
+  {
+   "d": "2026-10-28",
+   "t": "Journée investisseurs : objectifs de 225 Md$ de chiffre d'affaires et 21 $ de bénéfice non-GAAP sur l'exercice 2030, cash-flow libre positif au 2e semestre de l'exercice 2028, levées supplémentaires plafonnées à 20 Md$ jusqu'à l'exercice 2030."
+  },
+  {
+   "d": "2026-11-02",
+   "t": "Placement simultané de 10 Md$ d'obligations (cinq tranches de 2029 à 2046, coupons de 7,000 % à 8,650 %) et de 10 Md$ d'actions à 116 $, soit 86,2 millions d'actions nouvelles."
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Le Wall Street Journal rapporte qu'OpenAI manque son objectif interne de chiffre d'affaires du 4e trimestre ; Oracle perd 9,5 % au plus bas depuis plus de trois ans, la protection contre le défaut à cinq ans monte à 384,87 points et l'obligation 2036 rapporte 8,91 % (Reuters). Le 2026-12-02, le tribunal de New York avait rejeté la demande d'Oracle de classer la plainte des porteurs d'obligations."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12",
+   "t": "Résultats du 2e trimestre de l'exercice 2027 (clos le 30 novembre) attendus « mi-décembre » (Reuters, 2026-12-04) ; date non encore confirmée par Oracle au 2026-12-09 dans nos recherches. Prévision : chiffre d'affaires +30 à 34 %, bénéfice non-GAAP de 1,85 à 1,93 $."
+  },
+  {
+   "d": "2027-03",
+   "t": "Résultats du 3e trimestre de l'exercice 2027 (date à confirmer)."
+  },
+  {
+   "d": "2027-2029",
+   "t": "Démarrage échelonné des 288 Md$ de loyers de centres de données, du 2e trimestre de l'exercice 2027 à l'exercice 2029."
+  },
+  {
+   "d": "2027",
+   "t": "Suite de l'action collective des porteurs d'obligations à New York (calendrier non fixé)."
+  }
+ ],
+ "niveaux": "94,80 $ au 7 décembre 2026 (clôture relevée par notre pipeline) : −51,36 % depuis le 1er janvier, −18,35 % sur un mois, −14,16 % sur une semaine, −56,43 % sur un an, +6,59 % sur cinq ans. Plus haut de 52 semaines 248,15 $, et 94,80 $ est le plus bas de 52 semaines. Les actions placées le 2 novembre 2026 l'ont été à 116 $, soit 18 % au-dessus du cours actuel. Repères calculés par nous sur la prévision de 8,10 $ de bénéfice non-GAAP de l'exercice 2027 : 10 fois = 81 $, 12 fois = 97 $, 14 fois = 113 $. Repère de cours de début d'année calculé à partir de la variation : environ 195 $.",
+ "dividende": "0,50 $ par trimestre, soit 2,00 $ annualisés et 2,11 % au cours actuel (dernier versement le 2026-10-23). 1,6 Md$ versés aux actionnaires ordinaires et de préférence au 1er trimestre de l'exercice 2027, alors que le cash-flow libre est négatif : le dividende est financé par la dette et les émissions d'actions. La société le place parmi ses priorités (2026-10-28), sans engagement chiffré. Aucun rachat d'actions au 1er trimestre de l'exercice 2027 (6,3 Md$ d'autorisation restante).",
+ "acces": "NYSE, en dollars. Société américaine (Delaware) : non éligible au PEA, détention en compte-titres. Retenue à la source américaine de 30 % sur le dividende, réduite à 15 % par les conventions fiscales usuelles avec le formulaire W-8BEN : taux à vérifier selon la résidence fiscale et le courtier.",
+ "sensibilites": {
+  "solidité financière d'OpenAI": -2,
+  "taux d'intérêt": -2,
+  "notation de crédit": -2,
+  "demande de calcul pour l'IA": 2,
+  "prix et disponibilité des processeurs graphiques": -1,
+  "coût et accès à l'électricité": -1,
+  "concurrence des trois grands du cloud": -1,
+  "dollar": -1,
+  "dépenses informatiques des entreprises (base de données, applications)": 1,
+  "contentieux": -1
+ },
+ "liens": [
+  [
+   "MSFT",
+   "concurrent dans le cloud, partenaire pour la base de données"
+  ],
+  [
+   "AMZN",
+   "concurrent dans le cloud, partenaire pour la base de données"
+  ],
+  [
+   "GOOGL",
+   "concurrent dans le cloud, partenaire pour la base de données"
+  ],
+  [
+   "SAP",
+   "concurrent dans les applications de gestion"
+  ],
+  [
+   "CRM",
+   "concurrent dans les applications"
+  ],
+  [
+   "NVDA",
+   "fournisseur de processeurs graphiques"
+  ],
+  [
+   "CRWV",
+   "concurrent spécialisé dans le calcul pour l'IA"
+  ],
+  [
+   "IREN",
+   "même exposition aux contrats de calcul pour l'IA"
+  ]
+ ],
+ "averifier": [
+  "Couche sectorielle : aucune pour les logiciels et l'infrastructure cloud — méthode générale appliquée.",
+  "Part d'OpenAI dans le carnet de 664 Md$ : non publiée par Oracle ; 300 Md$ = chiffre du contrat de septembre 2025 repris par la presse et la plainte des porteurs d'obligations.",
+  "« Endettement consolidé » de 236,1 Md$ au 31 août 2026 cité par le prospectus du 2026-11-02, contre 125,3 Md$ de dettes financières au bilan : composition à éclaircir (loyers ? financements de projets ?).",
+  "Date exacte des résultats du 2e trimestre de l'exercice 2027 : non confirmée au 2026-12-09.",
+  "Résultat d'exploitation exact de l'exercice 2026 (20,6 Md$ arrondi dans le communiqué) et amortissement des incorporels du 1er trimestre de l'exercice 2027, pour affiner l'EBITDA douze mois.",
+  "Effet par action exact de la plus-value Ampere : estimé à 0,72 $ à partir de la prévision, non publié.",
+  "Part du capital de Larry Ellison et titres nantis : à relire dans la circulaire de vote (DEF 14A) 2026.",
+  "Taux d'imposition effectif durable : 12,6 % sur l'exercice 2026, 15,1 % au 1er trimestre de l'exercice 2027.",
+  "Piliers 03, 06, 07, 08, 10, 11, 12 et 13 : non traités dans cette passe rapide.",
+  "Pages inaccessibles pendant la passe : data.sec.gov (index des dépôts d'Oracle) et le relevé trimestriel PDF de SAP sur sap.com ; les chiffres de SAP viennent de la reprise du communiqué (investingnews.com, nasdaq.com).",
+  "Deux faits reposent sur des relais de second rang (Investing.com le 2026-11-20 ; 24/7 Wall St. repris par Yahoo Finance le 2026-12-03 pour la décision du tribunal du 2026-12-02) : à recouper par Reuters, Bloomberg ou le registre du tribunal"
+ ],
+ "sources": [
+  "Oracle, 10-K de l'exercice 2026 clos le 31 mai 2026 (RPO et calendrier, échéancier de la dette, loyers non commencés de 260 Md$, dépenses d'investissement, amortissements, impôt, concentration clients)",
+  "Oracle, 10-Q au 31 août 2026, déposé en septembre 2026 (bilan, loyers, RPO 664 Md$, 288 Md$ de loyers non commencés, paiements d'avance de 11,4 Md$, programme d'actions)",
+  "Oracle, communiqués de résultats du 2025-12-10 (2e trimestre de l'exercice 2026, plus-value Ampere), du 2026-06-10 (exercice 2026) et du 2026-09-10 (1er trimestre de l'exercice 2027)",
+  "Oracle, 8-K, pièce 99.1 du 2026-10-28 (journée investisseurs)",
+  "Oracle, conditions définitives (FWP) du 2026-11-02 des obligations et prospectus 424B5 du 2026-11-02 des actions, sec.gov",
+  "Reuters, 2026-08-04 (analyse sur la notation), 2026-12-04 (OpenAI et marchés ; protection contre le défaut et rendements obligataires)",
+  "Investing.com, 2026-11-20 (déclaration d'Oracle sur le financement du contrat OpenAI)",
+  "24/7 Wall St. repris par Yahoo Finance, 2026-12-03 (décision du 2026-12-02 sur l'action des porteurs d'obligations)",
+  "Pairs : Microsoft (communiqués du 2026-07-29 et du 2026-10-28), Alphabet (communiqués du 4e trimestre 2025, du 2e trimestre 2026 et du 3e trimestre 2026), Salesforce (communiqués du 2026-02-25 et du 2026-12-02), SAP (relevés trimestriels du 4e trimestre 2025 et du 3e trimestre 2026)",
+  "Cours relevés par le pipeline Invest Outlook le 2026-12-07 (SAP.DE le 2026-12-04)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Aucune couche sectorielle n'existe pour les logiciels et l'infrastructure cloud : méthode générale appliquée. Pas de médiane de maillon calculée (l'étage 1 n'a pas tourné) : comparaison à quatre pairs dont nous avons calculé le PER douze mois."
+}
