@@ -1,0 +1,378 @@
+{
+ "tk": "AEP",
+ "name": "American Electric Power Company, Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-09",
+ "type": "rapide",
+ "cours": 126.19,
+ "verdict": "à surveiller — croissance de la base tarifaire de 13 % par an payée par 44 Md$ de dette et 14 Md$ d'actions nouvelles ; prix en ligne avec les pairs",
+ "notes": {
+  "q": 76,
+  "p": 70,
+  "v": 60,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère éliminatoire déclenché. Refinancement non incertain à 24 mois : liquidité nette disponible d'environ 7,4 Md$ au 30 septembre 2026 (lignes de crédit de 6,5 Md$ jusqu'en avril 2031 et 1,5 Md$ jusqu'en avril 2029), notes BBB / Baa2 / BBB perspective stable. Mais la marge de sécurité est étroite : FFO / dette de 14,7 % (S&P, douze mois au 30 septembre 2026) pour un seuil de dégradation de 13 % et une cible de 14 à 15 %. Pas d'anomalie comptable relevée ; les écarts entre résultat comptable et « résultat opérationnel » de la société sont détaillés et modestes en 2026 (0,14 $ par action sur neuf mois).",
+ "structurel": "Structurel. La hausse de la demande d'électricité est réelle et contractée : 84 GW de charge supplémentaire sous contrat d'ici 2031 (environ 92 % de centres de données d'après le graphique de la société, lecture à vérifier), ventes au détail corrigées du climat de +13,1 % sur neuf mois 2026 dans les compagnies de transport et distribution (Ohio, Texas). Ce n'est pas un bénéfice de haut de cycle : le résultat d'une compagnie régulée suit sa base tarifaire, qui doit passer de 87 Md$ en 2026 à 162 Md$ en 2031. Le risque n'est pas cyclique mais financier et politique : financer 100 Md$ d'investissements avec un cash-flow libre négatif, sans dégrader la note, et faire accepter les hausses de tarifs par les régulateurs des États.",
+ "these": "Première compagnie d'électricité régulée du Midwest et du Sud (11 États) et premier réseau de transport d'électricité des États-Unis. Le titre vaut 126,19 $ (8 décembre 2026), 20,6 fois le bénéfice comptable des douze derniers mois (6,12 $) et 19,6 fois le résultat « opérationnel » de la société (6,43 $), au niveau de la médiane de trois pairs (19,1 fois : Duke, Southern, Xcel). Ce que le prix contient : la promesse d'une croissance du bénéfice par action de 9 à 11 % par an de 2027 à 2031, portée par un plan d'investissement relevé à 100,4 Md$ le 28 octobre 2026 (contre 72 Md$ en février). La contrepartie : cash-flow libre de −4,0 Md$ sur douze mois, dette nette de 54 Md$ (5,9 fois l'EBITDA), et 13,9 Md$ d'actions nouvelles prévues de 2027 à 2031, environ 20 % du capital au cours actuel. Rendement du dividende 3,1 %.",
+ "histoire": "Société fondée en 1906, siège à Columbus (Ohio). Holding de compagnies régulées : Appalachian Power (APCo), Indiana Michigan Power (I&M), Kentucky Power, Public Service Company of Oklahoma (PSO), Southwestern Electric Power (SWEPCO) — intégrées verticalement — et AEP Ohio, AEP Texas — transport et distribution seuls —, plus AEP Transmission Holdco (sociétés de transport pures) et une petite activité de production et commercialisation non régulée. Environ 38 000 miles de lignes de transport, 252 000 miles de distribution, 25 000 MW de production régulée (profil Yahoo d'après les documents de la société). Janvier 2025 : cession de 19,9 % des sociétés de transport de l'Ohio et d'Indiana & Michigan à un partenariat à parts égales de KKR et PSP Investments pour 2,82 Md$ (30,3 fois le bénéfice des douze derniers mois), conclue en juin 2025 (produit net 2,783 Md$). Bill Fehrman président-directeur général. Exercice calé sur l'année civile. Le symbole AEP est coté au Nasdaq (la société se présente comme « Nasdaq: AEP ») : ne pas confondre avec d'autres sociétés au sigle AEP.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Monopole régulé sur ses zones de desserte dans 11 États, et premier réseau de transport américain : 37 Md$ de base tarifaire de transport attendue en 2026, 69 Md$ en 2031 (présentation du 3e trimestre 2026, lecture du graphique)",
+    "Placée là où arrive la demande : 84 GW de charge supplémentaire sous contrat d'ici 2031, dont 46 GW au Texas (ERCOT), 31 GW dans PJM (Ohio surtout, 23 GW chez Ohio Power) et 7 GW dans SPP (présentation du 2026-10-28)",
+    "Le transport n'a pas de substitut : il doit précéder tout raccordement de centre de données ou de nouvelle centrale ; plus de la moitié du résultat opérationnel 2026 vient du transport (présentation du 4e trimestre 2025)"
+   ],
+   "contre": [
+    "Dépend entièrement des régulateurs (commissions des 11 États et FERC) pour les tarifs et le rendement autorisé",
+    "Concentration de la croissance sur deux zones : AEP Texas (46 GW) et Ohio Power (23 GW) portent 82 % des 84 GW contractés",
+    "Les clients centres de données sont peu nombreux et puissants (« hyperscalers ») : un ralentissement de leurs investissements toucherait directement le plan"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Barrière légale : aucun concurrent ne peut desservir ses clients en distribution ; dans le transport, l'actif existant (lignes à 765 kV) et les servitudes ne se reproduisent pas",
+    "Rendement des capitaux propres régulés gagné de 9,5 % sur douze mois au 30 septembre 2026, contre 8,8 % en 2023, 9,05 % en 2024 et 9,1 % en 2025 : l'écart avec l'autorisé (9,7 % en moyenne pondérée) se resserre",
+    "Contrats de charge protecteurs : 42 % des 84 GW sous contrats de service signés (ESA, environ 35 GW), le reste en lettres d'accord ; au Texas, 100 % conformes à la loi SB6 ; jusqu'à 21 Md$ de coûts fixes pris en charge par les grands clients au profit des ménages"
+   ],
+   "contre": [
+    "Rendement autorisé en baisse dans les derniers dossiers : PSO Oklahoma 9,375 % accordé pour 10,5 % demandé, SWEPCO Texas 9,53 % pour 10,75 %, APCo Virginie 9,8 % pour 10,5 % (règlement en attente)",
+    "Rendement économique bas : EBIT de douze mois après impôt (taux de 20 % retenu par nous) sur capitaux investis d'environ 88 Md$ = 5,0 %, à peine au niveau du coût du capital d'une compagnie régulée",
+    "Décisions défavorables en 2026 : désallocation partielle de la centrale de Pirkey (31 M$) et du mécanisme UTM (22 M$), ordonnance de la commission de Virginie-Occidentale (communiqué du 3e trimestre 2026)"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Revenu quasi entièrement récurrent et régulé : les segments régulés font 2 900 M$ de résultat opérationnel sur neuf mois 2026 sur 2 849 M$ au total (production et commercialisation non régulées 282 M$, siège −333 M$)",
+    "Visibilité exceptionnelle : base tarifaire attendue de 87 Md$ en 2026 à 162 Md$ en 2031, soit +13,2 % par an (notre calcul), et objectifs de bénéfice opérationnel publiés jusqu'en 2028 (6,75-7,05 $ en 2027, 7,40-7,70 $ en 2028)",
+    "Croissance du résultat opérationnel de 11,6 % sur neuf mois 2026 (2 849 M$ contre 2 552 M$), avec des ventes corrigées du climat de +3,6 % pour les compagnies intégrées et +13,1 % pour le transport-distribution"
+   ],
+   "contre": [
+    "Intensité capitalistique extrême : 9 107 M$ d'investissements pour 5 767 M$ de flux d'exploitation sur neuf mois 2026 (1,6 fois), plus 2 394 M$ de rachats de centrales",
+    "Le bénéfice par action croît moins vite que la base tarifaire (9-11 % contre 13 %) : l'écart, c'est la dilution et le coût de la dette",
+    "Le cash-flow libre est structurellement négatif : pour une compagnie régulée, il ne mesure pas la création de valeur ; le rendement du cash-flow libre n'a donc pas de sens ici, on valorise sur PER et VE / EBITDA"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Notes d'investissement stables : S&P BBB, Moody's Baa2, Fitch BBB, perspective stable (présentation du 2026-10-28)",
+    "Liquidité nette disponible d'environ 7,4 Md$ au 30 septembre 2026 ; lignes de crédit confirmées jusqu'en 2029 et 2031 ; dette sur capital de 61,5 %, dans la cible de 60 à 63 %",
+    "Écarts comptable / opérationnel faibles et expliqués en 2026 : 75 M$ avant impôt sur neuf mois (couvertures, désallocations, contrats de gros) ; le gros écart de 2025 (gain de 480 M$ de l'ordonnance FERC sur les déficits fiscaux) a été exclu du résultat opérationnel par la société"
+   ],
+   "contre": [
+    "Dette nette de 53 998 M$ au 30 septembre 2026, soit 5,9 fois l'EBITDA de douze mois (9 189 M$), au-dessus du seuil de 3,5 de la méthode générale (norme du métier plus haute, mais en hausse)",
+    "FFO / dette de 14,7 % (S&P) au 30 septembre 2026 contre 15,2 % fin 2025 : 1,7 point seulement au-dessus du seuil de dégradation de 13 %",
+    "Besoin d'actions nouvelles : 13,9 Md$ de 2027 à 2031 (règlement de ventes à terme 4,7 Md$, programmes « au marché » 5,7 Md$, émission placée 2,5 Md$, réinvestissement des dividendes 1,0 Md$), environ 110 millions d'actions au cours actuel, +20 % (notre calcul)"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "20,6 fois le bénéfice comptable de douze mois et 19,6 fois le bénéfice opérationnel de la société, contre une médiane de 19,1 fois pour Duke, Southern et Xcel (nos calculs sur bénéfices comptables)",
+    "18,3 fois le milieu de la fourchette 2027 de la société (6,90 $) ; Xcel 17,5 fois sa fourchette 2027, Duke 19,4 fois sa fourchette 2026 : pas de prime alors que la croissance annoncée (9-11 %) est parmi les plus fortes",
+    "Valeur d'entreprise de 1,43 fois la base tarifaire attendue pour 2026 (124,0 Md$ / 87 Md$) ; la cession de 19,9 % du transport s'est faite à 30,3 fois le bénéfice en janvier 2025"
+   ],
+   "contre": [
+    "22,4 fois l'EBIT et 13,5 fois l'EBITDA de douze mois en valeur d'entreprise : prix plein pour une société dont le rendement économique est d'environ 5 %",
+    "Rendement du cash-flow libre de −5,8 % (−9,3 % avec les rachats de centrales) : le prix repose entièrement sur la croissance future du bénéfice régulé",
+    "2,1 fois les capitaux propres comptables (68,7 Md$ / 32,8 Md$) pour un rendement des capitaux propres gagné de 9,5 %"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Rendement à cinq ans pondéré de 9,0 % par an par notre calcul (favorable 14,2 %, central 9,6 %, défavorable 2,8 %), dividendes compris",
+    "Défavorable peu profond : même à 6 % de croissance et 14 fois, le cours de fin 2031 (122,7 $) reste proche d'aujourd'hui, le dividende fait le rendement",
+    "Le relèvement du 28 octobre 2026 (plan à 100,4 Md$, 84 GW, croissance 9-11 %) n'a guère été payé : 128,20 $ à la clôture du jour, 126,19 $ le 8 décembre, 9 % sous le plus haut de 52 semaines (138,69 $ le 26 juin 2026)"
+   ],
+   "contre": [
+    "Le scénario central repose sur les objectifs de la société (croissance de 9 %, bas de fourchette) : nos hypothèses n'ont pas de base indépendante",
+    "Sensible aux taux longs : une compagnie régulée à 3,1 % de rendement se compare aux obligations ; la dette à refinancer est lourde (11 Md$ d'échéances 2026-2030 au plan de février)",
+    "Risque politique sur le prix de l'électricité pour les ménages (prix de capacité PJM, centres de données) : il peut peser sur les rendements autorisés des prochains dossiers"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "68,7 Md$",
+   "126,19 $ (clôture du 2026-12-08 relevée par notre pipeline) × 544 526 330 actions en circulation au 28 octobre 2026 (page de garde du 10-Q du 3e trimestre 2026) = 68 714 M$. Actions moyennes de base 2025 : 535 millions."
+  ],
+  [
+   "Dette nette",
+   "53 998 M$",
+   "Dette à long terme 52 541 M$ (dont 2 677 M$ à moins d'un an, obligations de titrisation comprises) + dette à court terme 1 875 M$ = 54 416 M$ − trésorerie 418 M$ au 30 septembre 2026 (10-Q). Contrats de location non inclus (à vérifier dans les notes du 10-Q)."
+  ],
+  [
+   "Valeur d'entreprise",
+   "124,0 Md$",
+   "68 714 + 53 998 + 1 268 M$ d'intérêts minoritaires au bilan (KKR et PSP dans le transport de l'Ohio et d'I&M, à leur valeur comptable ; payés 2,82 Md$ en 2025). Sans les minoritaires : 122,7 Md$."
+  ],
+  [
+   "Bénéfice par action douze mois",
+   "6,12 $ comptable dilué ; 6,43 $ opérationnel (non GAAP, société)",
+   "Comptable dilué : 6,66 $ (2025, 10-K) − 5,59 $ (neuf mois 2025) + 5,05 $ (neuf mois 2026, 10-Q). Opérationnel : 5,97 − 4,78 + 5,24 $ (communiqués du 2026-02-12 et du 2026-10-28). Le comptable 2025 contient un gain de 480 M$ (0,90 $) lié à l'ordonnance FERC sur les déficits fiscaux, comptabilisé dans les neuf premiers mois de 2025, donc en grande partie hors des douze derniers mois."
+  ],
+  [
+   "PER douze mois",
+   "20,6 fois comptable ; 19,6 fois opérationnel",
+   "126,19 / 6,12 = 20,62 ; 126,19 / 6,43 = 19,63. Sur objectifs de la société : 19,3 fois le haut de fourchette 2026 (6,55 $), 18,3 fois le milieu 2027 (6,90 $). Yahoo affiche environ 21,2 : non utilisé."
+  ],
+  [
+   "Résultat d'exploitation et EBITDA douze mois",
+   "EBIT 5 533 M$ ; EBITDA 9 189 M$",
+   "EBIT : 5 319 (2025) − 4 205 (neuf mois 2025) + 4 419 (neuf mois 2026). Amortissements : 3 380 − 2 566 + 2 842 = 3 656 M$ (tableaux des flux)."
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation",
+   "13,5 fois l'EBITDA ; 22,4 fois l'EBIT",
+   "123 980 / 9 189 et 123 980 / 5 533. Pour une compagnie régulée, l'EBITDA est la base usuelle (amortissements remboursés dans les tarifs)."
+  ],
+  [
+   "Cash-flow libre douze mois",
+   "−3 979 M$",
+   "Flux d'exploitation 7 580 M$ (6 944 − 5 131 + 5 767) − investissements de construction 11 559 M$ (8 453 − 6 001 + 9 107). En plus, 2 394 M$ de rachats de centrales sur neuf mois 2026 (cinq installations, dont la centrale à gaz Oregon Clean Energy Center de 870 MW pour I&M) : −6 373 M$ en les comptant."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "−5,8 % (−9,3 % avec les rachats de centrales) — sans signification pour une compagnie régulée",
+   "−3 979 / 68 714 M$ ; −6 373 / 68 714 M$. Le cash-flow libre négatif est la norme du métier en phase d'investissement : les investissements entrent dans la base tarifaire et sont rémunérés par les tarifs. La valorisation se fait sur PER et VE / EBITDA."
+  ],
+  [
+   "Conversion du résultat en cash",
+   "−119 %",
+   "−3 979 / 3 356 M$ de résultat net part du groupe sur douze mois (3 580 − 2 998 + 2 774). Même remarque : sans signification ici."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "5,9 fois",
+   "53 998 / 9 189 M$. Critère des agences : FFO / dette S&P 14,7 % au 30 septembre 2026 (FFO 7 525 M$, présentation du 2026-10-28), Moody's 14,8 %, levier Fitch 5,1 fois ; 15,2 % (S&P) et 13,9 % (Moody's) fin 2025 ; cible 14-15 %, seuil de dégradation 13 %. Notre contrôle : 7 525 / 54 416 = 13,8 % sur la dette brute du bilan (les agences ajustent la dette : écart à vérifier)."
+  ],
+  [
+   "Croissance implicite",
+   "13,8 % par an — sans signification",
+   "8 % − (−5,8 %) : la formule n'a pas de sens avec un cash-flow libre négatif par construction. Repère retenu à la place : le cours suppose que la société tient à peu près son objectif de 9-11 % de croissance du bénéfice par action, au PER des pairs."
+  ],
+  [
+   "Base tarifaire",
+   "87 Md$ (2026) → 162 Md$ (2031) : +13,2 % par an",
+   "(162 / 87)^(1/5) − 1. Série lue sur le graphique de la présentation du 3e trimestre 2026 (87, 102, 121, 138, 151, 162 Md$), seule la valeur 2031 est écrite en clair. Transport : 37 → 69 Md$. En février 2026 : 84 Md$ en 2026, +10 % par an jusqu'en 2030."
+  ],
+  [
+   "Rendement des capitaux propres régulés",
+   "9,5 % gagné (douze mois au 30 septembre 2026) ; 9,7 % autorisé en moyenne",
+   "Chiffres publiés par la société (présentation du 2026-10-28), non corrigés du climat. Historique : 8,8 % (2023), 9,05 % (2024), 9,1 % (2025)."
+  ],
+  [
+   "Rendement économique (ROIC)",
+   "≈ 5,0 %",
+   "5 533 × (1 − 20 %) / (32 775 de capitaux propres + 53 998 de dette nette + 1 268 de minoritaires) = 4 426 / 88 041 M$. Taux d'impôt de 20 % retenu par nous (taux effectif très bas en 2025-2026 : 221 M$ d'impôt sur neuf mois 2026, crédits d'impôt) : confiance faible."
+  ],
+  [
+   "Dilution",
+   "≈ +20 % d'actions de 2027 à 2031, environ 3,8 % par an",
+   "13,9 Md$ d'actions prévues au plan (4,7 + 3,0 + 2,7 + 2,5 + 1,0 Md$) / 126,19 $ = 110 millions d'actions / 544,5 millions. Dont une émission de 2,6 Md$ avec vente à terme annoncée le 12 mai 2026, réglable au plus tard le 31 mai 2028. Les objectifs de bénéfice par action de la société intègrent déjà cette dilution."
+  ],
+  [
+   "Pairs, PER douze mois comptable",
+   "DUK 19,1 ; SO 21,7 (19,3 ajusté) ; XEL 18,6 (18,4 courant) ; médiane 19,1",
+   "Duke : 6,31 − 4,81 + 5,34 = 6,84 $ ; 130,67 / 6,84 = 19,10. Southern (BPA de base, dilution négligeable selon la société) : 3,94 − 3,56 + 4,02 = 4,40 $ ; 95,31 / 4,40 = 21,66 (ajusté 4,30 − 3,76 + 4,40 = 4,94 $, 19,29). Xcel dilué : 3,42 − 2,47 + 3,34 = 4,29 $ ; 79,78 / 4,29 = 18,60 (courant 3,80 − 2,84 + 3,37 = 4,33 $, 18,42). Cours : clôtures du 2026-12-08 de notre pipeline. NextEra et Dominion non calculés."
+  ],
+  [
+   "Rendement attendu à 5 ans pondéré",
+   "9,0 % par an",
+   "Base : bénéfice opérationnel 2026 de 6,55 $ (haut de fourchette, visé par la société). Favorable (25 %) : +11 % par an, 11,04 $ en 2031 × 20 = 220,7 $ + 24,2 $ de dividendes → +14,2 % par an. Central (50 %) : +9 %, 10,08 $ × 17,5 = 176,4 $ + 23,2 $ → +9,6 %. Défavorable (25 %) : +6 % (rendements autorisés rognés, plus d'actions), 8,77 $ × 14 = 122,7 $ + 21,9 $ → +2,8 %. Dividendes : 3,88 $ croissant au rythme du bénéfice. Hypothèses à nous."
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "≈ 1",
+   "Favorable 145 $ (+15 %) contre défavorable 108 $ (−14 %). À cinq ans, le défavorable ne perd presque rien hors dividendes (122,7 $), l'asymétrie y est favorable mais repose sur nos hypothèses."
+  ],
+  [
+   "Rendement du dividende",
+   "3,07 %",
+   "0,97 $ × 4 = 3,88 $ / 126,19 $. Taux de distribution : 59 % du bénéfice opérationnel 2026 visé (3,88 / 6,55), 63 % du comptable de douze mois (3,88 / 6,12) ; cible de la société 50-60 % du bénéfice opérationnel."
+  ],
+  [
+   "Cours / capitaux propres",
+   "2,1 fois",
+   "68 714 / 32 775 M$ de capitaux propres part du groupe au 30 septembre 2026."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Bénéfice 2026 au-dessus du haut de fourchette, nouveaux contrats de charge au 4e trimestre, taux longs en baisse, émission de 2,5 Md$ bien absorbée : le marché paie 20-21 fois le bénéfice 2027 visé (6,90 $), soit 140-150 $."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Objectifs tenus, dossiers tarifaires réglés autour de 9,5-9,8 % de rendement autorisé, dilution comme prévu : 18-20 fois 6,90 $, soit 125-138 $, plus 3,9 $ de dividende."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Hausse des taux longs, révision défavorable d'une agence de notation (FFO / dette sous 14 %) ou décision tarifaire dure en Ohio ou au Texas, report de projets de centres de données : 15-16 fois 6,90 $, soit 105-112 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Croissance du bénéfice par action de 11 % par an (haut de fourchette), base tarifaire à 162 Md$ en 2031 tenue, PER de 20 : environ +14 % par an, dividendes compris."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance de 9 % par an (bas de fourchette), PER revenu à 17,5 : environ +9,6 % par an, dividendes compris."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Rendements autorisés rognés et retards de raccordement, plus d'actions émises que prévu : +6 % par an, PER de 14, environ +2,8 % par an, dividendes compris."
+  }
+ ],
+ "risques": [
+  "Financement du plan : 100,4 Md$ d'investissements de 2027 à 2031 pour 54,9 Md$ de flux d'exploitation prévus ; 44,4 Md$ de dette nette et 13,9 Md$ d'actions à placer.",
+  "Note de crédit : FFO / dette de 14,7 % pour un seuil de dégradation de 13 % ; une dégradation renchérirait la dette et forcerait plus d'émissions d'actions.",
+  "Régulation et politique : rendements autorisés accordés sous les demandes (9,375 % à 9,8 % récemment), pression sur les factures des ménages liée aux centres de données.",
+  "Concentration de la demande : 92 % environ de la charge contractée liée aux centres de données, 82 % au Texas et en Ohio ; un repli des investissements des hyperscalers ferait glisser le calendrier.",
+  "Taux longs : valeur de rendement, dette de 54 Md$ à refinancer et à augmenter."
+ ],
+ "changer": "Vers le haut : FFO / dette durablement au-dessus de 15 % malgré le plan ; contrats signés (ESA) au-delà de 50 % des 84 GW ; rendement gagné au niveau de l'autorisé (9,7 %) ; cours revenu vers 16-17 fois le bénéfice 2027 visé (110-117 $) sans dégradation des fondamentaux. Vers le bas : FFO / dette sous 14 % ou perspective négative d'une agence ; décision tarifaire sous 9,25 % de rendement autorisé ; besoin d'actions relevé au-delà de 14 Md$ ; abandon ou report de projets de centres de données au Texas ou en Ohio.",
+ "faits": [
+  {
+   "d": "2025-01-09",
+   "t": "Cession de 19,9 % des sociétés de transport de l'Ohio et d'Indiana & Michigan à KKR et PSP Investments pour 2,82 Md$ (30,3 fois le bénéfice de douze mois), conclue en juin 2025 (produit net 2 783 M$)."
+  },
+  {
+   "d": "2025-11-19",
+   "t": "Indiana Michigan Power annonce le rachat de l'Oregon Clean Energy Center, centrale à gaz de 870 MW à Oregon (Ohio), prise de possession visée en mars 2026."
+  },
+  {
+   "d": "2026-02-12",
+   "t": "Exercice 2025 : bénéfice comptable de 6,70 $ (de base), opérationnel 5,97 $ ; plan d'investissement de 72 Md$ sur 2026-2030 ; charge supplémentaire contractée portée à 56 GW d'ici 2030 (28 GW en octobre 2025). Le titre passe de 122,25 $ (11 février) à 129,94 $ (13 février)."
+  },
+  {
+   "d": "2026-05-12",
+   "t": "Émission de 2,6 Md$ d'actions avec vente à terme (option de 390 M$ en plus), réglable au plus tard le 31 mai 2028."
+  },
+  {
+   "d": "2026-06-26",
+   "t": "Plus haut de 52 semaines en clôture : 138,69 $."
+  },
+  {
+   "d": "2026-10-20",
+   "t": "Dividende trimestriel porté de 0,95 $ à 0,97 $ (+2,1 %), payable le 10 décembre 2026."
+  },
+  {
+   "d": "2026-10-28",
+   "t": "3e trimestre 2026 : bénéfice comptable de 2,18 $ (1,82 $), opérationnel 2,23 $ (1,80 $). Objectif 2026 au haut ou au-dessus de 6,25-6,55 $ ; 2027 6,75-7,05 $ ; 2028 7,40-7,70 $ ; croissance de 9 à 11 % par an de 2027 à 2031. Plan relevé à 100,4 Md$, 15 GW de charge signés dans le trimestre, 84 GW d'ici 2031. Le titre clôture à 128,20 $ (130,30 $ la veille)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-10",
+   "t": "Versement du dividende de 0,97 $"
+  },
+  {
+   "d": "2027-02",
+   "t": "Résultats du 4e trimestre et de l'exercice 2026 (mi-février, date à confirmer) ; mise à jour du plan et du financement"
+  },
+  {
+   "d": "2027-04",
+   "t": "Décision attendue sur le dossier tarifaire d'I&M en Indiana (10,1 % demandé ; date à confirmer) et règlement d'APCo en Virginie"
+  },
+  {
+   "d": "2028-05-31",
+   "t": "Date limite de règlement des ventes à terme de l'émission de mai 2026"
+  }
+ ],
+ "niveaux": "126,19 $ au 8 décembre 2026 : +9,44 % depuis le 1er janvier (115,31 $ fin 2025), +9,04 % sur un an, +51,09 % sur cinq ans. Plus haut de 52 semaines 138,69 $ (26 juin 2026, −9,0 %), plus bas 113,70 $ (7 janvier 2026, +11,0 %). Repères calculés par nous : 19,1 fois (médiane des pairs) le bénéfice 2027 visé de 6,90 $ = 132 $ ; 16-17 fois = 110-117 $ ; 20 fois = 138 $.",
+ "dividende": "3,88 $ annualisés (0,97 $ par trimestre depuis le dividende versé le 10 décembre 2026, contre 0,95 $ auparavant), soit 3,07 % au cours actuel. Taux de distribution visé par la société : 50 à 60 % du bénéfice opérationnel ; 59 % du bénéfice 2026 visé. Dividendes versés : 1 558 M$ sur neuf mois 2026 (1 498 M$ un an plus tôt). Le dividende n'est pas couvert par le cash-flow libre (négatif) : il est financé, comme les investissements, par la dette et les actions nouvelles, ce qui est la norme du métier. Historique long non relevé dans cette passe.",
+ "acces": "Nasdaq, en dollars. Société américaine : non éligible au PEA, détention en compte-titres. Retenue à la source américaine de 15 % sur les dividendes avec le formulaire W-8BEN (convention fiscale), à vérifier auprès du courtier.",
+ "sensibilites": {
+  "demande des centres de données": 2,
+  "taux d'intérêt longs": -2,
+  "décisions des régulateurs (rendement autorisé)": 1,
+  "note de crédit / FFO sur dette": -1,
+  "accès au marché des actions": -1,
+  "prix de l'électricité pour les ménages (politique)": -1,
+  "prix du gaz naturel": 0,
+  "climat (températures)": 0,
+  "investissements des hyperscalers": 2,
+  "dollar": 0
+ },
+ "liens": [
+  [
+   "DUK",
+   "pair, compagnie régulée (Carolines, Floride)"
+  ],
+  [
+   "SO",
+   "pair, compagnie régulée (Géorgie, Alabama)"
+  ],
+  [
+   "XEL",
+   "pair, compagnie régulée (Midwest, Colorado)"
+  ],
+  [
+   "NEE",
+   "pair, compagnie régulée et renouvelables"
+  ],
+  [
+   "D",
+   "pair, compagnie régulée (Virginie, centres de données)"
+  ],
+  [
+   "KKR",
+   "partenaire minoritaire à 9,95 % dans le transport de l'Ohio et d'I&M (avec PSP Investments, non coté)"
+  ]
+ ],
+ "averifier": [
+  "Pas de couche sectorielle pour les compagnies d'électricité : méthode générale appliquée",
+  "API de la SEC (data.sec.gov) et pages XBRL R du 10-K bloquées pendant la passe : chiffres lus dans le 10-K 2025, le 10-Q du 3e trimestre 2026 et les communiqués",
+  "Base tarifaire 2026-2030 et part des centres de données (92 %) lues sur des graphiques de la présentation : seule la base 2031 (162 Md$) est écrite en clair",
+  "Contrats de location non inclus dans la dette nette ; FFO / dette des agences sur dette ajustée (notre contrôle sur dette brute : 13,8 % contre 14,7 % publié)",
+  "Nombre d'actions et prix de l'émission à terme de mai 2026 non relevés ; ventes à terme encore à régler",
+  "Nom et prix des cinq centrales achetées en 2026 (2 394 M$), hors Oregon Clean Energy Center",
+  "Taux d'impôt normal (très bas en 2025-2026 grâce aux crédits d'impôt) : ROIC à confiance faible",
+  "Correspondance exacte des rendements autorisés par État et des rendements gagnés par filiale (graphique non lisible)",
+  "Pairs NextEra et Dominion non calculés ; Southern sur BPA de base (dilution négligeable selon la société)",
+  "Piliers 03, 06, 07, 08, 10, 11, 12 et 13 : non traités dans cette passe rapide"
+ ],
+ "sources": [
+  "AEP, 10-Q au 30 septembre 2026 (comptes, bilan, flux, liquidité, financement, actions au 28 octobre 2026)",
+  "AEP, communiqué du 3e trimestre 2026, 8-K pièce 99.1 (2026-10-28) et présentation des résultats du 3e trimestre 2026 (FFO / dette, plan de financement, base tarifaire, charge contractée, rendements autorisés)",
+  "AEP, 10-K 2025 (comptes 2023-2025) ; communiqué et présentation du 4e trimestre 2025 (2026-02-12)",
+  "AEP, communiqué du 2025-01-09 (8-K, cession de 19,9 % du transport à KKR et PSP) ; communiqué du 2025-11-19 (Oregon Clean Energy Center) ; communiqué du 2026-05-12 (émission avec vente à terme) ; communiqués de dividende des 2026-07-20 et 2026-10-20",
+  "Duke Energy, communiqués du 4e trimestre 2025 (2026-02-10) et du 3e trimestre 2026 (2026-11-05) ; Southern Company, communiqués du 4e trimestre 2025 (2026-02-19) et du 3e trimestre 2026 (2026-11-05) ; Xcel Energy, communiqués de l'exercice 2025 et du 3e trimestre 2026 (2026-10-29), tous en pièces 99 de 8-K",
+  "Cours relevés par le pipeline Invest Outlook le 2026-12-08"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide, sans couche sectorielle pour les compagnies d'électricité (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Pour une compagnie régulée, le rendement du cash-flow libre et la croissance implicite qui en découle n'ont pas de sens (cash-flow libre négatif par construction) : la valorisation repose sur le PER et la VE / EBITDA."
+}
