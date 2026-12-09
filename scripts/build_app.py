@@ -87,11 +87,26 @@ def main():
     charts = sorted(p.stem for p in (DOCS / "charts").glob("*.json"))
 
     news = load(DATA / "news.json", {"items": []})
-    items = sorted(news.get("items", []), key=lambda x: (x.get("date", ""), bool(x.get("top"))), reverse=True)[:150]
+    items = sorted(news.get("items", []), key=lambda x: (x.get("date", ""), bool(x.get("top"))), reverse=True)[:300]
     suivi = load(DATA / "suivi.json", {})
     qi = load(DATA / "queue.json", {"items": []}).get("items", [])
     inst = load(DATA / "instruments.json", {"items": {}, "bonds": {}})
     prices = load(DATA / "prices.json", {"series": {}}).get("series", {})
+
+    # Catégorie de chaque nouvelle (filtre de l'onglet News) : sujet de marché, sinon catégorie de la société
+    radar_sect = {r["tk"]: r.get("secteur") for r in (load(DATA / "radar.json", {"rows": []}) or {}).get("rows", [])}
+    news_rows = []
+    for n in items:
+        r = {k: n.get(k) for k in ("ticker", "date", "kind", "title", "source", "url", "tone", "top", "lang")}
+        r["cat"] = n.get("cat") or cat_of.get(n.get("ticker")) or radar_sect.get(n.get("ticker")) or ""
+        news_rows.append(r)
+    names_cat = {c["id"]: c["name"] for c in cats.values()}
+    names_cat.update({"douane": "Droits de douane", "telecoms-medias": "Télécoms et médias"})
+    counts = {}
+    for r in news_rows:
+        if r["cat"]:
+            counts[r["cat"]] = counts.get(r["cat"], 0) + 1
+    news_cats = [{"id": k, "name": names_cat.get(k, k)} for k, _ in sorted(counts.items(), key=lambda x: -x[1])]
 
     core = {
         "updated": market.get("updated"),
@@ -102,9 +117,12 @@ def main():
         "an": analyses,
         "fiches": fiches,
         "charts": charts,
-        "news": [{k: n.get(k) for k in ("ticker", "date", "kind", "title", "source", "url", "tone", "top", "topic")} for n in items],
+        "news": news_rows,
+        "newsCats": news_cats,
         "suivi": {"seuil": suivi.get("seuil"), "seuils": suivi.get("seuils", {}), "tickers": suivi.get("tickers", []),
                   "valo": suivi.get("valo", {})},
+        # Logos vérifiés (scripts/fetch_logos.py) : docs/logos/<valeur>.png ; sinon initiales, jamais de logo deviné
+        "logos": sorted(tk for tk, r in (load(DATA / "logos.json", {}) or {}).items() if r.get("status") == "ok"),
         "queue": {"total": len(qi), "fait": sum(1 for i in qi if i.get("status") == "fait")},
         # Fiches produits publiques (ISIN → cotation, prix de référence datés) : aucune quantité ici
         "instruments": inst.get("items", {}),

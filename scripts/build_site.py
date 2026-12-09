@@ -58,6 +58,8 @@ def main():
             p.stem: json.loads(p.read_text(encoding="utf-8"))
             for p in sorted((DATA / "indices").glob("*.json"))
         },
+        "logos": sorted(tk for tk, r in (load("logos.json") if (DATA / "logos.json").exists() else {}).items()
+                        if r.get("status") == "ok"),
         "companies": {
             p.stem: json.loads(p.read_text(encoding="utf-8"))
             for p in sorted((DATA / "companies").glob("*.json"))

@@ -21,23 +21,46 @@ OUT = ROOT / "data" / "news.json"
 RSS = "https://news.google.com/rss/search?q={q}&hl=fr&gl=FR&ceid=FR:fr"
 
 KINDS = [
-    ("Résultats", r"chiffre d'affaires|résultats|trimestre|semestre|bénéfice"),
-    ("Analystes", r"objectif de cours|relève|abaisse|recommandation|analyste|upgrade|downgrade"),
-    ("Acquisition", r"rachat|acquisition|rachète|cession|fusion"),
-    ("Dividende", r"dividende"),
+    ("Résultats", r"chiffre d'affaires|résultats|trimestre|semestre|bénéfice|earnings|quarterly|revenue|guidance|profit"),
+    ("Analystes", r"objectif de cours|relève|abaisse|recommandation|analyste|upgrade|downgrade|price target|analyst"),
+    ("Acquisition", r"rachat|acquisition|rachète|cession|fusion|acquire|merger|takeover|buyout|\bdeal\b"),
+    ("Dividende", r"dividende|dividend|buyback"),
     ("Communiqué", r"communiqué|annonce|augmentation de capital"),
 ]
-# Grands sujets de marché : (identifiant, libellé, recherche Google Actualités)
+# Sujets de marché et de secteur : (identifiant, catégorie de la page Marchés, édition, recherche Google Actualités).
+# Édition « en » = Google Actualités États-Unis en anglais (couverture mondiale), « fr » = France en français.
+# Les premiers titres de chaque recherche sont marqués « top » (à la une de l'app). Catégorie = filtre de l'onglet News.
 MARCHE = [
-    ("_bourse", "Bourses", '"CAC 40" OR "Wall Street" OR "Bourse de Paris" when:2d'),
-    ("_taux", "Taux et banques centrales", '(BCE OR Fed) taux when:2d'),
-    ("_crypto", "Crypto", 'bitcoin cours when:2d'),
-    ("_matieres", "Matières premières", '(pétrole OR cuivre OR or) cours when:2d'),
-    ("_douane", "Droits de douane", '"droits de douane" when:2d'),
+    ("_bourse", "etats-unis", "en", "stock market Wall Street when:2d"),
+    ("_bourse_eu", "europe", "en", "European stocks STOXX 600 when:2d"),
+    ("_bourse_fr", "europe", "fr", '"CAC 40" OR "Bourse de Paris" when:2d'),
+    ("_japon", "japon", "en", "Nikkei Japan stocks when:2d"),
+    ("_emergents", "emergents", "en", "emerging markets stocks China India when:2d"),
+    ("_taux", "obligations", "en", "Fed OR ECB interest rates bond yields when:2d"),
+    ("_crypto", "crypto", "en", "bitcoin crypto market when:2d"),
+    ("_or", "or-matieres", "en", "gold OR oil OR copper prices when:2d"),
+    ("_douane", "douane", "en", "tariffs trade war stocks when:2d"),
+    ("_tech", "tech", "en", "semiconductor stocks Nvidia TSMC when:2d"),
+    ("_quantique", "quantique", "en", "quantum computing stocks when:3d"),
+    ("_logiciels", "logiciels", "en", "software AI stocks when:2d"),
+    ("_sante", "sante", "en", "pharma biotech medtech stocks when:2d"),
+    ("_finance", "finance", "en", "bank stocks insurers when:2d"),
+    ("_energie", "energie", "en", "oil gas stocks OPEC when:2d"),
+    ("_electrification", "electrification", "en", "power grid electrification data center power stocks when:3d"),
+    ("_defense", "defense", "en", "defense aerospace stocks when:2d"),
+    ("_luxe", "luxe", "en", "luxury consumer stocks LVMH when:3d"),
+    ("_alimentation", "alimentation", "en", "food beverage stocks salmon seafood when:3d"),
+    ("_mines", "mines", "en", "mining stocks copper lithium when:3d"),
+    ("_services_publics", "services-publics", "en", "utilities renewables stocks when:3d"),
+    ("_immobilier", "immobilier", "en", "REIT real estate stocks when:3d"),
 ]
+RSS_EDITIONS = {
+    "fr": "https://news.google.com/rss/search?q={q}&hl=fr&gl=FR&ceid=FR:fr",
+    "en": "https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en",
+}
 TOP_KINDS = {"Résultats", "Analystes", "Acquisition", "Dividende"}
-UP = r"hausse|bondit|relève|record|grimpe|progresse|rebondit"
-DOWN = r"baisse|chute|recule|abaisse|lâche|perd|déçoit|plonge"
+UP = r"hausse|bondit|relève|record|grimpe|progresse|rebondit|surge|soar|jump|rall(y|ies)|climb|\brise|gain|beat|upgrade"
+DOWN = r"baisse|chute|recule|abaisse|abaiss|lâche|perd|déçoit|plonge|fall|drop|slump|plunge|tumble|sink|slide|miss|downgrade|\bcut"
 
 
 def classify(title):
@@ -53,10 +76,11 @@ def main():
     seen = {n["url"] for n in out["items"]} | {n["title"] for n in out["items"]}
     added = 0
     # Valeurs à couvrir : fiches du site, veille, sociétés analysées, lignes cotées des fiches produits
-    names = {}
+    names, pays = {}, {}
     for f in sorted((ROOT / "data" / "marches").glob("*.json")):
         for i in json.loads(f.read_text(encoding="utf-8")).get("companies", []):
             names.setdefault(i["tk"], i["name"])
+            pays.setdefault(i["tk"], i.get("pays", ""))
     todo = [(it["ticker"], it["name"]) for c in u["categories"] for it in c["items"] if it.get("page")]
     extra = list(json.loads((ROOT / "data" / "suivi.json").read_text(encoding="utf-8")).get("tickers", []))
     extra += list(json.loads((ROOT / "data" / "analyses.json").read_text(encoding="utf-8")).get("t", {}))
@@ -65,10 +89,13 @@ def main():
     for tk in extra:
         if tk in names and tk not in {t for t, _ in todo}:
             todo.append((tk, names[tk]))
-    jobs = [(tk, f'"{nm}" action OR bourse when:7d', None) for tk, nm in todo] + [(tk, q, lab) for tk, lab, q in MARCHE]
-    for tk, query, topic in jobs:
+    # Sociétés françaises : presse française ; les autres : presse anglophone (bien plus fournie)
+    jobs = [(tk, f'"{nm}" action OR bourse when:7d' if pays.get(tk, "France") == "France" else f'"{nm}" stock OR shares when:7d',
+             None, "fr" if pays.get(tk, "France") == "France" else "en") for tk, nm in todo]
+    jobs += [(tk, q, cat, ed) for tk, cat, ed, q in MARCHE]
+    for tk, query, topic, ed in jobs:
             it = {"ticker": tk}
-            url = RSS.format(q=urllib.parse.quote(query))
+            url = RSS_EDITIONS[ed].format(q=urllib.parse.quote(query))
             try:
                 req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
                 root = ET.fromstring(urllib.request.urlopen(req, timeout=60).read())
@@ -87,7 +114,8 @@ def main():
                 d = parsedate_to_datetime(item.findtext("pubDate")).date().isoformat()
                 row = {"ticker": it["ticker"], "date": d, "kind": kind, "title": title, "source": source, "url": link, "tone": tone}
                 if topic:
-                    row["topic"] = topic
+                    row["cat"] = topic
+                    row["lang"] = ed
                 if (topic and rank < 3) or kind in TOP_KINDS:
                     row["top"] = True
                 out["items"].append(row)

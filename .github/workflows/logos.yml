@@ -1,0 +1,44 @@
+name: Logos (site officiel, vérifiés)
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Tout reprendre (--force)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 3 3 * *"
+  push:
+    branches: [main]
+    paths: ["data/logos_overrides.json"]
+
+concurrency:
+  group: logos
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Logos
+        run: python scripts/fetch_logos.py ${{ inputs.force && '--force' || '' }}
+      - name: Données de l'app
+        run: python scripts/build_app.py
+      - name: Publier
+        run: |
+          git config user.name "invest-bot"
+          git config user.email "invest-bot@users.noreply.github.com"
+          git add docs/logos data/logos.json docs/data/app
+          git diff --cached --quiet || git commit -m "Logos du $(date +%F)"
+          git pull --rebase -q origin main
+          git push
