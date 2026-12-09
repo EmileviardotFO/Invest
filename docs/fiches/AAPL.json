@@ -1,0 +1,556 @@
+{
+ "tk": "AAPL",
+ "name": "Apple Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-09",
+ "type": "complète",
+ "cours": 349.46,
+ "verdict": "attendre — qualité de premier rang, mais 39 fois un bénéfice record porté par un cycle iPhone, avec une marge brute annoncée en baisse",
+ "notes": {
+  "q": 82,
+  "p": 56,
+  "v": 43,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère déclenché. Solvabilité : trésorerie et placements de 136,9 Md$ pour 80,1 Md$ de dettes financières au 26 septembre 2026, soit 56,8 Md$ de trésorerie nette ; aucune échéance à refinancer qui pose question (9,99 Md$ d'obligations à rembourser sur l'exercice 2027). Comptes : pas de retraitement, cash-flow libre supérieur au résultat net (103 %). Gouvernance : succession ordonnée (John Ternus directeur général depuis le 1er septembre 2026, Tim Cook président exécutif). Une réserve : le 30 avril 2025, le tribunal de Californie du Nord a déclaré Apple en outrage civil dans l'affaire Epic et a transmis le dossier au procureur fédéral pour une éventuelle poursuite pénale d'un cadre ; ce n'est pas une défaillance de gouvernance au sens du critère, mais c'est noté au pilier 06. Pas de menace existentielle : le risque réglementaire attaque la marge de la boutique d'applications et les paiements de Google, pas l'appareil.",
+ "structurel": "Les fondamentaux de l'exercice 2026 (clos le 26 septembre 2026) sont forts et en partie cycliques. Fort : chiffre d'affaires +15,1 % à 478,8 Md$, BPA dilué +20,4 % à 8,98 $, marge d'exploitation 33,0 %, services +13,0 % avec 76,2 % de marge brute. Cyclique : l'iPhone (+21,2 %) et la Grande Chine (+28,0 %) font l'essentiel de l'accélération, après trois exercices quasi plats (chiffre d'affaires 383,3 Md$ en 2023, 391,0 Md$ en 2024). Ce qui se dégrade : la marge brute du 1er trimestre de l'exercice 2027 est annoncée à 45-46 % contre 48,8 % sur l'exercice 2026, à cause d'un prix de la mémoire que la direction qualifie elle-même d'« inédit », et des coûts d'infrastructure de Siri AI logés dans le coût des services. Piège possible, modéré : le multiple de 39 fois se calcule sur un bénéfice de haut de cycle de renouvellement, au moment où la marge brute recule ; ce n'est pas un multiple bas trompeur, c'est un multiple haut sur un bénéfice flatteur. Le cours, à 2,5 % de son plus haut de 52 semaines, ne reflète aucune de ces réserves.",
+ "these": "La plus grande machine à cash-flow libre de la cote : 136,1 Md$ sur l'exercice 2026, 2,5 milliards d'appareils actifs, 1,5 milliard d'abonnements payants, et des services qui pèsent 25,7 % du chiffre d'affaires mais 40,2 % de la marge brute. Le rendement du capital est hors norme parce que les rachats (85,8 Md$ en 2026) ont réduit les capitaux propres. En face : la valeur se paie 38,9 fois le bénéfice des douze derniers mois, 31,8 fois le résultat d'exploitation et 2,7 % de rendement du cash-flow libre, contre 31 fois il y a cinq ans et 24 fois pour Microsoft. Le bénéfice par action a crû de 9,9 % par an sur cinq ans, le cours de 14,8 % : la différence est une hausse du multiple. Trois menaces ciblent précisément la part la plus rentable : les paiements de Google pour la recherche (20 Md$ en 2022), la commission de la boutique d'applications (Epic devant la Cour suprême, DMA en Europe, procès du ministère de la Justice) et le retard pris en IA, comblé par une licence Gemini de Google. La qualité justifie une prime, pas forcément celle-ci.",
+ "histoire": "Fondée le 1er avril 1976 à Cupertino (Californie) par Steve Jobs, Steve Wozniak et Ronald Wayne ; constituée en société en janvier 1977 ; introduite en bourse le 12 décembre 1980. Étapes : Macintosh (1984), départ de Jobs (1985) puis retour en 1997 avec le rachat de NeXT, dont le système devient macOS ; iMac (1998), iPod et iTunes (2001-2003), changement de nom d'Apple Computer en Apple Inc. le 9 janvier 2007, iPhone (2007), App Store (2008), iPad (2010). Tim Cook succède à Jobs en août 2011. Bascule vers les puces maison : processeurs A pour l'iPhone depuis 2010, puces M pour le Mac depuis novembre 2020, fabriquées par TSMC. Montée des services (App Store, iCloud, Apple Music, Apple Pay, Apple TV+, publicité, licence de la recherche à Google). Annonce le 20 avril 2026 de la succession : John Ternus, 51 ans, jusque-là vice-président principal de l'ingénierie matérielle, devient directeur général le 1er septembre 2026 ; Tim Cook devient président exécutif du conseil. Kevan Parekh est directeur financier depuis janvier 2025, Sabih Khan directeur des opérations depuis juillet 2025. Pas d'actionnaire de contrôle. Exercice décalé : clos le dernier samedi de septembre (26 septembre 2026 pour l'exercice 2026, 10-K déposé le 3 novembre 2026). Environ 167 000 salariés en équivalent temps plein.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Intégrateur complet : Apple conçoit l'appareil, la puce (A et M), le système d'exploitation, la boutique d'applications et les services ; elle capte la marge à chaque étage sauf la fabrication",
+    "Contrôle de la porte d'entrée vers 2,5 milliards d'appareils actifs (conférence du 2 novembre 2026) : c'est elle qui fixe les conditions d'accès des développeurs, des moteurs de recherche et des services de paiement",
+    "Diversification de l'assemblage engagée : environ un quart des iPhone sont désormais assemblés en Inde (Bloomberg, mars 2026), et l'engagement d'investissement de 600 Md$ sur quatre ans aux États-Unis a été rappelé par la direction le 2 novembre 2026"
+   ],
+   "contre": [
+    "Dépendance critique à TSMC, à Taïwan, fournisseur de fait unique des puces A et M ; le 10-K de l'exercice 2026 reconnaît s'appuyer sur « des partenaires à source unique » pour de nombreux composants",
+    "L'assemblage reste « principalement » en Chine continentale, en Inde, au Japon, en Corée du Sud, à Taïwan et au Vietnam (10-K 2026) : l'essentiel de la chaîne est dans une zone exposée aux tensions sino-américaines",
+    "La mémoire est achetée à trois fabricants (Samsung, SK hynix, Micron) au moment d'une pénurie : Apple subit le prix au lieu de le fixer"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Services 123,3 Md$ sur l'exercice 2026 (+13,0 %), en croissance chaque année : 78,1 Md$ en 2022, 85,2 Md$ en 2023, 96,2 Md$ en 2024, 109,2 Md$ en 2025",
+    "Répartition géographique équilibrée : Amériques 41,4 %, Europe 26,6 %, Grande Chine 17,2 %, reste de l'Asie-Pacifique 8,3 %, Japon 6,5 % ; États-Unis seuls 35,0 % (167,7 Md$)",
+    "Aucun client ne pèse 10 % ; les ventes indirectes (opérateurs, distributeurs) font environ 60 % du chiffre d'affaires (10-K 2026)"
+   ],
+   "contre": [
+    "Dépendance à un produit : l'iPhone fait 53,1 % du chiffre d'affaires de l'exercice 2026 (254,1 Md$), contre 52,3 % en 2023 et 50,4 % en 2025. Le marché mondial du smartphone est mûr : la croissance passe par le prix et le renouvellement, pas par le volume",
+    "Grande Chine volatile : 74,2 Md$ en 2022, 72,6 en 2023, 67,0 en 2024, 64,4 en 2025, puis 82,4 en 2026 (+28,0 %). Trois années de baisse puis un rebond : on ne peut pas extrapoler 2026",
+    "iPad (27,9 Md$, −0,3 %) et objets connectés, maison et accessoires (35,6 Md$, −0,3 %) stagnent ; ces lignes reculent depuis trois ans pour la seconde (39,8 Md$ en 2023)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Écosystème verrouillé par l'usage : 2,5 milliards d'appareils actifs à un plus haut historique et 1,5 milliard d'abonnements payants en croissance à deux chiffres (conférence du 2 novembre 2026). Le coût de sortie (photos, messages, montres, applications payées) est élevé",
+    "Marge d'exploitation de 33,0 % sur l'exercice 2026 pour un fabricant de matériel, contre des marges d'exploitation à un chiffre chez Dell et HP : c'est la preuve chiffrée d'un pouvoir de prix",
+    "Marge brute des produits remontée de 36,3 % (2022) à 39,3 % (2026) malgré les droits de douane : la puce maison et le mix haut de gamme protègent la marge"
+   ],
+   "contre": [
+    "La barrière de la boutique d'applications est juridique autant que technique, et elle s'érode : commission interdite sur les achats par lien externe aux États-Unis depuis le 30 avril 2025, amende de 500 M€ et injonction de laisser les développeurs orienter vers l'extérieur dans l'Union européenne depuis le 23 avril 2025",
+    "Le retard en IA générative est assez net pour qu'Apple ait choisi le 12 janvier 2026 d'adosser Siri et ses modèles de base à Gemini de Google : sur la couche qui pourrait devenir l'interface principale, Apple est cliente et non maîtresse",
+    "Samsung et les fabricants chinois (Huawei en tête en Chine) occupent le haut de gamme Android ; la part d'Apple en Chine dépend de cycles de produits et de facteurs politiques"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Services à 76,2 % de marge brute sur l'exercice 2026 (93,9 Md$ de marge sur 123,3 Md$) : 25,7 % du chiffre d'affaires mais 40,2 % de la marge brute du groupe",
+    "Intensité capitalistique faible : investissements de 9,0 Md$, soit 1,9 % du chiffre d'affaires, parce que la fabrication est sous-traitée",
+    "Pouvoir de prix démontré : chiffre d'affaires de l'iPhone +21,2 % sur l'exercice 2026, avec des hausses de prix sur une partie de la gamme"
+   ],
+   "contre": [
+    "74,3 % du chiffre d'affaires reste de la vente ponctuelle de matériel, dépendante d'un cycle de renouvellement que les clients peuvent allonger",
+    "Une part non publiée mais importante de la marge des services vient de deux sources contestées en justice : la licence de recherche payée par Google et les commissions de la boutique d'applications",
+    "La recherche et développement a bondi de 32 % à 45,8 Md$ (9,6 % du chiffre d'affaires) à cause des coûts d'infrastructure, IA comprise (10-K 2026) : l'IA alourdit un modèle jusque-là très léger en charges fixes"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Succession préparée et annoncée cinq mois à l'avance (20 avril 2026) ; Tim Cook reste président exécutif, ce qui limite la rupture",
+    "Exécution : le trimestre de septembre 2026 sort à +11,7 % de chiffre d'affaires, record pour un trimestre de septembre, avec des services à un plus haut historique (communiqué et conférence du 2 novembre 2026)",
+    "Politique de retour à l'actionnaire constante et lisible : rachats et dividende relevé chaque année (0,27 $ par trimestre au 4e trimestre de l'exercice 2026, contre 0,26 $ un an plus tôt)"
+   ],
+   "contre": [
+    "Le 30 avril 2025, la juge de Californie du Nord a jugé qu'Apple avait violé l'injonction de 2021 « dans sa lettre et dans son esprit » et a transmis le dossier au procureur fédéral pour une éventuelle poursuite pénale d'un cadre pour faux témoignage : le respect des décisions de justice est un point faible documenté",
+    "La promesse de Siri personnalisée, annoncée en juin 2024 et repoussée en mars 2025, n'a été tenue qu'en septembre 2026 avec iOS 27, et grâce à un modèle de Google",
+    "La direction a abandonné le 2 novembre 2026 l'objectif de trésorerie nette nulle, qui servait de repère à l'allocation du capital ; la nouvelle règle n'est pas chiffrée"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Croissance entièrement organique : chiffre d'affaires +15,1 % et BPA +20,4 % sur l'exercice 2026, sans acquisition significative",
+    "Le BPA croît plus vite que le chiffre d'affaires grâce à la marge (+2,1 points de marge d'exploitation) et à la baisse du nombre d'actions (−1,9 % d'actions diluées moyennes)",
+    "Les services croissent chaque année entre 9 et 14 % depuis 2022, sans dépendre du cycle de l'iPhone"
+   ],
+   "contre": [
+    "Croissance concentrée et cyclique : l'iPhone (+44,5 Md$) et la Grande Chine (+18,0 Md$) expliquent l'essentiel des +62,7 Md$ de l'exercice, après un chiffre d'affaires quasi plat de 2022 à 2024 (394,3 puis 383,3 puis 391,0 Md$)",
+    "Sur cinq ans, le BPA n'a progressé que de 9,9 % par an (5,61 $ en 2021, 8,98 $ en 2026), dont environ 2 points par an viennent des rachats",
+    "Stocks multipliés par 2,5 en un an (5,7 à 14,5 Md$) et créances fournisseurs +20 % : achats anticipés de mémoire selon la direction, mais c'est du besoin en fonds de roulement qui gonfle plus vite que les ventes"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Marge brute 48,8 % et marge d'exploitation 33,0 % sur l'exercice 2026, en hausse continue depuis 2023 (marge d'exploitation 29,8 % en 2023, 31,5 % en 2024, 32,0 % en 2025)",
+    "Rendement du capital investi supérieur à 200 % sur capitaux propres moins trésorerie nette, et de 68 % même en ajoutant toute la dette brute aux capitaux propres, très loin d'un coût du capital de 8 % (calcul maison, détail dans les calculs)",
+    "Conversion du résultat en cash de 103 % sur l'exercice 2026 (136,1 Md$ de cash-flow libre pour 132,2 Md$ de résultat net)"
+   ],
+   "contre": [
+    "Marge brute annoncée à 45-46 % pour le 1er trimestre de l'exercice 2027, contre 48,8 % sur l'exercice 2026 et 47,9 % au 4e trimestre : la mémoire et l'infrastructure de Siri AI vont rogner la marge",
+    "La marge des produits de 2026 a été flattée par des remboursements de droits de douane (environ 1 point de marge brute au 4e trimestre et 0,05 $ de BPA) qui ne se répéteront pas",
+    "Le ROIC spectaculaire est en partie un effet comptable des rachats, qui ont réduit les capitaux propres : il mesure la légèreté du bilan autant que la qualité de l'exploitation"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Trésorerie nette de 56,8 Md$ au 26 septembre 2026 (136,9 Md$ de trésorerie et placements, 80,1 Md$ de dettes financières) : dette nette / EBITDA de −0,33",
+    "Cash-flow libre supérieur au résultat net (103 % en 2026, 88 % en 2025), aucune dépréciation de survaleur ni charge exceptionnelle récurrente",
+    "Dilution négative : actions diluées moyennes de 15 005 millions en 2025 à 14 720 millions en 2026 ; 14 532 millions en circulation au 23 octobre 2026"
+   ],
+   "contre": [
+    "Stocks de 14,5 Md$ contre 5,7 Md$ un an plus tôt (+154 %) et engagements d'achat de fabrication de 89,7 Md$, dont 82,7 Md$ à moins d'un an, en hausse de 33 Md$ entre juin et septembre 2026 : Apple a sécurisé sa mémoire au prix fort",
+    "Positions fiscales incertaines de 22,5 Md$ brut, dont 10,6 Md$ affecteraient le taux d'impôt si elles étaient reconnues (10-K 2026)",
+    "Rémunération en actions de 13,8 Md$, soit 10 % du cash-flow libre : une partie des rachats sert seulement à l'absorber"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Retour à l'actionnaire de 102,1 Md$ sur l'exercice 2026 (86,4 Md$ de rachats, 15,7 Md$ de dividendes), entièrement financé par le cash-flow libre de 136,1 Md$",
+    "Dividende couvert à près de neuf fois : 11,6 % du cash-flow libre",
+    "Recherche financée avant les rachats : 45,8 Md$ en 2026, +32 %, sans acquisition coûteuse ni survaleur à déprécier"
+   ],
+   "contre": [
+    "Rachats à un prix moyen d'environ 289 $ (297 millions d'actions pour 85,8 Md$), soit 32 fois le bénéfice de l'exercice : le rendement d'un rachat à ce multiple est d'environ 3 %",
+    "Nouveau programme de 100 Md$ autorisé le 30 avril 2026, plus 14,0 Md$ restant sur le précédent : la machine continue quel que soit le prix",
+    "Le choix de louer un modèle d'IA à Google plutôt que d'acheter ou de construire plus tôt peut se révéler coûteux si l'IA devient la couche d'accès principale"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Puces maison parmi les plus avancées du marché, gravées par TSMC ; la direction indique que la gamme passe progressivement au 2 nm (conférence du 2 novembre 2026)",
+    "Siri AI disponible depuis septembre 2026 avec iOS 27, iPadOS 27 et macOS 27, et intégrée au calcul sur l'appareil et au cloud privé",
+    "Recherche à 9,6 % du chiffre d'affaires, en hausse de 32 % : le budget suit l'enjeu"
+   ],
+   "contre": [
+    "La brique d'IA la plus visible repose sur Gemini de Google, selon la déclaration commune du 12 janvier 2026 : Apple n'a pas son propre modèle de pointe",
+    "Les licences acquises ont presque doublé (29,6 Md$ brut contre 16,1 Md$ un an plus tôt, selon une lecture secondaire du 10-K, à confirmer) sans que les concédants soient nommés",
+    "Aucune nouvelle catégorie n'a encore pris le relais de l'iPhone : le casque Vision Pro reste marginal et n'est pas ventilé"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Le jugement du 2 septembre 2025 dans l'affaire DOJ contre Google n'a pas interdit les paiements de Google pour la recherche par défaut ; Apple les défend en appel (mémoire d'amicus en novembre 2026)",
+    "Diversification de la fabrication engagée vers l'Inde, et capacités américaines de TSMC en Arizona",
+    "Le procès antitrust du ministère de la Justice (déposé le 21 mars 2024) n'a pas de date de procès, et des discussions de transaction ont été rapportées le 17 juillet 2026 (Bloomberg)"
+   ],
+   "contre": [
+    "Paiements de Google : 20 Md$ en 2022 selon les documents du procès (Bloomberg, 1er mai 2024). Le ministère de la Justice et Google ont fait appel ; plaidoiries devant la cour d'appel du district de Columbia en janvier 2027. Une infirmation pourrait interdire ces paiements, une perte de marge quasi pure",
+    "Commissions de la boutique d'applications : interdites aux États-Unis sur les achats par lien externe depuis avril 2025 (Cour suprême saisie le 30 juin 2026 sur le seul standard de l'outrage) ; amende DMA de 500 M€ et enquête article 6(4) sans décision finale en Europe ; procès du ministère de la Justice en cours",
+    "Géopolitique : chaîne de fabrication concentrée en Chine et dépendance à TSMC à Taïwan ; droits de douane (remboursements IEEPA après la décision de la Cour suprême du 20 février 2026, mais nouveaux droits au titre de la section 301 selon le 10-K) ; 17,2 % du chiffre d'affaires réalisé en Grande Chine"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Prévision du trimestre de décembre 2026 : chiffre d'affaires +7 à 10 %, « le meilleur trimestre de l'histoire de la société » selon le directeur financier",
+    "Croissance implicite exigée par le cours d'environ 5,3 % par an du cash-flow libre : atteignable pour une société dont les services croissent de 13 %",
+    "Catalyseurs datés : prévision de janvier 2027, appel Google en janvier 2027, décision de la Cour suprême dans l'affaire Epic attendue au plus tard fin juin 2027"
+   ],
+   "contre": [
+    "Le titre est à 2,5 % de son plus haut de 52 semaines (358,54 $), +28,5 % depuis le 1er janvier et +99,6 % sur cinq ans : les bonnes nouvelles sont dans le cours",
+    "Marge brute annoncée en baisse de près de 3 points au trimestre de décembre : les attentes de bénéfice des prochains trimestres sont exposées à la mémoire",
+    "Sur cinq ans, le multiple est passé d'environ 31 à 39 fois le bénéfice : le cours a crû de 14,8 % par an pour un BPA en hausse de 9,9 %"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2,
+   "conf": "élevée",
+   "pour": [
+    "La trésorerie nette de 56,8 Md$ ne pèse que 1,1 % de la capitalisation, mais le bilan n'ajoute aucun risque au multiple",
+    "Rendement du cash-flow libre de 2,7 %, supérieur à celui d'autres valeurs de qualité de taille comparable (1,7 % pour Intuitive Surgical dans notre fiche du 2026-12-08)",
+    "Rendement total pour l'actionnaire (rachats et dividende) d'environ 2,0 % par an au cours actuel"
+   ],
+   "contre": [
+    "38,9 fois le bénéfice des douze derniers mois (exercice 2026), contre 23,9 fois pour Microsoft, 14,1 fois pour Dell et 11,9 fois pour HP (PER comptables douze mois calculés par nous)",
+    "31,8 fois le résultat d'exploitation, au sommet d'une marge brute que la société annonce elle-même en baisse",
+    "PER rapporté à la croissance du BPA sur cinq ans (9,9 %) d'environ 3,9 : la prime ne se justifie que si la croissance de 2026 se prolonge"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Le scénario défavorable n'est pas une menace sur l'existence : même à 22 fois le bénéfice, la société resterait une rente de cash-flow",
+    "Les rachats d'environ 2 % du capital par an soutiennent mécaniquement le BPA dans tous les scénarios",
+    "Un succès de Siri AI et du cycle 2027 peut prolonger le renouvellement des iPhone au-delà de 2026"
+   ],
+   "contre": [
+    "Rendement attendu à 5 ans d'environ 2,8 % par an, dividende compris, une fois les trois scénarios pondérés : en dessous d'un rendement exigé de 8 %",
+    "Asymétrie défavorable à 12 mois : environ 0,7 (hausse plausible de 17 % contre baisse plausible de 24 %)",
+    "Tout le scénario central suppose une détente du multiple de 39 à 30 fois sur cinq ans, que la croissance du BPA compense à peine"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "5 078 Md$",
+   "349,46 $ (clôture relevée par notre pipeline le 2026-12-07) × 14 532,182 millions d'actions en circulation au 23 octobre 2026 (page de garde du 10-K de l'exercice 2026)."
+  ],
+  [
+   "Trésorerie nette",
+   "56,8 Md$",
+   "Trésorerie 36 305 + titres de placement courants 20 417 + non courants 80 213 = 136 935 M$ ; moins billets de trésorerie 1 997 + dette à terme courante 9 906 + non courante 68 208 = 80 111 M$. Bilan au 26 septembre 2026 (8-K du 30 octobre 2026). Dettes locatives exclues."
+  ],
+  [
+   "Valeur d'entreprise",
+   "5 022 Md$",
+   "5 078,4 − 56,8 Md$ de trésorerie nette."
+  ],
+  [
+   "PER comptable, douze mois glissants",
+   "38,9 fois",
+   "349,46 / 8,98 $ de BPA dilué de l'exercice 2026 (clos le 26 septembre 2026). L'exercice venant de se clore, les douze mois glissants sont l'exercice lui-même. Apple ne publie pas de BPA ajusté : un seul PER."
+  ],
+  [
+   "VE / résultat d'exploitation (EBIT), exercice 2026",
+   "31,8 fois",
+   "5 021,6 Md$ / 158,063 Md$ de résultat d'exploitation comptable de l'exercice 2026."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "2,68 %",
+   "Cash-flow libre = 145 097 M$ de flux d'exploitation − 9 041 M$ d'investissements corporels = 136 056 M$ (exercice 2026) / 5 078,4 Md$."
+  ],
+  [
+   "Conversion du résultat en cash",
+   "103 %",
+   "136 056 / 132 175 M$ de résultat net. Exercice 2025 : 98 767 / 112 010 = 88 %."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "−0,33",
+   "EBITDA = 158 063 + 13 423 d'amortissements = 171 486 M$ ; dette nette −56 824 M$ (trésorerie nette)."
+  ],
+  [
+   "ROIC − coût du capital",
+   "+229 points (ou +60 points en base large)",
+   "Résultat d'exploitation 158 063 × (1 − 17,0 % de taux d'impôt effectif publié) = 131 192 M$. Capital investi = capitaux propres 112 093 − trésorerie nette 56 824 = 55 269 M$ → ROIC 237 %. Base large, capitaux propres + dette brute 80 111 = 192 204 M$ → 68 %. Coût du capital 8 %. Le chiffre étroit est gonflé par des capitaux propres réduits par les rachats."
+  ],
+  [
+   "Croissance implicite du cash-flow libre",
+   "5,3 % par an",
+   "8 % − 2,68 %."
+  ],
+  [
+   "Marges brutes par activité sur cinq ans",
+   "Services 71,7 → 76,2 % ; produits 36,3 → 39,3 %",
+   "Services : 71,7 % (2022), 70,8 % (2023), 73,9 % (2024), 75,4 % (2025), 76,2 % (2026). Produits : 36,3 %, 36,5 %, 37,2 %, 36,8 %, 39,3 %. 2023 à 2026 relevés dans les 10-K 2025 et 2026 ; 2022 dans le 10-K 2022, non relu dans cette passe."
+  ],
+  [
+   "Part de l'iPhone et des services",
+   "53,1 % et 25,7 % du CA ; services 40,2 % de la marge brute",
+   "iPhone 254 098 / 478 834 ; services 123 301 / 478 834 ; marge des services (123 301 − 29 358) / 233 602 de marge brute totale. Part de l'iPhone : 52,3 % en 2023, 51,4 % en 2024, 50,4 % en 2025."
+  ],
+  [
+   "Part de la Grande Chine",
+   "17,2 %",
+   "82 378 / 478 834 M$ (Chine continentale, Hong Kong, Taïwan). 18,9 % en 2023, 17,1 % en 2024, 15,5 % en 2025. Marge d'exploitation du segment 42,9 % (35 326 / 82 378), comparable aux Amériques (43,4 %) et à l'Europe (45,5 %)."
+  ],
+  [
+   "Dilution",
+   "−1,9 %",
+   "Actions diluées moyennes 14 720,3 millions (2026) contre 15 004,7 millions (2025). Rachats de 297 millions d'actions pour 85,8 Md$, prix moyen ≈ 289 $."
+  ],
+  [
+   "Rendement total pour l'actionnaire",
+   "2,0 %",
+   "(86 390 de rachats + 15 721 de dividendes) / 5 078 416 M$. Rendement du dividende seul : 4 × 0,27 $ / 349,46 = 0,31 %."
+  ],
+  [
+   "PER des pairs, douze mois glissants (calcul maison)",
+   "MSFT 23,9 ; DELL 14,1 ; HPQ 11,9",
+   "Microsoft : BPA comptable 19,15 $ = exercice 2026 (clos fin juin) 17,95 + 1er trimestre 2027 4,92 − 1er trimestre 2026 3,72 ; cours 458,57 $ (hors effets OpenAI : 18,04 $, 25,4 fois). Dell : 23,72 $ = exercice 2026 (clos fin janvier) 8,68 + neuf mois 2027 20,38 − neuf mois 2026 5,34 ; cours 334,14 $ (non-GAAP 25,18 $, 13,3 fois). HP Inc. : exercice 2026 clos le 31 octobre, 2,62 $ ; cours 31,23 $ (non-GAAP 3,33 $, 9,4 fois). Cours : clôtures du pipeline au 2026-12-07. Samsung cité sans calcul (non coté aux États-Unis)."
+  ],
+  [
+   "PER il y a cinq ans",
+   "environ 31 fois",
+   "Cours il y a cinq ans ≈ 349,46 / 1,996 = 175,1 $ (performance de +99,6 % relevée par le pipeline) / 5,61 $ de BPA de l'exercice 2021. Approximation : le BPA des douze mois à cette date n'est pas exactement celui de l'exercice."
+  ],
+  [
+   "Croissance annuelle du BPA sur cinq ans",
+   "9,9 %",
+   "(8,98 / 5,61)^(1/5) − 1. BPA 2021 tiré du 10-K de l'exercice 2021, non relu dans cette passe."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 2,8 % par an",
+   "Rendement = (1 + croissance du BPA) × (PER cible / 38,9)^(1/5) − 1 + 0,31 % de dividende. Favorable 25 % : BPA +12 %/an, PER 36 → +10,6 %/an. Central 50 % : BPA +9 %/an, PER 30 → +3,8 %/an. Défavorable 25 % : BPA +4 %/an, PER 22 → −6,9 %/an."
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "environ 0,7",
+   "Hausse du scénario favorable (vers 410 $, +17,3 %) rapportée à la baisse du défavorable (vers 265 $, −24,2 %)."
+  ],
+  [
+   "Distance au plus haut de 52 semaines",
+   "−2,5 %",
+   "349,46 / 358,54 − 1. Plus haut et plus bas (246,63 $) relevés sur nos propres clôtures."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "La hausse des prix et les stocks de mémoire achetés à l'avance limitent la baisse de marge, Siri AI relance le renouvellement des iPhone, la Grande Chine reste en croissance et la cour d'appel confirme les paiements de Google : BPA de l'exercice 2027 vers 10,3 $, multiple tenu à 38-40 fois, vers 400-420 $."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance du chiffre d'affaires de 6 à 9 % sur l'exercice 2027, marge brute ramenée vers 46-47 %, BPA vers 9,6-9,8 $ grâce aux rachats, multiple ramené vers 34-36 fois : 330-360 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "La mémoire pèse plus longtemps que prévu, la Chine se retourne comme en 2023-2025, ou la cour d'appel interdit les paiements de Google pour la recherche : BPA plat vers 9,0 $ et multiple ramené vers 28-30 fois, soit 250-275 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Les services dépassent le tiers du chiffre d'affaires, l'IA devient une raison de renouveler l'appareil, les paiements de Google et les commissions survivent pour l'essentiel : BPA +12 % par an, multiple 36 fois, environ +10,6 % par an."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Chiffre d'affaires +5 à 6 % par an, marge stable, rachats de 2 % par an, érosion progressive des commissions : BPA +9 % par an, multiple ramené vers 30 fois, environ +3,8 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Interdiction des paiements de Google, commission réduite partout par la réglementation, perte de part en Chine et cycle iPhone plat : BPA +4 % par an, multiple 22 fois comme en 2019-2020, environ −6,9 % par an."
+  }
+ ],
+ "risques": [
+  "Interdiction des paiements de Google pour la recherche par défaut (20 Md$ en 2022) si la cour d'appel du district de Columbia infirme les remèdes de septembre 2025 : plaidoiries en janvier 2027.",
+  "Érosion réglementaire de la commission de la boutique d'applications : Epic aux États-Unis (Cour suprême), DMA en Europe (amende de 500 M€, enquête article 6(4)), procès du ministère de la Justice.",
+  "Mémoire : prix « inédit » selon le directeur général, marge brute annoncée à 45-46 % au trimestre de décembre 2026 contre 48,8 % sur l'exercice, stocks multipliés par 2,5.",
+  "Concentration géopolitique : assemblage principalement en Chine, puces chez TSMC à Taïwan, 17,2 % du chiffre d'affaires en Grande Chine.",
+  "Prix payé : 38,9 fois un bénéfice de haut de cycle iPhone ; une simple normalisation du multiple vers 30 fois coûterait environ 23 %.",
+  "Dépendance à Google pour la couche d'IA de Siri : fournisseur et concurrent à la fois."
+ ],
+ "changer": "Vers le haut : marge brute du trimestre de décembre tenue au haut de la fourchette (46 %) et annoncée en remontée pour mars ; croissance des services au-dessus de 12 % ; confirmation en appel des paiements de Google ; décision de la Cour suprême favorable à Apple dans l'affaire Epic ; repli du cours vers 30 fois le bénéfice (environ 270 $) sans dégradation des fondamentaux. Vers le bas : marge brute sous 45 % ; chiffre d'affaires de la Grande Chine de nouveau en baisse sur deux trimestres ; interdiction des paiements de Google ; extension de l'interdiction de commission à d'autres pays ; services sous 8 % de croissance.",
+ "faits": [
+  {
+   "d": "2025-04-30",
+   "t": "Le tribunal de Californie du Nord déclare Apple en outrage civil à l'injonction de 2021 dans l'affaire Epic, interdit toute commission sur les achats par lien externe aux États-Unis et transmet le dossier au procureur fédéral. La cour d'appel du 9e circuit confirme l'outrage le 11 décembre 2025 tout en annulant l'interdiction totale de commission ; la Cour suprême accepte le 30 juin 2026 d'examiner le standard de l'outrage."
+  },
+  {
+   "d": "2025-09-02",
+   "t": "Remèdes du tribunal du district de Columbia dans l'affaire DOJ contre Google : les paiements de Google pour la distribution de la recherche ne sont pas interdits. Le ministère de la Justice et Google font appel ; Apple défend les paiements en novembre 2026 ; plaidoiries en janvier 2027."
+  },
+  {
+   "d": "2026-01-12",
+   "t": "Déclaration commune de Google et d'Apple : les modèles Gemini et le cloud de Google serviront de base à la prochaine génération des modèles d'Apple et à Siri, dans un accord pluriannuel."
+  },
+  {
+   "d": "2026-04-20",
+   "t": "Annonce de la succession : John Ternus directeur général au 1er septembre 2026, Tim Cook président exécutif du conseil. Le 30 avril 2026, nouveau programme de rachats de 100 Md$ (10-K 2026) ; le dividende trimestriel passe de 0,26 à 0,27 $ au printemps."
+  },
+  {
+   "d": "2026-07-17",
+   "t": "Bloomberg rapporte des discussions de transaction, à un stade précoce, entre Apple et le ministère de la Justice dans le procès antitrust de mars 2024 ; aucune date de procès fixée."
+  },
+  {
+   "d": "2026-09",
+   "t": "Siri AI disponible avec iOS 27, iPadOS 27 et macOS 27."
+  },
+  {
+   "d": "2026-10-30",
+   "t": "Exercice 2026 : chiffre d'affaires 478 834 M$ (+15,1 %), iPhone 254 098 M$ (+21,2 %), services 123 301 M$ (+13,0 %), Grande Chine 82 378 M$ (+28,0 %), marge brute 48,8 %, résultat d'exploitation 158 063 M$, résultat net 132 175 M$, BPA dilué 8,98 $ (+20,4 %), flux d'exploitation 145 097 M$. 4e trimestre : chiffre d'affaires 114 477 M$ (+11,7 %), BPA 2,10 $."
+  },
+  {
+   "d": "2026-11-02",
+   "t": "Conférence de résultats : prévision du trimestre de décembre de +7 à 10 % de chiffre d'affaires, services +8 à 9 %, marge brute 45 à 46 %, charges d'exploitation 20,4 à 20,8 Md$. Prix de la mémoire « inédit » selon John Ternus ; engagements d'achat de fabrication en hausse de 33 Md$ en un trimestre ; abandon de l'objectif de trésorerie nette nulle. 10-K déposé le 3 novembre 2026."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Plaidoiries devant la cour d'appel du district de Columbia dans l'affaire DOJ contre Google (paiements pour la recherche par défaut)"
+  },
+  {
+   "d": "2027-01",
+   "t": "Résultats du 1er trimestre de l'exercice 2027 (trimestre de décembre) : effet réel de la mémoire sur la marge brute (date exacte à confirmer, habituellement fin janvier)"
+  },
+  {
+   "d": "2027-02",
+   "t": "Assemblée générale annuelle (date à confirmer)"
+  },
+  {
+   "d": "2027-06",
+   "t": "Décision de la Cour suprême dans Apple contre Epic Games attendue au plus tard à la fin de la session, fin juin 2027 (date de l'audience à confirmer) ; WWDC début juin"
+  }
+ ],
+ "niveaux": "349,46 $ au 7 décembre 2026, soit −2,5 % sous le plus haut de 52 semaines de 358,54 $ et +41,7 % au-dessus du plus bas de 246,63 $ (nos clôtures). +28,5 % depuis le 1er janvier, +25,4 % sur un an, +99,6 % sur cinq ans. Repères calculés par nous sur le BPA de l'exercice 2026 (8,98 $) : 25 fois ≈ 225 $ ; 30 fois ≈ 269 $ ; 35 fois ≈ 314 $. Un rendement du cash-flow libre de 3,5 % correspondrait à environ 267 $.",
+ "dividende": "Dividende trimestriel de 0,27 $ (0,26 $ un an plus tôt ; hausse au printemps 2026, date exacte à confirmer), versé le 16 novembre 2026 pour les détenteurs inscrits au 12 novembre. Rendement d'environ 0,31 % au cours actuel. 15,7 Md$ versés sur l'exercice 2026, soit 11,6 % du cash-flow libre. L'essentiel du retour passe par les rachats (86,4 Md$ sur l'exercice).",
+ "acces": "Nasdaq, en dollars, société américaine : non éligible au PEA, détention en compte-titres ordinaire. Retenue à la source américaine de 30 % sur le dividende, ramenée à 15 % avec le formulaire W-8BEN pour un résident d'un pays ayant une convention fiscale avec les États-Unis (cas de la France) ; à vérifier auprès du courtier. Le dividende est trop faible (0,31 %) pour que la question pèse. Exposition au dollar intégrale.",
+ "sensibilites": {
+  "cycle de renouvellement des smartphones": 2,
+  "prix de la mémoire": -2,
+  "droits de douane": -1,
+  "dollar": -1,
+  "taux d'intérêt": -1,
+  "tensions Chine–États-Unis et Taïwan": -2,
+  "réglementation des boutiques d'applications": -2,
+  "paiements de Google pour la recherche": 1,
+  "IA générative": 1,
+  "consommation des ménages": 1
+ },
+ "liens": [
+  [
+   "TSM",
+   "fournisseur des puces A et M (fondeur de fait unique)"
+  ],
+  [
+   "GOOGL",
+   "payeur de la licence de recherche et fournisseur de Gemini pour Siri"
+  ],
+  [
+   "MSFT",
+   "pair d'écosystème (PER douze mois 23,9 fois)"
+  ],
+  [
+   "DELL",
+   "pair du maillon matériel informatique (14,1 fois)"
+  ],
+  [
+   "HPQ",
+   "pair du maillon matériel informatique (11,9 fois)"
+  ],
+  [
+   "005930.KS",
+   "Samsung : premier concurrent en smartphones et fournisseur de mémoire (cité, non calculé)"
+  ],
+  [
+   "AVGO",
+   "fournisseur de composants radio et sans fil"
+  ]
+ ],
+ "averifier": [
+  "Aucune couche sectorielle pour le maillon « materiel-info » : méthode générale appliquée ; la couche semi-conducteurs n'a servi que pour l'appréciation du risque TSMC / Taïwan (pilier 12)",
+  "Pas de médiane de maillon (l'étage 1 n'a pas encore tourné) : comparaison faite sur trois pairs dont nous avons calculé le PER (MSFT, DELL, HPQ) ; Samsung non calculé",
+  "Montant actuel des paiements de Google : le dernier chiffre public date de 2022 (20 Md$) ; Apple ne le publie pas",
+  "Part d'Apple dans le chiffre d'affaires de TSMC et part de la production d'iPhone en Inde (environ 25 % selon Bloomberg, mars 2026) : chiffres de presse, non publiés par Apple",
+  "Licences acquises de 29,6 Md$ brut (contre 16,1 Md$) : relevé sur une lecture secondaire du 10-K, à confirmer dans la note des immobilisations incorporelles",
+  "Marges brutes par activité de l'exercice 2022 et BPA de l'exercice 2021 : tirés des 10-K correspondants, non relus dans cette passe",
+  "Dettes locatives non relevées : exclues de la dette nette",
+  "Date d'audience de la Cour suprême dans Apple contre Epic Games et date des résultats de janvier 2027",
+  "Les dépôts de la SEC (data.sec.gov et l'index EDGAR du 10-K 2026) n'ont pas pu être ouverts directement : le 10-K a été lu dans sa version déposée publiée sur le site investisseurs d'Apple, le 8-K sur sec.gov"
+ ],
+ "sources": [
+  "Apple, communiqué de résultats du 4e trimestre et de l'exercice 2026, pièce 99.1 du 8-K (sec.gov), trimestre clos le 26 septembre 2026 (comptes, bilan, flux, ventilations)",
+  "Apple, 10-K de l'exercice 2026, version déposée publiée sur le site investisseurs (actions au 23 octobre 2026, salariés, risques, procédures, segments, rachats, dette, engagements d'achat, positions fiscales)",
+  "Apple, 10-K de l'exercice 2025 (sec.gov, déposé le 31 octobre 2025) : séries 2023-2025",
+  "Compte rendu de la conférence de résultats du 2 novembre 2026 (Six Colors) : prévision du trimestre de décembre, mémoire, appareils actifs, abonnements",
+  "Déclaration commune de Google et d'Apple, 12 janvier 2026 (blog.google)",
+  "Fortune, avril 2026 : annonce de la succession à la direction générale",
+  "IPWatchdog, 30 juin 2026 : historique de l'affaire Epic et saisine de la Cour suprême",
+  "Bloomberg, 1er mai 2024 : paiements de Google à Apple de 20 Md$ en 2022 ; Bloomberg Law, 17 juillet 2026 : discussions de transaction avec le ministère de la Justice ; Bloomberg, mars 2026 : un quart des iPhone assemblés en Inde",
+  "PYMNTS, 4 novembre 2026 : mémoire d'Apple dans l'appel DOJ contre Google, plaidoiries en janvier 2027",
+  "Microsoft, communiqués de résultats du 29 juillet 2026 et du 28 octobre 2026 ; Dell Technologies, pièces 99.1 des 8-K du 26 février 2026 et de novembre 2026 ; HP Inc., pièce 99.1 du 8-K du 24 novembre 2026 (BPA des pairs)",
+  "Cours relevés par le pipeline Invest Outlook le 2026-12-07"
+ ],
+ "depuis_la_derniere_fiche": "première fiche",
+ "series10": {
+  "unit": "Md$",
+  "note": "Exercices clos fin septembre, en milliards de dollars. Marge = résultat d'exploitation comptable / chiffre d'affaires. Cash-flow libre = flux d'exploitation − investissements corporels, calculé par nous. Dividende déclaré par action au titre de l'exercice. 2023 à 2026 relevés dans les 10-K 2025 et 2026 ; séries antérieures non relevées dans cette passe.",
+  "rows": [
+   {
+    "y": 2023,
+    "ca": 383.3,
+    "mop": 29.8,
+    "rn": 97.0,
+    "fcf": 99.6,
+    "div": 0.94
+   },
+   {
+    "y": 2024,
+    "ca": 391.0,
+    "mop": 31.5,
+    "rn": 93.7,
+    "fcf": 108.8,
+    "div": 0.98
+   },
+   {
+    "y": 2025,
+    "ca": 416.2,
+    "mop": 32.0,
+    "rn": 112.0,
+    "fcf": 98.8,
+    "div": 1.02
+   },
+   {
+    "y": 2026,
+    "ca": 478.8,
+    "mop": 33.0,
+    "rn": 132.2,
+    "fcf": 136.1,
+    "div": 1.06
+   }
+  ]
+ }
+}
