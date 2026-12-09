@@ -93,7 +93,7 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   valeur → `data/market.json` (performances, embarqué) et `docs/charts/<valeur>.json` (graphique de cours, chargé à la
   demande ; secours : 52 clôtures hebdomadaires embarquées). Ajouter une catégorie = créer son fichier et passer son
   statut à « pilote » ; le push relance la collecte. Top et flop = calculés parmi les sociétés de la catégorie.
-  Insights et paniers : revus à la main, au plus une fois par mois. Logos : favicon du domaine, initiales en secours.
+  Insights et paniers : revus à la main, au plus une fois par mois. Logos : vérifiés (`docs/logos`, voir plus bas), initiales sinon.
 - `#/suivi` : listes personnelles (Long terme, Court terme, Dividendes, ou créées) dans `io-lists` (navigateur
   uniquement) : valeur, date et cours d'ajout. On ajoute depuis la fiche d'une valeur ou par saisie dans la liste.
 - Fiche d'une valeur (fenêtre `openChart`, lien direct `#/marche/<cat>/<valeur>`) : description française (`desc` du
@@ -200,11 +200,32 @@ jour même). Voir `ios/README.md` (installation, onglets, import du portefeuille
   `secteurs.json` (médiane des performances par période, indice équipondéré hebdomadaire sur 3 ans, performances par
   valeur). Graphiques et analyses complètes lus à la demande dans `docs/charts/` et `docs/fiches/`. On corrige le
   script, jamais le JSON. 10 ans par secteur : pas d'historique collecté (fetch_market garde 3,5 ans hebdomadaires).
-- Privé : portefeuille (export CSV Trade Republic importé dans l'app, fichier local) et listes (UserDefaults
-  `io-lists`) ne quittent jamais le téléphone. Cours en direct : Yahoo `v8/finance/chart`, appelé depuis le téléphone.
-- News : `fetch_news.py` couvre aussi la veille, les sociétés analysées, les actions des fiches produits et cinq sujets
-  de marché (`MARCHE`, tickers `_bourse`, `_taux`…) ; champ `top` = à la une ; `check_alerts.py` envoie chaque soir une
+- Privé : portefeuille (export CSV Trade Republic importé dans l'app, fichier local). Cours en direct : Yahoo
+  `v8/finance/chart`, appelé depuis le téléphone.
+- Listes de suivi communes au site et à l'app : fichier `listes.json` {updated, lists} du dépôt GitHub PRIVÉ
+  `EmileviardotFO/invest-prive` (à créer par Emile), lu et écrit par l'API contents avec un jeton personnel à droits
+  limités à ce dépôt (Contents : lecture et écriture), gardé dans le navigateur (`io-sync-token`) et dans le trousseau
+  de l'iPhone. Dernière modification gagnante (`io-lists-updated`, ISO avec millisecondes) ; la première
+  synchronisation d'un appareil fusionne (rien n'est perdu). Code : `syncLists` dans `docs/index.html`,
+  `ios/…/Model/Sync.swift` et `Store.syncLists`. Le même dépôt privé recevra les transactions Trade Republic.
+- News : `fetch_news.py` couvre la veille, les sociétés analysées, les actions des fiches produits (presse française
+  pour les sociétés françaises, anglophone pour les autres) et `MARCHE` = un sujet par catégorie de la page Marchés
+  (Google Actualités États-Unis en anglais, plus la Bourse de Paris) ; champ `cat` = catégorie (filtre de l'onglet News,
+  calculé par `build_app.py` pour les sociétés), `top` = à la une ; `check_alerts.py` envoie chaque soir une
   notification ntfy récapitulant les titres à la une pas encore envoyés.
+- Logos : `scripts/fetch_logos.py` (workflow `logos.yml`, le 3 du mois, à la demande, et à chaque modification de
+  `data/logos_overrides.json`) prend l'icône sur le SITE OFFICIEL déclaré par la société (sinon l'icône relevée par
+  Google sur ce domaine précis, jamais l'icône générique), vérifie que le domaine correspond au nom, que l'image est
+  lisible et non vide, la recadre et l'écrit dans `docs/logos/<valeur>.png` ; `data/logos.json` garde le statut
+  (ok / nom≠domaine / image refusée / exclu). Seuls les « ok » s'affichent (site et app), sinon les initiales. Revue
+  visuelle du 2026-12-09 sur planches (999 logos) ; `logos_overrides.json` confirme les domaines écartés à tort et exclut
+  contrats à terme et fonds au site de leur gérant.
+- Fiche de l'app : cours 1M, 6M, 3A (hebdomadaire puis quotidien), Max (mensuel depuis la cotation : champ `mx` des
+  fichiers `docs/charts/`, avec `dv` = dividendes versés par mois et `lat` = date de relecture, écrits par
+  `fetch_market.py` au plus une fois par mois, `LONG_BUDGET` valeurs par passage) ; dividende calculé par nous
+  (rendement 12 mois, versements par année en barres, croissance 5 ans), chiffres de la société, objectifs des analystes,
+  comptes annuels, détenteurs, histoire (champ `info`, Yahoo et SEC). « Creuser avec Claude » adapte la demande à la
+  classe du fichier (pépite, émergente, leader, piège) et au maillon (`Store.classContext`).
 - Liens profonds : `investoutlook://v/<valeur>`, `secteur/<id>`, `valeurs`, `news` (à utiliser dans les notifications
   ntfy une fois l'app installée ; elles pointent encore vers le site).
 - Code écrit sans pouvoir compiler (pas de Xcode dans l'environnement de Claude) : erreurs de compilation à corriger

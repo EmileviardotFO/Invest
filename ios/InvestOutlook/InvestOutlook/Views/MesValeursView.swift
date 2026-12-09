@@ -237,6 +237,7 @@ struct FollowView: View {
     @State private var adding: String?
     @State private var newList = false
     @State private var newName = ""
+    @State private var token = ""
 
     var body: some View {
         List {
@@ -267,8 +268,21 @@ struct FollowView: View {
             }
             Section {
                 Button { newList = true } label: { Label("Nouvelle liste", systemImage: "folder.badge.plus") }
+            }
+            Section {
+                SecureField("Jeton GitHub (github_pat_…)", text: $token)
+                    .textInputAutocapitalization(.never).autocorrectionDisabled()
+                Button {
+                    store.setToken(token)
+                    token = ""
+                } label: { Label(store.syncToken == nil ? "Enregistrer et synchroniser" : "Remplacer le jeton", systemImage: "key") }
+                Button { Task { await store.syncLists() } } label: { Label("Synchroniser maintenant", systemImage: "arrow.triangle.2.circlepath") }
+                    .disabled(store.syncToken == nil)
+                if !store.syncStatus.isEmpty { Text(store.syncStatus).font(.caption).foregroundStyle(Color.sec) }
+            } header: {
+                Text("Synchronisation avec le site")
             } footer: {
-                Text("Listes gardées dans le téléphone. Pour que le robot t'envoie les alertes de mouvement sur ces valeurs, envoie-les à Claude pour mettre à jour la liste de veille du dépôt.")
+                Text("Mêmes listes que la page Suivi du site, via le dépôt privé invest-prive. Le jeton reste dans le trousseau du téléphone.")
             }
         }
         .listStyle(.insetGrouped)
@@ -276,6 +290,7 @@ struct FollowView: View {
         .sheet(item: Binding(get: { adding.map { SheetID(id: $0) } }, set: { adding = $0?.id })) { s in
             AddToListSheet(listID: s.id)
         }
+        .refreshable { await store.syncLists() }
         .alert("Nouvelle liste", isPresented: $newList) {
             TextField("Ex. Défense, À creuser", text: $newName)
             Button("Créer") { if !newName.trimmingCharacters(in: .whitespaces).isEmpty { _ = store.addList(newName) }; newName = "" }

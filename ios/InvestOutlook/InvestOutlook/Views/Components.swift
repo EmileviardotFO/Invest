@@ -79,27 +79,32 @@ struct Chip: View {
     }
 }
 
+/// Logo vérifié (docs/logos, pris sur le site officiel et contrôlé par scripts/fetch_logos.py), sinon initiales.
+/// Jamais de logo deviné ou générique.
 struct Logo: View {
+    @EnvironmentObject var store: Store
     var item: Item
-    var domain: String?
+    var domain: String? = nil
     var size: CGFloat = 34
 
     var initials: String {
         String((item.sym.isEmpty ? item.name : item.sym).filter { $0.isLetter || $0.isNumber }.prefix(3)).uppercased()
     }
 
+    var url: URL? {
+        guard store.core.logos.contains(item.tk) else { return nil }
+        let f = String(item.tk.map { $0.isLetter || $0.isNumber ? $0 : "_" })
+        return Store.base.appendingPathComponent("logos/\(f).png")
+    }
+
     var body: some View {
-        let dom = (domain ?? item.domain)?
-            .replacingOccurrences(of: "https://", with: "")
-            .replacingOccurrences(of: "http://", with: "")
-            .split(separator: "/").first.map(String.init)
         ZStack {
             RoundedRectangle(cornerRadius: size * 0.27).fill(Color.white)
             RoundedRectangle(cornerRadius: size * 0.27).stroke(Color.rule)
-            if let dom = dom, let url = URL(string: "https://www.google.com/s2/favicons?domain=\(dom)&sz=64") {
+            if let url = url {
                 AsyncImage(url: url) { phase in
                     if let img = phase.image {
-                        img.resizable().scaledToFit().padding(size * 0.12)
+                        img.resizable().scaledToFit().padding(size * 0.1)
                     } else {
                         Text(initials).font(.system(size: size * 0.3, weight: .heavy)).foregroundStyle(Color.deep)
                     }
@@ -109,6 +114,7 @@ struct Logo: View {
             }
         }
         .frame(width: size, height: size)
+        .clipShape(RoundedRectangle(cornerRadius: size * 0.27))
     }
 }
 

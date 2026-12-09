@@ -9,7 +9,7 @@ struct ValeurView: View {
 
     @State private var chart: JSON?
     @State private var fiche: JSON?
-    @State private var span = "1A"
+    @State private var span = "6M"
     @State private var selected: Date?
     @State private var copied = false
 
@@ -18,15 +18,36 @@ struct ValeurView: View {
         var v: Double
     }
 
-    var points: [Pt] {
-        guard let c = chart else { return [] }
-        let (ds, cs): ([JSON], [JSON]) = span == "3A" ? (c["wd"].arr, c["wc"].arr) : (c["d"].arr, c["c"].arr)
-        let n = ["1M": 22, "6M": 126, "1A": 252, "3A": 100_000][span] ?? 252
+    func series(_ ds: [JSON], _ cs: [JSON]) -> [Pt] {
         var out: [Pt] = []
         for (k, d) in ds.enumerated() {
             if let date = Fmt.parse(d.str), k < cs.count, let v = cs[k].dbl { out.append(Pt(d: date, v: v)) }
         }
-        return Array(out.suffix(n))
+        return out
+    }
+
+    /// 1M et 6M : clôtures quotidiennes ; 3A : hebdomadaires puis quotidiennes ; Max : mensuelles depuis la cotation.
+    var points: [Pt] {
+        guard let c = chart else { return [] }
+        let daily = series(c["d"].arr, c["c"].arr)
+        let weekly = series(c["wd"].arr, c["wc"].arr)
+        switch span {
+        case "1M":
+            return Array(daily.suffix(22))
+        case "6M":
+            return Array(daily.suffix(126))
+        case "3A":
+            let all = weekly + daily
+            guard let end = all.last?.d, let cut = Calendar.current.date(byAdding: .year, value: -3, to: end) else { return all }
+            return all.filter { $0.d >= cut }
+        default:
+            let mx: [Pt] = c["mx"].arr.compactMap { r in
+                guard let ym = r[0].str, let d = Fmt.parse(ym + "-01"), let v = r[1].dbl else { return nil }
+                return Pt(d: d, v: v)
+            }
+            guard let last = mx.last?.d, mx.count > 12 else { return weekly + daily }
+            return mx + daily.filter { $0.d > last }
+        }
     }
 
     var body: some View {
@@ -50,8 +71,13 @@ struct ValeurView: View {
                 if let a = a { analysisCard(a) }
                 if let f = fiche, !f["notes"].isNull || !f["series10"].isNull { FullAnalysis(f: f) }
                 if let q = q { perfCard(q) }
+                dividendCard(q)
                 if let r = row, !r.ratios.isEmpty { ratiosCard(r) }
+                keyFactsCard(q)
+                analystsCard(q)
+                accountsCard()
                 aboutCard(it)
+                holdersCard()
                 newsCard()
                 Card {
                     CardTitle(title: "Aller plus loin")
@@ -126,7 +152,7 @@ struct ValeurView: View {
                 ProgressView().frame(maxWidth: .infinity, minHeight: 120)
             }
             Picker("Période", selection: $span) {
-                ForEach(["1M", "6M", "1A", "3A"], id: \.self) { Text($0).tag($0) }
+                ForEach(["1M", "6M", "3A", "Max"], id: \.self) { Text($0).tag($0) }
             }
             .pickerStyle(.segmented)
         }
@@ -208,14 +234,230 @@ struct ValeurView: View {
 
     // MARK: Présentation et presse
 
+    var info: JSON { chart?["info"] ?? .null }
+
+    static func tsDate(_ x: Double?, ms: Bool = false) -> String? {
+        guard let x = x, x > 0 else { return nil }
+        let d = Date(timeIntervalSince1970: ms ? x / 1000 : x)
+        return Fmt.date(Fmt.isoDay.string(from: d))
+    }
+
+    // MARK: Dividendes (calculés par nous sur les versements relevés ; part du bénéfice : Yahoo)
+
+    struct DivStats {
+        var dv: [(ym: String, v: Double)] = []
+        var ttm: Double = 0
+        var yld: Double?
+        var byYear: [Int: Double] = [:]
+        var years: [Int] = []
+        var cagr: Double?
+        var thisYear = 0
+    }
+
+    func divStats(_ q: Quote?) -> DivStats {
+        var st = DivStats()
+        st.dv = (chart?["dv"].arr ?? []).compactMap { r in
+            guard let ym = r[0].str, let v = r[1].dbl, v > 0 else { return nil }
+            return (ym: ym, v: v)
+        }
+        let now = Date()
+        let cut = String(Fmt.isoDay.string(from: Calendar.current.date(byAdding: .month, value: -12, to: now) ?? now).prefix(7))
+        st.ttm = st.dv.filter { $0.ym > cut }.reduce(0) { $0 + $1.v }
+        let price = q?.last ?? store.lastPrice(tk)?.0
+        if st.ttm > 0, let p = price, p > 0 { st.yld = st.ttm / p * 100 }
+        st.thisYear = Calendar.current.component(.year, from: now)
+        for d in st.dv {
+            if let y = Int(d.ym.prefix(4)) { st.byYear[y, default: 0] += d.v }
+        }
+        st.years = st.byYear.keys.sorted().filter { $0 >= st.thisYear - 10 }
+        let full = st.years.filter { $0 < st.thisYear }
+        if let l = full.last, full.contains(l - 5), let a = st.byYear[l - 5], let b = st.byYear[l], a > 0, b > 0 {
+            st.cagr = (pow(b / a, 1.0 / 5.0) - 1) * 100
+        }
+        return st
+    }
+
+    @ViewBuilder
+    func dividendCard(_ q: Quote?) -> some View {
+        let st = divStats(q)
+        let dv = st.dv
+        let ttm = st.ttm
+        let yld = st.yld
+        let byYear = st.byYear
+        let years = st.years
+        let cagr = st.cagr
+        let thisYear = st.thisYear
+        let collected = chart?["lat"].str != nil
+        let payout = info["payout"].dbl
+        let exdiv = Self.tsDate(info["exdiv"].dbl)
+        if chart != nil && (!dv.isEmpty || collected || payout != nil) {
+            let cur = q?.cur
+            Card(tint: .tintFx) {
+                CardTitle(title: "Dividende", note: "calculé sur les versements")
+                if dv.isEmpty {
+                    Text(collected ? "Aucun dividende versé dans l'historique de cotation." : "Historique des versements en cours de collecte (prochains passages du soir).")
+                        .font(.subheadline).foregroundStyle(Color.sec)
+                } else {
+                    LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
+                        KV(label: "Rendement sur 12 mois", value: yld.map { Fmt.num($0, 2) + " %" } ?? "–")
+                        KV(label: "Versé sur 12 mois", value: Fmt.money(ttm, cur))
+                        KV(label: "Dernier versement", value: "\(Fmt.money(dv.last?.v, cur)) · \(Fmt.date(dv.last?.ym))")
+                        KV(label: "Croissance sur 5 ans", value: cagr.map { Fmt.pct($0) + "/an" } ?? "–")
+                        if let p = payout { KV(label: "Part du bénéfice (Yahoo)", value: Fmt.num(p * 100, 0) + " %") }
+                        if let e = exdiv { KV(label: "Détachement (Yahoo)", value: e) }
+                    }
+                    if years.count > 1 {
+                        Chart {
+                            ForEach(years, id: \.self) { y in
+                                BarMark(x: .value("Année", String(y)), y: .value("Dividende", byYear[y] ?? 0))
+                                    .foregroundStyle(y == thisYear ? Color.deep2.opacity(0.45) : Color.deep2)
+                                    .annotation(position: .top) {
+                                        Text(Fmt.num(byYear[y], (byYear[y] ?? 0) >= 10 ? 0 : 2)).font(.system(size: 9, weight: .semibold))
+                                    }
+                            }
+                        }
+                        .chartYAxis(.hidden)
+                        .frame(height: 130)
+                        Text("Dividende par action et par année, en \(Fmt.symbol(cur)) ; \(thisYear) en cours.").font(.caption2).foregroundStyle(Color.sec)
+                    }
+                }
+            }
+        }
+    }
+
+    // MARK: Chiffres de la société (Yahoo, d'après les comptes publiés ; à recouper avec nos calculs)
+
+    @ViewBuilder
+    func keyFactsCard(_ q: Quote?) -> some View {
+        let fc = info["fcur"].str ?? q?.cur
+        let pctv: (String) -> String? = { k in self.info[k].dbl.map { Fmt.num($0 * 100, 1) + " %" } }
+        let rows: [(String, String?)] = [
+            ("Chiffre d'affaires 12 mois", info["rev"].dbl.map { Fmt.big($0, fc) }),
+            ("Croissance du CA", pctv("revg")),
+            ("Marge opérationnelle", pctv("opm")),
+            ("Marge nette", pctv("margin")),
+            ("Rentabilité des fonds propres", pctv("roe")),
+            ("Cash-flow libre", info["fcf"].dbl.map { Fmt.big($0, fc) }),
+            ("Dette totale", info["debt"].dbl.map { Fmt.big($0, fc) }),
+            ("Trésorerie", info["cash"].dbl.map { Fmt.big($0, fc) }),
+            ("BPA 12 mois", info["eps"].dbl.map { Fmt.num($0, 2) }),
+            ("BPA prévu", info["feps"].dbl.map { Fmt.num($0, 2) }),
+            ("Cours / fonds propres", info["pb"].dbl.map { Fmt.num($0, 1) }),
+            ("Bêta (volatilité vs marché)", info["beta"].dbl.map { Fmt.num($0, 2) }),
+        ]
+        let shown = rows.filter { $0.1 != nil }
+        if !shown.isEmpty {
+            Card {
+                CardTitle(title: "Chiffres de la société", note: "Yahoo · à recouper")
+                LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
+                    ForEach(shown.indices, id: \.self) { k in KV(label: shown[k].0, value: shown[k].1 ?? "–") }
+                }
+                if let n = Self.tsDate(info["nextres"].dbl) {
+                    Text("Prochaine publication de résultats : \(n)").font(.subheadline.weight(.semibold)).foregroundStyle(Color.deep)
+                }
+            }
+        }
+    }
+
+    @ViewBuilder
+    func analystsCard(_ q: Quote?) -> some View {
+        if let t = info["target"].dbl, t > 0 {
+            let last = q?.last ?? store.lastPrice(tk)?.0
+            let up: Double? = last.flatMap { $0 > 0 ? (t / $0 - 1) * 100 : nil }
+            let reco = ["strong_buy": "achat fort", "buy": "achat", "hold": "conserver", "underperform": "sous-pondérer", "sell": "vente", "strong_sell": "vente forte"]
+            Card(tint: .tintCal) {
+                CardTitle(title: "Objectifs des analystes", note: info["nan"].dbl.map { "\(Int($0)) analystes" })
+                HStack(alignment: .firstTextBaseline) {
+                    Text(Fmt.money(t, q?.cur)).font(.system(size: 24, weight: .heavy).monospacedDigit())
+                    if let u = up { Text(Fmt.pct(u) + " vs cours").font(.subheadline.bold()).foregroundStyle(Fmt.color(u)) }
+                }
+                HStack {
+                    KV(label: "Le plus bas", value: Fmt.money(info["tlow"].dbl, q?.cur))
+                    KV(label: "Le plus haut", value: Fmt.money(info["thigh"].dbl, q?.cur))
+                    KV(label: "Consensus", value: reco[info["reco"].str ?? ""] ?? (info["reco"].str ?? "–"))
+                }
+                Text("Moyenne des objectifs à 12 mois publiés (Yahoo). Un repère de sentiment, pas une valorisation : à confronter à nos calculs.")
+                    .font(.caption2).foregroundStyle(Color.sec)
+            }
+        }
+    }
+
+    @ViewBuilder
+    func accountsCard() -> some View {
+        let fin: [(y: Int, rev: Double, ni: Double?)] = info["fin"].arr.compactMap { r in
+            guard let y = r["y"].dbl, let rev = r["rev"].dbl else { return nil }
+            return (y: Int(y), rev: rev, ni: r["ni"].dbl)
+        }
+        if fin.count >= 2 && chart?.isNull == false {
+            let fc = info["fcur"].str
+            Card {
+                CardTitle(title: "Comptes annuels", note: "CA en barres · résultat net au-dessus")
+                Chart {
+                    ForEach(fin.indices, id: \.self) { k in
+                        BarMark(x: .value("Exercice", String(fin[k].y)), y: .value("CA", fin[k].rev / 1e9))
+                            .foregroundStyle(Color.deep2)
+                            .annotation(position: .top) {
+                                Text(fin[k].ni.map { Fmt.num($0 / 1e9, 1) } ?? "").font(.system(size: 9, weight: .semibold))
+                                    .foregroundStyle((fin[k].ni ?? 0) < 0 ? Color.down : Color.ink)
+                            }
+                    }
+                }
+                .chartYAxis { AxisMarks(position: .trailing) }
+                .frame(height: 150)
+                Text("En milliards de \(Fmt.symbol(fc)), exercices publiés (Yahoo).").font(.caption2).foregroundStyle(Color.sec)
+            }
+        }
+    }
+
+    @ViewBuilder
+    func holdersCard() -> some View {
+        let h: [(n: String, p: Double)] = info["holders"].arr.compactMap { r in
+            guard let n = r["n"].str, let p = r["p"].dbl else { return nil }
+            return (n: n, p: p)
+        }
+        let ins = info["ins"].dbl
+        let inst = info["inst"].dbl
+        if !h.isEmpty || ins != nil || inst != nil {
+            Card {
+                CardTitle(title: "Qui détient la société", note: "Yahoo")
+                HStack {
+                    if let i = inst { KV(label: "Institutionnels", value: Fmt.num(i * 100, 1) + " %") }
+                    if let i = ins { KV(label: "Dirigeants et initiés", value: Fmt.num(i * 100, 1) + " %") }
+                }
+                let mx = h.map(\.p).max() ?? 1
+                ForEach(h.indices, id: \.self) { k in
+                    HStack(spacing: 8) {
+                        Text(h[k].n).font(.caption).lineLimit(1).frame(maxWidth: .infinity, alignment: .leading)
+                        GeometryReader { g in
+                            RoundedRectangle(cornerRadius: 3).fill(Color.deep2).frame(width: g.size.width * CGFloat(h[k].p / mx))
+                        }
+                        .frame(width: 80, height: 8)
+                        Text(Fmt.num(h[k].p * 100, 1) + " %").font(.caption.bold().monospacedDigit()).frame(width: 50, alignment: .trailing)
+                    }
+                }
+                if !h.isEmpty { Text("Principaux détenteurs institutionnels déclarés (13F pour les valeurs américaines).").font(.caption2).foregroundStyle(Color.sec) }
+            }
+        }
+    }
+
     func aboutCard(_ it: Item) -> some View {
-        let inf = chart?["info"] ?? .null
-        let facts: [(String, String)] = [
+        let inf = info
+        var facts: [(String, String)] = [
             ("Secteur", inf["industry"].str ?? inf["sector"].str ?? ""),
             ("Siège", [inf["city"].str, inf["country"].str].compactMap { $0 }.joined(separator: ", ")),
             ("Salariés", inf["employees"].dbl.map { Fmt.num($0, 0) } ?? ""),
+            ("Fondée en", inf["founded"].dbl.map { String(Int($0)) } ?? ""),
+            ("Cotée depuis", Self.tsDate(inf["ipo"].dbl, ms: true) ?? ""),
+            ("Direction", inf["ceo"].str ?? ""),
+            ("Immatriculation", inf["inc"].str ?? ""),
             ("Site", (inf["web"].str ?? "").replacingOccurrences(of: "https://", with: "").replacingOccurrences(of: "www.", with: "")),
-        ].filter { !$0.1.isEmpty }
+        ]
+        if let r = inf["renamed"]["from"].str, let y = inf["renamed"]["y"].dbl {
+            facts.append(("Ancien nom", "\(r) (jusqu'en \(Int(y)))"))
+        }
+        let former = inf["former"].arr.compactMap { f in f["n"].str.map { "\($0) (\(f["from"].str ?? "")–\(f["to"].str ?? ""))" } }
+        if !former.isEmpty { facts.append(("Anciens noms (SEC)", former.prefix(3).joined(separator: " ; "))) }
+        let shown = facts.filter { !$0.1.isEmpty }
         return Card {
             CardTitle(title: "En bref")
             if let d = it.desc {
@@ -226,9 +468,9 @@ struct ValeurView: View {
             } else {
                 Text("Pas de description disponible.").font(.caption).foregroundStyle(Color.sec)
             }
-            if !facts.isEmpty {
+            if !shown.isEmpty {
                 LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
-                    ForEach(facts.indices, id: \.self) { k in KV(label: facts[k].0, value: facts[k].1) }
+                    ForEach(shown.indices, id: \.self) { k in KV(label: shown[k].0, value: shown[k].1) }
                 }
             }
         }

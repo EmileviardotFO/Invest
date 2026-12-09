@@ -59,6 +59,7 @@ def history(sym):
         return []
 
 
+LONG_BUDGET = 350  # historiques longs et dividendes relus par passage (le reste aux passages suivants)
 PV = 5  # version de la fiche : l'augmenter force une relecture de toutes les fiches
 INFO = {"sector": "sector", "industry": "industry", "country": "country", "city": "city", "employees": "fullTimeEmployees",
         "mcap": "marketCap", "mcur": "currency", "fcur": "financialCurrency", "web": "website", "sum": "longBusinessSummary",
@@ -229,6 +230,7 @@ def main():
     light = [i["tk"] for i in json.loads(CAT.read_text(encoding="utf-8"))["items"]] if CAT.exists() else []
     light = [t for t in light if t not in curated]
     closes = batch(list(curated) + light)
+    long_left = [LONG_BUDGET]
     new_profiles, fails = 0, 0
     for tk in list(curated) + light:
         full = tk in curated
@@ -293,7 +295,27 @@ def main():
             time.sleep(0.2)
         daily = close.tail(400 if full else 130)
         older = weekly[weekly.index < daily.index[0]]
-        (CHARTS / f"{safe(tk)}.json").write_text(json.dumps({
+        # Historique long (clôtures mensuelles depuis la cotation) et dividendes versés : relus au plus une fois par mois,
+        # LONG_BUDGET valeurs par passage (les valeurs décrites à la main d'abord), gardés d'un passage à l'autre.
+        cf = CHARTS / f"{safe(tk)}.json"
+        try:
+            prev = json.loads(cf.read_text(encoding="utf-8")) if cf.exists() else {}
+        except Exception:
+            prev = {}
+        lg = {k: prev[k] for k in ("mx", "dv", "lat") if k in prev}
+        if lg.get("lat", "") < (date.today() - timedelta(days=30)).isoformat() and long_left[0] > 0:
+            long_left[0] -= 1
+            try:
+                h = yf.Ticker(src).history(period="max", interval="1mo", auto_adjust=False, actions=True)
+                k100 = 100 if (pf or {}).get("mcur") == "USX" else 1
+                cl = h["Close"].dropna() / k100
+                lg = {"mx": [[x.strftime("%Y-%m"), round(float(v), 4)] for x, v in cl.items()],
+                      "dv": [[x.strftime("%Y-%m"), round(float(v) / k100, 6)] for x, v in h["Dividends"].items() if v > 0] if "Dividends" in h else [],
+                      "lat": date.today().isoformat()}
+                time.sleep(0.15)
+            except Exception as e:
+                print(f"{tk} : historique long indisponible ({e})")
+        (CHARTS / f"{safe(tk)}.json").write_text(json.dumps({**lg,
             "t": tk, "cur": cur, "info": {k: v for k, v in (pf or {}).items() if k not in ("at", "v")}, "news": news.get(tk, {}).get("items", []),
             "wd": [x.strftime("%Y-%m-%d") for x in older.index], "wc": [round(float(v), 4) for v in older],
             "d": [x.strftime("%Y-%m-%d") for x in daily.index], "c": [round(float(v), 4) for v in daily],

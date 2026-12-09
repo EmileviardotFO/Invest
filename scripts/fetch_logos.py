@@ -178,8 +178,24 @@ def fetch_one(tk, name, sym, host, gdef):
     return None, None, None
 
 
+def trim(im):
+    """Retire les marges vides (transparentes ou blanches) autour du dessin."""
+    from PIL import ImageChops
+    alpha = im.getchannel("A").point(lambda v: 255 if v > 16 else 0)
+    ink = ImageChops.difference(im.convert("RGB"), Image.new("RGB", im.size, (255, 255, 255))).convert("L").point(lambda v: 255 if v > 24 else 0)
+    box = ImageChops.multiply(ink, alpha).getbbox() or alpha.getbbox()
+    if not box:
+        return im
+    w, h = box[2] - box[0], box[3] - box[1]
+    pad = max(1, int(max(w, h) * 0.06))
+    box = (max(0, box[0] - pad), max(0, box[1] - pad), min(im.size[0], box[2] + pad), min(im.size[1], box[3] + pad))
+    return im.crop(box)
+
+
 def save(im, path):
-    im.thumbnail((128, 128), Image.LANCZOS)
+    im = trim(im)
+    scale = min(120 / im.size[0], 120 / im.size[1], 4.0)  # agrandit les petites icônes, au plus 4 fois
+    im = im.resize((max(1, round(im.size[0] * scale)), max(1, round(im.size[1] * scale))), Image.LANCZOS)
     canvas = Image.new("RGBA", (128, 128), (255, 255, 255, 0))
     canvas.paste(im, ((128 - im.size[0]) // 2, (128 - im.size[1]) // 2), im)
     canvas.save(path, "PNG", optimize=True)

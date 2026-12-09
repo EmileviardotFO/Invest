@@ -1,7 +1,417 @@
 {
- "_note": "Corrections à la main : domain = site officiel confirmé (passe la vérification du nom), exclude = ne jamais afficher de logo.",
- "GOOG": {"domain": "abc.xyz"},
- "GOOGL": {"domain": "abc.xyz"},
- "TSM": {"domain": "tsmc.com"},
- "2330.TW": {"domain": "tsmc.com"}
+ "_note": "Corrections à la main : domain = site officiel confirmé à la main (passe la vérification du nom), exclude = ne jamais afficher de logo (contrats à terme, fonds dont le site est celui du gérant). Revue du 2026-12-09 : domaines officiels confirmés pour les sociétés que la vérification automatique du nom écartait à tort (BMW → bmwgroup.com, Disney → thewaltdisneycompany.com…).",
+ "2330.TW": {
+  "domain": "tsmc.com"
+ },
+ "A2A.MI": {
+  "domain": "gruppoa2a.it"
+ },
+ "ABDN.L": {
+  "domain": "abrdn.com"
+ },
+ "ABI.BR": {
+  "domain": "ab-inbev.com"
+ },
+ "ACS.MC": {
+  "domain": "grupoacs.com"
+ },
+ "AOS": {
+  "domain": "aosmith.com"
+ },
+ "APA": {
+  "domain": "apacorp.com"
+ },
+ "AWK": {
+  "domain": "amwater.com"
+ },
+ "BAG.L": {
+  "domain": "agbarr.co.uk"
+ },
+ "BATE.DE": {
+  "domain": "lgim.com"
+ },
+ "BCP.LS": {
+  "domain": "millenniumbcp.pt"
+ },
+ "BME.L": {
+  "domain": "bandmretail.com"
+ },
+ "BMPS.MI": {
+  "domain": "gruppomps.it"
+ },
+ "BMW.DE": {
+  "domain": "bmwgroup.com"
+ },
+ "BNB-EUR": {
+  "domain": "bnbchain.org"
+ },
+ "BRO": {
+  "domain": "bbrown.com"
+ },
+ "BT-A.L": {
+  "domain": "bt.com"
+ },
+ "BZ=F": {
+  "exclude": true
+ },
+ "CC=F": {
+  "exclude": true
+ },
+ "CHRW": {
+  "domain": "chrobinson.com"
+ },
+ "CI": {
+  "domain": "thecignagroup.com"
+ },
+ "CINF": {
+  "domain": "cinfin.com"
+ },
+ "CL=F": {
+  "exclude": true
+ },
+ "CLX": {
+  "domain": "thecloroxcompany.com"
+ },
+ "CME": {
+  "domain": "cmegroup.com"
+ },
+ "COL.MC": {
+  "domain": "inmocolonial.com"
+ },
+ "CPNG": {
+  "domain": "aboutcoupang.com"
+ },
+ "CRL": {
+  "domain": "criver.com"
+ },
+ "CVSG.L": {
+  "domain": "cvsukltd.co.uk"
+ },
+ "DIE.BR": {
+  "domain": "dieterengroup.com"
+ },
+ "DIS": {
+  "domain": "thewaltdisneycompany.com"
+ },
+ "DJT": {
+  "domain": "tmtgcorp.com"
+ },
+ "DOCS.L": {
+  "domain": "drmartensplc.com"
+ },
+ "DSY.PA": {
+  "domain": "3ds.com"
+ },
+ "ED": {
+  "domain": "conedison.com"
+ },
+ "EDPR.LS": {
+  "domain": "edpr-investors.com"
+ },
+ "EL": {
+  "domain": "elcompanies.com"
+ },
+ "EQT.ST": {
+  "domain": "eqtgroup.com"
+ },
+ "FEML.L": {
+  "exclude": true
+ },
+ "FFIV": {
+  "domain": "f5.com"
+ },
+ "FIS": {
+  "domain": "fisglobal.com"
+ },
+ "FITB": {
+  "domain": "53.com"
+ },
+ "FOX": {
+  "domain": "foxcorporation.com"
+ },
+ "FOXA": {
+  "domain": "foxcorporation.com"
+ },
+ "GC=F": {
+  "exclude": true
+ },
+ "GCP.L": {
+  "exclude": true
+ },
+ "GFS": {
+  "domain": "gf.com"
+ },
+ "GOOG": {
+  "domain": "abc.xyz"
+ },
+ "GOOGL": {
+  "domain": "abc.xyz"
+ },
+ "GPC": {
+  "domain": "genpt.com"
+ },
+ "HEIA.AS": {
+  "domain": "theheinekencompany.com"
+ },
+ "HER.MI": {
+  "domain": "gruppohera.it"
+ },
+ "HG=F": {
+  "exclude": true
+ },
+ "HIG": {
+  "domain": "thehartford.com"
+ },
+ "HILS.L": {
+  "domain": "hsgroup.com"
+ },
+ "HM-B.ST": {
+  "domain": "hmgroup.com"
+ },
+ "HPQ": {
+  "domain": "hp.com"
+ },
+ "HSY": {
+  "domain": "thehersheycompany.com"
+ },
+ "HVPE.L": {
+  "domain": "hvgpe.com"
+ },
+ "IAG.L": {
+  "domain": "iairgroup.com"
+ },
+ "IAG.MC": {
+  "domain": "iairgroup.com"
+ },
+ "ICG.L": {
+  "domain": "icgam.com"
+ },
+ "IGG.L": {
+  "domain": "iggroup.com"
+ },
+ "IHG.L": {
+  "domain": "ihgplc.com"
+ },
+ "IMI.L": {
+  "domain": "imiplc.com"
+ },
+ "INPP.L": {
+  "domain": "internationalpublicpartnerships.com"
+ },
+ "IP": {
+  "domain": "internationalpaper.com"
+ },
+ "IPO.L": {
+  "domain": "ipgroupplc.com"
+ },
+ "IR": {
+  "domain": "irco.com"
+ },
+ "ISS.CO": {
+  "domain": "issworld.com"
+ },
+ "ITV.L": {
+  "domain": "itvplc.com"
+ },
+ "IWG.L": {
+  "domain": "iwgplc.com"
+ },
+ "JBHT": {
+  "domain": "jbhunt.com"
+ },
+ "JD.L": {
+  "domain": "jdplc.com"
+ },
+ "JDW.L": {
+  "domain": "jdwetherspoon.com"
+ },
+ "KB": {
+  "domain": "kbfg.com"
+ },
+ "KC=F": {
+  "exclude": true
+ },
+ "KR": {
+  "domain": "thekrogerco.com"
+ },
+ "LEG.DE": {
+  "domain": "leg-wohnen.de"
+ },
+ "LSG.OL": {
+  "domain": "leroyseafood.com"
+ },
+ "MAB.L": {
+  "domain": "mbplc.com"
+ },
+ "MAERSK-A.CO": {
+  "domain": "maersk.com"
+ },
+ "MAERSK-B.CO": {
+  "domain": "maersk.com"
+ },
+ "MEGP.L": {
+  "domain": "me-group.com"
+ },
+ "MMM": {
+  "domain": "3m.com"
+ },
+ "MNG.L": {
+  "domain": "group.mandg.com"
+ },
+ "MNTN.L": {
+  "exclude": true
+ },
+ "NBPE.L": {
+  "domain": "nbprivateequitypartners.com"
+ },
+ "NCC.L": {
+  "domain": "nccgroupplc.com"
+ },
+ "NCLH": {
+  "domain": "nclhltd.com"
+ },
+ "NG=F": {
+  "exclude": true
+ },
+ "NN.AS": {
+  "domain": "nn-group.com"
+ },
+ "NU": {
+  "domain": "nubank.com.br"
+ },
+ "NVG.LS": {
+  "domain": "thenavigatorcompany.com"
+ },
+ "NVR": {
+  "domain": "nvrinc.com"
+ },
+ "OXIG.L": {
+  "domain": "oxinst.com"
+ },
+ "PCG": {
+  "domain": "pgecorp.com"
+ },
+ "PDD": {
+  "domain": "pddholdings.com"
+ },
+ "PEG": {
+  "domain": "investor.pseg.com"
+ },
+ "PEY.L": {
+  "exclude": true
+ },
+ "PG": {
+  "domain": "pginvestor.com"
+ },
+ "PHP.L": {
+  "domain": "phpgroup.co.uk"
+ },
+ "PM": {
+  "domain": "pmi.com"
+ },
+ "PPL": {
+  "domain": "pplweb.com"
+ },
+ "QTCOM.HE": {
+  "domain": "qt.io"
+ },
+ "RCL": {
+  "domain": "rclinvestor.com"
+ },
+ "RED.MC": {
+  "domain": "ree.es"
+ },
+ "RS1.L": {
+  "domain": "rsgroup.com"
+ },
+ "RTW.L": {
+  "domain": "rtwfunds.com"
+ },
+ "SAB.MC": {
+  "domain": "grupbancsabadell.com"
+ },
+ "SBAC": {
+  "domain": "sbasite.com"
+ },
+ "SCHW": {
+  "domain": "aboutschwab.com"
+ },
+ "SDF.DE": {
+  "domain": "kpluss.com"
+ },
+ "SEB-A.ST": {
+  "domain": "sebgroup.com"
+ },
+ "SI=F": {
+  "exclude": true
+ },
+ "SSPG.L": {
+  "domain": "foodtravelexperts.com"
+ },
+ "STJ.L": {
+  "domain": "sjp.co.uk"
+ },
+ "STMMI.MI": {
+  "domain": "st.com"
+ },
+ "STMPA.PA": {
+  "domain": "st.com"
+ },
+ "STZ": {
+  "domain": "cbrands.com"
+ },
+ "TBCG.L": {
+  "domain": "tbcbankgroup.com"
+ },
+ "TE.PA": {
+  "domain": "ten.com"
+ },
+ "TEG.DE": {
+  "domain": "tag-ag.com"
+ },
+ "TEL": {
+  "domain": "te.com"
+ },
+ "TIT.MI": {
+  "domain": "gruppotim.it"
+ },
+ "TKO": {
+  "domain": "tkogrp.com"
+ },
+ "TRIG.L": {
+  "domain": "trig-ltd.com"
+ },
+ "TSM": {
+  "domain": "tsmc.com"
+ },
+ "TUI1.DE": {
+  "domain": "tuigroup.com"
+ },
+ "USB": {
+  "domain": "usbank.com"
+ },
+ "USPY.DE": {
+  "domain": "lgim.com"
+ },
+ "WEC": {
+  "domain": "wecenergygroup.com"
+ },
+ "WOSG.L": {
+  "domain": "thewosgroupplc.com"
+ },
+ "WTW": {
+  "domain": "wtwco.com"
+ },
+ "XPS.L": {
+  "domain": "xpsgroup.com"
+ },
+ "XRP-EUR": {
+  "domain": "xrpl.org"
+ },
+ "ZC=F": {
+  "exclude": true
+ },
+ "ZW=F": {
+  "exclude": true
+ }
 }

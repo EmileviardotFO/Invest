@@ -14,7 +14,7 @@ on:
     paths: ["data/logos_overrides.json"]
 
 concurrency:
-  group: logos
+  group: update
   cancel-in-progress: false
 
 permissions:
@@ -40,5 +40,5 @@ jobs:
           git config user.email "invest-bot@users.noreply.github.com"
           git add docs/logos data/logos.json docs/data/app
           git diff --cached --quiet || git commit -m "Logos du $(date +%F)"
-          git pull --rebase -q origin main
+          git pull --rebase -X theirs -q origin main
           git push

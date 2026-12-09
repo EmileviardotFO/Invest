@@ -86,6 +86,8 @@ struct NewsItem: Identifiable, Hashable {
     var tone: String
     var top: Bool
     var topic: String?
+    var cat: String = ""
+    var lang: String?
 
     var isMarket: Bool { ticker.hasPrefix("_") }
 }
@@ -130,6 +132,8 @@ struct Core {
     var fiches: [String: String] = [:]
     var charts: Set<String> = []
     var news: [NewsItem] = []
+    var newsCats: [(id: String, name: String)] = []
+    var logos: Set<String> = []
     var seuil: Double = 8
     var seuils: [String: Double] = [:]
     var watch: [String] = []
@@ -172,8 +176,10 @@ struct Core {
             guard let url = n["url"].str, let title = n["title"].str else { return nil }
             return NewsItem(ticker: n["ticker"].str ?? "", date: n["date"].str ?? "", kind: n["kind"].str ?? "Presse",
                             title: title, source: n["source"].str ?? "", url: url, tone: n["tone"].str ?? "flat",
-                            top: n["top"].boolean, topic: n["topic"].str)
+                            top: n["top"].boolean, topic: n["topic"].str, cat: n["cat"].str ?? "", lang: n["lang"].str)
         }
+        newsCats = j["newsCats"].arr.compactMap { c in c["id"].str.map { (id: $0, name: c["name"].str ?? $0) } }
+        logos = Set(j["logos"].strings)
         seuil = j["suivi"]["seuil"].dbl ?? 8
         for (k, v) in j["suivi"]["seuils"].obj { if let d = v.dbl { seuils[k] = d } }
         watch = j["suivi"]["tickers"].strings

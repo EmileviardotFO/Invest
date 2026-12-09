@@ -22,8 +22,25 @@ final class Store: ObservableObject {
     @Published var pathSect = NavigationPath()
 
     @Published var lists: [FollowList] = FollowList.defaults {
-        didSet { saveLists() }
+        didSet {
+            saveLists()
+            if !applyingRemote {
+                listsUpdated = ISO.now()
+                schedulePush()
+            }
+        }
     }
+    @Published var syncStatus = ""
+    private var applyingRemote = false
+    private var listsSha: String?
+    private var pushTask: Task<Void, Never>?
+
+    var listsUpdated: String {
+        get { UserDefaults.standard.string(forKey: "io-lists-updated") ?? "" }
+        set { UserDefaults.standard.set(newValue, forKey: "io-lists-updated") }
+    }
+
+    var syncToken: String? { Keychain.get("io-sync-token") }
     @Published var portfolio: PortfolioFile? = PortfolioIO.load()
     @Published var live: [String: LiveQuote] = [:]
     @Published var liveAt: Date?
@@ -68,6 +85,7 @@ final class Store: ObservableObject {
             catalogue = cat
         }
         loaded = true
+        await syncLists()
         await refreshLive()
     }
 
@@ -186,6 +204,85 @@ final class Store: ObservableObject {
 
     func removeList(_ id: String) { lists.removeAll { $0.id == id } }
 
+    // MARK: Synchronisation des listes avec le site (dépôt privé invest-prive, fichier listes.json)
+
+    func setToken(_ t: String) {
+        Keychain.set("io-sync-token", t.trimmingCharacters(in: .whitespacesAndNewlines))
+        Task { await syncLists() }
+    }
+
+    private func applyRemote(_ l: [FollowList], updated: String) {
+        applyingRemote = true
+        lists = l
+        applyingRemote = false
+        listsUpdated = updated
+    }
+
+    static func merge(_ a: [FollowList], _ b: [FollowList]) -> [FollowList] {
+        var out = a
+        for l in b {
+            if let k = out.firstIndex(where: { $0.id == l.id || $0.name == l.name }) {
+                for i in l.items where !out[k].items.contains(where: { $0.tk == i.tk }) { out[k].items.append(i) }
+            } else {
+                out.append(l)
+            }
+        }
+        return out
+    }
+
+    func syncLists() async {
+        guard let t = syncToken, !t.isEmpty else { syncStatus = "Pas de jeton : listes gardées dans le téléphone seulement"; return }
+        do {
+            let r = try await GitHubSync.get("listes.json", token: t)
+            listsSha = r?.sha
+            let doc = r.flatMap { try? JSONDecoder().decode(ListsDoc.self, from: $0.data) }
+            let local = listsUpdated
+            if let doc = doc, local.isEmpty {
+                applyRemote(Self.merge(lists, doc.lists), updated: ISO.now())
+                try await pushLists(t)
+                syncStatus = "Listes fusionnées avec le site"
+            } else if let doc = doc, doc.updated > local {
+                applyRemote(doc.lists, updated: doc.updated)
+                syncStatus = "Listes reçues du site"
+            } else if doc == nil || (doc?.updated ?? "") < local {
+                try await pushLists(t)
+                syncStatus = "Listes envoyées"
+            } else {
+                syncStatus = "Listes à jour"
+            }
+        } catch {
+            syncStatus = "Synchronisation impossible : \(error.localizedDescription)"
+        }
+    }
+
+    private func pushLists(_ t: String) async throws {
+        if listsUpdated.isEmpty { listsUpdated = ISO.now() }
+        let enc = JSONEncoder()
+        enc.outputFormatting = [.prettyPrinted, .sortedKeys]
+        let data = try enc.encode(ListsDoc(updated: listsUpdated, lists: lists))
+        do {
+            listsSha = try await GitHubSync.put("listes.json", data: data, sha: listsSha, token: t, message: "Listes (app)")
+        } catch {
+            listsSha = try await GitHubSync.get("listes.json", token: t)?.sha
+            listsSha = try await GitHubSync.put("listes.json", data: data, sha: listsSha, token: t, message: "Listes (app)")
+        }
+    }
+
+    private func schedulePush() {
+        pushTask?.cancel()
+        pushTask = Task {
+            try? await Task.sleep(nanoseconds: 1_200_000_000)
+            if Task.isCancelled { return }
+            guard let t = syncToken, !t.isEmpty else { return }
+            do {
+                try await pushLists(t)
+                syncStatus = "Listes envoyées"
+            } catch {
+                syncStatus = "Envoi impossible : \(error.localizedDescription)"
+            }
+        }
+    }
+
     private func saveLists() {
         if let d = try? JSONEncoder().encode(lists) { UserDefaults.standard.set(d, forKey: "io-lists") }
     }
@@ -229,10 +326,44 @@ final class Store: ObservableObject {
         } else {
             lines.append("Vérifie d'abord l'identité exacte de la société (symbole, place, pays).")
         }
+        if let r = row(tk) {
+            lines.append(contentsOf: classContext(r))
+        }
         lines.append("Dans le projet « Investissement », suis methode/01-methode-analyse.md et methode/04-referentiel-15-piliers.md, avec la couche sectorielle de methode/secteurs/ si elle existe, et repars de la fiche de la valeur dans fiches/.")
         lines.append("Cherche les informations les plus récentes, chaque chiffre daté et sourcé ; jamais Wikipédia. Calcule toi-même les ratios à partir des comptes publiés. Sépare faits, hypothèses et points à vérifier.")
         lines.append("Termine par le bloc « === FICHE INVEST OUTLOOK === » au format exact de la méthode, terminé par « === FIN === ».")
         return lines.joined(separator: "\n")
+    }
+
+    /// Partie de la demande propre à la classe du fichier entreprises (pépite, émergente, leader, piège) et au secteur.
+    func classContext(_ r: FRow) -> [String] {
+        var out: [String] = []
+        let sect = sectorName(r.sect)
+        var shown: [String] = []
+        if let s = r.score { shown.append("note globale \(Fmt.num(s, 0))/100") }
+        if r.rq != nil || r.rd != nil { shown.append("radar : qualité \(Fmt.num(r.rq, 0))/100 et décote \(Fmt.num(r.rd, 0))/100 dans son maillon (\(r.maillon ?? "?"))") }
+        let lab = ["pe": "PER", "ev_ebit": "VE/EBIT", "fcf_y": "rendement du cash-flow libre %", "mop": "marge opérationnelle %",
+                   "roic": "ROIC %", "g3": "croissance du CA sur 3 ans %/an", "nd_ebitda": "dette nette/EBITDA", "pe_med10": "PER médian 10 ans"]
+        let rat = lab.keys.sorted().compactMap { k in r.ratios[k].map { "\(lab[k]!) \(Fmt.num($0, 1))" } }
+        if !rat.isEmpty { shown.append("nos ratios calculés sur les comptes SEC : " + rat.joined(separator: ", ")) }
+        if let w = r.why { shown.append("motif du radar : \(w)") }
+        if !shown.isEmpty { out.append("Le fichier entreprises affiche : " + shown.joined(separator: " ; ") + ".") }
+        for c in r.classes {
+            switch c {
+            case "pepite":
+                out.append("La plateforme la classe PÉPITE (critère provisoire : \(criteres["pepite"] ?? "")). Explique pourquoi elle sort comme une pépite : ce qui la rend de qualité, pourquoi le marché la paie peu, ce que le marché ne voit pas ou voit trop bien. Teste sérieusement l'hypothèse du piège de valeur (activité en déclin, bénéfices exceptionnels, dette, gouvernance). Conclus : vraie pépite, à surveiller, ou fausse piste.")
+            case "emergent":
+                out.append("La plateforme la classe ÉMERGENTE (critère provisoire : \(criteres["emergent"] ?? "")). Explique d'où vient la croissance (marché, parts de marché, prix, acquisitions), si elle est durable et rentable, la taille du marché adressable, le chemin vers les marges des leaders, et ce que le cours suppose déjà.")
+            case "leader":
+                out.append("La plateforme la classe LEADER de son secteur (\(criteres["leader"] ?? "")). Mesure son avance (parts de marché, coûts, marque, technologie, réseau), ce qui pourrait l'éroder, et si le prix payé laisse un rendement correct.")
+            case "piege":
+                out.append("Le radar la signale comme PIÈGE possible (\(criteres["piege"] ?? "")). Vérifie si les marges sont au plus haut du cycle ou si les bénéfices chutent, et ce que ça implique pour les deux prochaines années.")
+            default:
+                break
+            }
+        }
+        out.append("Situe-la dans son secteur (\(sect)\(r.maillon.map { ", maillon \($0)" } ?? "")) : principaux concurrents cotés, taille relative, croissance, marges et valorisation comparées à la médiane du maillon, place dans la chaîne de valeur. Décris la stratégie de la direction (priorités, allocation du capital, acquisitions, retour à l'actionnaire, dividende) et ce qu'elle a tenu ou non de ses objectifs passés.")
+        return out
     }
 
     func claudeURL(_ prompt: String) -> URL? {
