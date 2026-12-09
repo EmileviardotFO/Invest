@@ -435,15 +435,40 @@ def company(cik, meta, facts):
             "loyers": loy, "so": so, "so_d": so_d, "sd": sd, "tags": {k: v for k, v in tags.items() if v}}
 
 
+def _ovr(tk):
+    """Corrections à la main (data/classification_overrides.json) pour un symbole."""
+    global _OVR
+    try:
+        _OVR
+    except NameError:
+        try:
+            _OVR = json.loads((DATA / "classification_overrides.json").read_text(encoding="utf-8")).get("tickers", {})
+        except (OSError, ValueError):
+            _OVR = {}
+    return _OVR.get(tk, {})
+
+
+def shares_used(c, tk):
+    """Actions retenues pour la capitalisation : page de garde, sinon nombre dilué quand la page de garde est
+    incohérente (moins de 0,6 fois ou plus de 3 fois le nombre dilué : erreur d'échelle fréquente dans les dépôts,
+    vue sur Repay, Taboola, Shattuck le 2026-12-09). actions_par_titre (ADR) et exclu viennent des corrections à la main."""
+    o = _ovr(tk)
+    if o.get("exclu"):
+        return None, "exclu"
+    sh, src = c["so"], "garde"
+    if c["sd"] and (sh is None or sh < 0.6 * c["sd"] or sh > 3 * c["sd"]):
+        sh, src = c["sd"], "diluees"
+    if sh and o.get("actions_par_titre"):
+        sh, src = sh / o["actions_par_titre"], src + "/adr"
+    return sh, src
+
+
 def finish(c, meta, px, classify):
     """Ratios du moment à partir des comptes et du cours. px = {last, d, hi52, months: {AAAA-MM: clôture}, splits}."""
     T, rows, cur = c["T"], c["rows"], c["cur"]
     fin = FIN_SIC[0] <= (meta.get("sic") or 0) <= FIN_SIC[1]
     secteur, maillon, themes = classify(meta["tk"], meta.get("sic"))
-    shares = c["so"]
-    shares_src = "garde"
-    if c["sd"] and (shares is None or shares < 0.6 * c["sd"]):
-        shares, shares_src = c["sd"], "diluees"
+    shares, shares_src = shares_used(c, meta["tk"])
     last = px.get("last") if px else None
     usd = cur == "USD"
     mc = last * shares if last and shares else None  # en dollars (cours en dollars)
@@ -763,9 +788,7 @@ def main():
         c, p = comps[cik], px.get(tk)
         if not p:
             continue
-        sh = c["so"]
-        if c["sd"] and (sh is None or sh < 0.6 * c["sd"]):
-            sh = c["sd"]
+        sh, _ = shares_used(c, tk)
         if meta[cik].get("fpi"):
             continue
         if sh and p["last"] * sh >= MIN_MCAP:
