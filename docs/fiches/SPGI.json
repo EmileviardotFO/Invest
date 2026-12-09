@@ -4,17 +4,17 @@
  "place": "NYSE",
  "cur": "USD",
  "date": "2026-12-09",
- "type": "rapide",
+ "type": "complète",
  "cours": 475.33,
- "verdict": "attendre — qualité de premier rang, mais la décote de février est presque entièrement reprise et le prix suppose déjà une belle croissance",
+ "verdict": "attendre — société de premier rang, prix juste : 26,7 fois le BPA ajusté attendu, rendement attendu d'environ 6 % par an ; l'issue de la revue de Capital IQ est le prochain révélateur",
  "notes": {
-  "q": 87,
-  "p": 60,
+  "q": 82,
+  "p": 69,
   "v": 60,
   "conf": "moyenne"
  },
  "eliminatoires": "Aucun critère éliminatoire déclenché. Pas de refinancement incertain : dette nette de 10,6 Md$ pour environ 7,5 Md$ d'EBITDA sur douze mois, soit 1,4 fois. Aucune anomalie comptable relevée. Deux réserves figurent au 10-Q du 3e trimestre 2026 (note 12) : une action collective en Australie depuis le 7 août 2020 sur des notations de CDO de 2005-2007, et des « échanges en cours » entre S&P Global Ratings et les services de la SEC sur la conformité, avec des sanctions possibles. Aucun montant n'est provisionné.",
- "structurel": "La baisse de février 2026 était passagère sur les comptes et structurelle dans la perception. Le 10 février 2026, l'action a clôturé en baisse de 9,7 % (Reuters), puis touché son plus bas de 52 semaines le 11 février (369,69 $ en clôture ajustée). Deux causes : une prévision de BPA ajusté 2026 de 19,40 à 19,65 $, sous le consensus LSEG de 19,94 $, et la vague de ventes sur les sociétés de données et de logiciels, accusées d'être menacées par l'IA. Les comptes ont démenti le premier point : la prévision a été relevée deux fois, et la croissance organique du 3e trimestre ressort à 7 %. Le second point reste ouvert, et la société l'a elle-même reconnu le 27 octobre 2026 en lançant une revue stratégique de Capital IQ, qui pourrait aboutir à une scission. Ce qui est structurel : Ratings et Indices sont des péages quasi réglementaires. Ce qui est contesté : la valeur à long terme d'une plateforme de données de bureau comme Capital IQ face aux outils d'IA.",
+ "structurel": "La baisse de février 2026 était passagère sur les comptes et structurelle dans la perception. Le 10 février 2026, l'action a clôturé en baisse de 9,7 % (Reuters), puis touché son plus bas de 52 semaines le 11 février (369,69 $ en clôture ajustée). Deux causes : une prévision de BPA ajusté 2026 de 19,40 à 19,65 $, sous le consensus LSEG de 19,94 $, et la vague de ventes sur les sociétés de données et de logiciels, accusées d'être menacées par l'IA. Les comptes ont démenti le premier point : la prévision a été maintenue le 28 avril, recalculée hors Mobility le 28 juillet, puis relevée le 27 octobre 2026 (+0,20 $ au milieu de fourchette), et la croissance organique du 3e trimestre ressort à 7 %. Le second point reste ouvert, et la société l'a elle-même reconnu le 27 octobre 2026 en lançant une revue stratégique de Capital IQ, qui pourrait aboutir à une scission. Ce qui est structurel : Ratings et Indices sont des péages quasi réglementaires. Ce qui est contesté : la valeur à long terme d'une plateforme de données de bureau comme Capital IQ face aux outils d'IA.",
  "these": "Quatre péages sur les marchés financiers. Ratings (agence de notation, duopole avec Moody's) : 3 912 M$ sur neuf mois 2026, marge comptable de 67 %. Indices (S&P 500, Dow Jones, coentreprise avec CME) : 1 606 M$, +18,8 %, marge de 70 %. Energy (ex-Commodity Insights, prix de référence Platts) : 1 992 M$. Market Intelligence (Capital IQ, données de crédit, logiciels) : 3 723 M$, marge comptable de 26 % seulement. Mobility a été scindée le 1er juillet 2026. Par notre calcul, 77,8 % du chiffre d'affaires des neuf premiers mois 2026 ne dépend pas d'une transaction. Le titre se paie 26,7 fois la prévision de BPA ajusté 2026, 28,3 fois le BPA comptable sur douze mois et 22,6 fois le résultat d'exploitation hors plus-values. Le rendement du cash-flow libre est de 3,6 %. C'est au milieu de ses pairs (médiane de 27,3 fois sur MCO, MSCI, ICE, FDS) : le prix est juste, pas bas.",
  "histoire": "Héritière de McGraw-Hill (fondée en 1888 par James McGraw et John Hill), qui avait racheté Standard & Poor's en 1966. Rebaptisée McGraw Hill Financial en 2013 après la cession de l'édition scolaire, puis S&P Global en 2016. Fusion avec IHS Markit le 28 février 2022, en titres, pour environ 44 Md$. C'est l'origine des 27,6 Md$ d'écarts d'acquisition et des 11,9 Md$ d'incorporels au bilan du 30 septembre 2026. Cessions : OSTTRA en 2025, Enterprise Data Management et thinkFolio en janvier 2026. Rachat de With Intelligence en novembre 2025. Scission de Mobility (Mobility Global, NYSE : MBGL) effective le 1er juillet 2026, à raison d'une action pour une action S&P Global détenue le 15 juin 2026. Revue stratégique de Capital IQ annoncée le 27 octobre 2026. Siège à New York, environ 44 500 salariés (avant scission). Directrice générale : Martina Cheung. Exercice calé sur l'année civile.",
  "piliers": [
@@ -35,12 +35,28 @@
    ]
   },
   {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Cinq métiers de poids comparables en 2025 (part du chiffre d'affaires avant éliminations de 15 536 M$, 10-K 2025) : Market Intelligence 31,6 %, Ratings 30,4 %, Energy 14,8 %, Indices 11,9 %, Mobility 11,2 % (ce dernier scindé le 1er juillet 2026).",
+    "Aucun client ne dépasse 10 % du chiffre d'affaires consolidé (10-K 2025, note sur les segments) : pas de concentration directe.",
+    "Répartition géographique stable et diversifiée : États-Unis 60,8 % en 2025 (9 322 / 15 336 M$), Europe 23,0 %, Asie 10,7 %, reste du monde 5,5 % ; les États-Unis pesaient déjà 59,9 % en 2018 (3 750 / 6 258 M$, 10-K 2020)."
+   ],
+   "contre": [
+    "Les deux métiers les plus rentables dépendent de cycles financiers corrélés : Ratings des émissions obligataires (chiffre d'affaires +31 % en 2024, de 3 332 à 4 370 M$, après un creux en 2022-2023) et Indices du niveau des marchés actions (commissions sur encours).",
+    "Indices et Mobility sont très américains (80,1 % et 83,1 % de chiffre d'affaires aux États-Unis en 2025, calcul sur le 10-K 2025) : la croissance internationale repose surtout sur Ratings et Energy.",
+    "Concentration indirecte sur le secteur financier : banques, gérants et émetteurs sont à la fois clients de Market Intelligence, de Ratings et d'Indices ; une crise financière toucherait les trois à la fois. La société ne publie pas de répartition du chiffre d'affaires par type de client."
+   ]
+  },
+  {
    "id": "04",
    "nom": "Avantage concurrentiel",
    "note": 4.5,
    "conf": "moyenne",
    "pour": [
-    "Rendement du capital investi d'environ 16,8 % par notre calcul, malgré 27,6 Md$ d'écarts d'acquisition comptés dans les capitaux propres : environ deux fois un coût du capital de 8 à 9 %.",
+    "Rendement du capital investi de 10 à 17 % selon la base retenue par notre calcul : environ 16,8 % sur le bilan du 30 septembre 2026 (après la scission de Mobility, capitaux propres part du groupe), 10,1 à 11,3 % sur le bilan de fin 2025 (Mobility et minoritaires rachetables compris). Dans les deux cas au-dessus d'un coût du capital de 8 à 9 %, malgré 27,6 Md$ d'écarts d'acquisition.",
     "Barrières réglementaires et d'usage. Une émission obligataire sans note S&P ou Moody's se place mal. Un ETF S&P 500 paie une licence. Un contrat physique de pétrole indexé sur Platts ne change pas d'indice. Ce sont des usages, pas seulement des abonnements.",
     "Pouvoir de prix visible dans les marges : marge d'exploitation ajustée de 53,5 % au 3e trimestre 2026 (+60 points de base), et prévision 2026 d'une hausse de 75 à 100 points de base."
    ],
@@ -67,6 +83,54 @@
    ]
   },
   {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Objectifs de l'Investor Day du 1er décembre 2022 (horizon 2025-2026) tenus dès 2025 : marge d'exploitation ajustée de 50,4 % pour une cible de 48 à 50 %, BPA ajusté passé de 11,19 $ (2022 pro forma) à 17,83 $ (2025), soit +16,8 % par an pour une cible « low to mid-teens » (8-K des 2024-02-08 et 2026-02-10, calcul maison).",
+    "Synergies de coûts de la fusion IHS Markit dépassées : 619 M$ de rythme annuel à fin 2023 pour un objectif d'environ 600 M$ annoncé à la clôture du 28 février 2022 (8-K du 2024-02-08 ; communiqué du 2022-02-28).",
+    "Rémunération variable alignée sur des objectifs chiffrés : unités de performance à trois ans fondées sur le seul BPA ajusté cumulé, versées à 40,07 % seulement pour 2022-2024 ; vote consultatif sur la rémunération approuvé à environ 95,6 % en 2024 (DEF 14A 2025)."
+   ],
+   "contre": [
+    "Synergies de revenus en retard sur la promesse : 152 M$ de rythme annuel à fin 2023, pour un objectif d'environ 350 M$ (impact total visé de 810 M$ d'EBITA en 2026) ; le point d'arrivée n'a pas été relevé dans les documents consultés.",
+    "Les indicateurs de rémunération sont ajustés (« ICP Adjusted » chiffre d'affaires, marge d'EBITA, BPA) et excluent l'amortissement des incorporels de la fusion, 1 069 M$ en 2025 : 17,8 % d'écart entre BPA ajusté (17,83 $) et comptable (14,66 $). Le bonus annuel 2024 a été financé à 151,29 % de la cible (DEF 14A 2025).",
+    "Stratégie de périmètre mouvante en quatre ans : fusion géante en 2022, puis cessions imposées et volontaires (Engineering Solutions 2023, OSTTRA 2025, EDM et thinkFolio 2026), scission de Mobility en 2026 et revue stratégique de Capital IQ annoncée le 27 octobre 2026. Les objectifs du 13 novembre 2025 (croissance organique 7-9 %, +50 à 75 points de base de marge, BPA ajusté à deux chiffres) n'ont pas d'horizon chiffré en années."
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Croissance organique solide : +8 % à taux de change constant en 2025 (15 229 contre 14 124 M$, 8-K du 2026-02-10) et +8 % en 2023 hors Engineering Solutions (8-K du 2024-02-08), dans la cible de 7 à 9 % de la société.",
+    "Depuis la fusion, la croissance est interne : chiffre d'affaires +10,8 % par an de 2023 à 2025 (12 497 à 15 336 M$) pour seulement 2,3 Md$ d'acquisitions payées en cash sur 2023-2025, surtout With Intelligence en 2025.",
+    "Les métiers « péages » mènent : Ratings +19,1 % par an et Indices +14,8 % par an de 2023 à 2025, contre +6,0 % pour Market Intelligence (calcul sur les chiffres par métier du 10-K 2025)."
+   ],
+   "contre": [
+    "La croissance sur cinq ans est surtout achetée : chiffre d'affaires +15,6 % par an de 2020 à 2025 (7 442 à 15 336 M$), mais le BPA dilué comptable seulement +8,7 % par an (9,66 à 14,66 $), et +4,0 % par an de 2021 à 2025 (12,51 à 14,66 $). La fusion IHS Markit, payée en actions, a porté le nombre d'actions diluées d'environ 242 à 305 millions (+26 %).",
+    "Le bond de Ratings en 2024 (+31 %) tient au cycle de refinancement après le creux de 2022-2023 : ce n'est pas un rythme reproductible, et le 3e trimestre 2026 n'affiche plus que +2 % (10-Q).",
+    "Part prix et part volume non publiées ; l'effet change est seulement qualifié (« moins d'un point » favorable en 2025, 10-K 2025). La croissance organique 2024 n'a pas été relevée dans les documents consultés."
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Marge d'exploitation ajustée en hausse continue : 45,9 % en 2023 (8-K du 2024-02-08), 50,4 % en 2025 (8-K du 2026-02-10). Marges comptables par métier en 2025 : Indices 68,7 %, Ratings 63,8 %, Energy 41,0 % (calcul sur le 10-K 2025).",
+    "Conversion du résultat en cash supérieure à 100 % : flux opérationnel moins investissements de 20 665 M$ sur 2021-2025 pour 17 221 M$ de résultat net part du groupe, soit 120 % ; 122 % en 2025 (5 456 / 4 471 M$). L'écart vient de l'amortissement non monétaire des incorporels de la fusion.",
+    "Intensité capitalistique très faible : 195 M$ d'investissements en 2025 pour 15 336 M$ de chiffre d'affaires (1,3 %)."
+   ],
+   "contre": [
+    "Rendement du capital investi de 10,1 à 11,3 % en 2025 par notre calcul sur le bilan de fin 2025 (selon qu'on inclut ou non les 4 917 M$ d'intérêts minoritaires rachetables d'Indices), soit 1 à 3 points seulement au-dessus d'un coût du capital de 8-9 % : les 36,5 Md$ d'écarts d'acquisition de la fusion payée en actions pèsent. Le 16,8 % de la fiche rapide repose sur le bilan post-scission du 30 septembre 2026, beaucoup plus léger.",
+    "La marge comptable a chuté avec la fusion : 50,9 % en 2021, 32,2 % en 2023, 42,2 % en 2025 (10-K), toujours sous le niveau d'avant fusion.",
+    "Market Intelligence et Mobility, 43 % du chiffre d'affaires de 2025 à eux deux, ne font que 20,2 % et 21,6 % de marge comptable : la moyenne du groupe est tirée par deux métiers sur cinq."
+   ]
+  },
+  {
    "id": "09",
    "nom": "Santé financière et comptable",
    "note": 4.5,
@@ -83,6 +147,70 @@
    ]
   },
   {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Dividende modeste au regard du cash : 5 218 M$ versés de 2021 à 2025, soit 25 % du flux opérationnel moins investissements (20 665 M$) ; dividende par action passé de 1,44 $ en 2016 à 3,84 $ en 2025 (+11,5 % par an).",
+    "Cessions et scissions rationalisent le périmètre : 6 256 M$ encaissés sur cessions de 2021 à 2025 (dont 3 509 M$ en 2022 et 1 549 M$ en 2025), contre 2 513 M$ d'acquisitions nettes payées en cash sur la période (10-K 2022 et 2025).",
+    "Cadre de retour explicite et tenu : au moins 85 % du cash-flow libre ajusté rendu aux actionnaires (8-K du 2026-02-10) ; 6,2 Md$ rendus en 2025 (1,2 de dividendes, 5,0 de rachats) pour 5 481 M$ de cash-flow libre ajusté."
+   ],
+   "contre": [
+    "L'opération majeure de la période, la fusion IHS Markit (43,5 Md$ payés en actions, 10-K 2022), n'a pas encore créé de valeur visible par action : BPA dilué comptable de 12,51 $ en 2021 et 14,66 $ en 2025, alors que le nombre d'actions a augmenté d'environ 26 %.",
+    "Rachats faits à prix élevé : environ 538 $ en moyenne en 2025 (5 001 M$ pour 9,3 millions d'actions, 10-K 2025), au-dessus du cours de 475,33 $ du 2026-12-07 ; 358 $ en 2022 pour 12 004 M$ (33,5 millions d'actions).",
+    "Sur 2021-2025, dividendes et rachats (28 825 M$) ont représenté 139 % du flux opérationnel moins investissements : l'excédent vient des cessions et de la dette (dette brute de 4 114 M$ fin 2021 à 13 088 M$ fin 2025). Hors 2022, la part rendue est de 87 %, en ligne avec la politique."
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "La société vend ses données aux assistants d'IA au lieu de les laisser concurrencer : intégration dans Claude avec Anthropic (communiqué du 15 juillet 2025), application pour ChatGPT via un connecteur construit par Kensho (communiqué du 9 février 2026), connecteur Excel et extension pour Microsoft 365 Copilot (communiqué du 12 août 2026). Dans les trois cas, l'accès suppose une licence S&P Global déjà payée.",
+    "Le rythme des produits est soutenu. ChatIQ, l'assistant conversationnel de Capital IQ Pro, est passé à l'analyse de plusieurs documents (22 octobre 2025), puis aux tableurs et aux présentations (6 octobre 2026). Le portail de données pour l'IA a reçu les notations de crédit (28 septembre 2026) puis Visible Alpha (15 octobre 2026). Aucun chiffre d'usage n'est publié.",
+    "L'IA crée aussi de nouveaux étalons, là où se trouve l'avantage de la maison. Platts a lancé des évaluations de prix de la puissance de calcul GPU aux États-Unis (communiqué du 1er décembre 2026). Au 3e trimestre 2026, Moody's a vu croître de 18 % la notation des émetteurs de première qualité, en partie grâce aux financements liés à l'IA et aux investissements des hyperscalers (communiqué du 21 octobre 2026)."
+   ],
+   "contre": [
+    "Aucune dépense de technologie, de recherche ou d'IA n'est chiffrée. Le 10-K 2025 parle seulement d'« investissements significatifs » et de « coûts de technologie plus élevés » dans la hausse de 5 % des charges d'exploitation. Aucun revenu tiré de l'IA n'est publié non plus. FactSet en dit davantage : l'ASV ajouté par ses solutions d'IA a « plus que doublé » sur l'exercice clos le 31 août 2026 (communiqué du 30 septembre 2026).",
+    "Lancer le 27 octobre 2026 la revue stratégique de Capital IQ, plateforme vitrine de l'IA du groupe, revient à reconnaître que la valeur de long terme d'un terminal de recherche n'est plus assurée. Market Intelligence reste le métier le moins rentable : 23,8 % de marge comptable et 36,2 % de marge ajustée au 3e trimestre 2026 (301 et 457 M$ pour 1 263 M$ de chiffre d'affaires, notre calcul), contre 66 % pour Ratings.",
+    "La course à l'IA coûte en marge chez le concurrent direct. La marge d'exploitation de FactSet est passée de 32,2 % à 28,3 % en comptable et de 36,3 % à 34,5 % en ajusté sur l'exercice 2026 (communiqué du 30 septembre 2026). Le marché a déjà sanctionné le risque : SPGI a perdu 11,3 % le 3 février 2026 (série de notre pipeline). Ce jour-là, Reuters attribuait la chute des valeurs de données (FactSet −10,5 %, Thomson Reuters −18 %) aux nouveaux modules d'agent d'Anthropic."
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Accès intact au financement : 2,0 Md$ d'obligations placées le 16 novembre 2026 en trois tranches à 2031, 2034 et 2036, avec des coupons de 5,60 %, 5,80 % et 6,00 % (5,79 % de coupon moyen pondéré, notre calcul). Les fonds iront aux besoins généraux, dont le remboursement de dette et les rachats (supplément de prospectus 424B5 du 16 novembre 2026).",
+    "Aucune cyberattaque n'a eu à ce jour d'effet significatif selon le 10-K 2025 (rubrique 1C). Le conseil reçoit deux fois par an un rapport du responsable de la sécurité informatique. Kfir Godrich, ancien directeur de l'innovation et responsable des technologies de BlackRock, qui y supervisait la cybersécurité, les données et l'IA, entre au conseil et au comité d'audit le 1er janvier 2027 (communiqué du 17 novembre 2026).",
+    "Activité diversifiée par région : États-Unis 62,0 %, Europe 22,2 %, Asie 10,5 % et reste du monde 5,4 % du chiffre d'affaires du 1er semestre 2026 (5 154, 1 848, 870 et 446 M$ sur 8 318 M$, Mobility encore incluse, 10-Q du 2e trimestre 2026, notre calcul). Le métier le plus cyclique, la notation transactionnelle, ne pèse que 18,4 % du chiffre d'affaires du 3e trimestre 2026 (677 / 3 678 M$)."
+   ],
+   "contre": [
+    "Le risque réglementaire a déjà coûté cher. Règlement de 1,375 Md$ avec le département de la Justice et les États américains en février 2015 sur la notation de produits structurés. Amende de 20 M$ de la SEC le 3 septembre 2024 pour des communications non archivées (décision 34-100907). Amende de 1,11 M€ de l'ESMA le 24 mars 2023 pour des notations publiées avant l'émission des titres.",
+    "Deux dossiers ouverts ne sont ni chiffrés ni provisionnés (note 12 des 10-Q de 2026). S&P Global Ratings est « en communication continue » avec les services de la SEC sur le respect de ses obligations, et des sanctions sont possibles. L'action collective australienne sur des CDO notés entre 2005 et 2007, engagée le 7 août 2020, est toujours en cours. La société dit ne pas pouvoir en estimer l'issue.",
+    "Les émissions obligataires et les marchés actions sont des moteurs corrélés. Ratings a fait 34,6 % du chiffre d'affaires du 3e trimestre 2026, avec seulement +2 %, et chez Moody's le chiffre d'affaires de la notation a reculé de 1 % au même trimestre (communiqué du 21 octobre 2026). Le poids de la Chine n'est pas publié : il est inconnu (null). Les lois chinoises sur les données figurent parmi les facteurs de risque du 10-K 2025."
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Les prévisions remontent depuis la fin du printemps. Le 28 avril 2026, la prévision de BPA ajusté était maintenue (19,40 à 19,65 $, Mobility incluse, Dow Jones). Le 28 juillet 2026, elle a été recalculée hors Mobility (17,50 à 17,75 $, non comparable selon la société). Le 27 octobre 2026, elle a été relevée de 0,20 $ (+1,1 %, à 17,70 à 17,95 $), et la croissance organique attendue est passée de 6-8 % à 7,5-8,5 %.",
+    "L'action vaut 26,9 fois le milieu de la prévision 2026 de BPA ajusté (478,61 $ au 8 décembre 2026 / 17,825 $). Moody's vaut 30,1 fois sur la même base (503,53 $ / 16,75 $, milieu de sa prévision réaffirmée le 21 octobre 2026). Le marché garde donc une décote d'environ 11 % sur SPGI, liée au risque Capital IQ et IA.",
+    "Une base d'actionnaires stable : Vanguard Capital Management déclare 22,4 millions d'actions, soit 7,38 % du capital au 31 mars 2026 (Schedule 13G du 30 avril 2026). Les rachats prévus de plus de 7 Md$ en 2026 représentent environ 5,1 % de la capitalisation (7 / 137,8 Md$, notre calcul)."
+   ],
+   "contre": [
+    "Le point de départ est une déception. La prévision du 10 février 2026 (19,40 à 19,65 $) était 2,1 % sous le consensus LSEG de 19,94 $ (Reuters). Du 2 au 11 février 2026, l'action a perdu 25,9 % (de 499,21 à 369,69 $), contre −17,3 % pour Moody's et −19,1 % pour FactSet du 30 janvier au 13 février (séries hebdomadaires de notre pipeline).",
+    "Les attentes implicites restent exigeantes. Le rendement bénéficiaire sur la prévision n'est que de 3,72 % (17,825 / 478,61). Le rendement du cash-flow libre de 3,6 % suppose environ 4,4 % de croissance perpétuelle à 8 % de rendement exigé (pilier 14). L'action a regagné 29,5 % depuis son plus bas du 11 février, et reste 3,2 % sous son niveau du 31 décembre 2025.",
+    "Plusieurs données de marché manquent. Positions courtes : aucun chiffre FINRA ou Nasdaq accessible (null). Part totale des institutionnels : non relevée (null). Cause de la baisse de 4,1 % du 17 novembre 2026, au lendemain de l'émission obligataire : non trouvée dans une source reconnue. Cause de la hausse de 16,6 % entre le 2 et le 23 octobre 2026, avant les résultats : non expliquée non plus."
+   ]
+  },
+  {
    "id": "14",
    "nom": "Valorisation",
    "note": 3,
@@ -90,7 +218,7 @@
    "pour": [
     "28,3 fois le BPA comptable sur douze mois, au milieu de ses pairs, avec le même calcul : Moody's 30,3, MSCI 34,9, ICE 24,3, FactSet 22,5 (médiane 27,3).",
     "26,7 fois la prévision de BPA ajusté 2026 (17,70 à 17,95 $, relevée le 27 octobre 2026), pour une croissance organique attendue de 7,5 à 8,5 % plus environ 4 % de rachats nets par an.",
-    "Une revue stratégique de Capital IQ peut libérer de la valeur : selon Bloomberg (27 octobre 2026), une scission de l'unité pourrait être valorisée « dans le haut de la fourchette à un chiffre » en milliards de dollars."
+    "Une revue stratégique de Capital IQ peut libérer de la valeur : selon Bloomberg (1er septembre 2026), une scission de l'unité pourrait être valorisée « dans le haut de la fourchette à un chiffre » en milliards de dollars."
    ],
    "contre": [
     "Rendement du cash-flow libre de 3,6 % seulement : à 8 % de rendement exigé, le prix suppose environ 4,4 % de croissance perpétuelle. C'est atteignable, mais il n'y a pas de marge d'erreur.",
@@ -220,6 +348,86 @@
    "Rendement attendu à cinq ans",
    "environ 6,3 % par an",
    "Pondération 25 / 50 / 25 des scénarios favorable (12 %), central (7 %) et défavorable (−1 %). Chaque scénario additionne dividende, croissance du BPA et variation du multiple."
+  ],
+  [
+   "Croissance annuelle moyenne du chiffre d'affaires 2020-2025",
+   "+15,6 % par an",
+   "(15 336 / 7 442)^(1/5) − 1. Comptable, fusion IHS Markit incluse (à partir du 28 février 2022). 10-K 2020 et 2025."
+  ],
+  [
+   "Croissance annuelle moyenne du BPA dilué comptable 2020-2025",
+   "+8,7 % par an",
+   "(14,66 / 9,66)^(1/5) − 1. 10-K 2020 et 2025."
+  ],
+  [
+   "Croissance annuelle moyenne du BPA dilué comptable 2021-2025",
+   "+4,0 % par an",
+   "(14,66 / 12,51)^(1/4) − 1. Dernière année avant fusion : 2021 (document financier 2022)."
+  ],
+  [
+   "Croissance annuelle moyenne du BPA ajusté 2022-2025",
+   "+16,8 % par an",
+   "(17,83 / 11,19)^(1/3) − 1. 2022 « pro forma » ajusté de la société (8-K du 2024-02-08), 2025 ajusté (8-K du 2026-02-10). Chiffres non GAAP de la société, hors amortissement des incorporels."
+  ],
+  [
+   "Croissance du chiffre d'affaires 2023-2025",
+   "+10,8 % par an ; Ratings +19,1 % ; Indices +14,8 % ; Energy +8,7 % ; Mobility +8,5 % ; Market Intelligence +6,0 %",
+   "(15 336 / 12 497)^(1/2) − 1, et même calcul par métier sur les chiffres du 10-K 2025 (Ratings 3 332 → 4 724 ; Indices 1 403 → 1 850 ; Energy 1 946 → 2 299 ; Mobility 1 484 → 1 747 ; MI 4 376 → 4 916 M$)."
+  ],
+  [
+   "Nombre d'actions diluées",
+   "environ 242 millions (2021) → 305,1 millions (2025), +26 %",
+   "2021 : 3 024 M$ / 12,51 $ = 241,7 millions (calcul). 2025 : 305,1 millions publiés (10-K 2025). Effet de la fusion payée en actions, net des rachats."
+  ],
+  [
+   "Répartition géographique 2025",
+   "États-Unis 60,8 % ; Europe 23,0 % ; Asie 10,7 % ; reste du monde 5,5 %",
+   "9 322 ; 3 531 ; 1 640 ; 843 / 15 336 M$ (10-K 2025). En 2018 : 59,9 / 24,7 / 10,3 / 5,1 % (10-K 2020)."
+  ],
+  [
+   "Poids et marges comptables par métier 2025",
+   "MI 31,6 % / 20,2 % ; Ratings 30,4 % / 63,8 % ; Energy 14,8 % / 41,0 % ; Indices 11,9 % / 68,7 % ; Mobility 11,2 % / 21,6 %",
+   "Chiffre d'affaires du métier / 15 536 M$ (total avant 200 M$ d'éliminations) ; résultat d'exploitation du métier / chiffre d'affaires du métier : 991/4 916 ; 3 013/4 724 ; 943/2 299 ; 1 271/1 850 ; 378/1 747 (10-K 2025)."
+  ],
+  [
+   "Marge d'exploitation comptable",
+   "2021 : 50,9 % ; 2023 : 32,2 % ; 2025 : 42,2 % (40,5 % hors plus-values)",
+   "4 221 / 8 297 ; 4 020 / 12 497 ; 6 478 / 15 336 et (6 478 − 273) / 15 336. Marge ajustée de la société : 45,9 % en 2023, 50,4 % en 2025."
+  ],
+  [
+   "Rendement du capital investi 2025",
+   "11,3 % (10,1 % avec les minoritaires rachetables)",
+   "EBIT 6 478 − 273 de plus-values = 6 205 M$ × (1 − 22,6 % de taux effectif) = 4 803 M$. Capital investi fin 2025 : capitaux propres totaux 31 235 + dette 13 088 (718 + 12 370) − trésorerie 1 745 = 42 578 M$ ; avec les 4 917 M$ d'intérêts minoritaires rachetables (essentiellement les 27 % de CME dans Indices) : 47 495 M$. Sur capital moyen 2024-2025 : 10,1 %. Coût du capital 8-9 % : écart de 1 à 3 points. 2024 : 10,1 % (4 334 / 42 988). Différent des 16,8 % de la fiche rapide, calculés sur le bilan post-scission du 30 septembre 2026."
+  ],
+  [
+   "Conversion en cash 2021-2025",
+   "120 %",
+   "Σ (flux opérationnel − investissements) 20 665 M$ / Σ résultat net part du groupe 17 221 M$. 2025 seul : 5 456 / 4 471 = 122 %."
+  ],
+  [
+   "Part du cash-flow libre rendue 2021-2025",
+   "139 % (dividendes 25 %, rachats 114 %) ; 87 % hors 2022",
+   "(5 218 de dividendes + 23 607 de rachats) / 20 665 M$. Sur la définition de la société (après 1 385 M$ de versements aux minoritaires) : 150 %. Hors 2022 (rachat accéléré de 12 004 M$ promis à la fusion) : 15 797 / 18 151 M$."
+  ],
+  [
+   "Acquisitions et cessions en cash 2021-2025",
+   "acquisitions nettes 2 513 M$ ; cessions 6 256 M$",
+   "Acquisitions : 99 + (−210) + 296 + 305 + 2 023. Cessions : 16 + 3 509 + 1 014 + 168 + 1 549 (tableaux de flux, 10-K 2022 et 2025). La fusion IHS Markit (43 536 M$, en actions) n'y figure pas."
+  ],
+  [
+   "Prix moyen des rachats",
+   "2022 : 358 $ ; 2023 : 384 $ ; 2024 : 493 $ ; 2025 : 538 $",
+   "Montant / nombre d'actions reçues : 12 004 / 33,5 ; 3 301 / 8,6 ; 3 301 / 6,7 ; 5 001 / 9,3 (10-K). Approximation : les rachats accélérés livrent des actions sur deux exercices."
+  ],
+  [
+   "Synergies IHS Markit",
+   "coûts : 619 M$ contre ~600 M$ visés (+3 %) ; revenus : 152 M$ fin 2023 contre ~350 M$ visés (43 %)",
+   "Communiqué de clôture du 2022-02-28 et 8-K du 2024-02-08. Pas de point d'arrivée relevé pour les synergies de revenus."
+  ],
+  [
+   "Dividende par action 2016-2025",
+   "+11,5 % par an",
+   "(3,84 / 1,44)^(1/9) − 1, dividendes déclarés par action (10-K 2018 et 2025)."
   ]
  ],
  "scen12": [
@@ -261,10 +469,18 @@
   "IA et Market Intelligence : le métier à 26 % de marge comptable est le plus exposé, et la revue stratégique de Capital IQ ne dit encore ni le périmètre, ni le calendrier, ni le prix.",
   "Marchés actions : les commissions sur encours d'Indices (1 062 M$ sur neuf mois 2026, +21 %) suivent directement le niveau des encours.",
   "Réglementation de la notation : échanges en cours avec la SEC sur la conformité de S&P Global Ratings, et action collective en Australie sur des notations de CDO.",
-  "Multiple : 26,7 fois les bénéfices ajustés attendus ; une simple normalisation vers 22 fois coûterait environ 18 % sans dégradation des comptes."
+  "Multiple : 26,7 fois les bénéfices ajustés attendus ; une simple normalisation vers 22 fois coûterait environ 18 % sans dégradation des comptes.",
+  "Réglementation de la notation : la SEC (échanges en cours, non chiffrés) et l'ESMA ont déjà sanctionné S&P (20 M$ en 2024, 1,11 M€ en 2023, 1,375 Md$ en 2015). Une nouvelle sanction coûterait peu en montant, mais pèserait sur l'image d'un métier fondé sur la confiance.",
+  "Exécution de la revue de Capital IQ : la séparation, l'externalisation en Inde (Cognizant, 1 500 salariés selon Reuters) et la migration des clients peuvent désorganiser Market Intelligence pendant l'opération.",
+  "Coût de l'IA : aucune dépense de technologie n'est publiée. La compression de marge de FactSet (−1,8 point ajusté sur l'exercice 2026) montre ce que peut coûter la course aux outils.",
+  "Coût de la dette en hausse : les nouvelles obligations portent 5,6 à 6,0 % de coupon (novembre 2026), un niveau à comparer au coût de la dette existante au prochain 10-K."
  ],
  "changer": "Vers le haut : un cours qui retombe vers 400 $ sans dégradation de la prévision (soit environ 22 fois le BPA ajusté) ; une cession de Capital IQ à un prix d'au moins 7 Md$ ; des émissions facturées qui tiennent au 4e trimestre 2026 malgré la base de comparaison. Vers le bas : un recul du chiffre d'affaires de Market Intelligence ou des abonnements sous +4 % ; une prévision 2027 de BPA ajusté sous +8 % ; une sanction de la SEC visant Ratings ; une dette nette / EBITDA au-dessus de 2 fois pour financer les rachats.",
  "faits": [
+  {
+   "d": "2026-01",
+   "t": "Cession d'Enterprise Data Management et de thinkFolio (Market Intelligence), après le rachat de With Intelligence en novembre 2025."
+  },
   {
    "d": "2026-02-10",
    "t": "Résultats 2025 : chiffre d'affaires 15 336 M$ (+8 %), BPA comptable 14,66 $, ajusté 17,83 $. Prévision 2026 de 19,40 à 19,65 $ de BPA ajusté, Mobility incluse, sous le consensus LSEG de 19,94 $. L'action clôture en baisse de 9,7 %, au plus bas depuis plus de deux ans, sur fond de craintes liées à l'IA dans les logiciels et les données (Reuters)."
@@ -274,12 +490,16 @@
    "t": "Plus bas de 52 semaines : 369,69 $ en clôture ajustée, soit −28,5 % par rapport au plus haut de 516,89 $ du 16 janvier 2026 (série de notre pipeline)."
   },
   {
-   "d": "2026-01",
-   "t": "Cession d'Enterprise Data Management et de thinkFolio (Market Intelligence), après le rachat de With Intelligence en novembre 2025."
-  },
-  {
    "d": "2026-07-01",
    "t": "Scission de Mobility effective : une action Mobility Global (NYSE : MBGL) pour une action S&P Global détenue le 15 juin. Mobility passe en activités abandonnées ; 182 M$ de frais de séparation sur neuf mois."
+  },
+  {
+   "d": "2026-10-19",
+   "t": "Thomas Kim devient directeur juridique (communiqué du 9 octobre 2026), succédant à Steve Kemps qui part à la retraite fin 2026. Il a été directeur juridique de Gartner et de Thomson Reuters, où il a mené la séparation de la division financière et risques (Refinitiv). C'est une expérience directement utile pour une éventuelle séparation de Capital IQ."
+  },
+  {
+   "d": "2026-10-26",
+   "t": "Acquisition d'OpenZeppelin finalisée (sécurité des contrats intelligents sur chaîne de blocs ; accord annoncé le 17 septembre 2026). Montant non publié dans le communiqué."
   },
   {
    "d": "2026-10-27",
@@ -287,25 +507,77 @@
   },
   {
    "d": "2026-10-27",
-   "t": "Annonce d'une revue stratégique de Capital IQ et des activités de données associées (la majeure partie de Kensho Data & Platforms). RatingsDirect, RatingsXpress et Enterprise Solutions restent dans le groupe. Pas de calendrier. Bloomberg évoque une valeur « dans le haut de la fourchette à un chiffre » en milliards de dollars."
+   "t": "Annonce d'une revue stratégique de Capital IQ et des activités de données associées (la majeure partie de Kensho Data & Platforms). RatingsDirect, RatingsXpress et Enterprise Solutions restent dans le groupe. Pas de calendrier. Bloomberg avait évoqué dès le 1er septembre 2026 une valeur « dans le haut de la fourchette à un chiffre » en milliards de dollars."
   },
   {
    "d": "2026-10-27",
    "t": "Plus de 4 Md$ de rachats d'actions sur neuf mois, dont 2,6 Md$ au 3e trimestre, et plus de 7 Md$ prévus sur 2026. Dividende trimestriel de 0,97 $."
+  },
+  {
+   "d": "2026-11-12",
+   "t": "Market Intelligence étend son partenariat avec Mizuho sur la gestion du cycle de vie des clients (Enterprise Solutions, hors périmètre de la revue stratégique)."
+  },
+  {
+   "d": "2026-11-16",
+   "t": "Placement de 2,0 Md$ d'obligations : 750 M$ à 5,60 % échéance 2031, 600 M$ à 5,80 % échéance 2034, 650 M$ à 6,00 % échéance 2036. Règlement le 18 novembre, produit net d'environ 1,98 Md$ (424B5)."
+  },
+  {
+   "d": "2026-11-17",
+   "t": "Kfir Godrich, ancien directeur de l'innovation de BlackRock, entre au conseil et au comité d'audit le 1er janvier 2027. Même jour : −4,1 % en clôture (452,35 $), cause non établie."
+  },
+  {
+   "d": "2026-11-25",
+   "t": "Reuters, citant deux sources : Cognizant négocie la reprise d'une partie des opérations de Capital IQ, soit l'équipe données et opérations du centre de compétences en Inde, environ 1 500 salariés. Les discussions sont préliminaires. C'est une externalisation, pas une vente de Capital IQ. Aucun prix n'est cité. −0,7 % avant l'ouverture."
+  },
+  {
+   "d": "2026-11-25",
+   "t": "Date d'enregistrement pour le dividende du 4e trimestre de 0,97 $ (3,88 $ en rythme annuel), payé le 10 décembre 2026. Plus de 50 ans de hausses annuelles (communiqué du 29 septembre 2026)."
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Platts lance des évaluations de prix de la puissance de calcul GPU aux États-Unis : un nouvel étalon lié à l'IA."
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Martina Cheung (directrice générale) à la conférence UBS sur la technologie et l'IA (entretien retransmis). Contenu non relevé dans une source acceptée."
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Martina Cheung à la conférence Goldman Sachs sur les services financiers. Contenu (Capital IQ, croissance liée à l'IA) non relu : la seule synthèse trouvée vient d'un site exclu. Même jour : S&P Dow Jones Indices lance avec Kalshi les premiers indices fondés sur des contrats événementiels."
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Clôture à 478,61 $ : +6,2 % depuis la veille des résultats du 3e trimestre (450,65 $ le 26 octobre), +29,5 % depuis le plus bas du 11 février, −7,4 % sous le plus haut du 16 janvier 2026."
   }
  ],
  "dates": [
   {
-   "d": "2027-02",
-   "t": "Résultats annuels 2026 et première prévision 2027 hors Mobility (date à confirmer)"
+   "d": "2026-12-10",
+   "t": "Paiement du dividende trimestriel de 0,97 $"
   },
   {
    "d": "2026-12-15",
-   "t": "Publication mensuelle des émissions facturées et des volumes de dérivés (données de novembre), le 15 de chaque mois"
+   "t": "Émissions facturées et volumes de dérivés de novembre (publication mensuelle)"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Kfir Godrich entre au conseil (comité d'audit)"
+  },
+  {
+   "d": "2027-01",
+   "t": "Annonce de la date des résultats 2026. L'an dernier, elle avait été annoncée le 9 janvier pour une publication le 10 février. Date exacte 2027 non publiée au 9 décembre 2026."
+  },
+  {
+   "d": "2027-01",
+   "t": "Déclaration habituelle du dividende du 1er trimestre 2027, date non publiée"
+  },
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026 et première prévision 2027 hors Mobility (date exacte non publiée)"
   },
   {
    "d": "2027",
-   "t": "Issue de la revue stratégique de Capital IQ (aucun calendrier donné)"
+   "t": "Issue de la revue stratégique de Capital IQ, sans calendrier ; éventuel accord d'externalisation avec Cognizant"
   }
  ],
  "niveaux": "475,33 $ au 7 décembre 2026 : −3,86 % depuis le 1er janvier. Plus haut de 52 semaines 516,89 $ (16 janvier 2026), plus bas 369,69 $ (11 février 2026), en clôtures ajustées. Repères calculés par nous sur la prévision de BPA ajusté 2026 de 17,825 $ : 22 fois correspond à environ 392 $, 25 fois à environ 446 $, 28 fois à environ 499 $. Attention : les cours antérieurs au 1er juillet 2026 sont ajustés de la distribution de Mobility par la source de cours.",
@@ -357,7 +629,26 @@
   "BPA ajustés publiés des 1er et 2e trimestres 2026 non relevés : le PER ajusté repose sur la prévision annuelle.",
   "Cause de la hausse de près de 14 % du 30 juin au 2 juillet 2026 dans notre série de cours : probablement un effet de l'ajustement à la scission de Mobility, à vérifier.",
   "Montant et objet des échanges entre S&P Global Ratings et la SEC (note 12 du 10-Q) : non chiffrés.",
-  "Piliers 03, 06, 07, 08, 10, 11, 12 et 13 : non traités dans cette passe rapide."
+  "Synergies de revenus IHS Markit : dernier point relevé 152 M$ fin 2023 ; le niveau atteint en 2024-2026 contre l'objectif de 350 M$ n'a pas été trouvé.",
+  "Croissance organique 2024 à taux de change constant non relevée (communiqué de l'exercice 2024 inaccessible dans sa version complète).",
+  "Capitaux propres part du groupe à fin 2025 non isolés : le rendement du capital investi utilise les capitaux propres totaux (31 235 M$), minoritaires non rachetables compris.",
+  "Retraitements éventuels de 2020-2022 dans les 10-K ultérieurs non vérifiés ; 2023-2025 seront republiés hors Mobility dans le 10-K 2026.",
+  "Plus-value de cession de 2016 prise à « 1,1 Md$ » (arrondi du 10-K 2018) : marge hors plus-values approchée.",
+  "Rémunération totale de la directrice générale (tableau récapitulatif) et ratio d'équité non relevés ; circulaire 2026 (exercice 2025) non lue.",
+  "Absence de dépréciation des écarts d'acquisition d'IHS Markit : non vérifiée dans les notes des 10-K 2023 à 2025.",
+  "Accès direct aux pages XBRL de sec.gov (companyconcept, R4.htm) refusé pendant cette passe : chiffres lus dans les rapports annuels publiés par la société, qui reprennent les 10-K.",
+  "Positions courtes sur SPGI (FINRA ou Nasdaq) : aucune donnée accessible, null.",
+  "Part totale des institutionnels et principaux détenteurs 13F au 30 septembre 2026 : non relevées. Seul le 13G de Vanguard Capital Management (7,38 % au 31 mars 2026) a été lu. BlackRock et State Street ne sont pas vérifiés.",
+  "Contenu des interventions de Martina Cheung aux conférences UBS (2 décembre) et Goldman Sachs (8 décembre 2026), en particulier sur Capital IQ : à écouter sur la retransmission du site investisseurs. La seule synthèse trouvée vient d'un site exclu.",
+  "Émissions facturées d'octobre (publiées vers le 15 novembre 2026) : chiffres introuvables dans une source acceptée.",
+  "Dépenses de technologie et d'IA, revenus liés à l'IA, chiffre d'affaires de Capital IQ : non publiés.",
+  "Poids de la Chine dans le chiffre d'affaires et activité de S&P Global (China) Ratings : non publiés.",
+  "La fiche rapide écrit que la prévision 2026 a été « relevée deux fois ». Seule la hausse du 27 octobre 2026 (+0,20 $) est comparable. Le 28 avril, la prévision a été maintenue ; le 28 juillet, elle a été recalculée hors Mobility et la société la dit non comparable. À corriger dans le pilier 15 et le champ « structurel ».",
+  "La fiche rapide date l'estimation de Bloomberg sur Capital IQ (« haut de la fourchette à un chiffre » en milliards de dollars) au 27 octobre 2026. L'article d'origine est du 1er septembre 2026.",
+  "Causes de la baisse de 4,1 % du 17 novembre 2026, de la hausse de 16,6 % entre le 2 et le 23 octobre 2026 et de la hausse de 4,4 % du 3 septembre 2026 : non établies par une source reconnue.",
+  "Série de cours avant le 1er juillet 2026 : à vérifier si elle est ajustée de la scission de Mobility (+7,7 % et +6,0 % les 1er et 2 juillet). Les niveaux de février (369,69 $) en dépendent, mais pas les variations en pourcentage d'une même période.",
+  "Montant payé pour OpenZeppelin : non relevé.",
+  "Rendement du capital investi : deux bases (10,1-11,3 % fin 2025 avec Mobility ; 16,8 % au 30 septembre 2026 après scission) à réconcilier sur le 10-K 2026."
  ],
  "sources": [
   "S&P Global, 10-Q du 3e trimestre 2026 au 30 septembre 2026 (sec.gov) : comptes, bilan, flux, ventilation par métier et par nature de revenus, note 12 contentieux",
@@ -369,8 +660,123 @@
   "MSCI, communiqués de résultats du 4e trimestre 2025 (2026-01-28) et du 3e trimestre 2026 (2026-10-20)",
   "Intercontinental Exchange, communiqués de résultats de l'exercice 2025 (2026-02-05) et du 3e trimestre 2026 (2026-10-29)",
   "FactSet, communiqué de résultats de l'exercice 2026 (2026-09-30)",
-  "Cours relevés par le pipeline Invest Outlook le 2026-12-07"
+  "Cours relevés par le pipeline Invest Outlook le 2026-12-07",
+  "S&P Global, 10-K de l'exercice 2018 (sec.gov, Archives 64040/000006404019000059) : comptes 2016-2018, tableau des flux, dividendes par action",
+  "S&P Global, document financier du rapport annuel 2020 (spglobal.com, SPGI-Financial-Performance-2020.pdf, reprise du 10-K 2020) : comptes et flux 2018-2020, ventilation géographique",
+  "S&P Global, document financier du rapport annuel 2022 (spglobal.com, spgi-financials-2022.pdf, reprise du 10-K 2022) : comptes et flux 2020-2022, bilan 2021-2022, prix de la fusion IHS Markit",
+  "S&P Global, rapport annuel 2025 reprenant le 10-K 2025 (spglobal.com, annual-report-2025.pdf) : comptes, flux, métiers, géographie 2023-2025, dette, impôts, actions diluées, absence de client > 10 %",
+  "S&P Global, communiqué de résultats de l'exercice 2025, 8-K du 2026-02-10 : bilan résumé, marge et BPA ajustés, croissance organique, cash-flow libre ajusté, cadre de retour de 85 %",
+  "S&P Global, communiqué de résultats de l'exercice 2023, 8-K du 2024-02-08 : BPA ajusté 2022-2023, synergies de coûts et de revenus",
+  "S&P Global, communiqué de clôture de la fusion avec IHS Markit, 2022-02-28 (press.spglobal.com) : objectifs de synergies et rachat de 12 Md$",
+  "S&P Global, communiqué de l'Investor Day du 1er décembre 2022, 8-K (sec.gov) : objectifs 2025-2026",
+  "S&P Global, communiqué de l'Investor Day du 13 novembre 2025, 8-K (sec.gov) : objectifs à moyen terme",
+  "S&P Global, circulaire de procuration 2025 (DEF 14A, spglobal.com) : critères de rémunération, versements 2024, vote consultatif",
+  "S&P Global, communiqué « S&P Global and Anthropic Announce Integration… into Claude », 2025-07-15 (press.spglobal.com)",
+  "S&P Global, communiqué sur l'application pour ChatGPT (connecteur Kensho), 2026-02-09 (spglobal.com)",
+  "S&P Global, communiqué « Expands Collaboration with Microsoft… Microsoft 365 Copilot », 2026-08-12",
+  "S&P Global, communiqués ChatIQ du 2025-10-22 et du 2026-10-06 ; portail de données pour l'IA, 2026-09-28 et 2026-10-15 ; Platts GPU Compute, 2026-12-01",
+  "S&P Global, communiqué sur la nouvelle organisation de Market Intelligence (Kensho Data & Platforms), 2026-07-06",
+  "S&P Global, 10-K de l'exercice 2025 (sec.gov) : stratégie IA, rubrique 1C cybersécurité, réglementation des agences de notation, effectifs",
+  "S&P Global, 10-Q du 2e trimestre 2026 (sec.gov) : note 12 contentieux et réglementation, chiffre d'affaires par région, programmes de rachat",
+  "S&P Global, communiqués de résultats des 1er, 2e et 3e trimestres 2026 (8-K du 2026-07-28 et du 2026-10-27) : prévisions",
+  "Dow Jones Newswires (Connor Hart), « S&P Global tempers outlook… », 2026-04-28",
+  "S&P Global, supplément de prospectus 424B5 du 2026-11-16 (sec.gov) et communiqués de placement du 2026-11-16",
+  "S&P Global, communiqués : nouveau directeur juridique (2026-10-09), Kfir Godrich au conseil (2026-11-17), conférences UBS et Goldman Sachs (2026-11-20), dividende du 4e trimestre (2026-09-29), OpenZeppelin (2026-10-26), Mizuho (2026-11-12), Kalshi (2026-12-08)",
+  "Reuters, « Anthropic's new AI tools deepen selloff in data analytics and software stocks », 2026-02-03",
+  "Reuters, discussions entre Cognizant et S&P Global sur Capital IQ, 2026-11-25 (dépêche reprise ; l'original sur reuters.com n'a pas été ouvert)",
+  "Bloomberg News (Gillespie, Gould), « S&P Weighs Multibillion-Dollar Spinout of Data Unit CapIQ », 2026-09-01",
+  "SEC, décision administrative 34-100907 contre S&P Global Ratings, 2024-09-03 ; département de la Justice, règlement de 1,375 Md$, 2015-02-03 ; ESMA, amende de 1,11 M€ contre S&P Global Ratings Europe, 2023-03-24",
+  "Vanguard Capital Management, Schedule 13G sur S&P Global, signé le 2026-04-30 (événement du 2026-03-31)",
+  "Moody's, communiqué de résultats du 3e trimestre 2026 (8-K du 2026-10-21)",
+  "FactSet, communiqués de résultats du 3e trimestre (2026-07-01) et de l'exercice 2026 (2026-09-30), 8-K sur sec.gov",
+  "Cours : pipeline Invest Outlook (docs/charts/SPGI.json, MCO.json, FDS.json ; data/market.json au 2026-12-08)"
  ],
- "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées : qualité sur 02 + 04 + 05 + 09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14. Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Il n'existe pas de couche sectorielle pour les données financières, la notation et les indices : méthode générale appliquée."
+ "depuis_la_derniere_fiche": "Passage de la fiche rapide du 2026-12-09 (nuit) à l'analyse complète, le même jour. Ajouts : piliers 03, 06, 07, 08, 10, 11, 12 et 13, série de dix ans de comptes (2016-2025), faits du 27 octobre au 8 décembre 2026 (2,0 Md$ d'obligations à 5,60-6,00 % le 16 novembre ; Reuters, 25 novembre : Cognizant négocie la reprise d'environ 1 500 salariés des opérations de données de Capital IQ en Inde, une externalisation et non une vente ; entrée de Kfir Godrich au conseil). Notes : qualité de 87 (renormalisée sur 4 piliers) à 82 sur 9 piliers, l'écart venant de la croissance du BPA moins rapide que celle du chiffre d'affaires depuis la fusion IHS Markit (07 = 3,5), de l'allocation du capital (10 = 3,5 : rachats de 2025 à environ 538 $ en moyenne) et d'un rendement du capital investi plus modeste sur la base de fin 2025 ; potentiel de 60 à 69 ; valorisation inchangée à 60 (13 = 3 : 26,9 fois contre 30,1 pour Moody's sur la même base). Corrections de la fiche rapide : la prévision 2026 n'a été relevée qu'une fois (27 octobre), et l'estimation de Bloomberg sur Capital IQ date du 1er septembre 2026. Cours de référence des calculs inchangé (475,33 $ au 7 décembre) ; clôture du 8 décembre : 478,61 $ (+0,7 %).",
+ "note_methode": "Analyse complète : quatorze piliers notés (01 = contexte). Notes calculées selon les pondérations du référentiel, sans renormalisation : qualité = 0,2 × (02×12 + 04×16 + 05×16 + 06×8 + 07×10 + 08×12 + 09×12 + 10×8 + 12×6) ; potentiel = 0,2 × (03×30 + 11×25 + 13×15 + 15×30) ; valorisation = 0,2 × (14×70 + 13×30). Il n'existe pas de couche sectorielle pour les données financières, la notation et les indices : méthode générale appliquée ; pas de médiane de maillon de l'étage 1 (data/sectors.json absent), comparaison avec Moody's, MSCI, ICE et FactSet calculée à la main.",
+ "series10": {
+  "unit": "Md$",
+  "note": "Exercices calés sur l'année civile, en milliards de dollars. Marge = résultat d'exploitation comptable / chiffre d'affaires. Résultat net part du groupe. Cash-flow libre = flux d'exploitation − investissements corporels et logiciels capitalisés, calculé par nous (la société retire en plus les versements aux minoritaires). Dividende par action déclaré, versé dans l'année (quatre acomptes trimestriels). Sources : 10-K 2018 (2016-2018), document financier du rapport annuel 2020 reprenant le 10-K (2018-2020), document financier 2022 reprenant le 10-K (2020-2022), rapport annuel 2025 reprenant le 10-K (2023-2025). Chiffres tels que publiés dans le 10-K le plus récent qui les couvre, sans retraitement : 2023-2025 incluent encore Mobility (scindée le 1er juillet 2026) et ne sont pas retraités ; à partir du 10-K 2026, ces années seront republiées hors Mobility. Ruptures : 2016 inclut environ 1,1 Md$ de plus-values de cession (marge hors plus-values ≈ 39,6 %) ; 2022 inclut 1 898 M$ de plus-values (marge hors plus-values 27,2 %) et ne compte IHS Markit qu'à partir du 28 février 2022 ; 2023 est alourdi par 236 M$ de frais de fusion, une perte de cession de 70 M$ et 1 042 M$ d'amortissement des incorporels. Non relu : l'éventuel retraitement de 2020-2022 dans les 10-K ultérieurs.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 5.66,
+    "mop": 59.0,
+    "rn": 2.11,
+    "fcf": 1.45,
+    "div": 1.44
+   },
+   {
+    "y": 2017,
+    "ca": 6.06,
+    "mop": 42.6,
+    "rn": 1.5,
+    "fcf": 1.89,
+    "div": 1.64
+   },
+   {
+    "y": 2018,
+    "ca": 6.26,
+    "mop": 44.6,
+    "rn": 1.96,
+    "fcf": 1.95,
+    "div": 2.0
+   },
+   {
+    "y": 2019,
+    "ca": 6.7,
+    "mop": 48.2,
+    "rn": 2.12,
+    "fcf": 2.66,
+    "div": 2.28
+   },
+   {
+    "y": 2020,
+    "ca": 7.44,
+    "mop": 48.6,
+    "rn": 2.34,
+    "fcf": 3.49,
+    "div": 2.68
+   },
+   {
+    "y": 2021,
+    "ca": 8.3,
+    "mop": 50.9,
+    "rn": 3.02,
+    "fcf": 3.56,
+    "div": 3.08
+   },
+   {
+    "y": 2022,
+    "ca": 11.18,
+    "mop": 44.2,
+    "rn": 3.25,
+    "fcf": 2.51,
+    "div": 3.32
+   },
+   {
+    "y": 2023,
+    "ca": 12.5,
+    "mop": 32.2,
+    "rn": 2.63,
+    "fcf": 3.57,
+    "div": 3.6
+   },
+   {
+    "y": 2024,
+    "ca": 14.21,
+    "mop": 39.3,
+    "rn": 3.85,
+    "fcf": 5.57,
+    "div": 3.64
+   },
+   {
+    "y": 2025,
+    "ca": 15.34,
+    "mop": 42.2,
+    "rn": 4.47,
+    "fcf": 5.46,
+    "div": 3.84
+   }
+  ]
+ }
 }
