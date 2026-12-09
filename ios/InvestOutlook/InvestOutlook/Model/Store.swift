@@ -380,6 +380,9 @@ final class Store: ObservableObject {
         return out
     }
 
+    /// Projet claude.ai « Investissement » : « Creuser » copie la demande puis ouvre ce projet.
+    let claudeProjectURL = URL(string: "https://claude.ai/project/019fc842-d146-700b-8765-a4cfd46309fd")!
+
     func claudeURL(_ prompt: String) -> URL? {
         let allowed = CharacterSet(charactersIn: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-._~")
         let q = prompt.addingPercentEncoding(withAllowedCharacters: allowed) ?? ""

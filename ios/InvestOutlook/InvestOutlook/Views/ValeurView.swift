@@ -5,6 +5,7 @@ import UIKit
 /// Fiche d'une valeur : cours, dernière analyse, analyse complète, performances, ratios, présentation, presse.
 struct ValeurView: View {
     @EnvironmentObject var store: Store
+    @Environment(\.openURL) private var openURL
     var tk: String
 
     @State private var chart: JSON?
@@ -81,12 +82,15 @@ struct ValeurView: View {
                 newsCard()
                 Card {
                     CardTitle(title: "Aller plus loin")
-                    Text("« Creuser avec Claude » ouvre une conversation avec la demande prête\(a != nil ? ", qui repart de la dernière analyse" : ""). Pour suivre la méthode, colle la demande dans le projet Investissement.")
+                    Text("« Creuser avec Claude » copie la demande\(a != nil ? ", qui repart de la dernière analyse," : "") et ouvre le projet Investissement : démarre une nouvelle conversation et colle-la.")
                         .font(.caption).foregroundStyle(Color.sec)
                     HStack {
-                        if let url = store.claudeURL(store.digPrompt(tk)) {
-                            Link(destination: url) { Label("Creuser avec Claude", systemImage: "sparkles") }.buttonStyle(.borderedProminent)
-                        }
+                        Button {
+                            UIPasteboard.general.string = store.digPrompt(tk)
+                            copied = true
+                            openURL(store.claudeProjectURL)
+                        } label: { Label("Creuser avec Claude", systemImage: "sparkles") }
+                            .buttonStyle(.borderedProminent)
                         Button {
                             UIPasteboard.general.string = store.digPrompt(tk)
                             copied = true
