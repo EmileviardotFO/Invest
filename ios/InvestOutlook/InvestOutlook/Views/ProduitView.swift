@@ -9,6 +9,8 @@ struct ProduitView: View {
     @State private var span = "Achat"
     @State private var selected: Date?
     @State private var appeared = false
+    @State private var own: [Pt] = []
+    @State private var loadingOwn = false
     @Namespace private var ns
 
     struct Pt: Identifiable {
@@ -34,7 +36,9 @@ struct ProduitView: View {
             let first = Fmt.parse(l.first) ?? Date()
             pts = [Pt(d: first, v: (l.cost ?? l.value) / l.q), Pt(d: Date(), v: unitNow)]
         } else {
-            pts = (store.history.prices[isin] ?? []).map { Pt(d: $0.d, v: $0.v) }
+            // Historique du portefeuille, sinon cours lus directement (achat récent, historique pas encore calculé)
+            let hist = (store.history.prices[isin] ?? []).map { Pt(d: $0.d, v: $0.v) }
+            pts = hist.count >= 5 ? hist : own
             if let last = pts.last, Calendar.current.isDateInToday(last.d) { pts.removeLast() }
             pts.append(Pt(d: Date(), v: unitNow))
         }
@@ -44,7 +48,11 @@ struct ProduitView: View {
             case "1M": return cal.date(byAdding: .month, value: -1, to: Date())
             case "6M": return cal.date(byAdding: .month, value: -6, to: Date())
             case "1A": return cal.date(byAdding: .year, value: -1, to: Date())
-            default: return Fmt.parse(l.first).flatMap { cal.date(byAdding: .day, value: -3, to: $0) }
+            default:
+                // Depuis l'achat, avec au moins un mois de recul pour un achat récent
+                let monthAgo = cal.date(byAdding: .month, value: -1, to: Date()) ?? Date()
+                let buy = Fmt.parse(l.first).flatMap { cal.date(byAdding: .day, value: -3, to: $0) } ?? monthAgo
+                return min(buy, monthAgo)
             }
         }()
         guard let f = from, !l.isBond else { return pts }
@@ -107,7 +115,7 @@ struct ProduitView: View {
                     }
                     Text(point.map { Fmt.date(Fmt.isoDay.string(from: $0.d)) } ?? (l.ticker.flatMap { store.live[$0] } != nil ? "en direct" : l.src))
                         .font(.caption).foregroundStyle(Color.sec)
-                    if pts.count >= 2 {
+                    if pts.count >= 3 || (l.isBond && pts.count >= 2) {
                         Chart {
                             ForEach(pts) { p in
                                 AreaMark(x: .value("Date", p.d), yStart: .value("Bas", lo), yEnd: .value("Cours", p.v))
@@ -147,8 +155,11 @@ struct ProduitView: View {
                         } else {
                             Text("● mes achats   - - mon prix moyen d'entrée").font(.caption2).foregroundStyle(Color.sec)
                         }
-                    } else if store.historyLoading {
+                    } else if store.historyLoading || loadingOwn {
                         ProgressView().frame(maxWidth: .infinity, minHeight: 120)
+                    } else {
+                        Text("Cours indisponible pour l'instant (pas de cotation trouvée chez Yahoo pour \(l.ticker ?? isin)).")
+                            .font(.caption).foregroundStyle(Color.sec)
                     }
                     if !l.isBond {
                         HStack(spacing: 6) {
@@ -216,6 +227,23 @@ struct ProduitView: View {
         .sandBackground()
         .navigationBarTitleDisplayMode(.inline)
         .refreshable { await store.refreshLive() }
+        .task(id: isin) { await loadOwn(l) }
+    }
+
+    /// Cours sur un an lus chez Yahoo, convertis en euros (secours quand l'historique du portefeuille ne couvre pas la ligne).
+    func loadOwn(_ l: Line) async {
+        guard !l.isBond, own.isEmpty, let tk = l.ticker else { return }
+        if (store.history.prices[isin]?.count ?? 0) >= 5 { return }
+        loadingOwn = true
+        let from = Calendar.current.date(byAdding: .year, value: -1, to: Date()) ?? Date()
+        if let r = await PortfolioHistory.daily(tk, from: from) {
+            let cur = r.cur ?? "EUR"
+            let fx: Double? = cur == "EUR" ? 1 : (cur == "USD" ? store.core.eurusd : nil)
+            if let fx = fx {
+                own = r.pts.map { Pt(d: $0.0, v: $0.1 / fx) }
+            }
+        }
+        loadingOwn = false
     }
 
     static func typeLabel(_ t: Tx) -> String {
