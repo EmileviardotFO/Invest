@@ -25,7 +25,7 @@ App native, installée depuis Xcode sur ton iPhone. Rien n'est publié sur l'App
    `ios/InvestOutlook/InvestOutlook.xcodeproj` (Xcode 16 ou plus récent).
 2. Xcode → Settings → Accounts : ajouter ton identifiant Apple.
 3. Cible InvestOutlook → Signing & Capabilities : choisir ton équipe (« Personal Team »). Si l'identifiant
-   `fo.emileviardot.investoutlook` est refusé, en mettre un autre unique.
+   `fo.viardot.InvestOutlook` est refusé, en mettre un autre unique.
 4. Brancher l'iPhone, l'activer dans Réglages → Confidentialité et sécurité → Mode développeur, le choisir en haut
    de Xcode, puis ▶︎ (Cmd-R).
 5. Au premier lancement : Réglages → Général → VPN et gestion de l'appareil → faire confiance à ton profil.
