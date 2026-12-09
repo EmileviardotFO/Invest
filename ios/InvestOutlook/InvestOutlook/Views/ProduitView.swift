@@ -6,11 +6,11 @@ import Charts
 struct ProduitView: View {
     @EnvironmentObject var store: Store
     var isin: String
-    @State private var span = "Achat"
+    @State private var span = "6M"
     @State private var selected: Date?
     @State private var appeared = false
-    @State private var own: [Pt] = []
-    @State private var loadingOwn = false
+    @State private var chart: JSON?
+    @State private var loadingChart = false
     @Namespace private var ns
 
     struct Pt: Identifiable {
@@ -29,35 +29,58 @@ struct ProduitView: View {
 
     var txs: [Tx] { (store.portfolio?.tx ?? []).filter { $0.isin == isin }.sorted { $0.t > $1.t } }
 
+    /// Mêmes périodes que la fiche d'une valeur : 1M et 6M quotidiens, 3A hebdomadaire puis quotidien, Max mensuel.
+    /// Cours convertis en euros (cotation en dollars) pour pouvoir tracer le prix moyen d'entrée.
     func series(_ l: Line, unitNow: Double) -> [Pt] {
-        var pts: [Pt]
         if l.isBond {
             // Pas d'historique gratuit pour une obligation : prix payé, puis estimation du jour
             let first = Fmt.parse(l.first) ?? Date()
-            pts = [Pt(d: first, v: (l.cost ?? l.value) / l.q), Pt(d: Date(), v: unitNow)]
-        } else {
-            // Historique du portefeuille, sinon cours lus directement (achat récent, historique pas encore calculé)
-            let hist = (store.history.prices[isin] ?? []).map { Pt(d: $0.d, v: $0.v) }
-            pts = hist.count >= 5 ? hist : own
-            if let last = pts.last, Calendar.current.isDateInToday(last.d) { pts.removeLast() }
-            pts.append(Pt(d: Date(), v: unitNow))
+            return [Pt(d: first, v: (l.cost ?? l.value) / l.q), Pt(d: Date(), v: unitNow)]
         }
-        let cal = Calendar.current
-        let from: Date? = {
-            switch span {
-            case "1M": return cal.date(byAdding: .month, value: -1, to: Date())
-            case "6M": return cal.date(byAdding: .month, value: -6, to: Date())
-            case "1A": return cal.date(byAdding: .year, value: -1, to: Date())
-            default:
-                // Depuis l'achat, avec au moins un mois de recul pour un achat récent
-                let monthAgo = cal.date(byAdding: .month, value: -1, to: Date()) ?? Date()
-                let buy = Fmt.parse(l.first).flatMap { cal.date(byAdding: .day, value: -3, to: $0) } ?? monthAgo
-                return min(buy, monthAgo)
+        guard let c = chart, let fx = eurFactor(l) else { return [] }
+        func ser(_ ds: [JSON], _ cs: [JSON]) -> [Pt] {
+            var out: [Pt] = []
+            for (k, d) in ds.enumerated() where k < cs.count {
+                if let date = Fmt.parse(d.str), let v = cs[k].dbl { out.append(Pt(d: date, v: v / fx)) }
             }
-        }()
-        guard let f = from, !l.isBond else { return pts }
-        let cutPts = pts.filter { $0.d >= f }
-        return cutPts.count > 1 ? cutPts : pts
+            return out
+        }
+        let daily = ser(c["d"].arr, c["c"].arr)
+        let weekly = ser(c["wd"].arr, c["wc"].arr)
+        var pts: [Pt]
+        switch span {
+        case "1M":
+            pts = Array(daily.suffix(22))
+        case "6M":
+            pts = Array(daily.suffix(126))
+        case "3A":
+            let all = weekly.filter { w in daily.first.map { w.d < $0.d } ?? true } + daily
+            let cut = Calendar.current.date(byAdding: .year, value: -3, to: Date()) ?? Date()
+            pts = all.filter { $0.d >= cut }
+        default:
+            let mx: [Pt] = c["mx"].arr.compactMap { r in
+                guard let ym = r[0].str, let d = Fmt.parse(ym + "-01"), let v = r[1].dbl else { return nil }
+                return Pt(d: d, v: v / fx)
+            }
+            if let last = mx.last?.d, mx.count > 12 {
+                pts = mx + daily.filter { $0.d > last }
+            } else {
+                pts = weekly.filter { w in daily.first.map { w.d < $0.d } ?? true } + daily
+            }
+        }
+        if let last = pts.last, Calendar.current.isDateInToday(last.d) { pts.removeLast() }
+        if !pts.isEmpty { pts.append(Pt(d: Date(), v: unitNow)) }
+        return pts
+    }
+
+    /// Diviseur pour passer la cotation en euros (nil : devise non gérée, courbe affichée sans conversion impossible).
+    func eurFactor(_ l: Line) -> Double? {
+        let cur = chart?["cur"].str ?? l.ticker.flatMap { store.live[$0]?.currency } ?? l.ticker.flatMap { store.quote($0)?.cur } ?? "EUR"
+        switch cur {
+        case "EUR": return 1
+        case "USD": return store.core.eurusd
+        default: return nil
+        }
     }
 
     var body: some View {
@@ -77,12 +100,16 @@ struct ProduitView: View {
         let total = store.lines.reduce(0) { $0 + store.liveValue($1) }
         let pts = series(l, unitNow: unit)
         let point = selected.flatMap { s in pts.min { abs($0.d.timeIntervalSince(s)) < abs($1.d.timeIntervalSince(s)) } }
+        // Échelle du cours seul, comme dans le reste de l'app ; prix moyen et achats affichés s'ils tombent dedans
+        let lo0 = pts.map(\.v).min() ?? 0
+        let hi0 = pts.map(\.v).max() ?? 1
+        let pad = l.isBond ? (hi0 - lo0) * 0.5 + lo0 * 0.01 : 0
+        let lo = lo0 - pad
+        let hi = hi0 + pad
+        let pruIn: Double? = pru.flatMap { (l.isBond || ($0 >= lo && $0 <= hi)) ? $0 : nil }
+        let up = (pts.last?.v ?? 0) >= (pts.first?.v ?? 0)
         let buys = txs.filter { $0.type == "BUY" && $0.px > 0 }.compactMap { t in Fmt.parse(t.d).map { Pt(d: $0, v: t.px) } }
-            .filter { b in pts.first.map { b.d >= $0.d } ?? false }
-        let vals = pts.map(\.v) + (pru.map { [$0] } ?? []) + buys.map(\.v)
-        let lo = (vals.min() ?? 0) * 0.98
-        let hi = (vals.max() ?? 1) * 1.02
-        let up = (pts.last?.v ?? 0) >= (pru ?? pts.first?.v ?? 0)
+            .filter { b in (pts.first.map { b.d >= $0.d } ?? false) && b.v >= lo && b.v <= hi }
         let B = store.core.bonds[isin]
         let unitLabel = l.isBond ? "€ / \(l.isin.hasPrefix("US") ? "$" : "€") de nominal" : "€"
 
@@ -126,7 +153,7 @@ struct ProduitView: View {
                                     .lineStyle(StrokeStyle(lineWidth: 2.2, lineCap: .round))
                                     .interpolationMethod(.monotone)
                             }
-                            if let pru = pru {
+                            if let pru = pruIn {
                                 RuleMark(y: .value("Prix moyen", pru))
                                     .foregroundStyle(Color.down.opacity(0.8))
                                     .lineStyle(StrokeStyle(lineWidth: 1.2, dash: [5, 4]))
@@ -153,9 +180,16 @@ struct ProduitView: View {
                             Text("Pas d'historique de cours gratuit pour une obligation : prix payé, puis estimation du \(B?.refDate ?? "jour"). Les points s'ajouteront à chaque relevé.")
                                 .font(.caption2).foregroundStyle(Color.sec)
                         } else {
-                            Text("● mes achats   - - mon prix moyen d'entrée").font(.caption2).foregroundStyle(Color.sec)
+                            HStack {
+                                if let f = pts.first, let la = pts.last, f.v > 0 {
+                                    Text("\(Fmt.pct((la.v / f.v - 1) * 100)) sur la période").font(.caption.bold()).foregroundStyle(Fmt.color(la.v - f.v))
+                                }
+                                Spacer()
+                                Text(pruIn != nil ? "● mes achats  - - mon prix moyen" : (pru != nil ? "prix moyen hors de l'échelle" : ""))
+                                    .font(.caption2).foregroundStyle(Color.sec)
+                            }
                         }
-                    } else if store.historyLoading || loadingOwn {
+                    } else if loadingChart {
                         ProgressView().frame(maxWidth: .infinity, minHeight: 120)
                     } else {
                         Text("Cours indisponible pour l'instant (pas de cotation trouvée chez Yahoo pour \(l.ticker ?? isin)).")
@@ -163,18 +197,17 @@ struct ProduitView: View {
                     }
                     if !l.isBond {
                         HStack(spacing: 6) {
-                            ForEach(["1M", "6M", "1A", "Achat"], id: \.self) { s in
+                            ForEach(["1M", "6M", "3A", "Max"], id: \.self) { s in
                                 Button {
                                     withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) { span = s; selected = nil }
                                 } label: {
-                                    Text(s == "Achat" ? "Depuis l'achat" : s)
+                                    Text(s)
                                         .font(.system(size: 13, weight: span == s ? .bold : .semibold))
                                         .foregroundStyle(span == s ? Color.white : Color.sec)
                                         .frame(maxWidth: .infinity).padding(.vertical, 7)
                                         .background { if span == s { Capsule().fill(Color.deep).matchedGeometryEffect(id: "span", in: ns) } }
                                 }
                                 .buttonStyle(.plain)
-                                .layoutPriority(s == "Achat" ? 1 : 0)
                             }
                         }
                     }
@@ -227,23 +260,21 @@ struct ProduitView: View {
         .sandBackground()
         .navigationBarTitleDisplayMode(.inline)
         .refreshable { await store.refreshLive() }
-        .task(id: isin) { await loadOwn(l) }
+        .task(id: isin) { await loadChart(l) }
     }
 
-    /// Cours sur un an lus chez Yahoo, convertis en euros (secours quand l'historique du portefeuille ne couvre pas la ligne).
-    func loadOwn(_ l: Line) async {
-        guard !l.isBond, own.isEmpty, let tk = l.ticker else { return }
-        if (store.history.prices[isin]?.count ?? 0) >= 5 { return }
-        loadingOwn = true
-        let from = Calendar.current.date(byAdding: .year, value: -1, to: Date()) ?? Date()
-        if let r = await PortfolioHistory.daily(tk, from: from) {
-            let cur = r.cur ?? "EUR"
-            let fx: Double? = cur == "EUR" ? 1 : (cur == "USD" ? store.core.eurusd : nil)
-            if let fx = fx {
-                own = r.pts.map { Pt(d: $0.0, v: $0.1 / fx) }
-            }
+    /// Même source que la fiche d'une valeur : fichier du dépôt, sinon historique lu chez Yahoo depuis le téléphone.
+    func loadChart(_ l: Line) async {
+        guard !l.isBond, chart == nil, let tk = l.ticker else { return }
+        loadingChart = true
+        let f = String(tk.map { $0.isLetter || $0.isNumber ? $0 : "_" })
+        if store.core.charts.contains(f) {
+            chart = await Store.fetchJSON("charts/\(f).json")?.json
         }
-        loadingOwn = false
+        if chart == nil || chart?["d"].arr.isEmpty == true {
+            chart = await YahooHistory.chartJSON(tk)
+        }
+        loadingChart = false
     }
 
     static func typeLabel(_ t: Tx) -> String {
