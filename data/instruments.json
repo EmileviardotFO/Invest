@@ -76,7 +76,8 @@
       "ter": 1.54,
       "ref": 67.56,
       "ref_date": "2026-11-09",
-      "ref_src": "Boursorama (VL)"
+      "ref_src": "Boursorama (VL)",
+      "logo": "FR0010093682"
     },
     "FR0000944696": {
       "ticker": null,
@@ -86,7 +87,8 @@
       "ccy": "EUR",
       "ref": 93.84,
       "ref_date": "2026-12-04",
-      "ref_src": "ABC Bourse (VL)"
+      "ref_src": "ABC Bourse (VL)",
+      "logo": "FR0000944696"
     },
     "BTC": {
       "ticker": "BTC-EUR",
@@ -125,13 +127,17 @@
       "maturity": "2052-09-09",
       "ref_pct": 85.5,
       "ref_date": "2026-12",
-      "ref_src": "estimations divvydiary (86,3 %) / therighttrader (84,8 %)"
+      "ref_src": "estimations divvydiary (86,3 %) / therighttrader (84,8 %)",
+      "logo": "MCD",
+      "issuer": "McDonald's Corporation"
     },
     "XS2800678224": {
       "name": "airBaltic 14,5 % 2029",
       "ccy": "EUR",
       "coupon": 14.5,
-      "maturity": "2029-08-14"
+      "maturity": "2029-08-14",
+      "logo": "XS2800678224",
+      "issuer": "Air Baltic Corporation AS"
     }
   }
 }

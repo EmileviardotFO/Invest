@@ -1,5 +1,5 @@
 {
- "_note": "Corrections à la main : domain = site officiel confirmé à la main (passe la vérification du nom), exclude = ne jamais afficher de logo (contrats à terme, fonds dont le site est celui du gérant). Revue du 2026-12-09 : domaines officiels confirmés pour les sociétés que la vérification automatique du nom écartait à tort (BMW → bmwgroup.com, Disney → thewaltdisneycompany.com…).",
+ "_note": "Corrections à la main : domain = site officiel confirmé à la main (passe la vérification du nom), exclude = ne jamais afficher de logo (contrats à terme, fonds dont le site est celui du gérant). Revue du 2026-12-09 : domaines officiels confirmés pour les sociétés que la vérification automatique du nom écartait à tort (BMW → bmwgroup.com, Disney → thewaltdisneycompany.com…). Fonds et obligations sans cotation Yahoo : clé = ISIN (logo de l'émetteur, ou du gérant pour un fonds, comme Trade Republic).",
  "2330.TW": {
   "domain": "tsmc.com"
  },
@@ -413,5 +413,14 @@
  },
  "ZW=F": {
   "exclude": true
+ },
+ "XS2800678224": {
+  "domain": "airbaltic.com"
+ },
+ "FR0010093682": {
+  "domain": "amundi.com"
+ },
+ "FR0000944696": {
+  "domain": "amundi.com"
  }
 }

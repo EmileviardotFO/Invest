@@ -13,6 +13,7 @@ struct ValeurView: View {
     @State private var span = "6M"
     @State private var selected: Date?
     @State private var copied = false
+    @State private var loadingChart = false
 
     struct Pt {
         var d: Date
@@ -104,9 +105,16 @@ struct ValeurView: View {
         .sandBackground()
         .navigationBarTitleDisplayMode(.inline)
         .task(id: tk) {
+            loadingChart = true
             if store.core.charts.contains(fileName(tk)) {
                 chart = await Store.fetchJSON("charts/\(fileName(tk)).json")?.json
             }
+            // Pas de fichier dans le dépôt (sociétés du fichier, fonds…) : historique lu chez Yahoo depuis le téléphone
+            if chart == nil || chart?["d"].arr.isEmpty == true {
+                chart = await YahooHistory.chartJSON(tk)
+            }
+            loadingChart = false
+            await store.ensureLive(tk)
             if let f = store.core.fiches[tk] {
                 fiche = await Store.fetchJSON("fiches/\(f).json")?.json
             }
@@ -152,8 +160,10 @@ struct ValeurView: View {
                 if let f = pts.first, let l = pts.last, f.v > 0 {
                     Text("\(Fmt.pct((l.v / f.v - 1) * 100)) sur la période").font(.caption.bold()).foregroundStyle(Fmt.color(l.v - f.v))
                 }
-            } else if chart == nil && store.core.charts.contains(fileName(tk)) {
+            } else if loadingChart {
                 ProgressView().frame(maxWidth: .infinity, minHeight: 120)
+            } else {
+                Text("Pas d'historique de cours disponible pour cette valeur.").font(.caption).foregroundStyle(Color.sec)
             }
             Picker("Période", selection: $span) {
                 ForEach(["1M", "6M", "3A", "Max"], id: \.self) { Text($0).tag($0) }

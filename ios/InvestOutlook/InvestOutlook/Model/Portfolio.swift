@@ -189,7 +189,7 @@ enum PortfolioIO {
     }
 
     /// Valorisation : cours du soir (pipeline), sinon cours de référence daté, sinon prix payé.
-    static func lines(_ tx: [Tx], core: Core) -> [Line] {
+    static func lines(_ tx: [Tx], core: Core, extra: [String: String] = [:]) -> [Line] {
         let fx = core.eurusd
         func toEUR(_ v: Double, _ cur: String?) -> Double? {
             let c = cur ?? "EUR"
@@ -200,6 +200,7 @@ enum PortfolioIO {
         return positions(tx).map { p in
             let I = core.instruments[p.isin]
             let B = core.bonds[p.isin]
+            let ticker = I?.ticker ?? extra[p.isin]
             var value = p.cost
             var src = "au prix payé"
             var est = true
@@ -234,7 +235,7 @@ enum PortfolioIO {
             }()
             let cost: Double? = (p.transfer && p.cost <= 0) ? nil : p.cost
             return Line(isin: p.isin, label: I?.name ?? B?.name ?? p.name, kind: kind, expo: I?.expo ?? "", acct: p.acct,
-                        ticker: I?.ticker, q: p.q, value: value, cost: cost, src: src, estimated: est)
+                        ticker: ticker, q: p.q, value: value, cost: cost, src: src, estimated: est)
         }.sorted { $0.value > $1.value }
     }
 }

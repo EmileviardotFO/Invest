@@ -209,6 +209,38 @@ def save(im, path):
     canvas.save(path, "PNG", optimize=True)
 
 
+WEB = DATA / "websites.json"
+WEB_BUDGET = 900  # valeurs interrogées par passage (le cache évite de recommencer)
+
+
+def websites(tks):
+    """Site officiel déclaré à Yahoo (champ website de la fiche société), en cache dans data/websites.json.
+    Une valeur sans site reste en cache avec "" et n'est relue qu'à la demande (--force)."""
+    cache = json.loads(WEB.read_text(encoding="utf-8")) if WEB.exists() else {}
+    todo = [t for t in tks if t not in cache and not t.startswith("^") and "=" not in t][:WEB_BUDGET]
+    if todo:
+        try:
+            import yfinance as yf
+        except ImportError:
+            return cache
+
+        def one(tk):
+            for k in range(2):
+                try:
+                    return tk, (yf.Ticker(tk).info or {}).get("website") or ""
+                except Exception:
+                    time.sleep(2 + 3 * k)
+            return tk, None
+
+        with ThreadPoolExecutor(4) as ex:
+            for tk, w in ex.map(one, todo):
+                if w is not None:
+                    cache[tk] = w
+        WEB.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0), encoding="utf-8")
+        print(f"Sites officiels : {len(todo)} interrogés, {sum(1 for t in todo if cache.get(t))} trouvés")
+    return cache
+
+
 def main():
     force = "--force" in sys.argv
     OUT.mkdir(parents=True, exist_ok=True)
@@ -236,6 +268,14 @@ def main():
     if cat.exists():
         for i in json.loads(cat.read_text(encoding="utf-8")).get("items", []):
             names.setdefault(i["tk"], (i.get("name", i["tk"]), i.get("sym", i["tk"])))
+    # Sociétés du fichier (étage 1, SEC) et du catalogue sans site connu : site officiel déclaré à Yahoo, gardé en cache
+    fich = ROOT / "docs" / "data" / "app" / "fichier.json"
+    if fich.exists():
+        for r in json.loads(fich.read_text(encoding="utf-8")).get("rows", []):
+            names.setdefault(r["tk"], (r.get("name", r["tk"]), r["tk"]))
+    for tk, w in websites([t for t in names if t not in todo]).items():
+        if w:
+            todo.setdefault(tk, {"web": w})
     for tk, o in over.items():
         if o.get("domain"):
             todo.setdefault(tk, {})["web"] = o["domain"]

@@ -117,6 +117,7 @@ final class Store: ObservableObject {
     // MARK: Cours en direct (portefeuille)
 
     func refreshLive() async {
+        await resolveISINs()
         var symbols = Set(lines.compactMap { $0.ticker })
         followedSet.forEach { symbols.insert($0) }
         guard !symbols.isEmpty else { return }
@@ -127,6 +128,25 @@ final class Store: ObservableObject {
         }
         live = out
         liveAt = Date()
+    }
+
+    /// Cours en direct d'une valeur ouverte qui n'est ni détenue ni suivie (sociétés du fichier sans cours du soir).
+    func ensureLive(_ tk: String) async {
+        guard live[tk] == nil else { return }
+        if let q = await LiveAPI.fetch(tk) { live[tk] = q }
+    }
+
+    /// Symboles Yahoo trouvés par ISIN pour les fonds sans cotation connue (fonds Amundi du PEA).
+    @Published var isinTickers: [String: String] = YahooSearch.cache.filter { !$0.value.isEmpty }
+
+    func resolveISINs() async {
+        guard let p = portfolio else { return }
+        let missing = PortfolioIO.positions(p.tx).filter { pos in
+            core.instruments[pos.isin]?.ticker == nil && core.bonds[pos.isin] == nil && pos.cls != "BOND" && isinTickers[pos.isin] == nil
+        }
+        for pos in missing {
+            if let s = await YahooSearch.symbol(isin: pos.isin) { isinTickers[pos.isin] = s }
+        }
     }
 
     var livePortfolio: LivePortfolio {
@@ -157,7 +177,7 @@ final class Store: ObservableObject {
 
     var lines: [Line] {
         guard let p = portfolio else { return [] }
-        return PortfolioIO.lines(p.tx, core: core)
+        return PortfolioIO.lines(p.tx, core: core, extra: isinTickers)
     }
 
     var heldSet: Set<String> { Set(lines.compactMap { $0.ticker }) }
