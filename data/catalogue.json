@@ -1,7 +1,7 @@
 {
 "updated": "2026-12-09",
 "log": [
-"S&P 500 : 504 lignes (State Street, positions du SPDR SPY)",
+"S&P 500 : 503 lignes (State Street, positions du SPDR SPY)",
 "S&P 500 : 503 lignes (jeu de données GitHub)",
 "STOXX Europe 600 : adresse 0, en-tête introuvable ; début : <!doctype html> | <html lang=\"de-DE\"> |   <head>",
 "STOXX Europe 600 : adresse 1, en-tête introuvable ; début : <!DOCTYPE html> | <html xmlns=\"http://www.w3.org/1999/xhtml\" prefix=\"og: http://ogp.me/ns#\" lang=\"en-US\" xml:lang=\"en-US\"> | <head>",
@@ -54,15 +54,6 @@
 "idx": "S&P 500"
 },
 {
-"tk": "TJX",
-"name": "TJX Companies",
-"sym": "TJX",
-"pays": "États-Unis",
-"sub": "Apparel Retail",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
 "tk": "ACN",
 "name": "Accenture",
 "sym": "ACN",
@@ -78,6 +69,15 @@
 "pays": "États-Unis",
 "sub": "Investment Banking & Brokerage",
 "cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "TJX",
+"name": "TJX Companies",
+"sym": "TJX",
+"pays": "États-Unis",
+"sub": "Apparel Retail",
+"cat": "luxe",
 "idx": "S&P 500"
 },
 {
@@ -108,21 +108,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "BMY",
-"name": "Bristol Myers Squibb",
-"sym": "BMY",
-"pays": "États-Unis",
-"sub": "Pharmaceuticals",
-"cat": "sante",
-"idx": "S&P 500"
-},
-{
 "tk": "LOW",
 "name": "Lowe's",
 "sym": "LOW",
 "pays": "États-Unis",
 "sub": "Home Improvement Retail",
 "cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "ADP",
+"name": "Automatic Data Processing",
+"sym": "ADP",
+"pays": "États-Unis",
+"sub": "Human Resource & Employment Services",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -135,12 +135,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "ADP",
-"name": "Automatic Data Processing",
-"sym": "ADP",
+"tk": "BMY",
+"name": "Bristol Myers Squibb",
+"sym": "BMY",
 "pays": "États-Unis",
-"sub": "Human Resource & Employment Services",
-"cat": "electrification",
+"sub": "Pharmaceuticals",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "APP",
+"name": "AppLovin",
+"sym": "APP",
+"pays": "États-Unis",
+"sub": "Advertising",
+"cat": "logiciels",
 "idx": "S&P 500"
 },
 {
@@ -159,6 +168,15 @@
 "pays": "États-Unis",
 "sub": "Financial Exchanges & Data",
 "cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "FTNT",
+"name": "Fortinet",
+"sym": "FTNT",
+"pays": "États-Unis",
+"sub": "Systems Software",
+"cat": "logiciels",
 "idx": "S&P 500"
 },
 {
@@ -198,29 +216,20 @@
 "idx": "S&P 500"
 },
 {
-"tk": "APP",
-"name": "AppLovin",
-"sym": "APP",
-"pays": "États-Unis",
-"sub": "Advertising",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
-"tk": "FTNT",
-"name": "Fortinet",
-"sym": "FTNT",
-"pays": "États-Unis",
-"sub": "Systems Software",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
 "tk": "MRSH",
 "name": "Marsh McLennan",
 "sym": "MRSH",
 "pays": "États-Unis",
 "sub": "Insurance Brokers",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "ICE",
+"name": "Intercontinental Exchange",
+"sym": "ICE",
+"pays": "États-Unis",
+"sub": "Financial Exchanges & Data",
 "cat": "finance",
 "idx": "S&P 500"
 },
@@ -234,21 +243,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "ICE",
-"name": "Intercontinental Exchange",
-"sym": "ICE",
+"tk": "BNY",
+"name": "BNY Mellon",
+"sym": "BNY",
 "pays": "États-Unis",
-"sub": "Financial Exchanges & Data",
+"sub": "Asset Management & Custody Banks",
 "cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "PSX",
-"name": "Phillips 66",
-"sym": "PSX",
-"pays": "États-Unis",
-"sub": "Oil & Gas Refining & Marketing",
-"cat": "energie",
 "idx": "S&P 500"
 },
 {
@@ -261,12 +261,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "BNY",
-"name": "BNY Mellon",
-"sym": "BNY",
+"tk": "PSX",
+"name": "Phillips 66",
+"sym": "PSX",
 "pays": "États-Unis",
-"sub": "Asset Management & Custody Banks",
-"cat": "finance",
+"sub": "Oil & Gas Refining & Marketing",
+"cat": "energie",
+"idx": "S&P 500"
+},
+{
+"tk": "CMCSA",
+"name": "Comcast",
+"sym": "CMCSA",
+"pays": "États-Unis",
+"sub": "Cable & Satellite",
+"cat": "logiciels",
 "idx": "S&P 500"
 },
 {
@@ -288,21 +297,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "MSI",
-"name": "Motorola Solutions",
-"sym": "MSI",
-"pays": "États-Unis",
-"sub": "Communications Equipment",
-"cat": "tech",
-"idx": "S&P 500"
-},
-{
 "tk": "MAR",
 "name": "Marriott International",
 "sym": "MAR",
 "pays": "États-Unis",
 "sub": "Hotels, Resorts & Cruise Lines",
 "cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "MSI",
+"name": "Motorola Solutions",
+"sym": "MSI",
+"pays": "États-Unis",
+"sub": "Communications Equipment",
+"cat": "tech",
 "idx": "S&P 500"
 },
 {
@@ -324,30 +333,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "TT",
-"name": "Trane Technologies",
-"sym": "TT",
-"pays": "États-Unis",
-"sub": "Building Products",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "CMCSA",
-"name": "Comcast",
-"sym": "CMCSA",
-"pays": "États-Unis",
-"sub": "Cable & Satellite",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
 "tk": "WMB",
 "name": "Williams Companies",
 "sym": "WMB",
 "pays": "États-Unis",
 "sub": "Oil & Gas Storage & Transportation",
 "cat": "energie",
+"idx": "S&P 500"
+},
+{
+"tk": "TT",
+"name": "Trane Technologies",
+"sym": "TT",
+"pays": "États-Unis",
+"sub": "Building Products",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -387,21 +387,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "PNC",
-"name": "PNC Financial Services",
-"sym": "PNC",
+"tk": "CDNS",
+"name": "Cadence Design Systems",
+"sym": "CDNS",
 "pays": "États-Unis",
-"sub": "Diversified Banks",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "ELV",
-"name": "Elevance Health",
-"sym": "ELV",
-"pays": "États-Unis",
-"sub": "Managed Health Care",
-"cat": "sante",
+"sub": "Application Software",
+"cat": "logiciels",
 "idx": "S&P 500"
 },
 {
@@ -414,6 +405,15 @@
 "idx": "S&P 500"
 },
 {
+"tk": "PNC",
+"name": "PNC Financial Services",
+"sym": "PNC",
+"pays": "États-Unis",
+"sub": "Diversified Banks",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
 "tk": "JCI",
 "name": "Johnson Controls",
 "sym": "JCI",
@@ -423,12 +423,39 @@
 "idx": "S&P 500"
 },
 {
+"tk": "ELV",
+"name": "Elevance Health",
+"sym": "ELV",
+"pays": "États-Unis",
+"sub": "Managed Health Care",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "RCL",
+"name": "Royal Caribbean Group",
+"sym": "RCL",
+"pays": "États-Unis",
+"sub": "Hotels, Resorts & Cruise Lines",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
 "tk": "SHW",
 "name": "Sherwin-Williams",
 "sym": "SHW",
 "pays": "États-Unis",
 "sub": "Specialty Chemicals",
 "cat": "mines",
+"idx": "S&P 500"
+},
+{
+"tk": "SNPS",
+"name": "Synopsys",
+"sym": "SNPS",
+"pays": "États-Unis",
+"sub": "Application Software",
+"cat": "logiciels",
 "idx": "S&P 500"
 },
 {
@@ -450,24 +477,6 @@
 "idx": "S&P 500"
 },
 {
-"tk": "RCL",
-"name": "Royal Caribbean Group",
-"sym": "RCL",
-"pays": "États-Unis",
-"sub": "Hotels, Resorts & Cruise Lines",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "CDNS",
-"name": "Cadence Design Systems",
-"sym": "CDNS",
-"pays": "États-Unis",
-"sub": "Application Software",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
 "tk": "ECL",
 "name": "Ecolab",
 "sym": "ECL",
@@ -486,48 +495,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "SNPS",
-"name": "Synopsys",
-"sym": "SNPS",
-"pays": "États-Unis",
-"sub": "Application Software",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
 "tk": "CTAS",
 "name": "Cintas",
 "sym": "CTAS",
 "pays": "États-Unis",
 "sub": "Diversified Support Services",
 "cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "NSC",
-"name": "Norfolk Southern",
-"sym": "NSC",
-"pays": "États-Unis",
-"sub": "Rail Transportation",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "ORLY",
-"name": "O'Reilly Automotive",
-"sym": "ORLY",
-"pays": "États-Unis",
-"sub": "Automotive Retail",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "AJG",
-"name": "Arthur J. Gallagher & Co.",
-"sym": "AJG",
-"pays": "États-Unis",
-"sub": "Insurance Brokers",
-"cat": "finance",
 "idx": "S&P 500"
 },
 {
@@ -540,12 +513,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "GM",
-"name": "General Motors",
-"sym": "GM",
+"tk": "AJG",
+"name": "Arthur J. Gallagher & Co.",
+"sym": "AJG",
 "pays": "États-Unis",
-"sub": "Automobile Manufacturers",
-"cat": "luxe",
+"sub": "Insurance Brokers",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "NSC",
+"name": "Norfolk Southern",
+"sym": "NSC",
+"pays": "États-Unis",
+"sub": "Rail Transportation",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -555,6 +537,24 @@
 "pays": "États-Unis",
 "sub": "Industrial Machinery & Supplies & Components",
 "cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "GM",
+"name": "General Motors",
+"sym": "GM",
+"pays": "États-Unis",
+"sub": "Automobile Manufacturers",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "ORLY",
+"name": "O'Reilly Automotive",
+"sym": "ORLY",
+"pays": "États-Unis",
+"sub": "Automotive Retail",
+"cat": "luxe",
 "idx": "S&P 500"
 },
 {
@@ -585,11 +585,11 @@
 "idx": "S&P 500"
 },
 {
-"tk": "HCA",
-"name": "HCA Healthcare",
-"sym": "HCA",
+"tk": "COR",
+"name": "Cencora",
+"sym": "COR",
 "pays": "États-Unis",
-"sub": "Health Care Facilities",
+"sub": "Health Care Distributors",
 "cat": "sante",
 "idx": "S&P 500"
 },
@@ -603,11 +603,11 @@
 "idx": "S&P 500"
 },
 {
-"tk": "COR",
-"name": "Cencora",
-"sym": "COR",
+"tk": "HCA",
+"name": "HCA Healthcare",
+"sym": "HCA",
 "pays": "États-Unis",
-"sub": "Health Care Distributors",
+"sub": "Health Care Facilities",
 "cat": "sante",
 "idx": "S&P 500"
 },
@@ -621,12 +621,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "DASH",
-"name": "DoorDash",
-"sym": "DASH",
+"tk": "TRGP",
+"name": "Targa Resources",
+"sym": "TRGP",
 "pays": "États-Unis",
-"sub": "Specialized Consumer Services",
-"cat": "luxe",
+"sub": "Oil & Gas Storage & Transportation",
+"cat": "energie",
 "idx": "S&P 500"
 },
 {
@@ -648,39 +648,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "TRGP",
-"name": "Targa Resources",
-"sym": "TRGP",
+"tk": "DASH",
+"name": "DoorDash",
+"sym": "DASH",
 "pays": "États-Unis",
-"sub": "Oil & Gas Storage & Transportation",
-"cat": "energie",
-"idx": "S&P 500"
-},
-{
-"tk": "NXPI",
-"name": "NXP Semiconductors",
-"sym": "NXPI",
-"pays": "États-Unis",
-"sub": "Semiconductors",
-"cat": "tech",
-"idx": "S&P 500"
-},
-{
-"tk": "MNST",
-"name": "Monster Beverage",
-"sym": "MNST",
-"pays": "États-Unis",
-"sub": "Soft Drinks & Non-alcoholic Beverages",
-"cat": "alimentation",
-"idx": "S&P 500"
-},
-{
-"tk": "MPWR",
-"name": "Monolithic Power Systems",
-"sym": "MPWR",
-"pays": "États-Unis",
-"sub": "Semiconductors",
-"cat": "tech",
+"sub": "Specialized Consumer Services",
+"cat": "luxe",
 "idx": "S&P 500"
 },
 {
@@ -693,12 +666,57 @@
 "idx": "S&P 500"
 },
 {
+"tk": "NXPI",
+"name": "NXP Semiconductors",
+"sym": "NXPI",
+"pays": "États-Unis",
+"sub": "Semiconductors",
+"cat": "tech",
+"idx": "S&P 500"
+},
+{
+"tk": "MPWR",
+"name": "Monolithic Power Systems",
+"sym": "MPWR",
+"pays": "États-Unis",
+"sub": "Semiconductors",
+"cat": "tech",
+"idx": "S&P 500"
+},
+{
 "tk": "GWW",
 "name": "W. W. Grainger",
 "sym": "GWW",
 "pays": "États-Unis",
 "sub": "Industrial Machinery & Supplies & Components",
 "cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "MNST",
+"name": "Monster Beverage",
+"sym": "MNST",
+"pays": "États-Unis",
+"sub": "Soft Drinks & Non-alcoholic Beverages",
+"cat": "alimentation",
+"idx": "S&P 500"
+},
+{
+"tk": "CAH",
+"name": "Cardinal Health",
+"sym": "CAH",
+"pays": "États-Unis",
+"sub": "Health Care Distributors",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "HPE",
+"name": "Hewlett Packard Enterprise",
+"sym": "HPE",
+"pays": "États-Unis",
+"sub": "Technology Hardware, Storage & Peripherals",
+"cat": "tech",
 "idx": "S&P 500"
 },
 {
@@ -716,15 +734,6 @@
 "sym": "EW",
 "pays": "États-Unis",
 "sub": "Health Care Equipment",
-"cat": "sante",
-"idx": "S&P 500"
-},
-{
-"tk": "CAH",
-"name": "Cardinal Health",
-"sym": "CAH",
-"pays": "États-Unis",
-"sub": "Health Care Distributors",
 "cat": "sante",
 "idx": "S&P 500"
 },
@@ -756,24 +765,6 @@
 "idx": "S&P 500"
 },
 {
-"tk": "PCAR",
-"name": "Paccar",
-"sym": "PCAR",
-"pays": "États-Unis",
-"sub": "Construction Machinery & Heavy Transportation Equipment",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "HPE",
-"name": "Hewlett Packard Enterprise",
-"sym": "HPE",
-"pays": "États-Unis",
-"sub": "Technology Hardware, Storage & Peripherals",
-"cat": "tech",
-"idx": "S&P 500"
-},
-{
 "tk": "OKE",
 "name": "Oneok",
 "sym": "OKE",
@@ -783,11 +774,11 @@
 "idx": "S&P 500"
 },
 {
-"tk": "BE",
-"name": "Bloom Energy",
-"sym": "BE",
+"tk": "PCAR",
+"name": "Paccar",
+"sym": "PCAR",
 "pays": "États-Unis",
-"sub": "Electrical Components & Equipment",
+"sub": "Construction Machinery & Heavy Transportation Equipment",
 "cat": "electrification",
 "idx": "S&P 500"
 },
@@ -798,15 +789,6 @@
 "pays": "États-Unis",
 "sub": "Health Care Equipment",
 "cat": "sante",
-"idx": "S&P 500"
-},
-{
-"tk": "TFC",
-"name": "Truist Financial",
-"sym": "TFC",
-"pays": "États-Unis",
-"sub": "Diversified Banks",
-"cat": "finance",
 "idx": "S&P 500"
 },
 {
@@ -828,15 +810,6 @@
 "idx": "S&P 500"
 },
 {
-"tk": "AME",
-"name": "Ametek",
-"sym": "AME",
-"pays": "États-Unis",
-"sub": "Electrical Components & Equipment",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
 "tk": "CVNA",
 "name": "Carvana",
 "sym": "CVNA",
@@ -846,21 +819,30 @@
 "idx": "S&P 500"
 },
 {
-"tk": "SRE",
-"name": "Sempra",
-"sym": "SRE",
+"tk": "BE",
+"name": "Bloom Energy",
+"sym": "BE",
 "pays": "États-Unis",
-"sub": "Multi-Utilities",
-"cat": "services-publics",
+"sub": "Electrical Components & Equipment",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
-"tk": "AZO",
-"name": "AutoZone",
-"sym": "AZO",
+"tk": "TFC",
+"name": "Truist Financial",
+"sym": "TFC",
 "pays": "États-Unis",
-"sub": "Automotive Retail",
-"cat": "luxe",
+"sub": "Diversified Banks",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "AME",
+"name": "Ametek",
+"sym": "AME",
+"pays": "États-Unis",
+"sub": "Electrical Components & Equipment",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -873,12 +855,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "A",
-"name": "Agilent Technologies",
-"sym": "A",
+"tk": "SRE",
+"name": "Sempra",
+"sym": "SRE",
 "pays": "États-Unis",
-"sub": "Life Sciences Tools & Services",
-"cat": "sante",
+"sub": "Multi-Utilities",
+"cat": "services-publics",
 "idx": "S&P 500"
 },
 {
@@ -891,12 +873,57 @@
 "idx": "S&P 500"
 },
 {
+"tk": "A",
+"name": "Agilent Technologies",
+"sym": "A",
+"pays": "États-Unis",
+"sub": "Life Sciences Tools & Services",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "NDAQ",
+"name": "Nasdaq, Inc.",
+"sym": "NDAQ",
+"pays": "États-Unis",
+"sub": "Financial Exchanges & Data",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "ADSK",
+"name": "Autodesk",
+"sym": "ADSK",
+"pays": "États-Unis",
+"sub": "Application Software",
+"cat": "logiciels",
+"idx": "S&P 500"
+},
+{
 "tk": "HUM",
 "name": "Humana",
 "sym": "HUM",
 "pays": "États-Unis",
 "sub": "Managed Health Care",
 "cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "KEYS",
+"name": "Keysight Technologies",
+"sym": "KEYS",
+"pays": "États-Unis",
+"sub": "Electronic Equipment & Instruments",
+"cat": "tech",
+"idx": "S&P 500"
+},
+{
+"tk": "FERG",
+"name": "Ferguson Enterprises",
+"sym": "FERG",
+"pays": "États-Unis",
+"sub": "Trading Companies & Distributors",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -918,33 +945,6 @@
 "idx": "S&P 500"
 },
 {
-"tk": "ADSK",
-"name": "Autodesk",
-"sym": "ADSK",
-"pays": "États-Unis",
-"sub": "Application Software",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
-"tk": "NDAQ",
-"name": "Nasdaq, Inc.",
-"sym": "NDAQ",
-"pays": "États-Unis",
-"sub": "Financial Exchanges & Data",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "KEYS",
-"name": "Keysight Technologies",
-"sym": "KEYS",
-"pays": "États-Unis",
-"sub": "Electronic Equipment & Instruments",
-"cat": "tech",
-"idx": "S&P 500"
-},
-{
 "tk": "WAB",
 "name": "Wabtec",
 "sym": "WAB",
@@ -954,12 +954,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "PYPL",
-"name": "PayPal",
-"sym": "PYPL",
+"tk": "LITE",
+"name": "Lumentum",
+"sym": "LITE",
 "pays": "États-Unis",
-"sub": "Transaction & Payment Processing Services",
-"cat": "finance",
+"sub": "Communications Equipment",
+"cat": "tech",
+"idx": "S&P 500"
+},
+{
+"tk": "AZO",
+"name": "AutoZone",
+"sym": "AZO",
+"pays": "États-Unis",
+"sub": "Automotive Retail",
+"cat": "luxe",
 "idx": "S&P 500"
 },
 {
@@ -981,21 +990,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "FERG",
-"name": "Ferguson Enterprises",
-"sym": "FERG",
+"tk": "PYPL",
+"name": "PayPal",
+"sym": "PYPL",
 "pays": "États-Unis",
-"sub": "Trading Companies & Distributors",
-"cat": "electrification",
+"sub": "Transaction & Payment Processing Services",
+"cat": "finance",
 "idx": "S&P 500"
 },
 {
-"tk": "LITE",
-"name": "Lumentum",
-"sym": "LITE",
+"tk": "MSCI",
+"name": "MSCI",
+"sym": "MSCI",
 "pays": "États-Unis",
-"sub": "Communications Equipment",
-"cat": "tech",
+"sub": "Financial Exchanges & Data",
+"cat": "finance",
 "idx": "S&P 500"
 },
 {
@@ -1017,21 +1026,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "DAL",
-"name": "Delta Air Lines",
-"sym": "DAL",
+"tk": "BKR",
+"name": "Baker Hughes",
+"sym": "BKR",
 "pays": "États-Unis",
-"sub": "Passenger Airlines",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "MSCI",
-"name": "MSCI",
-"sym": "MSCI",
-"pays": "États-Unis",
-"sub": "Financial Exchanges & Data",
-"cat": "finance",
+"sub": "Oil & Gas Equipment & Services",
+"cat": "energie",
 "idx": "S&P 500"
 },
 {
@@ -1041,6 +1041,51 @@
 "pays": "États-Unis",
 "sub": "Consumer Electronics",
 "cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "DVN",
+"name": "Devon Energy",
+"sym": "DVN",
+"pays": "États-Unis",
+"sub": "Oil & Gas Exploration & Production",
+"cat": "energie",
+"idx": "S&P 500"
+},
+{
+"tk": "WAT",
+"name": "Waters Corporation",
+"sym": "WAT",
+"pays": "États-Unis",
+"sub": "Life Sciences Tools & Services",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "DAL",
+"name": "Delta Air Lines",
+"sym": "DAL",
+"pays": "États-Unis",
+"sub": "Passenger Airlines",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "VMRK",
+"name": "Vivmark Residential",
+"sym": "VMRK",
+"pays": "États-Unis",
+"sub": "Multi-Family Residential REITs",
+"cat": "immobilier",
+"idx": "S&P 500"
+},
+{
+"tk": "EXC",
+"name": "Exelon",
+"sym": "EXC",
+"pays": "États-Unis",
+"sub": "Electric Utilities",
+"cat": "services-publics",
 "idx": "S&P 500"
 },
 {
@@ -1062,47 +1107,20 @@
 "idx": "S&P 500"
 },
 {
-"tk": "DVN",
-"name": "Devon Energy",
-"sym": "DVN",
+"tk": "YUM",
+"name": "Yum! Brands",
+"sym": "YUM",
 "pays": "États-Unis",
-"sub": "Oil & Gas Exploration & Production",
-"cat": "energie",
+"sub": "Restaurants",
+"cat": "luxe",
 "idx": "S&P 500"
 },
 {
-"tk": "EXC",
-"name": "Exelon",
-"sym": "EXC",
+"tk": "VTR",
+"name": "Ventas",
+"sym": "VTR",
 "pays": "États-Unis",
-"sub": "Electric Utilities",
-"cat": "services-publics",
-"idx": "S&P 500"
-},
-{
-"tk": "BKR",
-"name": "Baker Hughes",
-"sym": "BKR",
-"pays": "États-Unis",
-"sub": "Oil & Gas Equipment & Services",
-"cat": "energie",
-"idx": "S&P 500"
-},
-{
-"tk": "WAT",
-"name": "Waters Corporation",
-"sym": "WAT",
-"pays": "États-Unis",
-"sub": "Life Sciences Tools & Services",
-"cat": "sante",
-"idx": "S&P 500"
-},
-{
-"tk": "VMRK",
-"name": "Vivmark Residential",
-"sym": "VMRK",
-"pays": "États-Unis",
-"sub": "Multi-Family Residential REITs",
+"sub": "Health Care REITs",
 "cat": "immobilier",
 "idx": "S&P 500"
 },
@@ -1116,29 +1134,20 @@
 "idx": "S&P 500"
 },
 {
-"tk": "VTR",
-"name": "Ventas",
-"sym": "VTR",
-"pays": "États-Unis",
-"sub": "Health Care REITs",
-"cat": "immobilier",
-"idx": "S&P 500"
-},
-{
-"tk": "YUM",
-"name": "Yum! Brands",
-"sym": "YUM",
-"pays": "États-Unis",
-"sub": "Restaurants",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
 "tk": "FITB",
 "name": "Fifth Third Bancorp",
 "sym": "FITB",
 "pays": "États-Unis",
 "sub": "Regional Banks",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "STT",
+"name": "State Street Corporation",
+"sym": "STT",
+"pays": "États-Unis",
+"sub": "Asset Management & Custody Banks",
 "cat": "finance",
 "idx": "S&P 500"
 },
@@ -1152,6 +1161,15 @@
 "idx": "S&P 500"
 },
 {
+"tk": "BIIB",
+"name": "Biogen",
+"sym": "BIIB",
+"pays": "États-Unis",
+"sub": "Biotechnology",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
 "tk": "CARR",
 "name": "Carrier Global",
 "sym": "CARR",
@@ -1161,29 +1179,11 @@
 "idx": "S&P 500"
 },
 {
-"tk": "STT",
-"name": "State Street Corporation",
-"sym": "STT",
+"tk": "IQV",
+"name": "IQVIA",
+"sym": "IQV",
 "pays": "États-Unis",
-"sub": "Asset Management & Custody Banks",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "EBAY",
-"name": "eBay Inc.",
-"sym": "EBAY",
-"pays": "États-Unis",
-"sub": "Broadline Retail",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "BIIB",
-"name": "Biogen",
-"sym": "BIIB",
-"pays": "États-Unis",
-"sub": "Biotechnology",
+"sub": "Life Sciences Tools & Services",
 "cat": "sante",
 "idx": "S&P 500"
 },
@@ -1197,12 +1197,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "IQV",
-"name": "IQVIA",
-"sym": "IQV",
+"tk": "EBAY",
+"name": "eBay Inc.",
+"sym": "EBAY",
 "pays": "États-Unis",
-"sub": "Life Sciences Tools & Services",
-"cat": "sante",
+"sub": "Broadline Retail",
+"cat": "luxe",
 "idx": "S&P 500"
 },
 {
@@ -1224,6 +1224,15 @@
 "idx": "S&P 500"
 },
 {
+"tk": "TTWO",
+"name": "Take-Two Interactive",
+"sym": "TTWO",
+"pays": "États-Unis",
+"sub": "Interactive Home Entertainment",
+"cat": "logiciels",
+"idx": "S&P 500"
+},
+{
 "tk": "AIG",
 "name": "American International Group",
 "sym": "AIG",
@@ -1233,12 +1242,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "TTWO",
-"name": "Take-Two Interactive",
-"sym": "TTWO",
+"tk": "CBOE",
+"name": "Cboe Global Markets",
+"sym": "CBOE",
 "pays": "États-Unis",
-"sub": "Interactive Home Entertainment",
-"cat": "logiciels",
+"sub": "Financial Exchanges & Data",
+"cat": "finance",
 "idx": "S&P 500"
 },
 {
@@ -1260,24 +1269,6 @@
 "idx": "S&P 500"
 },
 {
-"tk": "KR",
-"name": "Kroger",
-"sym": "KR",
-"pays": "États-Unis",
-"sub": "Food Retail",
-"cat": "alimentation",
-"idx": "S&P 500"
-},
-{
-"tk": "CBOE",
-"name": "Cboe Global Markets",
-"sym": "CBOE",
-"pays": "États-Unis",
-"sub": "Financial Exchanges & Data",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
 "tk": "SYY",
 "name": "Sysco",
 "sym": "SYY",
@@ -1287,12 +1278,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "WEC",
-"name": "WEC Energy Group",
-"sym": "WEC",
+"tk": "KR",
+"name": "Kroger",
+"sym": "KR",
 "pays": "États-Unis",
-"sub": "Electric Utilities",
-"cat": "services-publics",
+"sub": "Food Retail",
+"cat": "alimentation",
 "idx": "S&P 500"
 },
 {
@@ -1305,12 +1296,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "CIEN",
-"name": "Ciena",
-"sym": "CIEN",
+"tk": "WEC",
+"name": "WEC Energy Group",
+"sym": "WEC",
 "pays": "États-Unis",
-"sub": "Communications Equipment",
-"cat": "tech",
+"sub": "Electric Utilities",
+"cat": "services-publics",
 "idx": "S&P 500"
 },
 {
@@ -1332,11 +1323,47 @@
 "idx": "S&P 500"
 },
 {
-"tk": "DHI",
-"name": "D. R. Horton",
-"sym": "DHI",
+"tk": "P",
+"name": "Everpure",
+"sym": "P",
 "pays": "États-Unis",
-"sub": "Homebuilding",
+"sub": "Technology Hardware, Storage & Peripherals",
+"cat": "tech",
+"idx": "S&P 500"
+},
+{
+"tk": "CIEN",
+"name": "Ciena",
+"sym": "CIEN",
+"pays": "États-Unis",
+"sub": "Communications Equipment",
+"cat": "tech",
+"idx": "S&P 500"
+},
+{
+"tk": "OKTA",
+"name": "Okta, Inc.",
+"sym": "OKTA",
+"pays": "États-Unis",
+"sub": "Application Software",
+"cat": "logiciels",
+"idx": "S&P 500"
+},
+{
+"tk": "FANG",
+"name": "Diamondback Energy",
+"sym": "FANG",
+"pays": "États-Unis",
+"sub": "Oil & Gas Exploration & Production",
+"cat": "energie",
+"idx": "S&P 500"
+},
+{
+"tk": "CCL",
+"name": "Carnival Corporation",
+"sym": "CCL",
+"pays": "États-Unis",
+"sub": "Hotels, Resorts & Cruise Lines",
 "cat": "luxe",
 "idx": "S&P 500"
 },
@@ -1350,12 +1377,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "FANG",
-"name": "Diamondback Energy",
-"sym": "FANG",
+"tk": "DHI",
+"name": "D. R. Horton",
+"sym": "DHI",
 "pays": "États-Unis",
-"sub": "Oil & Gas Exploration & Production",
-"cat": "energie",
+"sub": "Homebuilding",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "HIG",
+"name": "Hartford (The)",
+"sym": "HIG",
+"pays": "États-Unis",
+"sub": "Property & Casualty Insurance",
+"cat": "finance",
 "idx": "S&P 500"
 },
 {
@@ -1377,38 +1413,20 @@
 "idx": "S&P 500"
 },
 {
-"tk": "HIG",
-"name": "Hartford (The)",
-"sym": "HIG",
+"tk": "ACGL",
+"name": "Arch Capital Group",
+"sym": "ACGL",
 "pays": "États-Unis",
 "sub": "Property & Casualty Insurance",
 "cat": "finance",
 "idx": "S&P 500"
 },
 {
-"tk": "CCL",
-"name": "Carnival Corporation",
-"sym": "CCL",
+"tk": "IBKR",
+"name": "Interactive Brokers",
+"sym": "IBKR",
 "pays": "États-Unis",
-"sub": "Hotels, Resorts & Cruise Lines",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "P",
-"name": "Everpure",
-"sym": "P",
-"pays": "États-Unis",
-"sub": "Technology Hardware, Storage & Peripherals",
-"cat": "tech",
-"idx": "S&P 500"
-},
-{
-"tk": "ACGL",
-"name": "Arch Capital Group",
-"sym": "ACGL",
-"pays": "États-Unis",
-"sub": "Property & Casualty Insurance",
+"sub": "Investment Banking & Brokerage",
 "cat": "finance",
 "idx": "S&P 500"
 },
@@ -1422,56 +1440,11 @@
 "idx": "S&P 500"
 },
 {
-"tk": "OKTA",
-"name": "Okta, Inc.",
-"sym": "OKTA",
-"pays": "États-Unis",
-"sub": "Application Software",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
-"tk": "RMD",
-"name": "ResMed",
-"sym": "RMD",
-"pays": "États-Unis",
-"sub": "Health Care Equipment",
-"cat": "sante",
-"idx": "S&P 500"
-},
-{
 "tk": "ZTS",
 "name": "Zoetis",
 "sym": "ZTS",
 "pays": "États-Unis",
 "sub": "Pharmaceuticals",
-"cat": "sante",
-"idx": "S&P 500"
-},
-{
-"tk": "IBKR",
-"name": "Interactive Brokers",
-"sym": "IBKR",
-"pays": "États-Unis",
-"sub": "Investment Banking & Brokerage",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "EXR",
-"name": "Extra Space Storage",
-"sym": "EXR",
-"pays": "États-Unis",
-"sub": "Self-Storage REITs",
-"cat": "immobilier",
-"idx": "S&P 500"
-},
-{
-"tk": "MTD",
-"name": "Mettler Toledo",
-"sym": "MTD",
-"pays": "États-Unis",
-"sub": "Life Sciences Tools & Services",
 "cat": "sante",
 "idx": "S&P 500"
 },
@@ -1485,12 +1458,30 @@
 "idx": "S&P 500"
 },
 {
-"tk": "UAL",
-"name": "United Airlines Holdings",
-"sym": "UAL",
+"tk": "RMD",
+"name": "ResMed",
+"sym": "RMD",
 "pays": "États-Unis",
-"sub": "Passenger Airlines",
-"cat": "electrification",
+"sub": "Health Care Equipment",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "MTD",
+"name": "Mettler Toledo",
+"sym": "MTD",
+"pays": "États-Unis",
+"sub": "Life Sciences Tools & Services",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "EXR",
+"name": "Extra Space Storage",
+"sym": "EXR",
+"pays": "États-Unis",
+"sub": "Self-Storage REITs",
+"cat": "immobilier",
 "idx": "S&P 500"
 },
 {
@@ -1503,30 +1494,21 @@
 "idx": "S&P 500"
 },
 {
+"tk": "UAL",
+"name": "United Airlines Holdings",
+"sym": "UAL",
+"pays": "États-Unis",
+"sub": "Passenger Airlines",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
 "tk": "ODFL",
 "name": "Old Dominion",
 "sym": "ODFL",
 "pays": "États-Unis",
 "sub": "Cargo Ground Transportation",
 "cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "MCHP",
-"name": "Microchip Technology",
-"sym": "MCHP",
-"pays": "États-Unis",
-"sub": "Semiconductors",
-"cat": "tech",
-"idx": "S&P 500"
-},
-{
-"tk": "MLM",
-"name": "Martin Marietta Materials",
-"sym": "MLM",
-"pays": "États-Unis",
-"sub": "Construction Materials",
-"cat": "mines",
 "idx": "S&P 500"
 },
 {
@@ -1539,12 +1521,30 @@
 "idx": "S&P 500"
 },
 {
-"tk": "PCG",
-"name": "PG&E Corporation",
-"sym": "PCG",
+"tk": "AXON",
+"name": "Axon Enterprise",
+"sym": "AXON",
 "pays": "États-Unis",
-"sub": "Multi-Utilities",
-"cat": "services-publics",
+"sub": "Aerospace & Defense",
+"cat": "defense",
+"idx": "S&P 500"
+},
+{
+"tk": "MLM",
+"name": "Martin Marietta Materials",
+"sym": "MLM",
+"pays": "États-Unis",
+"sub": "Construction Materials",
+"cat": "mines",
+"idx": "S&P 500"
+},
+{
+"tk": "MCHP",
+"name": "Microchip Technology",
+"sym": "MCHP",
+"pays": "États-Unis",
+"sub": "Semiconductors",
+"cat": "tech",
 "idx": "S&P 500"
 },
 {
@@ -1554,6 +1554,15 @@
 "pays": "États-Unis",
 "sub": "Oil & Gas Exploration & Production",
 "cat": "energie",
+"idx": "S&P 500"
+},
+{
+"tk": "PCG",
+"name": "PG&E Corporation",
+"sym": "PCG",
+"pays": "États-Unis",
+"sub": "Multi-Utilities",
+"cat": "services-publics",
 "idx": "S&P 500"
 },
 {
@@ -1593,66 +1602,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "CNC",
-"name": "Centene Corporation",
-"sym": "CNC",
-"pays": "États-Unis",
-"sub": "Managed Health Care",
-"cat": "sante",
-"idx": "S&P 500"
-},
-{
-"tk": "AXON",
-"name": "Axon Enterprise",
-"sym": "AXON",
-"pays": "États-Unis",
-"sub": "Aerospace & Defense",
-"cat": "defense",
-"idx": "S&P 500"
-},
-{
-"tk": "DG",
-"name": "Dollar General",
-"sym": "DG",
-"pays": "États-Unis",
-"sub": "Consumer Staples Merchandise Retail",
-"cat": "alimentation",
-"idx": "S&P 500"
-},
-{
-"tk": "CPAY",
-"name": "Corpay",
-"sym": "CPAY",
-"pays": "États-Unis",
-"sub": "Transaction & Payment Processing Services",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
 "tk": "NTRS",
 "name": "Northern Trust",
 "sym": "NTRS",
 "pays": "États-Unis",
 "sub": "Asset Management & Custody Banks",
 "cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "LYV",
-"name": "Live Nation Entertainment",
-"sym": "LYV",
-"pays": "États-Unis",
-"sub": "Movies & Entertainment",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
-"tk": "IR",
-"name": "Ingersoll Rand",
-"sym": "IR",
-"pays": "États-Unis",
-"sub": "Industrial Machinery & Supplies & Components",
-"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -1665,21 +1620,57 @@
 "idx": "S&P 500"
 },
 {
+"tk": "LYV",
+"name": "Live Nation Entertainment",
+"sym": "LYV",
+"pays": "États-Unis",
+"sub": "Movies & Entertainment",
+"cat": "logiciels",
+"idx": "S&P 500"
+},
+{
+"tk": "CNC",
+"name": "Centene Corporation",
+"sym": "CNC",
+"pays": "États-Unis",
+"sub": "Managed Health Care",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "CPAY",
+"name": "Corpay",
+"sym": "CPAY",
+"pays": "États-Unis",
+"sub": "Transaction & Payment Processing Services",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "DG",
+"name": "Dollar General",
+"sym": "DG",
+"pays": "États-Unis",
+"sub": "Consumer Staples Merchandise Retail",
+"cat": "alimentation",
+"idx": "S&P 500"
+},
+{
+"tk": "IR",
+"name": "Ingersoll Rand",
+"sym": "IR",
+"pays": "États-Unis",
+"sub": "Industrial Machinery & Supplies & Components",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
 "tk": "DGX",
 "name": "Quest Diagnostics",
 "sym": "DGX",
 "pays": "États-Unis",
 "sub": "Health Care Services",
 "cat": "sante",
-"idx": "S&P 500"
-},
-{
-"tk": "OTIS",
-"name": "Otis Worldwide",
-"sym": "OTIS",
-"pays": "États-Unis",
-"sub": "Industrial Machinery & Supplies & Components",
-"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -1692,12 +1683,30 @@
 "idx": "S&P 500"
 },
 {
+"tk": "DXCM",
+"name": "Dexcom",
+"sym": "DXCM",
+"pays": "États-Unis",
+"sub": "Health Care Equipment",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
 "tk": "MTB",
 "name": "M&T Bank",
 "sym": "MTB",
 "pays": "États-Unis",
 "sub": "Regional Banks",
 "cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "CTSH",
+"name": "Cognizant",
+"sym": "CTSH",
+"pays": "États-Unis",
+"sub": "IT Consulting & Other Services",
+"cat": "logiciels",
 "idx": "S&P 500"
 },
 {
@@ -1710,6 +1719,15 @@
 "idx": "S&P 500"
 },
 {
+"tk": "VLTO",
+"name": "Veralto",
+"sym": "VLTO",
+"pays": "États-Unis",
+"sub": "Environmental & Facilities Services",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
 "tk": "ATO",
 "name": "Atmos Energy",
 "sym": "ATO",
@@ -1719,11 +1737,101 @@
 "idx": "S&P 500"
 },
 {
-"tk": "VLTO",
-"name": "Veralto",
-"sym": "VLTO",
+"tk": "DLTR",
+"name": "Dollar Tree",
+"sym": "DLTR",
 "pays": "États-Unis",
-"sub": "Environmental & Facilities Services",
+"sub": "Consumer Staples Merchandise Retail",
+"cat": "alimentation",
+"idx": "S&P 500"
+},
+{
+"tk": "CINF",
+"name": "Cincinnati Financial",
+"sym": "CINF",
+"pays": "États-Unis",
+"sub": "Property & Casualty Insurance",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "EME",
+"name": "Emcor",
+"sym": "EME",
+"pays": "États-Unis",
+"sub": "Construction & Engineering",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "DTE",
+"name": "DTE Energy",
+"sym": "DTE",
+"pays": "États-Unis",
+"sub": "Multi-Utilities",
+"cat": "services-publics",
+"idx": "S&P 500"
+},
+{
+"tk": "EL",
+"name": "Estée Lauder Companies (The)",
+"sym": "EL",
+"pays": "États-Unis",
+"sub": "Personal Care Products",
+"cat": "alimentation",
+"idx": "S&P 500"
+},
+{
+"tk": "HPQ",
+"name": "HP Inc.",
+"sym": "HPQ",
+"pays": "États-Unis",
+"sub": "Technology Hardware, Storage & Peripherals",
+"cat": "tech",
+"idx": "S&P 500"
+},
+{
+"tk": "ULTA",
+"name": "Ulta Beauty",
+"sym": "ULTA",
+"pays": "États-Unis",
+"sub": "Other Specialty Retail",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "HBAN",
+"name": "Huntington Bancshares",
+"sym": "HBAN",
+"pays": "États-Unis",
+"sub": "Regional Banks",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "TWLO",
+"name": "Twilio",
+"sym": "TWLO",
+"pays": "États-Unis",
+"sub": "Systems Software",
+"cat": "logiciels",
+"idx": "S&P 500"
+},
+{
+"tk": "OTIS",
+"name": "Otis Worldwide",
+"sym": "OTIS",
+"pays": "États-Unis",
+"sub": "Industrial Machinery & Supplies & Components",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "DOV",
+"name": "Dover Corporation",
+"sym": "DOV",
+"pays": "États-Unis",
+"sub": "Industrial Machinery & Supplies & Components",
 "cat": "electrification",
 "idx": "S&P 500"
 },
@@ -1737,219 +1845,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "DLTR",
-"name": "Dollar Tree",
-"sym": "DLTR",
-"pays": "États-Unis",
-"sub": "Consumer Staples Merchandise Retail",
-"cat": "alimentation",
-"idx": "S&P 500"
-},
-{
-"tk": "DTE",
-"name": "DTE Energy",
-"sym": "DTE",
-"pays": "États-Unis",
-"sub": "Multi-Utilities",
-"cat": "services-publics",
-"idx": "S&P 500"
-},
-{
-"tk": "CTSH",
-"name": "Cognizant",
-"sym": "CTSH",
-"pays": "États-Unis",
-"sub": "IT Consulting & Other Services",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
-"tk": "EME",
-"name": "Emcor",
-"sym": "EME",
-"pays": "États-Unis",
-"sub": "Construction & Engineering",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "CINF",
-"name": "Cincinnati Financial",
-"sym": "CINF",
-"pays": "États-Unis",
-"sub": "Property & Casualty Insurance",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "HPQ",
-"name": "HP Inc.",
-"sym": "HPQ",
-"pays": "États-Unis",
-"sub": "Technology Hardware, Storage & Peripherals",
-"cat": "tech",
-"idx": "S&P 500"
-},
-{
-"tk": "DXCM",
-"name": "Dexcom",
-"sym": "DXCM",
-"pays": "États-Unis",
-"sub": "Health Care Equipment",
-"cat": "sante",
-"idx": "S&P 500"
-},
-{
-"tk": "HBAN",
-"name": "Huntington Bancshares",
-"sym": "HBAN",
-"pays": "États-Unis",
-"sub": "Regional Banks",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "EL",
-"name": "Estée Lauder Companies (The)",
-"sym": "EL",
-"pays": "États-Unis",
-"sub": "Personal Care Products",
-"cat": "alimentation",
-"idx": "S&P 500"
-},
-{
-"tk": "ULTA",
-"name": "Ulta Beauty",
-"sym": "ULTA",
-"pays": "États-Unis",
-"sub": "Other Specialty Retail",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "DOV",
-"name": "Dover Corporation",
-"sym": "DOV",
-"pays": "États-Unis",
-"sub": "Industrial Machinery & Supplies & Components",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "TWLO",
-"name": "Twilio",
-"sym": "TWLO",
-"pays": "États-Unis",
-"sub": "Systems Software",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
 "tk": "RJF",
 "name": "Raymond James Financial",
 "sym": "RJF",
 "pays": "États-Unis",
 "sub": "Investment Banking & Brokerage",
 "cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "CNP",
-"name": "CenterPoint Energy",
-"sym": "CNP",
-"pays": "États-Unis",
-"sub": "Multi-Utilities",
-"cat": "services-publics",
-"idx": "S&P 500"
-},
-{
-"tk": "PPG",
-"name": "PPG Industries",
-"sym": "PPG",
-"pays": "États-Unis",
-"sub": "Specialty Chemicals",
-"cat": "mines",
-"idx": "S&P 500"
-},
-{
-"tk": "ES",
-"name": "Eversource Energy",
-"sym": "ES",
-"pays": "États-Unis",
-"sub": "Electric Utilities",
-"cat": "services-publics",
-"idx": "S&P 500"
-},
-{
-"tk": "DRI",
-"name": "Darden Restaurants",
-"sym": "DRI",
-"pays": "États-Unis",
-"sub": "Restaurants",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "VICI",
-"name": "Vici Properties",
-"sym": "VICI",
-"pays": "États-Unis",
-"sub": "Hotel & Resort REITs",
-"cat": "immobilier",
-"idx": "S&P 500"
-},
-{
-"tk": "CHD",
-"name": "Church & Dwight",
-"sym": "CHD",
-"pays": "États-Unis",
-"sub": "Household Products",
-"cat": "alimentation",
-"idx": "S&P 500"
-},
-{
-"tk": "PPL",
-"name": "PPL Corporation",
-"sym": "PPL",
-"pays": "États-Unis",
-"sub": "Electric Utilities",
-"cat": "services-publics",
-"idx": "S&P 500"
-},
-{
-"tk": "EXPD",
-"name": "Expeditors International",
-"sym": "EXPD",
-"pays": "États-Unis",
-"sub": "Air Freight & Logistics",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "CASY",
-"name": "Casey's",
-"sym": "CASY",
-"pays": "États-Unis",
-"sub": "Food Retail",
-"cat": "alimentation",
-"idx": "S&P 500"
-},
-{
-"tk": "VRSN",
-"name": "Verisign",
-"sym": "VRSN",
-"pays": "États-Unis",
-"sub": "Internet Services & Infrastructure",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
-"tk": "HSY",
-"name": "Hershey Company (The)",
-"sym": "HSY",
-"pays": "États-Unis",
-"sub": "Packaged Foods & Meats",
-"cat": "alimentation",
 "idx": "S&P 500"
 },
 {
@@ -1962,12 +1863,102 @@
 "idx": "S&P 500"
 },
 {
-"tk": "WST",
-"name": "West Pharmaceutical Services",
-"sym": "WST",
+"tk": "DRI",
+"name": "Darden Restaurants",
+"sym": "DRI",
 "pays": "États-Unis",
-"sub": "Health Care Supplies",
-"cat": "sante",
+"sub": "Restaurants",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "PPG",
+"name": "PPG Industries",
+"sym": "PPG",
+"pays": "États-Unis",
+"sub": "Specialty Chemicals",
+"cat": "mines",
+"idx": "S&P 500"
+},
+{
+"tk": "CNP",
+"name": "CenterPoint Energy",
+"sym": "CNP",
+"pays": "États-Unis",
+"sub": "Multi-Utilities",
+"cat": "services-publics",
+"idx": "S&P 500"
+},
+{
+"tk": "ES",
+"name": "Eversource Energy",
+"sym": "ES",
+"pays": "États-Unis",
+"sub": "Electric Utilities",
+"cat": "services-publics",
+"idx": "S&P 500"
+},
+{
+"tk": "VRSN",
+"name": "Verisign",
+"sym": "VRSN",
+"pays": "États-Unis",
+"sub": "Internet Services & Infrastructure",
+"cat": "logiciels",
+"idx": "S&P 500"
+},
+{
+"tk": "CHD",
+"name": "Church & Dwight",
+"sym": "CHD",
+"pays": "États-Unis",
+"sub": "Household Products",
+"cat": "alimentation",
+"idx": "S&P 500"
+},
+{
+"tk": "CASY",
+"name": "Casey's",
+"sym": "CASY",
+"pays": "États-Unis",
+"sub": "Food Retail",
+"cat": "alimentation",
+"idx": "S&P 500"
+},
+{
+"tk": "VICI",
+"name": "Vici Properties",
+"sym": "VICI",
+"pays": "États-Unis",
+"sub": "Hotel & Resort REITs",
+"cat": "immobilier",
+"idx": "S&P 500"
+},
+{
+"tk": "HSY",
+"name": "Hershey Company (The)",
+"sym": "HSY",
+"pays": "États-Unis",
+"sub": "Packaged Foods & Meats",
+"cat": "alimentation",
+"idx": "S&P 500"
+},
+{
+"tk": "EXPD",
+"name": "Expeditors International",
+"sym": "EXPD",
+"pays": "États-Unis",
+"sub": "Air Freight & Logistics",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "PPL",
+"name": "PPL Corporation",
+"sym": "PPL",
+"pays": "États-Unis",
+"sub": "Electric Utilities",
+"cat": "services-publics",
 "idx": "S&P 500"
 },
 {
@@ -1998,75 +1989,21 @@
 "idx": "S&P 500"
 },
 {
+"tk": "WST",
+"name": "West Pharmaceutical Services",
+"sym": "WST",
+"pays": "États-Unis",
+"sub": "Health Care Supplies",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
 "tk": "STE",
 "name": "Steris",
 "sym": "STE",
 "pays": "États-Unis",
 "sub": "Health Care Equipment",
 "cat": "sante",
-"idx": "S&P 500"
-},
-{
-"tk": "ON",
-"name": "ON Semiconductor",
-"sym": "ON",
-"pays": "États-Unis",
-"sub": "Semiconductors",
-"cat": "tech",
-"idx": "S&P 500"
-},
-{
-"tk": "TPR",
-"name": "Tapestry, Inc.",
-"sym": "TPR",
-"pays": "États-Unis",
-"sub": "Apparel, Accessories & Luxury Goods",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "JBL",
-"name": "Jabil",
-"sym": "JBL",
-"pays": "États-Unis",
-"sub": "Electronic Manufacturing Services",
-"cat": "tech",
-"idx": "S&P 500"
-},
-{
-"tk": "EIX",
-"name": "Edison International",
-"sym": "EIX",
-"pays": "États-Unis",
-"sub": "Electric Utilities",
-"cat": "services-publics",
-"idx": "S&P 500"
-},
-{
-"tk": "FE",
-"name": "FirstEnergy",
-"sym": "FE",
-"pays": "États-Unis",
-"sub": "Electric Utilities",
-"cat": "services-publics",
-"idx": "S&P 500"
-},
-{
-"tk": "CFG",
-"name": "Citizens Financial Group",
-"sym": "CFG",
-"pays": "États-Unis",
-"sub": "Regional Banks",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "PHM",
-"name": "PulteGroup",
-"sym": "PHM",
-"pays": "États-Unis",
-"sub": "Homebuilding",
-"cat": "luxe",
 "idx": "S&P 500"
 },
 {
@@ -2079,30 +2016,57 @@
 "idx": "S&P 500"
 },
 {
-"tk": "VTRS",
-"name": "Viatris",
-"sym": "VTRS",
+"tk": "JBL",
+"name": "Jabil",
+"sym": "JBL",
 "pays": "États-Unis",
-"sub": "Pharmaceuticals",
-"cat": "sante",
-"idx": "S&P 500"
-},
-{
-"tk": "Q",
-"name": "Qnity Electronics",
-"sym": "Q",
-"pays": "États-Unis",
-"sub": "Semiconductor Materials & Equipment",
+"sub": "Electronic Manufacturing Services",
 "cat": "tech",
 "idx": "S&P 500"
 },
 {
-"tk": "XYL",
-"name": "Xylem Inc.",
-"sym": "XYL",
+"tk": "CFG",
+"name": "Citizens Financial Group",
+"sym": "CFG",
 "pays": "États-Unis",
-"sub": "Industrial Machinery & Supplies & Components",
-"cat": "electrification",
+"sub": "Regional Banks",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "EIX",
+"name": "Edison International",
+"sym": "EIX",
+"pays": "États-Unis",
+"sub": "Electric Utilities",
+"cat": "services-publics",
+"idx": "S&P 500"
+},
+{
+"tk": "TPR",
+"name": "Tapestry, Inc.",
+"sym": "TPR",
+"pays": "États-Unis",
+"sub": "Apparel, Accessories & Luxury Goods",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "FE",
+"name": "FirstEnergy",
+"sym": "FE",
+"pays": "États-Unis",
+"sub": "Electric Utilities",
+"cat": "services-publics",
+"idx": "S&P 500"
+},
+{
+"tk": "ON",
+"name": "ON Semiconductor",
+"sym": "ON",
+"pays": "États-Unis",
+"sub": "Semiconductors",
+"cat": "tech",
 "idx": "S&P 500"
 },
 {
@@ -2115,6 +2079,51 @@
 "idx": "S&P 500"
 },
 {
+"tk": "FFIV",
+"name": "F5, Inc.",
+"sym": "FFIV",
+"pays": "États-Unis",
+"sub": "Communications Equipment",
+"cat": "tech",
+"idx": "S&P 500"
+},
+{
+"tk": "VTRS",
+"name": "Viatris",
+"sym": "VTRS",
+"pays": "États-Unis",
+"sub": "Pharmaceuticals",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "XYL",
+"name": "Xylem Inc.",
+"sym": "XYL",
+"pays": "États-Unis",
+"sub": "Industrial Machinery & Supplies & Components",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "PHM",
+"name": "PulteGroup",
+"sym": "PHM",
+"pays": "États-Unis",
+"sub": "Homebuilding",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "Q",
+"name": "Qnity Electronics",
+"sym": "Q",
+"pays": "États-Unis",
+"sub": "Semiconductor Materials & Equipment",
+"cat": "tech",
+"idx": "S&P 500"
+},
+{
 "tk": "CDW",
 "name": "CDW Corporation",
 "sym": "CDW",
@@ -2124,12 +2133,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "CMS",
-"name": "CMS Energy",
-"sym": "CMS",
+"tk": "BR",
+"name": "Broadridge Financial Solutions",
+"sym": "BR",
 "pays": "États-Unis",
-"sub": "Multi-Utilities",
-"cat": "services-publics",
+"sub": "Data Processing & Outsourced Services",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -2142,12 +2151,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "FFIV",
-"name": "F5, Inc.",
-"sym": "FFIV",
+"tk": "CMS",
+"name": "CMS Energy",
+"sym": "CMS",
 "pays": "États-Unis",
-"sub": "Communications Equipment",
-"cat": "tech",
+"sub": "Multi-Utilities",
+"cat": "services-publics",
 "idx": "S&P 500"
 },
 {
@@ -2160,12 +2169,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "LUV",
-"name": "Southwest Airlines",
-"sym": "LUV",
+"tk": "STZ",
+"name": "Constellation Brands",
+"sym": "STZ",
 "pays": "États-Unis",
-"sub": "Passenger Airlines",
-"cat": "electrification",
+"sub": "Distillers & Vintners",
+"cat": "alimentation",
 "idx": "S&P 500"
 },
 {
@@ -2178,12 +2187,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "STZ",
-"name": "Constellation Brands",
-"sym": "STZ",
+"tk": "BRO",
+"name": "Brown & Brown",
+"sym": "BRO",
 "pays": "États-Unis",
-"sub": "Distillers & Vintners",
-"cat": "alimentation",
+"sub": "Insurance Brokers",
+"cat": "finance",
 "idx": "S&P 500"
 },
 {
@@ -2196,21 +2205,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "SN",
-"name": "SharkNinja",
-"sym": "SN",
+"tk": "LUV",
+"name": "Southwest Airlines",
+"sym": "LUV",
 "pays": "États-Unis",
-"sub": "Household Appliances",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "IFF",
-"name": "International Flavors & Fragrances",
-"sym": "IFF",
-"pays": "États-Unis",
-"sub": "Specialty Chemicals",
-"cat": "mines",
+"sub": "Passenger Airlines",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -2223,11 +2223,29 @@
 "idx": "S&P 500"
 },
 {
-"tk": "BRO",
-"name": "Brown & Brown",
-"sym": "BRO",
+"tk": "EFX",
+"name": "Equifax",
+"sym": "EFX",
 "pays": "États-Unis",
-"sub": "Insurance Brokers",
+"sub": "Research & Consulting Services",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "NI",
+"name": "NiSource",
+"sym": "NI",
+"pays": "États-Unis",
+"sub": "Multi-Utilities",
+"cat": "services-publics",
+"idx": "S&P 500"
+},
+{
+"tk": "SYF",
+"name": "Synchrony Financial",
+"sym": "SYF",
+"pays": "États-Unis",
+"sub": "Consumer Finance",
 "cat": "finance",
 "idx": "S&P 500"
 },
@@ -2241,57 +2259,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "SYF",
-"name": "Synchrony Financial",
-"sym": "SYF",
-"pays": "États-Unis",
-"sub": "Consumer Finance",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "NI",
-"name": "NiSource",
-"sym": "NI",
-"pays": "États-Unis",
-"sub": "Multi-Utilities",
-"cat": "services-publics",
-"idx": "S&P 500"
-},
-{
-"tk": "EFX",
-"name": "Equifax",
-"sym": "EFX",
-"pays": "États-Unis",
-"sub": "Research & Consulting Services",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "BR",
-"name": "Broadridge Financial Solutions",
-"sym": "BR",
-"pays": "États-Unis",
-"sub": "Data Processing & Outsourced Services",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "DD",
-"name": "DuPont",
-"sym": "DD",
-"pays": "États-Unis",
-"sub": "Industrial Conglomerates",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
 "tk": "PTC",
 "name": "PTC Inc.",
 "sym": "PTC",
 "pays": "États-Unis",
 "sub": "Application Software",
 "cat": "logiciels",
+"idx": "S&P 500"
+},
+{
+"tk": "IFF",
+"name": "International Flavors & Fragrances",
+"sym": "IFF",
+"pays": "États-Unis",
+"sub": "Specialty Chemicals",
+"cat": "mines",
 "idx": "S&P 500"
 },
 {
@@ -2304,12 +2286,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "NRG",
-"name": "NRG Energy",
-"sym": "NRG",
+"tk": "SN",
+"name": "SharkNinja",
+"sym": "SN",
 "pays": "États-Unis",
-"sub": "Independent Power Producers & Energy Traders",
-"cat": "services-publics",
+"sub": "Household Appliances",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "DD",
+"name": "DuPont",
+"sym": "DD",
+"pays": "États-Unis",
+"sub": "Industrial Conglomerates",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -2319,6 +2310,15 @@
 "pays": "États-Unis",
 "sub": "Transaction & Payment Processing Services",
 "cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "NRG",
+"name": "NRG Energy",
+"sym": "NRG",
+"pays": "États-Unis",
+"sub": "Independent Power Producers & Energy Traders",
+"cat": "services-publics",
 "idx": "S&P 500"
 },
 {
@@ -2349,30 +2349,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "INCY",
-"name": "Incyte",
-"sym": "INCY",
-"pays": "États-Unis",
-"sub": "Biotechnology",
-"cat": "sante",
-"idx": "S&P 500"
-},
-{
 "tk": "BBY",
 "name": "Best Buy",
 "sym": "BBY",
 "pays": "États-Unis",
 "sub": "Computer & Electronics Retail",
 "cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "FTV",
-"name": "Fortive",
-"sym": "FTV",
-"pays": "États-Unis",
-"sub": "Industrial Machinery & Supplies & Components",
-"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -2385,12 +2367,30 @@
 "idx": "S&P 500"
 },
 {
-"tk": "SBAC",
-"name": "SBA Communications",
-"sym": "SBAC",
+"tk": "CHTR",
+"name": "Charter Communications",
+"sym": "CHTR",
 "pays": "États-Unis",
-"sub": "Telecom Tower REITs",
-"cat": "immobilier",
+"sub": "Cable & Satellite",
+"cat": "logiciels",
+"idx": "S&P 500"
+},
+{
+"tk": "INCY",
+"name": "Incyte",
+"sym": "INCY",
+"pays": "États-Unis",
+"sub": "Biotechnology",
+"cat": "sante",
+"idx": "S&P 500"
+},
+{
+"tk": "FTV",
+"name": "Fortive",
+"sym": "FTV",
+"pays": "États-Unis",
+"sub": "Industrial Machinery & Supplies & Components",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -2400,6 +2400,15 @@
 "pays": "États-Unis",
 "sub": "Oil & Gas Exploration & Production",
 "cat": "energie",
+"idx": "S&P 500"
+},
+{
+"tk": "SBAC",
+"name": "SBA Communications",
+"sym": "SBAC",
+"pays": "États-Unis",
+"sub": "Telecom Tower REITs",
+"cat": "immobilier",
 "idx": "S&P 500"
 },
 {
@@ -2439,21 +2448,57 @@
 "idx": "S&P 500"
 },
 {
-"tk": "CHTR",
-"name": "Charter Communications",
-"sym": "CHTR",
+"tk": "LDOS",
+"name": "Leidos",
+"sym": "LDOS",
 "pays": "États-Unis",
-"sub": "Cable & Satellite",
+"sub": "Diversified Support Services",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "HST",
+"name": "Host Hotels & Resorts",
+"sym": "HST",
+"pays": "États-Unis",
+"sub": "Hotel & Resort REITs",
+"cat": "immobilier",
+"idx": "S&P 500"
+},
+{
+"tk": "J",
+"name": "Jacobs Solutions",
+"sym": "J",
+"pays": "États-Unis",
+"sub": "Construction & Engineering",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "GEN",
+"name": "Gen Digital",
+"sym": "GEN",
+"pays": "États-Unis",
+"sub": "Systems Software",
 "cat": "logiciels",
 "idx": "S&P 500"
 },
 {
-"tk": "SWKS",
-"name": "Skyworks Solutions",
-"sym": "SWKS",
+"tk": "ESS",
+"name": "Essex Property Trust",
+"sym": "ESS",
 "pays": "États-Unis",
-"sub": "Semiconductors",
-"cat": "tech",
+"sub": "Multi-Family Residential REITs",
+"cat": "immobilier",
+"idx": "S&P 500"
+},
+{
+"tk": "NDSN",
+"name": "Nordson Corporation",
+"sym": "NDSN",
+"pays": "États-Unis",
+"sub": "Industrial Machinery & Supplies & Components",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -2475,29 +2520,38 @@
 "idx": "S&P 500"
 },
 {
-"tk": "HST",
-"name": "Host Hotels & Resorts",
-"sym": "HST",
+"tk": "KEY",
+"name": "KeyCorp",
+"sym": "KEY",
 "pays": "États-Unis",
-"sub": "Hotel & Resort REITs",
-"cat": "immobilier",
+"sub": "Regional Banks",
+"cat": "finance",
 "idx": "S&P 500"
 },
 {
-"tk": "ESS",
-"name": "Essex Property Trust",
-"sym": "ESS",
+"tk": "WRB",
+"name": "W. R. Berkley Corporation",
+"sym": "WRB",
 "pays": "États-Unis",
-"sub": "Multi-Family Residential REITs",
-"cat": "immobilier",
+"sub": "Property & Casualty Insurance",
+"cat": "finance",
 "idx": "S&P 500"
 },
 {
-"tk": "J",
-"name": "Jacobs Solutions",
-"sym": "J",
+"tk": "SWKS",
+"name": "Skyworks Solutions",
+"sym": "SWKS",
 "pays": "États-Unis",
-"sub": "Construction & Engineering",
+"sub": "Semiconductors",
+"cat": "tech",
+"idx": "S&P 500"
+},
+{
+"tk": "JBHT",
+"name": "J.B. Hunt",
+"sym": "JBHT",
+"pays": "États-Unis",
+"sub": "Cargo Ground Transportation",
 "cat": "electrification",
 "idx": "S&P 500"
 },
@@ -2520,56 +2574,11 @@
 "idx": "S&P 500"
 },
 {
-"tk": "WRB",
-"name": "W. R. Berkley Corporation",
-"sym": "WRB",
-"pays": "États-Unis",
-"sub": "Property & Casualty Insurance",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "NDSN",
-"name": "Nordson Corporation",
-"sym": "NDSN",
-"pays": "États-Unis",
-"sub": "Industrial Machinery & Supplies & Components",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "LDOS",
-"name": "Leidos",
-"sym": "LDOS",
-"pays": "États-Unis",
-"sub": "Diversified Support Services",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
 "tk": "IEX",
 "name": "IDEX Corporation",
 "sym": "IEX",
 "pays": "États-Unis",
 "sub": "Industrial Machinery & Supplies & Components",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "KEY",
-"name": "KeyCorp",
-"sym": "KEY",
-"pays": "États-Unis",
-"sub": "Regional Banks",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "JBHT",
-"name": "J.B. Hunt",
-"sym": "JBHT",
-"pays": "États-Unis",
-"sub": "Cargo Ground Transportation",
 "cat": "electrification",
 "idx": "S&P 500"
 },
@@ -2583,39 +2592,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "CHRW",
-"name": "C.H. Robinson",
-"sym": "CHRW",
-"pays": "États-Unis",
-"sub": "Air Freight & Logistics",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "GEN",
-"name": "Gen Digital",
-"sym": "GEN",
-"pays": "États-Unis",
-"sub": "Systems Software",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
-"tk": "IP",
-"name": "International Paper",
-"sym": "IP",
-"pays": "États-Unis",
-"sub": "Paper & Plastic Packaging Products & Materials",
-"cat": "mines",
-"idx": "S&P 500"
-},
-{
 "tk": "KIM",
 "name": "Kimco Realty",
 "sym": "KIM",
 "pays": "États-Unis",
 "sub": "Retail REITs",
 "cat": "immobilier",
+"idx": "S&P 500"
+},
+{
+"tk": "CHRW",
+"name": "C.H. Robinson",
+"sym": "CHRW",
+"pays": "États-Unis",
+"sub": "Air Freight & Logistics",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -2628,12 +2619,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "SWK",
-"name": "Stanley Black & Decker",
-"sym": "SWK",
+"tk": "HAS",
+"name": "Hasbro",
+"sym": "HAS",
 "pays": "États-Unis",
-"sub": "Industrial Machinery & Supplies & Components",
-"cat": "electrification",
+"sub": "Leisure Products",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "IP",
+"name": "International Paper",
+"sym": "IP",
+"pays": "États-Unis",
+"sub": "Paper & Plastic Packaging Products & Materials",
+"cat": "mines",
 "idx": "S&P 500"
 },
 {
@@ -2646,12 +2646,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "ALLE",
-"name": "Allegion",
-"sym": "ALLE",
+"tk": "AKAM",
+"name": "Akamai Technologies",
+"sym": "AKAM",
 "pays": "États-Unis",
-"sub": "Building Products",
-"cat": "electrification",
+"sub": "Internet Services & Infrastructure",
+"cat": "logiciels",
 "idx": "S&P 500"
 },
 {
@@ -2664,12 +2664,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "HAS",
-"name": "Hasbro",
-"sym": "HAS",
+"tk": "SWK",
+"name": "Stanley Black & Decker",
+"sym": "SWK",
 "pays": "États-Unis",
-"sub": "Leisure Products",
-"cat": "luxe",
+"sub": "Industrial Machinery & Supplies & Components",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "ALLE",
+"name": "Allegion",
+"sym": "ALLE",
+"pays": "États-Unis",
+"sub": "Building Products",
+"cat": "electrification",
 "idx": "S&P 500"
 },
 {
@@ -2709,20 +2718,29 @@
 "idx": "S&P 500"
 },
 {
-"tk": "AKAM",
-"name": "Akamai Technologies",
-"sym": "AKAM",
+"tk": "RKT",
+"name": "Rocket Companies",
+"sym": "RKT",
 "pays": "États-Unis",
-"sub": "Internet Services & Infrastructure",
-"cat": "logiciels",
+"sub": "Commercial & Residential Mortgage Finance",
+"cat": "finance",
 "idx": "S&P 500"
 },
 {
-"tk": "LEN",
-"name": "Lennar",
-"sym": "LEN",
+"tk": "INVH",
+"name": "Invitation Homes",
+"sym": "INVH",
 "pays": "États-Unis",
-"sub": "Homebuilding",
+"sub": "Single-Family Residential REITs",
+"cat": "immobilier",
+"idx": "S&P 500"
+},
+{
+"tk": "RL",
+"name": "Ralph Lauren Corporation",
+"sym": "RL",
+"pays": "États-Unis",
+"sub": "Apparel, Accessories & Luxury Goods",
 "cat": "luxe",
 "idx": "S&P 500"
 },
@@ -2745,38 +2763,11 @@
 "idx": "S&P 500"
 },
 {
-"tk": "INVH",
-"name": "Invitation Homes",
-"sym": "INVH",
+"tk": "LEN",
+"name": "Lennar",
+"sym": "LEN",
 "pays": "États-Unis",
-"sub": "Single-Family Residential REITs",
-"cat": "immobilier",
-"idx": "S&P 500"
-},
-{
-"tk": "RKT",
-"name": "Rocket Companies",
-"sym": "RKT",
-"pays": "États-Unis",
-"sub": "Commercial & Residential Mortgage Finance",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "WY",
-"name": "Weyerhaeuser",
-"sym": "WY",
-"pays": "États-Unis",
-"sub": "Timber REITs",
-"cat": "immobilier",
-"idx": "S&P 500"
-},
-{
-"tk": "RL",
-"name": "Ralph Lauren Corporation",
-"sym": "RL",
-"pays": "États-Unis",
-"sub": "Apparel, Accessories & Luxury Goods",
+"sub": "Homebuilding",
 "cat": "luxe",
 "idx": "S&P 500"
 },
@@ -2790,20 +2781,11 @@
 "idx": "S&P 500"
 },
 {
-"tk": "NVR",
-"name": "NVR, Inc.",
-"sym": "NVR",
+"tk": "WY",
+"name": "Weyerhaeuser",
+"sym": "WY",
 "pays": "États-Unis",
-"sub": "Homebuilding",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "DOC",
-"name": "Healthpeak Properties",
-"sym": "DOC",
-"pays": "États-Unis",
-"sub": "Health Care REITs",
+"sub": "Timber REITs",
 "cat": "immobilier",
 "idx": "S&P 500"
 },
@@ -2817,12 +2799,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "FICO",
-"name": "Fair Isaac",
-"sym": "FICO",
+"tk": "DOC",
+"name": "Healthpeak Properties",
+"sym": "DOC",
 "pays": "États-Unis",
-"sub": "Application Software",
-"cat": "logiciels",
+"sub": "Health Care REITs",
+"cat": "immobilier",
+"idx": "S&P 500"
+},
+{
+"tk": "TXT",
+"name": "Textron",
+"sym": "TXT",
+"pays": "États-Unis",
+"sub": "Aerospace & Defense",
+"cat": "defense",
 "idx": "S&P 500"
 },
 {
@@ -2835,12 +2826,30 @@
 "idx": "S&P 500"
 },
 {
-"tk": "BAX",
-"name": "Baxter International",
-"sym": "BAX",
+"tk": "NVR",
+"name": "NVR, Inc.",
+"sym": "NVR",
 "pays": "États-Unis",
-"sub": "Health Care Equipment",
-"cat": "sante",
+"sub": "Homebuilding",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "FICO",
+"name": "Fair Isaac",
+"sym": "FICO",
+"pays": "États-Unis",
+"sub": "Application Software",
+"cat": "logiciels",
+"idx": "S&P 500"
+},
+{
+"tk": "CSGP",
+"name": "CoStar Group",
+"sym": "CSGP",
+"pays": "États-Unis",
+"sub": "Real Estate Services",
+"cat": "immobilier",
 "idx": "S&P 500"
 },
 {
@@ -2849,15 +2858,6 @@
 "sym": "AVY",
 "pays": "États-Unis",
 "sub": "Paper & Plastic Packaging Products & Materials",
-"cat": "mines",
-"idx": "S&P 500"
-},
-{
-"tk": "LYB",
-"name": "LyondellBasell",
-"sym": "LYB",
-"pays": "États-Unis",
-"sub": "Specialty Chemicals",
 "cat": "mines",
 "idx": "S&P 500"
 },
@@ -2871,12 +2871,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "TXT",
-"name": "Textron",
-"sym": "TXT",
+"tk": "LYB",
+"name": "LyondellBasell",
+"sym": "LYB",
 "pays": "États-Unis",
-"sub": "Aerospace & Defense",
-"cat": "defense",
+"sub": "Specialty Chemicals",
+"cat": "mines",
+"idx": "S&P 500"
+},
+{
+"tk": "BAX",
+"name": "Baxter International",
+"sym": "BAX",
+"pays": "États-Unis",
+"sub": "Health Care Equipment",
+"cat": "sante",
 "idx": "S&P 500"
 },
 {
@@ -2889,39 +2898,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "FIS",
-"name": "Fidelity National Information Services",
-"sym": "FIS",
-"pays": "États-Unis",
-"sub": "Transaction & Payment Processing Services",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "CSGP",
-"name": "CoStar Group",
-"sym": "CSGP",
-"pays": "États-Unis",
-"sub": "Real Estate Services",
-"cat": "immobilier",
-"idx": "S&P 500"
-},
-{
-"tk": "TRMB",
-"name": "Trimble Inc.",
-"sym": "TRMB",
-"pays": "États-Unis",
-"sub": "Application Software",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
 "tk": "ECHO",
 "name": "EchoStar",
 "sym": "ECHO",
 "pays": "États-Unis",
 "sub": "Wireless Telecommunication Services",
 "cat": "logiciels",
+"idx": "S&P 500"
+},
+{
+"tk": "FIS",
+"name": "Fidelity National Information Services",
+"sym": "FIS",
+"pays": "États-Unis",
+"sub": "Transaction & Payment Processing Services",
+"cat": "finance",
 "idx": "S&P 500"
 },
 {
@@ -2934,12 +2925,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "SOLV",
-"name": "Solventum",
-"sym": "SOLV",
+"tk": "TRMB",
+"name": "Trimble Inc.",
+"sym": "TRMB",
 "pays": "États-Unis",
-"sub": "Health Care Technology",
-"cat": "sante",
+"sub": "Application Software",
+"cat": "logiciels",
 "idx": "S&P 500"
 },
 {
@@ -2952,39 +2943,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "MKC",
-"name": "McCormick & Company",
-"sym": "MKC",
+"tk": "SOLV",
+"name": "Solventum",
+"sym": "SOLV",
 "pays": "États-Unis",
-"sub": "Packaged Foods & Meats",
-"cat": "alimentation",
-"idx": "S&P 500"
-},
-{
-"tk": "PNW",
-"name": "Pinnacle West Capital",
-"sym": "PNW",
-"pays": "États-Unis",
-"sub": "Multi-Utilities",
-"cat": "services-publics",
-"idx": "S&P 500"
-},
-{
-"tk": "GNRC",
-"name": "Generac",
-"sym": "GNRC",
-"pays": "États-Unis",
-"sub": "Heavy Electrical Equipment",
-"cat": "electrification",
-"idx": "S&P 500"
-},
-{
-"tk": "REG",
-"name": "Regency Centers",
-"sym": "REG",
-"pays": "États-Unis",
-"sub": "Retail REITs",
-"cat": "immobilier",
+"sub": "Health Care Technology",
+"cat": "sante",
 "idx": "S&P 500"
 },
 {
@@ -2997,11 +2961,83 @@
 "idx": "S&P 500"
 },
 {
-"tk": "JKHY",
-"name": "Jack Henry & Associates",
-"sym": "JKHY",
+"tk": "REG",
+"name": "Regency Centers",
+"sym": "REG",
 "pays": "États-Unis",
-"sub": "Transaction & Payment Processing Services",
+"sub": "Retail REITs",
+"cat": "immobilier",
+"idx": "S&P 500"
+},
+{
+"tk": "MKC",
+"name": "McCormick & Company",
+"sym": "MKC",
+"pays": "États-Unis",
+"sub": "Packaged Foods & Meats",
+"cat": "alimentation",
+"idx": "S&P 500"
+},
+{
+"tk": "GNRC",
+"name": "Generac",
+"sym": "GNRC",
+"pays": "États-Unis",
+"sub": "Heavy Electrical Equipment",
+"cat": "electrification",
+"idx": "S&P 500"
+},
+{
+"tk": "PNW",
+"name": "Pinnacle West Capital",
+"sym": "PNW",
+"pays": "États-Unis",
+"sub": "Multi-Utilities",
+"cat": "services-publics",
+"idx": "S&P 500"
+},
+{
+"tk": "HII",
+"name": "Huntington Ingalls Industries",
+"sym": "HII",
+"pays": "États-Unis",
+"sub": "Aerospace & Defense",
+"cat": "defense",
+"idx": "S&P 500"
+},
+{
+"tk": "FDS",
+"name": "FactSet",
+"sym": "FDS",
+"pays": "États-Unis",
+"sub": "Financial Exchanges & Data",
+"cat": "finance",
+"idx": "S&P 500"
+},
+{
+"tk": "DPZ",
+"name": "Domino's",
+"sym": "DPZ",
+"pays": "États-Unis",
+"sub": "Restaurants",
+"cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "IT",
+"name": "Gartner",
+"sym": "IT",
+"pays": "États-Unis",
+"sub": "IT Consulting & Other Services",
+"cat": "logiciels",
+"idx": "S&P 500"
+},
+{
+"tk": "GL",
+"name": "Globe Life",
+"sym": "GL",
+"pays": "États-Unis",
+"sub": "Life & Health Insurance",
 "cat": "finance",
 "idx": "S&P 500"
 },
@@ -3015,47 +3051,11 @@
 "idx": "S&P 500"
 },
 {
-"tk": "HII",
-"name": "Huntington Ingalls Industries",
-"sym": "HII",
+"tk": "JKHY",
+"name": "Jack Henry & Associates",
+"sym": "JKHY",
 "pays": "États-Unis",
-"sub": "Aerospace & Defense",
-"cat": "defense",
-"idx": "S&P 500"
-},
-{
-"tk": "DPZ",
-"name": "Domino's",
-"sym": "DPZ",
-"pays": "États-Unis",
-"sub": "Restaurants",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "GL",
-"name": "Globe Life",
-"sym": "GL",
-"pays": "États-Unis",
-"sub": "Life & Health Insurance",
-"cat": "finance",
-"idx": "S&P 500"
-},
-{
-"tk": "IT",
-"name": "Gartner",
-"sym": "IT",
-"pays": "États-Unis",
-"sub": "IT Consulting & Other Services",
-"cat": "logiciels",
-"idx": "S&P 500"
-},
-{
-"tk": "FDS",
-"name": "FactSet",
-"sym": "FDS",
-"pays": "États-Unis",
-"sub": "Financial Exchanges & Data",
+"sub": "Transaction & Payment Processing Services",
 "cat": "finance",
 "idx": "S&P 500"
 },
@@ -3114,12 +3114,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "BXP",
-"name": "BXP, Inc.",
-"sym": "BXP",
+"tk": "NWSA",
+"name": "News Corp (Class A)",
+"sym": "NWSA",
 "pays": "États-Unis",
-"sub": "Office REITs",
-"cat": "immobilier",
+"sub": "Publishing",
+"cat": "logiciels",
 "idx": "S&P 500"
 },
 {
@@ -3128,6 +3128,15 @@
 "sym": "CPT",
 "pays": "États-Unis",
 "sub": "Multi-Family Residential REITs",
+"cat": "immobilier",
+"idx": "S&P 500"
+},
+{
+"tk": "BXP",
+"name": "BXP, Inc.",
+"sym": "BXP",
+"pays": "États-Unis",
+"sub": "Office REITs",
 "cat": "immobilier",
 "idx": "S&P 500"
 },
@@ -3141,12 +3150,12 @@
 "idx": "S&P 500"
 },
 {
-"tk": "NWSA",
-"name": "News Corp (Class A)",
-"sym": "NWSA",
+"tk": "PODD",
+"name": "Insulet Corporation",
+"sym": "PODD",
 "pays": "États-Unis",
-"sub": "Publishing",
-"cat": "logiciels",
+"sub": "Health Care Equipment",
+"cat": "sante",
 "idx": "S&P 500"
 },
 {
@@ -3156,15 +3165,6 @@
 "pays": "États-Unis",
 "sub": "Casinos & Gaming",
 "cat": "luxe",
-"idx": "S&P 500"
-},
-{
-"tk": "PODD",
-"name": "Insulet Corporation",
-"sym": "PODD",
-"pays": "États-Unis",
-"sub": "Health Care Equipment",
-"cat": "sante",
 "idx": "S&P 500"
 },
 {
@@ -3186,21 +3186,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "NCLH",
-"name": "Norwegian Cruise Line Holdings",
-"sym": "NCLH",
-"pays": "États-Unis",
-"sub": "Hotels, Resorts & Cruise Lines",
-"cat": "luxe",
-"idx": "S&P 500"
-},
-{
 "tk": "FOX",
 "name": "Fox Corporation (Class B)",
 "sym": "FOX",
 "pays": "États-Unis",
 "sub": "Broadcasting",
 "cat": "logiciels",
+"idx": "S&P 500"
+},
+{
+"tk": "NCLH",
+"name": "Norwegian Cruise Line Holdings",
+"sym": "NCLH",
+"pays": "États-Unis",
+"sub": "Hotels, Resorts & Cruise Lines",
+"cat": "luxe",
 "idx": "S&P 500"
 },
 {
@@ -3267,21 +3267,21 @@
 "idx": "S&P 500"
 },
 {
-"tk": "HRL",
-"name": "Hormel Foods",
-"sym": "HRL",
-"pays": "États-Unis",
-"sub": "Packaged Foods & Meats",
-"cat": "alimentation",
-"idx": "S&P 500"
-},
-{
 "tk": "MGM",
 "name": "MGM Resorts",
 "sym": "MGM",
 "pays": "États-Unis",
 "sub": "Casinos & Gaming",
 "cat": "luxe",
+"idx": "S&P 500"
+},
+{
+"tk": "HRL",
+"name": "Hormel Foods",
+"sym": "HRL",
+"pays": "États-Unis",
+"sub": "Packaged Foods & Meats",
+"cat": "alimentation",
 "idx": "S&P 500"
 },
 {
@@ -3318,15 +3318,6 @@
 "pays": "États-Unis",
 "sub": "Movies & Entertainment",
 "cat": "logiciels",
-"idx": "S&P 500"
-},
-{
-"tk": "SMDS",
-"name": "Ds Smith Plc Spon Adr",
-"sym": "SMDS",
-"pays": "États-Unis",
-"sub": "",
-"cat": "etats-unis",
 "idx": "S&P 500"
 },
 {
