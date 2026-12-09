@@ -631,21 +631,9 @@
    ]
   ],
   [
-   "CPAY",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
    "CPNG",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "FISV",
-   [
-    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -807,6 +795,12 @@
    ]
   ],
   [
+   "CRL",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
    "TU",
    [
     "dette introuvable : balise à vérifier"
@@ -911,12 +905,6 @@
   ],
   [
    "PEN",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "NTNX",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1109,12 +1097,6 @@
   ],
   [
    "ESTC",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "CYTK",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -1940,12 +1922,6 @@
    ]
   ],
   [
-   "NG",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "STOK",
    [
     "dette introuvable : balise à vérifier"
@@ -2091,12 +2067,6 @@
    ]
   ],
   [
-   "FIRY",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "AVXL",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
@@ -2106,19 +2076,6 @@
    "QNRX",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "AKTX",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "SCNI",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier",
-    "marge brute impossible"
    ]
   ],
   [
@@ -2147,20 +2104,20 @@
   ]
  ],
  "par_secteur": {
-  "tech": 123,
+  "tech": 120,
   "logiciels": 133,
-  "luxe": 185,
-  "sante": 231,
-  "finance": 249,
-  "energie": 85,
-  "alimentation": 46,
-  "defense": 30,
-  "electrification": 237,
-  "telecoms-medias": 35,
-  "mines": 110,
-  "immobilier": 96,
-  "services-publics": 64,
-  "null": 9
+  "luxe": 187,
+  "sante": 226,
+  "finance": 257,
+  "energie": 84,
+  "alimentation": 45,
+  "defense": 34,
+  "electrification": 226,
+  "telecoms-medias": 39,
+  "mines": 99,
+  "immobilier": 97,
+  "services-publics": 63,
+  "null": 8
  },
  "journal": [
   "Téléchargé company_tickers_exchange.json (1 Mo)",
@@ -2168,8 +2125,8 @@
   "Téléchargé submissions.zip (1584 Mo)",
   "5229 déposants avec 10-K, 10-Q ou 20-F",
   "Téléchargé companyfacts.zip (1432 Mo)",
-  "4826 sociétés avec au moins 3 exercices (282 s)",
+  "4826 sociétés avec au moins 3 exercices (424 s)",
   "Cours trouvés : 4826 sur 4826",
-  "Univers (capitalisation ≥ 2 Md$) : 1633 sociétés"
+  "Univers (capitalisation ≥ 2 Md$) : 1618 sociétés"
  ]
 }
