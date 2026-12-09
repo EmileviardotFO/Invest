@@ -88,6 +88,7 @@ final class Store: ObservableObject {
         await syncLists()
         await syncTransactions()
         await refreshLive()
+        await buildHistory()
     }
 
     struct Fetched: Sendable {
@@ -149,6 +150,43 @@ final class Store: ObservableObject {
         }
     }
 
+    // MARK: Historique du portefeuille
+
+    @Published var history = PortfolioHistoryResult()
+    @Published var historyLoading = false
+    private var historyAt: Date?
+
+    /// Recalcule la valeur jour par jour depuis la première opération (au plus toutes les 30 minutes, sauf force).
+    func buildHistory(force: Bool = false) async {
+        guard let p = portfolio, !historyLoading else { return }
+        if !force, let t = historyAt, Date().timeIntervalSince(t) < 1800 { return }
+        historyLoading = true
+        let base = PortfolioIO.lines(p.tx, core: core, extra: isinTickers)
+        var unit: [String: Double] = [:]
+        for l in base where l.q > 0 { unit[l.isin] = liveValue(l) / l.q }
+        let res = await PortfolioHistory.build(tx: p.tx, core: core, extra: isinTickers, unit: unit)
+        history = res
+        historyAt = Date()
+        historyLoading = false
+    }
+
+    /// Valeur en euros d'une ligne au cours en direct (sinon cours du soir ou estimation).
+    func liveValue(_ l: Line) -> Double {
+        guard let tk = l.ticker, let lq = live[tk] else { return l.value }
+        switch lq.currency ?? "" {
+        case "EUR": return l.q * lq.price
+        case "USD": return l.q * lq.price / core.eurusd
+        default: return l.value
+        }
+    }
+
+    /// Variation du jour d'une ligne, en euros.
+    func dayChangeEUR(_ l: Line) -> Double? {
+        guard let tk = l.ticker, let ch = live[tk]?.change else { return nil }
+        let v = liveValue(l)
+        return v - v / (1 + ch / 100)
+    }
+
     var livePortfolio: LivePortfolio {
         LivePortfolio.compute(lines: lines, live: live, eurusd: core.eurusd)
     }
@@ -177,7 +215,7 @@ final class Store: ObservableObject {
 
     var lines: [Line] {
         guard let p = portfolio else { return [] }
-        return PortfolioIO.lines(p.tx, core: core, extra: isinTickers)
+        return PortfolioIO.lines(p.tx, core: core, extra: isinTickers, transferCost: history.transferCost)
     }
 
     var heldSet: Set<String> { Set(lines.compactMap { $0.ticker }) }
@@ -192,7 +230,7 @@ final class Store: ObservableObject {
         let p = try PortfolioIO.importTR(text)
         PortfolioIO.save(p)
         portfolio = p
-        Task { await refreshLive() }
+        Task { await refreshLive(); await buildHistory(force: true) }
     }
 
     func clearPortfolio() {
@@ -286,6 +324,7 @@ final class Store: ObservableObject {
         if p.tx.count != portfolio?.tx.count || p.meta.to != portfolio?.meta.to {
             PortfolioIO.save(p)
             portfolio = p
+            await buildHistory(force: true)
         }
     }
 

@@ -68,6 +68,25 @@ enum Fmt {
         return num(x, abs(x) >= 1000 ? 0 : 2) + " " + symbol(cur)
     }
 
+    /// Montant signé en euros : 2 décimales sous 1 000 €, sinon entier (ou digits imposé).
+    static func signedEuros(_ x: Double?, _ digits: Int? = nil) -> String {
+        guard let x = x, x.isFinite else { return "–" }
+        let d = digits ?? (abs(x) >= 1000 ? 0 : 2)
+        return (x >= 0 ? "+" : "−") + num(abs(x), d) + " €"
+    }
+
+    /// Quantité détenue, dans l'unité de la ligne.
+    static func quantity(_ l: Line) -> String {
+        let q = l.q
+        let d = q < 1 ? 5 : (q < 100 && q != q.rounded() ? 3 : 0)
+        switch l.kind {
+        case "Obligation": return num(q, 0) + (l.isin.hasPrefix("US") ? " $" : " €") + " de nominal"
+        case "Crypto": return num(q, 5) + " BTC"
+        case "Action": return num(q, d) + (q > 1 ? " actions" : " action")
+        default: return num(q, d) + (q > 1 ? " parts" : " part")
+        }
+    }
+
     static func euros(_ x: Double?) -> String {
         guard let x = x else { return "–" }
         return num(x, 0) + " €"

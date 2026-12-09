@@ -41,6 +41,7 @@ struct Position: Identifiable {
     var q: Double
     var cost: Double
     var transfer: Bool
+    var first: String = ""
 }
 
 /// Ligne valorisée, prête à afficher.
@@ -57,6 +58,12 @@ struct Line: Identifiable {
     var cost: Double?
     var src: String
     var estimated: Bool
+    var logoKey: String = ""
+    var transfer: Bool = false
+    var costFromTransfer: Bool = false
+    var income: Double = 0
+    var first: String = ""
+    var bondPct: Double? = nil
 
     var pl: Double? { cost.map { value - $0 } }
     var plPct: Double? {
@@ -64,6 +71,17 @@ struct Line: Identifiable {
         return (value - c) / c * 100
     }
     var isPEA: Bool { acct.uppercased() == "PEA" }
+    var isBond: Bool { kind == "Obligation" }
+    /// Poche d'affichage
+    var pocket: String {
+        if isPEA { return "pea" }
+        switch kind {
+        case "Obligation": return "oblig"
+        case "Crypto": return "crypto"
+        case "Action": return "actions"
+        default: return "etf"
+        }
+    }
 }
 
 enum PortfolioError: LocalizedError {
@@ -168,7 +186,7 @@ enum PortfolioIO {
         var order: [String] = []
         for r in tx where r.cat == "TRADING" || r.cat == "DELIVERY" {
             if P[r.isin] == nil {
-                P[r.isin] = Position(isin: r.isin, name: r.name, cls: r.cls, acct: r.acct, q: 0, cost: 0, transfer: false)
+                P[r.isin] = Position(isin: r.isin, name: r.name, cls: r.cls, acct: r.acct, q: 0, cost: 0, transfer: false, first: r.d)
                 order.append(r.isin)
             }
             var p = P[r.isin]!
@@ -178,6 +196,7 @@ enum PortfolioIO {
                 p.cost -= avg * sold
                 p.q -= sold
             } else {
+                if p.q <= 1e-9 { p.first = r.d }
                 p.q += r.q
                 p.cost += -r.amt
                 if r.type == "FREE_RECEIPT" { p.transfer = true }
@@ -188,9 +207,20 @@ enum PortfolioIO {
         return order.compactMap { P[$0] }.filter { $0.q > 1e-9 }
     }
 
+    /// Revenus nets reçus par ligne (coupons, dividendes), impôt retenu déduit.
+    static func income(_ tx: [Tx]) -> [String: Double] {
+        var out: [String: Double] = [:]
+        for r in tx where r.type == "INTEREST_PAYMENT" || r.type == "DIVIDEND" {
+            out[r.isin, default: 0] += r.amt + r.tax
+        }
+        return out
+    }
+
     /// Valorisation : cours du soir (pipeline), sinon cours de référence daté, sinon prix payé.
-    static func lines(_ tx: [Tx], core: Core, extra: [String: String] = [:]) -> [Line] {
+    /// transferCost : prix de revient des lignes transférées sans prix (cours au jour du transfert, calculé par l'historique).
+    static func lines(_ tx: [Tx], core: Core, extra: [String: String] = [:], transferCost: [String: Double] = [:]) -> [Line] {
         let fx = core.eurusd
+        let inc = income(tx)
         func toEUR(_ v: Double, _ cur: String?) -> Double? {
             let c = cur ?? "EUR"
             if c == "EUR" { return v }
@@ -204,17 +234,19 @@ enum PortfolioIO {
             var value = p.cost
             var src = "au prix payé"
             var est = true
+            var pct: Double?
             if B != nil || p.cls == "BOND" {
                 let ccy = B?.ccy ?? (p.isin.hasPrefix("US") ? "USD" : "EUR")
-                if let pct = B?.refPct {
-                    value = p.q * pct / 100 / (ccy == "USD" ? fx : 1)
-                    src = "obligation à \(Fmt.num(pct, 1)) % · \(B?.refDate ?? "")"
+                if let rp = B?.refPct {
+                    value = p.q * rp / 100 / (ccy == "USD" ? fx : 1)
+                    pct = rp
+                    src = "estimation \(Fmt.num(rp, 1)) % · \(B?.refDate ?? "")"
                 }
-            } else if let tk = I?.ticker, let s = core.px[tk], let v = toEUR(s.last, s.cur) {
+            } else if let tk = ticker, let s = core.px[tk], let v = toEUR(s.last, s.cur) {
                 value = p.q * v
                 src = "cours du \(Fmt.date(s.date))"
                 est = false
-            } else if let tk = I?.ticker, let qv = core.quotes[tk], let l = qv.last, let v = toEUR(l, qv.cur) {
+            } else if let tk = ticker, let qv = core.quotes[tk], let l = qv.last, let v = toEUR(l, qv.cur) {
                 value = p.q * v
                 src = "cours du \(Fmt.date(qv.date))"
                 est = false
@@ -223,19 +255,26 @@ enum PortfolioIO {
                 src = "référence \(Fmt.date(I?.refDate))"
             }
             let kind: String = {
+                if B != nil || p.cls == "BOND" { return "Obligation" }
                 if let k = I?.kind, !k.isEmpty { return k }
-                if B != nil { return "Obligation" }
                 switch p.cls {
                 case "STOCK": return "Action"
                 case "FUND": return "ETF"
-                case "BOND": return "Obligation"
+                case "MUTUAL_FUND": return "Fonds"
                 case "CRYPTO": return "Crypto"
                 default: return p.cls.capitalized
                 }
             }()
-            let cost: Double? = (p.transfer && p.cost <= 0) ? nil : p.cost
+            var cost: Double? = (p.transfer && p.cost <= 0) ? nil : p.cost
+            var fromTransfer = false
+            if cost == nil, let tc = transferCost[p.isin] {
+                cost = tc
+                fromTransfer = true
+            }
             return Line(isin: p.isin, label: I?.name ?? B?.name ?? p.name, kind: kind, expo: I?.expo ?? "", acct: p.acct,
-                        ticker: ticker, q: p.q, value: value, cost: cost, src: src, estimated: est)
+                        ticker: ticker, q: p.q, value: value, cost: cost, src: src, estimated: est,
+                        logoKey: B?.logo ?? I?.logo ?? I?.ticker ?? p.isin, transfer: p.transfer, costFromTransfer: fromTransfer,
+                        income: inc[p.isin] ?? 0, first: p.first, bondPct: pct)
         }.sorted { $0.value > $1.value }
     }
 }

@@ -200,7 +200,16 @@ jour même). Voir `ios/README.md` (installation, onglets, import du portefeuille
   `secteurs.json` (médiane des performances par période, indice équipondéré hebdomadaire sur 3 ans, performances par
   valeur). Graphiques et analyses complètes lus à la demande dans `docs/charts/` et `docs/fiches/`. On corrige le
   script, jamais le JSON. 10 ans par secteur : pas d'historique collecté (fetch_market garde 3,5 ans hebdomadaires).
-- Privé : portefeuille (export CSV Trade Republic importé dans l'app, fichier local). Cours en direct : Yahoo
+- Privé : portefeuille (export CSV Trade Republic importé dans l'app, fichier local).
+  Écran Portefeuille = proposition B retenue le 2026-12-09 (canevas claude.ai « Portefeuille — 4 propositions ») avec une COURBE :
+  carte de tête (valeur en direct, plus-value latente, courbe valeur + montant investi en pointillés, périodes 1M 3M 6M 1A Départ),
+  puis une carte par poche (Obligations, PEA, ETF, Crypto, Actions) dépliable, lignes avec logo, nom complet, plus-value € et %.
+  Historique recalculé dans le téléphone (`Model/PortfolioHistory.swift`) : quantités du jour × clôtures Yahoo, change du jour ;
+  obligations au prix payé puis à l'estimation ; lignes transférées sans prix (PEA) : prix de revient = cours au jour du transfert.
+  Fiche produit (`Views/ProduitView.swift`, route `.product(ISIN)`) : prix moyen tracé sur la courbe, achats en points, revenus nets,
+  rendement actuariel et prochain coupon pour une obligation. Logos : champ `logo` de `data/instruments.json` (sinon ticker, sinon ISIN).
+  Valeurs sans fichier de graphique (sociétés du fichier, fonds) : cours et historique lus chez Yahoo depuis le téléphone
+  (`Model/History.swift`) ; fonds sans symbole connu retrouvés par leur ISIN (recherche Yahoo, gardée dans le téléphone). Cours en direct : Yahoo
   `v8/finance/chart`, appelé depuis le téléphone.
 - Listes de suivi communes au site et à l'app : fichier `listes.json` {updated, lists} du dépôt GitHub PRIVÉ
   `EmileviardotFO/invest-prive` (à créer par Emile), lu et écrit par l'API contents avec un jeton personnel à droits

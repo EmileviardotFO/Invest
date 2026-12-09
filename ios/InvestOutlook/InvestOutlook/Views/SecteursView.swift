@@ -156,6 +156,7 @@ struct RouteView: View {
         switch route {
         case .value(let tk): ValeurView(tk: tk)
         case .sector(let id): SectorDetailView(id: id)
+        case .product(let isin): ProduitView(isin: isin)
         }
     }
 }

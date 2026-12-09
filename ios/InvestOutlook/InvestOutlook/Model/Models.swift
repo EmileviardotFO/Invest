@@ -112,6 +112,7 @@ struct Instrument {
     var ref: Double?
     var refDate: String?
     var refSrc: String?
+    var logo: String? = nil
 }
 
 struct Bond {
@@ -120,6 +121,9 @@ struct Bond {
     var maturity: String
     var refPct: Double?
     var refDate: String?
+    var coupon: Double? = nil
+    var logo: String? = nil
+    var issuer: String? = nil
 }
 
 struct Core {
@@ -191,11 +195,12 @@ struct Core {
         for (isin, i) in j["instruments"].obj {
             instruments[isin] = Instrument(ticker: i["ticker"].str, name: i["name"].str ?? isin, kind: i["kind"].str ?? "",
                                            expo: i["expo"].str ?? "", ccy: i["ccy"].str ?? "EUR", ref: i["ref"].dbl,
-                                           refDate: i["ref_date"].str, refSrc: i["ref_src"].str)
+                                           refDate: i["ref_date"].str, refSrc: i["ref_src"].str, logo: i["logo"].str)
         }
         for (isin, b) in j["bonds"].obj {
             bonds[isin] = Bond(name: b["name"].str ?? isin, ccy: b["ccy"].str ?? "EUR", maturity: b["maturity"].str ?? "",
-                               refPct: b["ref_pct"].dbl, refDate: b["ref_date"].str)
+                               refPct: b["ref_pct"].dbl, refDate: b["ref_date"].str, coupon: b["coupon"].dbl,
+                               logo: b["logo"].str, issuer: b["issuer"].str)
         }
         for (tk, a) in j["px"].obj {
             if let l = a[0].dbl { px[tk] = (last: l, date: a[1].str ?? "", cur: a[2].str ?? "EUR") }
@@ -322,4 +327,5 @@ enum Period: String, CaseIterable, Identifiable {
 enum Route: Hashable {
     case value(String)
     case sector(String)
+    case product(String)
 }
