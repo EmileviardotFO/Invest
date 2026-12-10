@@ -139,7 +139,7 @@
   [
    "Résultat net douze mois",
    "1 028,4 M$ ; 987,2 M$ aux actionnaires ordinaires",
-   "990,6 − 697,4 + 735,2 ; ordinaires : 956,2 − 673,3 + 704,3."
+   "990,6 − 697,4 + 735,2 ; ordinaires : 956,2 − 673,3 + 704,3. Le total de 1 028,4 M$ inclut environ 28 M$ revenant aux minoritaires ; attribuable à la société : environ 1 000 M$ (étage 1)."
   ],
   [
    "Cours / fonds propres tangibles",
@@ -370,5 +370,24 @@
   "Étage 1 Invest Outlook : data/fundamentals/us.json, us_series.json, data/sectors.json, data/radar.json"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour les banques (méthode générale, ratios bancaires) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Banque : valeur d'entreprise, cash-flow libre et dette nette / EBITDA n'ont pas de sens ; on utilise le cours rapporté aux fonds propres tangibles, la rentabilité des fonds propres tangibles, le PER, le CET1, le coût du risque et la structure des dépôts. Le pilier 09 juge la solvabilité et la liquidité."
+ "note_methode": "Passe rapide, sans couche sectorielle pour les banques (méthode générale, ratios bancaires) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Banque : valeur d'entreprise, cash-flow libre et dette nette / EBITDA n'ont pas de sens ; on utilise le cours rapporté aux fonds propres tangibles, la rentabilité des fonds propres tangibles, le PER, le CET1, le coût du risque et la structure des dépôts. Le pilier 09 juge la solvabilité et la liquidité.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs[4][2]",
+    "avant": "990,6 − 697,4 + 735,2 ; ordinaires : 956,2 − 673,3 + 704,3.",
+    "apres": "990,6 − 697,4 + 735,2 ; ordinaires : 956,2 − 673,3 + 704,3. Le total de 1 028,4 M$ inclut environ 28 M$ revenant aux minoritaires ; attribuable à la société : environ 1 000 M$ (étage 1).",
+    "source": "8-K du 2026-10-19 ; data/fundamentals/us_series.json"
+   }
+  ],
+  "note": "Chiffres clés exacts (8-K du 2026-10-19 et du 2026-01-26, page de garde du 10-Q, 10-K 2025) : fonds propres tangibles 62,22 $, CET1 10,9 %, dépôts non assurés 29,7 % fin 2025. Précision : le résultat de douze mois de 1 028,4 M$ inclut environ 28 M$ revenant aux minoritaires. Étage 1 : chiffre d'affaires sans signification pour une banque (croissance de 100 % qui alimente le radar à tort).",
+  "jugements": [
+   "« 13 % d'actifs en plus » qu'en 2022 (pilier 04) : non étayé, à relire au 10-K 2022.",
+   "Dividende porté à 0,46 $ : source Investing.com seulement (le communiqué du 3e trimestre donne 0,42 $) ; rendement et taux de distribution en dépendent.",
+   "Pilier 15 à 3,5 (potentiel 70) en confiance faible, avec un scénario défavorable doux pour une banque exposée au risque de mars 2023."
+  ],
+  "non_verifie": "10-Q du 30 septembre 2026 hors page de garde : actifs pondérés, dépôts ECR, dépôts non assurés à cette date."
+ }
 }

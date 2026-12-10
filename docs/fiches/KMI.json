@@ -374,5 +374,16 @@
   "Étage 1 Invest Outlook : data/fundamentals/us.json, us_series.json, data/sectors.json, data/radar.json"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour le transport d'hydrocarbures (méthode générale, complétée des indicateurs midstream : VE / EBITDA ajusté, dette nette / EBITDA ajusté, couverture du dividende, part sous contrat) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Le pilier 09 s'écarte de la grille générale (plus de 3,5 fois l'EBITDA = 1) pour tenir compte de flux contractés et d'une notation BBB+ ; l'écart est écrit dans le pilier. Les médianes du maillon (data/sectors.json) sont calculées sur l'EBITDA comptable : la comparaison avec l'EBITDA ajusté de la société est faite sur deux bases et dite à chaque fois."
+ "note_methode": "Passe rapide, sans couche sectorielle pour le transport d'hydrocarbures (méthode générale, complétée des indicateurs midstream : VE / EBITDA ajusté, dette nette / EBITDA ajusté, couverture du dividende, part sous contrat) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Le pilier 09 s'écarte de la grille générale (plus de 3,5 fois l'EBITDA = 1) pour tenir compte de flux contractés et d'une notation BBB+ ; l'écart est écrit dans le pilier. Les médianes du maillon (data/sectors.json) sont calculées sur l'EBITDA comptable : la comparaison avec l'EBITDA ajusté de la société est faite sur deux bases et dite à chaque fois.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "ok",
+  "ecarts": [],
+  "note": "Tous les chiffres clés exacts (8-K du 3e trimestre 2026, communiqué 2025, budget 2027). VE/EBITDA 11,6 (EBITDA ajusté de la société) contre 13,5 à l'étage 1 (EBITDA comptable sans les coentreprises) : expliqué et écrit dans la fiche.",
+  "jugements": [
+   "Pilier 05 à 4,5 et pilier 04 à 3,5 avec un ROIC (6,4 %) sous le coût du capital : 4 et 3 seraient plus conformes à la grille.",
+   "Pilier 09 à 2,5 contre 1 selon la grille (plus de 3,5 fois) : dérogation écrite, ratio de 3,51 au seuil."
+  ],
+  "non_verifie": "Page de garde du 10-Q (nombre d'actions recoupé par la moyenne du trimestre)."
+ }
 }
