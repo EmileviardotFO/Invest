@@ -257,7 +257,7 @@
   [
    "Valeur d'entreprise",
    "148,4 Md$",
-   "137 798 + 10 621 M$. N'inclut pas la valeur de marché des intérêts minoritaires : les 27 % de CME dans S&P Dow Jones Indices ne figurent qu'à 120 M$ en valeur comptable, alors qu'ils ont reçu 321 M$ de distributions en 2025."
+   "137 798 + 10 621 M$. N'inclut pas la valeur de marché des intérêts minoritaires : les 27 % de CME dans S&P Dow Jones Indices figurent en intérêts minoritaires rachetables, hors capitaux propres, pour 5 348 M$ au 30 septembre 2026 (4 917 M$ fin 2025) ; les 120 M$ sont les autres minoritaires. Les distributions aux minoritaires ont atteint 321 M$ en 2025. En les ajoutant : valeur d'entreprise de 153,9 Md$, soit 23,4 fois le résultat d'exploitation hors plus-values."
   ],
   [
    "BPA comptable sur douze mois",
@@ -326,7 +326,7 @@
   ],
   [
    "Marges par métier, neuf mois 2026 (comptables)",
-   "Ratings 67,0 % ; Indices 70,0 % ; Energy 51,7 % ; Market Intelligence 26,3 %",
+   "Ratings 66,9 % ; Indices 70,0 % ; Energy 51,7 % ; Market Intelligence 26,3 %",
    "Résultat d'exploitation du métier / chiffre d'affaires du métier : 2 619 / 3 912 ; 1 125 / 1 606 ; 1 029 / 1 992 (une partie des 386 M$ de plus-values incluse, dont 200 M$ au 3e trimestre) ; 979 / 3 723. Marges ajustées du 3e trimestre selon la société : 66 %, 72 %, 48 % et 36 %."
   ],
   [
@@ -692,7 +692,7 @@
   "Cours : pipeline Invest Outlook (docs/charts/SPGI.json, MCO.json, FDS.json ; data/market.json au 2026-12-08)"
  ],
  "depuis_la_derniere_fiche": "Passage de la fiche rapide du 2026-12-09 (nuit) à l'analyse complète, le même jour. Ajouts : piliers 03, 06, 07, 08, 10, 11, 12 et 13, série de dix ans de comptes (2016-2025), faits du 27 octobre au 8 décembre 2026 (2,0 Md$ d'obligations à 5,60-6,00 % le 16 novembre ; Reuters, 25 novembre : Cognizant négocie la reprise d'environ 1 500 salariés des opérations de données de Capital IQ en Inde, une externalisation et non une vente ; entrée de Kfir Godrich au conseil). Notes : qualité de 87 (renormalisée sur 4 piliers) à 82 sur 9 piliers, l'écart venant de la croissance du BPA moins rapide que celle du chiffre d'affaires depuis la fusion IHS Markit (07 = 3,5), de l'allocation du capital (10 = 3,5 : rachats de 2025 à environ 538 $ en moyenne) et d'un rendement du capital investi plus modeste sur la base de fin 2025 ; potentiel de 60 à 69 ; valorisation inchangée à 60 (13 = 3 : 26,9 fois contre 30,1 pour Moody's sur la même base). Corrections de la fiche rapide : la prévision 2026 n'a été relevée qu'une fois (27 octobre), et l'estimation de Bloomberg sur Capital IQ date du 1er septembre 2026. Cours de référence des calculs inchangé (475,33 $ au 7 décembre) ; clôture du 8 décembre : 478,61 $ (+0,7 %).",
- "note_methode": "Analyse complète : quatorze piliers notés (01 = contexte). Notes calculées selon les pondérations du référentiel, sans renormalisation : qualité = 0,2 × (02×12 + 04×16 + 05×16 + 06×8 + 07×10 + 08×12 + 09×12 + 10×8 + 12×6) ; potentiel = 0,2 × (03×30 + 11×25 + 13×15 + 15×30) ; valorisation = 0,2 × (14×70 + 13×30). Il n'existe pas de couche sectorielle pour les données financières, la notation et les indices : méthode générale appliquée ; pas de médiane de maillon de l'étage 1 (data/sectors.json absent), comparaison avec Moody's, MSCI, ICE et FactSet calculée à la main.",
+ "note_methode": "Analyse complète : quatorze piliers notés (01 = contexte). Notes calculées selon les pondérations du référentiel, sans renormalisation : qualité = 0,2 × (02×12 + 04×16 + 05×16 + 06×8 + 07×10 + 08×12 + 09×12 + 10×8 + 12×6) ; potentiel = 0,2 × (03×30 + 11×25 + 13×15 + 15×30) ; valorisation = 0,2 × (14×70 + 13×30). Il n'existe pas de couche sectorielle pour les données financières, la notation et les indices : méthode générale appliquée ; médiane de maillon de l'étage 1 non retenue (data/sectors.json, maillon marches-capitaux : PER médian 20,2 sur 30 sociétés, maillon hétérogène mêlant banques d'affaires et courtiers), comparaison avec Moody's, MSCI, ICE et FactSet calculée à la main.",
  "series10": {
   "unit": "Md$",
   "note": "Exercices calés sur l'année civile, en milliards de dollars. Marge = résultat d'exploitation comptable / chiffre d'affaires. Résultat net part du groupe. Cash-flow libre = flux d'exploitation − investissements corporels et logiciels capitalisés, calculé par nous (la société retire en plus les versements aux minoritaires). Dividende par action déclaré, versé dans l'année (quatre acomptes trimestriels). Sources : 10-K 2018 (2016-2018), document financier du rapport annuel 2020 reprenant le 10-K (2018-2020), document financier 2022 reprenant le 10-K (2020-2022), rapport annuel 2025 reprenant le 10-K (2023-2025). Chiffres tels que publiés dans le 10-K le plus récent qui les couvre, sans retraitement : 2023-2025 incluent encore Mobility (scindée le 1er juillet 2026) et ne sont pas retraités ; à partir du 10-K 2026, ces années seront republiées hors Mobility. Ruptures : 2016 inclut environ 1,1 Md$ de plus-values de cession (marge hors plus-values ≈ 39,6 %) ; 2022 inclut 1 898 M$ de plus-values (marge hors plus-values 27,2 %) et ne compte IHS Markit qu'à partir du 28 février 2022 ; 2023 est alourdi par 236 M$ de frais de fusion, une perte de cession de 70 M$ et 1 042 M$ d'amortissement des incorporels. Non relu : l'éventuel retraitement de 2020-2022 dans les 10-K ultérieurs.",
@@ -778,5 +778,43 @@
     "div": 3.84
    }
   ]
+ },
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs[2][2]",
+    "avant": "les 27 % de CME dans S&P Dow Jones Indices ne figurent qu'à 120 M$ en valeur comptable, alors qu'ils ont reçu 321 M$ de distributions en 2025.",
+    "apres": "les 27 % de CME dans S&P Dow Jones Indices figurent en intérêts minoritaires rachetables, hors capitaux propres, pour 5 348 M$ au 30 septembre 2026 (4 917 M$ fin 2025) ; les 120 M$ sont les autres minoritaires. Les distributions aux minoritaires ont atteint 321 M$ en 2025. En les ajoutant : valeur d'entreprise de 153,9 Md$, soit 23,4 fois le résultat d'exploitation hors plus-values.",
+    "source": "bilan du 10-Q au 30 septembre 2026"
+   },
+   {
+    "champ": "calculs[16][1]",
+    "avant": "Ratings 67,0 %",
+    "apres": "Ratings 66,9 %",
+    "source": "recalcul : 2 619 / 3 912"
+   },
+   {
+    "champ": "note_methode",
+    "avant": "pas de médiane de maillon de l'étage 1 (data/sectors.json absent)",
+    "apres": "médiane de maillon de l'étage 1 non retenue (data/sectors.json, maillon marches-capitaux : PER médian 20,2 sur 30 sociétés, maillon hétérogène mêlant banques d'affaires et courtiers)",
+    "source": "data/sectors.json"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "138 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "127 (Md€ : 137798 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Tous les chiffres clés exacts (10-Q du 30 septembre 2026, 8-K du 2026-10-27 et du 2026-02-10, rapport annuel 2025). Une erreur factuelle sur les minoritaires (CME), contredite par la fiche elle-même. Aucune note ne change. Écart avec l'étage 1 (VE/EBIT 19,4 contre 22,6) : l'étage 1 a tort, il mélange l'exercice 2025 avec Mobility et un cumul 2025 retraité sans Mobility, et garde 656 M$ de plus-values.",
+  "jugements": [
+   "ROIC « environ 16,8 % » : le capital investi omet les 5 348 M$ de minoritaires rachetables alors que l'EBIT compte 100 % d'Indices ; avec eux, 14,3 %.",
+   "Scénario défavorable à 12 mois : 20-21 fois × 18 $ = 360-378 $, la fiche écrit 370-400 $.",
+   "Deux cours de référence coexistent (478,61 $ au pilier 13, 475,33 $ ailleurs).",
+   "Promotion : valorisation à 60, pile au seuil."
+  ],
+  "non_verifie": "Séries 2016-2022, BPA des pairs, effectif, faits de novembre-décembre 2026."
  }
 }
