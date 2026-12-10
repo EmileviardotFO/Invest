@@ -271,7 +271,7 @@
   "Notation : BBB- chez S&P, un cran au-dessus de la catégorie spéculative ; seuil de dégradation fixé à 4,5 fois la dette sur EBITDA, que nous estimons déjà à 4,4 fois loyers compris.",
   "Coût de la dette : obligations à 7,06-8,67 % le 2026-11-02, puis 8,47 % à 8,91 % sur les obligations 2031 et 2036 le 2026-12-04 ; protection contre le défaut à 384,87 points.",
   "Engagements hors bilan : 288 Md$ de loyers de centres de données non commencés au 31 août 2026, à démarrer entre le 2e trimestre de l'exercice 2027 et l'exercice 2029, sur 15 à 19 ans.",
-  "Dilution : environ 227 millions d'actions émises en un an (programme au fil de l'eau et placement du 2 novembre 2026), plus jusqu'à 31,2 millions issues des actions de préférence convertibles.",
+  "Dilution : environ 268 millions d'actions de plus en un an (2 841,7 millions au 5 septembre 2025, 3 109,9 millions après le placement de novembre 2026), dont environ 229 millions depuis juin 2026 (programme au fil de l'eau et placement du 2 novembre 2026), plus jusqu'à 31,2 millions issues des actions de préférence convertibles.",
   "Contentieux : action collective des porteurs des obligations de septembre 2025, jugée recevable le 2026-12-02 à New York."
  ],
  "changer": "Vers le haut : part d'OpenAI dans le carnet enfin publiée et en baisse ; OpenAI qui lève de nouveaux capitaux ; cash-flow libre trimestriel qui se rapproche de zéro hors paiements d'avance ; notation confirmée par S&P et perspective de Moody's ramenée à stable ; protection contre le défaut sous 250 points. Vers le bas : dégradation en catégorie spéculative ; renégociation ou étalement du contrat OpenAI ; nouvelle émission d'actions au-delà du plafond de 10 Md$ annoncé le 2026-10-28 ; dette nette loyers compris au-dessus de 4,5 fois l'EBITDA ; baisse du dividende.",
@@ -311,8 +311,8 @@
  ],
  "dates": [
   {
-   "d": "2026-12",
-   "t": "Résultats du 2e trimestre de l'exercice 2027 (clos le 30 novembre) attendus « mi-décembre » (Reuters, 2026-12-04) ; date non encore confirmée par Oracle au 2026-12-09 dans nos recherches. Prévision : chiffre d'affaires +30 à 34 %, bénéfice non-GAAP de 1,85 à 1,93 $."
+   "d": "2026-12-14",
+   "t": "Résultats du 2e trimestre de l'exercice 2027 (clos le 30 novembre) publiés le lundi 14 décembre 2026 après la clôture (communiqué d'Oracle du 2026-12-07). Prévision : chiffre d'affaires +30 à 34 %, bénéfice non-GAAP de 1,85 à 1,93 $."
   },
   {
    "d": "2027-03",
@@ -402,5 +402,37 @@
   "Cours relevés par le pipeline Invest Outlook le 2026-12-07 (SAP.DE le 2026-12-04)"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Aucune couche sectorielle n'existe pour les logiciels et l'infrastructure cloud : méthode générale appliquée. Pas de médiane de maillon calculée (l'étage 1 n'a pas tourné) : comparaison à quatre pairs dont nous avons calculé le PER douze mois."
+ "note_methode": "Passe rapide : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Aucune couche sectorielle n'existe pour les logiciels et l'infrastructure cloud : méthode générale appliquée. Pas de médiane de maillon calculée (l'étage 1 n'a pas tourné) : comparaison à quatre pairs dont nous avons calculé le PER douze mois.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "à revoir",
+  "ecarts": [
+   {
+    "champ": "dates[0].t",
+    "avant": "attendus « mi-décembre » (Reuters, 2026-12-04) ; date non encore confirmée par Oracle au 2026-12-09 dans nos recherches.",
+    "apres": "publiés le lundi 14 décembre 2026 après la clôture (communiqué d'Oracle du 2026-12-07).",
+    "source": "investor.oracle.com, communiqué du 2026-12-07"
+   },
+   {
+    "champ": "risques[4]",
+    "avant": "environ 227 millions d'actions émises en un an",
+    "apres": "environ 268 millions d'actions de plus en un an (2 841,7 millions au 5 septembre 2025, 3 109,9 millions après le placement de novembre 2026), dont environ 229 millions depuis juin 2026",
+    "source": "pages de garde du 10-Q d'août 2025 et du 10-K 2026 ; communiqué de prix du 2026-11-02"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "295 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "271 (Md€ : 294819 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Chiffres clés exacts (communiqués du 2026-06-10 et du 1er trimestre de l'exercice 2027), mais trois bases de calcul à homogénéiser, non réécrites : dette du 31 août rapportée à l'EBITDA de l'exercice clos en mai (4,4 fois ; environ 3,9 en douze mois glissants, loyers compris) ; capitalisation après l'émission de novembre contre dette nette d'avant (VE/EBIT 16,1 en base homogène au lieu de 16,6) ; PER sur le nombre moyen d'actions (14,9 comptable ; 15,7 sur les 3,11 Md actuelles). Corrigé : date des résultats du 2e trimestre (14 décembre 2026) et dilution sur un an. Étage 1 faux : dette de 7 199 M$ (part courante seule) contre 125 337 M$. Fiche à mettre à jour après le 14 décembre.",
+  "jugements": [
+   "Plus-value Ampere : le communiqué du 2026-06-10 publie un BPA non-GAAP hors plus-values de 6,83 $, soit 0,80 $ d'effet et non 0,72 $ « non publié ».",
+   "Pilier 09 noté 1 : une fois la dette / EBITDA ramenée à 3,9, sévère au regard de 37 Md$ de trésorerie ; 1,5 se défendrait.",
+   "Sources de second rang (Investing.com, 24/7 Wall St.) ; « −9,5 % » du 4 décembre attribué à Reuters, qui écrit −7,8 % en séance.",
+   "RPO à 12 mois : la phrase mélange 13 % (10-Q) et 34 % (10-K, sur 638 Md$)."
+  ],
+  "non_verifie": "10-Q au 31 août 2026 inaccessible : loyers non commencés (288 Md$), échéancier de la dette, page de garde."
+ }
 }
