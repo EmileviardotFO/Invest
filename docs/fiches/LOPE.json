@@ -6,7 +6,7 @@
  "date": "2026-12-10",
  "type": "complète",
  "cours": 111.41,
- "verdict": "à surveiller — 11,9 fois le bénéfice et 9,3 % de rendement du cash-flow libre, sans dette ; mais un seul vrai client, GCU, dont l'excédent ne fait que 2,2 % de ses recettes pour 1,2 Md$ de dette, et un bénéfice net qui ne progresse plus depuis 2019 hors rachats",
+ "verdict": "à surveiller — 11,9 fois le bénéfice et 9,3 % de rendement du cash-flow libre, sans dette ; mais un seul vrai client, GCU, dont l'excédent ne fait que 2,2 % de ses recettes pour 1,2 Md$ de dette, et un résultat qui ne progresse plus depuis 2019 : le bénéfice par action ne monte que par les rachats",
  "notes": {
   "q": 67,
   "p": 54,
@@ -47,7 +47,7 @@
    "contre": [
     "Concentration extrême : GCU fait 89,1 % du chiffre d'affaires (neuf mois 2026 et 2025, 10-Q) ; la grille de la méthode donne 1 au-delà de 30 % de dépendance",
     "Dépendance indirecte aux aides fédérales : 68,0 % des recettes de GCU au sens du ratio 90/10 viennent du Title IV (exercice clos le 30 juin 2025, états financiers audités de GCU) ; 47 % des étudiants de licence reçoivent une bourse Pell et 55 % un prêt fédéral (IPEDS 2023-2024)",
-    "Une seule zone (États-Unis), un seul métier ; les autres partenaires pèsent environ 120,6 M$ en 2025 (10,9 % de 1 106,1 M$, notre calcul), soit moins qu'un trimestre de GCU"
+    "Une seule zone (États-Unis), un seul métier ; les autres partenaires pèsent environ 116,1 M$ en 2025 (10,5 % de 1 106,1 M$ : GCU 89,5 % selon le 10-K 2025, notre calcul), soit moins qu'un trimestre de GCU"
    ]
   },
   {
@@ -158,7 +158,7 @@
    ],
    "contre": [
     "Rachats récents au-dessus du cours actuel : 179 $ en moyenne sur neuf mois 2025, 159 $ sur neuf mois 2026 (notre calcul), contre 111,41 $ ; rachats 2026 supérieurs au cash-flow libre, et ligne de crédit ouverte « surtout » pour racheter",
-    "Rendement d'Orbis modeste : 361,2 M$ payés en 2019 pour une activité hors GCU d'environ 120,6 M$ de chiffre d'affaires en 2025 ; marge propre non publiée (à 25 %, rendement avant impôt d'environ 8 %, hypothèse) ; fermetures de sites",
+    "Rendement d'Orbis modeste : 361,2 M$ payés en 2019 pour une activité hors GCU d'environ 116,1 M$ de chiffre d'affaires en 2025 ; marge propre non publiée (à 25 %, rendement avant impôt d'environ 8 %, hypothèse) ; fermetures de sites",
     "Aucun dividende : tout le retour dépend du prix de rachat"
    ]
   },
@@ -218,7 +218,7 @@
    "pour": [
     "11,9 fois le bénéfice comptable de douze mois (9,36 $) et 11,3 fois le milieu de l'objectif 2026 (9,83 $), contre 23,9 en médiane du maillon et 18,5 en médiane propre sur dix ans (étage 1)",
     "Valeur d'entreprise de 8,6 fois l'EBIT de douze mois (8,9 fois en comptant les loyers), contre 19,5 en médiane du maillon et 14,7 sur dix ans",
-    "Qualité supérieure aux pairs pour un multiple égal : marge 27,3 % et ROIC 41 % contre 19,8 % et 18,2 % pour Covista (étage 1), payé 11,9 fois contre 15,9 fois (notre calcul)"
+    "Qualité supérieure à Covista pour un multiple inférieur : marge 27,3 % et ROIC 41 % contre 19,8 % et 18,2 % pour Covista (étage 1), payé 11,9 fois contre 15,9 fois (notre calcul)"
    ],
    "contre": [
     "Pas de décote face aux sociétés d'enseignement cotées : médiane de 11,3 fois pour cinq sociétés du code SIC 8200 de l'étage 1 (Graham 10,4, Stride 10,4, Laureate 12,0, Covista 15,1, Grand Canyon 11,3) ; Perdoceo 9,7 fois (notre calcul)",
@@ -366,8 +366,8 @@
   ],
   [
    "Orbis Education",
-   "361,2 M$ payés (2019) ; ≈ 120,6 M$ de CA hors GCU en 2025",
-   "Prix net de trésorerie (10-K 2020) ; écart d'acquisition 160,8 M$ au 30 septembre 2025, non déprécié. CA hors GCU : 1 106,1 × 10,9 % (le hors-GCU inclut aussi d'autres partenaires que ceux d'Orbis). Rendement avant impôt de 8,3 % si la marge était de 25 % : hypothèse, la société ne publie pas la marge d'Orbis."
+   "361,2 M$ payés (2019) ; ≈ 116,1 M$ de CA hors GCU en 2025",
+   "Prix net de trésorerie (10-K 2020) ; écart d'acquisition 160,8 M$ au 30 septembre 2025, non déprécié. CA hors GCU : 1 106,1 × 10,5 % (GCU 89,5 % sur l'exercice 2025, 88,9 % en 2024, 10-K 2025) (le hors-GCU inclut aussi d'autres partenaires que ceux d'Orbis). Rendement avant impôt de 8,0 % si la marge était de 25 % : hypothèse, la société ne publie pas la marge d'Orbis."
   ],
   [
    "Santé financière de GCU (exercice clos le 30 juin 2025)",
@@ -678,5 +678,61 @@
     "div": 0
    }
   ]
+ },
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "piliers[1].contre[2]",
+    "avant": "environ 120,6 M$ en 2025 (10,9 % de 1 106,1 M$, notre calcul)",
+    "apres": "environ 116,1 M$ en 2025 (10,5 % de 1 106,1 M$ : GCU 89,5 % selon le 10-K 2025, notre calcul)",
+    "source": "10-K 2025, note de concentration"
+   },
+   {
+    "champ": "piliers[8].contre[1]",
+    "avant": "d'environ 120,6 M$ de chiffre d'affaires en 2025",
+    "apres": "d'environ 116,1 M$ de chiffre d'affaires en 2025",
+    "source": "10-K 2025"
+   },
+   {
+    "champ": "calculs[24][1]",
+    "avant": "≈ 120,6 M$ de CA hors GCU en 2025",
+    "apres": "≈ 116,1 M$ de CA hors GCU en 2025",
+    "source": "10-K 2025"
+   },
+   {
+    "champ": "calculs[24][2]",
+    "avant": "CA hors GCU : 1 106,1 × 10,9 %",
+    "apres": "CA hors GCU : 1 106,1 × 10,5 % (GCU 89,5 % sur l'exercice 2025, 88,9 % en 2024, 10-K 2025)",
+    "source": "10-K 2025"
+   },
+   {
+    "champ": "calculs[24][2]",
+    "avant": "Rendement avant impôt de 8,3 %",
+    "apres": "Rendement avant impôt de 8,0 %",
+    "source": "recalcul : 116,1 × 25 % / 361,2"
+   },
+   {
+    "champ": "verdict, data/analyses.json:verdict",
+    "avant": "et un bénéfice net qui ne progresse plus depuis 2019 hors rachats",
+    "apres": "et un résultat qui ne progresse plus depuis 2019 : le bénéfice par action ne monte que par les rachats",
+    "source": "cohérence : résultat net 259,2 M$ (2019) → 216,2 M$ (2025)"
+   },
+   {
+    "champ": "piliers[12].pour[2]",
+    "avant": "Qualité supérieure aux pairs pour un multiple égal",
+    "apres": "Qualité supérieure à Covista pour un multiple inférieur",
+    "source": "cohérence : la phrase donne 11,9 contre 15,9 fois"
+   }
+  ],
+  "note": "Chiffres clés, calculs, notes et série sur dix ans (2017, 2018, 2021, 2022, 2025 relus) exacts. Part de GCU sur l'exercice 2025 : 89,5 % (10-K 2025), la fiche appliquait le 89,1 % des neuf mois 2026. Deux formulations contraires aux chiffres corrigées. Aucune note ne change. Aucun maillon existant ne convient à une société d'éducation (« services-entreprises » rattaché à « electrification ») : créer un maillon éducation (SIC 8200-8299) serait la vraie correction.",
+  "jugements": [
+   "Pilier 13 noté 4 en confiance faible, sans révisions ni positions vendeuses relevées ; à 3, valorisation 80 → 74 et potentiel 54 → 51.",
+   "Croissance implicite calculée avec 8 % de rendement exigé alors que la fiche retient 10 % de coût du capital ailleurs.",
+   "Pilier 15 à 3 alors que le rendement pondéré à cinq ans (6,5 %) est sous le coût du capital retenu.",
+   "Date du 26 mars 2025 pour l'annulation de l'amende de 37,7 M$ : non retrouvée (les sources relues donnent l'annonce du 16 mai 2025) ; deux faits décrivent le même événement."
+  ],
+  "non_verifie": "Comptes de GCU (recettes, dette, ratio 90/10) sur lesquels s'appuie le verdict ; termes du contrat modifié (60 %, 2041) ; exercices 2016, 2019, 2020, 2023, 2024 recoupés avec l'étage 1 seulement."
  }
 }
