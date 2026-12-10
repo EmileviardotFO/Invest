@@ -368,5 +368,20 @@
   "Cours relevés par le pipeline Invest Outlook (clôture du 2026-12-09)"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide avec la couche sectorielle santé (methode/secteurs/sante.md, métier « outils et diagnostics ») : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Conformément à la couche santé, la part récurrente n'est pas estimée : on donne la catégorie publiée « hors instruments » en la nommant ; la marge brute est donnée avec sa base et n'est pas comparée telle quelle aux pairs. Exercice décalé, clos au 31 octobre."
+ "note_methode": "Passe rapide avec la couche sectorielle santé (methode/secteurs/sante.md, métier « outils et diagnostics ») : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Conformément à la couche santé, la part récurrente n'est pas estimée : on donne la catégorie publiée « hors instruments » en la nommant ; la marge brute est donnée avec sa base et n'est pas comparée telle quelle aux pairs. Exercice décalé, clos au 31 octobre.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "ok",
+  "ecarts": [
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "52 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "47 (Md€ : 51520 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Tous les chiffres de l'exercice clos le 31 octobre 2026 exacts (8-K du 2026-11-23) ; le 4e trimestre est bien pris en compte. Étage 1 : dette sous-estimée de 915 M$ (3 034 contre 3 949 M$ au 31 juillet).",
+  "jugements": [],
+  "non_verifie": "Page de garde du 10-Q au 31 juillet (281,9 M d'actions), répartition par marché final."
+ }
 }
