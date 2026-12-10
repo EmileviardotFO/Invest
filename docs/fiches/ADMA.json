@@ -380,5 +380,16 @@
   "Étage 1 : data/fundamentals/us.json et data/sectors.json (maillon biotechnologie)"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide avec la couche sectorielle santé (methode/secteurs/sante.md du projet claude.ai) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. ADMA est classée « biotechnologie » par l'étage 1, mais son métier (fractionnement du plasma) n'a pas de rubrique dans la couche santé : les médianes du maillon servent de repère seulement."
+ "note_methode": "Passe rapide avec la couche sectorielle santé (methode/secteurs/sante.md du projet claude.ai) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. ADMA est classée « biotechnologie » par l'étage 1, mais son métier (fractionnement du plasma) n'a pas de rubrique dans la couche santé : les médianes du maillon servent de repère seulement.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "ok",
+  "ecarts": [],
+  "note": "Tous les chiffres clés exacts (8-K du 2026-11-04, 10-Q, communiqué 2025). Pas d'effet fiscal exceptionnel dans les douze mois (la reprise de 84,3 M$ est de 2024). PER 16,8 (BPA dilué moyen) contre 15,7 à l'étage 1 (actions actuelles après rachats) : les deux sont justes.",
+  "jugements": [
+   "Pilier 09 à 3 avec créances à 110 jours, conversion de 34 % en 2025, action collective et changement d'auditeur : 2,5 serait défendable.",
+   "Maillon « biotech » imparfait pour un fractionneur de plasma rentable."
+  ],
+  "non_verifie": "« BioCare et CuraScript : 67 % au premier semestre 2026, 72 % en 2025 » non retrouvé dans la partie lue du 10-Q, alors que le chiffre est dans le verdict."
+ }
 }

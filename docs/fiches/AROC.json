@@ -41,8 +41,8 @@
    "conf": "moyenne",
    "pour": [
     "Marge brute ajustée de la location de compression à 72 % au 3e trimestre 2026 (238,7 M$ sur 331,2 M$), au-dessus de 70 % pour le septième trimestre de suite (communiqués 2026) ; Kodiak 70,0 %",
-    "Prix moyen de 24,38 $ par hp et par mois au 3e trimestre 2026 (+4 % sur un an), contre 23,14 $ chez USA Compression (communiqués du 2026-11-02 et du 2026-11-03)",
-    "Échelle et coût de remplacement : un groupe neuf de grande taille demande des délais de livraison longs ; la société achète environ 170 000 hp neufs en 2026 (conférence du 2026-11-03)"
+    "Prix moyen de 24,38 $ par hp et par mois au 3e trimestre 2026 (+4 % sur un an), contre 23,14 $ chez USA Compression (Archrock : conférence du 3e trimestre, transcription du 2026-11-03, chiffre absent du communiqué ; USA Compression : communiqué du 2026-11-03)",
+    "Échelle et coût de remplacement : un groupe neuf de grande taille demande des délais de livraison longs ; la société achète environ 175 000 hp neufs en 2026 (125 000 livrés à fin septembre, environ 50 000 au 4e trimestre) (conférence du 2026-11-03)"
    ],
    "contre": [
     "Les marges élevées tiennent surtout au cycle : prix par hp « close to record » selon le dirigeant (conférence du 2026-11-03), après des hausses de tarifs en 2025 et 2026 ; rien ne prouve qu'elles résistent à un marché moins tendu",
@@ -144,11 +144,11 @@
   [
    "EBITDA ajusté douze mois",
    "931,5 M$",
-   "269,4 (T4 2025, dont 22,9 de règlement de taxe) + 221,0 + 212,6 + 228,4. Objectif 2026 : 865-885 M$ ; neuf mois 2026 = 662,0, d'où un 4e trimestre implicite de 203 à 223 M$ (notre calcul)."
+   "269,4 (T4 2025, dont 22,9 de règlement de taxe et 31,6 de plus-values de cessions, que l'EBITDA ajusté de la société ne retire pas ; hors ces éléments ponctuels, 67,1 M$ sur douze mois : 864,4 M$) + 221,0 + 212,6 + 228,4. Objectif 2026 : 865-885 M$ ; neuf mois 2026 = 662,0, d'où un 4e trimestre implicite de 203 à 223 M$ (notre calcul)."
   ],
   [
    "VE / EBITDA ajusté",
-   "7,9 fois (8,4 sur l'objectif 2026)",
+   "7,9 fois (8,5 hors éléments ponctuels ; 8,4 sur l'objectif 2026)",
    "7 326 / 931,5 = 7,86 ; 7 326 / 875 = 8,37. Médiane du maillon : 11,1. Kodiak : 7 413 / 850 = 8,7 (VE de l'étage 1, objectif 2026 relevé à 840-860 M$)."
   ],
   [
@@ -173,7 +173,7 @@
   ],
   [
    "Dette nette / EBITDA",
-   "2,5 fois (2,7 sur l'objectif 2026)",
+   "2,5 fois (2,7 hors éléments ponctuels et sur l'objectif 2026)",
    "2 339 / 931,5 = 2,51 ; 2 339 / 875 = 2,67. Ratio de la société : 2,5. Médiane du maillon : 3,3. Kodiak : 3,1 (société) ; USA Compression : environ 3,9 fois l'objectif 2026 (3 030 M$ de dette en principal / 775 M$, base imparfaite après une acquisition)."
   ],
   [
@@ -354,5 +354,46 @@
   "Étage 1 Invest Outlook : data/fundamentals/us.json, us_series.json, data/sectors.json, data/radar.json"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour l'énergie (méthode générale, avec les ratios midstream du brief : VE / EBITDA, dette nette / EBITDA, couverture du dividende) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Comparaison faite à l'intérieur du maillon « transport-hydrocarbures » (data/sectors.json, 24 sociétés) et avec Kodiak et USA Compression, loueurs de compression comme Archrock."
+ "note_methode": "Passe rapide, sans couche sectorielle pour l'énergie (méthode générale, avec les ratios midstream du brief : VE / EBITDA, dette nette / EBITDA, couverture du dividende) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Comparaison faite à l'intérieur du maillon « transport-hydrocarbures » (data/sectors.json, 24 sociétés) et avec Kodiak et USA Compression, loueurs de compression comme Archrock.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs[5][2]",
+    "avant": "269,4 (T4 2025, dont 22,9 de règlement de taxe)",
+    "apres": "269,4 (T4 2025, dont 22,9 de règlement de taxe et 31,6 de plus-values de cessions, que l'EBITDA ajusté de la société ne retire pas ; hors ces éléments ponctuels, 67,1 M$ sur douze mois : 864,4 M$)",
+    "source": "communiqué de l'exercice 2025 (EBITDA 2025 hors ces deux éléments : 846,4 M$)"
+   },
+   {
+    "champ": "calculs[6][1]",
+    "avant": "7,9 fois (8,4 sur l'objectif 2026)",
+    "apres": "7,9 fois (8,5 hors éléments ponctuels ; 8,4 sur l'objectif 2026)",
+    "source": "recalcul : 7 326 / 864,4"
+   },
+   {
+    "champ": "calculs[11][1]",
+    "avant": "2,5 fois (2,7 sur l'objectif 2026)",
+    "apres": "2,5 fois (2,7 hors éléments ponctuels et sur l'objectif 2026)",
+    "source": "recalcul"
+   },
+   {
+    "champ": "piliers[1].pour[2]",
+    "avant": "environ 170 000 hp neufs en 2026",
+    "apres": "environ 175 000 hp neufs en 2026 (125 000 livrés à fin septembre, environ 50 000 au 4e trimestre)",
+    "source": "conférence du 3e trimestre 2026"
+   },
+   {
+    "champ": "piliers[1].pour[1]",
+    "avant": "(communiqués du 2026-11-02 et du 2026-11-03)",
+    "apres": "(Archrock : conférence du 3e trimestre, transcription du 2026-11-03, chiffre absent du communiqué ; USA Compression : communiqué du 2026-11-03)",
+    "source": "communiqué du 2026-11-02"
+   }
+  ],
+  "note": "Chiffres clés exacts. L'EBITDA ajusté de la société (931,5 M$) contient 67,1 M$ d'éléments ponctuels (plus-values de cessions et règlement de taxe) que la fiche retirait du PER mais pas de l'EBITDA : 8,5 fois hors ponctuels au lieu de 7,9, et la décote sur Kodiak (8,7) tombe à environ 3 %. Notes inchangées.",
+  "jugements": [
+   "Pilier 14 à 3,5 (valorisation 70) généreux : hors ponctuels, 8,5 fois contre 8,7 pour Kodiak, pas de décote sur le vrai pair ; 3 (valorisation 60) serait plus cohérent avec le verdict « piège possible »."
+  ],
+  "non_verifie": "Page de garde et trésorerie du 10-Q, chiffres de Kodiak et USA Compression."
+ }
 }
