@@ -403,5 +403,23 @@
   "Cours relevés par le pipeline Invest Outlook le 2026-12-07"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide du maillon conception sans usine (couche semi-conducteurs) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Pas de médiane de maillon calculée (étage 1 non disponible) : comparaison au PER comptable de Nvidia, Broadcom et Qualcomm calculé par nous."
+ "note_methode": "Passe rapide du maillon conception sans usine (couche semi-conducteurs) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Pas de médiane de maillon calculée (étage 1 non disponible) : comparaison au PER comptable de Nvidia, Broadcom et Qualcomm calculé par nous.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "ok",
+  "ecarts": [
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "710 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "653 (Md€ : 710047 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Tous les chiffres clés exacts (8-K du 2026-11-03, 10-Q, S-3 du 2026-11-23). La fiche donne les deux PER (93,2 comptable, 64,5 ajusté) en nommant la base. Étage 1 : EBITDA sous-estimé (amortissement des incorporels acquis non capté).",
+  "jugements": [
+   "data/analyses.json reprend le PER ajusté (64,5) alors que d'autres fiches reprennent le comptable : base non homogène pour le tableau du maillon.",
+   "Pilier 15 noté 3 (potentiel 60) avec une espérance de 1,5 % par an et une asymétrie de 0,76 : 2 à 2,5 serait cohérent avec les autres fiches."
+  ],
+  "non_verifie": "Zones géographiques et concentration clients 2025, pairs."
+ }
 }
