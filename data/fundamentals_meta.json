@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "parametres": {
   "MIN_MCAP": 2000000000.0,
   "MIN_YEARS": 3,
@@ -173,10 +173,10 @@
  "balises_retenues": {
   "ca": {
    "RevenueFromContractWithCustomerExcludingAssessedTax": 1962,
-   "Revenues": 1674,
+   "Revenues": 1675,
    "RevenuesNetOfInterestExpense": 14,
    "Revenue": 343,
-   "RevenueFromContractWithCustomerIncludingAssessedTax": 304,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 303,
    "RevenueFromContractsWithCustomers": 73,
    "SalesRevenueGoodsNet": 2,
    "SalesRevenueNet": 5
@@ -233,8 +233,8 @@
    "PaymentsToAcquireOrRedeemEntitysShares": 189
   },
   "sbc": {
-   "ShareBasedCompensation": 3739,
-   "AllocatedShareBasedCompensationExpense": 366,
+   "ShareBasedCompensation": 3740,
+   "AllocatedShareBasedCompensationExpense": 365,
    "AdjustmentsForSharebasedPayments": 323
   },
   "tax": {
@@ -610,6 +610,12 @@
    "OKTA",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "P",
+   [
+    "ROIC > 150 %"
    ]
   ],
   [
@@ -2031,12 +2037,6 @@
    ]
   ],
   [
-   "RARE",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "GPCR",
    [
     "dette introuvable : balise à vérifier"
@@ -2087,15 +2087,15 @@
  ],
  "par_secteur": {
   "tech": 120,
-  "logiciels": 132,
-  "luxe": 186,
-  "sante": 223,
-  "finance": 251,
-  "energie": 84,
+  "logiciels": 131,
+  "luxe": 185,
+  "sante": 221,
+  "finance": 249,
+  "energie": 82,
   "alimentation": 45,
   "defense": 34,
   "electrification": 226,
-  "telecoms-medias": 37,
+  "telecoms-medias": 36,
   "mines": 99,
   "immobilier": 97,
   "services-publics": 63,
@@ -2104,11 +2104,11 @@
  "journal": [
   "Téléchargé company_tickers_exchange.json (1 Mo)",
   "6032 déposants cotés sur CBOE, NYSE, Nasdaq",
-  "Téléchargé submissions.zip (1584 Mo)",
-  "5229 déposants avec 10-K, 10-Q ou 20-F",
+  "Téléchargé submissions.zip (1585 Mo)",
+  "5230 déposants avec 10-K, 10-Q ou 20-F",
   "Téléchargé companyfacts.zip (1432 Mo)",
-  "4826 sociétés avec au moins 3 exercices (395 s)",
+  "4826 sociétés avec au moins 3 exercices (409 s)",
   "Cours trouvés : 4826 sur 4826",
-  "Univers (capitalisation ≥ 2 Md$) : 1605 sociétés"
+  "Univers (capitalisation ≥ 2 Md$) : 1596 sociétés"
  ]
 }
