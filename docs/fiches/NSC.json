@@ -382,5 +382,22 @@
   "Cours de NSC, Union Pacific et CSX relevés par le pipeline Invest Outlook le 2026-12-07"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour le transport ferroviaire (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Particularité : le cours étant piloté par l'offre d'Union Pacific, la valorisation est jugée à la fois sur les bénéfices propres et sur l'écart à l'offre."
+ "note_methode": "Passe rapide, sans couche sectorielle pour le transport ferroviaire (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Particularité : le cours étant piloté par l'offre d'Union Pacific, la valorisation est jugée à la fois sur les bénéfices propres et sur l'écart à l'offre.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "ok",
+  "ecarts": [
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "75 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "69 (Md€ : 75197 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Tous les chiffres clés et calculs exacts (10-K 2025, 8-K du 2026-10-22). État de la fusion avec Union Pacific conforme (avis du ministère de la Justice attendu le 15 janvier 2027).",
+  "jugements": [
+   "Investissements 2026 : « environ 2,1 Md$ » dans la fiche, 1,9 Md$ au 10-K 2025 ; révision éventuelle non relue."
+  ],
+  "non_verifie": "10-Q complet du 3e trimestre, provisions East Palestine."
+ }
 }
