@@ -42,7 +42,7 @@
    "pour": [
     "Demande en croissance structurelle : ventes au détail 2025 +2,2 % dans les compagnies intégrées (93 967 GWh) et +12,4 % dans le transport-distribution (102 372 GWh), dont commerce +27,8 % (46 187 GWh contre 36 147), porté par les centres de données (rapport annuel 2025, MD&A)",
     "Base de clientèle très large : plus de 5 millions de clients au détail dans 11 États ; aucun client direct ne pèse 10 % du chiffre d'affaires (aucune mention d'un client majeur dans le rapport annuel 2025)",
-    "Résultat 2025 réparti : compagnies intégrées 1 605 M$, transport-distribution 816 M$, AEP Transmission Holdco 1 161 M$ (+47 %), production et commercialisation 287 M$, siège −289 M$ (rapport annuel 2025)"
+    "Résultat 2025 réparti : compagnies intégrées 1 605 M$, transport-distribution 816 M$, AEP Transmission Holdco 1 161 M$ (+47 % en comptable, dont 354 M$ de gain FERC ; +1 % en opérationnel, 807 M$), production et commercialisation 287 M$, siège −289 M$ (rapport annuel 2025)"
    ],
    "contre": [
     "Concentration indirecte forte : environ 92 % des 84 GW de charge contractée d'ici 2031 viennent des centres de données (lecture de graphique, présentation du 2026-10-28), soit une poignée d'hyperscalers",
@@ -122,7 +122,7 @@
    "pour": [
     "Marge d'exploitation de 24,3 % en 2025 (5 319 / 21 876 M$), au plus haut des dix ans (moyenne 2016-2025 : 18,6 %), au-dessus de la médiane du maillon électricité (22,5 %, étage 1)",
     "Rendement des capitaux propres régulés gagné de 9,5 % (douze mois au 30 septembre 2026) contre 8,8 % en 2023 : l'écart avec l'autorisé (9,7 %) passe de 0,9 à 0,2 point",
-    "Le transport, le plus rentable (rendement autorisé fixé par la FERC), fait la plus forte croissance : AEP Transmission Holdco +47 % de résultat en 2025"
+    "Le transport est le plus rentable (rendement autorisé fixé par la FERC) ; attention, le +47 % de résultat comptable d'AEP Transmission Holdco en 2025 (1 161 M$) contient 354 M$ du gain FERC sur les déficits fiscaux : en opérationnel, 807 M$ contre 798 M$ (+1 %), et 653 M$ contre 659 M$ sur neuf mois 2026"
    ],
    "contre": [
     "Rendement économique (ROIC) d'environ 5,0 % sur douze mois (taux d'impôt de 20 % retenu par nous), sous un coût du capital estimé à 6-7 % pour une compagnie régulée notée BBB, et sous la médiane du maillon (5,5 %, étage 1)",
@@ -369,7 +369,7 @@
   {
    "n": "favorable",
    "p": 30,
-   "t": "Bénéfice 2026 au-dessus du haut de fourchette, nouveaux contrats de charge au 4e trimestre, taux longs en baisse, émission de 2,5 Md$ bien absorbée : le marché paie 20-21 fois le bénéfice 2027 visé (6,90 $), soit 140-150 $ (+13,6 % au milieu)."
+   "t": "Bénéfice 2026 au-dessus du haut de fourchette, nouveaux contrats de charge au 4e trimestre, taux longs en baisse, émission de 2,5 Md$ bien absorbée : le marché paie 20,3-21,7 fois le bénéfice 2027 visé (6,90 $), soit 140-150 $ (+13,6 % au milieu)."
   },
   {
    "n": "central",
@@ -379,7 +379,7 @@
   {
    "n": "défavorable",
    "p": 20,
-   "t": "Hausse des taux longs, révision défavorable d'une agence de notation (FFO / dette sous 14 %) ou décision tarifaire dure en Ohio ou au Texas, report de projets de centres de données : 15-16 fois 6,90 $, soit 105-112 $ (−15,0 % au milieu)."
+   "t": "Hausse des taux longs, révision défavorable d'une agence de notation (FFO / dette sous 14 %) ou décision tarifaire dure en Ohio ou au Texas, report de projets de centres de données : 15,2-16,2 fois 6,90 $, soit 105-112 $ (−15,0 % au milieu)."
   }
  ],
  "scen5": [
@@ -635,5 +635,48 @@
     "div": 3.74
    }
   ]
+ },
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "piliers[6].pour[2]",
+    "avant": "Le transport, le plus rentable (rendement autorisé fixé par la FERC), fait la plus forte croissance : AEP Transmission Holdco +47 % de résultat en 2025",
+    "apres": "Le transport est le plus rentable (rendement autorisé fixé par la FERC) ; attention, le +47 % de résultat comptable d'AEP Transmission Holdco en 2025 (1 161 M$) contient 354 M$ du gain FERC sur les déficits fiscaux : en opérationnel, 807 M$ contre 798 M$ (+1 %), et 653 M$ contre 659 M$ sur neuf mois 2026",
+    "source": "communiqué du 4e trimestre 2025 (rapprochement par segment) ; 8-K du 2026-10-28"
+   },
+   {
+    "champ": "piliers[1].pour[2]",
+    "avant": "AEP Transmission Holdco 1 161 M$ (+47 %)",
+    "apres": "AEP Transmission Holdco 1 161 M$ (+47 % en comptable, dont 354 M$ de gain FERC ; +1 % en opérationnel, 807 M$)",
+    "source": "communiqué du 4e trimestre 2025"
+   },
+   {
+    "champ": "scen12[0].t",
+    "avant": "le marché paie 20-21 fois le bénéfice 2027 visé (6,90 $), soit 140-150 $",
+    "apres": "le marché paie 20,3-21,7 fois le bénéfice 2027 visé (6,90 $), soit 140-150 $",
+    "source": "recalcul : 140 / 6,90 et 150 / 6,90"
+   },
+   {
+    "champ": "scen12[2].t",
+    "avant": "15-16 fois 6,90 $, soit 105-112 $",
+    "apres": "15,2-16,2 fois 6,90 $, soit 105-112 $",
+    "source": "recalcul : 105 / 6,90 et 112 / 6,90"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "70 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "64 (Md€ : 69520 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Chiffres clés des comptes tous exacts à la source (10-Q du 30 septembre 2026, annexe 2025, 8-K du 2026-10-28). Deux retouches de texte, aucune note ne change. Étage 1 faux pour AEP : cash-flow libre +3,7 % (le script prend les rachats de centrales au lieu des investissements de construction ; réel −5,7 %) et douze mois arrêtés au 2026-03-31 comme presque tout le maillon électricité.",
+  "jugements": [
+   "Pilier 02 à 4,5 (confiance élevée) généreux : 82 % de la charge contractée sur deux zones et quelques hyperscalers ; à 4, la qualité passe de 71 à 69, sous le seuil de promotion.",
+   "Pilier 13 noté 3,5 sans consensus ni révisions relevés (pèse 30 % de la valorisation) : « non noté » serait plus conforme.",
+   "Verdict « payée par 44 Md$ de dette » : préciser « dette nouvelle du plan » (dette existante 54 Md$)."
+  ],
+  "non_verifie": "Présentation du 28 octobre 2026 introuvable : FFO / dette 14,7 %, 13,9 Md$ d'actions, 100,4 Md$, rendement gagné 9,5 %. Série 2016-2022 recoupée avec l'étage 1 seulement."
  }
 }
