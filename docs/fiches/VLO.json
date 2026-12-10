@@ -129,7 +129,7 @@
   [
    "Valeur d'entreprise",
    "99,0 Md$",
-   "97 869 + 1 161 M$. Intérêts minoritaires (Darling dans Diamond Green Diesel) non ajoutés : à vérifier."
+   "97 869 + 1 161 M$. Intérêts minoritaires de 3 110 M$ au 30 septembre 2026 (10-Q) non ajoutés : 102,1 Md$ avec, soit 5,8 fois l'EBIT au lieu de 5,6."
   ],
   [
    "Bénéfice par action douze mois",
@@ -378,5 +378,30 @@
   "Cours relevés par le pipeline Invest Outlook le 2026-12-07"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour le raffinage (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul."
+ "note_methode": "Passe rapide, sans couche sectorielle pour le raffinage (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs[2][2]",
+    "avant": "Intérêts minoritaires (Darling dans Diamond Green Diesel) non ajoutés : à vérifier.",
+    "apres": "Intérêts minoritaires de 3 110 M$ au 30 septembre 2026 (10-Q) non ajoutés : 102,1 Md$ avec, soit 5,8 fois l'EBIT au lieu de 5,6.",
+    "source": "10-Q du 3e trimestre 2026"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "98 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "90 (Md€ : 97869 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Chiffres clés exacts (8-K et 10-Q du 3e trimestre 2026). Intérêts minoritaires désormais relus : 3 110 M$, non comptés dans la valeur d'entreprise (5,8 fois l'EBIT avec, 5,6 sans). Le haut de cycle est écrit partout dans la fiche. Étage 1 : VE/EBITDA identique au VE/EBIT (amortissements du siège seuls).",
+  "jugements": [
+   "« Frais du siège de 894 M$ sur neuf mois 2026 contre 778 M$ » : chiffre non retrouvé (lectures : frais généraux 826 M$ + 41 M$ d'amortissements ; perte du segment siège 947 contre 749 M$).",
+   "ROIC de 47 % : capital en part du groupe alors que l'EBIT est à 100 % ; 42,5 % avec les capitaux propres totaux (mi-cycle 11,6 % au lieu d'environ 13 %).",
+   "Scénario central à cinq ans à 15 $ de marge par baril, au-dessus des moyennes calculées par la fiche (12,3 et 13,5)."
+  ],
+  "non_verifie": "Marges 2019-2023, pairs, raffinerie de Houston."
+ }
 }
