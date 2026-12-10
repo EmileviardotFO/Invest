@@ -129,7 +129,7 @@
   [
    "PER douze mois",
    "11,2 (11,1 ajusté)",
-   "79,37 / 7,09 = 11,19 ; 79,37 / 7,17 = 11,06. Étage 1 : 10,4 (capitalisation / résultat net, dividendes préférentiels compris). Médiane propre sur dix ans 12,2 ; médiane du maillon « banques » 10,4, historique du maillon 13,0 (data/sectors.json)."
+   "79,37 / 7,09 = 11,19 ; 79,37 / 7,17 = 11,06. Étage 1 : 10,4 (capitalisation de fin de période / résultat net avant dividendes préférentiels ; l'écart avec 11,2 vient pour moitié des dividendes préférentiels, environ 1 Md$ par an, et pour moitié du nombre d'actions, moyenne diluée contre fin de période après rachats). Médiane propre sur dix ans 12,2 ; médiane du maillon « banques » 10,4, historique du maillon 13,0 (data/sectors.json)."
   ],
   [
    "Résultat net douze mois",
@@ -349,7 +349,7 @@
   "Pertes nettes sur cartes de 2025 pour comparaison.",
   "Panne d'accès aux comptes de novembre 2026 (source primaire).",
   "Date exacte des résultats du 4e trimestre 2026.",
-  "Bénéfice par action de JPMorgan au 3e trimestre 2026 (5,57 $) : lu dans le texte du communiqué via une copie (last10k), à relire sur sec.gov."
+  "Bénéfice par action de JPMorgan au 3e trimestre 2026 (5,57 $) : confirmé sur sec.gov (8-K pièce 99.1 du 2026-10-13) ; les trimestres antérieurs (4,63 et 5,94 $) restent à relire."
  ],
  "sources": [
   "Wells Fargo, communiqué de résultats du 3e trimestre 2026 (8-K, pièce 99.1, 2026-10-13) — sec.gov/Archives/edgar/data/0000072971/000007297126000318/",
@@ -364,5 +364,29 @@
   "Cours : pipeline Invest Outlook (Yahoo, clôture du 2026-12-09) ; données de l'étage 1 (data/fundamentals/us.json, data/sectors.json) ; taux BCE (data/fx.json)"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour les banques (méthode générale, section BANQUES du brief) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Banque : pas de valeur d'entreprise, de cash-flow libre ni de dette nette / EBITDA ; le pilier 09 porte sur la solvabilité et la liquidité. Le maillon de l'étage 1 (« banques », 85 sociétés) mêle grandes banques systémiques et banques régionales : ses médianes sont données pour mémoire, la comparaison utile se fait avec JPMorgan et Bank of America."
+ "note_methode": "Passe rapide, sans couche sectorielle pour les banques (méthode générale, section BANQUES du brief) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Banque : pas de valeur d'entreprise, de cash-flow libre ni de dette nette / EBITDA ; le pilier 09 porte sur la solvabilité et la liquidité. Le maillon de l'étage 1 (« banques », 85 sociétés) mêle grandes banques systémiques et banques régionales : ses médianes sont données pour mémoire, la comparaison utile se fait avec JPMorgan et Bank of America.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs[2][2]",
+    "avant": "Étage 1 : 10,4 (capitalisation / résultat net, dividendes préférentiels compris).",
+    "apres": "Étage 1 : 10,4 (capitalisation de fin de période / résultat net avant dividendes préférentiels ; l'écart avec 11,2 vient pour moitié des dividendes préférentiels, environ 1 Md$ par an, et pour moitié du nombre d'actions, moyenne diluée contre fin de période après rachats).",
+    "source": "10-Q du 3e trimestre 2026"
+   },
+   {
+    "champ": "averifier[7]",
+    "avant": "Bénéfice par action de JPMorgan au 3e trimestre 2026 (5,57 $) : lu dans le texte du communiqué via une copie (last10k), à relire sur sec.gov.",
+    "apres": "Bénéfice par action de JPMorgan au 3e trimestre 2026 (5,57 $) : confirmé sur sec.gov (8-K pièce 99.1 du 2026-10-13) ; les trimestres antérieurs (4,63 et 5,94 $) restent à relire.",
+    "source": "sec.gov, 8-K JPMorgan du 2026-10-13"
+   }
+  ],
+  "note": "Tous les chiffres clés exacts (8-K du 2026-10-13, 10-Q du 3e trimestre 2026). Le BPA de JPMorgan au 3e trimestre 2026 (5,57 $), lu via une copie, est confirmé sur sec.gov. Explication de l'écart de PER avec l'étage 1 précisée. Aucune note ne change. Étage 1 : cours / fonds propres et rentabilité des banques calculés actions de préférence comprises.",
+  "jugements": [
+   "Qualité 70, pile au seuil de promotion : tient au pilier 02 noté 4 en confiance « élevée » ; à 3,5 la promotion tomberait.",
+   "PER de JPMorgan « hors gains » : retire les gains du 2e trimestre mais pas la perte sur titres du 3e (13,9 au lieu de 14,0)."
+  ],
+  "non_verifie": "Prêts aux intermédiaires non bancaires (71 Md$, Risk.net), chiffres de Bank of America, BPA de JPMorgan des 4e trimestre 2025 et 1er trimestre 2026."
+ }
 }
