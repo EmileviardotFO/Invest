@@ -252,7 +252,7 @@
   [
    "Trésorerie nette",
    "56,8 Md$",
-   "Trésorerie 36 305 + titres de placement courants 20 417 + non courants 80 213 = 136 935 M$ ; moins billets de trésorerie 1 997 + dette à terme courante 9 906 + non courante 68 208 = 80 111 M$. Bilan au 26 septembre 2026 (8-K du 30 octobre 2026). Dettes locatives exclues."
+   "Trésorerie 36 305 + titres de placement courants 20 417 + non courants 80 213 = 136 935 M$ ; moins billets de trésorerie 1 997 + dette à terme courante 9 906 + non courante 68 208 = 80 111 M$. Bilan au 26 septembre 2026 (8-K du 2 novembre 2026). Dettes locatives exclues."
   ],
   [
    "Valeur d'entreprise",
@@ -419,7 +419,7 @@
    "t": "Siri AI disponible avec iOS 27, iPadOS 27 et macOS 27."
   },
   {
-   "d": "2026-10-30",
+   "d": "2026-11-02",
    "t": "Exercice 2026 : chiffre d'affaires 478 834 M$ (+15,1 %), iPhone 254 098 M$ (+21,2 %), services 123 301 M$ (+13,0 %), Grande Chine 82 378 M$ (+28,0 %), marge brute 48,8 %, résultat d'exploitation 158 063 M$, résultat net 132 175 M$, BPA dilué 8,98 $ (+20,4 %), flux d'exploitation 145 097 M$. 4e trimestre : chiffre d'affaires 114 477 M$ (+11,7 %), BPA 2,10 $."
   },
   {
@@ -492,7 +492,7 @@
  ],
  "averifier": [
   "Aucune couche sectorielle pour le maillon « materiel-info » : méthode générale appliquée ; la couche semi-conducteurs n'a servi que pour l'appréciation du risque TSMC / Taïwan (pilier 12)",
-  "Pas de médiane de maillon (l'étage 1 n'a pas encore tourné) : comparaison faite sur trois pairs dont nous avons calculé le PER (MSFT, DELL, HPQ) ; Samsung non calculé",
+  "Médiane du maillon materiel-info disponible depuis l'étage 1 du 2026-12-09 (14 sociétés : PER 16,0, VE/EBIT 15,8, rendement du cash-flow libre 5,3 %), non utilisée dans cette fiche : comparaison faite sur trois pairs dont nous avons calculé le PER (MSFT, DELL, HPQ) ; Samsung non calculé",
   "Montant actuel des paiements de Google : le dernier chiffre public date de 2022 (20 Md$) ; Apple ne le publie pas",
   "Part d'Apple dans le chiffre d'affaires de TSMC et part de la production d'iPhone en Inde (environ 25 % selon Bloomberg, mars 2026) : chiffres de presse, non publiés par Apple",
   "Licences acquises de 29,6 Md$ brut (contre 16,1 Md$) : relevé sur une lecture secondaire du 10-K, à confirmer dans la note des immobilisations incorporelles",
@@ -552,5 +552,42 @@
     "div": 1.06
    }
   ]
+ },
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs[1][2]",
+    "avant": "(8-K du 30 octobre 2026)",
+    "apres": "(8-K du 2 novembre 2026)",
+    "source": "communiqué Apple du 2026-11-02"
+   },
+   {
+    "champ": "averifier[1]",
+    "avant": "Pas de médiane de maillon (l'étage 1 n'a pas encore tourné)",
+    "apres": "Médiane du maillon materiel-info disponible depuis l'étage 1 du 2026-12-09 (14 sociétés : PER 16,0, VE/EBIT 15,8, rendement du cash-flow libre 5,3 %), non utilisée dans cette fiche",
+    "source": "data/sectors.json"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "5078 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "4668 (Md€ : 5078416 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   },
+   {
+    "champ": "faits (résultats du 4e trimestre)",
+    "avant": "2026-10-30",
+    "apres": "2026-11-02",
+    "source": "communiqué Apple du 2026-11-02"
+   }
+  ],
+  "note": "Tous les chiffres clés exacts (10-K de l'exercice clos le 26 septembre 2026). Seule erreur : la date du communiqué de résultats (2 novembre, pas 30 octobre). Aucune note ne change. Étage 1 : la trésorerie ignore 80 Md$ de titres non courants (VE surévaluée de 1,6 %).",
+  "jugements": [
+   "Scénario favorable à 12 mois : 10,3 $ × 38-40 = 391-412 $, la fiche écrit 400-420 $.",
+   "Pilier 08 noté 5 alors que la marge brute est annoncée en baisse de 3 points.",
+   "Source « Six Colors » (blog) pour les prévisions de la conférence : préférer une dépêche d'agence."
+  ],
+  "non_verifie": "Exercice 2023 de la série, faits juridiques, BPA des pairs."
  }
 }
