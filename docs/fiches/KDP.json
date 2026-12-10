@@ -6,7 +6,7 @@
  "date": "2026-12-09",
  "type": "rapide",
  "cours": 34.59,
- "verdict": "à surveiller — 15 fois le bénéfice ajusté, mais une dette de 4,1 fois l'EBITDA et une scission à réussir début 2027",
+ "verdict": "à surveiller — 15 fois le bénéfice ajusté, mais une dette de 4,1 fois l'EBITDA au 30 septembre (environ 3,8 fois après l'augmentation de capital de 2,3 Md$ de novembre) et une scission à réussir début 2027",
  "notes": {
   "q": 59,
   "p": 50,
@@ -89,7 +89,7 @@
    "conf": "moyenne",
    "pour": [
     "15,4 fois le bénéfice ajusté des douze derniers mois (34,59 / 2,25 $) et environ 15,2 fois le bénéfice ajusté visé pour 2026 (2,05 $ × 1,11, objectif de hausse « dans le bas de la fourchette à deux chiffres »)",
-    "Rendement du cash-flow libre de 4,9 % sur douze mois, alors que JDE Peet's n'est consolidé que sur six mois : le chiffre en rythme plein sera plus élevé",
+    "Rendement du cash-flow libre de 4,7 % sur douze mois (capitalisation après l'émission de novembre), alors que JDE Peet's n'est consolidé que sur six mois : le chiffre en rythme plein sera plus élevé",
     "Décote nette sur les pairs du maillon : Coca-Cola 28,6 fois et Monster 39,9 fois le bénéfice comptable de douze mois (nos calculs)"
    ],
    "contre": [
@@ -118,18 +118,18 @@
  "calculs": [
   [
    "Capitalisation",
-   "47,1 Md$",
-   "34,59 $ (clôture relevée par notre pipeline le 2026-12-08) × 1 360,948 millions d'actions au 5 novembre 2026 (page de garde du 10-Q du 3e trimestre 2026). Actions diluées moyennes du 3e trimestre : 1 366,1 millions. Hors conversion des actions de préférence (voir plus bas)."
+   "49,4 Md$ après l'augmentation de capital de novembre 2026 (47,1 Md$ avant)",
+   "34,59 $ (clôture relevée par notre pipeline le 2026-12-08) × 1 360,948 millions d'actions au 5 novembre 2026 (page de garde du 10-Q du 3e trimestre 2026). Actions diluées moyennes du 3e trimestre : 1 366,1 millions. Hors conversion des actions de préférence (voir plus bas). Double contrôle du 2026-12-10 : 66,667 millions d'actions émises à 34,50 $ le 16 novembre 2026 (option exercée en totalité), soit environ 1 427,6 millions d'actions et 49 381 M$ ; nombre exact à relire au 10-K. Les calculs ci-dessous, faits sur 47 075 M$ et la dette du 30 septembre, sont antérieurs à l'émission, sauf mention."
   ],
   [
    "Dette nette",
    "27 945 M$ hors locations ; 28 933 M$ avec les locations financement",
-   "Dette en principal de 29 235 M$ au 30 septembre 2026 (billets de trésorerie 1 242 + obligations 24 805 + prêt à terme 3 188 M$) − 1 290 M$ de trésorerie (communiqué du 3e trimestre 2026). Locations financement : 151 + 837 = 988 M$ (10-Q, note des contrats de location). Locations simples de 1 031 M$ (203 + 828) non incluses. Au bilan : 7 270 M$ à court terme + 21 595 M$ à long terme."
+   "Dette en principal de 29 235 M$ au 30 septembre 2026 (billets de trésorerie 1 242 + obligations 24 805 + prêt à terme 3 188 M$) − 1 290 M$ de trésorerie (communiqué du 3e trimestre 2026). Locations financement : 151 + 837 = 988 M$ (10-Q, note des contrats de location). Locations simples de 1 031 M$ (203 + 828) non incluses. Au bilan : 7 270 M$ à court terme + 21 595 M$ à long terme. Pro forma après l'émission de novembre 2026 (environ 2 248 M$ nets destinés au remboursement de dette, remboursement non confirmé) : environ 25,7 Md$ hors locations et 26,7 Md$ avec."
   ],
   [
    "Valeur d'entreprise",
    "84,6 Md$",
-   "47 075 + 28 933 M$ de dette nette + 4 418 M$ d'actions de préférence convertibles + 4 205 M$ d'intérêts minoritaires (49 % de l'usine de dosettes cédés aux fonds, environ 2 % de JDE Peet's restés en bourse), valeurs comptables au 30 septembre 2026."
+   "47 075 + 28 933 M$ de dette nette + 4 418 M$ d'actions de préférence convertibles + 4 205 M$ d'intérêts minoritaires (49 % de l'usine de dosettes cédés aux fonds, environ 2 % de JDE Peet's restés en bourse), valeurs comptables au 30 septembre 2026. Après l'émission de novembre : 49 381 + 26 685 + 4 418 + 4 205 = environ 84,7 Md$, inchangée (la dette devient des fonds propres) ; le solde de JDE Peet's a été acquis en octobre 2026 (prospectus)."
   ],
   [
    "Bénéfice par action douze mois",
@@ -153,7 +153,7 @@
   ],
   [
    "Cash-flow libre douze mois",
-   "2 327 M$, rendement de 4,9 %",
+   "2 327 M$, rendement de 4,7 % après l'émission de novembre 2026 (4,9 % avant)",
    "Flux d'exploitation 2 932 M$ (1 991 − 1 279 + 2 220) − investissements 605 M$ (486 − 338 + 457) = 2 327 M$ / 47 075 M$ = 4,94 %. Après dividendes de préférence versés (107 M$) : 4,7 %. Définition de la société (cessions d'actifs ajoutées) : 1 908 M$ sur neuf mois 2026. JDE Peet's n'est inclus que depuis le 1er avril 2026."
   ],
   [
@@ -163,7 +163,7 @@
   ],
   [
    "Dette nette / EBITDA",
-   "4,1 fois (société) ; 4,2 fois (nous, avec locations financement) ; 6,3 fois sur EBITDA comptable",
+   "4,1 fois (société) ; 4,2 fois (nous, avec locations financement) ; 6,3 fois sur EBITDA comptable ; environ 3,8 fois pro forma après l'augmentation de capital de novembre 2026 (prospectus)",
    "27 945 / 6 822 = 4,10 ; 28 933 / 6 822 = 4,24 ; 28 933 / 4 567 = 6,34 (JDE Peet's sur six mois seulement, ratio biaisé à la hausse). Avec actions de préférence : (28 933 + 4 418) / 6 822 = 4,9 fois."
   ],
   [
@@ -173,12 +173,12 @@
   ],
   [
    "Dilution potentielle",
-   "120,8 millions d'actions, 8,9 %",
+   "120,8 millions d'actions, 8,5 % (8,9 % avant l'émission de novembre 2026)",
    "4 500 M$ de valeur de liquidation / 37,25 $ de prix de conversion initial (10-Q, note 5) = 120,8 millions ; / 1 360,9 millions d'actions. Prix de conversion sujet à un ajustement lié à la scission."
   ],
   [
    "Croissance implicite",
-   "+3,1 % par an",
+   "+3,3 % par an (+3,1 % avant l'émission)",
    "8 % − 4,9 % de rendement du cash-flow libre : le cours suppose une croissance modérée du cash-flow, cohérente avec l'objectif de 4 à 6 % de la société hors JDE Peet's."
   ],
   [
@@ -247,7 +247,7 @@
   }
  ],
  "risques": [
-  "Dette : 4,1 fois l'EBITDA pro forma, notations au plus bas de la catégorie investissement ; un faux pas ferait basculer en catégorie spéculative.",
+  "Dette : 4,1 fois l'EBITDA pro forma au 30 septembre 2026 (environ 3,8 fois après l'augmentation de capital de novembre), notations au plus bas de la catégorie investissement ; un faux pas ferait basculer en catégorie spéculative.",
   "Exécution de la scission (début 2027 visé) : répartition de la dette, coûts de séparation, programme de restructuration jusqu'au 1er trimestre 2029.",
   "Café : prix nets américains en baisse (−4,2 points au 3e trimestre 2026), concurrence des dosettes compatibles, prix du café vert.",
   "Contentieux antitrust sur Keurig : plus de 1,5 Md$ réclamés, rien de provisionné.",
@@ -294,6 +294,10 @@
   {
    "d": "2026-11-03",
    "t": "3e trimestre 2026 : ventes de 7 344 M$ (+70,6 %, +8,6 % hors JDE Peet's), bénéfice par action de 0,59 $ comptable et 0,66 $ ajusté, 99 M$ de remboursements de droits de douane, objectif annuel confirmé mais partie historique abaissée à +3-5 % à cause du café américain. Le titre culmine à 38,25 $ le 11 novembre."
+  },
+  {
+   "d": "2026-11-12",
+   "t": "Augmentation de capital : 66,7 millions d'actions à 34,50 $ (option exercée en totalité), environ 2,25 Md$ nets pour rembourser de la dette ; levier pro forma d'environ 3,8 fois ; clôture le 16 novembre. Scission confirmée pour début 2027, sous réserve des conditions de marché (prospectus)."
   },
   {
    "d": "2026-11-30",
@@ -376,5 +380,88 @@
   "Cours relevés par le pipeline Invest Outlook le 2026-12-08"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour les boissons (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul."
+ "note_methode": "Passe rapide, sans couche sectorielle pour les boissons (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "verdict, data/analyses.json:verdict",
+    "avant": "à surveiller — 15 fois le bénéfice ajusté, mais une dette de 4,1 fois l'EBITDA et une scission à réussir début 2027",
+    "apres": "à surveiller — 15 fois le bénéfice ajusté, mais une dette de 4,1 fois l'EBITDA au 30 septembre (environ 3,8 fois après l'augmentation de capital de 2,3 Md$ de novembre) et une scission à réussir début 2027",
+    "source": "8-K de clôture et prospectus 424B5 du 2026-11-12"
+   },
+   {
+    "champ": "risques[0]",
+    "avant": "Dette : 4,1 fois l'EBITDA pro forma, notations",
+    "apres": "Dette : 4,1 fois l'EBITDA pro forma au 30 septembre 2026 (environ 3,8 fois après l'augmentation de capital de novembre), notations",
+    "source": "prospectus 424B5 du 2026-11-12"
+   },
+   {
+    "champ": "piliers[4].pour[1]",
+    "avant": "Rendement du cash-flow libre de 4,9 % sur douze mois",
+    "apres": "Rendement du cash-flow libre de 4,7 % sur douze mois (capitalisation après l'émission de novembre)",
+    "source": "recalcul : 2 327 / 49 381"
+   },
+   {
+    "champ": "data/analyses.json:s",
+    "avant": "Dette nette de 27,9 Md$, 4,1 fois l'EBITDA pro forma (4,2 avec locations)",
+    "apres": "Dette nette de 27,9 Md$ au 30 septembre, 4,1 fois l'EBITDA pro forma (environ 3,8 après l'augmentation de capital de 2,3 Md$ de novembre)",
+    "source": "prospectus 424B5 du 2026-11-12"
+   },
+   {
+    "champ": "data/analyses.json:s",
+    "avant": "cash-flow libre de 4,9 % ;",
+    "apres": "cash-flow libre de 4,7 % ;",
+    "source": "recalcul"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "47 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "45 (Md€ : 49381 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   },
+   {
+    "champ": "calculs[0]",
+    "avant": "47,1 Md$",
+    "apres": "49,4 Md$ après l'augmentation de capital de novembre 2026 (47,1 Md$ avant)",
+    "source": "8-K de clôture du 2026-11-16 et prospectus 424B5 du 2026-11-12 (sec.gov)"
+   },
+   {
+    "champ": "calculs[7]",
+    "avant": "2 327 M$, rendement de 4,9 %",
+    "apres": "2 327 M$, rendement de 4,7 % après l'émission (4,9 % avant)",
+    "source": "recalcul : 2 327 / 49 381"
+   },
+   {
+    "champ": "calculs[9]",
+    "avant": "4,1 fois (société) ; 4,2 fois (nous, avec locations financement) ; 6,3 fois sur EBITDA comptable",
+    "apres": "4,1 fois (société) ; 4,2 fois (nous, avec locations financement) ; 6,3 fois sur EBITDA comptable ; environ 3,8 fois pro forma après l'augmentation de capital (prospectus)",
+    "source": "8-K de clôture du 2026-11-16 et prospectus 424B5 du 2026-11-12 (sec.gov)"
+   },
+   {
+    "champ": "calculs[11]",
+    "avant": "120,8 millions d'actions, 8,9 %",
+    "apres": "120,8 millions d'actions, 8,5 %",
+    "source": "recalcul : 120,8 / 1 427,6"
+   },
+   {
+    "champ": "faits",
+    "avant": "(absent)",
+    "apres": "Augmentation de capital : 66,7 millions d'actions à 34,50 $ (option exercée en totalité), environ 2,25 Md$ nets pour rembourser de la dette ; levier pro forma d'environ 3,8 fois ; clôture le 16 novembre. Scission confirmée pour début 2027, sous réserve des conditions de marché (prospectus).",
+    "source": "8-K de clôture du 2026-11-16 et prospectus 424B5 du 2026-11-12 (sec.gov)"
+   },
+   {
+    "champ": "data/analyses.json:n.fcf",
+    "avant": "4.9",
+    "apres": "4.7",
+    "source": "recalcul"
+   }
+  ],
+  "note": "Chiffres au 30 septembre 2026 exacts, mais ÉVÉNEMENT MANQUÉ : augmentation de capital du 12-16 novembre 2026 (66,7 millions d'actions à 34,50 $, environ 2,25 Md$ nets pour rembourser de la dette). Capitalisation 47,1 → 49,4 Md$, rendement du cash-flow libre 4,9 → 4,7 %, levier pro forma environ 3,8 fois (prospectus) au lieu de 4,1. La valeur d'entreprise et le multiple de 12,4 ne changent pas (la dette devient des fonds propres). Notes non modifiées.",
+  "jugements": [
+   "Pilier 09 à 1,5 posé sur 4,1 fois sans connaître l'émission ; à 3,8 fois avec un accès au marché actions démontré, 2 serait défendable (qualité 59 → 61)."
+  ],
+  "non_verifie": "Affectation réelle du produit de l'émission (remboursement non confirmé) ; nombre exact d'actions après émission à relire au 10-K."
+ }
 }
