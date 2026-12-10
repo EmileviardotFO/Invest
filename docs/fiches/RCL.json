@@ -119,12 +119,12 @@
   [
    "Capitalisation",
    "88,4 Md$",
-   "329,88 $ (clôture relevée par notre pipeline le 2026-12-08) × 268 millions d'actions (moyenne diluée du 3e trimestre 2026, communiqué du 2026-10-27). La page de garde du 10-Q n'a pas pu être lue : nombre d'actions en circulation exact à vérifier. Recoupement : 1 728 M$ / 6,45 $ = 268 millions."
+   "329,88 $ (clôture relevée par notre pipeline le 2026-12-08) × 267,47 millions d'actions en circulation au 23 octobre 2026 (page de garde du 10-Q du 3e trimestre 2026) = 88,2 Md$ ; 88,4 Md$ sur les 268 millions d'actions diluées moyennes du 3e trimestre, base des calculs ci-dessous (écart de 0,2 %, sans effet sur les multiples)."
   ],
   [
    "Dette nette",
    "21 504 M$",
-   "2 239 M$ de dette à moins d'un an + 20 116 M$ à long terme = 22 355 M$, − 851 M$ de trésorerie au 30 septembre 2026 (communiqué du 3e trimestre 2026). Dettes de location simple non incluses ; les locations financement sont, selon notre lecture, comprises dans la dette : à vérifier dans le 10-Q."
+   "2 239 M$ de dette à moins d'un an + 20 116 M$ à long terme = 22 355 M$, − 851 M$ de trésorerie au 30 septembre 2026 (communiqué du 3e trimestre 2026). Dettes de location simple non incluses ; les locations financement (159 M$) sont comprises dans la dette (10-Q) ; dettes de location simple de 815 M$ non incluses."
   ],
   [
    "Valeur d'entreprise",
@@ -199,7 +199,7 @@
   [
    "Capacité et remplissage",
    "+7,2 % de jours-passagers ; 110,5 %",
-   "42 119 787 / 39 299 263 jours-passagers disponibles sur neuf mois. Remplissage de 110,5 % (110,4 % en 2025, 108,1 % en 2019, 85,1 % en 2022). Capacité 2027 : environ +4,5 % selon la société."
+   "42 119 787 / 39 299 263 jours-passagers disponibles sur neuf mois. Remplissage de 110,5 % (110,4 % sur neuf mois 2025, 109,7 % sur l'exercice 2025, 108,1 % en 2019, 85,1 % en 2022). Capacité 2027 : environ +4,5 % selon la société."
   ],
   [
    "Croissance implicite",
@@ -229,7 +229,7 @@
   [
    "Marge d'exploitation",
    "29,2 % sur 9 mois 2026 ; 27,6 % sur douze mois",
-   "4 340 / 14 876 M$ ; 5 273 / 19 100 M$ (17 900 − 13 676 + 14 876, chiffre d'affaires 2025 arrondi à 17,9 Md$ dans le communiqué)."
+   "4 340 / 14 876 M$ ; 5 273 / 19 135 M$ (17 935 − 13 676 + 14 876)."
   ]
  ],
  "scen12": [
@@ -382,5 +382,46 @@
   "Cours relevés par le pipeline Invest Outlook le 2026-12-08"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour les hôtels, croisières, loisirs et jeux (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul."
+ "note_methode": "Passe rapide, sans couche sectorielle pour les hôtels, croisières, loisirs et jeux (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs[16][2]",
+    "avant": "(110,4 % en 2025,",
+    "apres": "(110,4 % sur neuf mois 2025, 109,7 % sur l'exercice 2025,",
+    "source": "communiqué de l'exercice 2025"
+   },
+   {
+    "champ": "calculs[0][2]",
+    "avant": "× 268 millions d'actions (moyenne diluée du 3e trimestre 2026, communiqué du 2026-10-27). La page de garde du 10-Q n'a pas pu être lue : nombre d'actions en circulation exact à vérifier. Recoupement : 1 728 M$ / 6,45 $ = 268 millions.",
+    "apres": "× 267,47 millions d'actions en circulation au 23 octobre 2026 (page de garde du 10-Q du 3e trimestre 2026) = 88,2 Md$ ; 88,4 Md$ sur les 268 millions d'actions diluées moyennes du 3e trimestre, base des calculs ci-dessous (écart de 0,2 %, sans effet sur les multiples).",
+    "source": "10-Q du 3e trimestre 2026"
+   },
+   {
+    "champ": "calculs[22][2]",
+    "avant": "5 273 / 19 100 M$ (17 900 − 13 676 + 14 876, chiffre d'affaires 2025 arrondi à 17,9 Md$ dans le communiqué)",
+    "apres": "5 273 / 19 135 M$ (17 935 − 13 676 + 14 876)",
+    "source": "communiqué de l'exercice 2025"
+   },
+   {
+    "champ": "calculs[1][2]",
+    "avant": "les locations financement sont, selon notre lecture, comprises dans la dette : à vérifier dans le 10-Q",
+    "apres": "les locations financement (159 M$) sont comprises dans la dette (10-Q) ; dettes de location simple de 815 M$ non incluses",
+    "source": "10-Q du 3e trimestre 2026"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "88 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "81 (Md€ : 88233 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Chiffres clés exacts (8-K et 10-Q du 3e trimestre 2026). Nombre d'actions de la page de garde désormais lu (267,47 millions) : capitalisation 88,4 → 88,2 Md$, aucun multiple ne bouge à l'arrondi. Libellé du taux de remplissage corrigé. VE/EBIT 20,8 contre 18,8 à l'étage 1 : l'étage 1 a tort (dette de 10 138 M$ contre 22 355 M$ au bilan).",
+  "jugements": [
+   "Pilier 04 : « marge d'exploitation de 29,2 % contre une marge d'EBIT de 36,4 % fin 2025 selon Moody's » compare deux définitions (marge publiée 2025 : 27,4 %) ; à retirer ou requalifier."
+  ],
+  "non_verifie": "Notations, Sandals, chiffres de Carnival et Norwegian."
+ }
 }
