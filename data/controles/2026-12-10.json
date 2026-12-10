@@ -1,0 +1,934 @@
+{
+ "date": "2026-12-10",
+ "heure": "07:23 UTC (début) – 09:40 UTC environ",
+ "premier_controle": true,
+ "perimetre": "Premier double contrôle (aucun fichier antérieur dans data/controles/) : fiches écrites les 2026-12-09 et 2026-12-10, soit 4 analyses complètes et 21 passes rapides. Chiffres clés relus à la source primaire (10-K, 10-Q, 8-K pièce 99.1 sur sec.gov, sites des sociétés), calculs refaits par script, notes recalculées à partir des pondérations, cohérence avec data/analyses.json, data/queue.json et l'étage 1.",
+ "bilan": {
+  "corrigé": 18,
+  "ok": 6,
+  "à revoir": 1
+ },
+ "fiches": [
+  {
+   "symbole": "AEP",
+   "type": "complète",
+   "promotion": true,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "piliers[6].pour[2]",
+     "avant": "Le transport, le plus rentable (rendement autorisé fixé par la FERC), fait la plus forte croissance : AEP Transmission Holdco +47 % de résultat en 2025",
+     "apres": "Le transport est le plus rentable (rendement autorisé fixé par la FERC) ; attention, le +47 % de résultat comptable d'AEP Transmission Holdco en 2025 (1 161 M$) contient 354 M$ du gain FERC sur les déficits fiscaux : en opérationnel, 807 M$ contre 798 M$ (+1 %), et 653 M$ contre 659 M$ sur neuf mois 2026",
+     "source": "communiqué du 4e trimestre 2025 (rapprochement par segment) ; 8-K du 2026-10-28"
+    },
+    {
+     "champ": "piliers[1].pour[2]",
+     "avant": "AEP Transmission Holdco 1 161 M$ (+47 %)",
+     "apres": "AEP Transmission Holdco 1 161 M$ (+47 % en comptable, dont 354 M$ de gain FERC ; +1 % en opérationnel, 807 M$)",
+     "source": "communiqué du 4e trimestre 2025"
+    },
+    {
+     "champ": "scen12[0].t",
+     "avant": "le marché paie 20-21 fois le bénéfice 2027 visé (6,90 $), soit 140-150 $",
+     "apres": "le marché paie 20,3-21,7 fois le bénéfice 2027 visé (6,90 $), soit 140-150 $",
+     "source": "recalcul : 140 / 6,90 et 150 / 6,90"
+    },
+    {
+     "champ": "scen12[2].t",
+     "avant": "15-16 fois 6,90 $, soit 105-112 $",
+     "apres": "15,2-16,2 fois 6,90 $, soit 105-112 $",
+     "source": "recalcul : 105 / 6,90 et 112 / 6,90"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "70 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "64 (Md€ : 69520 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Chiffres clés des comptes tous exacts à la source (10-Q du 30 septembre 2026, annexe 2025, 8-K du 2026-10-28). Deux retouches de texte, aucune note ne change. Étage 1 faux pour AEP : cash-flow libre +3,7 % (le script prend les rachats de centrales au lieu des investissements de construction ; réel −5,7 %) et douze mois arrêtés au 2026-03-31 comme presque tout le maillon électricité.",
+   "jugements": [
+    "Pilier 02 à 4,5 (confiance élevée) généreux : 82 % de la charge contractée sur deux zones et quelques hyperscalers ; à 4, la qualité passe de 71 à 69, sous le seuil de promotion.",
+    "Pilier 13 noté 3,5 sans consensus ni révisions relevés (pèse 30 % de la valorisation) : « non noté » serait plus conforme.",
+    "Verdict « payée par 44 Md$ de dette » : préciser « dette nouvelle du plan » (dette existante 54 Md$)."
+   ],
+   "non_verifie": "Présentation du 28 octobre 2026 introuvable : FFO / dette 14,7 %, 13,9 Md$ d'actions, 100,4 Md$, rendement gagné 9,5 %. Série 2016-2022 recoupée avec l'étage 1 seulement."
+  },
+  {
+   "symbole": "LOPE",
+   "type": "complète",
+   "promotion": true,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "piliers[1].contre[2]",
+     "avant": "environ 120,6 M$ en 2025 (10,9 % de 1 106,1 M$, notre calcul)",
+     "apres": "environ 116,1 M$ en 2025 (10,5 % de 1 106,1 M$ : GCU 89,5 % selon le 10-K 2025, notre calcul)",
+     "source": "10-K 2025, note de concentration"
+    },
+    {
+     "champ": "piliers[8].contre[1]",
+     "avant": "d'environ 120,6 M$ de chiffre d'affaires en 2025",
+     "apres": "d'environ 116,1 M$ de chiffre d'affaires en 2025",
+     "source": "10-K 2025"
+    },
+    {
+     "champ": "calculs[24][1]",
+     "avant": "≈ 120,6 M$ de CA hors GCU en 2025",
+     "apres": "≈ 116,1 M$ de CA hors GCU en 2025",
+     "source": "10-K 2025"
+    },
+    {
+     "champ": "calculs[24][2]",
+     "avant": "CA hors GCU : 1 106,1 × 10,9 %",
+     "apres": "CA hors GCU : 1 106,1 × 10,5 % (GCU 89,5 % sur l'exercice 2025, 88,9 % en 2024, 10-K 2025)",
+     "source": "10-K 2025"
+    },
+    {
+     "champ": "calculs[24][2]",
+     "avant": "Rendement avant impôt de 8,3 %",
+     "apres": "Rendement avant impôt de 8,0 %",
+     "source": "recalcul : 116,1 × 25 % / 361,2"
+    },
+    {
+     "champ": "verdict, data/analyses.json:verdict",
+     "avant": "et un bénéfice net qui ne progresse plus depuis 2019 hors rachats",
+     "apres": "et un résultat qui ne progresse plus depuis 2019 : le bénéfice par action ne monte que par les rachats",
+     "source": "cohérence : résultat net 259,2 M$ (2019) → 216,2 M$ (2025)"
+    },
+    {
+     "champ": "piliers[12].pour[2]",
+     "avant": "Qualité supérieure aux pairs pour un multiple égal",
+     "apres": "Qualité supérieure à Covista pour un multiple inférieur",
+     "source": "cohérence : la phrase donne 11,9 contre 15,9 fois"
+    }
+   ],
+   "note": "Chiffres clés, calculs, notes et série sur dix ans (2017, 2018, 2021, 2022, 2025 relus) exacts. Part de GCU sur l'exercice 2025 : 89,5 % (10-K 2025), la fiche appliquait le 89,1 % des neuf mois 2026. Deux formulations contraires aux chiffres corrigées. Aucune note ne change. Aucun maillon existant ne convient à une société d'éducation (« services-entreprises » rattaché à « electrification ») : créer un maillon éducation (SIC 8200-8299) serait la vraie correction.",
+   "jugements": [
+    "Pilier 13 noté 4 en confiance faible, sans révisions ni positions vendeuses relevées ; à 3, valorisation 80 → 74 et potentiel 54 → 51.",
+    "Croissance implicite calculée avec 8 % de rendement exigé alors que la fiche retient 10 % de coût du capital ailleurs.",
+    "Pilier 15 à 3 alors que le rendement pondéré à cinq ans (6,5 %) est sous le coût du capital retenu.",
+    "Date du 26 mars 2025 pour l'annulation de l'amende de 37,7 M$ : non retrouvée (les sources relues donnent l'annonce du 16 mai 2025) ; deux faits décrivent le même événement."
+   ],
+   "non_verifie": "Comptes de GCU (recettes, dette, ratio 90/10) sur lesquels s'appuie le verdict ; termes du contrat modifié (60 %, 2041) ; exercices 2016, 2019, 2020, 2023, 2024 recoupés avec l'étage 1 seulement."
+  },
+  {
+   "symbole": "SPGI",
+   "type": "complète",
+   "promotion": true,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "calculs[2][2]",
+     "avant": "les 27 % de CME dans S&P Dow Jones Indices ne figurent qu'à 120 M$ en valeur comptable, alors qu'ils ont reçu 321 M$ de distributions en 2025.",
+     "apres": "les 27 % de CME dans S&P Dow Jones Indices figurent en intérêts minoritaires rachetables, hors capitaux propres, pour 5 348 M$ au 30 septembre 2026 (4 917 M$ fin 2025) ; les 120 M$ sont les autres minoritaires. Les distributions aux minoritaires ont atteint 321 M$ en 2025. En les ajoutant : valeur d'entreprise de 153,9 Md$, soit 23,4 fois le résultat d'exploitation hors plus-values.",
+     "source": "bilan du 10-Q au 30 septembre 2026"
+    },
+    {
+     "champ": "calculs[16][1]",
+     "avant": "Ratings 67,0 %",
+     "apres": "Ratings 66,9 %",
+     "source": "recalcul : 2 619 / 3 912"
+    },
+    {
+     "champ": "note_methode",
+     "avant": "pas de médiane de maillon de l'étage 1 (data/sectors.json absent)",
+     "apres": "médiane de maillon de l'étage 1 non retenue (data/sectors.json, maillon marches-capitaux : PER médian 20,2 sur 30 sociétés, maillon hétérogène mêlant banques d'affaires et courtiers)",
+     "source": "data/sectors.json"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "138 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "127 (Md€ : 137798 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Tous les chiffres clés exacts (10-Q du 30 septembre 2026, 8-K du 2026-10-27 et du 2026-02-10, rapport annuel 2025). Une erreur factuelle sur les minoritaires (CME), contredite par la fiche elle-même. Aucune note ne change. Écart avec l'étage 1 (VE/EBIT 19,4 contre 22,6) : l'étage 1 a tort, il mélange l'exercice 2025 avec Mobility et un cumul 2025 retraité sans Mobility, et garde 656 M$ de plus-values.",
+   "jugements": [
+    "ROIC « environ 16,8 % » : le capital investi omet les 5 348 M$ de minoritaires rachetables alors que l'EBIT compte 100 % d'Indices ; avec eux, 14,3 %.",
+    "Scénario défavorable à 12 mois : 20-21 fois × 18 $ = 360-378 $, la fiche écrit 370-400 $.",
+    "Deux cours de référence coexistent (478,61 $ au pilier 13, 475,33 $ ailleurs).",
+    "Promotion : valorisation à 60, pile au seuil."
+   ],
+   "non_verifie": "Séries 2016-2022, BPA des pairs, effectif, faits de novembre-décembre 2026."
+  },
+  {
+   "symbole": "AAPL",
+   "type": "complète",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "calculs[1][2]",
+     "avant": "(8-K du 30 octobre 2026)",
+     "apres": "(8-K du 2 novembre 2026)",
+     "source": "communiqué Apple du 2026-11-02"
+    },
+    {
+     "champ": "averifier[1]",
+     "avant": "Pas de médiane de maillon (l'étage 1 n'a pas encore tourné)",
+     "apres": "Médiane du maillon materiel-info disponible depuis l'étage 1 du 2026-12-09 (14 sociétés : PER 16,0, VE/EBIT 15,8, rendement du cash-flow libre 5,3 %), non utilisée dans cette fiche",
+     "source": "data/sectors.json"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "5078 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "4668 (Md€ : 5078416 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    },
+    {
+     "champ": "faits (résultats du 4e trimestre)",
+     "avant": "2026-10-30",
+     "apres": "2026-11-02",
+     "source": "communiqué Apple du 2026-11-02"
+    }
+   ],
+   "note": "Tous les chiffres clés exacts (10-K de l'exercice clos le 26 septembre 2026). Seule erreur : la date du communiqué de résultats (2 novembre, pas 30 octobre). Aucune note ne change. Étage 1 : la trésorerie ignore 80 Md$ de titres non courants (VE surévaluée de 1,6 %).",
+   "jugements": [
+    "Scénario favorable à 12 mois : 10,3 $ × 38-40 = 391-412 $, la fiche écrit 400-420 $.",
+    "Pilier 08 noté 5 alors que la marge brute est annoncée en baisse de 3 points.",
+    "Source « Six Colors » (blog) pour les prévisions de la conférence : préférer une dépêche d'agence."
+   ],
+   "non_verifie": "Exercice 2023 de la série, faits juridiques, BPA des pairs."
+  },
+  {
+   "symbole": "ADBE",
+   "type": "rapide",
+   "promotion": true,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "piliers[2].pour[0]",
+     "avant": "96,7 % du chiffre d'affaires en abonnements (25 770 M$ sur 26 642 M$ en 2026, notre calcul)",
+     "apres": "97,1 % du chiffre d'affaires en abonnements (25 871 M$ sur 26 642 M$ en 2026, ligne Subscription du communiqué)",
+     "source": "8-K pièce 99.1 du 2026-12-09"
+    },
+    {
+     "champ": "these",
+     "avant": "abonnements 96,7 % du total",
+     "apres": "abonnements 97,1 % du total",
+     "source": "8-K pièce 99.1 du 2026-12-09"
+    },
+    {
+     "champ": "calculs[12][2]",
+     "avant": "étage 1 : dette nette / EBITDA −0,2 au 3e trimestre",
+     "apres": "étage 1 : −0,2 au 3e trimestre, chiffre faux (dette de l'étage 1 sous-évaluée : 3 497 M$ contre 6 363 M$ au bilan du 10-Q ; dette nette réelle +724 M$, soit environ +0,1 fois)",
+     "source": "10-Q au 28 août 2026"
+    }
+   ],
+   "note": "Chiffres de l'exercice clos le 27 novembre 2026 exacts (8-K du 2026-12-09). Une erreur : la part des abonnements (somme de lignes arrondies). Raison de la promotion reformulée dans la file : Creativity est attendu à plat en 2027, c'est l'ARR total qui est visé à +3 %. Étage 1 : dette d'Adobe sous-évaluée (3 497 contre 6 363 M$ au 28 août).",
+   "jugements": [
+    "Valorisation 80 calculée sur le cours d'avant publication ; le titre a baissé après la clôture du 9 décembre : cours à reprendre avant l'analyse complète.",
+    "Pilier 05 à 4 en confiance « élevée » alors que la fiche décrit un glissement vers la consommation.",
+    "Scénario central à 12 mois : « 9 fois 23 $ » pour un objectif 2027 de 21,35 $, sans dire que 23 $ est un BPA 2028."
+   ],
+   "non_verifie": "Tout ce qui est attribué à la conférence du 2026-12-09 (arrêt de la publication trimestrielle de l'ARR, pas de hausse de prix, utilisateurs) : transcription introuvable."
+  },
+  {
+   "symbole": "PAYX",
+   "type": "rapide",
+   "promotion": true,
+   "date": "2026-12-10",
+   "statut": "ok",
+   "ecarts": [],
+   "note": "Tous les chiffres clés exacts (10-K 2026, 8-K du 2026-09-23, 10-Q au 31 août 2026) ; dette Paycor à 1,2 fois l'EBITDA confirmée ; 355 980 473 actions au 31 août 2026. Aucun écart avec l'étage 1 au-delà de 10 %.",
+   "jugements": [
+    "Pilier 09 à 4,5 avec un actif tangible négatif et un dividende à 94 % du bénéfice : 4 serait plus défendable.",
+    "Promotion limite : valorisation à 60, pile au seuil ; résultats du 2e trimestre attendus vers le 17-19 décembre."
+   ],
+   "non_verifie": "Communiqué Paycor d'avril 2025, chiffres d'ADP."
+  },
+  {
+   "symbole": "WFC",
+   "type": "rapide",
+   "promotion": true,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "calculs[2][2]",
+     "avant": "Étage 1 : 10,4 (capitalisation / résultat net, dividendes préférentiels compris).",
+     "apres": "Étage 1 : 10,4 (capitalisation de fin de période / résultat net avant dividendes préférentiels ; l'écart avec 11,2 vient pour moitié des dividendes préférentiels, environ 1 Md$ par an, et pour moitié du nombre d'actions, moyenne diluée contre fin de période après rachats).",
+     "source": "10-Q du 3e trimestre 2026"
+    },
+    {
+     "champ": "averifier[7]",
+     "avant": "Bénéfice par action de JPMorgan au 3e trimestre 2026 (5,57 $) : lu dans le texte du communiqué via une copie (last10k), à relire sur sec.gov.",
+     "apres": "Bénéfice par action de JPMorgan au 3e trimestre 2026 (5,57 $) : confirmé sur sec.gov (8-K pièce 99.1 du 2026-10-13) ; les trimestres antérieurs (4,63 et 5,94 $) restent à relire.",
+     "source": "sec.gov, 8-K JPMorgan du 2026-10-13"
+    }
+   ],
+   "note": "Tous les chiffres clés exacts (8-K du 2026-10-13, 10-Q du 3e trimestre 2026). Le BPA de JPMorgan au 3e trimestre 2026 (5,57 $), lu via une copie, est confirmé sur sec.gov. Explication de l'écart de PER avec l'étage 1 précisée. Aucune note ne change. Étage 1 : cours / fonds propres et rentabilité des banques calculés actions de préférence comprises.",
+   "jugements": [
+    "Qualité 70, pile au seuil de promotion : tient au pilier 02 noté 4 en confiance « élevée » ; à 3,5 la promotion tomberait.",
+    "PER de JPMorgan « hors gains » : retire les gains du 2e trimestre mais pas la perte sur titres du 3e (13,9 au lieu de 14,0)."
+   ],
+   "non_verifie": "Prêts aux intermédiaires non bancaires (71 Md$, Risk.net), chiffres de Bank of America, BPA de JPMorgan des 4e trimestre 2025 et 1er trimestre 2026."
+  },
+  {
+   "symbole": "A",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "ok",
+   "ecarts": [
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "52 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "47 (Md€ : 51520 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Tous les chiffres de l'exercice clos le 31 octobre 2026 exacts (8-K du 2026-11-23) ; le 4e trimestre est bien pris en compte. Étage 1 : dette sous-estimée de 915 M$ (3 034 contre 3 949 M$ au 31 juillet).",
+   "jugements": [],
+   "non_verifie": "Page de garde du 10-Q au 31 juillet (281,9 M d'actions), répartition par marché final."
+  },
+  {
+   "symbole": "ADMA",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "ok",
+   "ecarts": [],
+   "note": "Tous les chiffres clés exacts (8-K du 2026-11-04, 10-Q, communiqué 2025). Pas d'effet fiscal exceptionnel dans les douze mois (la reprise de 84,3 M$ est de 2024). PER 16,8 (BPA dilué moyen) contre 15,7 à l'étage 1 (actions actuelles après rachats) : les deux sont justes.",
+   "jugements": [
+    "Pilier 09 à 3 avec créances à 110 jours, conversion de 34 % en 2025, action collective et changement d'auditeur : 2,5 serait défendable.",
+    "Maillon « biotech » imparfait pour un fractionneur de plasma rentable."
+   ],
+   "non_verifie": "« BioCare et CuraScript : 67 % au premier semestre 2026, 72 % en 2025 » non retrouvé dans la partie lue du 10-Q, alors que le chiffre est dans le verdict."
+  },
+  {
+   "symbole": "AROC",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "calculs[5][2]",
+     "avant": "269,4 (T4 2025, dont 22,9 de règlement de taxe)",
+     "apres": "269,4 (T4 2025, dont 22,9 de règlement de taxe et 31,6 de plus-values de cessions, que l'EBITDA ajusté de la société ne retire pas ; hors ces éléments ponctuels, 67,1 M$ sur douze mois : 864,4 M$)",
+     "source": "communiqué de l'exercice 2025 (EBITDA 2025 hors ces deux éléments : 846,4 M$)"
+    },
+    {
+     "champ": "calculs[6][1]",
+     "avant": "7,9 fois (8,4 sur l'objectif 2026)",
+     "apres": "7,9 fois (8,5 hors éléments ponctuels ; 8,4 sur l'objectif 2026)",
+     "source": "recalcul : 7 326 / 864,4"
+    },
+    {
+     "champ": "calculs[11][1]",
+     "avant": "2,5 fois (2,7 sur l'objectif 2026)",
+     "apres": "2,5 fois (2,7 hors éléments ponctuels et sur l'objectif 2026)",
+     "source": "recalcul"
+    },
+    {
+     "champ": "piliers[1].pour[2]",
+     "avant": "environ 170 000 hp neufs en 2026",
+     "apres": "environ 175 000 hp neufs en 2026 (125 000 livrés à fin septembre, environ 50 000 au 4e trimestre)",
+     "source": "conférence du 3e trimestre 2026"
+    },
+    {
+     "champ": "piliers[1].pour[1]",
+     "avant": "(communiqués du 2026-11-02 et du 2026-11-03)",
+     "apres": "(Archrock : conférence du 3e trimestre, transcription du 2026-11-03, chiffre absent du communiqué ; USA Compression : communiqué du 2026-11-03)",
+     "source": "communiqué du 2026-11-02"
+    }
+   ],
+   "note": "Chiffres clés exacts. L'EBITDA ajusté de la société (931,5 M$) contient 67,1 M$ d'éléments ponctuels (plus-values de cessions et règlement de taxe) que la fiche retirait du PER mais pas de l'EBITDA : 8,5 fois hors ponctuels au lieu de 7,9, et la décote sur Kodiak (8,7) tombe à environ 3 %. Notes inchangées.",
+   "jugements": [
+    "Pilier 14 à 3,5 (valorisation 70) généreux : hors ponctuels, 8,5 fois contre 8,7 pour Kodiak, pas de décote sur le vrai pair ; 3 (valorisation 60) serait plus cohérent avec le verdict « piège possible »."
+   ],
+   "non_verifie": "Page de garde et trésorerie du 10-Q, chiffres de Kodiak et USA Compression."
+  },
+  {
+   "symbole": "CP",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "eliminatoires",
+     "avant": "couverts par des lignes de crédit de 2,2 Md$ US non tirées",
+     "apres": "couverts pour l'essentiel par des lignes de crédit de 2,2 Md$ US non tirées (environ 3,1 Md$ CA au change du jour, contre 3,6 Md$ CA à refinancer)",
+     "source": "10-Q au 30 septembre 2026 ; recalcul"
+    },
+    {
+     "champ": "data/analyses.json:s",
+     "avant": "Synergies de recettes de la fusion vers 1,4-1,5 Md$ US en 2026, objectif 2028 à dépasser début 2027 selon la direction.",
+     "apres": "Synergies de recettes de la fusion d'environ 1,2 Md$ US fin 2025, objectif de 1,5 Md$ US (2028) à dépasser début 2027 selon la direction.",
+     "source": "cohérence avec la fiche"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "80 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "74 (Md€ : 80495 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Chiffres clés exacts (8-K du 2026-10-28, 10-Q, communiqué 2025). Conversion correcte : cours NYSE en dollars US, taux Banque du Canada du 2026-12-09 (1,4288), PER calculé en dollars canadiens. Retouches de texte seulement. File : pays corrigé en Canada.",
+   "jugements": [],
+   "non_verifie": "Présentation investisseurs de novembre 2026, synergies (transcription)."
+  },
+  {
+   "symbole": "KLIC",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "histoire",
+     "avant": "Président-directeur général : Rajeev Talluri",
+     "apres": "Président-directeur général : Raj Talluri",
+     "source": "communiqué du 2026-11-18"
+    },
+    {
+     "champ": "eliminatoires",
+     "avant": "sans provision pour créances douteuses signalée",
+     "apres": "avec une provision pour créances douteuses de 0 $ aux deux clôtures (10-K 2026)",
+     "source": "10-K 2026"
+    },
+    {
+     "champ": "piliers[1].contre[0]",
+     "avant": "marge d'exploitation moyenne de 15,3 % sur dix ans",
+     "apres": "marge d'exploitation de 15,3 % en cumulé sur dix ans (11,4 % en moyenne simple, étage 1)",
+     "source": "data/fundamentals/us.json"
+    }
+   ],
+   "note": "Tous les chiffres de l'exercice clos le 3 octobre 2026 exacts (10-K, 8-K du 2026-11-18). Retouches : nom du directeur général, provision pour créances douteuses confirmée à 0 $. Classement corrigé : équipementier d'assemblage, maillon « semi-equipement » et non « semi-conducteurs » (override ajouté, file corrigée).",
+   "jugements": [
+    "Pilier 09 à 4 (confiance élevée) : créances +132 % pour un CA +81 %, 54,8 % des créances sur deux clients chinois, provision nulle ; 3,5 se défendrait.",
+    "Pilier 14 à 3 alors que la base de milieu de cycle (26 fois) « fait foi » selon la fiche : 2,5 serait plus cohérent avec « piège possible »."
+   ],
+   "non_verifie": "Propos de la conférence du 2026-11-19, pairs."
+  },
+  {
+   "symbole": "KMI",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "ok",
+   "ecarts": [],
+   "note": "Tous les chiffres clés exacts (8-K du 3e trimestre 2026, communiqué 2025, budget 2027). VE/EBITDA 11,6 (EBITDA ajusté de la société) contre 13,5 à l'étage 1 (EBITDA comptable sans les coentreprises) : expliqué et écrit dans la fiche.",
+   "jugements": [
+    "Pilier 05 à 4,5 et pilier 04 à 3,5 avec un ROIC (6,4 %) sous le coût du capital : 4 et 3 seraient plus conformes à la grille.",
+    "Pilier 09 à 2,5 contre 1 selon la grille (plus de 3,5 fois) : dérogation écrite, ratio de 3,51 au seuil."
+   ],
+   "non_verifie": "Page de garde du 10-Q (nombre d'actions recoupé par la moyenne du trimestre)."
+  },
+  {
+   "symbole": "WAL",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "calculs[4][2]",
+     "avant": "990,6 − 697,4 + 735,2 ; ordinaires : 956,2 − 673,3 + 704,3.",
+     "apres": "990,6 − 697,4 + 735,2 ; ordinaires : 956,2 − 673,3 + 704,3. Le total de 1 028,4 M$ inclut environ 28 M$ revenant aux minoritaires ; attribuable à la société : environ 1 000 M$ (étage 1).",
+     "source": "8-K du 2026-10-19 ; data/fundamentals/us_series.json"
+    }
+   ],
+   "note": "Chiffres clés exacts (8-K du 2026-10-19 et du 2026-01-26, page de garde du 10-Q, 10-K 2025) : fonds propres tangibles 62,22 $, CET1 10,9 %, dépôts non assurés 29,7 % fin 2025. Précision : le résultat de douze mois de 1 028,4 M$ inclut environ 28 M$ revenant aux minoritaires. Étage 1 : chiffre d'affaires sans signification pour une banque (croissance de 100 % qui alimente le radar à tort).",
+   "jugements": [
+    "« 13 % d'actifs en plus » qu'en 2022 (pilier 04) : non étayé, à relire au 10-K 2022.",
+    "Dividende porté à 0,46 $ : source Investing.com seulement (le communiqué du 3e trimestre donne 0,42 $) ; rendement et taux de distribution en dépendent.",
+    "Pilier 15 à 3,5 (potentiel 70) en confiance faible, avec un scénario défavorable doux pour une banque exposée au risque de mars 2023."
+   ],
+   "non_verifie": "10-Q du 30 septembre 2026 hors page de garde : actifs pondérés, dépôts ECR, dépôts non assurés à cette date."
+  },
+  {
+   "symbole": "WDC",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "calculs[0][2]",
+     "avant": "(page de garde du dernier dépôt retenue par l'étage 1, non relue : le 10-Q du 1er trimestre 2027 n'a pas pu être lu)",
+     "apres": "(374 323 269 actions au 15 octobre 2026, page de garde du 10-Q du 1er trimestre 2027)",
+     "source": "10-Q au 2 octobre 2026"
+    },
+    {
+     "champ": "calculs[8][2]",
+     "avant": "EBITDA non calculé : amortissements de l'exercice 2026 non relevés (104 M$ au 1er trimestre 2027, faibles).",
+     "apres": "EBITDA de douze mois : 5 707 + 391 d'amortissements (375 − 88 + 104, tableaux des flux des communiqués) = 6 098 M$, soit 19,3 fois en valeur d'entreprise (identique à l'étage 1).",
+     "source": "8-K du 2026-08-05 et du 2026-10-22"
+    },
+    {
+     "champ": "piliers[3].contre[2]",
+     "avant": "(350 M$ tirés au 3 juillet 2026)",
+     "apres": "(350 M$ tirés au 3 juillet 2026, 650 M$ au 2 octobre 2026 ; les 141 M$ de convertibles 2028 restants ont fait l'objet d'un avis de remboursement pour le 16 novembre 2026)",
+     "source": "10-Q au 2 octobre 2026"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "118 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "108 (Md€ : 117957 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Chiffres clés exacts (8-K du 2026-08-05 et du 2026-10-22, 10-Q au 2 octobre 2026, 10-K 2026). Points « à vérifier » levés : 374 323 269 actions au 15 octobre 2026, amortissements, tirage de la ligne de crédit. PER 24,0 (hors plus-value Sandisk de 5 887 M$) contre 11,8 à l'étage 1 (comptable) : la fiche l'écrit ; le chiffre de l'étage 1 est exact mais trompeur et classe WDC en décote dans le radar à tort.",
+   "jugements": [
+    "Rendement à cinq ans pondéré : WDC donne le rendement de la valeur pondérée (−2,5 %), les autres fiches la moyenne pondérée des rendements (−4,9 % sur cette base).",
+    "Pilier 09 à 4,5 et pilier 02 à 4 (73 % du CA sur dix clients) : 4 et 3,5 seraient plus cohérents avec le verdict de haut de cycle."
+   ],
+   "non_verifie": "Détail des opérations Sandisk, exaoctets de l'exercice 2026."
+  },
+  {
+   "symbole": "AMD",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "ok",
+   "ecarts": [
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "710 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "653 (Md€ : 710047 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Tous les chiffres clés exacts (8-K du 2026-11-03, 10-Q, S-3 du 2026-11-23). La fiche donne les deux PER (93,2 comptable, 64,5 ajusté) en nommant la base. Étage 1 : EBITDA sous-estimé (amortissement des incorporels acquis non capté).",
+   "jugements": [
+    "data/analyses.json reprend le PER ajusté (64,5) alors que d'autres fiches reprennent le comptable : base non homogène pour le tableau du maillon.",
+    "Pilier 15 noté 3 (potentiel 60) avec une espérance de 1,5 % par an et une asymétrie de 0,76 : 2 à 2,5 serait cohérent avec les autres fiches."
+   ],
+   "non_verifie": "Zones géographiques et concentration clients 2025, pairs."
+  },
+  {
+   "symbole": "BA",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "calculs[6][2]",
+     "avant": "Hors plus-values de cession (9 672 M$ en 2025, dont Digital Aviation Solutions ; 252 M$ sur HRL Laboratories en 2026) : −189 M$",
+     "apres": "Hors plus-values de cession des douze mois (9 688 M$ = 9 672 − 63 + 79, dont Digital Aviation Solutions ; plus 252 M$ sur HRL Laboratories en 2026) : −205 M$",
+     "source": "8-K du 2026-10-27 ; communiqué du 2026-01-27"
+    },
+    {
+     "champ": "faits[5].t",
+     "avant": "Forte baisse du titre en séance (ampleur à confirmer dans une source de premier rang).",
+     "apres": "Le titre perd 9,6 % en séance, à 170,23 $, sa pire séance depuis le 3 avril 2025 (Reuters).",
+     "source": "Reuters, 2026-10-27"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "130 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "119 (Md€ : 129898 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Chiffres clés exacts (8-K du 2026-10-27, 10-Q, communiqué 2025). Retraitement des plus-values refait sur la bonne fenêtre de douze mois ; baisse du titre du 27 octobre chiffrée. Aucune note ne change. PER null justifié : le résultat de douze mois contient 9,6 Md$ de plus-value (Digital Aviation Solutions) ; l'étage 1 affiche 16,8 à tort.",
+   "jugements": [
+    "Pilier 02 à 4,5 haut pour un constructeur dont la cadence est sous tutelle du régulateur."
+   ],
+   "non_verifie": "Chiffres d'Airbus, part du carnet convertie d'ici 2027 et 2030, palier de cash-flow 2028."
+  },
+  {
+   "symbole": "KDP",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "verdict, data/analyses.json:verdict",
+     "avant": "à surveiller — 15 fois le bénéfice ajusté, mais une dette de 4,1 fois l'EBITDA et une scission à réussir début 2027",
+     "apres": "à surveiller — 15 fois le bénéfice ajusté, mais une dette de 4,1 fois l'EBITDA au 30 septembre (environ 3,8 fois après l'augmentation de capital de 2,3 Md$ de novembre) et une scission à réussir début 2027",
+     "source": "8-K de clôture et prospectus 424B5 du 2026-11-12"
+    },
+    {
+     "champ": "risques[0]",
+     "avant": "Dette : 4,1 fois l'EBITDA pro forma, notations",
+     "apres": "Dette : 4,1 fois l'EBITDA pro forma au 30 septembre 2026 (environ 3,8 fois après l'augmentation de capital de novembre), notations",
+     "source": "prospectus 424B5 du 2026-11-12"
+    },
+    {
+     "champ": "piliers[4].pour[1]",
+     "avant": "Rendement du cash-flow libre de 4,9 % sur douze mois",
+     "apres": "Rendement du cash-flow libre de 4,7 % sur douze mois (capitalisation après l'émission de novembre)",
+     "source": "recalcul : 2 327 / 49 381"
+    },
+    {
+     "champ": "data/analyses.json:s",
+     "avant": "Dette nette de 27,9 Md$, 4,1 fois l'EBITDA pro forma (4,2 avec locations)",
+     "apres": "Dette nette de 27,9 Md$ au 30 septembre, 4,1 fois l'EBITDA pro forma (environ 3,8 après l'augmentation de capital de 2,3 Md$ de novembre)",
+     "source": "prospectus 424B5 du 2026-11-12"
+    },
+    {
+     "champ": "data/analyses.json:s",
+     "avant": "cash-flow libre de 4,9 % ;",
+     "apres": "cash-flow libre de 4,7 % ;",
+     "source": "recalcul"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "47 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "45 (Md€ : 49381 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    },
+    {
+     "champ": "calculs[0]",
+     "avant": "47,1 Md$",
+     "apres": "49,4 Md$ après l'augmentation de capital de novembre 2026 (47,1 Md$ avant)",
+     "source": "8-K de clôture du 2026-11-16 et prospectus 424B5 du 2026-11-12 (sec.gov)"
+    },
+    {
+     "champ": "calculs[7]",
+     "avant": "2 327 M$, rendement de 4,9 %",
+     "apres": "2 327 M$, rendement de 4,7 % après l'émission (4,9 % avant)",
+     "source": "recalcul : 2 327 / 49 381"
+    },
+    {
+     "champ": "calculs[9]",
+     "avant": "4,1 fois (société) ; 4,2 fois (nous, avec locations financement) ; 6,3 fois sur EBITDA comptable",
+     "apres": "4,1 fois (société) ; 4,2 fois (nous, avec locations financement) ; 6,3 fois sur EBITDA comptable ; environ 3,8 fois pro forma après l'augmentation de capital (prospectus)",
+     "source": "8-K de clôture du 2026-11-16 et prospectus 424B5 du 2026-11-12 (sec.gov)"
+    },
+    {
+     "champ": "calculs[11]",
+     "avant": "120,8 millions d'actions, 8,9 %",
+     "apres": "120,8 millions d'actions, 8,5 %",
+     "source": "recalcul : 120,8 / 1 427,6"
+    },
+    {
+     "champ": "faits",
+     "avant": "(absent)",
+     "apres": "Augmentation de capital : 66,7 millions d'actions à 34,50 $ (option exercée en totalité), environ 2,25 Md$ nets pour rembourser de la dette ; levier pro forma d'environ 3,8 fois ; clôture le 16 novembre. Scission confirmée pour début 2027, sous réserve des conditions de marché (prospectus).",
+     "source": "8-K de clôture du 2026-11-16 et prospectus 424B5 du 2026-11-12 (sec.gov)"
+    },
+    {
+     "champ": "data/analyses.json:n.fcf",
+     "avant": "4.9",
+     "apres": "4.7",
+     "source": "recalcul"
+    }
+   ],
+   "note": "Chiffres au 30 septembre 2026 exacts, mais ÉVÉNEMENT MANQUÉ : augmentation de capital du 12-16 novembre 2026 (66,7 millions d'actions à 34,50 $, environ 2,25 Md$ nets pour rembourser de la dette). Capitalisation 47,1 → 49,4 Md$, rendement du cash-flow libre 4,9 → 4,7 %, levier pro forma environ 3,8 fois (prospectus) au lieu de 4,1. La valeur d'entreprise et le multiple de 12,4 ne changent pas (la dette devient des fonds propres). Notes non modifiées.",
+   "jugements": [
+    "Pilier 09 à 1,5 posé sur 4,1 fois sans connaître l'émission ; à 3,8 fois avec un accès au marché actions démontré, 2 serait défendable (qualité 59 → 61)."
+   ],
+   "non_verifie": "Affectation réelle du produit de l'émission (remboursement non confirmé) ; nombre exact d'actions après émission à relire au 10-K."
+  },
+  {
+   "symbole": "LYV",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "calculs[4][2]",
+     "avant": "environ 130 M$ sur neuf mois 2026 (353,2 M$ − 0,96 $ × 232,8 millions d'actions)",
+     "apres": "130,4 M$ sur neuf mois 2026 (publié au communiqué du 3e trimestre ; 505,7 M$ sur neuf mois 2025)",
+     "source": "8-K pièce 99.1 du 2026-11-05"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "45 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "42 (Md€ : 45336 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Tous les chiffres clés exacts (8-K du 2026-11-05, 10-Q). Une estimation remplacée par le chiffre publié. VE/EBIT 57,0 contre 52,3 à l'étage 1 : la fiche rajoute les fonds des clients et les minoritaires, elle est la plus juste et l'écrit.",
+   "jugements": [
+    "Classement : LYV en loisirs-voyage (avec les croisiéristes) alors que TKO, même code SIC et pair retenu, est en medias ; à trancher.",
+    "Pilier 04 à 4 alors qu'un jury a jugé qu'une part de l'avantage est un monopole illégal.",
+    "« Environ 325 M$ » de part des minoritaires visée en 2026 : à relire, possible erreur (le communiqué dit +20 %, soit environ 234 M$)."
+   ],
+   "non_verifie": "10-K 2025 (646 M de billets, 460 salles), suite du procès après le 10-Q."
+  },
+  {
+   "symbole": "MRK",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "these",
+     "avant": "soit 25,3 Md$ décaissés en treize mois",
+     "apres": "soit 26,4 Md$ de prix d'acquisition en huit mois (environ 25,3 Md$ décaissés nets de la trésorerie acquise d'octobre 2025 à septembre 2026, TARGAN compris)",
+     "source": "10-Q du 3e trimestre 2026 (15 251 M$ sur neuf mois)"
+    },
+    {
+     "champ": "risques[3]",
+     "avant": "Acquisitions de 25,3 Md$ en treize mois",
+     "apres": "Acquisitions de 26,4 Md$ en huit mois (25,3 Md$ décaissés nets)",
+     "source": "10-Q du 3e trimestre 2026"
+    },
+    {
+     "champ": "data/analyses.json:s",
+     "avant": "25,3 Md$ en treize mois",
+     "apres": "26,4 Md$ en huit mois",
+     "source": "10-Q du 3e trimestre 2026"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "353 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "324 (Md€ : 352653 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Tous les chiffres clés exacts (10-K 2025, 10-Q du 3e trimestre 2026). Une incohérence de texte : les trois acquisitions citées font 26,4 Md$ en huit mois, pas 25,3 en treize. PER 15,6 = base retraitée par nous (hors 15,1 Md$ de recherche acquise), écrite dans la fiche ; le 142,6 de l'étage 1 est le PER comptable, juste.",
+   "jugements": [
+    "Pilier 15 noté 3 (potentiel 60) alors que la fiche calcule 0,4 % par an à cinq ans et une asymétrie défavorable : 2 à 2,5 serait cohérent.",
+    "PER sous-jacent 15,6 comparé aux PER ajustés des pairs, qui n'excluent pas leur propre recherche acquise : bases pas homogènes."
+   ],
+   "non_verifie": "Décaissement net de Verona, part des États-Unis, chiffres des pairs."
+  },
+  {
+   "symbole": "NSC",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "ok",
+   "ecarts": [
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "75 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "69 (Md€ : 75197 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Tous les chiffres clés et calculs exacts (10-K 2025, 8-K du 2026-10-22). État de la fusion avec Union Pacific conforme (avis du ministère de la Justice attendu le 15 janvier 2027).",
+   "jugements": [
+    "Investissements 2026 : « environ 2,1 Md$ » dans la fiche, 1,9 Md$ au 10-K 2025 ; révision éventuelle non relue."
+   ],
+   "non_verifie": "10-Q complet du 3e trimestre, provisions East Palestine."
+  },
+  {
+   "symbole": "ORCL",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "à revoir",
+   "ecarts": [
+    {
+     "champ": "dates[0].t",
+     "avant": "attendus « mi-décembre » (Reuters, 2026-12-04) ; date non encore confirmée par Oracle au 2026-12-09 dans nos recherches.",
+     "apres": "publiés le lundi 14 décembre 2026 après la clôture (communiqué d'Oracle du 2026-12-07).",
+     "source": "investor.oracle.com, communiqué du 2026-12-07"
+    },
+    {
+     "champ": "risques[4]",
+     "avant": "environ 227 millions d'actions émises en un an",
+     "apres": "environ 268 millions d'actions de plus en un an (2 841,7 millions au 5 septembre 2025, 3 109,9 millions après le placement de novembre 2026), dont environ 229 millions depuis juin 2026",
+     "source": "pages de garde du 10-Q d'août 2025 et du 10-K 2026 ; communiqué de prix du 2026-11-02"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "295 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "271 (Md€ : 294819 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Chiffres clés exacts (communiqués du 2026-06-10 et du 1er trimestre de l'exercice 2027), mais trois bases de calcul à homogénéiser, non réécrites : dette du 31 août rapportée à l'EBITDA de l'exercice clos en mai (4,4 fois ; environ 3,9 en douze mois glissants, loyers compris) ; capitalisation après l'émission de novembre contre dette nette d'avant (VE/EBIT 16,1 en base homogène au lieu de 16,6) ; PER sur le nombre moyen d'actions (14,9 comptable ; 15,7 sur les 3,11 Md actuelles). Corrigé : date des résultats du 2e trimestre (14 décembre 2026) et dilution sur un an. Étage 1 faux : dette de 7 199 M$ (part courante seule) contre 125 337 M$. Fiche à mettre à jour après le 14 décembre.",
+   "jugements": [
+    "Plus-value Ampere : le communiqué du 2026-06-10 publie un BPA non-GAAP hors plus-values de 6,83 $, soit 0,80 $ d'effet et non 0,72 $ « non publié ».",
+    "Pilier 09 noté 1 : une fois la dette / EBITDA ramenée à 3,9, sévère au regard de 37 Md$ de trésorerie ; 1,5 se défendrait.",
+    "Sources de second rang (Investing.com, 24/7 Wall St.) ; « −9,5 % » du 4 décembre attribué à Reuters, qui écrit −7,8 % en séance.",
+    "RPO à 12 mois : la phrase mélange 13 % (10-Q) et 34 % (10-K, sur 638 Md$)."
+   ],
+   "non_verifie": "10-Q au 31 août 2026 inaccessible : loyers non commencés (288 Md$), échéancier de la dette, page de garde."
+  },
+  {
+   "symbole": "PPG",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "these",
+     "avant": "15,3 fois le haut de la prévision 2026",
+     "apres": "15,3 fois le milieu de la prévision 2026",
+     "source": "cohérence : 122,79 / 8,00, milieu de 7,90-8,10"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "27 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "25 (Md€ : 27124 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Tous les chiffres clés exacts (communiqués, 10-Q du 3e trimestre 2026). Une incohérence de texte. VE/EBIT 14,6 contre 12,0 à l'étage 1 : l'étage 1 a tort (il prend le total des résultats de segment, avant frais du siège).",
+   "jugements": [
+    "Pilier 14 à 3,5 (valorisation 70) généreux : la « médiane des pairs » repose sur deux sociétés ; face à RPM seul, décote de 11 % ; 3 serait plus cohérent."
+   ],
+   "non_verifie": "10-K 2025 (échéances, salariés), pairs."
+  },
+  {
+   "symbole": "RCL",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "calculs[16][2]",
+     "avant": "(110,4 % en 2025,",
+     "apres": "(110,4 % sur neuf mois 2025, 109,7 % sur l'exercice 2025,",
+     "source": "communiqué de l'exercice 2025"
+    },
+    {
+     "champ": "calculs[0][2]",
+     "avant": "× 268 millions d'actions (moyenne diluée du 3e trimestre 2026, communiqué du 2026-10-27). La page de garde du 10-Q n'a pas pu être lue : nombre d'actions en circulation exact à vérifier. Recoupement : 1 728 M$ / 6,45 $ = 268 millions.",
+     "apres": "× 267,47 millions d'actions en circulation au 23 octobre 2026 (page de garde du 10-Q du 3e trimestre 2026) = 88,2 Md$ ; 88,4 Md$ sur les 268 millions d'actions diluées moyennes du 3e trimestre, base des calculs ci-dessous (écart de 0,2 %, sans effet sur les multiples).",
+     "source": "10-Q du 3e trimestre 2026"
+    },
+    {
+     "champ": "calculs[22][2]",
+     "avant": "5 273 / 19 100 M$ (17 900 − 13 676 + 14 876, chiffre d'affaires 2025 arrondi à 17,9 Md$ dans le communiqué)",
+     "apres": "5 273 / 19 135 M$ (17 935 − 13 676 + 14 876)",
+     "source": "communiqué de l'exercice 2025"
+    },
+    {
+     "champ": "calculs[1][2]",
+     "avant": "les locations financement sont, selon notre lecture, comprises dans la dette : à vérifier dans le 10-Q",
+     "apres": "les locations financement (159 M$) sont comprises dans la dette (10-Q) ; dettes de location simple de 815 M$ non incluses",
+     "source": "10-Q du 3e trimestre 2026"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "88 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "81 (Md€ : 88233 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Chiffres clés exacts (8-K et 10-Q du 3e trimestre 2026). Nombre d'actions de la page de garde désormais lu (267,47 millions) : capitalisation 88,4 → 88,2 Md$, aucun multiple ne bouge à l'arrondi. Libellé du taux de remplissage corrigé. VE/EBIT 20,8 contre 18,8 à l'étage 1 : l'étage 1 a tort (dette de 10 138 M$ contre 22 355 M$ au bilan).",
+   "jugements": [
+    "Pilier 04 : « marge d'exploitation de 29,2 % contre une marge d'EBIT de 36,4 % fin 2025 selon Moody's » compare deux définitions (marge publiée 2025 : 27,4 %) ; à retirer ou requalifier."
+   ],
+   "non_verifie": "Notations, Sandals, chiffres de Carnival et Norwegian."
+  },
+  {
+   "symbole": "VLO",
+   "type": "rapide",
+   "promotion": false,
+   "date": "2026-12-10",
+   "statut": "corrigé",
+   "ecarts": [
+    {
+     "champ": "calculs[2][2]",
+     "avant": "Intérêts minoritaires (Darling dans Diamond Green Diesel) non ajoutés : à vérifier.",
+     "apres": "Intérêts minoritaires de 3 110 M$ au 30 septembre 2026 (10-Q) non ajoutés : 102,1 Md$ avec, soit 5,8 fois l'EBIT au lieu de 5,6.",
+     "source": "10-Q du 3e trimestre 2026"
+    },
+    {
+     "champ": "data/analyses.json:n.cap",
+     "avant": "98 (capitalisation en Md$ dans un champ prévu en Md€)",
+     "apres": "90 (Md€ : 97869 M$ / 1.088)",
+     "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+    }
+   ],
+   "note": "Chiffres clés exacts (8-K et 10-Q du 3e trimestre 2026). Intérêts minoritaires désormais relus : 3 110 M$, non comptés dans la valeur d'entreprise (5,8 fois l'EBIT avec, 5,6 sans). Le haut de cycle est écrit partout dans la fiche. Étage 1 : VE/EBITDA identique au VE/EBIT (amortissements du siège seuls).",
+   "jugements": [
+    "« Frais du siège de 894 M$ sur neuf mois 2026 contre 778 M$ » : chiffre non retrouvé (lectures : frais généraux 826 M$ + 41 M$ d'amortissements ; perte du segment siège 947 contre 749 M$).",
+    "ROIC de 47 % : capital en part du groupe alors que l'EBIT est à 100 % ; 42,5 % avec les capitaux propres totaux (mi-cycle 11,6 % au lieu d'environ 13 %).",
+    "Scénario central à cinq ans à 15 $ de marge par baril, au-dessus des moyennes calculées par la fiche (12,3 et 13,5)."
+   ],
+   "non_verifie": "Marges 2019-2023, pairs, raffinerie de Houston."
+  }
+ ],
+ "notes_sur_100": "Les 25 fiches : les trois notes égalent le calcul des pondérations (fiches rapides : six piliers renormalisés, note_methode présent).",
+ "promotions": "ADBE (72 / 80), PAYX (79 / 60) et WFC (70 / 70) respectent la règle de repli et figurent dans la file ; aucune autre fiche des deux nuits n'atteint qualité ≥ 70 et valorisation ≥ 60. PAYX (valorisation 60) et WFC (qualité 70) sont pile au seuil et dépendent d'une note de pilier discutable. AEP : qualité 71 après l'analyse complète, 69 si le pilier 02 passait de 4,5 à 4.",
+ "classement": [
+  "KLIC : maillon semi-conducteurs → semi-equipement (data/classification_overrides.json et file).",
+  "CP : pays États-Unis → Canada dans la file (à corriger aussi dans scripts/build_queue.py, qui déduit le pays de la place).",
+  "LOPE : aucun maillon existant ne convient (éducation) ; proposition : créer un maillon education (SIC 8200-8299 : LOPE, GHC, LAUR, LRN…), hors du secteur électrification.",
+  "LYV : loisirs-voyage ou medias (comme TKO) ? À trancher par Emile.",
+  "ADMA : maillon biotech imparfait pour un fractionneur de plasma."
+ ],
+ "etage1_anomalies": [
+  "Dette financière mal captée (une seule tranche lue) : ORCL 7 199 contre 125 337 M$, RCL 10 138 contre 22 355, ADBE 3 497 contre 6 363, A 3 034 contre 3 949 ; LOPE : 108 M$ de « dette » qui sont des loyers. VE, VE/EBIT, dette nette/EBITDA et ROIC faux pour ces lignes.",
+  "Investissements : AEP, le script prend les rachats de centrales au lieu des investissements de construction (cash-flow libre +3,7 % au lieu de −5,7 %) ; autres compagnies d'électricité à revoir.",
+  "Douze mois en retard pour presque tout le maillon électricité (arrêtés au 2026-03-31 ou au 2026-06-30 ; XEL à 2019, DTE à 2018) : dépôts combinés maison mère et filiales.",
+  "Résultat d'exploitation : PPG (total des segments avant frais du siège, VE/EBIT 12,0 au lieu de 14,6) ; AROC sans résultat d'exploitation.",
+  "Amortissements : incorporels acquis non captés (AMD 267 M$ contre environ 3 Md$ ; KDP 108 contre 969 M$) ; VLO, amortissements du siège seuls (VE/EBITDA = VE/EBIT).",
+  "Périmètre : SPGI, exercice 2025 avec Mobility additionné à des cumuls retraités sans Mobility (EBIT 7 629 au lieu de 6 574 M$).",
+  "Éléments exceptionnels non signalés : WDC (plus-value Sandisk, PER 11,8), BA (cession, PER 16,8 et ROIC 29,9 %), MRK (recherche acquise, PER 142,6) ; le radar classe WDC en décote à tort.",
+  "Banques : chiffre d'affaires sans signification (WAL : croissance de 100 % qui alimente le radar, rang 2) ; cours / fonds propres, PER et rentabilité calculés actions de préférence comprises (WFC).",
+  "Trésorerie : titres non courants ignorés (AAPL, 80 Md$).",
+  "Nombre d'actions périmé après une émission : KDP (+4,9 % le 16 novembre), ORCL (+86,2 M en novembre).",
+  "Minoritaires et actions de préférence absents de la valeur d'entreprise (KDP, BA, LYV, VLO).",
+  "CP : comptes en dollars canadiens, aucun ratio de valorisation (actions ordinaires, pas d'ADR : conversion au change du jour possible) ; « mc » en dollars US alors que « cur » = CAD.",
+  "Aucune capitalisation aberrante trouvée dans l'étage 1 pour les 25 valeurs : pas d'ajout « actions_par_titre » ni « exclu »."
+ ],
+ "recurrents": [
+  {
+   "erreur": "Champ n.cap de data/analyses.json rempli en Md$ au lieu de Md€ (16 fiches sur 25 : AEP, SPGI, AAPL, A, CP, WDC, AMD, BA, KDP, LYV, MRK, NSC, ORCL, PPG, RCL, VLO)",
+   "occurrences": 1,
+   "nuits": [
+    "2026-12-09",
+    "2026-12-10"
+   ],
+   "corrige": true,
+   "consigne": "Dans les passes de nuit : « n.cap = capitalisation en M$ / 1 000 / taux EUR/USD de data/fx.json, arrondi ; écrire le taux dans le calcul “Capitalisation” »."
+  },
+  {
+   "erreur": "Base du PER repris dans n.per non homogène : ajusté ou retraité (AMD 64,5 ; ORCL 11,7 ; MRK 15,6) contre comptable ailleurs (KDP, LYV, WDC retraité de la plus-value)",
+   "occurrences": 1,
+   "corrige": false,
+   "consigne": "« n.per = PER comptable sur douze mois (cours / BPA dilué) ; si un élément exceptionnel le rend non représentatif, mettre le PER retraité et ajouter n.per_base = “ajusté” ou “retraité” »."
+  },
+  {
+   "erreur": "Événements postérieurs au dernier 10-Q non recherchés (KDP : augmentation de capital du 16 novembre ; ORCL : émission d'actions comptée dans la capitalisation mais pas dans la dette nette)",
+   "occurrences": 1,
+   "corrige": true,
+   "consigne": "« Avant de calculer la capitalisation, lister les 8-K, 424B et S-3 déposés depuis le dernier 10-Q ; capitalisation et dette nette à la même date »."
+  },
+  {
+   "erreur": "Mélange de périodes ou de fenêtres : bilan du dernier trimestre rapporté à l'EBITDA du dernier exercice (ORCL), plus-values de l'exercice entier retirées d'un résultat de douze mois glissants (BA), part de l'exercice calculée avec le taux des neuf mois (LOPE)",
+   "occurrences": 1,
+   "corrige": "en partie",
+   "consigne": "« Numérateur et dénominateur d'un ratio sur la même fenêtre de douze mois ; tout retraitement est recalculé sur cette fenêtre »."
+  },
+  {
+   "erreur": "EBITDA ou résultat « ajusté » de la société repris sans lire le rapprochement (AROC : plus-values de cessions dans l'EBITDA ajusté)",
+   "occurrences": 1,
+   "corrige": true,
+   "consigne": "« Lire le rapprochement résultat net → EBITDA ajusté ; donner aussi le multiple hors éléments ponctuels »."
+  },
+  {
+   "erreur": "Multiples des scénarios à douze mois qui ne redonnent pas les fourchettes de cours écrites (AEP, SPGI, AAPL)",
+   "occurrences": 1,
+   "corrige": "AEP seulement",
+   "consigne": "« Vérifier par script que multiple × bénéfice = cours annoncé dans chaque scénario »."
+  },
+  {
+   "erreur": "Mentions périmées « étage 1 absent / pas de médiane de maillon » (AAPL, SPGI, AMD, PPG, RCL) et points « à vérifier » que la source primaire permettait de lever (pages de garde, amortissements)",
+   "occurrences": 1,
+   "corrige": "en partie",
+   "consigne": "« L'étage 1 existe : citer la médiane du maillon de data/sectors.json ; trouver l'adresse du dépôt par recherche web plutôt que la construire (les adresses construites sont refusées) »."
+  },
+  {
+   "erreur": "Rendement à cinq ans pondéré calculé de deux façons (valeur pondérée chez WDC, moyenne pondérée des rendements ailleurs)",
+   "occurrences": 1,
+   "corrige": false,
+   "consigne": "« Rendement pondéré = moyenne des rendements annualisés des trois scénarios, pondérée par les probabilités » (à écrire dans methode/04)."
+  },
+  {
+   "erreur": "Pilier 13 ou 15 noté sans donnée de consensus, ou pilier 15 noté 3 malgré une espérance très inférieure à 10 % par an (AMD, MRK, LOPE, AEP)",
+   "occurrences": 1,
+   "corrige": false,
+   "consigne": "Jugement : non réécrit. Proposition : barème chiffré du pilier 15 dans le référentiel (par exemple moins de 3 % par an = 2 au plus)."
+  }
+ ],
+ "note_recurrents": "Premier contrôle : aucune comparaison possible avec une nuit précédente. Les erreurs ci-dessus sont vues sur les deux nuits contrôlées d'un coup ; elles compteront pour la règle des trois occurrences à partir de demain.",
+ "limites": "L'API XBRL data.sec.gov et les adresses construites à la main ont été refusées à WebFetch : relecture faite dans les documents eux-mêmes. Les blocs FICHE du projet claude.ai n'ont été alignés que là où ils reprenaient un passage corrigé. Passe santé du 2026-12-08 (ABT, BDX, MDT, SYK, EL.PA, SHL.DE atteignent qualité ≥ 70 et valorisation ≥ 60 en notes rapides) : antérieure à la fenêtre, non contrôlée ni promue ; à décider par Emile.",
+ "reste": []
+}
