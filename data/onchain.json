@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Généré par scripts/fetch_onchain.py (mempool.space, blockstream.info). Soldes confirmés.",
  "entities": {
   "tether": {
@@ -30,6 +30,11 @@
      "d": "2026-12-09",
      "btc": 96932.407,
      "tx": 196
+    },
+    {
+     "d": "2026-12-10",
+     "btc": 96932.407,
+     "tx": 196
     }
    ]
   },
@@ -52,6 +57,11 @@
     },
     {
      "d": "2026-12-09",
+     "btc": 94643.4883,
+     "tx": 184
+    },
+    {
+     "d": "2026-12-10",
      "btc": 94643.4883,
      "tx": 184
     }
