@@ -19,6 +19,10 @@ Ce n'est pas une recommandation : la note dit seulement où regarder en premier.
       types et > PIEGE_RATIO × cette moyenne : haut de cycle ; ou résultat douze mois < PIEGE_CHUTE × résultat du
       dernier exercice, ou chiffre d'affaires en baisse de plus de 10 % sur un an : bénéfices en chute).
   Maillons de moins de MIN_PAIRS sociétés : rangs calculés dans le secteur.
+  PETITES CAPITALISATIONS (champ petite de us.json, sous 2 Md$) : classées contre les sociétés de référence de leur
+      maillon (les petites ne servent jamais de comparaison), et écartées du choix (champ exclu) sauf si : bénéfice net
+      positif au moins 2 des 3 derniers exercices, cash-flow libre positif au moins 2 des 3 derniers exercices,
+      dilution annuelle ≤ SMALL_DIL % (la liquidité minimale est filtrée dans fundamentals_us.py).
 """
 import json
 import statistics
@@ -38,6 +42,7 @@ QUAL = [("roic", +1), ("mop", +1), ("mop_sd", -1), ("g3", +1), ("nd_ebitda", -1)
 QUAL_FIN = [("roe", +1), ("g3", +1), ("mop_sd", -1)]
 CHEAP = [("pe", -1), ("ev_ebit", -1), ("fcf_y", +1)]
 CHEAP_FIN = [("pe", -1), ("pb", -1)]
+SMALL_DIL = 3.0          # petite capitalisation : dilution annuelle maximale, en %
 
 
 def pct_rank(vals, x, sign):
@@ -60,15 +65,19 @@ def main():
     ser = json.loads((DATA / "fundamentals" / "us_series.json").read_text(encoding="utf-8"))["t"]
     rows = [r for r in us["rows"] if r.get("maillon")]
     groups = {}
-    for r in rows:
-        groups.setdefault(r["maillon"], []).append(r)
     by_sector = {}
     for r in rows:
+        if r.get("petite"):
+            continue  # les petites capitalisations ne servent pas de comparaison
+        groups.setdefault(r["maillon"], []).append(r)
         by_sector.setdefault(r["secteur"], []).append(r)
     out = []
     for r in rows:
-        peers = groups[r["maillon"]] if len(groups[r["maillon"]]) >= MIN_PAIRS else by_sector[r["secteur"]]
+        g = groups.get(r["maillon"], [])
+        peers = g if len(g) >= MIN_PAIRS else by_sector.get(r["secteur"], [])
         peers = [p for p in peers if p["fin"] == r["fin"]]
+        if r.get("petite"):
+            peers = peers + [r]  # la société elle-même rejoint ses comparables pour le calcul de son rang
         q_def, c_def = (QUAL_FIN, CHEAP_FIN) if r["fin"] else (QUAL, CHEAP)
         nd = r.get("nd_ebitda")
         qs = []
@@ -115,22 +124,33 @@ def main():
             if r.get("g1") is not None and r["g1"] < -10:
                 piege.append(f"chiffre d'affaires en baisse de {-r['g1']:.0f} % sur un an")
         note = 100 * qual * dec + sig
+        exclu = []
+        if r.get("petite"):
+            rn3 = [x for x in (s.get("rn") or [])[-3:] if x is not None]
+            fcf3 = [x for x in (s.get("fcf") or [])[-3:] if x is not None]
+            if sum(1 for x in rn3 if x > 0) < 2:
+                exclu.append("bénéfice net positif moins de 2 des 3 derniers exercices")
+            if sum(1 for x in fcf3 if x > 0) < 2:
+                exclu.append("cash-flow libre positif moins de 2 des 3 derniers exercices")
+            if r.get("dil") is not None and r["dil"] > SMALL_DIL:
+                exclu.append(f"dilution de {r['dil']:.1f} % par an")
         head = [f"qualité {qual * 100:.0f}/100 dans son maillon", f"décote {dec * 100:.0f}/100"]
         if r.get("pe") and r.get("pe_med10"):
             head.append(f"PER {r['pe']:.0f} contre {r['pe_med10']:.0f} en médiane sur 10 ans")
         out.append({"tk": r["tk"], "name": r["name"], "exch": r.get("exch"), "secteur": r["secteur"], "maillon": r["maillon"],
                     "mc": r.get("mc"), "score": round(note, 1), "qualite": round(qual * 100), "decote": round(dec * 100),
-                    "signaux": round(sig), "piege": piege or None, "why": " ; ".join(head + why)})
+                    "signaux": round(sig), "piege": piege or None, "petite": True if r.get("petite") else None,
+                    "exclu": exclu or None, "why": " ; ".join((["petite capitalisation"] if r.get("petite") else []) + head + why)})
     out.sort(key=lambda x: -x["score"])
     for i, x in enumerate(out, 1):
         x["rang"] = i
     head = {"updated": date.today().isoformat(),
             "note": ("Radar : note = 100 × qualité × décote + signaux ; paramètres et définitions en tête de scripts/radar.py. "
-                     "Rangs à l'intérieur du maillon. piege = raisons de se méfier d'un PER bas. Analyses, pas des "
+                     "Rangs à l'intérieur du maillon, contre les sociétés de référence (≥ 2 Md$). petite = petite capitalisation ; exclu = raisons qui l'écartent du choix. piege = raisons de se méfier d'un PER bas. Analyses, pas des "
                      "recommandations."),
             "params": {"MIN_PAIRS": MIN_PAIRS, "DD_SEUIL": DD_SEUIL, "SIG_DD": SIG_DD, "ACC_PTS": ACC_PTS, "SIG_ACC": SIG_ACC,
                        "MARGE_PTS": MARGE_PTS, "SIG_MARGE": SIG_MARGE, "PIEGE_SD": PIEGE_SD, "PIEGE_RATIO": PIEGE_RATIO,
-                       "PIEGE_CHUTE": PIEGE_CHUTE, "QUAL": QUAL, "QUAL_FIN": QUAL_FIN, "CHEAP": CHEAP, "CHEAP_FIN": CHEAP_FIN}}
+                       "PIEGE_CHUTE": PIEGE_CHUTE, "SMALL_DIL": SMALL_DIL, "QUAL": QUAL, "QUAL_FIN": QUAL_FIN, "CHEAP": CHEAP, "CHEAP_FIN": CHEAP_FIN}}
     body = ",\n".join(json.dumps({k: v for k, v in x.items() if v is not None}, ensure_ascii=False, separators=(",", ":"))
                       for x in out)
     (DATA / "radar.json").write_text("{" + json.dumps(head, ensure_ascii=False)[1:-1] + ',"rows":[\n' + body + "\n]}\n",

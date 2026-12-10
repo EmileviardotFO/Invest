@@ -15,7 +15,11 @@ Règles :
 - secteurs entrelacés : chaque tour donne un élément à chaque secteur, pour que tous reçoivent leurs leaders ;
 - priority = ordre de passage, le plus petit d'abord ; il suit le rythme d'une passe (1 complète puis 6 rapides) ;
 - complément automatique quand il reste moins de MIN_TODO éléments « todo » ; reconstruction de l'ordre des « todo »
-  la première fois que le radar existe (ou avec --rebuild).
+  la première fois que le radar existe (ou avec --rebuild) ;
+- petites capitalisations (sous 2 Md$, champ petite du radar) : jamais « leader » ; elles ont leur propre quota, environ
+  un tiers des places du radar (SMALL_SHARE), insérées une sur trois parmi les lignes radar ; une petite capitalisation
+  « exclu » par le radar (bénéfice, cash-flow, dilution) n'entre jamais dans la file. Le quota est tenu à chaque passage,
+  même quand la file est assez remplie.
 """
 import json
 import sys
@@ -36,6 +40,7 @@ EMILE = [  # demandes d'Emile, en tête de file si la fiche n'est pas déjà com
     {"symbol": "PRY.MI", "name": "Prysmian S.p.A.", "place": "Euronext Milan", "pays": "Italie", "secteur": "electrification",
      "maillon": "equipement-electrique", "type": "complete", "reason": "Demande d'Emile : fiche complète"},
 ]
+SMALL_SHARE = 1 / 3      # part des lignes radar « todo » réservée aux petites capitalisations
 SECTOR_ORDER = ["tech", "electrification", "sante", "finance", "logiciels", "energie", "defense", "luxe", "alimentation",
                 "mines", "services-publics", "telecoms-medias", "immobilier"]
 PAYS = {"United States": "États-Unis", "Ireland": "Irlande", "United Kingdom": "Royaume-Uni", "Switzerland": "Suisse",
@@ -81,8 +86,8 @@ def candidates_sec(classify):
         return []
     out = []
     for r in us["rows"]:
-        if r.get("mc") is None or not r.get("maillon"):
-            continue
+        if r.get("mc") is None or not r.get("maillon") or r.get("petite"):
+            continue  # une petite capitalisation n'est jamais « leader » : elle passe par le radar
         out.append({"symbol": r["tk"], "name": r["name"], "place": r.get("exch") or "NYSE ou Nasdaq",
                     "pays": "États-Unis", "secteur": r["secteur"], "maillon": r["maillon"], "mc": r["mc"]})
     return out
@@ -143,6 +148,63 @@ def rank_within_sector(items):
     return out
 
 
+def radar_item(r):
+    it = {"symbol": r["tk"], "name": r["name"], "place": r.get("exch") or "NYSE ou Nasdaq", "pays": "États-Unis",
+          "secteur": r["secteur"], "maillon": r["maillon"], "type": "rapide", "source": "radar",
+          "reason": "Radar : " + (r.get("why") or f"note {r.get('score')}")}
+    if r.get("petite"):
+        it["petite"] = True
+    return it
+
+
+def ensure_small(items, radar, excluded, today):
+    """Tient le quota des petites capitalisations parmi les lignes radar « todo », sans toucher au reste."""
+    if not radar:
+        return 0
+    todo = sorted([i for i in items if i.get("status") == "todo"], key=lambda i: i.get("priority", 0))
+    big = [i for i in todo if i.get("source") == "radar" and not i.get("petite")]
+    small_n = sum(1 for i in todo if i.get("petite"))
+    need = round(len(big) * SMALL_SHARE / (1 - SMALL_SHARE)) - small_n
+    if need <= 0:
+        return 0
+    present = {i["symbol"] for i in items}
+    per_sector = {}
+    for r in sorted(radar.get("rows", []), key=lambda r: -(r.get("score") or 0)):
+        if not r.get("petite") or r.get("exclu") or r.get("piege") or r["tk"] in present or excluded(r["tk"]):
+            continue
+        per_sector.setdefault(r["secteur"], []).append(radar_item(r))
+    picks = interleave(per_sector)[:need]
+    if not picks:
+        return 0
+    order, seen_big = [], 0
+    for i in todo:
+        order.append(i)
+        if i.get("source") == "radar" and not i.get("petite"):
+            seen_big += 1
+            if seen_big % 2 == 0 and picks:
+                order.append(dict(picks.pop(0), added=today, status="todo", started=None, done=None))
+    for p in picks:
+        order.append(dict(p, added=today, status="todo", started=None, done=None))
+    base = max([i.get("priority", 0) for i in items if i.get("status") != "todo"] + [0])
+    for k, i in enumerate(order, 1):
+        i["priority"] = base + k
+    added = [i for i in order if i not in todo]
+    items[:] = [i for i in items if i.get("status") != "todo"] + order
+    return len(added)
+
+
+def write_queue(kept, source_note, today):
+    out_note = ("File des analyses profondes (étage 2). priority = ordre de passage, le plus petit d'abord ; une passe prend "
+                "la première « complete » et les six premières « rapide » encore « todo », les passe « en_cours » (started) "
+                "puis « fait » (done). source : emile (demande), leader (3 premiers du maillon en complète, 4e à 10e en "
+                "rapide), radar (meilleures notes de data/radar.json ; petite = petite capitalisation, environ un tiers "
+                "des lignes radar). Construite par scripts/build_queue.py, qui n'efface jamais une ligne. Dernière "
+                f"construction : {source_note}.")
+    kept.sort(key=lambda i: i.get("priority", 0))
+    OUT.write_text("{\n" + f'"updated": {json.dumps(today)},\n"note": {json.dumps(out_note, ensure_ascii=False)},\n'
+                   + '"items": [\n' + ",\n".join(json.dumps(i, ensure_ascii=False) for i in kept) + "\n]\n}\n", encoding="utf-8")
+
+
 def main():
     today = date.today().isoformat()
     rebuild = "--rebuild" in sys.argv
@@ -163,7 +225,12 @@ def main():
     present = {i["symbol"] for i in kept}
     todo_n = sum(1 for i in kept if i.get("status") == "todo")
     if todo_n >= MIN_TODO and not rebuild:
-        print(f"File : {todo_n} éléments à faire, rien à ajouter")
+        n = ensure_small(items, radar, excluded, today)
+        if n:
+            write_queue(items, "quota des petites capitalisations", today)
+            print(f"File : {todo_n} éléments à faire ; {n} petites capitalisations ajoutées")
+        else:
+            print(f"File : {todo_n} éléments à faire, rien à ajouter")
         return
 
     cands = candidates_sec(classify)
@@ -206,14 +273,17 @@ def main():
         taken = {c["symbol"] for c in comp_list + rap_list} | present
         rows = sorted(radar.get("rows", []), key=lambda r: -(r.get("score") or 0))
         per_sector = {}
+        small_sector = {}
         for r in rows:
-            if r["tk"] in taken or excluded(r["tk"]) or r.get("piege"):
+            if r["tk"] in taken or excluded(r["tk"]) or r.get("piege") or r.get("exclu"):
                 continue
-            per_sector.setdefault(r["secteur"], []).append({
-                "symbol": r["tk"], "name": r["name"], "place": r.get("exch") or "NYSE ou Nasdaq", "pays": "États-Unis",
-                "secteur": r["secteur"], "maillon": r["maillon"], "type": "rapide", "source": "radar",
-                "reason": "Radar : " + (r.get("why") or f"note {r.get('score')}")})
-        radar_list = interleave(per_sector)
+            (small_sector if r.get("petite") else per_sector).setdefault(r["secteur"], []).append(radar_item(r))
+        big_l, small_l = interleave(per_sector), interleave(small_sector)
+        while big_l or small_l:  # deux lignes de référence, puis une petite capitalisation
+            radar_list += big_l[:2]
+            big_l = big_l[2:]
+            if small_l:
+                radar_list.append(small_l.pop(0))
     # mélange rapide : moitié couverture, moitié radar
     mixed, a, b = [], list(rap_list), list(radar_list)
     while a or b:
@@ -236,10 +306,13 @@ def main():
             added.append((base + k * 7 + 2 + j, it))
     for prio, it in added:
         old = old_todo.get(it["symbol"], {})
-        kept.append({"symbol": it["symbol"], "name": it["name"], "place": it["place"], "pays": it["pays"],
-                     "secteur": it["secteur"], "maillon": it["maillon"], "type": it["type"], "source": it["source"],
-                     "priority": prio, "reason": it["reason"], "added": old.get("added", today), "status": "todo",
-                     "started": None, "done": None})
+        row = {"symbol": it["symbol"], "name": it["name"], "place": it["place"], "pays": it["pays"],
+               "secteur": it["secteur"], "maillon": it["maillon"], "type": it["type"], "source": it["source"],
+               "priority": prio, "reason": it["reason"], "added": old.get("added", today), "status": "todo",
+               "started": None, "done": None}
+        if it.get("petite"):
+            row["petite"] = True
+        kept.append(row)
     kept.sort(key=lambda i: i.get("priority", 0))
     out = {
         "updated": today,

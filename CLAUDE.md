@@ -252,7 +252,8 @@ qui prennent la suite de `data/queue.json`. Revue le dimanche 21 h 19 ; extensio
   mois glissants (dernier exercice + cumul 10-Q − même cumul un an plus tôt), calcule PER, VE/EBIT, VE/EBITDA, rendement
   du cash-flow libre, dette nette/EBITDA, marges, ROIC, croissance 1/3/5 ans, stabilité de marge, dilution, distribution ;
   financières (SIC 6000-6499) : cours/fonds propres, rentabilité des fonds propres, PER, pas de VE. Paramètres en tête du
-  script (`MIN_MCAP` = 2 Md$, `MIN_YEARS` = 3, `YEARS` = 10). User-Agent SEC : **secret `SEC_USER_AGENT` uniquement**,
+  script (`MIN_MCAP` = 300 M$ depuis le 2026-12-10, `REF_MCAP` = 2 Md$, `MIN_ADV_SMALL` = 1 M$/jour, `MIN_YEARS` = 3,
+  `YEARS` = 10). User-Agent SEC : **secret `SEC_USER_AGENT` uniquement**,
   jamais dans le code (le workflow s'arrête avec un message clair s'il manque).
   Cours : Yahoo via yfinance, clôtures seulement (quotidiennes sur 1 an, mensuelles sur 11 ans pour l'historique) ;
   actions en circulation : `dei:EntityCommonStockSharesOutstanding` (repli : actions diluées du dernier trimestre si
@@ -277,6 +278,18 @@ qui prennent la suite de `data/queue.json`. Revue le dimanche 21 h 19 ; extensio
   complète quand il reste moins de 120 « todo » ; reconstruit l'ordre des « todo » la première fois que le radar existe.
   Tant que l'étage 1 n'a pas tourné, la file vient du catalogue de la page Marchés (valeurs américaines, capitalisation
   Yahoo pour le seul classement). Les passes mettent `status`, `started`, `done` à jour et poussent le fichier.
+- **Petites capitalisations (300 M$ à 2 Md$), décision d'Emile du 2026-12-10** : c'est là que les écarts de prix sont les
+  plus fréquents (peu d'analystes), mais aussi les pièges. Règles : `petite: true` dans `us.json` ; il faut des échanges
+  quotidiens moyens d'au moins 1 M$ sur 3 mois (`adv`, en M$) ; elles ne servent jamais de comparaison (médianes de
+  `sectors.json` et rangs du radar = sociétés de référence ≥ 2 Md$, `n_petites` compte les autres) ; le radar les écarte
+  (`exclu`) sans bénéfice net positif au moins 2 des 3 derniers exercices, sans cash-flow libre positif au moins 2 des 3,
+  ou avec une dilution de plus de 3 % par an ; jamais « leader » ; dans la file, environ un tiers des lignes radar
+  (`petite: true`, `SMALL_SHARE` de `build_queue.py`), quota tenu à chaque passage du workflow.
+  **Fiche d'une petite capitalisation (passes de nuit et contrôle du matin)** : écrire « petite capitalisation » dans la
+  fiche ; dire si la valeur est disponible chez Trade Republic (recherche du nom ou de l'ISIN sur traderepublic.com ;
+  si l'on ne peut pas le vérifier, écrire « disponibilité Trade Republic : à vérifier ») ; vérifier en plus : actionnaire
+  de contrôle, dépendance à un client ou à un produit, financement des 24 prochains mois, émissions d'actions récentes,
+  qualité de l'auditeur et retards de dépôt à la SEC.
 
 ## Charte (reprise de Salmon Outlook)
 

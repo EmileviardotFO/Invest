@@ -29,7 +29,9 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 
 # ---------------------------------------------------------------- paramètres (un seul endroit)
-MIN_MCAP = 2e9           # univers : capitalisation minimale en dollars
+MIN_MCAP = 3e8           # univers : capitalisation minimale en dollars (petites capitalisations incluses depuis le 2026-12-10)
+REF_MCAP = 2e9           # au-dessus : sociétés de référence (médianes des maillons) ; en dessous : « petite capitalisation »
+MIN_ADV_SMALL = 1e6      # petite capitalisation : échanges quotidiens moyens minimaux sur 3 mois, en dollars (liquidité)
 MIN_YEARS = 3            # univers : nombre minimal d'exercices annuels avec chiffre d'affaires ou résultat
 YEARS = 10               # profondeur des séries et de l'historique sectoriel
 EXCHANGES = {"NYSE", "Nasdaq", "CBOE"}
@@ -592,13 +594,18 @@ def yahoo_prices(tickers):
         if df is None or df.empty:
             continue
         close = df["Close"]
+        vol = df["Volume"] if "Volume" in df else None
         for tk in batch:
             if tk not in close:
                 continue
             s = close[tk].dropna()
             if s.empty:
                 continue
-            out[tk] = {"last": float(s.iloc[-1]), "d": s.index[-1].date().isoformat(), "hi52": float(s.max())}
+            adv = None
+            if vol is not None and tk in vol:
+                dv = (close[tk] * vol[tk]).dropna().tail(63)
+                adv = float(dv.mean()) if not dv.empty else None
+            out[tk] = {"last": float(s.iloc[-1]), "d": s.index[-1].date().isoformat(), "hi52": float(s.max()), "adv": adv}
         time.sleep(1)
     return out
 
@@ -795,9 +802,11 @@ def main():
         if meta[cik].get("fpi"):
             continue
         if sh and p["last"] * sh >= MIN_MCAP:
+            if p["last"] * sh < REF_MCAP and (p.get("adv") or 0) < MIN_ADV_SMALL:
+                continue  # petite capitalisation trop peu échangée
             keep.append(tk)
     yahoo_months(px, keep)
-    log(f"Univers (capitalisation ≥ {MIN_MCAP / 1e9:.0f} Md$) : {len(keep)} sociétés")
+    log(f"Univers (capitalisation ≥ {MIN_MCAP / 1e6:.0f} M$) : {len(keep)} sociétés")
 
     rows, series, hists, flagged = [], {}, {}, []
     for tk in keep:
@@ -809,6 +818,9 @@ def main():
             continue
         if r["mc"] is None or r["mc"] * 1e6 < MIN_MCAP:
             continue
+        r["petite"] = r["mc"] * 1e6 < REF_MCAP
+        p = px.get(tk) or {}
+        r["adv"] = r1(p["adv"] / 1e6, 2) if p.get("adv") else None  # échanges quotidiens moyens, M$
         f = sanity(r)
         if f:
             r["alerte"] = f
@@ -827,13 +839,18 @@ def main():
               {"updated": today, "note": "Séries annuelles (10 exercices au plus), millions dans la devise des comptes ; "
                "pe et ev_ebit = multiples à la clôture de chaque exercice (voir fundamentals_meta.json)."}, series)
 
+    ref_rows = [r for r in rows if not r.get("petite")]  # médianes : sociétés de référence (≥ REF_MCAP)
     sectors = {"updated": today,
-               "note": ("Médianes par secteur et par maillon des sociétés de data/fundamentals/us.json. hist = [année, "
+               "note": ("Médianes par secteur et par maillon des sociétés de référence de data/fundamentals/us.json (capitalisation ≥ 2 Md$ ; n_petites = petites capitalisations du groupe, hors médianes). hist = [année, "
                         "PER médian, nombre, VE/EBIT médian, nombre], calculés avec les résultats annuels et les cours de "
                         "clôture d'exercice des sociétés d'aujourd'hui (biais du survivant : les sociétés disparues "
                         "manquent). pe_hist / ev_ebit_hist = médiane des médianes annuelles passées ; prime_pe / prime_ev = "
                         "écart du niveau actuel à cet historique, en %. mc = capitalisation totale en Md$."),
-               "secteurs": aggregate(rows, hists, "secteur"), "maillons": aggregate(rows, hists, "maillon")}
+               "secteurs": aggregate(ref_rows, hists, "secteur"), "maillons": aggregate(ref_rows, hists, "maillon")}
+    for key, grp in (("secteur", sectors["secteurs"]), ("maillon", sectors["maillons"])):
+        for r in rows:
+            if r.get("petite") and r.get(key) in grp:
+                grp[r[key]]["n_petites"] = grp[r[key]].get("n_petites", 0) + 1
     for k, v in sectors["maillons"].items():
         v["nom"] = maillons[k]["nom"]
         v["secteur"] = maillons[k]["secteur"]
@@ -849,7 +866,7 @@ def main():
     by_sector = {}
     for r in rows:
         by_sector[r["secteur"]] = by_sector.get(r["secteur"], 0) + 1
-    metaj = {"updated": today, "parametres": {"MIN_MCAP": MIN_MCAP, "MIN_YEARS": MIN_YEARS, "YEARS": YEARS,
+    metaj = {"updated": today, "parametres": {"MIN_MCAP": MIN_MCAP, "REF_MCAP": REF_MCAP, "MIN_ADV_SMALL": MIN_ADV_SMALL, "MIN_YEARS": MIN_YEARS, "YEARS": YEARS,
                                               "EXCHANGES": sorted(EXCHANGES), "FIN_SIC": FIN_SIC,
                                               "TAX": [TAX_DEFAULT, TAX_MIN, TAX_MAX]},
              "sources": {"comptes": [URL_FACTS, URL_SUBS, URL_TICKERS],
