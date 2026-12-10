@@ -139,7 +139,7 @@
   [
    "Bénéfice par action douze mois",
    "−0,11 $ dilué (−0,11 $ de base)",
-   "−0,24 $ (2025) − 0,82 $ (neuf mois 2025) + 0,95 $ (neuf mois 2026). Le résultat part du groupe est diminué de la réévaluation des minoritaires rachetables à leur valeur de rachat : 550,8 M$ en 2025, environ 130 M$ sur neuf mois 2026 (353,2 M$ − 0,96 $ × 232,8 millions d'actions), 160 à 180 M$ visés en 2026."
+   "−0,24 $ (2025) − 0,82 $ (neuf mois 2025) + 0,95 $ (neuf mois 2026). Le résultat part du groupe est diminué de la réévaluation des minoritaires rachetables à leur valeur de rachat : 550,8 M$ en 2025, 130,4 M$ sur neuf mois 2026 (publié au communiqué du 3e trimestre ; 505,7 M$ sur neuf mois 2025), 160 à 180 M$ visés en 2026."
   ],
   [
    "PER douze mois",
@@ -365,5 +365,30 @@
   "Cours relevés par le pipeline Invest Outlook le 2026-12-08 (LYV, TKO) et le 2026-12-07 (UMG.AS)"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour les médias et le divertissement (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul."
+ "note_methode": "Passe rapide, sans couche sectorielle pour les médias et le divertissement (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs[4][2]",
+    "avant": "environ 130 M$ sur neuf mois 2026 (353,2 M$ − 0,96 $ × 232,8 millions d'actions)",
+    "apres": "130,4 M$ sur neuf mois 2026 (publié au communiqué du 3e trimestre ; 505,7 M$ sur neuf mois 2025)",
+    "source": "8-K pièce 99.1 du 2026-11-05"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "45 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "42 (Md€ : 45336 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Tous les chiffres clés exacts (8-K du 2026-11-05, 10-Q). Une estimation remplacée par le chiffre publié. VE/EBIT 57,0 contre 52,3 à l'étage 1 : la fiche rajoute les fonds des clients et les minoritaires, elle est la plus juste et l'écrit.",
+  "jugements": [
+   "Classement : LYV en loisirs-voyage (avec les croisiéristes) alors que TKO, même code SIC et pair retenu, est en medias ; à trancher.",
+   "Pilier 04 à 4 alors qu'un jury a jugé qu'une part de l'avantage est un monopole illégal.",
+   "« Environ 325 M$ » de part des minoritaires visée en 2026 : à relire, possible erreur (le communiqué dit +20 %, soit environ 234 M$)."
+  ],
+  "non_verifie": "10-K 2025 (646 M de billets, 460 salles), suite du procès après le 10-Q."
+ }
 }
