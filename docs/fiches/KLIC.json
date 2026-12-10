@@ -1,0 +1,375 @@
+{
+ "tk": "KLIC",
+ "name": "Kulicke and Soffa Industries, Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-10",
+ "type": "rapide",
+ "cours": 59.28,
+ "verdict": "à surveiller — piège possible : bénéfice de haut de cycle tiré par les machines classiques de câblage vendues en Chine (67 % du chiffre d'affaires) ; bon marché sur le bénéfice du moment (17 fois), au prix normal sur le bénéfice moyen du cycle (26 fois)",
+ "notes": {
+  "q": 61,
+  "p": 40,
+  "v": 60,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère éliminatoire déclenché. Pas de dette financière (aucune ligne d'emprunt au bilan du 3 octobre 2026 ; facilité Citibank de garanties bancaires jusqu'à 10 M$ acceptée le 17 septembre 2026), trésorerie et placements de 517,0 M$ : refinancement sans objet. Pas d'anomalie comptable relevée, mais deux signaux à suivre : créances clients passées de 183,5 à 425,2 M$ en un an (+132 % pour un chiffre d'affaires en hausse de 81 %), dont 32,6 % sur un seul client (Haoseng Industrial) et 22,2 % sur un second (Tianshui Huatian), sans provision pour créances douteuses signalée ; et conversion du résultat en cash de 27 % sur l'exercice 2026 (10-K 2026).",
+ "structurel": "Mixte, avec piège possible. La chute du cours (−56 % depuis le plus haut de 52 semaines, 133,81 $ en clôture, début juillet 2026 d'après la presse, date à confirmer) est d'abord celle du secteur : sur la même période, notre pipeline mesure −55 % pour Applied Materials, −58 % pour BE Semiconductor, −66 % pour Amkor et −44 % pour Nvidia. Les comptes, eux, n'ont pas baissé : chiffre d'affaires du 4e trimestre de 410,3 M$ (+131 %), carnet de 720,3 M$ (contre 245,3 M$), prévision de 410 M$ ± 20 M$ pour le trimestre à fin décembre. Mais le bénéfice est de haut de cycle : la croissance vient à 90 % des machines de câblage par boule (ball bonders, +162 %, 768 M$), vendues surtout en Chine, comme en 2021-2022 (CA 1 518 puis 1 504 M$, avant une rechute à 742 M$ en 2023 et une perte d'exploitation de 92 M$ en 2024). La direction dit elle-même que la visibilité du second semestre de l'exercice 2027 « n'est pas aussi bonne ». Le cours ne rejette donc pas une baisse des fondamentaux qui n'a pas eu lieu : il anticipe la fin du cycle.",
+ "these": "Fabricant d'équipements d'assemblage de puces, société de Pennsylvanie dirigée depuis Singapour. Le titre vaut 59,28 $ (clôture du 9 décembre 2026), 17,3 fois le bénéfice comptable de l'exercice 2026 clos le 3 octobre (3,42 $), 15,0 fois l'ajusté (3,95 $), 10,0 fois la prévision comptable du trimestre en cours annualisée, contre 30,2 fois en médiane des équipementiers (data/sectors.json). Ce bon marché est trompeur : sur le bénéfice moyen des dix derniers exercices (2,28 $ par action au nombre d'actions actuel), le titre vaut 26 fois. Ce que le prix contient : un retour vers un bénéfice de milieu de cycle, avec en option la montée du câblage par thermocompression sans flux (TCB, 150 à 200 M$ visés pour l'exercice 2027, mais segment en perte de 38,4 M$ en 2026). Bilan sans dette, 517 M$ de trésorerie (16 % de la capitalisation), dividende de 1,4 %.",
+ "histoire": "Société fondée en 1951 à Philadelphie (présentation de la société, date à vérifier dans un document officiel), immatriculée en Pennsylvanie, siège opérationnel à Singapour. Exercice décalé de 52 ou 53 semaines, clos le samedi le plus proche du 30 septembre : l'exercice 2026 s'est clos le 3 octobre 2026 ; le 1er trimestre de l'exercice 2027 se clôt le 2 janvier 2027. Cinq segments publiés : câblage par boule (Ball Bonding, 64,9 % du CA 2026), câblage par coin (Wedge Bonding, 8,6 %), solutions avancées (thermocompression, assemblage de puces à plat, dispense, 9,5 %), consommables, pièces et services (APS, 12,8 %), autres (4,2 %). Usines : Singapour (machines de câblage, APAMA, APTURA), Pays-Bas et Singapour (solutions hybrides), Taïwan (dispense), Chine (lames de découpe, capillaires) ; extension de Singapour entrée en production au 1er trimestre de l'exercice 2027, capable de soutenir près de 500 M$ de chiffre d'affaires annuel (conférence du 2026-11-19). Exercice 2025 : arrêt de l'activité d'équipements d'assemblage électronique (EA), avec un gain de 76,0 M$ (dont 71,1 M$ de remboursement d'un projet annulé), 39,8 M$ de dépréciations et 31,5 M$ de dépréciation de stocks. Président-directeur général : Rajeev Talluri ; directeur financier : Lester Wong (conférence du 2026-11-19). Symbole KLIC au Nasdaq, CIK 56978 à la SEC.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Maillon équipements, spécialité assemblage (« back-end ») : les machines de câblage par boule ont fait 768,0 M$ de chiffre d'affaires et 303,6 M$ de résultat d'exploitation de segment en 2026 (10-K 2026), soit une marge de segment de 39,5 % (notre calcul)",
+    "Présent sur l'assemblage avancé, où va la croissance : TCB sans flux en production de masse (base installée de 204 machines selon la direction), premières machines TCB sur panneau livrées à deux clients taïwanais (conférence du 2026-11-19)",
+    "Le câblage n'est pas condamné : un grand client mémoire revient au câblage pour ses prochaines puces LPDDR (conférence du 2026-11-19) ; hausse de 57,2 M$ des volumes de câblage par boule en mémoire en 2026 (10-K)"
+   ],
+   "contre": [
+    "Dépendance à la Chine : 795,4 M$ de chiffre d'affaires expédié en Chine, 67,2 % du total 2026 (53,5 % des ventes à des clients dont le siège est en Chine en 2025, 56,3 % en 2026) ; le 10-K signale que les aides publiques chinoises font baisser les prix locaux",
+    "Remplaçable sur le cœur de gamme : le 10-K mentionne d'anciens salariés en Chine soupçonnés d'avoir transmis des secrets industriels à un concurrent direct",
+    "Sur l'assemblage avancé, le concurrent de référence est plus avancé : BE Semiconductor a déclaré plus de 215 systèmes de collage hybride en demande cumulée (communiqué du 2026-10-22), domaine où K&S est absent en production"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Marge brute de 48,4 % en 2026 contre 42,5 % en 2025 ; la direction la dit supérieure à celle de 2021 grâce aux coûts et au mix, et vise 48,5 % ± 1 point au trimestre à fin décembre",
+    "Rendement des capitaux investis d'environ 33 % en 2026 (notre calcul) et marge d'exploitation de 21,2 % au 4e trimestre, au-dessus de la médiane du maillon (17,5 %)",
+    "Base installée et consommables : le segment APS (outils de câblage, pièces, services) a fait 151,0 M$ à 50,9 % de marge brute et dégage un résultat positif chaque année (49,0 / 44,4 / 50,2 M$ de 2024 à 2026)"
+   ],
+   "contre": [
+    "L'avantage ne se voit qu'en haut de cycle : marge d'exploitation moyenne de 15,3 % sur dix ans, de −13 % (2024) à 31 % (2022) (notre calcul sur les comptes annuels)",
+    "Solutions avancées en perte : −38,4 M$ de résultat de segment en 2026, −155,4 M$ en 2024, et marge brute tombée de 58,0 % à 44,4 % : l'activité qui doit porter la thèse ne gagne pas encore d'argent",
+    "Pression sur les prix en Chine soulignée par le 10-K 2026 (aides publiques aux fabricants locaux)"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Intensité capitalistique très faible : 21,8 M$ d'investissements pour 1 182,9 M$ de chiffre d'affaires, soit 1,8 % (10-K 2026)",
+    "Visibilité à court terme : carnet de 720,3 M$ au 3 octobre 2026 (245,3 M$ un an plus tôt), 1,8 trimestre de chiffre d'affaires au rythme du 4e trimestre ; taux d'utilisation des clients d'environ 90 % (93 % en Chine) selon la direction",
+    "Part récurrente : APS 12,8 % du CA 2026, en hausse de 17,2 % (pièces et services +14,8 M$)"
+   ],
+   "contre": [
+    "Ventes ponctuelles de machines à 87 % : chiffre d'affaires de 1 504 M$ (2022) à 742 M$ (2023), puis 654 M$ (2025), avant 1 183 M$ (2026)",
+    "Visibilité courte : « le second semestre, la visibilité n'est pas aussi bonne » (directeur financier, 2026-11-19) ; engagements d'achat de stocks de 608,7 M$ dont 607,2 M$ à moins d'un an",
+    "Concentration : dix premiers clients 64,5 % du CA 2026 (54,8 % en 2025), Haoseng Industrial 16,1 %, Tianshui Huatian Technology 13,5 % (12,0 % en 2025)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Aucune dette financière ; trésorerie et placements à court terme de 517,0 M$ au 3 octobre 2026 ; dette nette / EBITDA de −2,1 fois (notre calcul, loyers compris)",
+    "Écart comptable / ajusté modéré et expliqué : 28,3 M$ sur l'exercice 2026, dont 26,9 M$ de rémunération en actions (2,3 % du CA) ; pas de plus-value ponctuelle dans le résultat 2026 (le gain de 76,0 M$ de l'arrêt d'EA est en 2025)",
+    "Nombre d'actions diluées en baisse : 72,1 millions (2017) à 53,4 millions (2026), rachats de 97,1 M$ (2025) et 150,8 M$ (2024) ; 223,3 M$ d'autorisation restante"
+   ],
+   "contre": [
+    "Conversion en cash faible : cash-flow libre de 50,2 M$ pour un résultat net de 182,6 M$ (27 %), à cause de 241,8 M$ de hausse des créances et 87,5 M$ de hausse des stocks (10-K 2026)",
+    "Créances clients de 425,2 M$, soit 131 jours de chiffre d'affaires annuel (environ 94 jours sur le 4e trimestre) ; 32,6 % sur Haoseng Industrial (environ 139 M$) et 22,2 % sur Tianshui Huatian",
+    "Avantage fiscal de Singapour expiré en janvier 2025 : taux d'impôt de 21,1 % en 2026 ; la règle mondiale de l'OCDE (pilier 2) est citée au 10-K, effet non chiffré"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "17,3 fois le bénéfice comptable 2026 et 12,4 fois l'EBIT en valeur d'entreprise, contre 30,2 et 28,1 fois en médiane des équipementiers de semi-conducteurs (data/sectors.json) et 36,6 et 32,3 fois dans le maillon semi-conducteurs où le classe le code SIC",
+    "10,0 fois la prévision comptable du trimestre en cours annualisée (1,48 $ × 4) ; 7,5 fois l'EBIT du 4e trimestre annualisé en valeur d'entreprise",
+    "Trésorerie de 9,78 $ par action, 16 % du cours ; 3,2 fois les capitaux propres (18,57 $ par action)"
+   ],
+   "contre": [
+    "Sur le bénéfice moyen des dix derniers exercices (121,9 M$ par an, 2,28 $ par action au nombre actuel), le titre vaut 26 fois : pas de décote une fois le cycle lissé",
+    "Rendement du cash-flow libre de 1,6 % en 2026 et de 4,1 % sur la moyenne des dix derniers exercices (128,4 M$)",
+    "Au pic de 2022, le titre a traité à environ 6 fois le bénéfice (série de l'étage 1), juste avant une chute du bénéfice de 87 % : un PER bas en haut de cycle n'est pas un signal d'achat dans ce métier"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Premier semestre de l'exercice 2027 couvert par le carnet (720,3 M$) et une prévision de 410 M$ ± 20 M$ au trimestre à fin décembre, au-dessus de la saisonnalité habituelle",
+    "Asymétrie à 12 mois d'environ 1,1 (favorable 84 $, défavorable 37 $) : le marché paie déjà une partie de la fin de cycle",
+    "Option TCB et assemblage avancé (150 à 200 M$ visés en 2027, plus du double des machines livrées en 2026) qui pourrait relever le bénéfice de milieu de cycle"
+   ],
+   "contre": [
+    "Rendement à cinq ans pondéré d'environ 0,2 % par an par notre calcul (favorable +9,7 %, central +0,8 %, défavorable −10,5 %, dividendes compris) : le cours actuel valorise déjà un bénéfice de milieu de cycle en hausse",
+    "Le défavorable n'est pas extrême : rechute du chiffre d'affaires vers 650-750 M$ comme en 2023-2025, avec une Chine qui investit moins ou achète local",
+    "Contrôles à l'export américains : le 10-K 2026 rappelle que certains produits d'assemblage avancé relèvent des règles américaines (EAR) et que le BIS continue de les étendre"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "3 135 M$",
+   "59,28 $ (clôture du 2026-12-09 relevée par notre pipeline) × 52 882 698 actions au 13 novembre 2026 (page de garde du 10-K 2026) = 3 134,9 M$."
+  ],
+  [
+   "Trésorerie nette",
+   "517,0 M$ (478,5 M$ après loyers)",
+   "Trésorerie 329,0 M$ + placements à court terme 188,0 M$ au 3 octobre 2026 (10-K) ; aucune dette financière. Dettes de loyers 38,5 M$ (6,6 courantes + 32,0 non courantes). Placement en titres de dette de 10,0 M$ non compté."
+  ],
+  [
+   "Valeur d'entreprise",
+   "2 618 M$ (2 656 M$ avec loyers)",
+   "3 134,9 − 517,0 = 2 617,9 M$ ; + 38,5 de loyers = 2 656,4 M$."
+  ],
+  [
+   "Bénéfice par action douze mois",
+   "3,42 $ comptable dilué ; 3,95 $ ajusté (non GAAP, société)",
+   "Exercice clos le 3 octobre 2026 = douze derniers mois. Écart ajusté : 26,9 M$ de rémunération en actions, 3,2 M$ de restructuration, 1,2 M$ d'amortissement d'incorporels, 0,9 M$ de dépréciation, −0,3 M$ de séquestre, −3,6 M$ d'effet fiscal (communiqué du 2026-11-18). Actions diluées moyennes 53,4 millions."
+  ],
+  [
+   "PER",
+   "17,3 fois comptable ; 15,0 fois ajusté ; 10,0 fois le trimestre en cours annualisé",
+   "59,28 / 3,42 = 17,33 ; 59,28 / 3,95 = 15,01 ; prévision du 1er trimestre de l'exercice 2027 : 1,48 $ comptable ± 10 % (1,65 $ ajusté), × 4 = 5,92 $ → 10,0 fois (9,0 fois ajusté). L'annualisation d'un trimestre de haut de cycle surestime le bénéfice normal."
+  ],
+  [
+   "PER sur bénéfice moyen du cycle",
+   "26,0 fois",
+   "Résultat net moyen des exercices 2017 à 2026 : 121,9 M$ (126, 57, 12, 52, 367, 434, 57, −69, 0, 183 M$, série de l'étage 1 tirée des 10-K) / 53,43 millions d'actions diluées = 2,28 $ ; 59,28 / 2,28 = 26,0."
+  ],
+  [
+   "EBIT et EBITDA de l'exercice",
+   "EBIT 211,8 M$ ; EBITDA 227,6 M$",
+   "Résultat d'exploitation 211,8 M$ (communiqué du 2026-11-18) + amortissements 15,8 M$ (tableau des flux du 10-K). Comprend −38,4 M$ de perte du segment Solutions avancées et 0,9 M$ de dépréciation."
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation",
+   "12,4 fois l'EBIT ; 11,5 fois l'EBITDA ; 7,5 fois l'EBIT du 4e trimestre annualisé",
+   "2 617,9 / 211,8 = 12,36 ; 2 617,9 / 227,6 = 11,50 ; 2 617,9 / (87,2 × 4) = 7,51. Avec loyers : 12,5 fois l'EBIT. Ici l'EBIT est la base parlante (amortissements de 1,3 % du CA)."
+  ],
+  [
+   "Cash-flow libre et rendement",
+   "50,2 M$ ; 1,6 %",
+   "Flux d'exploitation 71,9 M$ − investissements 21,8 M$ + cessions 0,1 M$ (10-K 2026). 50,2 / 3 134,9 = 1,60 %. Moyenne des dix derniers exercices : 128,4 M$, soit 4,1 %."
+  ],
+  [
+   "Conversion du résultat en cash",
+   "27 %",
+   "50,2 / 182,6 M$. Cause : créances +241,8 M$ (de 183,5 à 425,2 M$) et stocks +87,5 M$ (de 160,2 à 237,5 M$). Créances = 131 jours de CA annuel (425,2 / 1 182,9 × 365), environ 94 jours du 4e trimestre."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "−2,1 fois",
+   "−478,5 / 227,6 M$ (trésorerie nette après loyers). Sans dette financière."
+  ],
+  [
+   "Rendement des capitaux investis (ROIC)",
+   "≈ 33 %",
+   "211,8 × (1 − 21,1 %) / (982,0 de capitaux propres − 517,0 de trésorerie + 38,5 de loyers) = 167,1 / 503,6 M$. Taux d'impôt effectif 2026 de 21,1 % (10-K). Haut de cycle : moyenne bien plus basse sur dix ans."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 6,4 % par an (≈ 3,9 % sur le cash-flow moyen)",
+   "8 % − 1,6 % ; avec le cash-flow libre moyen de dix ans (4,1 %) : 8 % − 4,1 %. Le cours suppose une croissance modérée du bénéfice de milieu de cycle, pas le maintien du bénéfice actuel."
+  ],
+  [
+   "Exposition Chine et concentration",
+   "67,2 % du CA expédié en Chine ; deux clients chinois à 29,6 %",
+   "795,4 / 1 182,9 M$ (10-K, ventilation par destination) ; Taïwan 7,4 %, États-Unis 6,0 %, Malaisie 5,0 %. Clients dont le siège est en Chine : 56,3 %. Haoseng Industrial 16,1 % + Tianshui Huatian Technology 13,5 % ; dix premiers 64,5 %."
+  ],
+  [
+   "Mix de la croissance",
+   "90 % de la hausse vient du câblage par boule",
+   "Câblage par boule +475,0 M$ sur +528,9 M$ de hausse totale (10-K 2026) : volumes « semi-conducteurs généraux » +402,8 M$, mémoire +57,2 M$, automobile et industrie +15,1 M$. Câblage par coin −7,5 %, Solutions avancées +55,0 %, APS +17,2 %."
+  ],
+  [
+   "Cycle",
+   "CA annualisé du 4e trimestre au-dessus du pic de 2021",
+   "410,3 M$ × 4 = 1 641 M$, contre 1 518 M$ (2021) et 1 504 M$ (2022). Marge d'exploitation : 21,2 % au 4e trimestre, 31,3 % en 2022, 15,3 % en moyenne sur dix ans (1 399 / 9 168 M$ cumulés)."
+  ],
+  [
+   "Rendement attendu à 5 ans pondéré",
+   "≈ 0,2 % par an",
+   "Base : bénéfice de milieu de cycle (2,28 $ aujourd'hui). Favorable (25 %) : 4,50 $ en 2031 (TCB et mémoire installés) × 20 = 90 $ + 4,1 $ de dividendes → +9,7 % par an. Central (50 %) : 3,20 $ × 18 = 57,6 $ + 4,1 $ → +0,8 %. Défavorable (25 %) : 2,00 $ × 15 = 30 $ + 4,1 $ → −10,5 %. Hypothèses à nous."
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "≈ 1,1",
+   "Favorable 84 $ (6,00 $ de bénéfice 2027 × 14, +41,7 %) contre défavorable 37 $ (2 fois les capitaux propres par action de 18,57 $, −37,6 %)."
+  ],
+  [
+   "Rendement du dividende",
+   "1,38 %",
+   "0,205 $ × 4 = 0,82 $ / 59,28 $. Distribution : 24 % du bénéfice comptable 2026. Dividendes payés en 2026 : 32,2 M$ (54,1 M$ en 2025 : écart de calendrier de paiement à vérifier, le dividende déclaré est resté à 0,82 $ par action)."
+  ],
+  [
+   "Pairs",
+   "Amkor 12,9 fois ; BE Semiconductor ≈ 34 fois (approximatif) ; ASMPT non calculé",
+   "Amkor : 32,03 $ (clôture du 2026-12-09) / 2,48 $ de BPA dilué de douze mois (fiche AMKR du 2026-12-07). BE Semiconductor : capitalisation de 11 261 M€ (pipeline, nombre d'actions Yahoo, non relu) / résultat net de neuf mois 2026 annualisé (247,8 × 4/3 = 330,4 M€, communiqués des 2026-07-23 et 2026-10-22) : base fragile. ASMPT : comptes non relevés dans cette passe."
+  ],
+  [
+   "Chute du cours comparée",
+   "KLIC −55,7 % ; AMAT −54,9 % ; BESI −57,8 % ; AMKR −65,8 % ; NVDA −44,5 %",
+   "Cours du 2026-12-09 rapporté au plus haut de 52 semaines de notre pipeline : 59,28 / 133,81 ; 325,98 / 723,00 ; 135,10 / 320,30 € ; 32,03 / 93,55 ; 132,82 / 239,24."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Le second semestre de l'exercice 2027 tient (Chine à plus de 90 % d'utilisation, retour de la mémoire au câblage), TCB à 150-200 M$ : bénéfice 2027 vers 6 $, le marché paie 14 fois, soit environ 84 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Premier semestre fort puis ralentissement annoncé au printemps 2027 : le marché anticipe le creux et ne paie que 11-12 fois un bénéfice 2027 d'environ 5 $, soit 55-60 $, plus 0,82 $ de dividende."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Commandes chinoises en baisse dès le trimestre de mars, prévision abaissée, nouvelles restrictions à l'export ou retard de paiement d'un grand client : retour vers 2 fois les capitaux propres, environ 37 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "L'assemblage avancé (TCB, panneaux) devient un second moteur et lisse le cycle : bénéfice de milieu de cycle de 4,50 $ en 2031, PER de 20 : environ +9,7 % par an, dividendes compris."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Le cycle du câblage se retourne puis repart ; bénéfice de milieu de cycle de 3,20 $ en 2031, PER de 18 : environ +0,8 % par an, dividendes compris."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Les fabricants chinois gagnent leur marché intérieur et la TCB reste en perte : bénéfice de milieu de cycle de 2,00 $, PER de 15 : environ −10,5 % par an, dividendes compris."
+  }
+ ],
+ "risques": [
+  "Retournement du cycle du câblage : 65 % du chiffre d'affaires vient d'un produit qui a déjà connu une chute de moitié (2022 à 2023).",
+  "Chine : 67 % des ventes expédiées en Chine, aides publiques aux concurrents locaux, contrôles à l'export américains en extension, secrets industriels possiblement transmis à un concurrent (10-K 2026).",
+  "Concentration du crédit client : 425 M$ de créances, dont 55 % sur deux clients chinois (Haoseng 32,6 %, Huatian 22,2 %).",
+  "Assemblage avancé en perte (−38,4 M$ en 2026) face à BE Semiconductor et ASMPT, mieux placés sur le collage hybride.",
+  "Engagements d'achat de stocks de 607 M$ à moins d'un an : risque de stocks dépréciés si les commandes s'arrêtent (31,5 M$ de dépréciation en 2025)."
+ ],
+ "changer": "Vers le haut : prévision du trimestre de mars 2027 au-dessus de 380 M$ avec un carnet qui se maintient ; Solutions avancées à l'équilibre ; chiffre d'affaires TCB de l'exercice 2027 dans la fourchette de 150-200 M$ ; part de la Chine sous 50 % ; créances revenues sous 100 jours de chiffre d'affaires. Vers le bas : prévision trimestrielle sous 330 M$ ou carnet en baisse de plus de 30 % ; créances qui montent encore sans hausse du chiffre d'affaires ; nouvelle restriction américaine visant les équipements d'assemblage vendus en Chine ; dépréciation de stocks.",
+ "faits": [
+  {
+   "d": "2025-11",
+   "t": "Exercice 2025 (clos le 4 octobre 2025) : CA 654,1 M$, résultat net 0,2 M$, avec un gain de 76,0 M$ lié à l'arrêt de l'activité EA et 39,8 M$ de dépréciations."
+  },
+  {
+   "d": "2026-07",
+   "t": "Plus haut de 52 semaines en clôture : 133,81 $ (pipeline ; date du début juillet relevée dans la presse, à confirmer)."
+  },
+  {
+   "d": "2026-09-17",
+   "t": "Nouvelle facilité Citibank de garanties bancaires jusqu'à 10 M$ (10-K)."
+  },
+  {
+   "d": "2026-10-03",
+   "t": "Clôture de l'exercice 2026 : CA 1 182,9 M$ (+80,9 %), résultat d'exploitation 211,8 M$, résultat net 182,6 M$, BPA dilué 3,42 $ ; carnet 720,3 M$."
+  },
+  {
+   "d": "2026-11-18",
+   "t": "Résultats du 4e trimestre : CA 410,3 M$ (+131 %), BPA 1,37 $ (1,52 $ ajusté) ; prévision du trimestre à fin décembre : 410 M$ ± 20 M$, BPA 1,48 $ ± 10 %."
+  },
+  {
+   "d": "2026-11-19",
+   "t": "Conférence : premier semestre 2027 jugé sûr, second semestre moins visible ; TCB 150-200 M$ visés pour 2027 ; extension de Singapour en production."
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Clôture à 59,28 $, −55,7 % depuis le plus haut de 52 semaines, dans une baisse générale des valeurs de semi-conducteurs."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01-02",
+   "t": "Clôture du 1er trimestre de l'exercice 2027"
+  },
+  {
+   "d": "2027-02",
+   "t": "Résultats du 1er trimestre de l'exercice 2027 et prévision du trimestre de mars (début février, date à confirmer) : premier test du second semestre"
+  },
+  {
+   "d": "2027-05",
+   "t": "Résultats du 2e trimestre de l'exercice 2027 (date à confirmer)"
+  }
+ ],
+ "niveaux": "59,28 $ au 9 décembre 2026, −55,7 % depuis le plus haut de 52 semaines (133,81 $ en clôture, pipeline). Repères calculés par nous : trésorerie nette 9,78 $ par action ; capitaux propres 18,57 $ par action (2 fois = 37 $) ; 20 fois le bénéfice de milieu de cycle (2,28 $) = 46 $ ; 26 fois = 59 $ (cours actuel) ; 14 fois un bénéfice 2027 de 6 $ = 84 $.",
+ "dividende": "0,205 $ par trimestre, 0,82 $ par an pour les exercices 2025 et 2026 (déclarations des 5 décembre 2025, 4 mars, 27 mai et 27 août 2026), soit 1,38 % au cours actuel. 24 % du bénéfice comptable 2026 ; 64 % du cash-flow libre 2026 (32,2 M$ payés pour 50,2 M$), couvert largement par la trésorerie. Rachats d'actions : 10,5 M$ en 2026, 97,1 M$ en 2025, 150,8 M$ en 2024 ; 223,3 M$ restant sur le programme de 300 M$. Historique long du dividende non relevé dans cette passe.",
+ "acces": "Nasdaq, en dollars. Société américaine (Pennsylvanie) : non éligible au PEA, détention en compte-titres. Retenue à la source américaine de 15 % sur les dividendes avec le formulaire W-8BEN (convention fiscale), à vérifier auprès du courtier.",
+ "sensibilites": {
+  "intelligence artificielle": 1,
+  "centres de données": 1,
+  "smartphone": 1,
+  "automobile": 1,
+  "taux d'intérêt": 0,
+  "dollar": 0,
+  "droits de douane": -1,
+  "Chine": -2,
+  "Taïwan": -1,
+  "réglementation (contrôles à l'export)": -2
+ },
+ "liens": [
+  [
+   "AMKR",
+   "client possible (assembleur) et pair de l'aval, fiche du 2026-12-07"
+  ],
+  [
+   "BESI.AS",
+   "concurrent, assemblage avancé et collage hybride"
+  ],
+  [
+   "0522.HK",
+   "concurrent (ASMPT), câblage et TCB"
+  ],
+  [
+   "ASX",
+   "client possible (ASE, assembleur taïwanais), non vérifié"
+  ],
+  [
+   "Tianshui Huatian Technology",
+   "client, 13,5 % du CA 2026 (non coté hors Chine continentale)"
+  ],
+  [
+   "Haoseng Industrial",
+   "client ou distributeur, 16,1 % du CA 2026 (identité non établie)"
+  ]
+ ],
+ "averifier": [
+  "Identité et rôle de Haoseng Industrial Co., Ltd (16,1 % du CA, 32,6 % des créances) : distributeur selon une analyse de presse non retenue comme source ; le 10-K ne précise ni le rôle ni le pays",
+  "Provision pour créances douteuses : un article de presse dit qu'elle est nulle ; non relu dans le 10-K",
+  "Date exacte du plus haut de 52 semaines (début juillet 2026 selon la presse) et réaction du cours aux résultats du 2026-11-18 : séries quotidiennes de Yahoo inaccessibles depuis le shell",
+  "Index des dépôts de la SEC (browse-edgar, liste des dépôts) et communiqués de BE Semiconductor bloqués pendant la passe : chiffres lus dans le communiqué du 4e trimestre (8-K pièce 99.1) et le 10-K 2026",
+  "Pairs : BE Semiconductor sur une capitalisation du pipeline non relue et un résultat de neuf mois annualisé ; ASMPT non calculé ; maillon « semi-équipement » plus pertinent que « semi-conducteurs » où le code SIC 3674 classe KLIC (à corriger dans data/classification_overrides.json)",
+  "Part de marché mondiale du câblage par boule : non relevée (aucune source primaire lue)",
+  "Écart entre dividendes déclarés (0,82 $ × 52,3 millions ≈ 43 M$) et payés (32,2 M$) en 2026",
+  "Effet du pilier 2 de l'OCDE sur le taux d'impôt",
+  "Date de fondation (1951) et date d'arrivée du directeur général : non relues dans un document officiel",
+  "Piliers 03, 06, 07, 08, 10, 11, 12 et 13 : non traités dans cette passe rapide",
+  "Propos de la direction lus dans une transcription de la conférence du 2026-11-19 relayée par Investing.com (site non retenu par la méthode) : à relire sur la transcription officielle de la société"
+ ],
+ "sources": [
+  "Kulicke and Soffa, 10-K de l'exercice clos le 3 octobre 2026 (sec.gov, accession 0000056978-26-000040) : segments, destinations, clients, créances, flux, impôt, engagements, actions au 13 novembre 2026",
+  "Kulicke and Soffa, communiqué du 4e trimestre et de l'exercice 2026, 8-K pièce 99.1 du 2026-11-18 (comptes, rapprochements non GAAP, prévision)",
+  "Conférence de résultats du 2026-11-19 (transcription reproduite par Investing.com) : visibilité, utilisation, TCB, mémoire, Singapour",
+  "Série 2016-2026 de l'étage 1 (data/fundamentals/us_series.json, tirée des dépôts XBRL de la SEC) et médianes de data/sectors.json (2026-12-09)",
+  "BE Semiconductor, liste des communiqués 2026 (besi.com) : résultats des 2026-07-23 et 2026-10-22 ; fiche AMKR du 2026-12-07",
+  "Cours relevés par le pipeline Invest Outlook le 2026-12-09"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide avec la couche sectorielle semi-conducteurs (maillon équipements, spécialité assemblage) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Pour une société cyclique, la valorisation est lue sur deux bases : le bénéfice du dernier exercice (haut de cycle) et le bénéfice moyen des dix derniers exercices ; c'est la seconde qui fait foi pour le scénario à cinq ans. Exercice décalé, clos le samedi le plus proche du 30 septembre."
+}
