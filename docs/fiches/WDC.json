@@ -79,7 +79,7 @@
    "contre": [
     "Résultat comptable très bruité : 6 498 M$ de plus-value Sandisk et 907 M$ de coûts d'échanges dette-actions en 2026 ; résultat net de 9 424 M$ pour 3 943 M$ non GAAP",
     "Dilution par les convertibles : 21,3 millions d'actions remises en juin 2026 pour 858 M$ d'obligations, 7 millions d'actions issues des actions de préférence en février 2026 ; nombre d'actions diluées de 359 millions (2025) à 384 millions (1er trimestre 2027)",
-    "Ligne de crédit renouvelable à échéance janvier 2027 (350 M$ tirés au 3 juillet 2026) : renouvellement à confirmer, sans enjeu au vu de la trésorerie"
+    "Ligne de crédit renouvelable à échéance janvier 2027 (350 M$ tirés au 3 juillet 2026, 650 M$ au 2 octobre 2026 ; les 141 M$ de convertibles 2028 restants ont fait l'objet d'un avis de remboursement pour le 16 novembre 2026) : renouvellement à confirmer, sans enjeu au vu de la trésorerie"
    ]
   },
   {
@@ -119,7 +119,7 @@
   [
    "Capitalisation",
    "≈ 117,9 Md$",
-   "315,12 $ (clôture du 2026-12-09, pipeline Invest Outlook) × 374,3 millions d'actions (page de garde du dernier dépôt retenue par l'étage 1, non relue : le 10-Q du 1er trimestre 2027 n'a pas pu être lu). Contrôle : 360 540 944 actions au 7 août 2026 (page de garde du 10-K 2026) donneraient 113,6 Md$ ; l'écart vient probablement des actions remises au règlement des convertibles 2028. Actions moyennes du 1er trimestre 2027 : 366 millions de base, 384 millions diluées."
+   "315,12 $ (clôture du 2026-12-09, pipeline Invest Outlook) × 374,3 millions d'actions (374 323 269 actions au 15 octobre 2026, page de garde du 10-Q du 1er trimestre 2027). Contrôle : 360 540 944 actions au 7 août 2026 (page de garde du 10-K 2026) donneraient 113,6 Md$ ; l'écart vient probablement des actions remises au règlement des convertibles 2028. Actions moyennes du 1er trimestre 2027 : 366 millions de base, 384 millions diluées."
   ],
   [
    "Dette nette",
@@ -159,7 +159,7 @@
   [
    "VE / EBIT",
    "20,6 comptable ; 19,2 non GAAP ; 11,0 sur l'objectif annualisé",
-   "117 557 / 5 707 ; 117 557 / 6 114 ; objectif du 2e trimestre : 5 100 × 60,5 % − 405 M$ de charges (milieu de fourchette) = 2 681 M$ × 4 = 10 722 M$, 117 557 / 10 722 = 11,0. EBITDA non calculé : amortissements de l'exercice 2026 non relevés (104 M$ au 1er trimestre 2027, faibles)."
+   "117 557 / 5 707 ; 117 557 / 6 114 ; objectif du 2e trimestre : 5 100 × 60,5 % − 405 M$ de charges (milieu de fourchette) = 2 681 M$ × 4 = 10 722 M$, 117 557 / 10 722 = 11,0. EBITDA de douze mois : 5 707 + 391 d'amortissements (375 − 88 + 104, tableaux des flux des communiqués) = 6 098 M$, soit 19,3 fois en valeur d'entreprise (identique à l'étage 1)."
   ],
   [
    "Cash-flow libre douze mois et rendement",
@@ -374,5 +374,41 @@
   "Étage 1 Invest Outlook (data/fundamentals/us.json, us_series.json, sectors.json) ; cours du pipeline au 2026-12-09"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour le matériel informatique et le stockage (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Exercice décalé (clôture fin juin ou début juillet) : les douze mois glissants vont jusqu'au 2 octobre 2026. Le résultat comptable est retraité des plus-values sur la participation Sandisk et des coûts d'échanges dette-actions ; la valorisation repose sur le bénéfice récurrent et sur un bénéfice de milieu de cycle, pas sur le PER comptable."
+ "note_methode": "Passe rapide, sans couche sectorielle pour le matériel informatique et le stockage (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Exercice décalé (clôture fin juin ou début juillet) : les douze mois glissants vont jusqu'au 2 octobre 2026. Le résultat comptable est retraité des plus-values sur la participation Sandisk et des coûts d'échanges dette-actions ; la valorisation repose sur le bénéfice récurrent et sur un bénéfice de milieu de cycle, pas sur le PER comptable.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs[0][2]",
+    "avant": "(page de garde du dernier dépôt retenue par l'étage 1, non relue : le 10-Q du 1er trimestre 2027 n'a pas pu être lu)",
+    "apres": "(374 323 269 actions au 15 octobre 2026, page de garde du 10-Q du 1er trimestre 2027)",
+    "source": "10-Q au 2 octobre 2026"
+   },
+   {
+    "champ": "calculs[8][2]",
+    "avant": "EBITDA non calculé : amortissements de l'exercice 2026 non relevés (104 M$ au 1er trimestre 2027, faibles).",
+    "apres": "EBITDA de douze mois : 5 707 + 391 d'amortissements (375 − 88 + 104, tableaux des flux des communiqués) = 6 098 M$, soit 19,3 fois en valeur d'entreprise (identique à l'étage 1).",
+    "source": "8-K du 2026-08-05 et du 2026-10-22"
+   },
+   {
+    "champ": "piliers[3].contre[2]",
+    "avant": "(350 M$ tirés au 3 juillet 2026)",
+    "apres": "(350 M$ tirés au 3 juillet 2026, 650 M$ au 2 octobre 2026 ; les 141 M$ de convertibles 2028 restants ont fait l'objet d'un avis de remboursement pour le 16 novembre 2026)",
+    "source": "10-Q au 2 octobre 2026"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "118 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "108 (Md€ : 117957 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Chiffres clés exacts (8-K du 2026-08-05 et du 2026-10-22, 10-Q au 2 octobre 2026, 10-K 2026). Points « à vérifier » levés : 374 323 269 actions au 15 octobre 2026, amortissements, tirage de la ligne de crédit. PER 24,0 (hors plus-value Sandisk de 5 887 M$) contre 11,8 à l'étage 1 (comptable) : la fiche l'écrit ; le chiffre de l'étage 1 est exact mais trompeur et classe WDC en décote dans le radar à tort.",
+  "jugements": [
+   "Rendement à cinq ans pondéré : WDC donne le rendement de la valeur pondérée (−2,5 %), les autres fiches la moyenne pondérée des rendements (−4,9 % sur cette base).",
+   "Pilier 09 à 4,5 et pilier 02 à 4 (73 % du CA sur dix clients) : 4 et 3,5 seraient plus cohérents avec le verdict de haut de cycle."
+  ],
+  "non_verifie": "Détail des opérations Sandisk, exaoctets de l'exercice 2026."
+ }
 }
