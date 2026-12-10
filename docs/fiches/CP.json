@@ -13,7 +13,7 @@
   "v": 40,
   "conf": "moyenne"
  },
- "eliminatoires": "Aucun critère éliminatoire déclenché. Pas de refinancement incertain : 3 613 M$ CA de dette à moins d'un an (dont 2 179 M$ de papier commercial) couverts par des lignes de crédit de 2,2 Md$ US non tirées et des notes BBB+ / Baa1. Levier de 3,2 fois l'EBITDA, sous le seuil de 3,5 de la méthode mais au-dessus de la cible de la société (2,75), parce que les rachats d'actions dépassent le cash-flow libre. Pas d'anomalie comptable relevée ; le résultat « core » de la société retire l'amortissement de la réévaluation de Kansas City Southern, que nous gardons.",
+ "eliminatoires": "Aucun critère éliminatoire déclenché. Pas de refinancement incertain : 3 613 M$ CA de dette à moins d'un an (dont 2 179 M$ de papier commercial) couverts pour l'essentiel par des lignes de crédit de 2,2 Md$ US non tirées (environ 3,1 Md$ CA au change du jour, contre 3,6 Md$ CA à refinancer) et des notes BBB+ / Baa1. Levier de 3,2 fois l'EBITDA, sous le seuil de 3,5 de la méthode mais au-dessus de la cible de la société (2,75), parce que les rachats d'actions dépassent le cash-flow libre. Pas d'anomalie comptable relevée ; le résultat « core » de la société retire l'amortissement de la réévaluation de Kansas City Southern, que nous gardons.",
  "structurel": "Structurel, sans piège apparent. La croissance vient d'un actif unique (la ligne directe Canada–États-Unis–Mexique), des synergies de la fusion (environ 1,2 Md$ US de recettes nouvelles fin 2025, 1,5 Md$ visés en 2028) et du pouvoir de prix, pas d'un haut de cycle : volumes en hausse modeste (+3,9 % de tonnes-milles sur neuf mois 2026), bénéfice « core » +8,8 %. Le bénéfice comptable de douze mois n'est pas gonflé : la plus-value de 333 M$ CA de 2025 en sort, et il porte au contraire 111 M$ CA de charges fiscales ponctuelles. Les deux risques sont extérieurs : la politique commerciale nord-américaine (41 % des recettes transfrontalières, revue de l'USMCA) et le projet Union Pacific–Norfolk Southern, qui créerait un concurrent transcontinental. Ce qui manque, c'est la marge de sécurité dans le prix.",
  "these": "Le sixième et plus petit des grands chemins de fer nord-américains par le chiffre d'affaires (16,0 Md$ CA sur douze mois), mais le seul à relier les trois pays de l'USMCA. Le titre vaut 92,57 $ US (132,26 $ CA au change de la Banque du Canada du 9 décembre 2026), soit 30,5 fois le bénéfice comptable de douze mois et 27,0 fois le « core » de la société, contre 22,9 pour Union Pacific et 25,6 pour CSX. Ce que le prix contient : la réussite du plan 2028 (croissance du bénéfice par action à deux chiffres chaque année, ratio d'exploitation ramené vers le milieu des 50 %, retour à un ROIC à deux chiffres contre environ 6 % aujourd'hui). Rendement du cash-flow libre 2,6 %, dividende 0,8 %, rachats d'environ 4 % du capital par an financés en partie par la dette.",
  "histoire": "Canadian Pacific Railway, chemin de fer transcontinental canadien achevé en 1885 ; siège à Calgary. Sous Hunter Harrison puis Keith Creel (directeur général depuis 2017), mise en œuvre de l'exploitation à horaires précis (« Precision Scheduled Railroading »). Septembre 2021 : accord de rachat de Kansas City Southern (réseau du centre des États-Unis et concession de Kansas City Southern de México) pour environ 31 Md$ US dette comprise, après une surenchère perdue puis regagnée face à CN ; actions placées en fiducie de vote le 14 décembre 2021, autorisation du Surface Transportation Board le 15 mars 2023, prise de contrôle le 14 avril 2023 et nouveau nom Canadian Pacific Kansas City (CPKC). 2025 : rachat de 37,3 millions d'actions ; 2026 : programme de 44,9 millions d'actions jusqu'au 1er février 2027. Depuis 2025, opposant déclaré au projet de fusion Union Pacific–Norfolk Southern. Exercice calé sur l'année civile. Homonymes : ne pas confondre avec CN (Canadien National, CNI) ; le symbole CP désigne la même action au NYSE (en dollars US) et au TSX (en dollars canadiens).",
@@ -369,5 +369,32 @@
   "Étage 1 Invest Outlook : data/fundamentals/us.json, us_series.json et data/sectors.json (pairs et médiane du maillon, nos calculs sur dépôts SEC) ; cours du pipeline au 2026-12-09"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour le transport ferroviaire (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Particularité : comptes en dollars canadiens et cours en dollars US ; tous les multiples sont calculés en dollars canadiens après conversion du cours au taux de la Banque du Canada du jour. Le ratio d'exploitation, mesure de référence du métier, est donné en comptable et en « core » (base de la société)."
+ "note_methode": "Passe rapide, sans couche sectorielle pour le transport ferroviaire (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Particularité : comptes en dollars canadiens et cours en dollars US ; tous les multiples sont calculés en dollars canadiens après conversion du cours au taux de la Banque du Canada du jour. Le ratio d'exploitation, mesure de référence du métier, est donné en comptable et en « core » (base de la société).",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "eliminatoires",
+    "avant": "couverts par des lignes de crédit de 2,2 Md$ US non tirées",
+    "apres": "couverts pour l'essentiel par des lignes de crédit de 2,2 Md$ US non tirées (environ 3,1 Md$ CA au change du jour, contre 3,6 Md$ CA à refinancer)",
+    "source": "10-Q au 30 septembre 2026 ; recalcul"
+   },
+   {
+    "champ": "data/analyses.json:s",
+    "avant": "Synergies de recettes de la fusion vers 1,4-1,5 Md$ US en 2026, objectif 2028 à dépasser début 2027 selon la direction.",
+    "apres": "Synergies de recettes de la fusion d'environ 1,2 Md$ US fin 2025, objectif de 1,5 Md$ US (2028) à dépasser début 2027 selon la direction.",
+    "source": "cohérence avec la fiche"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "80 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "74 (Md€ : 80495 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Chiffres clés exacts (8-K du 2026-10-28, 10-Q, communiqué 2025). Conversion correcte : cours NYSE en dollars US, taux Banque du Canada du 2026-12-09 (1,4288), PER calculé en dollars canadiens. Retouches de texte seulement. File : pays corrigé en Canada.",
+  "jugements": [],
+  "non_verifie": "Présentation investisseurs de novembre 2026, synergies (transcription)."
+ }
 }
