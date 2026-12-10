@@ -149,7 +149,7 @@
   [
    "Valeur d'entreprise / EBIT douze mois",
    "15,9 fois publié — non significatif",
-   "155 104 / 9 735 M$ ; EBIT = 4 281 (2025) − (−4 496) (neuf mois 2025) + 958 (neuf mois 2026). Hors plus-values de cession (9 672 M$ en 2025, dont Digital Aviation Solutions ; 252 M$ sur HRL Laboratories en 2026) : −189 M$, donc non significatif."
+   "155 104 / 9 735 M$ ; EBIT = 4 281 (2025) − (−4 496) (neuf mois 2025) + 958 (neuf mois 2026). Hors plus-values de cession des douze mois (9 688 M$ = 9 672 − 63 + 79, dont Digital Aviation Solutions ; plus 252 M$ sur HRL Laboratories en 2026) : −205 M$, donc non significatif."
   ],
   [
    "Cash-flow libre douze mois",
@@ -273,7 +273,7 @@
   },
   {
    "d": "2026-10-27",
-   "t": "3e trimestre 2026 : perte de 0,26 $ par action, cash-flow libre de +464 M$, 161 livraisons, carnet de 745 Md$, 737-10 certifié en octobre ; 47 par mois repoussé au début de 2027 et 10 Md$ de cash-flow libre repoussés à 2029. Forte baisse du titre en séance (ampleur à confirmer dans une source de premier rang)."
+   "t": "3e trimestre 2026 : perte de 0,26 $ par action, cash-flow libre de +464 M$, 161 livraisons, carnet de 745 Md$, 737-10 certifié en octobre ; 47 par mois repoussé au début de 2027 et 10 Md$ de cash-flow libre repoussés à 2029. Le titre perd 9,6 % en séance, à 170,23 $, sa pire séance depuis le 3 avril 2025 (Reuters)."
   },
   {
    "d": "2026-11-09",
@@ -372,5 +372,34 @@
   "Cours relevés par le pipeline Invest Outlook le 2026-12-08"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour l'aéronautique et la défense (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Résultat négatif hors éléments ponctuels : PER et VE/EBIT non significatifs, valorisation lue sur la valeur d'entreprise / chiffre d'affaires et sur les objectifs de cash-flow libre de la société, en le disant."
+ "note_methode": "Passe rapide, sans couche sectorielle pour l'aéronautique et la défense (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont donc calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas directement aux notes d'une analyse complète, où quinze piliers entrent dans le calcul. Résultat négatif hors éléments ponctuels : PER et VE/EBIT non significatifs, valorisation lue sur la valeur d'entreprise / chiffre d'affaires et sur les objectifs de cash-flow libre de la société, en le disant.",
+ "controle": {
+  "date": "2026-12-10",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs[6][2]",
+    "avant": "Hors plus-values de cession (9 672 M$ en 2025, dont Digital Aviation Solutions ; 252 M$ sur HRL Laboratories en 2026) : −189 M$",
+    "apres": "Hors plus-values de cession des douze mois (9 688 M$ = 9 672 − 63 + 79, dont Digital Aviation Solutions ; plus 252 M$ sur HRL Laboratories en 2026) : −205 M$",
+    "source": "8-K du 2026-10-27 ; communiqué du 2026-01-27"
+   },
+   {
+    "champ": "faits[5].t",
+    "avant": "Forte baisse du titre en séance (ampleur à confirmer dans une source de premier rang).",
+    "apres": "Le titre perd 9,6 % en séance, à 170,23 $, sa pire séance depuis le 3 avril 2025 (Reuters).",
+    "source": "Reuters, 2026-10-27"
+   },
+   {
+    "champ": "data/analyses.json:n.cap",
+    "avant": "130 (capitalisation en Md$ dans un champ prévu en Md€)",
+    "apres": "119 (Md€ : 129898 M$ / 1.088)",
+    "source": "recalcul, taux BCE du 2026-12-09 (data/fx.json)"
+   }
+  ],
+  "note": "Chiffres clés exacts (8-K du 2026-10-27, 10-Q, communiqué 2025). Retraitement des plus-values refait sur la bonne fenêtre de douze mois ; baisse du titre du 27 octobre chiffrée. Aucune note ne change. PER null justifié : le résultat de douze mois contient 9,6 Md$ de plus-value (Digital Aviation Solutions) ; l'étage 1 affiche 16,8 à tort.",
+  "jugements": [
+   "Pilier 02 à 4,5 haut pour un constructeur dont la cadence est sous tutelle du régulateur."
+  ],
+  "non_verifie": "Chiffres d'Airbus, part du carnet convertie d'ici 2027 et 2030, palier de cash-flow 2028."
+ }
 }
