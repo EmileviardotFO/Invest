@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "parametres": {
   "MIN_MCAP": 300000000.0,
   "REF_MCAP": 2000000000.0,
@@ -235,8 +235,8 @@
    "PaymentsToAcquireOrRedeemEntitysShares": 189
   },
   "sbc": {
-   "ShareBasedCompensation": 3740,
-   "AllocatedShareBasedCompensationExpense": 365,
+   "ShareBasedCompensation": 3741,
+   "AllocatedShareBasedCompensationExpense": 364,
    "AdjustmentsForSharebasedPayments": 323
   },
   "tax": {
@@ -3544,6 +3544,12 @@
    ]
   ],
   [
+   "SFIX",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "USNA",
    [
     "dette introuvable : balise à vérifier"
@@ -3553,12 +3559,6 @@
    "VNDA",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "CYPH",
-   [
-    "PER < 2"
    ]
   ],
   [
@@ -3600,16 +3600,16 @@
  ],
  "par_secteur": {
   "tech": 172,
-  "logiciels": 197,
-  "luxe": 265,
-  "sante": 403,
+  "logiciels": 196,
+  "luxe": 269,
+  "sante": 404,
   "finance": 427,
+  "alimentation": 65,
   "energie": 126,
-  "alimentation": 64,
   "defense": 44,
   "telecoms-medias": 66,
-  "electrification": 348,
-  "mines": 168,
+  "electrification": 347,
+  "mines": 167,
   "immobilier": 154,
   "services-publics": 74,
   "null": 30
@@ -3618,10 +3618,10 @@
   "Téléchargé company_tickers_exchange.json (1 Mo)",
   "6032 déposants cotés sur CBOE, NYSE, Nasdaq",
   "Téléchargé submissions.zip (1585 Mo)",
-  "5230 déposants avec 10-K, 10-Q ou 20-F",
+  "5231 déposants avec 10-K, 10-Q ou 20-F",
   "Téléchargé companyfacts.zip (1432 Mo)",
-  "4826 sociétés avec au moins 3 exercices (409 s)",
+  "4826 sociétés avec au moins 3 exercices (434 s)",
   "Cours trouvés : 4826 sur 4826",
-  "Univers (capitalisation ≥ 300 M$) : 2538 sociétés"
+  "Univers (capitalisation ≥ 300 M$) : 2541 sociétés"
  ]
 }
