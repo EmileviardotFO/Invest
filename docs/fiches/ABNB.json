@@ -6,7 +6,7 @@
  "date": "2026-12-11",
  "type": "rapide",
  "cours": 184.07,
- "verdict": "à surveiller — croissance qui réaccélère (nuitées +16 %, valeur des réservations +21 % au 3e trimestre 2026) et 10,2 Md$ de trésorerie nette, mais 34,5 fois le bénéfice comptable et 2,9 % seulement de rendement du cash-flow libre une fois payée la rémunération en actions : le cours, près de son plus haut annuel, paie déjà la réaccélération",
+ "verdict": "à surveiller — croissance qui réaccélère (nuitées +16 %, valeur des réservations +21 % au 3e trimestre 2026) et 10,2 Md$ de trésorerie nette, mais 34,5 fois le bénéfice comptable et 4,5 % de rendement du cash-flow libre (2,9 % seulement une fois déduite la rémunération en actions) : le cours, près de son plus haut annuel, paie déjà la réaccélération",
  "notes": {
   "q": 79,
   "p": 50,
@@ -117,12 +117,12 @@
   [
    "Capitalisation",
    "109 842 M$ (≈ 101,0 Md€)",
-   "184,07 $ (2026-12-10, étage 1) × 596,74 millions d'actions au 15 octobre 2026 (page de garde du 10-Q du 3e trimestre 2026 : 424,58 millions de classe A + 162,96 millions de classe B + 9,20 millions de classe H) = 109 842 M$ ; ÷ 1,088 (EUR/USD BCE du 2026-12-09, data/fx.json) = 101,0 Md€."
+   "184,07 $ (2026-12-10, étage 1) × 596,74 millions d'actions au 15 octobre 2026 (page de garde du 10-Q du 3e trimestre 2026 : 424,58 millions de classe A + 162,96 millions de classe B + 9,20 millions de classe H) = 109 842 M$ ; ÷ 1,088 (EUR/USD BCE du 2026-12-09, data/fx.json) = 101,0 Md€. Précision du contrôle du 2026-12-11 : le bilan du 10-Q compte pour zéro en circulation les 9,20 millions d'actions H (fonds de dotation des hôtes) ; sans elles, 587,54 millions d'actions, soit 108 149 M$ (−1,5 %) et VE / EBIT 31,2 : écart sous la tolérance, chiffres laissés tels quels."
   ],
   [
    "Trésorerie nette",
    "10 219 M$",
-   "Trésorerie 7 272 + placements à court terme 5 318 = 12 590 M$ − dette à long terme 2 371 M$ (aucune part à court terme) au 30 septembre 2026 (10-Q). Exclus : 7 420 M$ de fonds détenus pour le compte des clients (actif) et autant de « funds payable and amounts payable to customers » (passif), qui appartiennent aux voyageurs et aux hôtes ; non déduits : frais perçus d'avance 1 536 M$, taxes de séjour à reverser 502 M$. Loyers : 35 M$ de dette de loyer courante relevée seulement (272 M$ au total selon l'étage 1, non inclus)."
+   "Trésorerie 7 272 + placements à court terme 5 318 = 12 590 M$ − dette à long terme 2 371 M$ (aucune part à court terme) au 30 septembre 2026 (10-Q). Exclus : 7 420 M$ de fonds détenus pour le compte des clients (actif) et autant de « funds payable and amounts payable to customers » (passif), qui appartiennent aux voyageurs et aux hôtes ; non déduits : frais perçus d'avance 1 536 M$, taxes de séjour et impôts indirects à reverser 1 279 M$ (détail des charges à payer du 10-Q). Loyers : 35 M$ de dette de loyer courante relevée seulement (272 M$ au total selon l'étage 1, non inclus)."
   ],
   [
    "Valeur d'entreprise",
@@ -152,7 +152,7 @@
   [
    "Cash-flow libre douze mois",
    "4 904 M$ (35 % du chiffre d'affaires)",
-   "Flux d'exploitation 4 646 − 4 120 + 4 486 = 5 012 M$ − investissements 33 − 28 + 103 = 108 M$ = 4 904 M$ (égal au chiffre de la lettre du 3e trimestre 2026). Les mouvements de fonds des clients sont hors du flux d'exploitation publié (à relire dans le tableau des flux)."
+   "Flux d'exploitation 4 646 − 4 120 + 4 486 = 5 012 M$ − investissements 33 − 28 + 103 = 108 M$ = 4 904 M$ (égal au chiffre de la lettre du 3e trimestre 2026). Les mouvements de fonds des clients sont hors du flux d'exploitation : la ligne « change in funds payable and amounts payable to customers » est classée en financement (+595 M$ sur neuf mois 2026, +670 M$ sur neuf mois 2025 ; 10-Q)."
   ],
   [
    "Rendement du cash-flow libre",
@@ -354,7 +354,6 @@
   "Pas de couche sectorielle pour le commerce en ligne ou le voyage : méthode générale appliquée",
   "Dépôts SEC consultés via l'adresse d'archives directe ; la liste des dépôts (data.sec.gov) et le site investisseurs (investors.airbnb.com) n'ont pas pu être ouverts pendant la passe",
   "Fonds propres au 30 septembre 2026 (ROIC non calculé)",
-  "Traitement des fonds des clients dans le tableau des flux : vérifier que le cash-flow libre publié n'inclut pas leurs variations",
   "Produits d'intérêts du 4e trimestre 2025 et des douze mois ; taux d'impôt effectif douze mois",
   "Taux de prélèvement du 3e trimestre 2025 publié par la société (17,9 % est notre calcul)",
   "Contribution chiffrée des services, expériences et hôtels (non publiée)",
@@ -376,5 +375,30 @@
   "Étage 1 Invest Outlook : data/fundamentals/us.json, data/sectors.json (maillon commerce en ligne), data/radar.json"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide, sans couche sectorielle pour le commerce en ligne (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées : qualité = round(20 × (4 × 12 + 4 × 16 + 3,5 × 16 + 4,5 × 12) / 56) = 79 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 2 = 40. Elles ne se comparent pas directement aux notes d'une analyse complète. Comparaison avec la médiane du maillon « commerce en ligne » de l'étage 1 (12 sociétés) et avec Booking et Expedia (PER de l'étage 1). Douze mois au 30 septembre 2026 = exercice 2025 − neuf mois 2025 + neuf mois 2026. Exercice calendaire."
+ "note_methode": "Passe rapide, sans couche sectorielle pour le commerce en ligne (méthode générale) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées : qualité = round(20 × (4 × 12 + 4 × 16 + 3,5 × 16 + 4,5 × 12) / 56) = 79 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 2 = 40. Elles ne se comparent pas directement aux notes d'une analyse complète. Comparaison avec la médiane du maillon « commerce en ligne » de l'étage 1 (12 sociétés) et avec Booking et Expedia (PER de l'étage 1). Douze mois au 30 septembre 2026 = exercice 2025 − neuf mois 2025 + neuf mois 2026. Exercice calendaire.",
+ "controle": {
+  "date": "2026-12-11",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "verdict",
+    "avant": "2,9 % seulement de rendement du cash-flow libre une fois payée la rémunération en actions",
+    "apres": "4,5 % de rendement du cash-flow libre (2,9 % seulement une fois déduite la rémunération en actions)",
+    "source": "calcul refait : 4 904 / 109 842 = 4,46 % (base des autres fiches et de n.fcf : cash-flow libre publié / capitalisation) ; (4 904 − 1 770) / 109 842 = 2,85 %"
+   },
+   {
+    "champ": "calculs « Trésorerie nette » (détail)",
+    "avant": "taxes de séjour à reverser 502 M$",
+    "apres": "taxes de séjour et impôts indirects à reverser 1 279 M$",
+    "source": "10-Q au 30 septembre 2026, détail des charges à payer (sec.gov, accession 0001559720-26-000032) ; le chiffre de 502 M$ n'y a pas été retrouvé ; sans effet sur la trésorerie nette (non déduit)"
+   },
+   {
+    "champ": "calculs « Cash-flow libre douze mois » et averifier",
+    "avant": "fonds des clients hors du flux d'exploitation : à relire dans le tableau des flux",
+    "apres": "confirmé : variation des fonds des clients classée en financement (+595 M$ sur neuf mois 2026)",
+    "source": "10-Q au 30 septembre 2026, tableau des flux et note 3 (rapprochement de la trésorerie : 7 272 + 7 359 de fonds clients + 59 de trésorerie soumise à restrictions = 14 690 M$)"
+   }
+  ],
+  "note": "Relu au 10-Q du 30 septembre 2026, à la lettre aux actionnaires du 3e trimestre 2026 (8-K, pièce 99.1) et à celle du 4e trimestre 2025 : actions de la page de garde, chiffre d'affaires, résultat d'exploitation, résultat net, BPA dilué, flux d'exploitation, investissements, cash-flow libre douze mois (4 904 M$, égal au chiffre publié), rémunération en actions, rachats, trésorerie, placements, dette, fonds des clients (7 420 M$, bien exclus des 10 219 M$ de trésorerie nette ; placements à long terme négligeables), nuitées et places 155,0 millions (+16 %), valeur des réservations 27,7 Md$ (+21 %) : tout concorde, PER 34,5 et scénarios refaits sans écart. Corrections mineures : le verdict cite désormais le rendement du cash-flow libre sur la base commune (4,5 %) avant le chiffre après rémunération en actions (2,9 %) ; un détail de passif (taxes à reverser) ; classement des fonds des clients en financement confirmé. Aucune note ne change. Événements postérieurs au 10-Q : ligne de crédit de 1 Md$ (30 octobre) et autorisation de rachat de 12 Md$ (3 novembre, annoncée le 5), déjà dans la fiche ; rien d'autre trouvé. Non relu : cours du 2026-12-10 (Yahoo inaccessible ; le graphique du dépôt donne 189,58 $ au 2026-12-09), chiffres de Booking et d'Expedia (étage 1), dossiers réglementaires espagnols."
+ }
 }
