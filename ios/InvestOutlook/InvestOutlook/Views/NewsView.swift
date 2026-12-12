@@ -30,6 +30,11 @@ struct NewsView: View {
             if let m = r["fpe_max"], let f = q.fpe, f <= m { out.append((tk: tk, text: "PER prévu \(Fmt.num(f, 1)) sous ton seuil de \(Fmt.num(m, 0))")) }
             if let m = r["pe_max"], let f = q.pe, f <= m { out.append((tk: tk, text: "PER \(Fmt.num(f, 1)) sous ton seuil de \(Fmt.num(m, 0))")) }
         }
+        for v in store.core.veille {
+            guard let last = store.quote(v.tk)?.last else { continue }
+            if let b = v.below, last < b { out.append((tk: v.tk, text: v.label)) }
+            if let a = v.above, last > a { out.append((tk: v.tk, text: v.label)) }
+        }
         return out
     }
 

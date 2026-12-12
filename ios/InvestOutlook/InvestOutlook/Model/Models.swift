@@ -157,6 +157,8 @@ struct Core {
     var seuils: [String: Double] = [:]
     var watch: [String] = []
     var valo: [String: [String: Double]] = [:]
+    /// Seuils des tableaux de veille (data/veille/*.json) : symbole, sous / au-dessus, libellé
+    var veille: [(tk: String, below: Double?, above: Double?, label: String)] = []
     var instruments: [String: Instrument] = [:]
     var bonds: [String: Bond] = [:]
     var px: [String: (last: Double, date: String, cur: String)] = [:]
@@ -203,6 +205,9 @@ struct Core {
         seuil = j["suivi"]["seuil"].dbl ?? 8
         for (k, v) in j["suivi"]["seuils"].obj { if let d = v.dbl { seuils[k] = d } }
         watch = j["suivi"]["tickers"].strings
+        veille = j["suivi"]["veille"].arr.compactMap { a in
+            a["ticker"].str.map { (tk: $0, below: a["below"].dbl, above: a["above"].dbl, label: a["label"].str ?? $0) }
+        }
         for (k, v) in j["suivi"]["valo"].obj {
             var r: [String: Double] = [:]
             for (kk, vv) in v.obj { if let d = vv.dbl { r[kk] = d } }

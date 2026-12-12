@@ -127,7 +127,11 @@ def main():
         "news": news_rows,
         "newsCats": news_cats,
         "suivi": {"seuil": suivi.get("seuil"), "seuils": suivi.get("seuils", {}), "tickers": suivi.get("tickers", []),
-                  "valo": suivi.get("valo", {})},
+                  "valo": suivi.get("valo", {}),
+                  # Seuils des tableaux de veille (data/veille/*.json) : affichés dans « À regarder » quand ils sont franchis
+                  "veille": [{k: a[k] for k in ("ticker", "below", "above", "label") if k in a}
+                             for vf in sorted((DATA / "veille").glob("*.json"))
+                             for a in (load(vf, {}) or {}).get("alerts", [])]},
         # Logos vérifiés (scripts/fetch_logos.py) : docs/logos/<valeur>.png ; sinon initiales, jamais de logo deviné
         "logos": sorted(tk for tk, r in (load(DATA / "logos.json", {}) or {}).items() if r.get("status") == "ok"),
         "queue": {"total": len(qi), "fait": sum(1 for i in qi if i.get("status") == "fait")},
@@ -163,6 +167,8 @@ def main():
     rows = {}
     for tk, arr in analyses.items():
         a = sorted(arr, key=lambda x: x["d"], reverse=True)[0]
+        if a.get("type") == "ETF":  # les fonds ont leur analyse, mais pas de place dans le fichier des entreprises
+            continue
         n = a.get("n") or {}
         s = names.get(tk)
         rows[tk] = {"tk": tk, "name": (s[1] if s else tk), "sect": cat_of.get(tk) or (radar.get(tk) or {}).get("secteur") or (s[5] if s else ""),

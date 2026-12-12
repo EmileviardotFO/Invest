@@ -82,6 +82,8 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
 - `#/veille/<id>` : tableau de veille depuis `data/veille/<id>.json`. Indicateurs `auto` (below / above / value sur un
   ticker du pipeline, liste `tickers` collectée par `fetch_prices.py`) ou saisis à la main avec leur date ; `alerts` =
   seuils notifiés par `check_alerts.py`. Flux ETF, liquidations, levier, Fed : pas de source gratuite fiable, saisie.
+- Veille quantique (`data/veille/quantique.json`, 2026-12-12) : règles de renfort de WQTM fixées à l'avance (sous 24,30 € = zone de renfort si les jalons sont tenus, au-dessus de 36,45 € = pas de renfort ; seuils à revoir après chaque révision trimestrielle de l'indice), jalons promis par société (statut ok / watch / alert, à mettre à jour aux résultats), années de trésorerie, émissions d'actions. Les `alerts` de tous les tableaux de veille sont aussi passées à l'app (`suivi.veille` de `core.json`, carte « À regarder ») et les notifications affichent la devise de la cotation.
+- Analyse d'un ETF : entrée `type: "ETF"` dans `data/analyses.json` (sans notes sur 100), détail dans `data/analyse-etf-<symbole>-<date>.md` ; `build_app.py` écarte ces entrées du fichier des entreprises. Premier : WQTM.DE.
 - `scripts/fetch_onchain.py` → `data/onchain.json` : solde quotidien d'adresses bitcoin publiques listées dans
   `onchain` du fichier de veille (API ouvertes mempool.space / blockstream.info). N'ajouter une adresse que si son
   attribution est confirmée par une source citée. Sortie supérieure à `onchain_threshold` BTC = notification.

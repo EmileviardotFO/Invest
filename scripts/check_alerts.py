@@ -113,7 +113,9 @@ def main():
             hit = ("below" in al and last < al["below"]) or ("above" in al and last > al["above"])
             key = f"veille:{al['id']}:{s['last_date'][:7]}"
             if hit and key not in sent:
-                notify(al["label"], f"Clôture à {last:,.0f} $ le {s['last_date']}".replace(",", " "))
+                cur = {"EUR": "€", "USD": "$", "GBP": "£", "CHF": "CHF"}.get(s.get("currency", "USD"), s.get("currency", ""))
+                fmt = f"{last:,.2f}" if last < 1000 else f"{last:,.0f}"
+                notify(al["label"], f"Clôture à {fmt} {cur} le {s['last_date']}".replace(",", " ").replace(".", ","))
                 sent[key] = today
     # Sorties d'adresses bitcoin suivies (data/onchain.json) : une notification par adresse et par jour
     oc = DATA / "onchain.json"

@@ -1,0 +1,177 @@
+{
+ "id": "quantique",
+ "name": "Quantique — tableau de veille",
+ "updated": "2026-12-12",
+ "eyebrow": "Informatique quantique · jalons, trésorerie et règles de renfort de WQTM",
+ "headline": "Le secteur se juge sur deux choses : les jalons techniques tenus à la date promise, et la trésorerie qui permet de les atteindre sans diluer. Le cours de WQTM ne sert qu'à décider quand renforcer, jamais pourquoi.",
+ "tickers": [
+  "WQTM.DE"
+ ],
+ "indicators": [
+  {
+   "id": "wqtm_bas",
+   "name": "WQTM face à 24,30 € (−40 % du plus haut)",
+   "auto": "below",
+   "ticker": "WQTM.DE",
+   "level": 24.3,
+   "margin": 10,
+   "rule": "Sous 24,30 € en clôture : zone de renfort, à condition qu'aucun jalon majeur n'ait été raté (voir plus bas). Vigilance à moins de 10 % du seuil.",
+   "why": "Plus haut à 40,50 € le 2 juin 2026 ; la baisse de 2026 a atteint −44 %. À −40 %, le prix paie déjà une bonne part des déceptions possibles.",
+   "source": "Pipeline (Yahoo), calcul Invest Outlook"
+  },
+  {
+   "id": "wqtm_haut",
+   "name": "WQTM face à 36,45 € (−10 % du plus haut)",
+   "auto": "above",
+   "ticker": "WQTM.DE",
+   "level": 36.45,
+   "margin": 5,
+   "rule": "Au-dessus de 36,45 € : pas de renfort, versement normal ou suspendu.",
+   "why": "Près des plus hauts, le secteur se paie sur ses promesses les plus optimistes : c'est là que les pertes de 40 % commencent.",
+   "source": "Pipeline (Yahoo), calcul Invest Outlook"
+  },
+  {
+   "id": "wqtm_cours",
+   "name": "Cours de WQTM",
+   "auto": "value",
+   "ticker": "WQTM.DE",
+   "unit": "€",
+   "rule": "Le 11 décembre 2026 : 27,72 €, −31,5 % du plus haut, −11,1 % sous la moyenne de 200 séances (31,17 €).",
+   "why": "Repère de prix entre les deux seuils.",
+   "source": "Pipeline (Yahoo)"
+  },
+  {
+   "id": "j_ionq",
+   "name": "IonQ : 256 qubits fin 2026",
+   "value": "promis pour fin 2026 ; à constater aux résultats de février 2027",
+   "date": "2026-12-12",
+   "status": "watch",
+   "rule": "Tenu : rien à faire. Repoussé de plus de 6 mois : alerte sur la feuille de route la plus ambitieuse (10 000 qubits fin 2027).",
+   "why": "Premier jalon daté d'une des plus grosses lignes du fonds (5,9 %).",
+   "source": "IonQ, communiqué du 3e trimestre 2026"
+  },
+  {
+   "id": "j_qnt",
+   "name": "Quantinuum : Sol en 2027, Apollo en 2029",
+   "value": "assemblage de Sol annoncé pour le 1er trimestre 2027",
+   "date": "2026-12-12",
+   "status": "ok",
+   "rule": "Sol livré en 2027 : la feuille de route vers l'ordinateur tolérant aux pannes reste crédible.",
+   "why": "Le seul acteur dont les jalons passés ont été tenus (Helios, 98 qubits, novembre 2025).",
+   "source": "Quantinuum, prospectus et communiqués 2026"
+  },
+  {
+   "id": "j_ibm",
+   "name": "IBM : Starling (tolérant aux pannes) en 2029",
+   "value": "feuille de route inchangée",
+   "date": "2026-12-12",
+   "status": "ok",
+   "rule": "Un glissement d'IBM serait un signal pour tout le secteur, pas pour IBM seul.",
+   "why": "Référence du supraconducteur ; sert d'étalon aux autres.",
+   "source": "IBM, feuille de route quantique"
+  },
+  {
+   "id": "j_rgti",
+   "name": "Rigetti : 300 qubits et plus à mi-2028",
+   "value": "chiffre d'affaires 2026 visé : environ 20 M$",
+   "date": "2026-12-12",
+   "status": "watch",
+   "rule": "Résultats de mars 2027 sous 20 M$ ou fidélité des portes en recul : alerte.",
+   "why": "Société la plus chère par rapport à ses ventes.",
+   "source": "Rigetti, communiqué du 3e trimestre 2026"
+  },
+  {
+   "id": "j_infq",
+   "name": "Infleqtion : 100 qubits logiques en 2028",
+   "value": "4e trimestre attendu au-dessus de 12 M$",
+   "date": "2026-12-12",
+   "status": "watch",
+   "rule": "4e trimestre sous 12 M$ ou nouvelle émission d'actions : alerte.",
+   "why": "Meilleur rapport qualité-prix des sociétés 100 % quantiques selon nos analyses.",
+   "source": "Infleqtion, communiqué du 3e trimestre 2026"
+  },
+  {
+   "id": "j_qbts",
+   "name": "D-Wave : rachat de Davidson (clôture au 1er trimestre 2027)",
+   "value": "payé en partie en actions",
+   "date": "2026-12-12",
+   "status": "watch",
+   "rule": "Clôture avec une dilution supérieure à 10 % ou nouvelle émission : alerte.",
+   "why": "Trésorerie la plus courte du groupe (≈ 3,5 ans).",
+   "source": "D-Wave, annonce de l'acquisition"
+  },
+  {
+   "id": "j_darpa",
+   "name": "DARPA, programme QBI (étape C)",
+   "value": "sélections attendues en 2027",
+   "date": "2026-12-12",
+   "status": "watch",
+   "rule": "Une société sélectionnée gagne un juge indépendant ; une société écartée perd un argument.",
+   "why": "Seule évaluation publique et indépendante des feuilles de route.",
+   "source": "DARPA"
+  },
+  {
+   "id": "tresorerie",
+   "name": "Années de trésorerie (au rythme de pertes actuel)",
+   "value": "QCi > 15 · IonQ 7,8 · Quantinuum 6,7 · Infleqtion 6,2 · Rigetti 6 · D-Wave 3,5",
+   "date": "2026-12-12",
+   "status": "ok",
+   "rule": "Une société sous 2 ans : dilution quasi certaine dans l'année. À recalculer à chaque trimestre.",
+   "why": "Le risque principal n'est pas la faillite mais la dilution : chaque émission réduit la part de chaque actionnaire.",
+   "source": "Calculs Invest Outlook sur les comptes au 30 septembre 2026"
+  },
+  {
+   "id": "dilution",
+   "name": "Émissions d'actions des sociétés 100 % quantiques",
+   "value": "IonQ : 1,99 Md$ levés le 16 octobre 2026 ; D-Wave : rachat payé en actions",
+   "date": "2026-12-12",
+   "status": "watch",
+   "rule": "Plus de deux émissions dans le même trimestre : le marché finance encore le secteur, mais à un prix qui baisse.",
+   "why": "Les émissions arrivent quand le cours est haut ; leur rythme dit si les sociétés profitent de l'euphorie.",
+   "source": "Communiqués des sociétés, SEC"
+  }
+ ],
+ "calendar": [
+  {
+   "d": "2027-02",
+   "t": "Révision trimestrielle de l'indice WisdomTree (entrées, sorties, poids)"
+  },
+  {
+   "d": "2027-02",
+   "t": "Résultats du 4e trimestre : IonQ, Quantinuum, IBM, Alphabet, Amazon (dates à confirmer)"
+  },
+  {
+   "d": "2027-03",
+   "t": "Résultats du 4e trimestre : D-Wave, Rigetti, Infleqtion, QCi (dates à confirmer)"
+  },
+  {
+   "d": "2027-Q1",
+   "t": "Assemblage de Sol (Quantinuum) ; clôture du rachat de Davidson (D-Wave)"
+  },
+  {
+   "d": "2027-05",
+   "t": "Révision trimestrielle de l'indice"
+  }
+ ],
+ "alerts": [
+  {
+   "id": "wqtm24",
+   "ticker": "WQTM.DE",
+   "below": 24.3,
+   "label": "WQTM sous 24,30 € : zone de renfort (vérifier les jalons)"
+  },
+  {
+   "id": "wqtm36",
+   "ticker": "WQTM.DE",
+   "above": 36.45,
+   "label": "WQTM au-dessus de 36,45 € : pas de renfort"
+  }
+ ],
+ "reading": "Les règles sont fixées à froid pour ne pas décider sous le coup de l'émotion. Une baisse du cours avec des jalons tenus et des trésoreries intactes est passagère : c'est le moment de renforcer. Une baisse accompagnée d'un jalon raté chez Quantinuum ou IBM, ou d'une vague d'émissions, est structurelle : on attend. Les seuils sont en euros sur Xetra et seront revus après chaque révision de l'indice.",
+ "sources": [
+  "WisdomTree (fiche du fonds, méthodologie de l'indice)",
+  "Communiqués du 3e trimestre 2026 des sociétés",
+  "Pipeline Invest Outlook (cours Xetra)",
+  "DARPA"
+ ]
+}
