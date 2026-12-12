@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Charte Invest Outlook (reprise de Salmon Outlook) : fond Sand, encre bleu pétrole, hausse verte, baisse brique.
 extension Color {
@@ -10,20 +11,32 @@ extension Color {
                   opacity: alpha)
     }
 
-    static let sand = Color(hex: 0xebe4d6)
-    static let cardBg = Color(hex: 0xfbf7ef, alpha: 0.96)
-    static let rule = Color(hex: 0xdbd0bd)
-    static let ink = Color(hex: 0x16221c)
-    static let sec = Color(hex: 0x5f5b50)
-    static let deep = Color(hex: 0x1d4f6e)
-    static let deep2 = Color(hex: 0x6f97ad)
-    static let up = Color(hex: 0x17754f)
-    static let down = Color(hex: 0xa53f1a)
-    static let flat = Color(hex: 0x8a7b5c)
-    static let tintCo = Color(hex: 0x1d4f6e, alpha: 0.10)
-    static let tintNews = Color(hex: 0x17754f, alpha: 0.09)
-    static let tintCal = Color(hex: 0xa53f1a, alpha: 0.08)
-    static let tintFx = Color(hex: 0x966e28, alpha: 0.12)
+    /// Couleur qui suit le mode clair / sombre du téléphone.
+    static func dyn(_ light: UInt32, _ dark: UInt32, _ la: Double = 1, _ da: Double = 1) -> Color {
+        func ui(_ h: UInt32, _ a: Double) -> UIColor {
+            UIColor(red: CGFloat((h >> 16) & 0xff) / 255, green: CGFloat((h >> 8) & 0xff) / 255,
+                    blue: CGFloat(h & 0xff) / 255, alpha: CGFloat(a))
+        }
+        return Color(UIColor { tc in tc.userInterfaceStyle == .dark ? ui(dark, da) : ui(light, la) })
+    }
+
+    // Clair : charte Sand. Sombre : fond presque noir, mêmes teintes éclaircies pour rester lisibles.
+    static let sand = dyn(0xebe4d6, 0x0c0e10)
+    static let cardBg = dyn(0xfbf7ef, 0x1a1d21, 0.96, 1)
+    static let rule = dyn(0xdbd0bd, 0x2c3035)
+    static let ink = dyn(0x16221c, 0xeef0f1)
+    static let sec = dyn(0x5f5b50, 0x9aa0a6)
+    static let deep = dyn(0x1d4f6e, 0x3f84b0)
+    static let deep2 = dyn(0x6f97ad, 0x8fb5cc)
+    static let up = dyn(0x17754f, 0x3fbf7f)
+    static let down = dyn(0xa53f1a, 0xe8693f)
+    static let flat = dyn(0x8a7b5c, 0xa69a80)
+    static let tintCo = dyn(0x1d4f6e, 0x3f84b0, 0.10, 0.18)
+    static let tintNews = dyn(0x17754f, 0x3fbf7f, 0.09, 0.15)
+    static let tintCal = dyn(0xa53f1a, 0xe8693f, 0.08, 0.15)
+    static let tintFx = dyn(0x966e28, 0xc89a4a, 0.12, 0.16)
+    /// Vignette des ETF et fonds : noire en clair, gris anthracite en sombre (pour se détacher du fond noir).
+    static let fundTile = dyn(0x111315, 0x26292e)
 }
 
 enum Fmt {

@@ -364,12 +364,16 @@ struct PositionRow: View {
 struct LineIcon: View {
     var line: Line
     var size: CGFloat = 26
+    @Environment(\.colorScheme) private var scheme
 
     var body: some View {
         if line.isFund {
             RoundedRectangle(cornerRadius: size * 0.22, style: .continuous)
-                .fill(Color.black)
+                .fill(Color.fundTile)
+                .overlay(RoundedRectangle(cornerRadius: size * 0.22, style: .continuous)
+                    .stroke(Color.white.opacity(scheme == .dark ? 0.14 : 0), lineWidth: 0.6))
                 .frame(width: size, height: size)
+                .floating(scheme)
                 .overlay(
                     Text(line.fundLabel)
                         .font(.system(size: size * 0.24, weight: .heavy))

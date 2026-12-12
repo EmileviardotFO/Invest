@@ -221,6 +221,9 @@ jour même). Voir `ios/README.md` (installation, onglets, import du portefeuille
   communs de placement, Crypto, Obligations (en bas) — remplacées le même jour par « Actions et ETF », « PEA », « Crypto »,
   « Obligations » ; ETF et fonds : vignette NOIRE harmonisée avec un libellé court (champ `short` de `data/instruments.json`,
   sinon déduit du nom par `Line.fundLabel`), pas de logo d'émetteur (`LineIcon`) ; logos 26 px, textes 13/11 ;
+  Mode sombre (2026-12-12) : toutes les couleurs de `Theme.swift` suivent le réglage du téléphone (`Color.dyn(clair, sombre)`) :
+  fond presque noir, cartes anthracite, teintes de la charte éclaircies ; vignettes « flottantes » (`.floating`, liseré clair et
+  ombre) pour que logos et vignettes noires des ETF (`Color.fundTile`, anthracite en sombre) se détachent du fond.
   chaque ligne : nom, valeur, gain de la période à droite
   (calculé avec `PHPoint.parts`) ; filtre discret « Tout ⌄ » gris en haut à droite ; textes un cran plus petits partout.
   Style « plateforme » retenu le 2026-12-12 (canevas, page « Nouvelle interface »), AUX COULEURS DE LA CHARTE : lignes

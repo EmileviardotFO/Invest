@@ -88,6 +88,7 @@ final class LogoCache {
 
 struct Logo: View {
     @EnvironmentObject var store: Store
+    @Environment(\.colorScheme) private var scheme
     var item: Item
     var domain: String? = nil
     var size: CGFloat = 34
@@ -106,7 +107,8 @@ struct Logo: View {
     var body: some View {
         ZStack {
             RoundedRectangle(cornerRadius: size * 0.24, style: .continuous).fill(Color.white)
-            RoundedRectangle(cornerRadius: size * 0.24, style: .continuous).stroke(Color.rule.opacity(0.7), lineWidth: 0.6)
+            RoundedRectangle(cornerRadius: size * 0.24, style: .continuous)
+                .stroke(scheme == .dark ? Color.white.opacity(0.18) : Color.rule.opacity(0.7), lineWidth: 0.6)
             if let img = img ?? url.flatMap({ LogoCache.shared.object(forKey: $0.absoluteString as NSString) }) {
                 Image(uiImage: img).resizable().interpolation(.high).scaledToFit().padding(size * 0.12)
                     .transition(.opacity)
@@ -116,6 +118,7 @@ struct Logo: View {
             }
         }
         .frame(width: size, height: size)
+        .floating(scheme)
         .task(id: url) { await load() }
     }
 
@@ -241,6 +244,11 @@ struct Bullets: View {
 }
 
 extension View {
+    /// Vignette « flottante » : ombre douce en clair, halo sombre plus marqué en mode sombre.
+    func floating(_ scheme: ColorScheme) -> some View {
+        self.shadow(color: Color.black.opacity(scheme == .dark ? 0.7 : 0.10), radius: scheme == .dark ? 3 : 1.5, x: 0, y: 1)
+    }
+
     func sandBackground() -> some View {
         self.background(Color.sand.ignoresSafeArea())
     }

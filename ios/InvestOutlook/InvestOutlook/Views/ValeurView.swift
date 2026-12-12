@@ -607,7 +607,7 @@ struct KV: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(9)
-        .background(RoundedRectangle(cornerRadius: 12).fill(Color.white.opacity(0.45)))
+        .background(RoundedRectangle(cornerRadius: 12).fill(Color.cardBg))
     }
 }
 
