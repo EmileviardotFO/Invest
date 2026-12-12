@@ -1,0 +1,522 @@
+{
+ "tk": "VRT",
+ "name": "Vertiv Holdings Co",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-06",
+ "type": "complète",
+ "cours": 191.54,
+ "verdict": "à surveiller, risque élevé",
+ "notes": {
+  "q": 75,
+  "p": 64,
+  "v": 63,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "aucun",
+ "structurel": "Mixte : la baisse reflète un doute sur la durée du cycle de l'IA, pas les résultats publiés. Mais ce doute touche le cœur de la thèse, puisque la société n'a qu'un seul marché.",
+ "these": "Le pari le plus direct sur les centres de données : +61 % de ventes, marge de 25 %, bilan sans dette. Divisé par deux depuis son sommet, il n'est plus cher si la croissance dure, mais c'est la valeur la plus volatile du secteur.",
+ "histoire": "Ancienne division Network Power d'Emerson, vendue au fonds Platinum Equity en 2016 et rebaptisée Vertiv ; cotée en 2020 par fusion avec une société d'acquisition. Président exécutif : David Cote (ancien patron de Honeywell) ; directeur général : Giordano Albertazzi.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Spécialiste pur de l'alimentation et du refroidissement des centres de données"
+   ],
+   "contre": []
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Amériques : 69 % des ventes, +74,5 % ; Asie +50 %",
+    "Au cœur du marché le plus dynamique"
+   ],
+   "contre": [
+    "Un seul marché final ; Europe à +23 % seulement"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Marques installées (Liebert), services de maintenance"
+   ],
+   "contre": [
+    "Concurrence frontale de Schneider, Eaton et Legrand, qui achètent tous des spécialistes du refroidissement"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Clients qui commandent 12 à 18 mois à l'avance"
+   ],
+   "contre": [
+    "Carnet « pas une promesse de ventes » selon la société elle-même"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Prévisions relevées sur tous les indicateurs"
+   ],
+   "contre": [
+    "Ne publiera plus ses commandes : moins de transparence au moment où le marché en veut plus"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "T3 2026 : CA 4,31 Md$ (+61 %, dont +55 % en organique) ; prévision 2026 : +38 % en organique, BPA ajusté 7,10-7,20 $ (+70 %)"
+   ],
+   "contre": [
+    "100 à 150 M$ de ventes du T2 décalées sur le T3"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Marge ajustée de 25,2 % (+2,9 points) ; Amériques 29,4 %, Europe 28,0 %",
+    "Prévision annuelle de 23,5 à 24,5 %"
+   ],
+   "contre": [
+    "Asie à 17 % seulement"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Cash-flow libre ajusté de 2,23 Md$ sur neuf mois, 2,6 à 2,8 Md$ visés sur l'année ; trésorerie de 3,7 Md$ pour 2,9 Md$ de dette"
+   ],
+   "contre": [
+    "Trésorerie nette modeste (environ 0,8 Md$)"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Investit dans ses capacités"
+   ],
+   "contre": [
+    "Pas de dividende significatif"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Refroidissement liquide, alimentation haute densité"
+   ],
+   "contre": []
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [],
+   "contre": [
+    "Bêta de 2,2 ; titre 49 % sous son plus haut ; annulations possibles si l'IA déçoit"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Avis moyen : achat fort ; objectif moyen 321 $ (+68 %)"
+   ],
+   "contre": [
+    "+16,5 % le jour des résultats, −12,9 % une semaine plus tard"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Rendement du cash-flow libre d'environ 3,7 % ; 49 % sous son plus haut",
+    "19 fois le bénéfice attendu pour 2027"
+   ],
+   "contre": [
+    "Près de 27 fois le bénéfice ajusté de 2026 (7,15 $)",
+    "Tout repose sur 2027, pour laquelle la direction ne donne encore aucune prévision"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Potentiel le plus élevé du groupe"
+   ],
+   "contre": [
+    "Risque le plus élevé aussi : valeur de conviction, pas de fond de portefeuille"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "26,8 fois",
+   "BPA 7,15 $ (prévision 2026 de la société, ajusté) : 30,5 fois sur le bénéfice non ajusté (6,29 $) ; cours 191,54 $. Médiane des dix : 24,7"
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "21,2 fois",
+   "(75,2 − 0,78) / 3,52 Md$. Résultat opérationnel ajusté 2026, milieu de la prévision de la société ; trésorerie nette calculée au bilan du 30 sept. 2026 : 3 512,9 + 198,8 − 2 928,5 = 783 M$ ; 392,7 M d'actions diluées. Fiabilité : publié."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "3,6 %",
+   "2,70 / 75,2 Md$ ; milieu de la prévision 2026 (2,6 à 2,8 Md$), dont 2,23 Md$ déjà réalisés sur neuf mois"
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 4,3 % par an",
+   "rendement exigé 8 % − rendement du cash-flow"
+  ],
+  [
+   "PER prévu selon Yahoo (non retenu)",
+   "19,4 fois",
+   "repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "-49 %",
+   "plus haut 376,23 $"
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 19 % par an",
+   "moyenne pondérée des trois scénarios (jugement)"
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "2,6",
+   "hausse vers l'objectif moyen / baisse sous le plus bas annuel"
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "47 %",
+   "Yahoo, 12 derniers mois"
+  ],
+  [
+   "Trésorerie nette",
+   "0,8 Md $",
+   "calculée au bilan du 30 sept. 2026 ; produits constatés d'avance : 4,1 Md$"
+  ],
+  [
+   "PER sur le bénéfice ajusté 2026",
+   "environ 27 fois",
+   "191,54 $ / 7,15 $"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Retour vers l'objectif moyen des analystes, autour de 321 $ (+68 %)."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Résultats conformes, multiple stable : entre 186 et 220 $."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Retour sous le plus bas de 52 semaines, vers 142 $ (-26 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Bénéfice par action +22 % par an, multiple de 25 fois : autour de 667 $ dans 5 ans, soit environ 27 % par an dividende compris."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Bénéfice par action +18 % par an, multiple de 22 fois : autour de 497 $ dans 5 ans, soit environ 21 % par an dividende compris."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Bénéfice par action +4 % par an, multiple de 17 fois : autour de 204 $ dans 5 ans, soit environ 2 % par an dividende compris."
+  }
+ ],
+ "risques": [
+  "Perte durable possible : retournement du cycle des centres de données, seul marché de la société",
+  "Annulations ou reports de commandes",
+  "Concurrents plus grands et diversifiés qui investissent le refroidissement",
+  "Moindre transparence (commandes non publiées)"
+ ],
+ "changer": "Vers le haut : prévision 2027 d'au moins 25 % de croissance en février. Vers le bas : croissance 2027 sous 15 %, marge en recul, baisse des investissements annoncés par les hyperscalers.",
+ "faits": [
+  {
+   "d": "2026-11-04",
+   "t": "−12,9 % en une séance, avec tout le secteur, après les élections de mi-mandat"
+  },
+  {
+   "d": "2026-10-28",
+   "t": "T3 2026 : CA 4,31 Md$ (+61 %), marge ajustée 25,2 %, BPA ajusté 2,21 $ ; prévision 2026 relevée à 14,45-14,85 Md$ de CA ; la société cessera de publier ses commandes ; titre +16,5 %"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02-10",
+   "t": "Prochains résultats (date Yahoo, à confirmer)"
+  }
+ ],
+ "niveaux": "149,83 $ (plus bas sur 52 semaines) ; 376,23 $ (plus haut) ; objectif moyen des analystes 321 $ (fourchette 200 à 416).",
+ "dividende": "Dividende symbolique (0,15 %).",
+ "acces": "NYSE, en dollars. Non éligible au PEA.",
+ "sensibilites": {
+  "Cuivre": -1,
+  "Taux d'intérêt": -1,
+  "Dollar": 0,
+  "Centres de données": 2,
+  "Bâtiment": 0,
+  "Réseaux électriques": 0,
+  "Prix de l'énergie": 1,
+  "Droits de douane": -1,
+  "Chine": 0,
+  "Réglementation": 0
+ },
+ "liens": [
+  [
+   "SU.PA",
+   "concurrent"
+  ],
+  [
+   "ETN",
+   "concurrent"
+  ],
+  [
+   "LR.PA",
+   "concurrent"
+  ],
+  [
+   "NVDA",
+   "donneur d'ordre indirect"
+  ],
+  [
+   "MSFT",
+   "client final"
+  ],
+  [
+   "IREN",
+   "client du même cycle"
+  ]
+ ],
+ "averifier": [
+  "Carnet de commandes (plus publié)",
+  "Part des services récurrents",
+  "Prévision 2027, attendue en février",
+  "Rachats d'actions",
+  "Société cotée depuis 2020 : pas d'historique sur 10 ans",
+  "Confiance encore faible sur les piliers 10, 11, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+ ],
+ "sources": [
+  "Vertiv : résultats du T3 2026 (28 oct. 2026, PR Newswire via Finviz)",
+  "Vertiv : résultats du T3 2026 (28 oct. 2026, PR Newswire)",
+  "Trefis (5 nov. 2026), Earnings Whispers, Datacenter Dynamics, Finimize",
+  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+ ],
+ "series10": {
+  "unit": "Md$",
+  "note": "Série 2018-2025, en milliards de dollars : Vertiv est entrée en bourse par fusion avec une société d'acquisition en février 2020 et ses documents publiés ne remontent pas au-delà de 2018. Marge opérationnelle = résultat d'exploitation publié au compte de résultat consolidé / chiffre d'affaires, une seule définition, jamais la marge ajustée. Elle est à null en 2018 et 2019 : les comptes publiés de ces deux exercices ne comportent aucune ligne de résultat d'exploitation (seule une mesure de résultat avant intérêts et impôts apparaissait dans la réconciliation sectorielle : 0,4 % en 2018 et 4,7 % en 2019, non retenue pour ne pas mélanger deux définitions). Résultat net 2020 retenu à −0,327 Md$, chiffre retraité au titre des bons de souscription issus de l'opération d'introduction, contre −0,184 Md$ dans le communiqué initial. Cash-flow libre tel que publié par la société. Dividende : aucun avant 2020 (null), premier dividende annuel de 0,01 $ déclaré le 28 octobre 2020, passage au rythme trimestriel en 2024. Sources : communiqués annuels de Vertiv et dépôts à la SEC.",
+  "rows": [
+   {
+    "y": 2018,
+    "ca": 4.286,
+    "mop": null,
+    "rn": -0.314,
+    "fcf": -0.31,
+    "div": null
+   },
+   {
+    "y": 2019,
+    "ca": 4.431,
+    "mop": null,
+    "rn": -0.141,
+    "fcf": -0.008,
+    "div": null
+   },
+   {
+    "y": 2020,
+    "ca": 4.371,
+    "mop": 4.9,
+    "rn": -0.327,
+    "fcf": 0.163,
+    "div": 0.01
+   },
+   {
+    "y": 2021,
+    "ca": 4.998,
+    "mop": 5.2,
+    "rn": 0.12,
+    "fcf": 0.136,
+    "div": 0.01
+   },
+   {
+    "y": 2022,
+    "ca": 5.692,
+    "mop": 3.9,
+    "rn": 0.077,
+    "fcf": -0.26,
+    "div": 0.01
+   },
+   {
+    "y": 2023,
+    "ca": 6.863,
+    "mop": 12.7,
+    "rn": 0.46,
+    "fcf": 0.778,
+    "div": 0.025
+   },
+   {
+    "y": 2024,
+    "ca": 8.012,
+    "mop": 17.1,
+    "rn": 0.496,
+    "fcf": 1.135,
+    "div": 0.1125
+   },
+   {
+    "y": 2025,
+    "ca": 10.23,
+    "mop": 17.9,
+    "rn": 1.333,
+    "fcf": 1.887,
+    "div": 0.175
+   }
+  ]
+ },
+ "demande": {
+  "note": "Demande et coût de revient, 2018-2026 (la ligne 2026 porte les NEUF PREMIERS MOIS au 30 septembre). LE FAIT LE PLUS IMPORTANT DU DOSSIER, et une correction de date : Vertiv a CESSÉ DE PUBLIER SES COMMANDES, son carnet et son ratio commandes sur facturation au trimestre. L'annonce ne date pas de fin octobre 2026 mais du 11 FÉVRIER 2026, à la conférence du 4e trimestre 2025, et elle est appliquée dès le communiqué du 22 avril 2026 ; octobre 2026 n'en est que la confirmation verbale (« we are not planning to share orders data going forward »). Ce qui reste publié : le carnet ANNUEL dans le 10-K seulement, donc le prochain point ne viendra qu'avec le 10-K 2026 vers février 2027 ; un commentaire qualitatif de pipeline ; et, de façon discrétionnaire, un chiffre de croissance des commandes quand il est flatteur — au 3e trimestre 2026 le titre du communiqué affiche « croissance organique des commandes de plus de 100 % » sans aucun tableau ni niveau absolu. Plus aucun ratio. Le carnet est en outre REDÉFINI de façon restrictive : « nous n'appelons pas carnet un accord de capacité, seulement un bon de commande ». CONSÉQUENCE POUR EMILE : la fréquence d'observation de la demande passe de trimestrielle à annuelle, au moment précis où le cycle est le plus tendu. C'est une perte d'information majeure et un signal de gouvernance en soi. Dernières données publiées : carnet 15,0 Md$ au 31 décembre 2025 (+109 %), commandes organiques du 4e trimestre +252 %, ratio environ 2,9. CE QUE LA SOCIÉTÉ NE PUBLIE PLUS NON PLUS : la décomposition prix/volume, abandonnée après 2022 — seule cette année est décomposée (365 M$ de prix contre 285 de volume, convertis par nous en 7,3 et 5,7 points). Depuis 2023 la hausse est attribuée « principalement aux volumes » sans chiffre. mb = marge brute en % des ventes, du commentaire de gestion quand il la donne ou calculée en ventes moins coût des ventes (Vertiv n'affiche pas de ligne de résultat brut) : 33,1 % (2018), 28,4 (2022, point bas), 36,3 (2025), 37,9 sur neuf mois 2026 contre 35,3 un an plus tôt. Lecture : effondrement 2021-2022 quand le coût a couru devant le prix, puis rattrapage par le prix et le volume ; 2025 quasi stable, explicitement « compensée par l'inflation des coûts, en particulier liée aux droits de douane ». conc = NULL POUR TOUTES LES ANNÉES, ET C'EST LE TROU LE PLUS GRAVE DU DOSSIER. Vérifié sur les 10-K de 2019 à 2025 et le 10-Q de septembre 2026 : aucune part du premier client, aucune part des dix premiers, aucune mention d'un client dépassant 10 % des ventes, aucune note de concentration de risque de crédit. Le seul langage est un facteur de risque répété d'année en année : les grands clients « constituent une part matérielle de notre clientèle » et « ont généralement un pouvoir d'achat supérieur », avec un risque explicite de « moindre levier dans les conditions contractuelles ». Indices indirects : la croissance des ventes aux hyperscalers et à la colocation atteint environ 45 % en 2025 ; et le 10-K 2022 reconnaît environ 170 M$ d'annulations imputables à UN SEUL grand client hyperscale — preuve que l'exposition unitaire est déjà matérielle. IMPLICATION : avec 62 % des ventes aux Amériques et 58,8 % aux seuls États-Unis en 2025, si un seul hyperscaler décale ses investissements, l'effet ne se lira pas dans un carnet, qui n'est plus publié au trimestre, mais directement dans l'organique américain du trimestre suivant. C'est le point où l'on travaille à l'aveugle, et il faut l'assumer : l'absence de chiffre n'est pas une absence de risque. RÉGIONS, en % : Amériques 50 (2019), 56 (2023 et 2024), 62 (2025) ; Asie-Pacifique 29 à 20 ; EMEA 21 à 18. États-Unis seuls 50,0 % (2023), 51,0 (2024), 58,8 (2025). L'EMEA décroche violemment (organique −29,4 % au 1er trimestre 2026, −2,4 au 2e, +19,3 au 3e) : la volatilité régionale trimestrielle est désormais le meilleur substitut public aux commandes. RÉCURRENT : services et pièces 22,1 % des ventes en 2024, 19,8 en 2025, 17,8 sur neuf mois 2026 — le récurrent se DILUE, il croît mais beaucoup moins vite que les projets. Marge brute par nature au 2e trimestre 2026 : produits environ 37,0 %, services environ 40,8 % — le service est plus riche mais trop petit pour amortir un trou de volume projets. Les produits constatés d'avance courants, toujours publiés, sont un bon indice avancé : 1 063 M$ fin 2024, 1 815 fin 2025, 4 120 M$ au 30 septembre 2026. COÛT DE REVIENT : 32 usines, capacité des commutateurs et jeux de barres « plus que doublée » depuis fin 2021, sites de Pune et de Pelzer ouverts en 2024, acquisitions Great Lakes, PurgeRite et Strategic Thermal Labs ; capex 226 M$ en 2025, 425 sur neuf mois 2026, 575-600 attendus pour 2026 et 3 à 4 % des ventes jusqu'en 2030. AUCUN TAUX D'UTILISATION publié, et le directeur financier reconnaît en octobre 2026 que « la forte montée en charge aux Amériques » a créé de l'inefficience, sans la chiffrer. Économies annoncées : environ 125 M$ par an sur la main-d'œuvre et 250 M$ par an sur les achats, et un pont de marge de 23,3 % en 2026 à plus de 27 % en 2030 décomposé en levier opérationnel, productivité et exécution commerciale. Autrement dit TOUT LE PONT DE MARGE REPOSE SUR LE LEVIER DE VOLUME, c'est-à-dire précisément sur la poursuite du volume : c'est l'asymétrie centrale du dossier. MARCHÉ ADRESSABLE, à lire à distance : marché servi d'environ 62 Md$ en 2025 élargi à environ 75, croissance annoncée de 16 à 18 % par an sur 2025-2030, opportunité de 3,25 à 3,75 M$ par MW en hausse de 10 à 15 % sur la fourchette précédente. Le cadre de 2024 annonçait 12-14 % par an et environ 25 % de marge en 2029 : le marché adressable et les objectifs ont été RELEVÉS APRÈS COUP, en suivant le cours plutôt qu'en l'anticipant. Un marché adressable qui grossit de 13 Md$ par décret interne et un prix par MW relevé de 10-15 % sont des hypothèses de prix de vente, pas des faits. SATURATION : le cycle est aujourd'hui en EXPANSION, pas mûr — organique +26,3 % en 2025, puis +22,6, +17,8 et +55,0 % aux trois premiers trimestres 2026, prévision relevée à 14,45-14,85 Md$. Mais trois choses interdisent de conclure tranquillement : le carnet « s'étire vers une fenêtre de douze à dix-huit mois » et un carnet qui s'étire est aussi un carnet qui se décale ; le dossier est un pari sur une poignée de clients jamais chiffrés dans une seule région ; et toute la marge promise vient du levier de volume alors que la société a cessé de publier l'indicateur qui aurait permis de voir le volume tourner. CE QUI PERMETTRAIT DE VOIR LE RETOURNEMENT AVANT LES AUTRES, dans ce qui reste publié : le carnet annuel du 10-K 2026 rapporté aux ventes (sous environ 1,3 année, l'excès de demande est fini) ; les produits constatés d'avance, qui plafonneraient avant les ventes ; l'organique des Amériques, seul miroir restant de la conversion du pipeline ; la prévision de capex (une cible passant sous 3 % des ventes dirait que la société ne croit plus à son propre marché adressable) ; l'abandon du langage « prix-coût positif » ; l'écart entre marge brute et marge opérationnelle, qui révèle l'inefficience d'une montée en charge mal absorbée ; et en sens inverse, si la société recommence à mettre en avant les accords de capacité, c'est que les bons de commande ralentissent. INTRANCHABLE : on sait que la marge monte, on sait qu'elle monte pendant que les volumes explosent, et on ne peut PAS dire quelle part tient au prix, au levier de volume (réversible par construction) ou à la productivité. Trancher exigerait une décomposition que la société a cessé de fournir ou un taux d'utilisation qu'elle n'a jamais fourni.",
+  "rows": [
+   {
+    "y": 2018,
+    "org": null,
+    "px": null,
+    "vol": null,
+    "mb": 33.1,
+    "carnet": 1.502,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2019,
+    "org": null,
+    "px": null,
+    "vol": null,
+    "mb": 32.8,
+    "carnet": 1.401,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2020,
+    "org": -0.9,
+    "px": null,
+    "vol": null,
+    "mb": 33.7,
+    "carnet": 1.845,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2021,
+    "org": 10.9,
+    "px": null,
+    "vol": null,
+    "mb": 30.5,
+    "carnet": 3.191,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2022,
+    "org": 13.3,
+    "px": 7.3,
+    "vol": 5.7,
+    "mb": 28.4,
+    "carnet": 4.754,
+    "bb": 1.15,
+    "conc": null
+   },
+   {
+    "y": 2023,
+    "org": 21.4,
+    "px": null,
+    "vol": null,
+    "mb": 35.0,
+    "carnet": 5.527,
+    "bb": 1.3,
+    "conc": null
+   },
+   {
+    "y": 2024,
+    "org": 17.5,
+    "px": null,
+    "vol": null,
+    "mb": 36.6,
+    "carnet": 7.2,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2025,
+    "org": 26.3,
+    "px": null,
+    "vol": null,
+    "mb": 36.3,
+    "carnet": 15.0,
+    "bb": 2.9,
+    "conc": null
+   },
+   {
+    "y": 2026,
+    "org": null,
+    "px": null,
+    "vol": null,
+    "mb": 37.9,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   }
+  ]
+ }
+}

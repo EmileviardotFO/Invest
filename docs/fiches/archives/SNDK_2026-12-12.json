@@ -1,0 +1,520 @@
+{
+ "tk": "SNDK",
+ "name": "Sandisk Corporation",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "complète",
+ "cours": 85.99,
+ "verdict": "attendre — sommet de cycle de la NAND, prix de contrat attendus en baisse dès début 2027 ; le cours suppose déjà un recul, mais les planchers des contrats longs n'ont jamais traversé un creux",
+ "notes": {
+  "q": 60,
+  "p": 63,
+  "v": 74,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère éliminatoire déclenché. Pas de dette financière (prêt à terme soldé le 4 mars 2026, ligne de crédit de 1,5 Md$ non tirée), 5 136 M$ de trésorerie au 2 octobre 2026, aucun contentieux significatif déclaré. À garder en tête : engagements envers Flash Ventures (6 559 M$ au 3 juillet 2026) et moitié des coûts fixes de la coentreprise due quel que soit le volume.",
+ "structurel": "Les deux à la fois. Structurel : le retournement des prix de la NAND est réel et attendu dès le 1er trimestre 2027 (TrendForce, 19 novembre 2026), donc les bénéfices records ne tiendront pas ; la croissance vient presque entièrement du prix (volumes +10 % environ pour un chiffre d'affaires +378 % au 1er trimestre 2027). Déjà dans le prix : le cours suppose une baisse d'environ 10 % par an du cash-flow, alors que 88,9 Md$ de contrats longs couvrent la moitié des volumes 2027 et les deux tiers de 2028. Ces contrats n'ont jamais traversé un bas de cycle.",
+ "these": "Pur fabricant de mémoire flash NAND au sommet du cycle : marge brute de 85 %, PER de 5,5 sur douze mois et de 3,1 sur l'objectif du trimestre annualisé, au cours de 85,99 $ (11 décembre 2026), soit 97,9 Md$ de capitalisation. Le marché paie peu parce qu'il n'y croit pas, et l'histoire lui donne raison : pertes nettes en 2024 et 2025, marge brute de 16 % en 2024. Tout tient à une question : les planchers des contrats longs résistent-ils quand les prix baissent ? Réponse lisible à partir des résultats de fin janvier 2027. D'ici là, attendre : dans la mémoire, le point bas arrive en général après les coupes de prévisions, pas avant, et elles n'ont pas commencé pour 2028.",
+ "histoire": "Activité flash historique de SanDisk, rachetée par Western Digital en 2016, puis scindée et recotée au Nasdaq le 21 février 2025 (80,1 % des actions distribuées aux actionnaires de Western Digital ; le solde cédé par étapes en 2025 et 2026). Siège à Milpitas (Californie), environ 11 100 salariés dans 33 pays, dont 74 % en Asie-Pacifique. Production par Flash Ventures, trois coentreprises détenues à 49,9 % avec Kioxia (six usines à Yokkaichi, deux à Kitakami, Japon), prolongées le 29 janvier 2026 jusqu'au 31 décembre 2034. Assemblage et test à Penang (Malaisie). Exercice de 52 ou 53 semaines clos fin juin ou début juillet (exercice 2026 clos le 3 juillet 2026). Division du titre 8 pour 1, cotation ajustée depuis le 20 novembre 2026. Dirigeants : David Goeckeler (président-directeur général), Luis Visoso (directeur financier). Ne pas confondre avec Western Digital (WDC), entité distincte depuis février 2025.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Un des cinq à six producteurs mondiaux de NAND, intégré de la conception à l'assemblage",
+    "Capacité partagée avec Kioxia jusqu'en 2034 : échelle d'un grand producteur pour la moitié de l'investissement",
+    "Production au Japon, aucune à Taïwan"
+   ],
+   "contre": [
+    "Produit standardisé : les mêmes puces chez tous les concurrents, prix de marché",
+    "Dépendance totale à Kioxia et à deux sites japonais",
+    "Un seul métier : aucune autre activité pour amortir une baisse de la NAND"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Centres de données : 4 802 M$ au 1er trimestre 2027 (44 % du chiffre d'affaires), +61 % en un trimestre",
+    "La direction attend environ +40 % de volumes pour les centres de données en 2027",
+    "Aucun client au-dessus de 10 % sur l'exercice 2026"
+   ],
+   "contre": [
+    "Appareils (téléphones, PC, automobile) : 53 % du chiffre d'affaires et volumes en baisse de 20 % sur un an, le prix détruit de la demande",
+    "Dix premiers clients : 44 % du chiffre d'affaires 2026 ; deux clients à 12 % chacun au 1er trimestre 2027",
+    "Asie : 65 % du chiffre d'affaires du trimestre"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Environ 8 000 brevets, technologie BiCS8 en production, BiCS10 annoncée",
+    "Contrats longs signés avec huit clients : relation plus étroite qu'une vente au comptant"
+   ],
+   "contre": [
+    "Aucun avantage visible au creux du cycle : marge brute de 16 % en 2024, pertes en 2024 et 2025",
+    "YMTC à environ 14 % des volumes mondiaux, volumes +50 % sur un an au 3e trimestre 2026 (Counterpoint)",
+    "Les clients ont plusieurs fournisseurs et pèsent sur les prix (facteurs de risque du 10-K)"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "88,9 Md$ de contrats restant à exécuter au 2 octobre 2026, dont environ 20 % sous douze mois",
+    "Garanties de 12,8 Md$ logées chez des banques tierces",
+    "Capex direct faible : 3,4 % du chiffre d'affaires en brut au 1er trimestre 2027, coentreprise comprise"
+   ],
+   "contre": [
+    "Planchers et plafonds de prix dits en conférence, absents du 10-K et du 10-Q",
+    "Garanties égales à 14 % seulement des contrats ; le 10-K admet qu'elles peuvent ne pas compenser toute la perte",
+    "Contrats jamais testés dans une baisse des prix : le plus ancien date de 2026"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Objectifs trimestriels dépassés en 2026 (1er trimestre 2027 : 11,0 Md$ pour 10,3-10,8 annoncés)",
+    "Dette entièrement remboursée en mars 2026"
+   ],
+   "contre": [
+    "9,5 Md$ de rachats d'actions en deux trimestres à environ 198 $ ajustés, plus du double du cours actuel",
+    "Ventes d'actions de dirigeants en septembre 2026 vers 1 520 $ avant division (formulaires 4 de la SEC)",
+    "Président et directeur général réunis en une seule personne"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Croissance entièrement interne, sans acquisition",
+    "Bascule vers les centres de données, mieux payés : recette par gigaoctet +320 % environ"
+   ],
+   "contre": [
+    "Volumes +10 % environ sur un an pour un chiffre d'affaires +378 % : croissance faite à plus de 90 % par le prix",
+    "Exercice 2026 : volumes +15 % environ pour un chiffre d'affaires +175 %",
+    "Volumes grand public en baisse de plus de 70 %"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Marge brute 85,0 %, marge d'exploitation 79,6 % au 1er trimestre 2027",
+    "Rentabilité des capitaux investis supérieure à 100 % sur douze mois"
+   ],
+   "contre": [
+    "Niveaux de sommet de cycle : marge brute de 16 % en 2024, 30 % en 2025",
+    "Stocks à 166 jours contre 115 un an plus tôt",
+    "Charges de sous-utilisation des usines en 2025 (75 M$)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Aucune dette financière, 5 136 M$ de trésorerie et 2 289 M$ de titres Nanya au 2 octobre 2026",
+    "Cash-flow libre de douze mois : 17 365 M$, 89 % du résultat net",
+    "Dilution contenue : 142,3 millions d'actions avant division contre 146,4 en août"
+   ],
+   "contre": [
+    "Engagements hors bilan envers Flash Ventures : 6 559 M$, exposition maximale estimée 2 944 M$",
+    "Créances +40 % en un trimestre (6 585 M$, 54 jours)",
+    "Résultat du trimestre aidé par 513 M$ de plus-value sur titres"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Engagement de rendre 100 % de l'excédent de trésorerie",
+    "Autorisation de rachat restante de 10,5 Md$, environ 11 % de la capitalisation, utilisable à un cours bien plus bas"
+   ],
+   "contre": [
+    "Rachats concentrés au sommet : 1 551 à 1 638 $ avant division au 1er trimestre 2027, soit 194 à 205 $",
+    "Dépréciation d'écart d'acquisition de 1 830 M$ en 2025",
+    "Aucun dividende"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "BiCS8 en production, BiCS10 avec des puces de 1 et 2 térabits",
+    "Mémoire flash à haut débit (HBF) : première puce dessinée, échantillons attendus en 2027",
+    "Recherche : 1 328 M$ sur l'exercice 2026"
+   ],
+   "contre": [
+    "Recherche tombée à 3,5 % du chiffre d'affaires au 1er trimestre 2027",
+    "HBF sans revenu à ce jour",
+    "Feuille de route partagée avec Kioxia : pas d'avance propre"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Aucun contentieux significatif",
+    "Pas de production à Taïwan ni en Chine"
+   ],
+   "contre": [
+    "Cycle de la mémoire : surcapacité attendue en 2027-2028, offre mondiale +25 à 30 % en 2027 (TrendForce)",
+    "Chine : montée de YMTC et baisse des commandes des hyperscalers chinois",
+    "Toute la production sur deux sites japonais ; pénalités dues par Sandisk si elle ne livre pas les volumes promis"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Attentes implicites très basses : le cours suppose environ −10 % par an de cash-flow",
+    "Objectifs d'analystes entre 85 et 375 $, opinions encore majoritairement à l'achat"
+   ],
+   "contre": [
+    "Objectifs en baisse (Goldman Sachs de 250 à 180 $ le 3 décembre 2026)",
+    "Prévisions de bénéfices 2028 pas encore abaissées : coupes probablement à venir",
+    "Bernstein voit le pic des prix de la NAND vers mi-2027"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 5,5 sur douze mois, 3,1 sur l'objectif annualisé",
+    "Valeur d'entreprise à 4,4 fois le résultat d'exploitation de douze mois",
+    "Rendement du cash-flow libre de 17,7 %"
+   ],
+   "contre": [
+    "Multiples calculés sur des bénéfices de sommet de cycle",
+    "Aucun bénéfice de milieu de cycle calculable : deux exercices sur trois en perte",
+    "5,4 fois les capitaux propres"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Asymétrie de 3,5 à cinq ans",
+    "Rachats très relutifs au cours actuel si le cash-flow tient"
+   ],
+   "contre": [
+    "Rendement pondéré d'environ 5,3 % par an seulement",
+    "30 % de probabilité d'un creux classique, avec −59 %",
+    "Asymétrie de 1,7 à douze mois"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "≈ 97,9 Md$",
+   "85,99 $ (clôture du 2026-12-11, Yahoo) × 1 138,3 millions d'actions (142 289 365 actions au 26 octobre 2026, page de garde du 10-Q, × 8 pour la division du 20 novembre 2026). Soit 90,2 Md€ au taux BCE de 1,0855 (2026-12-10)."
+  ],
+  [
+   "PER sur douze mois",
+   "5,5 fois",
+   "BPA comptable de douze mois au 2 octobre 2026 : 73,76 − 0,75 + 52,60 = 125,61 $ avant division, soit 15,70 $. Sur le BPA ajusté (70,88 − 1,22 + 49,51 = 119,17 $, soit 14,90 $) : 5,8 fois. Le BPA comptable du trimestre inclut 513 M$ de plus-value sur titres."
+  ],
+  [
+   "PER sur l'objectif annualisé",
+   "3,1 fois",
+   "Objectif de BPA ajusté du 2e trimestre 2027 : 55 à 57 $ avant division, milieu 56 $ × 4 ÷ 8 = 28,00 $. Base : prévision chiffrée de la société."
+  ],
+  [
+   "PER de milieu de cycle",
+   "non calculable",
+   "Historique publié trop court et déficitaire (pertes nettes 2024 et 2025). Hypothèse centrale à cinq ans : 16 $ par action, soit 5,4 fois."
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation",
+   "4,4 fois",
+   "VE = 97,88 − 5,21 de trésorerie et placements + 0,20 de loyers = 92,9 Md$. Résultat d'exploitation comptable (EBIT) de douze mois : 12 389 − 176 + 8 780 = 20 993 M$. Sur le trimestre annualisé (35,1 Md$) : 2,6 fois."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "17,7 %",
+   "Flux d'exploitation de douze mois 17 546 M$ (11 671 − 488 + 6 363) − investissements 181 M$ = 17 365 M$, rapporté à 97,9 Md$. Gonflé par environ 2,4 Md$ d'acomptes et dépôts de clients sur deux trimestres ; hors prêts nets à Flash Ventures."
+  ],
+  [
+   "Conversion en cash",
+   "89 %",
+   "17 365 / 19 422 M$ de résultat net de douze mois (11 433 − 112 + 8 101)."
+  ],
+  [
+   "ROIC − coût du capital",
+   "non significatif",
+   "ROIC d'environ 168 % : résultat d'exploitation après 13 % d'impôt (18,3 Md$) sur 10,8 Md$ de capitaux investis. Niveau de sommet de cycle ; coût du capital supposé à 11 %."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "−9,7 % par an",
+   "8 % − 17,7 % de rendement du cash-flow libre."
+  ],
+  [
+   "Rendement attendu à cinq ans",
+   "≈ +5,3 % par an",
+   "0,25 × 25,2 % + 0,45 × 8,6 % + 0,30 × (−16,5 %). Moyenne pondérée des rendements annualisés des trois scénarios."
+  ],
+  [
+   "Asymétrie",
+   "3,5 à cinq ans ; 1,7 à douze mois",
+   "Cinq ans : +208 % (265 $) contre −59 % (35 $). Douze mois : +63 % (140 $) contre −36 % (55 $)."
+  ],
+  [
+   "Cours / capitaux propres",
+   "5,4 fois",
+   "Capitaux propres de 18 134 M$ au 2 octobre 2026, soit 15,93 $ par action."
+  ],
+  [
+   "Volumes et prix",
+   "volumes ≈ +10 %, chiffre d'affaires +378 %",
+   "1er trimestre 2027 sur un an (10-Q) : exaoctets vendus presque +10 % ; centres de données ≈ +330 % en volume et ≈ +320 % en recette par gigaoctet ; appareils −20 % en volume ; grand public plus de −70 %. Exercice 2026 : volumes +15 % environ, chiffre d'affaires +175 %."
+  ],
+  [
+   "Stocks et créances",
+   "166 jours et 54 jours",
+   "Stocks : 166 jours contre 115 un an plus tôt. Créances : 54 jours contre 51. Fournisseurs : 71 jours (10-Q au 2 octobre 2026)."
+  ],
+  [
+   "Contrats longs",
+   "88,9 Md$, soit 91 % de la capitalisation",
+   "Contrats restant à exécuter : 59,8 Md$ au 3 juillet 2026 (19 % sous douze mois), 88,9 Md$ au 2 octobre 2026 (environ 20 %, soit ≈ 17,8 Md$). Garanties chez des banques tierces : 5,0 puis 12,8 Md$, hors bilan, soit 14 % du total. Il s'agit de chiffre d'affaires, pas de bénéfice."
+  ],
+  [
+   "Prix moyen des rachats d'actions",
+   "≈ 198 $",
+   "9,5 Md$ pour 6,0 millions d'actions sur deux trimestres, ÷ 8. 1er trimestre 2027 : 3 150 369 actions entre 1 551 et 1 638 $ avant division, soit 194 à 205 $."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Planchers respectés, nouveaux contrats signés, prix de contrat stables : environ 140 $ (+63 %)."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "Prix en baisse modérée, bénéfices encore élevés mais prévisions 2028 abaissées : 80 à 105 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Baisse des prix plus rapide, un client renégocie, objectif de marge abaissé : environ 55 $ (−36 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Modèle 2028-2030 tenu : résultat net d'environ 25 Md$, nombre d'actions réduit à environ 850 millions, 9 fois le bénéfice : environ 265 $, +25,2 % par an."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Cycle baissier amorti par les planchers : résultat net d'environ 13 Md$, environ 800 millions d'actions, 8 fois : environ 130 $, +8,6 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Creux classique en 2028-2029, contrats renégociés, marge brute d'environ 30 % : environ 35 $, −16,5 % par an."
+  }
+ ],
+ "risques": [
+  "Perte permanente : rachats massifs au sommet du cycle (9,5 Md$ à environ 198 $ l'action, plus du double du cours actuel).",
+  "Perte permanente : planchers contractuels renégociés par des clients beaucoup plus puissants que le fournisseur ; le 10-K reconnaît que les garanties peuvent ne pas compenser toute la perte et que faire valoir ses droits peut exiger un procès ou un arbitrage.",
+  "Montée de YMTC et surcapacité en 2027-2028 : offre mondiale attendue à +25-30 % en 2027, capex NAND mondial +26,7 % à 29,9 Md$ (TrendForce).",
+  "Baisse des prix de contrat dès le 1er trimestre 2027, avec une demande déjà en recul hors centres de données et des stocks à 166 jours.",
+  "Production entièrement au Japon, dépendance à Kioxia, coûts fixes de la coentreprise dus quel que soit le volume."
+ ],
+ "changer": "Vers « renforcer », trois signaux réunis (règle mémoire de la couche semi-conducteurs) : prévisions de bénéfices 2028 coupées et cours qui ne baisse plus, stocks qui cessent de monter, producteurs qui réduisent capex ou production ; et côté société : contrats restant à exécuter stables ou en hausse fin janvier, marge brute au-dessus de 80 % malgré des prix en baisse, aucun avenant défavorable. Vers « éviter » : un client qui renégocie ou sort d'un contrat, marge brute guidée sous 75 %, stocks au-delà de 180 jours, créances qui montent plus vite que le chiffre d'affaires, suspension des rachats.",
+ "faits": [
+  {
+   "d": "2026-06-22",
+   "t": "Plus haut de 52 semaines en séance : 294,30 $ ajustés de la division ; plus haut de clôture retenu par le pipeline : 291,88 $"
+  },
+  {
+   "d": "2026-08-05",
+   "t": "Exercice 2026 : chiffre d'affaires 20 248 M$ (+175 %), résultat net 11 433 M$ ; rachat d'actions supplémentaire de 14 Md$ autorisé"
+  },
+  {
+   "d": "2026-08-13",
+   "t": "Journée investisseurs, modèle 2028-2030 : croissance de 15 à 19 % par an, marge brute d'environ 80 %, marge d'exploitation d'environ 75 %, cash-flow libre ajusté d'environ 50 % du chiffre d'affaires, 100 % de l'excédent rendu aux actionnaires"
+  },
+  {
+   "d": "2026-10-29",
+   "t": "1er trimestre 2027 : chiffre d'affaires 11 031 M$ (+378 % sur un an, +23 % sur un trimestre), marge brute 85,0 %, résultat net 8 101 M$ dont 513 M$ de plus-value sur titres ; objectif du 2e trimestre 12,2 à 12,6 Md$ ; division 8 pour 1 annoncée"
+  },
+  {
+   "d": "2026-11-05",
+   "t": "Environ −20 % en séance après les élections de mi-mandat (crainte de retards des centres de données, Benzinga)"
+  },
+  {
+   "d": "2026-11-19",
+   "t": "TrendForce : prix de contrat de la NAND en baisse de 0 à 5 % au 1er trimestre 2027, toutes catégories en baisse à partir du 2e ; hausse du 4e trimestre 2026 ramenée de 15-20 % à 8-13 % ; prix au comptant déjà en recul de plus de 20 %"
+  },
+  {
+   "d": "2026-11-20",
+   "t": "Premier jour de cotation après la division 8 pour 1 : environ −16 % dans la baisse générale de la mémoire ; novembre −34,75 %"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Goldman Sachs abaisse son objectif de 250 à 180 $, achat maintenu ; Kioxia dépose un projet de cotation aux États-Unis"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "−11,35 % à 90,83 $ : Bernstein dégrade Micron et voit le pic des prix de la NAND vers mi-2027, de la DRAM fin 2027, « normalisation » en 2028"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "−8,55 % à 85,43 $ sur des informations de presse évoquant quatre nouvelles usines YMTC"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Clôture à 85,99 $"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Résultats du 2e trimestre 2027 (fin janvier, date à confirmer) : objectif 12,2 à 12,6 Md$, BPA ajusté de 55 à 57 $ avant division, soit 6,88 à 7,13 $"
+  },
+  {
+   "d": "2027-03",
+   "t": "Prévision TrendForce des prix de contrat du 2e trimestre 2027"
+  },
+  {
+   "d": "2027",
+   "t": "Premiers échantillons de mémoire flash à haut débit (HBF)"
+  }
+ ],
+ "niveaux": "85,99 $ au 11 décembre 2026. 294,30 $ : plus haut de 52 semaines (22 juin 2026). Environ 198 $ : prix moyen des rachats d'actions des deux derniers trimestres. 90,83 $ : clôture du 7 décembre 2026. 73,61 $ : clôture du 25 novembre 2026, point bas récent relevé. 24,94 $ : plus bas de 52 semaines. 15,93 $ : capitaux propres par action.",
+ "dividende": "Aucun dividende, et aucun prévu (10-K 2026). Le retour aux actionnaires passe par les rachats : 4,5 Md$ sur l'exercice 2026, 5,0 Md$ au 1er trimestre 2027, 10,5 Md$ d'autorisation restante au 2 octobre 2026, soit environ 11 % de la capitalisation.",
+ "acces": "Nasdaq, en dollars. Société américaine : non éligible au PEA, détention en compte-titres. Aucun dividende, donc pas de retenue à la source à gérer. Membre du S&P 500.",
+ "sensibilites": {
+  "prix de contrat de la mémoire": 2,
+  "capacité des producteurs chinois": -2,
+  "stocks des clients": -1,
+  "intelligence artificielle": 2,
+  "centres de données": 2,
+  "smartphone": 1,
+  "automobile": 0,
+  "taux d'intérêt": -1,
+  "dollar": 0,
+  "droits de douane": -1,
+  "Chine": -2,
+  "Taïwan": 0,
+  "réglementation": -1
+ },
+ "liens": [
+  [
+   "WDC",
+   "ancienne maison mère"
+  ],
+  [
+   "MU",
+   "concurrent"
+  ],
+  [
+   "285A.T",
+   "partenaire et concurrent"
+  ],
+  [
+   "005930.KS",
+   "concurrent"
+  ],
+  [
+   "000660.KS",
+   "concurrent"
+  ],
+  [
+   "STX",
+   "concurrent par substitution"
+  ]
+ ],
+ "averifier": [
+  "Planchers et plafonds de prix, marge de 80 % au prix plancher, 93,9 Md$ de revenu minimum et 16,5 Md$ de garanties : dits en conférence et dans la présentation, absents du 10-K et du 10-Q, qui parlent seulement de prix fixes et variables et de garanties financières",
+  "Droits de sortie et pénalités des clients : non publiés",
+  "Contradiction non levée sur le trimestre : la présentation mentionne deux nouveaux contrats, une lecture de presse aucun (huit clients inchangés) et un total de 91,1 Md$ en août contre 59,8 Md$ au 10-K du 3 juillet",
+  "Recette par gigaoctet et volumes en séquentiel, coût par gigaoctet : non publiés",
+  "Cash-flow libre ajusté de l'exercice 2026 entier non relevé",
+  "Date exacte des résultats de janvier 2027",
+  "Note Bernstein et information sur les usines YMTC lues en presse secondaire, pas à la source",
+  "Dates de fondation et de rachat par Western Digital non relues dans un document de la société",
+  "Étage 1 : capitalisation de 12,2 Md$ et PER de 0,6 calculés avec le nombre d'actions d'avant la division 8 pour 1 ; à corriger dans fundamentals_us.py"
+ ],
+ "sources": [
+  "Sandisk, communiqué de résultats du 1er trimestre 2027, pièce 99.1 du 8-K du 2026-10-29, et 8-K du même jour (division du titre)",
+  "Sandisk, 10-Q du trimestre clos le 2026-10-02 (rapport de gestion, note 4, partie II)",
+  "Sandisk, 10-K de l'exercice clos le 2026-07-03 (facteurs de risque, rapport de gestion, notes 1 et 4)",
+  "Sandisk, communiqué de résultats du 2026-08-05 et présentation aux investisseurs du 1er trimestre 2027",
+  "Sandisk, communiqué de la journée investisseurs du 2026-08-13",
+  "TrendForce, communiqué du 2026-11-19",
+  "Counterpoint, via Seoul Economic Daily du 2026-12-05",
+  "Motley Fool du 2026-12-07 (note Bernstein) ; Benzinga du 2026-11-05",
+  "Yahoo Finance, clôture du 2026-12-11 ; taux BCE du 2026-12-10 (data/fx.json)"
+ ],
+ "depuis_la_derniere_fiche": "première fiche complète, demandée par Emile à partir d'une vidéo vue sur les réseaux sociaux",
+ "note_methode": "Analyse complète, couche semi-conducteurs avec son complément mémoire (section 7, écrit le même jour). Notes de sommet de cycle : les piliers 08 et 14 reposent sur des bénéfices qui ne se répéteront pas tels quels.",
+ "series10": {
+  "unit": "M$",
+  "note": "Trois exercices seulement : Sandisk n'est indépendante que depuis le 21 février 2025, les exercices 2024 et 2025 sont en partie des comptes détourés de Western Digital. Exercices clos fin juin ou début juillet. Marge opérationnelle = résultat d'exploitation comptable / chiffre d'affaires ; 2025 inclut 1 830 M$ de dépréciation d'écart d'acquisition. Cash-flow libre calculé par nous : flux d'exploitation − investissements, hors prêts à Flash Ventures. Aucun dividende. Source : 10-K 2026.",
+  "rows": [
+   {
+    "y": 2024,
+    "ca": 6663,
+    "mop": -7.0,
+    "rn": -672,
+    "fcf": -475,
+    "div": 0
+   },
+   {
+    "y": 2025,
+    "ca": 7355,
+    "mop": -18.7,
+    "rn": -1641,
+    "fcf": -120,
+    "div": 0
+   },
+   {
+    "y": 2026,
+    "ca": 20248,
+    "mop": 61.2,
+    "rn": 11433,
+    "fcf": 11494,
+    "div": 0
+   }
+  ]
+ }
+}

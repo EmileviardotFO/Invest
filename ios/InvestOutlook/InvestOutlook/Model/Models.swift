@@ -59,8 +59,20 @@ struct Analysis {
     var v: Double?
     var conf: String?
     var per: Double?
+    /// complète | rapide | mise à jour
+    var type: String
+    /// Cours à la date de l'analyse.
+    var cours: Double?
+    /// Ce qui a changé depuis l'analyse précédente.
+    var chg: String
+    /// Notes des piliers à cette date ("02" → 3).
+    var pil: [String: Double] = [:]
 
     init(_ j: JSON) {
+        type = j["type"].str ?? ""
+        cours = j["cours"].dbl
+        chg = j["chg"].str ?? ""
+        for (k, v) in j["pil"].obj { if let x = v.dbl { pil[k] = x } }
         d = j["d"].str ?? ""
         by = j["by"].str ?? ""
         verdict = j["verdict"].str ?? ""
@@ -173,7 +185,7 @@ struct Core {
         families = j["families"].arr.map { f in
             (name: f["name"].str ?? "", ids: f["cats"].arr.compactMap { $0["id"].str })
         }
-        for (tk, a) in j["an"].obj { analyses[tk] = a.arr.map(Analysis.init).sorted { $0.d > $1.d } }
+        for (tk, a) in j["an"].obj { analyses[tk] = Array(a.arr.map(Analysis.init).enumerated()).sorted { $0.element.d != $1.element.d ? $0.element.d > $1.element.d : $0.offset > $1.offset }.map { $0.element } }
         for (tk, f) in j["fiches"].obj { if let s = f["f"].str { fiches[tk] = s } }
         charts = Set(j["charts"].strings)
         news = j["news"].arr.compactMap { n in

@@ -1,6 +1,6 @@
 """Embarque les données dans le site.
 
-Lit : data/universe.json, data/prices.json, data/fx.json, data/news.json, data/plan.json, data/instruments.json, data/companies/*.json
+Lit : data/analyses.json (complété par historique.py), data/universe.json, data/prices.json, data/fx.json, data/news.json, data/plan.json, data/instruments.json, data/companies/*.json
 Écrit : docs/index.html (contenu de <script id="seed">), sans toucher au reste de la page.
 Lancer : python3 scripts/build_site.py
 """
@@ -18,6 +18,8 @@ def load(name):
 
 
 def main():
+    import historique  # complète data/analyses.json (type, cours, piliers, ce qui a changé) et archive les fiches
+    historique.main()
     seed = {
         "universe": load("universe.json"),
         "prices": load("prices.json"),

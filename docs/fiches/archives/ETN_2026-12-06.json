@@ -1,0 +1,560 @@
+{
+ "tk": "ETN",
+ "name": "Eaton Corporation plc",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-06",
+ "type": "complète",
+ "cours": 342.78,
+ "verdict": "à surveiller",
+ "notes": {
+  "q": 74,
+  "p": 77,
+  "v": 59,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "aucun",
+ "structurel": "Passager pour l'essentiel : le titre a perdu un quart depuis son sommet sur des craintes politiques et sur le thème de l'IA, pendant que commandes et marges battaient des records.",
+ "these": "L'équivalent américain de Schneider, avec la marge la plus haute du secteur (25 %), un carnet électrique Amériques de 16 Md$ au 30 septembre 2026, en hausse de 33 % et des commandes de centres de données doublées en un an. Comme Schneider, il a payé très cher une acquisition (Boyd, 22,5 fois l'EBITDA), qui dépasse pour l'instant ses prévisions.",
+ "histoire": "Fondée en 1911 (essieux de camions), devenue un groupe d'équipements électriques par acquisitions ; domiciliée en Irlande depuis le rachat de Cooper Industries en 2012. Rachat de Boyd Thermal finalisé en 2026. Directeur général : Paulo Ruiz depuis 2025.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Leader américain de la distribution électrique, du transformateur au tableau ; aéronautique en complément"
+   ],
+   "contre": []
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Ventes aux centres de données +65 %, commandes sur douze mois +101 % ; réseaux +20 % de commandes ; marchés attendus en hausse d'au moins 11 % en 2027",
+    "Carnet électrique hors États-Unis +76 % (hors Boyd)"
+   ],
+   "contre": [
+    "Très dépendant des États-Unis et, de plus en plus, des centres de données"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Capacités de production en forte expansion, délais et prix à son avantage"
+   ],
+   "contre": []
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Carnet électrique de plus de 20 Md$ (+46 %), commandes sur douze mois +43 %",
+    "Hausses de prix générales au 2 janvier ; l'écart prix-coûts reste positif"
+   ],
+   "contre": [
+    "Ventes de projets liées aux investissements des clients ; inflation des matières"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Prévision de croissance relevée trois fois en 2026 ; 18 des 25 projets d'extension de capacité achevés",
+    "Recentrage clair : la division véhicules sera fusionnée avec Dana début 2027"
+   ],
+   "contre": [
+    "Nouveau directeur général depuis 2025 ; nouvelle usine de transformateurs en phase d'apprentissage"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "T3 2026 : CA 8,9 Md$ (+28 %), dont +19 % en organique ; BPA ajusté record de 3,68 $"
+   ],
+   "contre": [
+    "Écart important entre BPA publié (2,77 $) et ajusté (3,68 $)"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Marge des segments record à 25,3 % ; électricité Amériques à 29,8 %",
+    "Marges additionnelles attendues en hausse en 2027"
+   ],
+   "contre": [
+    "Fournisseurs aéronautiques sous tension"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Cash-flow libre de 1,03 Md$ au trimestre ; 1,1 Md$ de trésorerie attendus de l'opération Dana",
+    "Pas de grande acquisition prévue dans les douze mois"
+   ],
+   "contre": [
+    "Dette nette d'environ 20 Md$ après 9,5 Md$ pour Boyd et 1,55 Md$ pour Ultra PCS"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Boyd tient mieux que prévu : 1,9 Md$ de CA en 2026 (1,7 prévu à l'achat), au moins 2,7 Md$ en 2027, carnet triplé",
+    "Sortie des activités véhicules, moins rentables"
+   ],
+   "contre": [
+    "Boyd payé 9,5 Md$, soit 22,5 fois son EBITDA 2026 : le même pari cher que Schneider avec PTC",
+    "Trois acquisitions en un an (Boyd, Ultra PCS, COL Group)"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Refroidissement liquide, moyenne tension, architecture en courant continu"
+   ],
+   "contre": []
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Politique américaine vis-à-vis des centres de données (−9,9 % le 4 nov. après les élections de mi-mandat)"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Avis moyen à l'achat, résultats au-dessus du consensus"
+   ],
+   "contre": [
+    "Titre 25 % sous son plus haut"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "PER prévu de 20,8 fois après la baisse"
+   ],
+   "contre": [
+    "Le PER de 24,9 repose sur le bénéfice ajusté ; sur le bénéfice comptable visé (10,44 $) il monte à 32,8. Rendement du cash-flow le plus faible des dix (2,5 %) avec 19,3 Md$ de dette nette après Boyd",
+    "PEG de 1,8 ; rendement du cash-flow d'environ 2,5 %"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Objectif moyen à 461 $ (+35 %)"
+   ],
+   "contre": [
+    "Sensibilité élevée au sentiment sur l'IA"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "24,9 fois",
+   "BPA 13,75 $ (prévision 2026 de la société, ajusté) : milieu de la fourchette 13,70-13,80 $ ; cours 342,78 $. Médiane des dix : 24,7"
+  ],
+  [
+   "PER sur le bénéfice comptable 2026",
+   "32,8 fois",
+   "342,78 $ / 10,44 $ (milieu de la prévision 10,39-10,49 $) ; l'écart avec l'ajusté vient surtout de l'amortissement des acquisitions"
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "18,4 fois",
+   "(133,5 + 19,3) / 8,29 Md$. résultat des segments 2026 estimé : 5,93 Md$ sur neuf mois + environ 2,36 Md$ au 4e trimestre ; avant frais de siège, donc flatteur ; dette nette calculée au bilan du 30 sept. 2026 : 1 594 + 710 + 17 802 − 528 − 290 = 19 288 M$. Fiabilité : publié en partie."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "2,5 %",
+   "3,30 / 133,5 Md$ ; estimation ; 1,03 Md$ au seul 3e trimestre"
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 5,5 % par an",
+   "rendement exigé 8 % − rendement du cash-flow"
+  ],
+  [
+   "PER prévu selon Yahoo (non retenu)",
+   "20,8 fois",
+   "repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "-25 %",
+   "plus haut 459,96 $"
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 14 % par an",
+   "moyenne pondérée des trois scénarios (jugement)"
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "2,5",
+   "hausse vers l'objectif moyen / baisse sous le plus bas annuel"
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "20 %",
+   "Yahoo, 12 derniers mois"
+  ],
+  [
+   "Dette nette",
+   "20,1 Md $",
+   "Yahoo, dernier bilan publié"
+  ],
+  [
+   "Prix payé pour Boyd Thermal",
+   "22,5 fois l'EBITDA",
+   "9,5 Md$, annoncé le 3 nov. 2025"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Retour vers l'objectif moyen des analystes, autour de 461 $ (+35 %)."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Résultats conformes, multiple stable : entre 332 et 394 $."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Retour sous le plus bas de 52 semaines, vers 296 $ (-14 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Bénéfice par action +16 % par an, multiple de 25 fois : autour de 866 $ dans 5 ans, soit environ 21 % par an dividende compris."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Bénéfice par action +12 % par an, multiple de 22 fois : autour de 639 $ dans 5 ans, soit environ 14 % par an dividende compris."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Bénéfice par action +6 % par an, multiple de 17 fois : autour de 375 $ dans 5 ans, soit environ 3 % par an dividende compris."
+  }
+ ],
+ "risques": [
+  "Retournement des investissements dans les centres de données",
+  "Dette et intégration de Boyd Thermal",
+  "Hostilité politique locale aux centres de données aux États-Unis",
+  "Goulots d'approvisionnement qui retardent la conversion du carnet"
+ ],
+ "changer": "Vers le haut : désendettement visible, marge au-dessus de 25 % sur l'année. Vers le bas : commandes sur douze mois en baisse, nouvelle grosse acquisition.",
+ "faits": [
+  {
+   "d": "2026-11-04",
+   "t": "−9,9 % en une séance après les élections de mi-mandat américaines, avec tout le secteur"
+  },
+  {
+   "d": "2026-11-03",
+   "t": "T3 2026 : CA 8,9 Md$ (+28 %, +19 % en organique), marge des segments 25,3 %, carnet électrique +46 % ; prévision annuelle relevée à 13-15 % de croissance organique et 13,70-13,80 $ de BPA ajusté ; accord pour acheter COL Group"
+  },
+  {
+   "d": "2026-06-11",
+   "t": "Accord avec Dana : la division véhicules (valorisée 5,1 Md$) sera séparée début 2027 ; Eaton recevra environ 1,1 Md$"
+  },
+  {
+   "d": "2026-03-12",
+   "t": "Achat de Boyd Thermal finalisé : 9,5 Md$, 22,5 fois l'EBITDA 2026 estimé"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02-02",
+   "t": "Prochains résultats (date Yahoo, à confirmer)"
+  }
+ ],
+ "niveaux": "311,33 $ (plus bas sur 52 semaines) ; 459,96 $ (plus haut) ; objectif moyen des analystes 461 $ (fourchette 333 à 556).",
+ "dividende": "Rendement de 1,3 %, environ 43 % du bénéfice, versé chaque trimestre.",
+ "acces": "NYSE, en dollars. Société de droit irlandais : éligibilité au PEA à vérifier auprès du courtier.",
+ "sensibilites": {
+  "Cuivre": -1,
+  "Taux d'intérêt": -1,
+  "Dollar": 1,
+  "Centres de données": 2,
+  "Bâtiment": 1,
+  "Réseaux électriques": 2,
+  "Prix de l'énergie": 0,
+  "Droits de douane": 0,
+  "Chine": 0,
+  "Réglementation": 1
+ },
+ "liens": [
+  [
+   "SU.PA",
+   "concurrent"
+  ],
+  [
+   "VRT",
+   "concurrent"
+  ],
+  [
+   "ABBN.SW",
+   "concurrent"
+  ],
+  [
+   "HUBB",
+   "concurrent"
+  ],
+  [
+   "MSFT",
+   "client final"
+  ]
+ ],
+ "averifier": [
+  "Dette nette exacte et levier après Boyd",
+  "Cash-flow libre 2026",
+  "Prix de COL Group",
+  "Éligibilité au PEA (société irlandaise)",
+  "Marges sur 10 ans",
+  "Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+ ],
+ "sources": [
+  "Eaton : résultats du T3 2026 (3 nov. 2026), annonces Boyd Thermal (3 nov. 2025, 12 mars 2026), dépôt SEC du T2 2026 (opération Dana)",
+  "Zacks (conférence du T3), Bloomberg, CCJ",
+  "Eaton : résultats du T3 2026 (3 nov. 2026, Business Wire)",
+  "Zacks, MarketBeat (conférence), Trefis",
+  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+ ],
+ "series10": {
+  "unit": "Md$",
+  "note": "Dix exercices civils 2016-2025, en milliards de dollars. Marge opérationnelle CALCULÉE PAR NOUS avec une seule définition sur toute la série : (ventes − coût des produits vendus − frais commerciaux et administratifs − recherche et développement) / ventes, les quatre lignes reprises au compte de résultat publié. Eaton ne publie aucune ligne de résultat d'exploitation à son compte de résultat : la marge n'est donc pas un chiffre publié. Ce n'est pas non plus le « résultat des segments » mis en avant par la société (6 713 M$ et 24,5 % en 2025), qui exclut les frais de siège et n'est jamais mélangé ici. Cash-flow libre = flux de trésorerie d'exploitation publié − investissements en immobilisations corporelles ; la méthode redonne exactement les montants publiés par Eaton pour 2022, 2023 et 2025. Rupture de périmètre : les cessions de l'Éclairage (Signify, mars 2020) et de l'Hydraulique (Danfoss, août 2021) n'ont pas été retraitées en activités abandonnées, ce qui explique la chute des ventes de 21,4 à 17,9 Md$ entre 2019 et 2020 (Covid compris). Résultat net gonflé en 2017 par la réforme fiscale américaine et en 2021 par la plus-value sur l'Hydraulique. Dividende : dividende déclaré par action ordinaire de l'exercice. Sources : communiqués annuels et 10-K d'Eaton.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 19.75,
+    "mop": 11.4,
+    "rn": 1.92,
+    "fcf": 2.06,
+    "div": 2.28
+   },
+   {
+    "y": 2017,
+    "ca": 20.4,
+    "mop": 12.4,
+    "rn": 2.99,
+    "fcf": 2.15,
+    "div": 2.4
+   },
+   {
+    "y": 2018,
+    "ca": 21.61,
+    "mop": 13.7,
+    "rn": 2.15,
+    "fcf": 2.09,
+    "div": 2.64
+   },
+   {
+    "y": 2019,
+    "ca": 21.39,
+    "mop": 13.4,
+    "rn": 2.21,
+    "fcf": 2.86,
+    "div": 2.84
+   },
+   {
+    "y": 2020,
+    "ca": 17.86,
+    "mop": 10.2,
+    "rn": 1.41,
+    "fcf": 2.56,
+    "div": 2.92
+   },
+   {
+    "y": 2021,
+    "ca": 19.63,
+    "mop": 12.5,
+    "rn": 2.14,
+    "fcf": 1.59,
+    "div": 3.04
+   },
+   {
+    "y": 2022,
+    "ca": 20.75,
+    "mop": 14.4,
+    "rn": 2.46,
+    "fcf": 1.94,
+    "div": 3.24
+   },
+   {
+    "y": 2023,
+    "ca": 23.2,
+    "mop": 16.8,
+    "rn": 3.22,
+    "fcf": 2.87,
+    "div": 3.44
+   },
+   {
+    "y": 2024,
+    "ca": 24.88,
+    "mop": 18.6,
+    "rn": 3.79,
+    "fcf": 3.52,
+    "div": 3.76
+   },
+   {
+    "y": 2025,
+    "ca": 27.45,
+    "mop": 19.0,
+    "rn": 4.09,
+    "fcf": 3.55,
+    "div": 4.16
+   }
+  ]
+ },
+ "demande": {
+  "note": "Demande et coût de revient, 2016-2025. CE QU'EATON NE PUBLIE PAS : aucune décomposition prix/volume de sa croissance organique, ni dans ses 10-K, ni dans ses communiqués, ni dans ses présentations analystes — c'est un manque structurel de sa communication. Le seul énoncé trouvé est qualitatif et daté : en 2018, « les hausses de prix ont entièrement compensé l'inflation des droits de douane et des matières premières ». mb = MARGE BRUTE CALCULÉE PAR NOUS, chiffre d'affaires net moins coût des produits vendus, les deux lignes lues au compte de résultat : 32,1 % (2016), 33,2 (2022), 36,4 (2023), 38,2 (2024), 37,6 % (2025). La série n'est PAS retraitée des cessions (Éclairage 2020, Hydraulique 2021), que la société n'a pas classées en activités abandonnées : la rupture entre 2022 et 2023 mélange donc effet de mix et effet prix-coût. carnet = carnet FERME TOTAL du groupe, publié seulement depuis le 10-K 2023 : environ 13,0 Md$ fin 2023 (76 % livrable sous douze mois), 15,9 fin 2024 (74 %), 19,8 fin 2025 (69 %). La part livrable à moins d'un an se dégrade, ce qui veut dire que LE CARNET S'ALLONGE. Avertissement : le repère d'un « carnet électrique de plus de 20 Md$ » qui figurait dans cette fiche n'est PAS un chiffre publié — le publié est 16 Md$ pour l'électrique Amériques au 30 septembre 2026 et 19,8 Md$ de carnet ferme total groupe au 31 décembre 2025. bb = ratio commandes sur facturation du secteur électrique sur douze mois glissants, publié depuis 2023 seulement. conc = null, assumé : aucun client ne dépasse 10 % du chiffre d'affaires consolidé, et la part des centres de données dans les ventes n'est pas publiée. Ce que la société publie est une concentration PAR SEGMENT, en % des ventes du segment : électrique 22 % sur ses six plus gros clients, aérospatial 20 % sur trois avionneurs, véhicules 37 % sur quatre constructeurs, eMobility 18 % sur un seul. Lecture : le risque client est faible et atomisé dans l'électrique, qui pèse 73 % du groupe, et fort et captif dans véhicules et eMobility — précisément les deux activités qui SORTENT du groupe. SEGMENTS 2025 : électrique Amériques 13 276 M$ (48,4 %), le moteur, +31 % en deux ans et encore +22 % organique au 3e trimestre 2026 ; électrique reste du monde 6 815 M$ (24,8 %), nettement plus lent en interne (+12 % en deux ans) mais réaccéléré en 2026, dont 31 points des 58 % de croissance du 3e trimestre viennent de Boyd Thermal ; aérospatial 4 249 M$ (15,5 %), cycle long, croissance régulière mais modeste, et qui ne compensera jamais un accident de l'électrique ; véhicules 2 505 M$ (9,1 %), EN REPLI de 16 % en deux ans ; eMobility 604 M$ (2,2 %), stagnant autour de 600 M$ depuis trois ans — la promesse électrique n'a pas pris. POINT DE STRUCTURE DÉCISIF : Eaton a fusionné Véhicules et eMobility en un segment « Mobility » dès le 1er trimestre 2026, et ce segment DOIT ÊTRE SÉPARÉ au plus tard dans les quatre premiers mois de 2027, par combinaison avec Dana, les actionnaires d'Eaton détenant 50,1 % de l'ensemble. Conséquence pour une projection à cinq ans : à partir de 2027 Eaton est un pur électrique plus aérospatial, les 11 % de chiffre d'affaires les plus cycliques et les plus concentrés en clients disparaissent, et la marge publiée doit MÉCANIQUEMENT monter (Mobility à 17,2 % contre 29,8 % pour l'électrique Amériques). Toute série de marge historique devient non comparable à l'après-2027. CENTRES DE DONNÉES : les commandes du secteur électrique liées aux centres de données sont en hausse de PLUS DE 100 % sur douze mois glissants au 3e trimestre 2026, et le chiffre d'affaires de ce débouché d'environ 65 % sur un an — à comparer à +55 % et +50 % au 2e trimestre 2025 : la pente s'accélère. Mais la société NE PUBLIE PAS la part des centres de données dans son chiffre d'affaires ; l'« hypothèse de marché final » de 17 puis 21 % de ses présentations est d'une lecture ambiguë et ne doit pas être utilisée comme une part certifiée. La visibilité vient du carnet, pas d'un commentaire : carnet du secteur électrique +46 %, électrique Amériques 16 Md$ (+33 %), électrique reste du monde +121 %, ratio 1,3 pour l'électrique Amériques, grands projets annoncés +85 % depuis le début de 2026 et pipeline de négociations +55 %. RÉGIONS, par destination : États-Unis 60,7 % (2023), 60,9 (2024), 62,4 (2025) et surtout +3,05 Md$ sur les +4,25 de croissance du groupe en deux ans ; Europe stable à 18,5 ; Asie-Pacifique FIGÉE à 9,9 % trois ans de suite ; Amérique latine seule région en recul en valeur en 2025 (−13 %). Pour un groupe qui vend de l'électrification, ne gagner aucune part en Asie sur trois ans est le point faible le moins commenté du dossier. COÛT DE REVIENT, et il faut le dire : ce qu'Eaton publie est maigre. Aucun pont prix-coût, aucun programme de productivité nommé ni chiffré, et AUCUN CHIFFRAGE DES DROITS DE DOUANE depuis 2018 — ils n'apparaissent que dans la liste des risques prospectifs. Les seuls éléments : 18 des 25 projets de capacité de l'électrique Amériques achevés au 30 septembre 2026 avec « la partie la plus raide de la montée en charge derrière nous », une enveloppe d'investissement d'environ 1 150 M$ pour 2026 contre 900 pour 2025, et une marge de segment de 24,0 % (2024), 24,5 (2025, record) puis 25,3 % au 3e trimestre 2026. LECTURE MARGE × DEMANDE × COÛT : la marge brute saute de 33,2 % (2022) à 38,2 (2024) puis REDESCEND à 37,6 en 2025. On ne peut pas conclure à une dégradation du coût unitaire, et voici pourquoi on ne peut pas trancher — les trois causes possibles sont indiscernables dans ce qui est publié : un mix défavorable (Fibrebond, 474 M€ de ventes en 2025, modules préfabriqués a priori moins margés), un coût qui monte (matières, douanes non chiffrées, montée en charge de 25 projets de capacité dont 7 encore inachevés, qui chargent l'usine avant de produire), ou un prix qui ne suit plus. Dans le même temps la marge de SEGMENT continue de monter, ce qui dit que la dégradation, si elle existe, est en haut du compte de résultat et compensée plus bas. Et la demande du débouché dominant ne faiblit pas du tout. VERDICT SUSPENDU, et la raison du suspens est l'absence de pont prix-coût chez Eaton. Ce qui se vérifie en 2027 : si la marge brute remonte quand les 7 derniers projets s'achèvent et que Mobility sort, c'était du mix et de la montée en charge ; si elle reste à 37-38 % avec un ratio toujours à 1,3, c'est le coût de revient ou le prix. SATURATION : électrique Amériques, aucun signe, et c'est le seul segment où on peut l'affirmer sur pièces — le risque n'y est pas la demande mais l'exécution ; électrique reste du monde, deux régimes à ne pas confondre, l'accélération de 2026 coïncidant avec un périmètre neuf ; aérospatial sain mais plafonné par le cycle long ; véhicules SATURÉ ET EN DÉCLIN, le signal le plus clair étant qu'Eaton s'en sépare ; eMobility saturé au ras du sol. Europe : saturation relative de la POSITION d'Eaton plus que du marché. Synthèse : Eaton 2027-2030 est un pari sur la demande américaine d'électricité et de centres de données, documenté par un carnet qui s'allonge, avec une incertitude non levée sur le coût de revient parce que la société ne le publie pas, et un périmètre qui change début 2027.",
+  "rows": [
+   {
+    "y": 2016,
+    "org": null,
+    "px": null,
+    "vol": null,
+    "mb": 32.1,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2017,
+    "org": null,
+    "px": null,
+    "vol": null,
+    "mb": 32.6,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2018,
+    "org": 6,
+    "px": null,
+    "vol": null,
+    "mb": 32.8,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2019,
+    "org": 0,
+    "px": null,
+    "vol": null,
+    "mb": 33.0,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2020,
+    "org": -11,
+    "px": null,
+    "vol": null,
+    "mb": 30.5,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2021,
+    "org": 10,
+    "px": null,
+    "vol": null,
+    "mb": 32.3,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2022,
+    "org": 13,
+    "px": null,
+    "vol": null,
+    "mb": 33.2,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2023,
+    "org": 12,
+    "px": null,
+    "vol": null,
+    "mb": 36.4,
+    "carnet": 13.0,
+    "bb": 1.1,
+    "conc": null
+   },
+   {
+    "y": 2024,
+    "org": 8,
+    "px": null,
+    "vol": null,
+    "mb": 38.2,
+    "carnet": 15.9,
+    "bb": 1.1,
+    "conc": null
+   },
+   {
+    "y": 2025,
+    "org": 8,
+    "px": null,
+    "vol": null,
+    "mb": 37.6,
+    "carnet": 19.8,
+    "bb": 1.1,
+    "conc": null
+   }
+  ]
+ }
+}

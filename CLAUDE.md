@@ -173,6 +173,20 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   embarqués, écrits par Claude) + `io-notes` (collés par l'utilisateur dans la fiche, navigateur). Le bouton
   « Creuser » de la fiche joint le dernier résumé et demande ce qui a changé. « Copier mes listes et analyses »
   (page Suivi) sert à les transmettre pour les intégrer au dépôt. Garder chaque résumé sous 1 800 caractères.
+- **Historique des analyses (décision d'Emile du 2026-12-12) : on ne remplace jamais une analyse, on en ajoute une.**
+  `data/analyses.json` garde toutes les entrées d'une valeur, la plus récente en dernier : `d`, `by`, `type`
+  (complète | rapide | mise à jour), `cours`, `verdict`, `n` (notes), `pil` (notes des piliers à cette date), `chg`
+  (**ce qui a changé depuis l'analyse précédente**, 700 caractères au plus : cours, notes, piliers, verdict, hypothèses),
+  `s` (résumé). À chaque nouvelle analyse d'une valeur déjà notée : AJOUTER une entrée (ne pas modifier ni supprimer les
+  anciennes), écrire `chg` (ou `depuis_la_derniere_fiche` dans la fiche, repris automatiquement), puis remplacer
+  `docs/fiches/<valeur>.json`. `scripts/historique.py` (appelé par `build_site.py`, donc chaque soir et à chaque
+  reconstruction) complète `type`, `cours`, `pil` et `chg` de l'entrée datée à partir de la fiche, sans jamais toucher un
+  champ déjà rempli, et copie chaque version d'une fiche dans `docs/fiches/archives/<valeur>_<date>.json` (jamais
+  supprimées ; non lues par le site ni par l'app). Rendu : bloc « Historique des analyses » — `histHtml(tk)` dans
+  `docs/index.html` (fiche d'une valeur et onglet Analyse d'une société), `historyCard` dans `ios/…/Views/ValeurView.swift`
+  (affiché dès deux analyses) : date, type, cours et variation, verdict, trois notes avec l'écart à l'analyse précédente,
+  ce qui a changé, piliers modifiés, résumé dépliable. Écart entre une passe rapide et une analyse complète : signalé
+  comme non comparable. Avant de refaire une analyse, relire la dernière entrée et la dernière archive : on repart de là.
 - `openChart(valeur)` : graphique de cours en courbe (1M, 6M, 1A, 5A), lecture au curseur ou au doigt.
 - `#/douane` : droits de douane américains depuis `data/themes/douane.json` (par pays, par produit, chronologie,
   réactions passées, attentes, effet par poche, bénéficiaires). Les lignes détenues sont repérées dans le navigateur

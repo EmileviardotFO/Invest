@@ -71,6 +71,7 @@ struct ValeurView: View {
                 }
                 priceCard(q)
                 if let a = a { analysisCard(a) }
+                if let all = store.core.analyses[tk], all.count > 1 { historyCard(all) }
                 if let f = fiche, !f["notes"].isNull || !f["series10"].isNull { FullAnalysis(f: f) }
                 if let q = q { perfCard(q) }
                 dividendCard(q)
@@ -189,6 +190,94 @@ struct ValeurView: View {
             Text([a.by, a.conf.map { "confiance \($0)" } ?? ""].filter { !$0.isEmpty }.joined(separator: " · "))
                 .font(.caption).foregroundStyle(Color.sec)
         }
+    }
+
+    /// Historique : toutes les analyses gardées, la plus récente en haut, avec l'écart de notes et ce qui a changé.
+    func historyCard(_ all: [Analysis]) -> some View {
+        Card {
+            CardTitle(title: "Historique des analyses", note: "\(all.count) analyses")
+            ForEach(all.indices, id: \.self) { k in
+                let a = all[k]
+                let prev: Analysis? = k + 1 < all.count ? all[k + 1] : nil
+                let prevNoted: Analysis? = all.dropFirst(k + 1).first { $0.hasNotes }
+                VStack(alignment: .leading, spacing: 5) {
+                    Text(historyHead(a, prev)).font(.caption).foregroundStyle(Color.sec)
+                    if !a.verdict.isEmpty {
+                        Text(a.verdict).font(.subheadline.bold()).fixedSize(horizontal: false, vertical: true)
+                    }
+                    if a.hasNotes {
+                        Text(historyNotes(a, prevNoted)).font(.subheadline.monospacedDigit()).foregroundStyle(Color.deep)
+                            .fixedSize(horizontal: false, vertical: true)
+                    } else {
+                        Text("Analyse sans notes sur 100.").font(.caption).foregroundStyle(Color.sec)
+                    }
+                    if prev == nil {
+                        Text("Première analyse de la valeur.").font(.caption).foregroundStyle(Color.sec)
+                    } else {
+                        Text("Ce qui a changé").font(.caption.bold()).foregroundStyle(Color.sec)
+                        Text(a.chg.isEmpty ? "Non renseigné pour cette analyse." : a.chg)
+                            .font(.subheadline).fixedSize(horizontal: false, vertical: true)
+                        let pc = historyPillars(a, prevNoted)
+                        if !pc.isEmpty { Text("Piliers : " + pc).font(.caption).foregroundStyle(Color.sec).fixedSize(horizontal: false, vertical: true) }
+                    }
+                    Drawer(title: "Résumé de cette analyse") {
+                        Text(a.s).font(.subheadline).fixedSize(horizontal: false, vertical: true)
+                    }
+                }
+                .padding(.vertical, 4)
+                if k < all.count - 1 { Divider() }
+            }
+        }
+    }
+
+    func historyType(_ a: Analysis) -> String {
+        if !a.type.isEmpty { return a.type }
+        if a.by.contains("rapide") { return "rapide" }
+        if a.by.contains("complète") { return "complète" }
+        return "analyse"
+    }
+
+    func historyHead(_ a: Analysis, _ prev: Analysis?) -> String {
+        var parts = [Fmt.date(a.d), historyType(a)]
+        if let c = a.cours {
+            var t = "cours " + Fmt.num(c, 2)
+            if let pc = prev?.cours, pc > 0 { t += " (" + Fmt.pct((c / pc - 1) * 100) + ")" }
+            parts.append(t)
+        }
+        return parts.joined(separator: " · ")
+    }
+
+    func historyNotes(_ a: Analysis, _ prev: Analysis?) -> String {
+        func one(_ label: String, _ v: Double?, _ p: Double?) -> String? {
+            guard let v = v else { return nil }
+            var t = label + " " + String(Int(v.rounded()))
+            if let p = p, Int(p.rounded()) != Int(v.rounded()) {
+                let d = Int(v.rounded()) - Int(p.rounded())
+                t += " (" + (d > 0 ? "+" : "−") + String(abs(d)) + ")"
+            }
+            return t
+        }
+        var line = [one("Qualité", a.q, prev?.q), one("Potentiel", a.p, prev?.p), one("Valorisation", a.v, prev?.v)]
+            .compactMap { $0 }.joined(separator: " · ")
+        if let p = prev, (historyType(p) == "rapide") != (historyType(a) == "rapide") {
+            line += "\nÉcarts à lire avec prudence : une passe rapide ne se compare pas directement à une analyse complète."
+        }
+        return line
+    }
+
+    func historyPillars(_ a: Analysis, _ prev: Analysis?) -> String {
+        guard let p = prev, !a.pil.isEmpty, !p.pil.isEmpty else { return "" }
+        func f(_ x: Double) -> String { Fmt.num(x, x == x.rounded() ? 0 : 1) }
+        var out: [String] = []
+        for k in a.pil.keys.sorted() {
+            guard let x = a.pil[k] else { continue }
+            if let y = p.pil[k] {
+                if x != y { out.append(k + " : " + f(y) + " → " + f(x)) }
+            } else {
+                out.append(k + " noté " + f(x))
+            }
+        }
+        return out.joined(separator: " · ")
     }
 
     func perfCard(_ q: Quote) -> some View {

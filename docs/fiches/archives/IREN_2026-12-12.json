@@ -1,0 +1,434 @@
+{
+ "tk": "IREN",
+ "name": "IREN Limited",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "mise à jour",
+ "cours": 12.3,
+ "verdict": "à surveiller — attendre ; ne pas renforcer sur la baisse avant une annonce de financement et l'ARR de février",
+ "notes": {
+  "q": 44,
+  "p": 51,
+  "v": 54,
+  "conf": "faible"
+ },
+ "note_methode": "Mise à jour après la baisse des 10 et 11 décembre 2026. Premières notes sur 100 de la valeur : la fiche du 2026-12-06 n'en avait pas. Cours retenu : environ 12,3 $ en séance le 11 décembre, clôture à vérifier (dernière clôture relevée par la plateforme : 13,74 $ le 10 décembre). Pas de couche sectorielle neocloud : pondérations du référentiel commun.",
+ "eliminatoires": "Sous surveillance, non déclenché. 6 Md$ de capex FY27 non financés, désormais supérieurs à la capitalisation (environ 5,2 Md$) ; ce capex est modulable et aucune échéance de dette n'est identifiée avant 2029 (à vérifier). Déclenché si la société doit émettre massivement des actions sous 12 $ ou si un contrat est renégocié.",
+ "structurel": "Mixte. La baisse des 10 et 11 décembre est sectorielle (aucune nouvelle propre à IREN ; Nebius et CoreWeave baissent le même jour), mais elle aggrave par réflexivité le point structurel : plus le cours baisse, plus le financement par actions dilue.",
+ "these": "Les contrats et les sites sont réels (carnet 20,3 Md$, marge brute 86 %, sites et raccordements détenus en propre). Mais le besoin de 6 Md$ dépasse la capitalisation, et les fournisseurs (Nvidia, Broadcom) comme les prêteurs se durcissent envers les neoclouds. Tant que le financement n'est pas bouclé, le cours bas n'est pas une marge de sécurité.",
+ "histoire": "Constituée le 2018-11-06 en Nouvelle-Galles du Sud sous le nom Iris Energy, par Daniel et William Roberts ; premier site en Colombie-Britannique racheté en janvier 2020 ; cotée au Nasdaq le 2021-11-17 ; renommée IREN Limited en novembre 2024 ; contrat Microsoft (environ 9,7 Md$ jusqu'en 2031) le 2025-11-02 ; Horizon 1 (50 MW) accepté par Microsoft en août 2026 ; rachat de Mirantis (environ 538 M$) en 2026 ; arrêt du minage prévu en décembre 2026.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Possède toute la chaîne : terrains, raccordements électriques (environ 4,5 GW), centres de données, GPU",
+    "Pas de loyers de colocation : maîtrise du calendrier et des coûts"
+   ],
+   "contre": [
+    "Fournisseur de capacité remplaçable aux yeux d'un hyperscaler",
+    "Dépend de Nvidia pour les GPU et de Microsoft pour près de la moitié du carnet"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Demande de calcul IA en croissance structurelle",
+    "Carnet de 20,3 Md$, dont environ deux tiers auprès de clients notés qualité investissement"
+   ],
+   "contre": [
+    "Microsoft pèse 47 % du carnet",
+    "Sites concentrés au Texas et en Colombie-Britannique",
+    "Bloomberg Intelligence a abaissé de 40 % sa prévision de capex des neoclouds 2027-2030"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Électricité et terrains sécurisés à l'époque du minage, rares aujourd'hui",
+    "Marge brute de 86 % sur l'AI Cloud"
+   ],
+   "contre": [
+    "La location de GPU reste une commodité : le moins cher à financer gagne",
+    "Troisième neocloud coté par la taille, loin derrière CoreWeave et Nebius",
+    "Glissements de calendrier répétés"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Contrats pluriannuels avec prépaiements (2,54 Md$ de produits constatés d'avance)",
+    "Visibilité : carnet égal à environ 29 fois le chiffre d'affaires des douze derniers mois"
+   ],
+   "contre": [
+    "Intensité capitalistique extrême : 4,82 Md$ de capex pour 228 M$ de chiffre d'affaires au trimestre",
+    "Un GPU se déprécie en 4 à 6 ans et se rachète"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Mutation du minage vers l'IA réalisée ; première tranche Microsoft livrée en août 2026",
+    "Environ 3 Md$ d'actions vendues vers 50 $ entre mars et septembre 2026, au plus haut"
+   ],
+   "contre": [
+    "Objectif d'ARR repoussé deux fois (fin 2026, puis 31 janvier, voire fin février 2027)",
+    "Capex réduit pour raison de financement ; deux co-directeurs généraux fondateurs"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Croissance entièrement organique : AI Cloud de 71 à 200 M$ en un trimestre",
+    "Chiffre d'affaires +110,8 % par an sur trois ans (radar de la plateforme, comptes SEC)"
+   ],
+   "contre": [
+    "Bénéfice par action négatif ; nombre d'actions passé de 380,7 à 424,4 millions entre fin juin et fin octobre 2026",
+    "Chiffre d'affaires total en recul sur un an (228 contre 240 M$) avec la fin du minage"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Marge brute 86 %, EBITDA ajusté 66 M$ soit 29 % du chiffre d'affaires"
+   ],
+   "contre": [
+    "Perte nette de 263 M$ au trimestre",
+    "Rentabilité du capital investi négative",
+    "Cash-flow libre très négatif"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 1,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie de 3,52 Md$ au 30 septembre 2026",
+    "Convertibles à coupon de 0 à 1 %, échéances 2029 à 2033"
+   ],
+   "contre": [
+    "Dette nette passée de 0,22 à 4,43 Md$ en un trimestre",
+    "6 Md$ de capex FY27 non financés, plus que la capitalisation",
+    "Dilution chronique ; coût marginal de la dette de 6 à 9 %"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Investit dans des sites détenus en propre plutôt que loués",
+    "Actions émises quand le cours était haut"
+   ],
+   "contre": [
+    "Ni dividende ni rachat ; émettrice nette d'actions",
+    "Rachat de Mirantis payé surtout en actions (502 M$)",
+    "Capex engagé avant d'être financé"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Halls à refroidissement liquide pour GPU Nvidia GB300",
+    "Couche logicielle ajoutée avec Mirantis"
+   ],
+   "contre": [
+    "Technologie achetée à Nvidia, pas propriétaire",
+    "Note SemiAnalysis d'octobre 2026 sur la fiabilité des sites canadiens"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 1,
+   "conf": "moyenne",
+   "pour": [
+    "Sites déjà autorisés et raccordés à Childress"
+   ],
+   "contre": [
+    "Texas : gel des permis, moratoire de deux ans proposé (SB 296), session le 12 janvier 2027",
+    "Fournisseurs et prêteurs plus sélectifs envers les neoclouds",
+    "Positions courtes proches de 33 % du flottant"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Attentes implicites modestes : le cours ne paie que les contrats en cours",
+    "Consensus encore à l'achat"
+   ],
+   "contre": [
+    "Révisions en baisse (B. Riley de 64 à 50 $ le 1er décembre)",
+    "Objectifs moyens de 50 à 62 $ selon les agrégateurs, sans rapport avec le cours : peu informatifs"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Valeur d'entreprise égale à 2,4 fois l'ARR visé et 0,48 fois le carnet",
+    "−82 % sous le plus haut de 52 semaines"
+   ],
+   "contre": [
+    "Aucun bénéfice ni cash-flow libre pour ancrer un multiple",
+    "7,5 fois le chiffre d'affaires des douze derniers mois",
+    "La dilution à venir n'est pas dans le nombre d'actions actuel"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Espérance à 2 ans d'environ 19 $, asymétrie proche de 4"
+   ],
+   "contre": [
+    "Dispersion extrême : de moins de 5 $ à plus de 35 $",
+    "Scénario défavorable à 30 %, avec perte permanente"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "environ 5,2 Md$",
+   "424,36 M d'actions au 2026-10-30 (page de garde du 10-Q) × 12,3 $"
+  ],
+  [
+   "Valeur d'entreprise",
+   "environ 9,65 Md$",
+   "Capitalisation 5,22 Md$ + dette nette 4,43 Md$ au 2026-09-30"
+  ],
+  [
+   "Valeur d'entreprise / ARR visé",
+   "2,4 fois",
+   "9,65 / 4,0 Md$ d'ARR visé pour fin janvier-février 2027 (objectif de la société, non encore en service)"
+  ],
+  [
+   "Valeur d'entreprise / carnet",
+   "0,48 fois",
+   "9,65 / 20,3 Md$"
+  ],
+  [
+   "Capitalisation / chiffre d'affaires 12 mois",
+   "7,5 fois",
+   "CA 12 mois = 707 (FY26) − 240 (T1 FY26) + 228 (T1 FY27) = 695 M$"
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "négatif",
+   "Capex du seul T1 FY27 : 4,82 Md$, soit environ 93 % de la capitalisation"
+  ],
+  [
+   "Dilution si la moitié des 6 Md$ est levée en actions",
+   "environ 59 %",
+   "3 Md$ / 12,3 $ = environ 244 M d'actions nouvelles pour 424 M existantes"
+  ],
+  [
+   "ROIC − WACC",
+   "négatif",
+   "Résultat opérationnel négatif ; WACC retenu 12 % (valeur risquée)"
+  ],
+  [
+   "Espérance à 2 ans",
+   "environ 19 $, soit +25 % par an",
+   "0,25 × 37,5 + 0,45 × 18 + 0,30 × 6 ; jugement, dispersion extrême"
+  ],
+  [
+   "Asymétrie",
+   "environ 4",
+   "Hausse +205 % vers 37,5 $ / baisse −51 % vers 6 $"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "ARR de plus de 4 Md$ en service fin février, financement surtout par dette adossée et prépaiements → 25-35 $"
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Nouveau glissement d'un trimestre, financement mixte avec 2 à 3 Md$ d'actions à bas prix (dilution 40-60 %) et capex réduit → 12-18 $"
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Crédit fermé, report ou renégociation d'un client, moratoire texan → 4-8 $"
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "1,5 à 2 GW en service, ARR de 8 à 10 Md$, dette refinancée → 50-70 $"
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "ARR de 4 à 5 Md$, croissance bridée par le financement, forte dilution → 15-25 $"
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "Surcapacité de GPU, convertibles 2029-2033 refinancées en actions, restructuration → moins de 5 $"
+  }
+ ],
+ "risques": [
+  "Financement : 6 Md$ à lever, plus que la capitalisation (perte permanente par dilution)",
+  "Durcissement des fournisseurs et des prêteurs envers les neoclouds (Nvidia, Broadcom, coupons de 8,5 à 9 %)",
+  "Dépendance à Microsoft (47 % du carnet) et glissements de calendrier",
+  "Texas : moratoire (session du 12 janvier 2027), projet Sweetwater de 2 GW",
+  "Soutenabilité de la demande d'IA (OpenAI, prévision de capex des neoclouds abaissée de 40 %)"
+ ],
+ "changer": "Vers le haut : annonce d'un financement adossé (dette GPU, prépaiement d'un client) couvrant au moins la moitié des 6 Md$ sans actions ; ARR de plus de 4 Md$ effectivement en service d'ici fin février 2027 ; nouveau contrat avec un hyperscaler. Vers le bas : émission d'actions de plus de 1 Md$ sous 15 $ (non déclenché au 12 décembre, à contrôler dans le prochain dépôt) ; report au-delà de février ; clôture sous 11,34 $ ; moratoire texan couvrant les sites déjà autorisés.",
+ "faits": [
+  {
+   "d": "2026-12-11",
+   "t": "Environ −10 % en séance vers 12,3 $ (clôture à vérifier) alors que le Nasdaq monte de 1,2 % ; Nebius −5,7 %, CoreWeave −4,8 %"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "−3,8 % à 13,74 $ ; Broadcom (conférence Barclays) ne traitera avec un neocloud que s'il est adossé à l'un de ses cinq grands clients"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Rapport trimestriel de Nvidia : retards de levée de fonds, de terrains et d'électricité chez ses partenaires neoclouds ; Nscale suspend son campus de Virginie-Occidentale (contrat Anthropic) faute de financement"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "CoreWeave annonce plus de 9,5 Md$ de financements pour son carnet jusqu'en 2027"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "La directrice financière de Nvidia se dit plus prudente sur les accords neoclouds (engagements jusqu'en 2032 en baisse de 11 % à 32 Md$)"
+  },
+  {
+   "d": "2026-12-01",
+   "t": "B. Riley abaisse son objectif de 64 à 50 $ ; EBITDA ajusté du T2 FY27 estimé à 57 M$ (contre 222)"
+  },
+  {
+   "d": "2026-11-12",
+   "t": "Projet de loi texan SB 296 : moratoire de deux ans sur les centres de données de 20 MW et plus"
+  },
+  {
+   "d": "2026-11-05",
+   "t": "T1 FY27 : CA 228 M$, AI Cloud 200 M$, carnet 20,3 Md$, ARR de plus de 4 Md$ repoussé à fin janvier-février 2027"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-31",
+   "t": "Arrêt du minage ; livraison des tranches Horizon 2 à 4"
+  },
+  {
+   "d": "2027-01-12",
+   "t": "Ouverture de la session législative texane"
+  },
+  {
+   "d": "2027-01-31",
+   "t": "Mise en service visée des plus de 4 Md$ d'ARR (jusqu'à fin février)"
+  },
+  {
+   "d": "2027-02-04",
+   "t": "Résultats du T2 FY27 (date à confirmer)"
+  }
+ ],
+ "niveaux": "11,34 $ (plus bas de 52 semaines en séance, 2026-11-25) ; 14,89 $ (moyenne 20 jours) ; 17,17 $ (rebond du 3 décembre) ; 23,27 $ (moyenne 50 jours).",
+ "dividende": "Aucun dividende, aucun rachat d'actions ; la société est émettrice nette d'actions.",
+ "acces": "Nasdaq, en dollars, compte-titres (non éligible au PEA).",
+ "sensibilites": {
+  "Coût du crédit": -2,
+  "Capex des hyperscalers": 2,
+  "Politique énergétique texane": -2,
+  "Offre de GPU Nvidia": 1,
+  "Prix du bitcoin": 0
+ },
+ "liens": [
+  [
+   "MSFT",
+   "client"
+  ],
+  [
+   "NVDA",
+   "fournisseur et client"
+  ],
+  [
+   "CRWV",
+   "concurrent"
+  ],
+  [
+   "NBIS",
+   "concurrent"
+  ],
+  [
+   "APLD",
+   "concurrent"
+  ],
+  [
+   "WULF",
+   "concurrent"
+  ],
+  [
+   "CIFR",
+   "concurrent"
+  ],
+  [
+   "CORZ",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Clôture exacte du 2026-12-11",
+  "Ventes d'actions par le programme d'émission depuis le 30 octobre 2026",
+  "Échéances des convertibles 2029-2030",
+  "Objectif le plus bas des analystes (Goldman Sachs à 30 $ selon un titre Finviz)",
+  "Capitalisations à jour des pairs ex-mineurs (WULF, CIFR, CORZ, APLD) pour la médiane du maillon",
+  "Solde tiré de la facilité GPU de 3,65 Md$"
+ ],
+ "sources": [
+  "IREN, 10-Q au 2026-09-30 (SEC)",
+  "IREN, résultats T1 FY27 (2026-11-05)",
+  "The Motley Fool (2026-12-11)",
+  "Benzinga (2026-12-11)",
+  "GuruFocus (2026-12-02 et 2026-12-11)",
+  "MarketBeat (2026-12-11)",
+  "BigGo Finance (2026-12-11)",
+  "Investing.com et Blockonomi (2026-12-01 et 12-02)",
+  "GovTech et The Texas Dispatch (novembre 2026)",
+  "Fiche du 2026-12-06"
+ ],
+ "depuis_la_derniere_fiche": "Cours de 14,47 à environ 12,3 $ (−15 %) sans aucune nouvelle propre à IREN ; trois signaux sectoriels négatifs (Nvidia, Broadcom, Nscale) et un positif (financement CoreWeave). Le besoin de 6 Md$ dépasse désormais la capitalisation : dilution du scénario central relevée de 15-25 % à 40-60 %, fourchettes abaissées (central 12-18 $ contre 20-28 $), probabilité défavorable portée de 25 à 30 %. Premières notes sur 100 (la fiche du 6 déc. n'en avait pas). Verdict inchangé."
+}

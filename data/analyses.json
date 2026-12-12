@@ -1,11 +1,46 @@
 {
- "note": "Résumés d'analyses conservés par valeur (symbole Yahoo) : [{d: date, s: résumé court, by: origine}]. Le plus récent en dernier. Rien de personnel.",
+ "note": "Historique des analyses par valeur (symbole Yahoo) : [{d: date, by: origine, type: complète | rapide | mise à jour, cours, verdict, n: notes {q, p, v, conf, …}, pil: notes des piliers, chg: ce qui a changé depuis l'analyse précédente, s: résumé court}]. Le plus récent en dernier. On AJOUTE une entrée à chaque analyse, on n'en supprime et n'en réécrit jamais. Rien de personnel.",
  "t": {
   "IREN": [
    {
     "d": "2026-12-06",
     "by": "Claude (projet Investissement)",
-    "s": "Verdict : attendre / à surveiller. Baisse passagère-cyclique (refinancement des neoclouds, Nvidia, OpenAI, Texas) greffée sur une fragilité structurelle de financement. Mutation réussie : CA AI Cloud 200 M$/trimestre au T1 FY27 (228 M$ au total), marge brute 86 %, carnet 20,3 Md$ dont 47 % Microsoft, ARR opérationnel 1 Md$, minage arrêté fin 2026. Mais dette nette passée de 0,2 à 4,4 Md$ en un trimestre, 6 Md$ de capex FY27 non financés, deux glissements de calendrier (ARR >4 Md$ repoussé au 31 janv., voire fin fév. 2027). Valeur d'entreprise ~10 Md$, ~2,5× l'ARR visé. Consensus Achat (objectif moyen 55-60 $, min 40 $) en révision baissière. Scénarios à 2 ans : haussier 30 % (35-50 $), central 45 % (20-28 $), baissier 25 % (6-10 $). Tests : ARR en service d'ici fin février 2027 ; financement des 6 Md$ par dette/prépaiements plutôt que par actions ; moratoire texan (Sweetwater). Nasdaq, USD, non éligible PEA, pas de dividende."
+    "s": "Verdict : attendre / à surveiller. Baisse passagère-cyclique (refinancement des neoclouds, Nvidia, OpenAI, Texas) greffée sur une fragilité structurelle de financement. Mutation réussie : CA AI Cloud 200 M$/trimestre au T1 FY27 (228 M$ au total), marge brute 86 %, carnet 20,3 Md$ dont 47 % Microsoft, ARR opérationnel 1 Md$, minage arrêté fin 2026. Mais dette nette passée de 0,2 à 4,4 Md$ en un trimestre, 6 Md$ de capex FY27 non financés, deux glissements de calendrier (ARR >4 Md$ repoussé au 31 janv., voire fin fév. 2027). Valeur d'entreprise ~10 Md$, ~2,5× l'ARR visé. Consensus Achat (objectif moyen 55-60 $, min 40 $) en révision baissière. Scénarios à 2 ans : haussier 30 % (35-50 $), central 45 % (20-28 $), baissier 25 % (6-10 $). Tests : ARR en service d'ici fin février 2027 ; financement des 6 Md$ par dette/prépaiements plutôt que par actions ; moratoire texan (Sweetwater). Nasdaq, USD, non éligible PEA, pas de dividende.",
+    "verdict": "à surveiller — attendre les deux tests de février 2027 avant de renforcer",
+    "type": "analyse",
+    "cours": 14.47
+   },
+   {
+    "d": "2026-12-12",
+    "by": "Claude (mise à jour, 14 piliers)",
+    "type": "mise à jour",
+    "cours": 12.3,
+    "verdict": "à surveiller — attendre ; ne pas renforcer sur la baisse avant une annonce de financement et l'ARR de février",
+    "n": {
+     "q": 44,
+     "p": 51,
+     "v": 54,
+     "conf": "faible",
+     "cap": 4.8
+    },
+    "chg": "Cours de 14,47 à environ 12,3 $ (−15 %) sans aucune nouvelle propre à IREN ; trois signaux sectoriels négatifs (Nvidia, Broadcom, Nscale) et un positif (financement CoreWeave). Le besoin de 6 Md$ dépasse désormais la capitalisation : dilution du scénario central relevée de 15-25 % à 40-60 %, fourchettes abaissées (central 12-18 $ contre 20-28 $), probabilité défavorable portée de 25 à 30 %. Premières notes sur 100 (la fiche du 6 déc. n'en avait pas). Verdict inchangé.",
+    "s": "Qualité 44/100, potentiel 51/100, valorisation 54/100 (confiance faible). Mixte : la baisse des 10 et 11 décembre (vers 12,3 $, −82 % sous le plus haut) est sectorielle, sans nouvelle propre à IREN — rapport de Nvidia sur les retards de financement des neoclouds, Broadcom qui ne traite plus qu'avec les neoclouds adossés à ses grands clients, Nscale qui suspend un campus — mais elle aggrave le point structurel : les 6 Md$ de capex FY27 non financés dépassent maintenant la capitalisation (environ 5,2 Md$ ; 424,4 M d'actions). En lever la moitié en actions à ce cours diluerait d'environ 59 %. Acquis : carnet 20,3 Md$, marge brute 86 %, sites et raccordements en propre (environ 4,5 GW), trésorerie 3,52 Md$. Fragile : dette nette 4,43 Md$, perte nette 263 M$ au T1 FY27, Microsoft 47 % du carnet, ARR repoussé deux fois, Texas (moratoire en débat le 12 janvier). Valeur d'entreprise environ 9,65 Md$ : 2,4 fois l'ARR visé, 0,48 fois le carnet. Scénarios à 12 mois : favorable 25 % (25-35 $), central 45 % (12-18 $), défavorable 30 % (4-8 $). Signaux : financement adossé couvrant la moitié des 6 Md$ sans actions ; ARR de plus de 4 Md$ en service fin février ; à l'inverse, émission de plus de 1 Md$ d'actions sous 15 $ ou clôture sous 11,34 $. Nasdaq, USD, non éligible PEA, pas de dividende.",
+    "pil": {
+     "02": 3,
+     "03": 2,
+     "04": 3,
+     "05": 2,
+     "06": 2,
+     "07": 3,
+     "08": 2,
+     "09": 1,
+     "10": 2,
+     "11": 3,
+     "12": 1,
+     "13": 2,
+     "14": 3,
+     "15": 3
+    }
    }
   ],
   "SU.PA": [
@@ -24,7 +59,25 @@
      "fcf": 3.5,
      "cap": 131
     },
-    "s": "Qualité 68/100, potentiel 76/100, valorisation 63/100 (confiance moyenne). Passager pour l'essentiel. L'activité accélère (croissance organique +14 % au 1er semestre, +16,9 % au 3e trimestre, objectifs 2026 relevés deux fois) ; la baisse vient du prix et du financement du rachat de PTC. Part structurelle à surveiller : un bilan plus tendu (levier vers 3× l'EBITDA) et une allocation du capital de plus en plus agressive. Points forts : croissance organique et marges records, carnet 25,4 Md€, conversion cash 111 %, ROCE 15,1 %. Point faible : allocation du capital (PTC payé 21× l'EBITA, levier vers 3×, dilution 4,3 %). Le cours ne suppose qu'environ 4,6 % de croissance annuelle ; PER prévu ~20,5 contre ~25,8 en moyenne. Rendement attendu ~12 %/an sur 5 ans (jugement). Tests : objectif 2027 en février, commandes des centres de données, désendettement, feu vert à PTC."
+    "s": "Qualité 68/100, potentiel 76/100, valorisation 63/100 (confiance moyenne). Passager pour l'essentiel. L'activité accélère (croissance organique +14 % au 1er semestre, +16,9 % au 3e trimestre, objectifs 2026 relevés deux fois) ; la baisse vient du prix et du financement du rachat de PTC. Part structurelle à surveiller : un bilan plus tendu (levier vers 3× l'EBITDA) et une allocation du capital de plus en plus agressive. Points forts : croissance organique et marges records, carnet 25,4 Md€, conversion cash 111 %, ROCE 15,1 %. Point faible : allocation du capital (PTC payé 21× l'EBITA, levier vers 3×, dilution 4,3 %). Le cours ne suppose qu'environ 4,6 % de croissance annuelle ; PER prévu ~20,5 contre ~25,8 en moyenne. Rendement attendu ~12 %/an sur 5 ans (jugement). Tests : objectif 2027 en février, commandes des centres de données, désendettement, feu vert à PTC.",
+    "type": "complète",
+    "cours": 231.3,
+    "pil": {
+     "02": 4,
+     "03": 4,
+     "04": 4,
+     "05": 3,
+     "06": 3,
+     "07": 4,
+     "08": 4,
+     "09": 3,
+     "10": 2,
+     "11": 4,
+     "12": 3,
+     "13": 3.5,
+     "14": 3,
+     "15": 3.5
+    }
    }
   ],
   "LR.PA": [
@@ -43,7 +96,25 @@
      "fcf": 4.2,
      "cap": 34.7
     },
-    "s": "Qualité 76/100, potentiel 72/100, valorisation 66/100 (confiance moyenne). Le plus régulier du secteur : marge de 21 %, cash-flow libre de 14 % du CA année après année, une quinzaine de petites acquisitions en deux ans, et des objectifs 2030 relevés à 16-18 Md€. Près de la moitié de l'activité est désormais américaine, un tiers dans les centres de données. Prix raisonnable sans être bradé. Ni l'un ni l'autre : le titre est stable sur un an (+2 %) pendant que l'activité accélère. Le marché hésite entre la faiblesse du bâtiment européen et la force des centres de données."
+    "s": "Qualité 76/100, potentiel 72/100, valorisation 66/100 (confiance moyenne). Le plus régulier du secteur : marge de 21 %, cash-flow libre de 14 % du CA année après année, une quinzaine de petites acquisitions en deux ans, et des objectifs 2030 relevés à 16-18 Md€. Près de la moitié de l'activité est désormais américaine, un tiers dans les centres de données. Prix raisonnable sans être bradé. Ni l'un ni l'autre : le titre est stable sur un an (+2 %) pendant que l'activité accélère. Le marché hésite entre la faiblesse du bâtiment européen et la force des centres de données.",
+    "type": "complète",
+    "cours": 132.55,
+    "pil": {
+     "02": 4,
+     "03": 4,
+     "04": 4,
+     "05": 3.5,
+     "06": 4,
+     "07": 4,
+     "08": 4,
+     "09": 3.5,
+     "10": 4,
+     "11": 3,
+     "12": 3,
+     "13": 4,
+     "14": 3,
+     "15": 3.5
+    }
    }
   ],
   "ABBN.SW": [
@@ -62,7 +133,25 @@
      "fcf": 3.5,
      "cap": 139
     },
-    "s": "Qualité 81/100, potentiel 72/100, valorisation 56/100 (confiance moyenne). La meilleure exécution du secteur : marge de 21 %, rentabilité du capital de 30 %, bilan presque sans dette, commandes en hausse de 40 %. Tout cela se paie : c'est la valeur la plus chère du groupe européen. Sans objet : le titre monte (+21 % sur un an). La question est le prix, pas l'activité."
+    "s": "Qualité 81/100, potentiel 72/100, valorisation 56/100 (confiance moyenne). La meilleure exécution du secteur : marge de 21 %, rentabilité du capital de 30 %, bilan presque sans dette, commandes en hausse de 40 %. Tout cela se paie : c'est la valeur la plus chère du groupe européen. Sans objet : le titre monte (+21 % sur un an). La question est le prix, pas l'activité.",
+    "type": "complète",
+    "cours": 70.52,
+    "pil": {
+     "02": 4,
+     "03": 4,
+     "04": 4,
+     "05": 3.5,
+     "06": 4,
+     "07": 4,
+     "08": 5,
+     "09": 5,
+     "10": 3.5,
+     "11": 4,
+     "12": 3,
+     "13": 3.5,
+     "14": 2.5,
+     "15": 3
+    }
    }
   ],
   "SIE.DE": [
@@ -81,7 +170,25 @@
      "fcf": 5.9,
      "cap": 205
     },
-    "s": "Qualité 73/100, potentiel 82/100, valorisation 59/100 (confiance moyenne). Un groupe en cours de simplification : la scission de Healthineers en 2027 laissera un pur acteur de l'automatisme, du logiciel industriel et des infrastructures. Commandes, bénéfice et trésorerie records, objectifs relevés. Sans objet : titre en hausse de 16 % sur un an. L'enjeu est la scission et la tenue de l'automatisme d'usine."
+    "s": "Qualité 73/100, potentiel 82/100, valorisation 59/100 (confiance moyenne). Un groupe en cours de simplification : la scission de Healthineers en 2027 laissera un pur acteur de l'automatisme, du logiciel industriel et des infrastructures. Commandes, bénéfice et trésorerie records, objectifs relevés. Sans objet : titre en hausse de 16 % sur un an. L'enjeu est la scission et la tenue de l'automatisme d'usine.",
+    "type": "complète",
+    "cours": 267.8,
+    "pil": {
+     "02": 4,
+     "03": 4,
+     "04": 4,
+     "05": 3.5,
+     "06": 4,
+     "07": 3.5,
+     "08": 3.5,
+     "09": 3.5,
+     "10": 3.5,
+     "11": 5,
+     "12": 3,
+     "13": 4,
+     "14": 2.5,
+     "15": 3.5
+    }
    }
   ],
   "ETN": [
@@ -100,7 +207,25 @@
      "fcf": 2.5,
      "cap": 124
     },
-    "s": "Qualité 74/100, potentiel 77/100, valorisation 59/100 (confiance moyenne). L'équivalent américain de Schneider, avec la marge la plus haute du secteur (25 %), un carnet électrique de plus de 20 Md$ et des commandes de centres de données doublées en un an. Comme Schneider, il a payé très cher une acquisition (Boyd, 22,5 fois l'EBITDA), qui dépasse pour l'instant ses prévisions. Passager pour l'essentiel : le titre a perdu un quart depuis son sommet sur des craintes politiques et sur le thème de l'IA, pendant que commandes et marges battaient des records."
+    "s": "Qualité 74/100, potentiel 77/100, valorisation 59/100 (confiance moyenne). L'équivalent américain de Schneider, avec la marge la plus haute du secteur (25 %), un carnet électrique de plus de 20 Md$ et des commandes de centres de données doublées en un an. Comme Schneider, il a payé très cher une acquisition (Boyd, 22,5 fois l'EBITDA), qui dépasse pour l'instant ses prévisions. Passager pour l'essentiel : le titre a perdu un quart depuis son sommet sur des craintes politiques et sur le thème de l'IA, pendant que commandes et marges battaient des records.",
+    "type": "complète",
+    "cours": 342.78,
+    "pil": {
+     "02": 4,
+     "03": 4,
+     "04": 4,
+     "05": 3.5,
+     "06": 3.5,
+     "07": 4,
+     "08": 4.5,
+     "09": 3,
+     "10": 3,
+     "11": 4,
+     "12": 3,
+     "13": 4,
+     "14": 2.5,
+     "15": 3.5
+    }
    }
   ],
   "VRT": [
@@ -119,7 +244,25 @@
      "fcf": 3.6,
      "cap": 70
     },
-    "s": "Qualité 75/100, potentiel 64/100, valorisation 63/100 (confiance moyenne). Le pari le plus direct sur les centres de données : +61 % de ventes, marge de 25 %, bilan sans dette. Divisé par deux depuis son sommet, il n'est plus cher si la croissance dure, mais c'est la valeur la plus volatile du secteur. Mixte : la baisse reflète un doute sur la durée du cycle de l'IA, pas les résultats publiés. Mais ce doute touche le cœur de la thèse, puisque la société n'a qu'un seul marché."
+    "s": "Qualité 75/100, potentiel 64/100, valorisation 63/100 (confiance moyenne). Le pari le plus direct sur les centres de données : +61 % de ventes, marge de 25 %, bilan sans dette. Divisé par deux depuis son sommet, il n'est plus cher si la croissance dure, mais c'est la valeur la plus volatile du secteur. Mixte : la baisse reflète un doute sur la durée du cycle de l'IA, pas les résultats publiés. Mais ce doute touche le cœur de la thèse, puisque la société n'a qu'un seul marché.",
+    "type": "complète",
+    "cours": 191.54,
+    "pil": {
+     "02": 4,
+     "03": 2.5,
+     "04": 3.5,
+     "05": 3,
+     "06": 3,
+     "07": 5,
+     "08": 4.5,
+     "09": 4.5,
+     "10": 3.5,
+     "11": 4,
+     "12": 2.5,
+     "13": 3.5,
+     "14": 3,
+     "15": 3
+    }
    }
   ],
   "ENR.DE": [
@@ -138,7 +281,25 @@
      "fcf": 7.9,
      "cap": 111
     },
-    "s": "Qualité 81/100, potentiel 78/100, valorisation 63/100 (confiance moyenne). Un redressement devenu une histoire de croissance : près de quatre ans de carnet, une marge doublée en un an (12,4 %) et attendue à 20-22 % en 2030, une trésorerie abondante rendue aux actionnaires. Seuls 15 Md€ du carnet viennent des centres de données : le titre baisse avec l'IA plus qu'il n'en dépend. Passager pour l'essentiel : le titre a perdu 38 % depuis son record d'avril, entraîné par les valeurs liées à l'IA, alors que la société publiait une année record. Deux points à surveiller sont propres à la société : le ralentissement des commandes de turbines au dernier trimestre et la sortie annoncée de Siemens du capital."
+    "s": "Qualité 81/100, potentiel 78/100, valorisation 63/100 (confiance moyenne). Un redressement devenu une histoire de croissance : près de quatre ans de carnet, une marge doublée en un an (12,4 %) et attendue à 20-22 % en 2030, une trésorerie abondante rendue aux actionnaires. Seuls 15 Md€ du carnet viennent des centres de données : le titre baisse avec l'IA plus qu'il n'en dépend. Passager pour l'essentiel : le titre a perdu 38 % depuis son record d'avril, entraîné par les valeurs liées à l'IA, alors que la société publiait une année record. Deux points à surveiller sont propres à la société : le ralentissement des commandes de turbines au dernier trimestre et la sortie annoncée de Siemens du capital.",
+    "type": "complète",
+    "cours": 130.04,
+    "pil": {
+     "02": 5,
+     "03": 4,
+     "04": 4,
+     "05": 4,
+     "06": 3.5,
+     "07": 4.5,
+     "08": 3.5,
+     "09": 4.5,
+     "10": 4,
+     "11": 4,
+     "12": 3,
+     "13": 3.5,
+     "14": 3,
+     "15": 4
+    }
    }
   ],
   "GEV": [
@@ -157,7 +318,25 @@
      "fcf": 7.8,
      "cap": 196
     },
-    "s": "Qualité 82/100, potentiel 72/100, valorisation 49/100 (confiance moyenne). Le jumeau américain de Siemens Energy, en plus cher : 197 Md$ de carnet, des turbines à gaz dont le prix par kilowatt monte d'environ 50 % en 2026, une trésorerie abondante. Le marché paie déjà plusieurs années de hausse des marges. Mixte : la baisse d'un tiers depuis le sommet corrige une valorisation extrême plus qu'elle ne signale un problème d'activité ; seul l'éolien se dégrade vraiment."
+    "s": "Qualité 82/100, potentiel 72/100, valorisation 49/100 (confiance moyenne). Le jumeau américain de Siemens Energy, en plus cher : 197 Md$ de carnet, des turbines à gaz dont le prix par kilowatt monte d'environ 50 % en 2026, une trésorerie abondante. Le marché paie déjà plusieurs années de hausse des marges. Mixte : la baisse d'un tiers depuis le sommet corrige une valorisation extrême plus qu'elle ne signale un problème d'activité ; seul l'éolien se dégrade vraiment.",
+    "type": "complète",
+    "cours": 785.17,
+    "pil": {
+     "02": 5,
+     "03": 4,
+     "04": 4.5,
+     "05": 4,
+     "06": 4,
+     "07": 4,
+     "08": 3.5,
+     "09": 5,
+     "10": 3,
+     "11": 4,
+     "12": 3,
+     "13": 3.5,
+     "14": 2,
+     "15": 3
+    }
    }
   ],
   "PRY.MI": [
@@ -176,7 +355,25 @@
      "fcf": 5.6,
      "cap": 32.2
     },
-    "s": "Qualité 76/100, potentiel 74/100, valorisation 70/100 (confiance moyenne). Le meilleur trimestre de son histoire, des objectifs 2028 atteints deux ans plus tôt, une position forte sur les centres de données américains, et des acquisitions payées à des prix raisonnables (Atkore à 9,8 fois l'EBITDA). Sur le bénéfice publié, le titre vaut environ 25 fois, comme le secteur ; c'est son rendement du cash-flow (5,6 %) qui le distingue. Passager : le titre n'a pas perdu la moitié de sa valeur mais 32 % depuis son record du 11 mai (156,90 €), après avoir presque triplé en un an. Il reste en hausse de 24 % depuis janvier. La baisse s'est faite par à-coups, chaque fois avec les valeurs de l'IA (7 juillet, 4, 20 et 24 novembre), jamais sur une mauvaise nouvelle de la société : sur la même période, elle a relevé trois fois ses prévisions. Deux éléments propres à la société ont pesé à la marge : l'augmentation de capital de 847 M€ et l'achat d'Atkore en partie financé par actions."
+    "s": "Qualité 76/100, potentiel 74/100, valorisation 70/100 (confiance moyenne). Le meilleur trimestre de son histoire, des objectifs 2028 atteints deux ans plus tôt, une position forte sur les centres de données américains, et des acquisitions payées à des prix raisonnables (Atkore à 9,8 fois l'EBITDA). Sur le bénéfice publié, le titre vaut environ 25 fois, comme le secteur ; c'est son rendement du cash-flow (5,6 %) qui le distingue. Passager : le titre n'a pas perdu la moitié de sa valeur mais 32 % depuis son record du 11 mai (156,90 €), après avoir presque triplé en un an. Il reste en hausse de 24 % depuis janvier. La baisse s'est faite par à-coups, chaque fois avec les valeurs de l'IA (7 juillet, 4, 20 et 24 novembre), jamais sur une mauvaise nouvelle de la société : sur la même période, elle a relevé trois fois ses prévisions. Deux éléments propres à la société ont pesé à la marge : l'augmentation de capital de 847 M€ et l'achat d'Atkore en partie financé par actions.",
+    "type": "complète",
+    "cours": 106.85,
+    "pil": {
+     "02": 4,
+     "03": 4,
+     "04": 4,
+     "05": 3.5,
+     "06": 4,
+     "07": 4,
+     "08": 4,
+     "09": 3.5,
+     "10": 4,
+     "11": 3,
+     "12": 3,
+     "13": 3.5,
+     "14": 3.5,
+     "15": 4
+    }
    }
   ],
   "NEX.PA": [
@@ -195,7 +392,25 @@
      "fcf": 5.2,
      "cap": 5.4
     },
-    "s": "Qualité 60/100, potentiel 60/100, valorisation 60/100 (confiance moyenne). Bon marché en apparence seulement : sur le bénéfice publié, le titre vaut 22 fois, pas 13. Croissance organique faible, résultat en baisse, rentabilité du capital en recul, direction changée en 2025. Reste la valeur d'entreprise la plus basse du secteur rapportée à l'EBITDA (environ 8 fois). Prysmian fait mieux sur presque tous les piliers. Mixte : le titre recule sur un an alors que le secteur monte, signe d'un doute propre à la société (direction, rentabilité) et non au marché des câbles."
+    "s": "Qualité 60/100, potentiel 60/100, valorisation 60/100 (confiance moyenne). Bon marché en apparence seulement : sur le bénéfice publié, le titre vaut 22 fois, pas 13. Croissance organique faible, résultat en baisse, rentabilité du capital en recul, direction changée en 2025. Reste la valeur d'entreprise la plus basse du secteur rapportée à l'EBITDA (environ 8 fois). Prysmian fait mieux sur presque tous les piliers. Mixte : le titre recule sur un an alors que le secteur monte, signe d'un doute propre à la société (direction, rentabilité) et non au marché des câbles.",
+    "type": "complète",
+    "cours": 123.0,
+    "pil": {
+     "02": 3.5,
+     "03": 3,
+     "04": 3,
+     "05": 3,
+     "06": 2.5,
+     "07": 3,
+     "08": 2.5,
+     "09": 3.5,
+     "10": 3,
+     "11": 3,
+     "12": 3,
+     "13": 3,
+     "14": 3,
+     "15": 3
+    }
    }
   ],
   "TSM": [
@@ -214,7 +429,25 @@
      "fcf": 2.5,
      "cap": 1859
     },
-    "s": "Qualité 91/100, potentiel 80/100, valorisation 70/100 (confiance moyenne). Monopole de fait sur la gravure avancée : 79 % du chiffre d'affaires des plaques vient du 7 nanomètres et en dessous, et personne d'autre ne produit du 2 nanomètres en volume. Marge d'exploitation de 58,7 %, trésorerie nette d'environ 100 Md$, bénéfice par action multiplié par 1,7 en un an. Se paie 20 fois l'exercice 2026 et 17 fois le résultat d'exploitation une fois la trésorerie déduite — modéré pour cette position. Deux freins : un capex de 60 à 64 Md$ qui ramène le rendement du cash-flow libre à 2,5 %, et Taïwan. Sans objet pour la baisse : le titre gagne 17,9 % depuis janvier et 22,4 % sur un an, et il n'a reculé que de 9,4 % sur un mois dans la correction générale de l'IA. L'activité, elle, accélère : six trimestres de bénéfice record d'affilée. La seule question est le prix payé et le risque géopolitique."
+    "s": "Qualité 91/100, potentiel 80/100, valorisation 70/100 (confiance moyenne). Monopole de fait sur la gravure avancée : 79 % du chiffre d'affaires des plaques vient du 7 nanomètres et en dessous, et personne d'autre ne produit du 2 nanomètres en volume. Marge d'exploitation de 58,7 %, trésorerie nette d'environ 100 Md$, bénéfice par action multiplié par 1,7 en un an. Se paie 20 fois l'exercice 2026 et 17 fois le résultat d'exploitation une fois la trésorerie déduite — modéré pour cette position. Deux freins : un capex de 60 à 64 Md$ qui ramène le rendement du cash-flow libre à 2,5 %, et Taïwan. Sans objet pour la baisse : le titre gagne 17,9 % depuis janvier et 22,4 % sur un an, et il n'a reculé que de 9,4 % sur un mois dans la correction générale de l'IA. L'activité, elle, accélère : six trimestres de bénéfice record d'affilée. La seule question est le prix payé et le risque géopolitique.",
+    "type": "complète",
+    "cours": 358.41,
+    "pil": {
+     "02": 5,
+     "03": 4,
+     "04": 5,
+     "05": 4,
+     "06": 4.5,
+     "07": 5,
+     "08": 5,
+     "09": 5,
+     "10": 4,
+     "11": 5,
+     "12": 2,
+     "13": 3.5,
+     "14": 3.5,
+     "15": 3.5
+    }
    }
   ],
   "AVGO": [
@@ -233,7 +466,25 @@
      "fcf": 2.7,
      "cap": 1550
     },
-    "s": "Qualité 80/100, potentiel 70/100, valorisation 60/100 (confiance faible). Seul vrai concurrent de Nvidia sur l'accélérateur sur mesure, et en même temps fournisseur du réseau qui relie ces machines. L'activité IA passe de 20 à 58 Md$ en un an et la société annonce 115 Md$ pour 2027. En face : six clients concentrent presque tout, le groupe porte 35,4 Md$ de dette nette héritée de VMware, et il se paie encore 27 fois le bénéfice ajusté 2026 pour un rendement du cash-flow libre de 2,7 %. Les résultats du 9 décembre valident ou cassent la trajectoire. Mixte, et c'est tout l'intérêt du dossier. Le chiffre d'affaires a progressé de 86 % sur un an au 3e trimestre, et pourtant l'action perd 8,4 % depuis janvier et 16,8 % sur un an : le multiple se dégonfle plus vite que les bénéfices ne montent. La baisse du 4 décembre (−7,8 % en séance) vient d'un article sur la stagnation du chiffre d'affaires d'OpenAI, pas de la société. Passager sur les comptes, structurel sur la question de fond : le marché cesse de payer la croissance de l'IA d'avance."
+    "s": "Qualité 80/100, potentiel 70/100, valorisation 60/100 (confiance faible). Seul vrai concurrent de Nvidia sur l'accélérateur sur mesure, et en même temps fournisseur du réseau qui relie ces machines. L'activité IA passe de 20 à 58 Md$ en un an et la société annonce 115 Md$ pour 2027. En face : six clients concentrent presque tout, le groupe porte 35,4 Md$ de dette nette héritée de VMware, et il se paie encore 27 fois le bénéfice ajusté 2026 pour un rendement du cash-flow libre de 2,7 %. Les résultats du 9 décembre valident ou cassent la trajectoire. Mixte, et c'est tout l'intérêt du dossier. Le chiffre d'affaires a progressé de 86 % sur un an au 3e trimestre, et pourtant l'action perd 8,4 % depuis janvier et 16,8 % sur un an : le multiple se dégonfle plus vite que les bénéfices ne montent. La baisse du 4 décembre (−7,8 % en séance) vient d'un article sur la stagnation du chiffre d'affaires d'OpenAI, pas de la société. Passager sur les comptes, structurel sur la question de fond : le marché cesse de payer la croissance de l'IA d'avance.",
+    "type": "complète",
+    "cours": 317.18,
+    "pil": {
+     "02": 4.5,
+     "03": 3.5,
+     "04": 4,
+     "05": 4,
+     "06": 4,
+     "07": 4.5,
+     "08": 5,
+     "09": 3.5,
+     "10": 3,
+     "11": 4.5,
+     "12": 2.5,
+     "13": 3,
+     "14": 3,
+     "15": 3
+    }
    }
   ],
   "AMKR": [
@@ -252,7 +503,25 @@
      "fcf": -16.0,
      "cap": 8.3
     },
-    "s": "Qualité 57/100, potentiel 55/100, valorisation 64/100 (confiance faible). Maillon indispensable et peu rentable de la chaîne : récupère les plaques des fondeurs, découpe, encapsule, teste, livre la puce finie. Deuxième mondial derrière ASE, premier de droit américain. Se paie 13,4 fois le bénéfice des douze derniers mois, contre 20 pour TSMC et 27 pour Broadcom — mais la décote est méritée : Apple fait 29,8 % des ventes, la marge brute est de 18 % contre 66 % chez TSMC, et les 2,5 Md$ de capex 2026 rendent le cash-flow libre négatif d'environ 1,3 Md$ sur l'année. Pari sur l'exécution d'Arizona, pas sur une rente. Mixte, et le cours a tranché avant nous : −22,9 % sur un an et −15,6 % depuis janvier, soit la pire performance des trois valeurs de ce lot, alors que la marge brute passait de 14,3 % à 18,3 %. Le marché ne paie pas l'amélioration des marges parce qu'il regarde le cash : 2,5 Md$ de capex pour 7,5 Md$ de ventes, et un cash-flow libre négatif. L'amélioration de la marge est structurelle ; la défiance sur le financement l'est aussi."
+    "s": "Qualité 57/100, potentiel 55/100, valorisation 64/100 (confiance faible). Maillon indispensable et peu rentable de la chaîne : récupère les plaques des fondeurs, découpe, encapsule, teste, livre la puce finie. Deuxième mondial derrière ASE, premier de droit américain. Se paie 13,4 fois le bénéfice des douze derniers mois, contre 20 pour TSMC et 27 pour Broadcom — mais la décote est méritée : Apple fait 29,8 % des ventes, la marge brute est de 18 % contre 66 % chez TSMC, et les 2,5 Md$ de capex 2026 rendent le cash-flow libre négatif d'environ 1,3 Md$ sur l'année. Pari sur l'exécution d'Arizona, pas sur une rente. Mixte, et le cours a tranché avant nous : −22,9 % sur un an et −15,6 % depuis janvier, soit la pire performance des trois valeurs de ce lot, alors que la marge brute passait de 14,3 % à 18,3 %. Le marché ne paie pas l'amélioration des marges parce qu'il regarde le cash : 2,5 Md$ de capex pour 7,5 Md$ de ventes, et un cash-flow libre négatif. L'amélioration de la marge est structurelle ; la défiance sur le financement l'est aussi.",
+    "type": "complète",
+    "cours": 33.31,
+    "pil": {
+     "02": 3,
+     "03": 2,
+     "04": 2.5,
+     "05": 2.5,
+     "06": 3.5,
+     "07": 3,
+     "08": 2.5,
+     "09": 3.5,
+     "10": 3,
+     "11": 3.5,
+     "12": 2.5,
+     "13": 2.5,
+     "14": 3.5,
+     "15": 3
+    }
    }
   ],
   "ISRG": [
@@ -271,7 +540,25 @@
      "fcf": 1.7,
      "cap": 147
     },
-    "s": "Qualité 85/100, potentiel 72/100, valorisation 56/100 (confiance moyenne). Position dominante réelle mais plus exclusive : 12 094 systèmes da Vinci installés (+12 %), procédures +14 % au 3e trimestre, chiffre d'affaires +21,0 % sur neuf mois, 76 % de revenu récurrent, 69,9 % de marge brute non-GAAP, aucune dette et 6,80 Md$ de trésorerie. Trois faits de 2026 changent la barrière : un règlement antitrust de 450 M$ qui oblige Intuitive, cinq ans durant, à ne plus bloquer les réparateurs tiers d'instruments EndoWrist (audience d'approbation préliminaire le 1er avril 2027) ; l'autorisation FDA d'Hugo de Medtronic en chirurgie générale le 17 novembre 2026 et la première installation d'Ottava de Johnson & Johnson le 19 novembre ; et une baisse de prix de 3 à 5 % décidée par Intuitive sur les instruments des actes bénins à gros volume — cholécystectomie et hernie inguinale, exactement les actes où les deux concurrents sont autorisés. La société l'explique par « une décision stratégique de réinvestir une partie de la valeur créée par notre innovation ». Mixte, donc : les fondamentaux accélèrent, la rente de l'après-vente est cassée, et la baisse de 29,6 % depuis le plus haut est la sortie d'un régime de monopole plutôt qu'une panique. Se paie encore 38,5 fois le bénéfice non-GAAP des douze derniers mois, 37,5 fois le résultat d'exploitation hors charge et 1,7 % de rendement du cash-flow libre, pour 33 % de rendement du capital investi. La qualité est là, le prix suppose que la barrière tienne. Rendez-vous en janvier 2027 : la prévision annuelle chiffrera pour la première fois l'effet de la baisse de prix."
+    "s": "Qualité 85/100, potentiel 72/100, valorisation 56/100 (confiance moyenne). Position dominante réelle mais plus exclusive : 12 094 systèmes da Vinci installés (+12 %), procédures +14 % au 3e trimestre, chiffre d'affaires +21,0 % sur neuf mois, 76 % de revenu récurrent, 69,9 % de marge brute non-GAAP, aucune dette et 6,80 Md$ de trésorerie. Trois faits de 2026 changent la barrière : un règlement antitrust de 450 M$ qui oblige Intuitive, cinq ans durant, à ne plus bloquer les réparateurs tiers d'instruments EndoWrist (audience d'approbation préliminaire le 1er avril 2027) ; l'autorisation FDA d'Hugo de Medtronic en chirurgie générale le 17 novembre 2026 et la première installation d'Ottava de Johnson & Johnson le 19 novembre ; et une baisse de prix de 3 à 5 % décidée par Intuitive sur les instruments des actes bénins à gros volume — cholécystectomie et hernie inguinale, exactement les actes où les deux concurrents sont autorisés. La société l'explique par « une décision stratégique de réinvestir une partie de la valeur créée par notre innovation ». Mixte, donc : les fondamentaux accélèrent, la rente de l'après-vente est cassée, et la baisse de 29,6 % depuis le plus haut est la sortie d'un régime de monopole plutôt qu'une panique. Se paie encore 38,5 fois le bénéfice non-GAAP des douze derniers mois, 37,5 fois le résultat d'exploitation hors charge et 1,7 % de rendement du cash-flow libre, pour 33 % de rendement du capital investi. La qualité est là, le prix suppose que la barrière tienne. Rendez-vous en janvier 2027 : la prévision annuelle chiffrera pour la première fois l'effet de la baisse de prix.",
+    "type": "complète",
+    "cours": 417.2,
+    "pil": {
+     "02": 4,
+     "03": 4,
+     "04": 4,
+     "05": 5,
+     "06": 4,
+     "07": 4,
+     "08": 5,
+     "09": 5,
+     "10": 3.5,
+     "11": 4,
+     "12": 2.5,
+     "13": 3.5,
+     "14": 2.5,
+     "15": 3
+    }
    }
   ],
   "MDT": [
@@ -290,7 +577,17 @@
      "fcf": 4.5,
      "cap": 120
     },
-    "s": "Qualité 72/100, potentiel 70/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Le généraliste du maillon : 36,4 Md$ de chiffre d'affaires, 49,8 % aux États-Unis, 49 hausses de dividende consécutives, et la croissance organique au plus haut depuis dix ans (+5,8 % sur l'exercice 2026, +10,2 % au 1er semestre de l'exercice 2027 dont environ 1,25 point de 53e semaine). Diabète séparé le 15 octobre 2026 par offre d'échange, avec un gain comptable de 2,0 Md$. C'est la moins chère du maillon sur les bénéfices : 15,8 fois la prévision non-GAAP de l'exercice 2027, 21,6 fois le résultat d'exploitation, 4,52 % de rendement du cash-flow libre, 3,05 % de dividende, dette nette à 2,08 fois l'EBITDA. Le prix est bas pour deux raisons que notre calcul met au jour : le rendement du capital investi ressort à environ 7,7 %, soit le niveau de son propre coût du capital — la société ne crée pas de valeur sur le capital employé, et c'est la facture des acquisitions — et la marge brute a reculé de 67,98 % à 65,02 % en cinq exercices. Deux risques non provisionnés : un verdict antitrust de 382 M$ à tripler (affaire Applied Medical, 5 février 2026) et 2 951 M$ d'avantages fiscaux non reconnus. La part récurrente n'est pas publiée : laissée à null, non estimée. Hugo autorisé en chirurgie générale le 17 novembre 2026, sans parc installé publié : option gratuite dans le cours."
+    "s": "Qualité 72/100, potentiel 70/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Le généraliste du maillon : 36,4 Md$ de chiffre d'affaires, 49,8 % aux États-Unis, 49 hausses de dividende consécutives, et la croissance organique au plus haut depuis dix ans (+5,8 % sur l'exercice 2026, +10,2 % au 1er semestre de l'exercice 2027 dont environ 1,25 point de 53e semaine). Diabète séparé le 15 octobre 2026 par offre d'échange, avec un gain comptable de 2,0 Md$. C'est la moins chère du maillon sur les bénéfices : 15,8 fois la prévision non-GAAP de l'exercice 2027, 21,6 fois le résultat d'exploitation, 4,52 % de rendement du cash-flow libre, 3,05 % de dividende, dette nette à 2,08 fois l'EBITDA. Le prix est bas pour deux raisons que notre calcul met au jour : le rendement du capital investi ressort à environ 7,7 %, soit le niveau de son propre coût du capital — la société ne crée pas de valeur sur le capital employé, et c'est la facture des acquisitions — et la marge brute a reculé de 67,98 % à 65,02 % en cinq exercices. Deux risques non provisionnés : un verdict antitrust de 382 M$ à tripler (affaire Applied Medical, 5 février 2026) et 2 951 M$ d'avantages fiscaux non reconnus. La part récurrente n'est pas publiée : laissée à null, non estimée. Hugo autorisé en chirurgie générale le 17 novembre 2026, sans parc installé publié : option gratuite dans le cours.",
+    "type": "rapide",
+    "cours": 94.45,
+    "pil": {
+     "02": 4,
+     "04": 3,
+     "05": 4,
+     "09": 3.5,
+     "14": 4,
+     "15": 3.5
+    }
    }
   ],
   "SYK": [
@@ -309,7 +606,17 @@
      "fcf": 3.8,
      "cap": 121
     },
-    "s": "Qualité 78/100, potentiel 60/100, valorisation 60/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). La meilleure exécution du maillon : +10,3 % de croissance organique en 2025 et une marge brute comptable qui tient dans un couloir de 1,4 point depuis cinq ans (62,76 à 64,11 %), ce qui est la meilleure preuve d'un pouvoir de prix réel. Mais 75,7 % du chiffre d'affaires est américain et cette part monte, au moment où l'accessibilité financière des patients américains se dégrade : la prévision 2026 a été abaissée trois fois, de 8,0-9,5 % à 6,5-7,0 %. Au 3e trimestre 2026 le genou progresse de 1,1 % et la hanche recule de 1,0 %. La direction le dit ralentissement de marché et non de parts, et l'attribue aux primes, aux franchises et aux refus de pré-autorisation — pas aux traitements de l'obésité. Deux cailloux : une dépréciation de 293 M$ sur le vasculaire périphérique dix-huit mois après l'achat d'Inari pour 4,8 Md$, avec une sensibilité publiée de 823 M$ pour 100 points de base de taux ; et des capitaux propres tangibles négatifs d'environ −2,6 Md$. Se paie 22,0 fois le bénéfice ajusté des douze derniers mois et 19,1 fois le résultat d'exploitation ajusté, pour 3,78 % de rendement du cash-flow libre : le milieu du maillon, et le multiple n'intègre pas encore un ralentissement durable de l'arthroplastie. Part récurrente non publiée, laissée à null."
+    "s": "Qualité 78/100, potentiel 60/100, valorisation 60/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). La meilleure exécution du maillon : +10,3 % de croissance organique en 2025 et une marge brute comptable qui tient dans un couloir de 1,4 point depuis cinq ans (62,76 à 64,11 %), ce qui est la meilleure preuve d'un pouvoir de prix réel. Mais 75,7 % du chiffre d'affaires est américain et cette part monte, au moment où l'accessibilité financière des patients américains se dégrade : la prévision 2026 a été abaissée trois fois, de 8,0-9,5 % à 6,5-7,0 %. Au 3e trimestre 2026 le genou progresse de 1,1 % et la hanche recule de 1,0 %. La direction le dit ralentissement de marché et non de parts, et l'attribue aux primes, aux franchises et aux refus de pré-autorisation — pas aux traitements de l'obésité. Deux cailloux : une dépréciation de 293 M$ sur le vasculaire périphérique dix-huit mois après l'achat d'Inari pour 4,8 Md$, avec une sensibilité publiée de 823 M$ pour 100 points de base de taux ; et des capitaux propres tangibles négatifs d'environ −2,6 Md$. Se paie 22,0 fois le bénéfice ajusté des douze derniers mois et 19,1 fois le résultat d'exploitation ajusté, pour 3,78 % de rendement du cash-flow libre : le milieu du maillon, et le multiple n'intègre pas encore un ralentissement durable de l'arthroplastie. Part récurrente non publiée, laissée à null.",
+    "type": "rapide",
+    "cours": 314.53,
+    "pil": {
+     "02": 4,
+     "04": 4,
+     "05": 4,
+     "09": 3.5,
+     "14": 3,
+     "15": 3
+    }
    }
   ],
   "BSX": [
@@ -328,7 +635,17 @@
      "fcf": 5.8,
      "cap": 64
     },
-    "s": "Qualité 67/100, potentiel 50/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). La baisse de 54 % depuis janvier est réelle et documentée : vérification faite, il n'y a eu ni division du nominal ni scission — le nombre d'actions diluées BAISSE (1 494,5 millions en 2025 à 1 452,0 au 3e trimestre 2026). Trois révisions de prévision à la baisse en 2026, de 10,5-11,5 % de croissance en février à environ 3,75 % en octobre, sur deux moteurs cassés : l'électrophysiologie (−8 % aux États-Unis au 3e trimestre après +74,6 % en 2025) et Watchman (−7 % aux États-Unis). Le directeur général l'a dit le 29 juillet 2026 : « nous avons sous-estimé les pressions concurrentielles aux États-Unis en termes de prise de parts ». S'y ajoutent une cyberattaque du 25 août qui a empêché d'expédier les commandes pendant huit jours ouvrés (environ 150 M$ de chiffre d'affaires et 0,07 $ de bénéfice), un rappel FDA de classe I sur 29 modèles de stimulateurs cardiaques (4 décès et 2 557 blessures graves déclarés au 18 mars 2026), et l'acquisition de Penumbra à 14,5 Md$ financée à 73 % par dette nouvelle, dilutive la première année. La marge brute, elle, n'a pas bougé : 68,6 à 69,5 % sur cinq ans — la société n'a pas cassé ses prix. Se paie 13,7 fois le bénéfice ajusté des douze derniers mois et 5,75 % de rendement du cash-flow libre : le moins cher du maillon. Mais la société annonce elle-même que 2027 sera le point bas, sans amélioration supposée de Watchman, retour à la croissance en 2028, et elle ne donne aucune prévision 2027 chiffrée. Pas de dividende."
+    "s": "Qualité 67/100, potentiel 50/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). La baisse de 54 % depuis janvier est réelle et documentée : vérification faite, il n'y a eu ni division du nominal ni scission — le nombre d'actions diluées BAISSE (1 494,5 millions en 2025 à 1 452,0 au 3e trimestre 2026). Trois révisions de prévision à la baisse en 2026, de 10,5-11,5 % de croissance en février à environ 3,75 % en octobre, sur deux moteurs cassés : l'électrophysiologie (−8 % aux États-Unis au 3e trimestre après +74,6 % en 2025) et Watchman (−7 % aux États-Unis). Le directeur général l'a dit le 29 juillet 2026 : « nous avons sous-estimé les pressions concurrentielles aux États-Unis en termes de prise de parts ». S'y ajoutent une cyberattaque du 25 août qui a empêché d'expédier les commandes pendant huit jours ouvrés (environ 150 M$ de chiffre d'affaires et 0,07 $ de bénéfice), un rappel FDA de classe I sur 29 modèles de stimulateurs cardiaques (4 décès et 2 557 blessures graves déclarés au 18 mars 2026), et l'acquisition de Penumbra à 14,5 Md$ financée à 73 % par dette nouvelle, dilutive la première année. La marge brute, elle, n'a pas bougé : 68,6 à 69,5 % sur cinq ans — la société n'a pas cassé ses prix. Se paie 13,7 fois le bénéfice ajusté des douze derniers mois et 5,75 % de rendement du cash-flow libre : le moins cher du maillon. Mais la société annonce elle-même que 2027 sera le point bas, sans amélioration supposée de Watchman, retour à la croissance en 2028, et elle ne donne aucune prévision 2027 chiffrée. Pas de dividende.",
+    "type": "rapide",
+    "cours": 43.845,
+    "pil": {
+     "02": 4,
+     "04": 2.5,
+     "05": 4,
+     "09": 3,
+     "14": 4,
+     "15": 2.5
+    }
    }
   ],
   "ABT": [
@@ -347,7 +664,17 @@
      "fcf": 4.0,
      "cap": 185
     },
-    "s": "Qualité 78/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). La plus diversifiée et la moins américaine du maillon : 44,3 Md$ sur quatre métiers, 38,6 % du chiffre d'affaires aux États-Unis seulement. Mais Abbott n'est plus la société de 2025. L'acquisition d'Exact Sciences, clôturée le 23 mars 2026 pour environ 20,6 Md$ financés par 20,0 Md$ de dette nouvelle, a porté la dette nette de 3,1 à 25,8 Md$ en neuf mois ; et la séparation de toute la Nutrition, annoncée le 21 octobre 2026 pour fin 2027, retirera 8,5 Md$ de ventes. Le fait le plus important est ailleurs et sans explication publique : la mesure continue du glucose, premier moteur du groupe à 7,6 Md$, passe de +17,4 % en 2025 à +8,3 % sur neuf mois 2026 et +7,7 % au 3e trimestre. La croissance comparable du groupe est à +5,2 % sur neuf mois, loin des 6,5-7,5 % promis en janvier. Charge de 670 M$ au 3e trimestre sur le contentieux de l'entérocolite nécrosante — première provision d'Abbott sur ce sujet, et rien pour le solde des dossiers. Se paie 19,2 fois la prévision de bénéfice ajusté 2026, 26,1 fois le résultat d'exploitation 2025 (35,9 fois sur les neuf mois 2026 annualisés), pour 4,01 % de rendement du cash-flow libre et 2,37 % de dividende, avec 54 ans de hausses. Marge brute la plus basse du maillon, 50 à 53 % — mais attention, elle inclut l'amortissement des incorporels, à la différence de Medtronic. Part récurrente non publiée."
+    "s": "Qualité 78/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). La plus diversifiée et la moins américaine du maillon : 44,3 Md$ sur quatre métiers, 38,6 % du chiffre d'affaires aux États-Unis seulement. Mais Abbott n'est plus la société de 2025. L'acquisition d'Exact Sciences, clôturée le 23 mars 2026 pour environ 20,6 Md$ financés par 20,0 Md$ de dette nouvelle, a porté la dette nette de 3,1 à 25,8 Md$ en neuf mois ; et la séparation de toute la Nutrition, annoncée le 21 octobre 2026 pour fin 2027, retirera 8,5 Md$ de ventes. Le fait le plus important est ailleurs et sans explication publique : la mesure continue du glucose, premier moteur du groupe à 7,6 Md$, passe de +17,4 % en 2025 à +8,3 % sur neuf mois 2026 et +7,7 % au 3e trimestre. La croissance comparable du groupe est à +5,2 % sur neuf mois, loin des 6,5-7,5 % promis en janvier. Charge de 670 M$ au 3e trimestre sur le contentieux de l'entérocolite nécrosante — première provision d'Abbott sur ce sujet, et rien pour le solde des dossiers. Se paie 19,2 fois la prévision de bénéfice ajusté 2026, 26,1 fois le résultat d'exploitation 2025 (35,9 fois sur les neuf mois 2026 annualisés), pour 4,01 % de rendement du cash-flow libre et 2,37 % de dividende, avec 54 ans de hausses. Marge brute la plus basse du maillon, 50 à 53 % — mais attention, elle inclut l'amortissement des incorporels, à la différence de Medtronic. Part récurrente non publiée.",
+    "type": "rapide",
+    "cours": 106.13,
+    "pil": {
+     "02": 4.5,
+     "04": 4,
+     "05": 4,
+     "09": 3,
+     "14": 3.5,
+     "15": 3
+    }
    }
   ],
   "BDX": [
@@ -366,7 +693,17 @@
      "fcf": 4.9,
      "cap": 60
     },
-    "s": "Qualité 74/100, potentiel 60/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). La hausse de 42,5 % depuis janvier est expliquée, et pas par les résultats : le 9 février 2026, BD a achevé la séparation de Biosciences & Diagnostic Solutions et sa fusion avec Waters (montage Reverse Morris Trust, environ 0,135 action Waters par action BD, 39,2 % du nouvel ensemble aux actionnaires BD, 4,0 Md$ encaissés), devenant un pur acteur du matériel médical ; la dette nette est tombée de 18 604 à 15 612 M$ et le nombre d'actions diluées de 288,5 à 274,1 millions ; et l'accord du 6 octobre 2026 avec le gouvernement américain échange 19 Md$ d'investissement contre l'exonération des futurs droits de la section 232. C'est la fin d'une décote de conglomérat, pas un choc de bénéfices. Point fort unique dans le maillon : BD est du BON côté des traitements de l'obésité — BioPharma Systems +7,0 % au 4e trimestre, tirée par la demande de GLP-1, environ 100 accords de biosimilaires, et un stylo valant plusieurs fois une seringue. Point faible : le levier le plus élevé du maillon, 3,47 fois l'EBITDA comptable et 725 M$ de trésorerie seulement, avec environ 1,4 Md$ de provisions de contentieux (7 150 plaintes sur les filets de hernie, 4 505 sur les ports implantables). Se paie 17,1 fois le bénéfice ajusté de l'exercice 2026, 16,5 fois la prévision de l'exercice 2027 et 16,0 fois le résultat d'exploitation ajusté reconstitué par nous, pour 4,92 % de rendement du cash-flow libre — mais 43 fois le bénéfice comptable, tout l'écart étant l'amortissement des incorporels de C. R. Bard et de CareFusion. La prévision de l'exercice 2027 ne promet que +3,1 à +4,7 % : la re-notation est faite."
+    "s": "Qualité 74/100, potentiel 60/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). La hausse de 42,5 % depuis janvier est expliquée, et pas par les résultats : le 9 février 2026, BD a achevé la séparation de Biosciences & Diagnostic Solutions et sa fusion avec Waters (montage Reverse Morris Trust, environ 0,135 action Waters par action BD, 39,2 % du nouvel ensemble aux actionnaires BD, 4,0 Md$ encaissés), devenant un pur acteur du matériel médical ; la dette nette est tombée de 18 604 à 15 612 M$ et le nombre d'actions diluées de 288,5 à 274,1 millions ; et l'accord du 6 octobre 2026 avec le gouvernement américain échange 19 Md$ d'investissement contre l'exonération des futurs droits de la section 232. C'est la fin d'une décote de conglomérat, pas un choc de bénéfices. Point fort unique dans le maillon : BD est du BON côté des traitements de l'obésité — BioPharma Systems +7,0 % au 4e trimestre, tirée par la demande de GLP-1, environ 100 accords de biosimilaires, et un stylo valant plusieurs fois une seringue. Point faible : le levier le plus élevé du maillon, 3,47 fois l'EBITDA comptable et 725 M$ de trésorerie seulement, avec environ 1,4 Md$ de provisions de contentieux (7 150 plaintes sur les filets de hernie, 4 505 sur les ports implantables). Se paie 17,1 fois le bénéfice ajusté de l'exercice 2026, 16,5 fois la prévision de l'exercice 2027 et 16,0 fois le résultat d'exploitation ajusté reconstitué par nous, pour 4,92 % de rendement du cash-flow libre — mais 43 fois le bénéfice comptable, tout l'écart étant l'amortissement des incorporels de C. R. Bard et de CareFusion. La prévision de l'exercice 2027 ne promet que +3,1 à +4,7 % : la re-notation est faite.",
+    "type": "rapide",
+    "cours": 217.465,
+    "pil": {
+     "02": 4,
+     "04": 3.5,
+     "05": 4.5,
+     "09": 2.5,
+     "14": 4,
+     "15": 3
+    }
    }
   ],
   "SHL.DE": [
@@ -385,7 +722,17 @@
      "fcf": null,
      "cap": null
     },
-    "s": "Qualité 80/100 (sur deux piliers seulement), potentiel 60/100, valorisation 60/100 (confiance FAIBLE). ANALYSE PARTIELLE : le serveur de documents de la société est resté inaccessible, et deux piliers sur six sont NON NOTÉS. Ni la marge brute, ni le nombre d'actions, ni le bilan, ni la dette nette, ni la part récurrente n'ont pu être relevés. Seul multiple calculable : 18,5 fois le bénéfice ajusté de l'exercice 2026 (2,42 €) et 19,5 fois la prévision de l'exercice 2027 — le multiple monte parce que le bénéfice attendu BAISSE, à 2,20-2,40 €, seul cas du maillon. Ce qui est établi : environ 23,6 Md€ de chiffre d'affaires, +4,0 % comparable, 3,8 Md€ d'EBIT ajusté et 16,2 % de marge, un ratio commandes sur facturation de 1,14 sur l'année et supérieur à 1 aux quatre trimestres, donc un carnet qui se construit. Imagerie à 21,9 % de marge au 4e trimestre, Precision Therapy (ex-Varian) à 13,8 %, Diagnostics à 5,4 % et en recul de 4,2 % — c'est Diagnostics qui a causé les deux abaissements de prévision de l'exercice 2026, et son carve-out a été lancé le 8 mai 2026 sans calendrier publié. La Chine, environ 10 % du chiffre d'affaires, est décrite comme un « changement structurel de l'environnement de marché ». Déclencheur daté : Siemens AG prévoit de transférer 34,1 % des actions à ses propres actionnaires sur l'exercice 2027, une action Healthineers pour deux actions Siemens, avec un vote à son assemblée de février 2027. Éligible au PEA. À reprendre dès que le rapport annuel sera lu."
+    "s": "Qualité 80/100 (sur deux piliers seulement), potentiel 60/100, valorisation 60/100 (confiance FAIBLE). ANALYSE PARTIELLE : le serveur de documents de la société est resté inaccessible, et deux piliers sur six sont NON NOTÉS. Ni la marge brute, ni le nombre d'actions, ni le bilan, ni la dette nette, ni la part récurrente n'ont pu être relevés. Seul multiple calculable : 18,5 fois le bénéfice ajusté de l'exercice 2026 (2,42 €) et 19,5 fois la prévision de l'exercice 2027 — le multiple monte parce que le bénéfice attendu BAISSE, à 2,20-2,40 €, seul cas du maillon. Ce qui est établi : environ 23,6 Md€ de chiffre d'affaires, +4,0 % comparable, 3,8 Md€ d'EBIT ajusté et 16,2 % de marge, un ratio commandes sur facturation de 1,14 sur l'année et supérieur à 1 aux quatre trimestres, donc un carnet qui se construit. Imagerie à 21,9 % de marge au 4e trimestre, Precision Therapy (ex-Varian) à 13,8 %, Diagnostics à 5,4 % et en recul de 4,2 % — c'est Diagnostics qui a causé les deux abaissements de prévision de l'exercice 2026, et son carve-out a été lancé le 8 mai 2026 sans calendrier publié. La Chine, environ 10 % du chiffre d'affaires, est décrite comme un « changement structurel de l'environnement de marché ». Déclencheur daté : Siemens AG prévoit de transférer 34,1 % des actions à ses propres actionnaires sur l'exercice 2027, une action Healthineers pour deux actions Siemens, avec un vote à son assemblée de février 2027. Éligible au PEA. À reprendre dès que le rapport annuel sera lu.",
+    "type": "rapide",
+    "cours": 44.81,
+    "pil": {
+     "02": 4,
+     "04": 4,
+     "05": null,
+     "09": null,
+     "14": 3,
+     "15": 3
+    }
    }
   ],
   "EL.PA": [
@@ -404,7 +751,17 @@
      "fcf": 3.7,
      "cap": 80
     },
-    "s": "Qualité 73/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). La baisse de 36 % est une compression de multiple, pas un accident d'exploitation : vérification faite, aucun avertissement sur résultats et aucune révision d'objectif chiffré en 2026, et la croissance à change constant est de +10,8 %, +8,7 % puis +7,2 % sur les trois trimestres. Cinq causes : l'abandon, le 11 février 2026, du plan 2022-2026 (27-28 Md€ et 19-20 % de marge, terminé à 15,7 %) remplacé par une perspective purement qualitative ; la dilution de marge des lunettes connectées, que la société ne chiffre pas mais que son directeur financier reconnaît ; l'arrivée en rayon des lunettes Gemini de Google et Samsung, en précommande depuis le 12 novembre à 395 $, livrées le 10 décembre 2026 ; le risque de cannibalisation de l'optique classique ; et depuis août 2026 une bataille de succession ouverte chez Delfin, premier actionnaire à 32,4 % du capital, où quatre des huit héritiers ont refusé l'offre du 2 novembre. Le rythme des lunettes connectées décroche : « quasiment doublé » au 2e trimestre, +20 % au 3e (ligne Wearables 486 M€). Le métier historique, lui, tient à plus de 6 % et la myopie à +24 %. ALERTE DE DONNÉE : la marge brute 2025 tombe à 60,6 % contre 63,4 % en 2024, alors que le 1er semestre 2026 ressort à 63,5 % — le 2e semestre 2025 serait donc à environ 58,1 %. Non tranché : à lire dans la note « coût des ventes » du document d'enregistrement 2025. Se paie 24,3 fois le bénéfice ajusté des douze derniers mois et 19,9 fois le résultat d'exploitation ajusté, pour 3,65 % de rendement du cash-flow libre et 2,33 % de dividende. Éligible au PEA. Les rachats du 1er semestre ont été faits à 211,51 € en moyenne, 23 % au-dessus du cours actuel."
+    "s": "Qualité 73/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). La baisse de 36 % est une compression de multiple, pas un accident d'exploitation : vérification faite, aucun avertissement sur résultats et aucune révision d'objectif chiffré en 2026, et la croissance à change constant est de +10,8 %, +8,7 % puis +7,2 % sur les trois trimestres. Cinq causes : l'abandon, le 11 février 2026, du plan 2022-2026 (27-28 Md€ et 19-20 % de marge, terminé à 15,7 %) remplacé par une perspective purement qualitative ; la dilution de marge des lunettes connectées, que la société ne chiffre pas mais que son directeur financier reconnaît ; l'arrivée en rayon des lunettes Gemini de Google et Samsung, en précommande depuis le 12 novembre à 395 $, livrées le 10 décembre 2026 ; le risque de cannibalisation de l'optique classique ; et depuis août 2026 une bataille de succession ouverte chez Delfin, premier actionnaire à 32,4 % du capital, où quatre des huit héritiers ont refusé l'offre du 2 novembre. Le rythme des lunettes connectées décroche : « quasiment doublé » au 2e trimestre, +20 % au 3e (ligne Wearables 486 M€). Le métier historique, lui, tient à plus de 6 % et la myopie à +24 %. ALERTE DE DONNÉE : la marge brute 2025 tombe à 60,6 % contre 63,4 % en 2024, alors que le 1er semestre 2026 ressort à 63,5 % — le 2e semestre 2025 serait donc à environ 58,1 %. Non tranché : à lire dans la note « coût des ventes » du document d'enregistrement 2025. Se paie 24,3 fois le bénéfice ajusté des douze derniers mois et 19,9 fois le résultat d'exploitation ajusté, pour 3,65 % de rendement du cash-flow libre et 2,33 % de dividende. Éligible au PEA. Les rachats du 1er semestre ont été faits à 211,51 € en moyenne, 23 % au-dessus du cours actuel.",
+    "type": "rapide",
+    "cours": 171.4,
+    "pil": {
+     "02": 4,
+     "04": 4,
+     "05": 3.5,
+     "09": 3,
+     "14": 3.5,
+     "15": 2.5
+    }
    }
   ],
   "AAPL": [
@@ -423,7 +780,25 @@
      "fcf": 2.7,
      "cap": 4668
     },
-    "s": "Qualité 82/100, potentiel 56/100, valorisation 43/100 (confiance moyenne). Exercice 2026 clos le 26 septembre 2026 : chiffre d'affaires 478,8 Md$ (+15,1 %), BPA 8,98 $ (+20,4 %), marge d'exploitation 33,0 %, cash-flow libre 136,1 Md$ (103 % du résultat net), trésorerie nette 56,8 Md$. L'iPhone fait 53,1 % des ventes ; les services 25,7 % des ventes mais 40,2 % de la marge brute (76,2 % de marge). L'accélération vient surtout de l'iPhone (+21 %) et de la Grande Chine (+28 %, 17,2 % des ventes), après trois exercices plats : bénéfice de haut de cycle. La marge brute est annoncée à 45-46 % au trimestre de décembre contre 48,8 %, à cause du prix de la mémoire. Trois risques visent la part la plus rentable : paiements de Google pour la recherche (20 Md$ en 2022, appel plaidé en janvier 2027), commissions de la boutique (Epic devant la Cour suprême, DMA, procès du ministère de la Justice), et une IA adossée à Gemini de Google. Nouveau directeur général, John Ternus, depuis le 1er septembre 2026. Prix : 38,9 fois le bénéfice, 31,8 fois le résultat d'exploitation, 2,7 % de rendement du cash-flow libre, contre 23,9 fois pour Microsoft, 14,1 pour Dell, 11,9 pour HP, et environ 31 fois pour Apple il y a cinq ans. Rendement attendu à cinq ans d'environ 2,8 % par an, asymétrie 0,7. Piège possible modéré : multiple haut sur un bénéfice de haut de cycle. Qualité de premier rang, prix qui ne laisse pas de marge."
+    "s": "Qualité 82/100, potentiel 56/100, valorisation 43/100 (confiance moyenne). Exercice 2026 clos le 26 septembre 2026 : chiffre d'affaires 478,8 Md$ (+15,1 %), BPA 8,98 $ (+20,4 %), marge d'exploitation 33,0 %, cash-flow libre 136,1 Md$ (103 % du résultat net), trésorerie nette 56,8 Md$. L'iPhone fait 53,1 % des ventes ; les services 25,7 % des ventes mais 40,2 % de la marge brute (76,2 % de marge). L'accélération vient surtout de l'iPhone (+21 %) et de la Grande Chine (+28 %, 17,2 % des ventes), après trois exercices plats : bénéfice de haut de cycle. La marge brute est annoncée à 45-46 % au trimestre de décembre contre 48,8 %, à cause du prix de la mémoire. Trois risques visent la part la plus rentable : paiements de Google pour la recherche (20 Md$ en 2022, appel plaidé en janvier 2027), commissions de la boutique (Epic devant la Cour suprême, DMA, procès du ministère de la Justice), et une IA adossée à Gemini de Google. Nouveau directeur général, John Ternus, depuis le 1er septembre 2026. Prix : 38,9 fois le bénéfice, 31,8 fois le résultat d'exploitation, 2,7 % de rendement du cash-flow libre, contre 23,9 fois pour Microsoft, 14,1 pour Dell, 11,9 pour HP, et environ 31 fois pour Apple il y a cinq ans. Rendement attendu à cinq ans d'environ 2,8 % par an, asymétrie 0,7. Piège possible modéré : multiple haut sur un bénéfice de haut de cycle. Qualité de premier rang, prix qui ne laisse pas de marge.",
+    "type": "complète",
+    "cours": 349.46,
+    "pil": {
+     "02": 4,
+     "03": 3.5,
+     "04": 4.5,
+     "05": 4,
+     "06": 3.5,
+     "07": 3.5,
+     "08": 5,
+     "09": 4.5,
+     "10": 4,
+     "11": 3,
+     "12": 2.5,
+     "13": 2.5,
+     "14": 2,
+     "15": 2
+    }
    }
   ],
   "AMD": [
@@ -442,7 +817,17 @@
      "fcf": 0.95,
      "cap": 653
     },
-    "s": "Qualité 71/100, potentiel 60/100, valorisation 30/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Second fournisseur crédible de puces d'IA face à Nvidia et gagnant des processeurs de serveurs : centre de données 64 % du 3e trimestre 2026 (+97 %), prévision du 4e trimestre 17 Md$ (+66 %), accords de 6 GW avec OpenAI et Meta payés par 320 millions d'actions à 0,01 $ (19,3 % de dilution potentielle). Bilan solide : trésorerie nette 8,7 Md$, pas d'échéance avant 2028. Cher : 93 fois le bénéfice comptable et 64 fois l'ajusté sur douze mois, 87 fois la VE sur l'EBIT comptable, rendement du cash-flow libre 0,95 %, contre 14 fois (Nvidia), 40 fois (Broadcom) et 12 fois (Qualcomm). Baisse de 34 % depuis le record du 6 octobre 2026 : passagère au regard des comptes (inflation, élections de mi-mandat, crise Nvidia, liste noire, S-3 de revente, doutes sur OpenAI), mais elle rappelle le risque structurel : la croissance 2027 dépend de laboratoires d'IA non rentables. Points à suivre : stocks +45 % en neuf mois, 48,8 Md$ d'engagements d'achat, marge ajustée prévue en recul à 55 % avec les baies Helios. Verdict : attendre."
+    "s": "Qualité 71/100, potentiel 60/100, valorisation 30/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Second fournisseur crédible de puces d'IA face à Nvidia et gagnant des processeurs de serveurs : centre de données 64 % du 3e trimestre 2026 (+97 %), prévision du 4e trimestre 17 Md$ (+66 %), accords de 6 GW avec OpenAI et Meta payés par 320 millions d'actions à 0,01 $ (19,3 % de dilution potentielle). Bilan solide : trésorerie nette 8,7 Md$, pas d'échéance avant 2028. Cher : 93 fois le bénéfice comptable et 64 fois l'ajusté sur douze mois, 87 fois la VE sur l'EBIT comptable, rendement du cash-flow libre 0,95 %, contre 14 fois (Nvidia), 40 fois (Broadcom) et 12 fois (Qualcomm). Baisse de 34 % depuis le record du 6 octobre 2026 : passagère au regard des comptes (inflation, élections de mi-mandat, crise Nvidia, liste noire, S-3 de revente, doutes sur OpenAI), mais elle rappelle le risque structurel : la croissance 2027 dépend de laboratoires d'IA non rentables. Points à suivre : stocks +45 % en neuf mois, 48,8 Md$ d'engagements d'achat, marge ajustée prévue en recul à 55 % avec les baies Helios. Verdict : attendre.",
+    "type": "rapide",
+    "cours": 428.69,
+    "pil": {
+     "02": 4,
+     "04": 3.5,
+     "05": 3,
+     "09": 4,
+     "14": 1.5,
+     "15": 3
+    }
    }
   ],
   "NSC": [
@@ -461,7 +846,17 @@
      "fcf": 2.19,
      "cap": 69
     },
-    "s": "Qualité 65/100, potentiel 50/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15 ; pas de couche sectorielle ferroviaire). Le cours de NSC est piloté par l'offre d'Union Pacific (1 action UNP + 88,82 $) : corrélation quotidienne 0,93 avec UNP sur six mois. Au 7 décembre 2026, l'offre vaut 388,07 $ contre 334,78 $, écart de 15,9 %, élargi depuis 9-11 % fin 2025. Probabilité implicite d'aboutir : 40 à 63 % selon la valeur de repli supposée (273-299 $). Procédure au Surface Transportation Board : premier dossier jugé selon les règles de 2001, demandes de rejet sommaire écartées le 18 septembre 2026, plus de 200 commentaires le 18 novembre, avis du ministère de la Justice le 15 janvier 2027, décision au plus tard vers fin août 2027. Société autonome : ratio d'exploitation 68,5 % sur douze mois glissants (64,2 % en 2025, 59,8 % chez UNP), résultat net neuf mois −8,5 %, dette nette 2,7 fois l'EBITDA, rendement du capital investi environ 10 %. East Palestine : action collective de 600 M$ soldée, provisions ramenées à 189 M$, action de l'Ohio et action d'actionnaires ouvertes. PER 28,1 fois comptable, 25,7 fois ajusté (UNP 23,3, CSX 26,9), VE/EBIT 22,1, cash-flow libre 2,2 %. Piège possible : le multiple est porté par l'offre ; en cas de refus, repli de 11 à 18 %. À surveiller."
+    "s": "Qualité 65/100, potentiel 50/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15 ; pas de couche sectorielle ferroviaire). Le cours de NSC est piloté par l'offre d'Union Pacific (1 action UNP + 88,82 $) : corrélation quotidienne 0,93 avec UNP sur six mois. Au 7 décembre 2026, l'offre vaut 388,07 $ contre 334,78 $, écart de 15,9 %, élargi depuis 9-11 % fin 2025. Probabilité implicite d'aboutir : 40 à 63 % selon la valeur de repli supposée (273-299 $). Procédure au Surface Transportation Board : premier dossier jugé selon les règles de 2001, demandes de rejet sommaire écartées le 18 septembre 2026, plus de 200 commentaires le 18 novembre, avis du ministère de la Justice le 15 janvier 2027, décision au plus tard vers fin août 2027. Société autonome : ratio d'exploitation 68,5 % sur douze mois glissants (64,2 % en 2025, 59,8 % chez UNP), résultat net neuf mois −8,5 %, dette nette 2,7 fois l'EBITDA, rendement du capital investi environ 10 %. East Palestine : action collective de 600 M$ soldée, provisions ramenées à 189 M$, action de l'Ohio et action d'actionnaires ouvertes. PER 28,1 fois comptable, 25,7 fois ajusté (UNP 23,3, CSX 26,9), VE/EBIT 22,1, cash-flow libre 2,2 %. Piège possible : le multiple est porté par l'offre ; en cas de refus, repli de 11 à 18 %. À surveiller.",
+    "type": "rapide",
+    "cours": 334.78,
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 3.5,
+     "09": 3,
+     "14": 2.5,
+     "15": 2.5
+    }
    }
   ],
   "MRK": [
@@ -480,7 +875,17 @@
      "fcf": 4.2,
      "cap": 324
     },
-    "s": "Qualité 66/100, potentiel 60/100, valorisation 60/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Merck & Co. (MRK, NYSE, États-Unis ; pas Merck KGaA). Laboratoire princeps de Keytruda : 49,0 % des ventes des neuf premiers mois 2026, trois premiers produits 60,9 %, 57,2 % aux États-Unis. Brevet américain clé de Keytruda en 2028 (Europe 2031), prix Medicare attendu au 1er janvier 2029 ; Januvia déjà sous prix Medicare, Bridion −67 % au 3e trimestre, Gardasil −39 % en 2025 (Chine à l'arrêt). Rachats pour remplir l'après-2028 : Verona, Cidara, Terns, 26,4 Md$ en huit mois, 15,1 Md$ passés en charges en 2026. Calculs maison à 143,05 $ : PER sous-jacent douze mois 15,6 fois (144 fois comptable, 45,8 fois non-GAAP publié), VE / EBIT 2025 18,7 fois, cash-flow libre 4,2 %, dividende 2,4 %, dette nette / EBITDA retraité 1,6 fois, ROIC ≈ 20 %. Pairs ajustés : PFE 9,5, BMY 10,4, ABBV 22,6, JNJ 24,1. Verdict : à surveiller — piège possible, le multiple d'un laboratoire sans falaise sur un bénéfice à moitié adossé à un brevet qui tombe dans deux ans ; rendement attendu à cinq ans pondéré d'environ 0,4 % par an."
+    "s": "Qualité 66/100, potentiel 60/100, valorisation 60/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Merck & Co. (MRK, NYSE, États-Unis ; pas Merck KGaA). Laboratoire princeps de Keytruda : 49,0 % des ventes des neuf premiers mois 2026, trois premiers produits 60,9 %, 57,2 % aux États-Unis. Brevet américain clé de Keytruda en 2028 (Europe 2031), prix Medicare attendu au 1er janvier 2029 ; Januvia déjà sous prix Medicare, Bridion −67 % au 3e trimestre, Gardasil −39 % en 2025 (Chine à l'arrêt). Rachats pour remplir l'après-2028 : Verona, Cidara, Terns, 26,4 Md$ en huit mois, 15,1 Md$ passés en charges en 2026. Calculs maison à 143,05 $ : PER sous-jacent douze mois 15,6 fois (144 fois comptable, 45,8 fois non-GAAP publié), VE / EBIT 2025 18,7 fois, cash-flow libre 4,2 %, dividende 2,4 %, dette nette / EBITDA retraité 1,6 fois, ROIC ≈ 20 %. Pairs ajustés : PFE 9,5, BMY 10,4, ABBV 22,6, JNJ 24,1. Verdict : à surveiller — piège possible, le multiple d'un laboratoire sans falaise sur un bénéfice à moitié adossé à un brevet qui tombe dans deux ans ; rendement attendu à cinq ans pondéré d'environ 0,4 % par an.",
+    "type": "rapide",
+    "cours": 143.05,
+    "pil": {
+     "02": 4,
+     "04": 3,
+     "05": 3,
+     "09": 3.5,
+     "14": 3,
+     "15": 3
+    }
    }
   ],
   "SPGI": [
@@ -516,7 +921,26 @@
      "fcf": 3.6,
      "cap": 127
     },
-    "s": "Qualité 82/100, potentiel 69/100, valorisation 60/100 (confiance moyenne, analyse complète, 14 piliers). Quatre péages sur les marchés financiers : notation (duopole avec Moody's, marge comptable de 67 % sur neuf mois 2026), indices (S&P 500, +18,8 %), prix de référence Platts, et Market Intelligence (Capital IQ, 26 % de marge, en revue stratégique depuis le 27 octobre 2026). Au cours de 475,33 $ (7 décembre 2026) : PER comptable de 28,3 fois les douze derniers mois, 26,7 fois la prévision de BPA ajusté 2026 (17,70-17,95 $, relevée le 27 octobre) ; VE / EBIT hors plus-values 22,6 ; rendement du cash-flow libre 3,6 % ; dette nette / EBITDA 1,4. Pairs (PER comptable) : médiane de 27,3 (MCO, MSCI, ICE, FDS). Points forts : objectifs de l'Investor Day 2022 tenus, synergies de coûts d'IHS Markit atteintes (619 M$), conversion en cash d'environ 100 %, aucun client au-dessus de 10 %. Points faibles : depuis la fusion de 2022 payée en actions, le BPA dilué a crû bien moins vite que le chiffre d'affaires (8,7 % contre 15,6 % par an de 2020 à 2025) ; rendement du capital investi de 10 à 17 % selon la base ; rachats de 2025 à environ 538 $ en moyenne ; dépenses d'IA non publiées. Faits récents : 2,0 Md$ d'obligations à 5,60-6,00 % (16 novembre) ; Reuters (25 novembre) : Cognizant négocie la reprise des opérations de données de Capital IQ en Inde. Rendement attendu à cinq ans d'environ 6 % par an. Repères : 22 fois le BPA ajusté 2026 ≈ 392 $, 25 fois ≈ 446 $. Analyse, pas une recommandation."
+    "s": "Qualité 82/100, potentiel 69/100, valorisation 60/100 (confiance moyenne, analyse complète, 14 piliers). Quatre péages sur les marchés financiers : notation (duopole avec Moody's, marge comptable de 67 % sur neuf mois 2026), indices (S&P 500, +18,8 %), prix de référence Platts, et Market Intelligence (Capital IQ, 26 % de marge, en revue stratégique depuis le 27 octobre 2026). Au cours de 475,33 $ (7 décembre 2026) : PER comptable de 28,3 fois les douze derniers mois, 26,7 fois la prévision de BPA ajusté 2026 (17,70-17,95 $, relevée le 27 octobre) ; VE / EBIT hors plus-values 22,6 ; rendement du cash-flow libre 3,6 % ; dette nette / EBITDA 1,4. Pairs (PER comptable) : médiane de 27,3 (MCO, MSCI, ICE, FDS). Points forts : objectifs de l'Investor Day 2022 tenus, synergies de coûts d'IHS Markit atteintes (619 M$), conversion en cash d'environ 100 %, aucun client au-dessus de 10 %. Points faibles : depuis la fusion de 2022 payée en actions, le BPA dilué a crû bien moins vite que le chiffre d'affaires (8,7 % contre 15,6 % par an de 2020 à 2025) ; rendement du capital investi de 10 à 17 % selon la base ; rachats de 2025 à environ 538 $ en moyenne ; dépenses d'IA non publiées. Faits récents : 2,0 Md$ d'obligations à 5,60-6,00 % (16 novembre) ; Reuters (25 novembre) : Cognizant négocie la reprise des opérations de données de Capital IQ en Inde. Rendement attendu à cinq ans d'environ 6 % par an. Repères : 22 fois le BPA ajusté 2026 ≈ 392 $, 25 fois ≈ 446 $. Analyse, pas une recommandation.",
+    "type": "complète",
+    "cours": 475.33,
+    "pil": {
+     "02": 4.5,
+     "03": 4,
+     "04": 4.5,
+     "05": 4,
+     "06": 4,
+     "07": 3.5,
+     "08": 4,
+     "09": 4.5,
+     "10": 3.5,
+     "11": 3.5,
+     "12": 3.5,
+     "13": 3,
+     "14": 3,
+     "15": 3
+    },
+    "chg": "Passage de la fiche rapide du 2026-12-09 (nuit) à l'analyse complète, le même jour. Ajouts : piliers 03, 06, 07, 08, 10, 11, 12 et 13, série de dix ans de comptes (2016-2025), faits du 27 octobre au 8 décembre 2026 (2,0 Md$ d'obligations à 5,60-6,00 % le 16 novembre ; Reuters, 25 novembre : Cognizant négocie la reprise d'environ 1 500 salariés des opérations de données de Capital IQ en Inde, une externalisation et non une vente ; entrée de Kfir Godrich au conseil). …"
    }
   ],
   "ORCL": [
@@ -535,7 +959,17 @@
      "fcf": -9.7,
      "cap": 271
     },
-    "s": "Qualité 46/100, potentiel 50/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). À surveiller, piège possible. Exercice clos le 31 mai. À 94,80 $ (2026-12-07, −51 % depuis janvier, plus bas de 52 semaines), 11,7 fois le bénéfice non-GAAP douze mois et la prévision 2027 (8,10 $), 14,9 fois le comptable, VE/EBIT 16,6. Mais cash-flow libre de −28,7 Md$ sur douze mois (rendement −9,7 %), 75,7 Md$ d'investissements, dette nette 88,3 Md$ (132,1 Md$ loyers compris, 4,4 fois l'EBITDA) et 288 Md$ de loyers non commencés. Carnet 664 Md$, dont au moins 45 % OpenAI (contrat de 300 Md$, part non publiée). BBB- chez S&P, protection contre le défaut à 385 points et obligation 2036 à 8,9 % le 2026-12-04, après l'article du WSJ sur le retard de chiffre d'affaires d'OpenAI. 30 Md$ d'actions émises en 2026. Refinancement à 24 mois : échéances de 14 à 20 Md$ couvertes par la trésorerie, critère non déclenché au sens strict, mais le programme dépend de la notation et d'OpenAI. Baisse à la fois passagère (sentiment IA) et structurelle (bilan, dilution). Pairs PER douze mois : MSFT 23,9, GOOGL 15,0, CRM 16,1, SAP 27,0. Prochain rendez-vous : 2e trimestre de l'exercice 2027 le 14 décembre."
+    "s": "Qualité 46/100, potentiel 50/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). À surveiller, piège possible. Exercice clos le 31 mai. À 94,80 $ (2026-12-07, −51 % depuis janvier, plus bas de 52 semaines), 11,7 fois le bénéfice non-GAAP douze mois et la prévision 2027 (8,10 $), 14,9 fois le comptable, VE/EBIT 16,6. Mais cash-flow libre de −28,7 Md$ sur douze mois (rendement −9,7 %), 75,7 Md$ d'investissements, dette nette 88,3 Md$ (132,1 Md$ loyers compris, 4,4 fois l'EBITDA) et 288 Md$ de loyers non commencés. Carnet 664 Md$, dont au moins 45 % OpenAI (contrat de 300 Md$, part non publiée). BBB- chez S&P, protection contre le défaut à 385 points et obligation 2036 à 8,9 % le 2026-12-04, après l'article du WSJ sur le retard de chiffre d'affaires d'OpenAI. 30 Md$ d'actions émises en 2026. Refinancement à 24 mois : échéances de 14 à 20 Md$ couvertes par la trésorerie, critère non déclenché au sens strict, mais le programme dépend de la notation et d'OpenAI. Baisse à la fois passagère (sentiment IA) et structurelle (bilan, dilution). Pairs PER douze mois : MSFT 23,9, GOOGL 15,0, CRM 16,1, SAP 27,0. Prochain rendez-vous : 2e trimestre de l'exercice 2027 le 14 décembre.",
+    "type": "rapide",
+    "cours": 94.8,
+    "pil": {
+     "02": 3,
+     "04": 3,
+     "05": 2,
+     "09": 1,
+     "14": 2.5,
+     "15": 2.5
+    }
    }
   ],
   "VLO": [
@@ -554,7 +988,17 @@
      "fcf": 14.6,
      "cap": 90
     },
-    "s": "Qualité 63/100, potentiel 30/100, valorisation 40/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). PIÈGE POSSIBLE : multiple bas en haut de cycle. Premier raffineur indépendant américain, bilan quasi sans dette (dette nette 1,2 Md$ avec les locations, 0,06 fois l'EBITDA). Le cours a doublé en 2026 (+115,6 %, 350,93 $ au 2026-12-07) parce que la marge de raffinage est passée de 13,14 $ par baril au 3e trimestre 2025 à 39,24 $ au 3e trimestre 2026 : brut vénézuélien en janvier, guerre d'Iran depuis fin février, record du gazole mi-septembre. PER de 8,0 fois les douze derniers mois (BPA 43,97 $), mais 22 à 28 fois un bénéfice de mi-cycle de 12,5 à 16 $ (marge moyenne 2019-2025 de 12,33 $, 13,49 $ hors 2020 ; notre modèle) et 36,5 fois la moyenne de dix ans du BPA. Cash-flow libre de 14,6 % sur douze mois, 4,0 % sur 2025 ; 6,2 Md$ de rachats sur neuf mois 2026, au plus haut du cycle. Chaque dollar de marge par baril vaut environ 3 $ de BPA. La marge 3-2-1 est retombée de 72 à environ 41 $ fin novembre. Pairs sur douze mois : MPC 7,3, PSX 8,0. Rendement à cinq ans pondéré d'environ −4 % par an. Analyse, pas une recommandation."
+    "s": "Qualité 63/100, potentiel 30/100, valorisation 40/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). PIÈGE POSSIBLE : multiple bas en haut de cycle. Premier raffineur indépendant américain, bilan quasi sans dette (dette nette 1,2 Md$ avec les locations, 0,06 fois l'EBITDA). Le cours a doublé en 2026 (+115,6 %, 350,93 $ au 2026-12-07) parce que la marge de raffinage est passée de 13,14 $ par baril au 3e trimestre 2025 à 39,24 $ au 3e trimestre 2026 : brut vénézuélien en janvier, guerre d'Iran depuis fin février, record du gazole mi-septembre. PER de 8,0 fois les douze derniers mois (BPA 43,97 $), mais 22 à 28 fois un bénéfice de mi-cycle de 12,5 à 16 $ (marge moyenne 2019-2025 de 12,33 $, 13,49 $ hors 2020 ; notre modèle) et 36,5 fois la moyenne de dix ans du BPA. Cash-flow libre de 14,6 % sur douze mois, 4,0 % sur 2025 ; 6,2 Md$ de rachats sur neuf mois 2026, au plus haut du cycle. Chaque dollar de marge par baril vaut environ 3 $ de BPA. La marge 3-2-1 est retombée de 72 à environ 41 $ fin novembre. Pairs sur douze mois : MPC 7,3, PSX 8,0. Rendement à cinq ans pondéré d'environ −4 % par an. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 350.93,
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 2,
+     "09": 4.5,
+     "14": 2,
+     "15": 1.5
+    }
    }
   ],
   "BA": [
@@ -573,7 +1017,17 @@
      "fcf": 0.0,
      "cap": 119
     },
-    "s": "Qualité 57/100, potentiel 40/100, valorisation 40/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). PIÈGE POSSIBLE sur le multiple comptable : PER de 16,9 fois les douze derniers mois (BPA 9,69 $), entièrement dû à la plus-value de 9,6 Md$ sur Digital Aviation Solutions (11,83 $ par action fin 2025) ; hors cession, perte (−2,14 $). PER et VE/EBIT non significatifs. Un des deux constructeurs du duopole, carnet de 745 Md$ (7,9 ans de ventes), services rentables (18 % de marge), mais branche commerciale en perte depuis 2019 (−5,0 % sur neuf mois 2026) et Airbus devant (547 livraisons contre 475 sur neuf mois). Dette nette de 25,2 Md$, 12 fois l'EBITDA courant (2,1 Md$), fonds propres de 6,6 Md$, 22,5 % d'actions en plus depuis 2024 et conversion des actions de préférence en octobre 2027. Liquidité de 30,7 Md$, notes BBB-/Baa3 : pas de risque de refinancement. Cash-flow libre de 16 M$ sur douze mois ; objectifs de la société : environ 3, 6 et 10 Md$ en 2027, 2028 et 2029, ce dernier repoussé d'un an (Reuters, 2026-11-09). Au cours de 163,92 $ (−24,5 % en 2026), VE de 1,63 fois les ventes et 15,5 fois l'objectif de 2029. Pairs, PER douze mois : LMT 22,1, GD 22,2, Airbus 25,4, RTX 33,1, GE 38,2 (médiane 25,4). Rendement à cinq ans pondéré proche de zéro (−0,1 % par an) : le cours paie déjà le redressement. À suivre : 737 à 47 par mois début 2027, 777X, objectif de cash de 2027. Analyse, pas une recommandation."
+    "s": "Qualité 57/100, potentiel 40/100, valorisation 40/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). PIÈGE POSSIBLE sur le multiple comptable : PER de 16,9 fois les douze derniers mois (BPA 9,69 $), entièrement dû à la plus-value de 9,6 Md$ sur Digital Aviation Solutions (11,83 $ par action fin 2025) ; hors cession, perte (−2,14 $). PER et VE/EBIT non significatifs. Un des deux constructeurs du duopole, carnet de 745 Md$ (7,9 ans de ventes), services rentables (18 % de marge), mais branche commerciale en perte depuis 2019 (−5,0 % sur neuf mois 2026) et Airbus devant (547 livraisons contre 475 sur neuf mois). Dette nette de 25,2 Md$, 12 fois l'EBITDA courant (2,1 Md$), fonds propres de 6,6 Md$, 22,5 % d'actions en plus depuis 2024 et conversion des actions de préférence en octobre 2027. Liquidité de 30,7 Md$, notes BBB-/Baa3 : pas de risque de refinancement. Cash-flow libre de 16 M$ sur douze mois ; objectifs de la société : environ 3, 6 et 10 Md$ en 2027, 2028 et 2029, ce dernier repoussé d'un an (Reuters, 2026-11-09). Au cours de 163,92 $ (−24,5 % en 2026), VE de 1,63 fois les ventes et 15,5 fois l'objectif de 2029. Pairs, PER douze mois : LMT 22,1, GD 22,2, Airbus 25,4, RTX 33,1, GE 38,2 (médiane 25,4). Rendement à cinq ans pondéré proche de zéro (−0,1 % par an) : le cours paie déjà le redressement. À suivre : 737 à 47 par mois début 2027, 777X, objectif de cash de 2027. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 163.92,
+    "pil": {
+     "02": 4.5,
+     "04": 2.5,
+     "05": 3,
+     "09": 1.5,
+     "14": 2,
+     "15": 2
+    }
    }
   ],
   "RCL": [
@@ -592,7 +1046,17 @@
      "fcf": 1.7,
      "cap": 81
     },
-    "s": "Qualité 70/100, potentiel 50/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Deuxième croisiériste mondial et le plus rentable : Royal Caribbean, Celebrity, Silversea, 71 navires, îles privées. Pouvoir de prix démontré : rendement net de 208,89 $ par jour-passager en 2019, 273,51 $ en 2025, 287,66 $ sur neuf mois 2026 ; remplissage de 110,5 % ; coûts hors carburant stables (+0,9 %). Bénéfice par action de 16,90 $ sur douze mois (comptable), objectif 2026 de 17,85-17,95 $ ajusté, « environ 20 $ » en 2027. Bilan revenu en catégorie investissement (Moody's Baa2, S&P et Fitch BBB) : dette nette de 21,5 Md$, 3,0 fois l'EBITDA, environ 3,4 fois après les 3 Md$ financés par dette pour 50 % de Sandals (clôture début 2027). Au cours de 329,88 $ (2026-12-08) : PER de 19,5 fois douze mois, 16,5 fois l'objectif 2027, contre 12,8 pour Carnival et 10,0 pour Norwegian (médiane 11,4, prime de 71 %) ; VE/EBIT 20,8 fois. Cash-flow libre de 1,5 Md$ sur douze mois (1,7 %, conversion de 33 %) : les navires neufs absorbent le cash, dividendes et rachats sont en partie financés par la dette. Structurel plutôt que passager, pas de piège de haut de cycle, mais croissance qui ralentit (rendement net +0,9 % au 3e trimestre). Rendement à cinq ans pondéré d'environ 4,8 % par an ; asymétrie à douze mois de 0,7. Analyse, pas une recommandation."
+    "s": "Qualité 70/100, potentiel 50/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Deuxième croisiériste mondial et le plus rentable : Royal Caribbean, Celebrity, Silversea, 71 navires, îles privées. Pouvoir de prix démontré : rendement net de 208,89 $ par jour-passager en 2019, 273,51 $ en 2025, 287,66 $ sur neuf mois 2026 ; remplissage de 110,5 % ; coûts hors carburant stables (+0,9 %). Bénéfice par action de 16,90 $ sur douze mois (comptable), objectif 2026 de 17,85-17,95 $ ajusté, « environ 20 $ » en 2027. Bilan revenu en catégorie investissement (Moody's Baa2, S&P et Fitch BBB) : dette nette de 21,5 Md$, 3,0 fois l'EBITDA, environ 3,4 fois après les 3 Md$ financés par dette pour 50 % de Sandals (clôture début 2027). Au cours de 329,88 $ (2026-12-08) : PER de 19,5 fois douze mois, 16,5 fois l'objectif 2027, contre 12,8 pour Carnival et 10,0 pour Norwegian (médiane 11,4, prime de 71 %) ; VE/EBIT 20,8 fois. Cash-flow libre de 1,5 Md$ sur douze mois (1,7 %, conversion de 33 %) : les navires neufs absorbent le cash, dividendes et rachats sont en partie financés par la dette. Structurel plutôt que passager, pas de piège de haut de cycle, mais croissance qui ralentit (rendement net +0,9 % au 3e trimestre). Rendement à cinq ans pondéré d'environ 4,8 % par an ; asymétrie à douze mois de 0,7. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 329.88,
+    "pil": {
+     "02": 4,
+     "04": 4,
+     "05": 3,
+     "09": 3,
+     "14": 2.5,
+     "15": 2.5
+    }
    }
   ],
   "KDP": [
@@ -611,7 +1075,17 @@
      "fcf": 4.7,
      "cap": 45
     },
-    "s": "Qualité 59/100, potentiel 50/100, valorisation 60/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Sodas (Dr Pepper, Canada Dry, 7UP), dosettes Keurig et, depuis le 1er avril 2026, JDE Peet's (17,9 Md$). Scission visée début 2027 en Beverage Co (Tim Cofer) et Global Coffee Co (environ 16 Md$ de ventes, Russ Torres). Boissons américaines solides : volume +7,0 et prix +3,9 points sur neuf mois 2026. Café américain en difficulté : prix nets −4,2 points au 3e trimestre. Dette nette de 27,9 Md$ au 30 septembre, 4,1 fois l'EBITDA pro forma (environ 3,8 après l'augmentation de capital de 2,3 Md$ de novembre), plus 4,4 Md$ d'actions de préférence convertibles à 37,25 $ et 49 % de l'usine de dosettes cédés à des fonds ; notes Baa3/BBB-. Au cours de 34,59 $ (2026-12-08) : 31,2 fois le bénéfice comptable de douze mois (1,11 $), mais 15,4 fois l'ajusté (2,25 $) ; l'écart vient des charges du rachat (stocks réévalués 361 M$, frais 530 M$, amortissement des marques). VE de 84,6 Md$, 12,4 fois l'EBITDA pro forma ; cash-flow libre de 4,7 % ; dividende de 2,7 %. Pairs, PER comptable : KO 28,6, PEP 17,2, MNST 39,9, médiane 28,6. Pas de piège de haut de cycle : le risque est la dette et l'exécution de la scission. Rendement à cinq ans pondéré d'environ 6,5 % par an. Activiste présent : Starboard (pas Elliott, qui est chez PepsiCo). Analyse, pas une recommandation."
+    "s": "Qualité 59/100, potentiel 50/100, valorisation 60/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Sodas (Dr Pepper, Canada Dry, 7UP), dosettes Keurig et, depuis le 1er avril 2026, JDE Peet's (17,9 Md$). Scission visée début 2027 en Beverage Co (Tim Cofer) et Global Coffee Co (environ 16 Md$ de ventes, Russ Torres). Boissons américaines solides : volume +7,0 et prix +3,9 points sur neuf mois 2026. Café américain en difficulté : prix nets −4,2 points au 3e trimestre. Dette nette de 27,9 Md$ au 30 septembre, 4,1 fois l'EBITDA pro forma (environ 3,8 après l'augmentation de capital de 2,3 Md$ de novembre), plus 4,4 Md$ d'actions de préférence convertibles à 37,25 $ et 49 % de l'usine de dosettes cédés à des fonds ; notes Baa3/BBB-. Au cours de 34,59 $ (2026-12-08) : 31,2 fois le bénéfice comptable de douze mois (1,11 $), mais 15,4 fois l'ajusté (2,25 $) ; l'écart vient des charges du rachat (stocks réévalués 361 M$, frais 530 M$, amortissement des marques). VE de 84,6 Md$, 12,4 fois l'EBITDA pro forma ; cash-flow libre de 4,7 % ; dividende de 2,7 %. Pairs, PER comptable : KO 28,6, PEP 17,2, MNST 39,9, médiane 28,6. Pas de piège de haut de cycle : le risque est la dette et l'exécution de la scission. Rendement à cinq ans pondéré d'environ 6,5 % par an. Activiste présent : Starboard (pas Elliott, qui est chez PepsiCo). Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 34.59,
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 3.5,
+     "09": 1.5,
+     "14": 3,
+     "15": 2.5
+    }
    }
   ],
   "PPG": [
@@ -630,7 +1104,17 @@
      "fcf": 4.7,
      "cap": 25
     },
-    "s": "Qualité 67/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Grand groupe mondial de peinture et revêtements (Pittsburgh), 16,7 Md$ de ventes sur douze mois, 70 % hors des États-Unis, sorti de la peinture de bâtiment américaine fin 2024 et de la silice. Reprise en 2026 : organique +1 %, +4 %, +5 % par trimestre, volumes +2 % aux 2e et 3e trimestres, BPA ajusté record de 2,25 $ au 3e trimestre, prévision 2026 de 7,90 à 8,10 $. Point faible : marge de segment de l'industriel tombée de 13,8 % à 12,1 % sur neuf mois (matières, automobile chinoise), quand l'architectural remonte de 16,0 % à 18,1 %. Au cours de 122,79 $ (2026-12-08) : PER de 17,2 fois le comptable de douze mois (7,13 $), 15,7 fois l'ajusté (7,82 $), contre 32,6 pour Sherwin-Williams et 19,4 pour RPM (médiane 26,0) ; VE/EBIT de 14,6 ; cash-flow libre de 4,7 % (conversion de 80 %) ; dette nette de 1,9 fois l'EBITDA ; dividende de 2,4 %, relevé 54 ans de suite. Croissance implicite de 3,3 % par an ; rendement à cinq ans pondéré d'environ 6,6 % par an, asymétrie favorable (4,1). Mixte : faiblesse 2025 en partie passagère, perte du marché américain du bâtiment et pression sur l'industriel structurelles. Pas de piège de haut de cycle. Analyse, pas une recommandation."
+    "s": "Qualité 67/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Grand groupe mondial de peinture et revêtements (Pittsburgh), 16,7 Md$ de ventes sur douze mois, 70 % hors des États-Unis, sorti de la peinture de bâtiment américaine fin 2024 et de la silice. Reprise en 2026 : organique +1 %, +4 %, +5 % par trimestre, volumes +2 % aux 2e et 3e trimestres, BPA ajusté record de 2,25 $ au 3e trimestre, prévision 2026 de 7,90 à 8,10 $. Point faible : marge de segment de l'industriel tombée de 13,8 % à 12,1 % sur neuf mois (matières, automobile chinoise), quand l'architectural remonte de 16,0 % à 18,1 %. Au cours de 122,79 $ (2026-12-08) : PER de 17,2 fois le comptable de douze mois (7,13 $), 15,7 fois l'ajusté (7,82 $), contre 32,6 pour Sherwin-Williams et 19,4 pour RPM (médiane 26,0) ; VE/EBIT de 14,6 ; cash-flow libre de 4,7 % (conversion de 80 %) ; dette nette de 1,9 fois l'EBITDA ; dividende de 2,4 %, relevé 54 ans de suite. Croissance implicite de 3,3 % par an ; rendement à cinq ans pondéré d'environ 6,6 % par an, asymétrie favorable (4,1). Mixte : faiblesse 2025 en partie passagère, perte du marché américain du bâtiment et pression sur l'industriel structurelles. Pas de piège de haut de cycle. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 122.79,
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 3.5,
+     "09": 3.5,
+     "14": 3.5,
+     "15": 3
+    }
    }
   ],
   "LYV": [
@@ -649,7 +1133,17 @@
      "fcf": 2.0,
      "cap": 42
     },
-    "s": "Qualité 66/100, potentiel 50/100, valorisation 30/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Premier organisateur de concerts et premier réseau de billetterie au monde (Ticketmaster, 346 millions de billets avec frais en 2025). Croissance solide : AOI de 2 561 M$ sur douze mois (+10 % en 2025), 61 millions de spectateurs au 3e trimestre 2026 (+19 %), recettes différées record de 3 818 M$. Antitrust : transaction fédérale en mars 2026 sans séparation (frais plafonnés à 15 %, fonds de 280 M$), mais verdict de monopole pour les États le 15 avril 2026 et cession de Ticketmaster demandée ; décision du juge pendante, provision de 450 M$. Critère éliminatoire non déclenché, sous surveillance. Au cours de 192,35 $ (2026-12-08, plus haut annuel) : BPA de douze mois négatif (−0,11 $) à cause de la réévaluation des minoritaires, PER de 300 fois le résultat part du groupe (75 fois hors provision), VE de 57 fois l'EBIT et 20 fois l'AOI. Cash-flow libre de 2,0 %, gonflé par les fonds des clients (0,6 % hors hausse) ; 28 fois le cash-flow ajusté de la société. Dette brute 9,75 Md$, coût marginal 6-7 %, dette nette hors fonds clients 1,6 fois l'AOI. Pairs : TKO 56,6, Universal Music 96,6 fois (comptable). Rendement à cinq ans pondéré d'environ 4,7 % par an, asymétrie à douze mois défavorable. Analyse, pas une recommandation."
+    "s": "Qualité 66/100, potentiel 50/100, valorisation 30/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Premier organisateur de concerts et premier réseau de billetterie au monde (Ticketmaster, 346 millions de billets avec frais en 2025). Croissance solide : AOI de 2 561 M$ sur douze mois (+10 % en 2025), 61 millions de spectateurs au 3e trimestre 2026 (+19 %), recettes différées record de 3 818 M$. Antitrust : transaction fédérale en mars 2026 sans séparation (frais plafonnés à 15 %, fonds de 280 M$), mais verdict de monopole pour les États le 15 avril 2026 et cession de Ticketmaster demandée ; décision du juge pendante, provision de 450 M$. Critère éliminatoire non déclenché, sous surveillance. Au cours de 192,35 $ (2026-12-08, plus haut annuel) : BPA de douze mois négatif (−0,11 $) à cause de la réévaluation des minoritaires, PER de 300 fois le résultat part du groupe (75 fois hors provision), VE de 57 fois l'EBIT et 20 fois l'AOI. Cash-flow libre de 2,0 %, gonflé par les fonds des clients (0,6 % hors hausse) ; 28 fois le cash-flow ajusté de la société. Dette brute 9,75 Md$, coût marginal 6-7 %, dette nette hors fonds clients 1,6 fois l'AOI. Pairs : TKO 56,6, Universal Music 96,6 fois (comptable). Rendement à cinq ans pondéré d'environ 4,7 % par an, asymétrie à douze mois défavorable. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 192.35,
+    "pil": {
+     "02": 4,
+     "04": 4,
+     "05": 3,
+     "09": 2,
+     "14": 1.5,
+     "15": 2.5
+    }
    }
   ],
   "AEP": [
@@ -685,7 +1179,26 @@
      "fcf": -5.7,
      "cap": 64
     },
-    "s": "Qualité 71/100, potentiel 70/100, valorisation 63/100 (confiance moyenne, analyse complète, 14 piliers). Compagnie d'électricité régulée de 11 États et premier réseau de transport américain. Plan de 100,4 Md$ sur 2027-2031, base tarifaire de 87 à 162 Md$ (+13,2 % par an), 84 GW de charge sous contrat d'ici 2031 (environ 92 % centres de données, 82 % au Texas et en Ohio). Objectif : BPA +9 à 11 % par an de 2027 à 2031 ; crédible, les objectifs annuels ont été tenus de 2022 à 2025 (5,09 → 5,97 $). Dix ans (10-K) : CA +3,3 % par an, BPA dilué +7,0 % par an depuis 2017, dividende +5,7 % par an, cash-flow libre négatif chaque année. À 127,67 $ (9 décembre 2026) : 20,9 fois le bénéfice comptable de douze mois, 18,5 fois l'objectif 2027, VE / EBITDA 13,6 (médianes du maillon 19,9 et 12,8). Rendement 3,0 %. Faiblesses : dette nette 54 Md$ (5,9 fois l'EBITDA), FFO / dette 14,7 % pour un seuil de 13 %, 13,9 Md$ d'actions nouvelles (+20 %), rendement économique ≈ 5 % sous un coût du capital de 6-7 %, sanction de la SEC pour fraude (affaire HB6, 19 M$, janvier 2025), rémunération du directeur général la plus haute du secteur. Structurel : la croissance suit la base tarifaire ; le risque est financier et politique (factures des ménages, rendements autorisés). Rendement à cinq ans pondéré ≈ 9 % par an, asymétrie à douze mois 0,9. Pas d'éliminatoire. Analyse, pas une recommandation."
+    "s": "Qualité 71/100, potentiel 70/100, valorisation 63/100 (confiance moyenne, analyse complète, 14 piliers). Compagnie d'électricité régulée de 11 États et premier réseau de transport américain. Plan de 100,4 Md$ sur 2027-2031, base tarifaire de 87 à 162 Md$ (+13,2 % par an), 84 GW de charge sous contrat d'ici 2031 (environ 92 % centres de données, 82 % au Texas et en Ohio). Objectif : BPA +9 à 11 % par an de 2027 à 2031 ; crédible, les objectifs annuels ont été tenus de 2022 à 2025 (5,09 → 5,97 $). Dix ans (10-K) : CA +3,3 % par an, BPA dilué +7,0 % par an depuis 2017, dividende +5,7 % par an, cash-flow libre négatif chaque année. À 127,67 $ (9 décembre 2026) : 20,9 fois le bénéfice comptable de douze mois, 18,5 fois l'objectif 2027, VE / EBITDA 13,6 (médianes du maillon 19,9 et 12,8). Rendement 3,0 %. Faiblesses : dette nette 54 Md$ (5,9 fois l'EBITDA), FFO / dette 14,7 % pour un seuil de 13 %, 13,9 Md$ d'actions nouvelles (+20 %), rendement économique ≈ 5 % sous un coût du capital de 6-7 %, sanction de la SEC pour fraude (affaire HB6, 19 M$, janvier 2025), rémunération du directeur général la plus haute du secteur. Structurel : la croissance suit la base tarifaire ; le risque est financier et politique (factures des ménages, rendements autorisés). Rendement à cinq ans pondéré ≈ 9 % par an, asymétrie à douze mois 0,9. Pas d'éliminatoire. Analyse, pas une recommandation.",
+    "type": "complète",
+    "cours": 127.67,
+    "pil": {
+     "02": 4.5,
+     "03": 3.5,
+     "04": 4,
+     "05": 4,
+     "06": 3,
+     "07": 3.5,
+     "08": 3,
+     "09": 2.5,
+     "10": 3.5,
+     "11": 3.5,
+     "12": 3,
+     "13": 3.5,
+     "14": 3,
+     "15": 3.5
+    },
+    "chg": "Passage de la fiche rapide du 2026-12-09 à l'analyse complète. Ajouts : piliers 03 (3,5), 06 (3), 07 (3,5), 08 (3), 10 (3,5), 11 (3,5), 12 (3) et 13 (3,5, confiance faible) ; série de dix ans de comptes 2016-2025 lue dans les 10-K ; objectifs de BPA contre réalisés 2022-2025 (tenus) ; emplois du cash 2021-2025 ; affaire HB6 et sanction de la SEC (19 M$, 17 janvier 2025) ; tarif des centres de données de l'Ohio ; piles à combustible du Wyoming pour Google. Les six piliers déjà notés sont inchangés. Notes : qualité de 76 (renormalisée sur quatre piliers) à 71 sur neuf piliers, l'écart venant de la gouvernance (06), du rendement économique sous le coût du capital (08) et des risques (12)  …"
    }
   ],
   "WDC": [
@@ -704,7 +1217,17 @@
      "fcf": 3.6,
      "cap": 108
     },
-    "s": "Qualité 71/100, potentiel 40/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Un des trois fabricants mondiaux de disques durs (avec Seagate et Toshiba), recentré sur ce métier depuis la scission de Sandisk (2025-02-21). Exercice décalé : clôture le 3 juillet 2026, douze mois au 2 octobre 2026. Cloud 89 % du CA 2026 (12 919 M$, +36 %) ; 1er trimestre 2027 : CA 4 381 M$ (+55 %), marge brute 57,8 %, objectif 5,1 Md$ et 5,80 $ par action au 2e trimestre. PIÈGE COMPTABLE : le PER de 12,2 fois sur le BPA comptable (25,84 $) vient de 5,9 Md$ de plus-values sur les actions Sandisk conservées puis échangées. Bénéfice récurrent de douze mois 13,13 $ : 24,0 fois au cours de 315,12 $ (2026-12-09), contre 16,0 pour la médiane du maillon. Sur l'objectif annualisé (23,20 $) : 13,6 fois, Seagate 14,6 fois. VE / EBIT 20,6 (douze mois), 11,0 (objectif annualisé). Cash-flow libre 4,3 Md$ (3,6 %). Trésorerie nette. Cours −58 % depuis le plus haut de 746,23 $ (2026-06-18) alors que les bénéfices montent : baisse du multiple (résultats du 5 août jugés insuffisants par le marché, Toshiba qui double presque sa capacité le 2 octobre, repli des valeurs de mémoire en novembre). Piège possible de haut de cycle : marges records (46,7 % d'exploitation) deux ans après des pertes (EBIT −548 M$ en 2023). Rendement pondéré à cinq ans d'environ −2,5 % par an sur nos hypothèses de marges normalisées. Analyse, pas une recommandation."
+    "s": "Qualité 71/100, potentiel 40/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Un des trois fabricants mondiaux de disques durs (avec Seagate et Toshiba), recentré sur ce métier depuis la scission de Sandisk (2025-02-21). Exercice décalé : clôture le 3 juillet 2026, douze mois au 2 octobre 2026. Cloud 89 % du CA 2026 (12 919 M$, +36 %) ; 1er trimestre 2027 : CA 4 381 M$ (+55 %), marge brute 57,8 %, objectif 5,1 Md$ et 5,80 $ par action au 2e trimestre. PIÈGE COMPTABLE : le PER de 12,2 fois sur le BPA comptable (25,84 $) vient de 5,9 Md$ de plus-values sur les actions Sandisk conservées puis échangées. Bénéfice récurrent de douze mois 13,13 $ : 24,0 fois au cours de 315,12 $ (2026-12-09), contre 16,0 pour la médiane du maillon. Sur l'objectif annualisé (23,20 $) : 13,6 fois, Seagate 14,6 fois. VE / EBIT 20,6 (douze mois), 11,0 (objectif annualisé). Cash-flow libre 4,3 Md$ (3,6 %). Trésorerie nette. Cours −58 % depuis le plus haut de 746,23 $ (2026-06-18) alors que les bénéfices montent : baisse du multiple (résultats du 5 août jugés insuffisants par le marché, Toshiba qui double presque sa capacité le 2 octobre, repli des valeurs de mémoire en novembre). Piège possible de haut de cycle : marges records (46,7 % d'exploitation) deux ans après des pertes (EBIT −548 M$ en 2023). Rendement pondéré à cinq ans d'environ −2,5 % par an sur nos hypothèses de marges normalisées. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 315.12,
+    "pil": {
+     "02": 4,
+     "04": 3.5,
+     "05": 2.5,
+     "09": 4.5,
+     "14": 2.5,
+     "15": 2
+    }
    }
   ],
   "KLIC": [
@@ -723,7 +1246,17 @@
      "fcf": 1.6,
      "cap": 3
     },
-    "s": "Qualité 61/100, potentiel 40/100, valorisation 60/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Équipements d'assemblage de puces (câblage, thermocompression), société de Pennsylvanie dirigée depuis Singapour, exercice clos le 3 octobre 2026. CA 2026 1 182,9 M$ (+81 %), 4e trimestre 410,3 M$ (+131 %), carnet 720,3 M$, prévision 410 M$ au trimestre à fin décembre. Au cours de 59,28 $ (2026-12-09) : 17,3 fois le bénéfice comptable (3,42 $), 15,0 fois l'ajusté, 12,4 fois l'EBIT en valeur d'entreprise, contre 30 et 28 fois en médiane des équipementiers. Mais 26 fois le bénéfice moyen des dix derniers exercices. Piège possible : 90 % de la croissance vient des machines classiques de câblage, 67 % du CA est expédié en Chine, deux clients chinois font 30 % du CA et 55 % des créances (425 M$, 131 jours), conversion en cash de 27 %. Même configuration qu'en 2021-2022 avant une chute du CA de moitié. La chute du cours (−56 % depuis 133,81 $) suit celle du secteur (Applied −55 %, BESI −58 %, Amkor −66 %), pas les comptes : elle anticipe la fin du cycle. Bilan sans dette, 517 M$ de trésorerie, dividende 1,4 %. Assemblage avancé (TCB) en perte de 38 M$, 150-200 M$ de CA visés en 2027. Rendement à cinq ans pondéré proche de zéro (nos hypothèses sur un bénéfice de milieu de cycle). Analyse, pas une recommandation."
+    "s": "Qualité 61/100, potentiel 40/100, valorisation 60/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Équipements d'assemblage de puces (câblage, thermocompression), société de Pennsylvanie dirigée depuis Singapour, exercice clos le 3 octobre 2026. CA 2026 1 182,9 M$ (+81 %), 4e trimestre 410,3 M$ (+131 %), carnet 720,3 M$, prévision 410 M$ au trimestre à fin décembre. Au cours de 59,28 $ (2026-12-09) : 17,3 fois le bénéfice comptable (3,42 $), 15,0 fois l'ajusté, 12,4 fois l'EBIT en valeur d'entreprise, contre 30 et 28 fois en médiane des équipementiers. Mais 26 fois le bénéfice moyen des dix derniers exercices. Piège possible : 90 % de la croissance vient des machines classiques de câblage, 67 % du CA est expédié en Chine, deux clients chinois font 30 % du CA et 55 % des créances (425 M$, 131 jours), conversion en cash de 27 %. Même configuration qu'en 2021-2022 avant une chute du CA de moitié. La chute du cours (−56 % depuis 133,81 $) suit celle du secteur (Applied −55 %, BESI −58 %, Amkor −66 %), pas les comptes : elle anticipe la fin du cycle. Bilan sans dette, 517 M$ de trésorerie, dividende 1,4 %. Assemblage avancé (TCB) en perte de 38 M$, 150-200 M$ de CA visés en 2027. Rendement à cinq ans pondéré proche de zéro (nos hypothèses sur un bénéfice de milieu de cycle). Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 59.28,
+    "pil": {
+     "02": 3,
+     "04": 3,
+     "05": 2.5,
+     "09": 4,
+     "14": 3,
+     "15": 2
+    }
    }
   ],
   "CP": [
@@ -742,7 +1275,17 @@
      "fcf": 2.57,
      "cap": 74
     },
-    "s": "Qualité 78/100, potentiel 50/100, valorisation 40/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15 ; pas de couche sectorielle ferroviaire). CPKC est le seul réseau ferroviaire reliant Canada, États-Unis et Mexique depuis la prise de contrôle de Kansas City Southern (avril 2023) ; 41 % des recettes 2025 sont transfrontalières. Comptes en dollars canadiens : cours de 92,57 $ US converti à 1,4288 (Banque du Canada, 9 décembre 2026), soit 132,26 $ CA. Douze mois au 30 septembre 2026 : chiffre d'affaires 16,0 Md$ CA, ratio d'exploitation 63,6 % (core 62,1 % sur neuf mois, 59,9 % en 2025), bénéfice dilué 4,33 $ CA, core 4,90 $ CA (+8,8 % sur neuf mois), dette nette 3,2 fois l'EBITDA (cible 2,75), rachats supérieurs au cash-flow libre. Synergies de recettes de la fusion d'environ 1,2 Md$ US fin 2025, objectif de 1,5 Md$ US (2028) à dépasser début 2027 selon la direction. ROIC environ 6 % : le prix de KCS n'est pas encore rémunéré. PER 30,5 comptable, 27,0 core, contre UNP 22,9, CSX 25,6, NSC 27,6 ; VE/EBIT 24,3 (médiane du maillon 20,7) ; cash-flow libre 2,6 %. Rendement attendu à cinq ans pondéré 5,5 % par an, asymétrie à 12 mois 0,7. Risques : droits de douane et revue de l'USMCA, projet Union Pacific–Norfolk Southern auquel CPKC s'oppose, levier, Mexique. Pas de piège : bénéfices non gonflés, mais aucune marge de sécurité dans le prix. Attendre. Analyse, pas une recommandation."
+    "s": "Qualité 78/100, potentiel 50/100, valorisation 40/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15 ; pas de couche sectorielle ferroviaire). CPKC est le seul réseau ferroviaire reliant Canada, États-Unis et Mexique depuis la prise de contrôle de Kansas City Southern (avril 2023) ; 41 % des recettes 2025 sont transfrontalières. Comptes en dollars canadiens : cours de 92,57 $ US converti à 1,4288 (Banque du Canada, 9 décembre 2026), soit 132,26 $ CA. Douze mois au 30 septembre 2026 : chiffre d'affaires 16,0 Md$ CA, ratio d'exploitation 63,6 % (core 62,1 % sur neuf mois, 59,9 % en 2025), bénéfice dilué 4,33 $ CA, core 4,90 $ CA (+8,8 % sur neuf mois), dette nette 3,2 fois l'EBITDA (cible 2,75), rachats supérieurs au cash-flow libre. Synergies de recettes de la fusion d'environ 1,2 Md$ US fin 2025, objectif de 1,5 Md$ US (2028) à dépasser début 2027 selon la direction. ROIC environ 6 % : le prix de KCS n'est pas encore rémunéré. PER 30,5 comptable, 27,0 core, contre UNP 22,9, CSX 25,6, NSC 27,6 ; VE/EBIT 24,3 (médiane du maillon 20,7) ; cash-flow libre 2,6 %. Rendement attendu à cinq ans pondéré 5,5 % par an, asymétrie à 12 mois 0,7. Risques : droits de douane et revue de l'USMCA, projet Union Pacific–Norfolk Southern auquel CPKC s'oppose, levier, Mexique. Pas de piège : bénéfices non gonflés, mais aucune marge de sécurité dans le prix. Attendre. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 92.57,
+    "pil": {
+     "02": 4.5,
+     "04": 4,
+     "05": 4,
+     "09": 3,
+     "14": 2,
+     "15": 2.5
+    }
    }
   ],
   "LOPE": [
@@ -778,7 +1321,26 @@
      "fcf": 9.3,
      "cap": 3
     },
-    "s": "Qualité 67/100, potentiel 54/100, valorisation 80/100 (confiance moyenne, analyse complète, quatorze piliers). Prestataire de services de Grand Canyon University (GCU), université chrétienne à but non lucratif qui lui verse 60 % de ses frais de scolarité et pèse 89,1 % du chiffre d'affaires ; contrat jusqu'en 2041. Au cours de 111,41 $ (2026-12-09) : 11,9 fois le bénéfice comptable de douze mois, VE / EBIT 8,6, rendement du cash-flow libre 9,3 %, trésorerie nette 162 M$, marge 27,3 %, ROIC d'environ 41 %. Pas plus cher que les autres sociétés d'enseignement (médiane 11,3 ; Covista 15,9 et Perdoceo 9,7, calculés par nous), très en dessous de son historique (18,5). Ce que l'analyse complète ajoute : de 2019 à 2025, chiffre d'affaires +6 % par an mais résultat d'exploitation à plat et résultat net en baisse ; la hausse du bénéfice par action vient des rachats (2,26 Md$ depuis 2021, actions −47 %), faits récemment à 159-179 $. Le client est fragile : excédent de GCU de 2,2 % de ses recettes, 1,2 Md$ de dette dont 920 M$ à refinancer en 2028-2029, 68 % de ses recettes venant des aides fédérales, un tiers d'étudiants de master exposés aux plafonds de prêts, visite de l'accréditeur le 1er février 2027. Points forts : objectifs tenus de 2022 à 2025, rémunération mesurée, menaces fédérales levées en 2025. Pas de piège au sens de la méthode ; le risque est l'arrêt de la croissance du résultat et la dépendance à un client. Rendement à cinq ans pondéré d'environ 6,5 % par an (nos hypothèses). Analyse, pas une recommandation."
+    "s": "Qualité 67/100, potentiel 54/100, valorisation 80/100 (confiance moyenne, analyse complète, quatorze piliers). Prestataire de services de Grand Canyon University (GCU), université chrétienne à but non lucratif qui lui verse 60 % de ses frais de scolarité et pèse 89,1 % du chiffre d'affaires ; contrat jusqu'en 2041. Au cours de 111,41 $ (2026-12-09) : 11,9 fois le bénéfice comptable de douze mois, VE / EBIT 8,6, rendement du cash-flow libre 9,3 %, trésorerie nette 162 M$, marge 27,3 %, ROIC d'environ 41 %. Pas plus cher que les autres sociétés d'enseignement (médiane 11,3 ; Covista 15,9 et Perdoceo 9,7, calculés par nous), très en dessous de son historique (18,5). Ce que l'analyse complète ajoute : de 2019 à 2025, chiffre d'affaires +6 % par an mais résultat d'exploitation à plat et résultat net en baisse ; la hausse du bénéfice par action vient des rachats (2,26 Md$ depuis 2021, actions −47 %), faits récemment à 159-179 $. Le client est fragile : excédent de GCU de 2,2 % de ses recettes, 1,2 Md$ de dette dont 920 M$ à refinancer en 2028-2029, 68 % de ses recettes venant des aides fédérales, un tiers d'étudiants de master exposés aux plafonds de prêts, visite de l'accréditeur le 1er février 2027. Points forts : objectifs tenus de 2022 à 2025, rémunération mesurée, menaces fédérales levées en 2025. Pas de piège au sens de la méthode ; le risque est l'arrêt de la croissance du résultat et la dépendance à un client. Rendement à cinq ans pondéré d'environ 6,5 % par an (nos hypothèses). Analyse, pas une recommandation.",
+    "type": "complète",
+    "cours": 111.41,
+    "pil": {
+     "02": 3,
+     "03": 1.5,
+     "04": 3,
+     "05": 4,
+     "06": 3.5,
+     "07": 2.5,
+     "08": 4,
+     "09": 4,
+     "10": 3,
+     "11": 3,
+     "12": 2,
+     "13": 4,
+     "14": 4,
+     "15": 3
+    },
+    "chg": "Passage de la fiche rapide du 2026-12-10 (passe de 01 h 13) à l'analyse complète. Notes : qualité 73 → 67, potentiel 60 → 54, valorisation 80 → 80 (les notes rapides étaient renormalisées et ne se comparent pas directement). Piliers ajoutés : 03 (1,5 : 89 % de dépendance), 06 (3,5 : objectifs tenus 2022-2025, triple casquette de Brian Mueller), 07 (2,5 : résultat d'exploitation à plat de 2019 à 2025, croissance du bénéfice par action par les rachats), 08 (4 : ROIC 41 %), 10 (3 : 2 261 M$ de rachats depuis 2021, à 159-179 $ en 2025-2026 ; Orbis 361,2 M$), 11 (3), 12 (2 : GCU à 2,2 % d'excédent et 1,2 Md$ de dette, visite de la HLC le 1er février 2027), 13 (4, confiance faible). …"
    }
   ],
   "A": [
@@ -797,7 +1359,17 @@
      "fcf": 2.5,
      "cap": 47
     },
-    "s": "Qualité 77/100, potentiel 40/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Agilent (NYSE : A), instruments d'analyse (chromatographie, spectrométrie), consommables et services (CrossLab), pathologie. Exercice clos au 31 octobre. Exercice 2026 : 7 551 M$ (+8,7 % publié, +6,6 % organique, +8,3 % au 4e trimestre), bénéfice comptable 5,15 $, ajusté 6,34 $ ; objectif 2027 +5 à 7 % organique, 6,73-6,86 $. Revenu hors instruments 65 % (catégorie publiée, pas exactement la part récurrente). Marché varié : pharmacie 36 %, chimie 23 %, diagnostic 15 %, universités 7 % seulement. Bilan sain : dette nette 1,8 Md$ (0,9 fois l'EBITDA), conversion en cash 89 %, ROIC environ 15 %. Achats 2026 en pathologie : Biocare 950 M$, Proscia 240 M$. Ajustements non GAAP lourds (23 % du résultat comptable). Au cours de 182,74 $ (2026-12-09) : 35,5 fois le bénéfice comptable, 28,8 fois l'ajusté, VE / EBIT 31,3, rendement du cash-flow 2,5 % ; au niveau du maillon (PER médian 35,8) mais 11 % au-dessus de sa médiane de PER sur dix ans. Cours +66 % depuis le plus bas de mars 2026 : la reprise du cycle des instruments est payée. Rendement à cinq ans pondéré d'environ 4 % par an (nos hypothèses), asymétrie à douze mois défavorable (0,53). Pas de piège possible : reprise réelle, pas de bénéfice ponctuel. Analyse, pas une recommandation."
+    "s": "Qualité 77/100, potentiel 40/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Agilent (NYSE : A), instruments d'analyse (chromatographie, spectrométrie), consommables et services (CrossLab), pathologie. Exercice clos au 31 octobre. Exercice 2026 : 7 551 M$ (+8,7 % publié, +6,6 % organique, +8,3 % au 4e trimestre), bénéfice comptable 5,15 $, ajusté 6,34 $ ; objectif 2027 +5 à 7 % organique, 6,73-6,86 $. Revenu hors instruments 65 % (catégorie publiée, pas exactement la part récurrente). Marché varié : pharmacie 36 %, chimie 23 %, diagnostic 15 %, universités 7 % seulement. Bilan sain : dette nette 1,8 Md$ (0,9 fois l'EBITDA), conversion en cash 89 %, ROIC environ 15 %. Achats 2026 en pathologie : Biocare 950 M$, Proscia 240 M$. Ajustements non GAAP lourds (23 % du résultat comptable). Au cours de 182,74 $ (2026-12-09) : 35,5 fois le bénéfice comptable, 28,8 fois l'ajusté, VE / EBIT 31,3, rendement du cash-flow 2,5 % ; au niveau du maillon (PER médian 35,8) mais 11 % au-dessus de sa médiane de PER sur dix ans. Cours +66 % depuis le plus bas de mars 2026 : la reprise du cycle des instruments est payée. Rendement à cinq ans pondéré d'environ 4 % par an (nos hypothèses), asymétrie à douze mois défavorable (0,53). Pas de piège possible : reprise réelle, pas de bénéfice ponctuel. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 182.74,
+    "pil": {
+     "02": 4,
+     "04": 3.5,
+     "05": 4,
+     "09": 4,
+     "14": 2.5,
+     "15": 2
+    }
    }
   ],
   "ADMA": [
@@ -816,7 +1388,17 @@
      "fcf": 4.6,
      "cap": 3
     },
-    "s": "Qualité 60/100, potentiel 40/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Fractionneur de plasma américain (Boca Raton) qui vit d'Asceniv, immunoglobuline à titre VRS élevé de dernière ligne : 86 % des ventes sur neuf mois 2026. Marge brute passée de 55 à 70 % (procédé à rendement amélioré approuvé en avril 2025, mix), marge d'exploitation de douze mois 46 %, dette nette 71 M$ (0,3 fois l'EBITDA). Au cours de 12,92 $ (2026-12-09) : PER 16,8 sur le BPA dilué de douze mois (0,77 $), 16,3 hors plus-value de cession des centres de plasma ; VE / EBIT 12,2 ; cash-flow libre 4,6 %. Médiane du maillon biotechnologie : PER 27,8, VE / EBIT 20,3 (peu comparable). Pas d'impôt différé repris sur douze mois (la reprise de 84,3 M$ date de 2024). Pourquoi −37 % depuis le plus haut : rapport Culper du 24 mars 2026 (remplissage des canaux, parties liées ; −29 % en deux séances), objectifs 2026 coupés de 17 % et objectifs de long terme retirés le 6 mai (Bivigam −47 %, guerre des prix des immunoglobulines standard), action collective du 10 juillet. Comité d'audit : pas de faute. Mais deux distributeurs font 67 % des ventes, créances à 110 jours, stocks +29 % en neuf mois. Piège possible : la croissance réelle d'Asceniv dépend de ce que les distributeurs écoulent vraiment. Rendement à cinq ans pondéré d'environ 2,5 % par an (nos hypothèses). Analyse, pas une recommandation."
+    "s": "Qualité 60/100, potentiel 40/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Fractionneur de plasma américain (Boca Raton) qui vit d'Asceniv, immunoglobuline à titre VRS élevé de dernière ligne : 86 % des ventes sur neuf mois 2026. Marge brute passée de 55 à 70 % (procédé à rendement amélioré approuvé en avril 2025, mix), marge d'exploitation de douze mois 46 %, dette nette 71 M$ (0,3 fois l'EBITDA). Au cours de 12,92 $ (2026-12-09) : PER 16,8 sur le BPA dilué de douze mois (0,77 $), 16,3 hors plus-value de cession des centres de plasma ; VE / EBIT 12,2 ; cash-flow libre 4,6 %. Médiane du maillon biotechnologie : PER 27,8, VE / EBIT 20,3 (peu comparable). Pas d'impôt différé repris sur douze mois (la reprise de 84,3 M$ date de 2024). Pourquoi −37 % depuis le plus haut : rapport Culper du 24 mars 2026 (remplissage des canaux, parties liées ; −29 % en deux séances), objectifs 2026 coupés de 17 % et objectifs de long terme retirés le 6 mai (Bivigam −47 %, guerre des prix des immunoglobulines standard), action collective du 10 juillet. Comité d'audit : pas de faute. Mais deux distributeurs font 67 % des ventes, créances à 110 jours, stocks +29 % en neuf mois. Piège possible : la croissance réelle d'Asceniv dépend de ce que les distributeurs écoulent vraiment. Rendement à cinq ans pondéré d'environ 2,5 % par an (nos hypothèses). Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 12.92,
+    "pil": {
+     "02": 3,
+     "04": 3,
+     "05": 3,
+     "09": 3,
+     "14": 3.5,
+     "15": 2
+    }
    }
   ],
   "WFC": [
@@ -852,7 +1434,27 @@
      "fcf": null,
      "cap": 211
     },
-    "s": "Qualité 68/100, potentiel 65/100, valorisation 70/100 (confiance moyenne, analyse complète, 15 piliers). Quatrième banque américaine, sortie du plafond d'actifs (levé le 3 juin 2025) et de l'accord de 2018 (clos le 5 mars 2026) ; un accord formel de l'OCC sur le blanchiment reste cité au 10-Q. Elle grossit : prêts et dépôts moyens +11 % ; ROTCE 13,4 % en 2024, 14,6 % en 2025, 16,3 % sur neuf mois 2026, cible 17-18 % sans date. À 76,32 $ (11 décembre 2026) : 10,8 fois le bénéfice comptable de douze mois (7,09 $), 9,6 fois le consensus 2027, 1,72 fois les fonds propres tangibles (44,46 $), soit un ROTCE durable implicite d'environ 14,3 % ; même prix par point de rentabilité que Bank of America, nettement sous JPMorgan. Limites : chiffre d'affaires stable sur dix ans (88,3 Md$ en 2016, 83,7 en 2025), le BPA a monté par les coûts et les rachats (−36,5 % d'actions) ; CET1 10,0 %, au bas de la cible, rachats réduits au 4e trimestre ; 200,9 Md$ de prêts aux institutions financières hors banques (19 % des prêts) ; provisions à 1,38 % des prêts ; cybersécurité premier risque selon la direction ; président et directeur général cumulés depuis octobre 2025. Baisse de 21 % depuis le plus haut surtout sectorielle (hausse de la Fed du 9 décembre, banques en marché baissier) ; règles de capital finales du 10 décembre favorables à partir de 2028. Espérance pondérée ≈ +8,5 % à 12 mois, ≈ +9,4 % par an à 5 ans, asymétrie 1,24. Non éligible PEA, dividende 2,6 % (retenue américaine). Analyse, pas une recommandation."
+    "s": "Qualité 68/100, potentiel 65/100, valorisation 70/100 (confiance moyenne, analyse complète, 15 piliers). Quatrième banque américaine, sortie du plafond d'actifs (levé le 3 juin 2025) et de l'accord de 2018 (clos le 5 mars 2026) ; un accord formel de l'OCC sur le blanchiment reste cité au 10-Q. Elle grossit : prêts et dépôts moyens +11 % ; ROTCE 13,4 % en 2024, 14,6 % en 2025, 16,3 % sur neuf mois 2026, cible 17-18 % sans date. À 76,32 $ (11 décembre 2026) : 10,8 fois le bénéfice comptable de douze mois (7,09 $), 9,6 fois le consensus 2027, 1,72 fois les fonds propres tangibles (44,46 $), soit un ROTCE durable implicite d'environ 14,3 % ; même prix par point de rentabilité que Bank of America, nettement sous JPMorgan. Limites : chiffre d'affaires stable sur dix ans (88,3 Md$ en 2016, 83,7 en 2025), le BPA a monté par les coûts et les rachats (−36,5 % d'actions) ; CET1 10,0 %, au bas de la cible, rachats réduits au 4e trimestre ; 200,9 Md$ de prêts aux institutions financières hors banques (19 % des prêts) ; provisions à 1,38 % des prêts ; cybersécurité premier risque selon la direction ; président et directeur général cumulés depuis octobre 2025. Baisse de 21 % depuis le plus haut surtout sectorielle (hausse de la Fed du 9 décembre, banques en marché baissier) ; règles de capital finales du 10 décembre favorables à partir de 2028. Espérance pondérée ≈ +8,5 % à 12 mois, ≈ +9,4 % par an à 5 ans, asymétrie 1,24. Non éligible PEA, dividende 2,6 % (retenue américaine). Analyse, pas une recommandation.",
+    "type": "complète",
+    "cours": 76.32,
+    "pil": {
+     "01": null,
+     "02": 4,
+     "03": 3,
+     "04": 3.5,
+     "05": 3.5,
+     "06": 3.5,
+     "07": 2.5,
+     "08": 3.5,
+     "09": 3,
+     "10": 4,
+     "11": 3,
+     "12": 3,
+     "13": 3.5,
+     "14": 3.5,
+     "15": 3.5
+    },
+    "chg": "Fiche rapide du 2026-12-10 → analyse complète. Cours 79,37 → 76,32 $ (−3,8 %) après la hausse des taux de la Fed (2026-12-09) et l'entrée des grandes banques en marché baissier (2026-12-10). Nouveaux piliers notés : 03 (3), 06 (3,5), 07 (2,5 : chiffre d'affaires stable sur dix ans), 08 (3,5), 10 (4), 11 (3), 12 (3), 13 (3,5). Pilier 15 relevé de 3 à 3,5 (espérance à cinq ans ≈ 9,4 % par an contre 8,4 %, asymétrie 1,24 contre 0,9) grâce au cours plus bas. Notes : qualité 70 → 68 (la note complète intègre la faible croissance du chiffre d'affaires), potentiel 60 → 65, valorisation 70 → 70 ; les notes rapides ne se comparent pas directement. …"
    }
   ],
   "WAL": [
@@ -871,7 +1473,17 @@
      "fcf": null,
      "cap": 6
     },
-    "s": "Qualité 65/100, potentiel 70/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Banque de Phoenix (98,1 Md$ d'actifs) doublée de métiers nationaux : financement des prêteurs hypothécaires, copropriétés, séquestre, AmeriHome. Au cours de 64,25 $ (2026-12-09) : 7,1 fois le bénéfice comptable de douze mois (9,02 $), 1,03 fois les fonds propres tangibles (62,22 $), ROTCE d'environ 15 %. Médiane du maillon 10,4 fois ; médiane propre sur dix ans 11,8. Le cours suppose une rentabilité durable d'environ 11,7 %. CET1 10,9 %, prêts / dépôts 75,3 %, dépôts non assurés 29,7 % (fin 2025), 25,7 Md$ de lignes Fed et FHLB. Faiblesses : dépôts ECR (32,7 % des dépôts, coût de 28 % du produit net d'intérêt), fonds propres tangibles de 6,9 %, AOCI de −786 M$ hors CET1, deux fraudes de crédit (Cantor Group V, Leucadia / First Brands : environ 150 M$ de pertes), objectifs 2026 abaissés trois fois, actif proche du seuil de 100 Md$. Pas de piège : le +100 % du radar est un artefact (bénéfice par action +11,5 % sur douze mois), provisions élevées (0,74 % des prêts), bénéfice sous 2022. Repli de 33 % depuis février 2026. Rendement à cinq ans pondéré d'environ 11 % par an (nos hypothèses), risque de queue bancaire non pondérable. ev et fcf à null : banque. Analyse, pas une recommandation."
+    "s": "Qualité 65/100, potentiel 70/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Banque de Phoenix (98,1 Md$ d'actifs) doublée de métiers nationaux : financement des prêteurs hypothécaires, copropriétés, séquestre, AmeriHome. Au cours de 64,25 $ (2026-12-09) : 7,1 fois le bénéfice comptable de douze mois (9,02 $), 1,03 fois les fonds propres tangibles (62,22 $), ROTCE d'environ 15 %. Médiane du maillon 10,4 fois ; médiane propre sur dix ans 11,8. Le cours suppose une rentabilité durable d'environ 11,7 %. CET1 10,9 %, prêts / dépôts 75,3 %, dépôts non assurés 29,7 % (fin 2025), 25,7 Md$ de lignes Fed et FHLB. Faiblesses : dépôts ECR (32,7 % des dépôts, coût de 28 % du produit net d'intérêt), fonds propres tangibles de 6,9 %, AOCI de −786 M$ hors CET1, deux fraudes de crédit (Cantor Group V, Leucadia / First Brands : environ 150 M$ de pertes), objectifs 2026 abaissés trois fois, actif proche du seuil de 100 Md$. Pas de piège : le +100 % du radar est un artefact (bénéfice par action +11,5 % sur douze mois), provisions élevées (0,74 % des prêts), bénéfice sous 2022. Repli de 33 % depuis février 2026. Rendement à cinq ans pondéré d'environ 11 % par an (nos hypothèses), risque de queue bancaire non pondérable. ev et fcf à null : banque. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 64.25,
+    "pil": {
+     "02": 3.5,
+     "04": 3.5,
+     "05": 3,
+     "09": 3,
+     "14": 4,
+     "15": 3.5
+    }
    }
   ],
   "PAYX": [
@@ -907,7 +1519,26 @@
      "fcf": 5.0,
      "cap": 37
     },
-    "s": "Qualité 75/100, potentiel 62/100, valorisation 63/100 (confiance moyenne, analyse complète, 15 piliers). Leader américain de la paie et des RH des petites entreprises (environ 840 000 clients), exercice clos le 31 mai. Paycor (avril 2025, 4,1 Md$) : synergies de plus de 100 M$ contre 80 visés, dette déjà ramenée à 1,18 fois l'EBITDA ajusté. Au cours de 112,68 $ (2026-12-10) : 22,4 fois le bénéfice comptable de douze mois (5,04 $), 20,0 fois l'ajusté, VE / EBIT 16,9, cash-flow libre 5,0 %, dividende 4,2 %, marge opérationnelle 39 %, ROIC d'environ 27 %. Médiane du maillon : 21,3 fois et 19,8 ; ADP 28,0 et 21,0 (notre calcul). Croissance organique d'environ 5 % en 2026 et 6 % au 1er trimestre 2027, mais solutions de gestion à +4,3 % seulement, portées par le prix plus que par le nombre de clients ; objectif annuel 5-6 %. Baisse des flux d'exploitation du trimestre due à des décalages (PEO, primes). Rétention des clients de paie 82-83 %, dividende à 94 % du bénéfice comptable et 81 % du cash-flow libre, emploi des petites entreprises qui faiblit (indice 98,64 en novembre). Gouvernance correcte (8 indépendants sur 10, objectifs tenus, prime 2026 à 64 % de la cible), pas de contentieux significatif. Pas de piège au sens de la méthode. Rendement à cinq ans pondéré d'environ 8,3 % par an, asymétrie 1,2 (nos hypothèses). Prochain rendez-vous : 2e trimestre le 22 décembre 2026. Analyse, pas une recommandation."
+    "s": "Qualité 75/100, potentiel 62/100, valorisation 63/100 (confiance moyenne, analyse complète, 15 piliers). Leader américain de la paie et des RH des petites entreprises (environ 840 000 clients), exercice clos le 31 mai. Paycor (avril 2025, 4,1 Md$) : synergies de plus de 100 M$ contre 80 visés, dette déjà ramenée à 1,18 fois l'EBITDA ajusté. Au cours de 112,68 $ (2026-12-10) : 22,4 fois le bénéfice comptable de douze mois (5,04 $), 20,0 fois l'ajusté, VE / EBIT 16,9, cash-flow libre 5,0 %, dividende 4,2 %, marge opérationnelle 39 %, ROIC d'environ 27 %. Médiane du maillon : 21,3 fois et 19,8 ; ADP 28,0 et 21,0 (notre calcul). Croissance organique d'environ 5 % en 2026 et 6 % au 1er trimestre 2027, mais solutions de gestion à +4,3 % seulement, portées par le prix plus que par le nombre de clients ; objectif annuel 5-6 %. Baisse des flux d'exploitation du trimestre due à des décalages (PEO, primes). Rétention des clients de paie 82-83 %, dividende à 94 % du bénéfice comptable et 81 % du cash-flow libre, emploi des petites entreprises qui faiblit (indice 98,64 en novembre). Gouvernance correcte (8 indépendants sur 10, objectifs tenus, prime 2026 à 64 % de la cible), pas de contentieux significatif. Pas de piège au sens de la méthode. Rendement à cinq ans pondéré d'environ 8,3 % par an, asymétrie 1,2 (nos hypothèses). Prochain rendez-vous : 2e trimestre le 22 décembre 2026. Analyse, pas une recommandation.",
+    "type": "complète",
+    "cours": 112.68,
+    "pil": {
+     "02": 4,
+     "03": 3,
+     "04": 3.5,
+     "05": 4,
+     "06": 3.5,
+     "07": 3,
+     "08": 4.5,
+     "09": 4,
+     "10": 3,
+     "11": 3,
+     "12": 3.5,
+     "13": 3.5,
+     "14": 3,
+     "15": 3
+    },
+    "chg": "Passage de la fiche rapide (2026-12-10) à l'analyse complète. Cours 112,68 $ contre 115,41 $ (−2,4 %). Huit piliers ajoutés : 03 (3), 06 (3,5), 07 (3), 08 (4,5), 10 (3), 11 (3), 12 (3,5), 13 (3,5). Pilier 09 abaissé de 4,5 à 4 (jugement du contrôle du 2026-12-10 : actif tangible négatif, distribution à 94 % du bénéfice). Piliers 02, 04, 05, 14 et 15 revus et gardés. Notes sur les pondérations complètes : qualité 79 → 75, potentiel 60 → 62, valorisation 60 → 63. Verdict « à surveiller » → « attendre » le 2e trimestre. Faits nouveaux : publication du 2e trimestre fixée au 22 décembre 2026 (pas encore publiée) ; solutions de gestion à +4,3 % seulement au 1er trimestre (10-Q)  …"
    }
   ],
   "ADBE": [
@@ -943,7 +1574,26 @@
      "fcf": 12.9,
      "cap": 73
     },
-    "s": "Qualité 70/100, potentiel 59/100, valorisation 77/100 (confiance moyenne, analyse complète, 14 piliers). Logiciels par abonnement (Creative Cloud, Acrobat, Express, Experience Cloud, Semrush depuis avril 2026). Exercice clos le 27 novembre 2026 : chiffre d'affaires 26 642 M$ (+12 %), 97 % d'abonnements, marge opérationnelle comptable 35,4 %, ROIC calculé de 58 %, cash-flow libre 10 218 M$, dette nette 145 M$. Au cours de 204,01 $ (2026-12-10, après publication) : 11,2 fois le bénéfice comptable, 9,6 fois l'objectif 2027, VE / EBIT 8,4, rendement du cash-flow libre 12,9 % ; maillon logiciels : PER 42 ; historique propre 49. Objectifs de chiffre d'affaires tenus trois ans de suite, mais ARR 2026 manqué (+9,5 % contre 10,2 %) et +3 % seulement visé en 2027, Creativity à plat, IA à 1,7 % du chiffre d'affaires. Point faible relevé par l'analyse complète : l'allocation du capital (34 Md$ de rachats depuis 2023 à 359 $ en moyenne, −43 % au cours actuel ; indemnité Figma de 1 Md$). Succession interne (Anil Chakravarthy PDG au 1er décembre 2026), mais le patron de l'activité créative, David Wadhwani, est parti à l'annonce. Pas de critère éliminatoire, pas de piège au sens de la méthode : le bénéfice par action visé progresse encore de 17 % en 2027 grâce aux rachats. Le cours suppose un cash-flow en baisse d'environ 5 % par an ; la question ouverte reste la substitution des sièges créatifs par l'IA générative. Rendement à cinq ans pondéré d'environ 3,6 % par an (nos hypothèses). Analyse, pas une recommandation."
+    "s": "Qualité 70/100, potentiel 59/100, valorisation 77/100 (confiance moyenne, analyse complète, 14 piliers). Logiciels par abonnement (Creative Cloud, Acrobat, Express, Experience Cloud, Semrush depuis avril 2026). Exercice clos le 27 novembre 2026 : chiffre d'affaires 26 642 M$ (+12 %), 97 % d'abonnements, marge opérationnelle comptable 35,4 %, ROIC calculé de 58 %, cash-flow libre 10 218 M$, dette nette 145 M$. Au cours de 204,01 $ (2026-12-10, après publication) : 11,2 fois le bénéfice comptable, 9,6 fois l'objectif 2027, VE / EBIT 8,4, rendement du cash-flow libre 12,9 % ; maillon logiciels : PER 42 ; historique propre 49. Objectifs de chiffre d'affaires tenus trois ans de suite, mais ARR 2026 manqué (+9,5 % contre 10,2 %) et +3 % seulement visé en 2027, Creativity à plat, IA à 1,7 % du chiffre d'affaires. Point faible relevé par l'analyse complète : l'allocation du capital (34 Md$ de rachats depuis 2023 à 359 $ en moyenne, −43 % au cours actuel ; indemnité Figma de 1 Md$). Succession interne (Anil Chakravarthy PDG au 1er décembre 2026), mais le patron de l'activité créative, David Wadhwani, est parti à l'annonce. Pas de critère éliminatoire, pas de piège au sens de la méthode : le bénéfice par action visé progresse encore de 17 % en 2027 grâce aux rachats. Le cours suppose un cash-flow en baisse d'environ 5 % par an ; la question ouverte reste la substitution des sièges créatifs par l'IA générative. Rendement à cinq ans pondéré d'environ 3,6 % par an (nos hypothèses). Analyse, pas une recommandation.",
+    "type": "complète",
+    "cours": 204.01,
+    "pil": {
+     "02": 3,
+     "03": 3,
+     "04": 3,
+     "05": 4,
+     "06": 3.5,
+     "07": 3,
+     "08": 4.5,
+     "09": 4.5,
+     "10": 2.5,
+     "11": 3,
+     "12": 3,
+     "13": 3.5,
+     "14": 4,
+     "15": 2.5
+    },
+    "chg": "Passage de la fiche rapide (2026-12-10) à l'analyse complète. Cours repris après la publication (204,01 $ contre 208,10 $). Huit piliers ajoutés : 03 (3), 06 (3,5), 07 (3), 08 (4,5), 10 (2,5), 11 (3), 12 (3), 13 (3,5). Pilier 05 gardé à 4 mais confiance abaissée à « moyenne » (jugement du contrôle). Notes sur les pondérations complètes : qualité 72 → 70 (l'allocation du capital tire vers le bas), potentiel 50 → 59 (attentes implicites modestes, débouchés diversifiés), valorisation 80 → 77 (pilier 13 ajouté). Nouveaux calculs : ROIC 58 %, rachats 2023-2026 à 359 $ en moyenne, historique des objectifs. Loyers corrigés : 399 M$ (10-Q) au lieu de 438 M$ (étage 1). …"
    }
   ],
   "KMI": [
@@ -962,7 +1612,17 @@
      "fcf": 4.2,
      "cap": 67
     },
-    "s": "Kinder Morgan (NYSE, CIK 1506307), premier transporteur de gaz des États-Unis : 40 % de la production, 40 % du gaz livré au GNL, 50 % des exportations vers le Mexique. 91 % de l'EBDA 2026 sous contrats à paiement garanti ou à frais. Au cours de 32,91 $ (9 décembre 2026) : VE / EBITDA ajusté 11,6 (Williams 15,5, notre calcul), PER comptable 20,3 contre 15,0 en médiane du maillon et 23,3 sur dix ans, rendement du cash-flow libre 4,2 % (maillon 6,0 %), dividende 3,6 % couvert 2,1 fois par le DCF budgété 2026. Dette nette 3,5 fois l'EBITDA, BBB+. Budget 2027 (8 décembre) : EBITDA 9,2 Md$ (+1 %), BPA ajusté 1,50 $ (−4 %) car 2026 est gonflé de 335 M$ d'éléments non récurrents (tempête Fern, prix liés à l'Iran) : drapeau léger de piège possible, PER 22,6 sur le bénéfice 2026 normalisé. Carnet record de 14,4 Md$ (≈ 5,8 fois l'EBITDA attendu) mis en service vers 2029. Rentabilité du capital ≈ 6,4 %, sous le coût du capital. Rendement attendu à cinq ans ≈ 4 % par an, asymétrie à douze mois 0,56. Passe rapide (piliers 02, 04, 05, 09, 14, 15). Analyse, pas une recommandation."
+    "s": "Kinder Morgan (NYSE, CIK 1506307), premier transporteur de gaz des États-Unis : 40 % de la production, 40 % du gaz livré au GNL, 50 % des exportations vers le Mexique. 91 % de l'EBDA 2026 sous contrats à paiement garanti ou à frais. Au cours de 32,91 $ (9 décembre 2026) : VE / EBITDA ajusté 11,6 (Williams 15,5, notre calcul), PER comptable 20,3 contre 15,0 en médiane du maillon et 23,3 sur dix ans, rendement du cash-flow libre 4,2 % (maillon 6,0 %), dividende 3,6 % couvert 2,1 fois par le DCF budgété 2026. Dette nette 3,5 fois l'EBITDA, BBB+. Budget 2027 (8 décembre) : EBITDA 9,2 Md$ (+1 %), BPA ajusté 1,50 $ (−4 %) car 2026 est gonflé de 335 M$ d'éléments non récurrents (tempête Fern, prix liés à l'Iran) : drapeau léger de piège possible, PER 22,6 sur le bénéfice 2026 normalisé. Carnet record de 14,4 Md$ (≈ 5,8 fois l'EBITDA attendu) mis en service vers 2029. Rentabilité du capital ≈ 6,4 %, sous le coût du capital. Rendement attendu à cinq ans ≈ 4 % par an, asymétrie à douze mois 0,56. Passe rapide (piliers 02, 04, 05, 09, 14, 15). Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 32.91,
+    "pil": {
+     "02": 4,
+     "04": 3.5,
+     "05": 4.5,
+     "09": 2.5,
+     "14": 2.5,
+     "15": 2
+    }
    }
   ],
   "AROC": [
@@ -981,7 +1641,17 @@
      "fcf": 6.1,
      "cap": 5
     },
-    "s": "Qualité 65/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Loueur américain de compression de gaz naturel (4,8 millions de chevaux-vapeur, utilisation 94,3 %, 24,38 $ par hp et par mois au 3e trimestre 2026). Au cours de 28,44 $ (2026-12-09) : VE / EBITDA ajusté 7,9 sur douze mois (8,4 sur l'objectif 2026) contre 11,1 en médiane du maillon et 8,7 pour Kodiak ; rendement du cash-flow libre 6,1 % ; dividende 3,2 % couvert 3,5 fois ; dette nette 2,5 fois l'EBITDA. PER comptable 14,7, mais 17 hors éléments ponctuels (règlement de taxe, plus-values de cessions, reprise de rémunération variable) et 16,6 sur l'objectif 2026. Piège possible : la croissance de 29 % du radar vient des rachats de TOPS (2024) et NGCS (2025) ; à périmètre comparable, chiffre d'affaires −3,0 % et location +1,5 % au 3e trimestre ; résultat net 2026 visé (291-311 M$) sous 2025 (322 M$) ; prix par cheval-vapeur proche du record. Points solides : production de gaz record, carnet au plus haut depuis 2023, contrat de huit ans pour 665 000 hp, aucune échéance obligataire avant 2032. Plan de 1,4 à 1,6 Md$ de croissance 2027-2030 qui fera remonter la dette. Rendement à cinq ans pondéré d'environ 5,5 % par an, asymétrie défavorable (nos hypothèses). Analyse, pas une recommandation."
+    "s": "Qualité 65/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Loueur américain de compression de gaz naturel (4,8 millions de chevaux-vapeur, utilisation 94,3 %, 24,38 $ par hp et par mois au 3e trimestre 2026). Au cours de 28,44 $ (2026-12-09) : VE / EBITDA ajusté 7,9 sur douze mois (8,4 sur l'objectif 2026) contre 11,1 en médiane du maillon et 8,7 pour Kodiak ; rendement du cash-flow libre 6,1 % ; dividende 3,2 % couvert 3,5 fois ; dette nette 2,5 fois l'EBITDA. PER comptable 14,7, mais 17 hors éléments ponctuels (règlement de taxe, plus-values de cessions, reprise de rémunération variable) et 16,6 sur l'objectif 2026. Piège possible : la croissance de 29 % du radar vient des rachats de TOPS (2024) et NGCS (2025) ; à périmètre comparable, chiffre d'affaires −3,0 % et location +1,5 % au 3e trimestre ; résultat net 2026 visé (291-311 M$) sous 2025 (322 M$) ; prix par cheval-vapeur proche du record. Points solides : production de gaz record, carnet au plus haut depuis 2023, contrat de huit ans pour 665 000 hp, aucune échéance obligataire avant 2032. Plan de 1,4 à 1,6 Md$ de croissance 2027-2030 qui fera remonter la dette. Rendement à cinq ans pondéré d'environ 5,5 % par an, asymétrie défavorable (nos hypothèses). Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 28.44,
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 3.5,
+     "09": 3,
+     "14": 3.5,
+     "15": 2.5
+    }
    }
   ],
   "GD": [
@@ -1000,7 +1670,17 @@
      "fcf": 5.7,
      "cap": 94
     },
-    "s": "Qualité 78/100, potentiel 60/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Défense et aviation d'affaires : Marine (sous-marins Columbia et Virginia, 33 % du chiffre d'affaires, marge 7,4 %), Technologies (25 %, 9,3 %), Gulfstream (25 %, 14,1 %), Combat Systems (17 %, 14,1 %). Douze mois au 4 octobre 2026 : chiffre d'affaires 56 520 M$, résultat net 4 657 M$, cash-flow libre 5 779 M$, dette nette 2 628 M$ (0,4 fois l'EBITDA). Gouvernement américain : 67,6 % des ventes. Carnet record de 220,3 Md$ (3,9 années de chiffre d'affaires, 111,8 Md$ financés) après 76,6 Md$ de sous-marins attribués en juillet 2026 avec Huntington Ingalls. Au cours de 377,08 $ (2026-12-10) : PER 22,2 (21,9 sur l'objectif 2026 de 17,20-17,30 $), VE / EBIT 17,8, rendement du cash-flow libre 5,7 %. Moins cher que la médiane du maillon (PER 30,9) et RTX (32,9), au niveau de Lockheed (21,9), plus cher que Northrop (18,0), Huntington Ingalls (16,6) et sa médiane de dix ans (18,7). Cash-flow irrégulier (acomptes, jalons des sous-marins) : conversion 124 % sur douze mois mais 85-94 % en 2024-2025. Enquêtes SEC et Department of Justice depuis août 2026 sur la comptabilité des contrats d'Electric Boat, perte non estimable : pas de piège au sens de la méthode (bénéfice en hausse régulière), mais condition. Budget 2027 sous loi de finances provisoire. Rendement à cinq ans pondéré d'environ 4,7 % par an (nos hypothèses). Analyse, pas une recommandation."
+    "s": "Qualité 78/100, potentiel 60/100, valorisation 50/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Défense et aviation d'affaires : Marine (sous-marins Columbia et Virginia, 33 % du chiffre d'affaires, marge 7,4 %), Technologies (25 %, 9,3 %), Gulfstream (25 %, 14,1 %), Combat Systems (17 %, 14,1 %). Douze mois au 4 octobre 2026 : chiffre d'affaires 56 520 M$, résultat net 4 657 M$, cash-flow libre 5 779 M$, dette nette 2 628 M$ (0,4 fois l'EBITDA). Gouvernement américain : 67,6 % des ventes. Carnet record de 220,3 Md$ (3,9 années de chiffre d'affaires, 111,8 Md$ financés) après 76,6 Md$ de sous-marins attribués en juillet 2026 avec Huntington Ingalls. Au cours de 377,08 $ (2026-12-10) : PER 22,2 (21,9 sur l'objectif 2026 de 17,20-17,30 $), VE / EBIT 17,8, rendement du cash-flow libre 5,7 %. Moins cher que la médiane du maillon (PER 30,9) et RTX (32,9), au niveau de Lockheed (21,9), plus cher que Northrop (18,0), Huntington Ingalls (16,6) et sa médiane de dix ans (18,7). Cash-flow irrégulier (acomptes, jalons des sous-marins) : conversion 124 % sur douze mois mais 85-94 % en 2024-2025. Enquêtes SEC et Department of Justice depuis août 2026 sur la comptabilité des contrats d'Electric Boat, perte non estimable : pas de piège au sens de la méthode (bénéfice en hausse régulière), mais condition. Budget 2027 sous loi de finances provisoire. Rendement à cinq ans pondéré d'environ 4,7 % par an (nos hypothèses). Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 377.08,
+    "pil": {
+     "02": 4,
+     "04": 4,
+     "05": 4,
+     "09": 3.5,
+     "14": 2.5,
+     "15": 3
+    }
    }
   ],
   "AIR": [
@@ -1019,7 +1699,17 @@
      "fcf": 3.7,
      "cap": 3.9
     },
-    "s": "Qualité 61/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). AAR Corp. (NYSE : AIR, pas Airbus) : après-vente aéronautique indépendante — pièces (45 % des ventes), maintenance lourde et réparation, logistique pour l'État américain (27 % des ventes). Exercice clos fin mai. Douze mois au 31 août 2026 : chiffre d'affaires 3 486 M$, marge opérationnelle 8,2 % (10,4 % ajustée), organique +10,8 % au dernier trimestre. Au cours de 106,56 $ (2026-12-10) : PER comptable 21,7 (25,5 hors gain d'acquisition de 29,5 M$), ajusté 19,5, VE / EBIT 17,8, rendement du cash-flow libre 3,7 %, dette nette 2,2 fois l'EBITDA. Moins cher que le maillon (PER 30,9) et que HEICO ou VSE, mais marge et ROIC (≈ 8 %) plus faibles. La « décote » du radar sur l'historique propre (48) est un artefact des années à charges ; en année normale l'action se traitait 18 à 23 fois. Baisse de 31 % depuis 153,71 $ (17 août 2026) : glissement en août, puis −7 % le 29 septembre à l'annonce du rachat de 65 % de MRO Holdings (VE 4,0 Md$, maintenance lourde en Amérique latine, 90 % de clients américains), financé par 1 915 M$ d'obligations à 7,1-7,4 % et environ 8,0 millions d'actions (+20 %). Levier pro forma ≈ 3,8 fois avec synergies et 100 % d'une filiale détenue à 65 %. Activité passagèrement solide, risque structurellement plus élevé ; piège possible modéré (bénéfice gonflé par un gain ponctuel, cycle haut). Rendement à cinq ans pondéré ≈ 4,5 % par an (nos hypothèses). Analyse, pas une recommandation."
+    "s": "Qualité 61/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). AAR Corp. (NYSE : AIR, pas Airbus) : après-vente aéronautique indépendante — pièces (45 % des ventes), maintenance lourde et réparation, logistique pour l'État américain (27 % des ventes). Exercice clos fin mai. Douze mois au 31 août 2026 : chiffre d'affaires 3 486 M$, marge opérationnelle 8,2 % (10,4 % ajustée), organique +10,8 % au dernier trimestre. Au cours de 106,56 $ (2026-12-10) : PER comptable 21,7 (25,5 hors gain d'acquisition de 29,5 M$), ajusté 19,5, VE / EBIT 17,8, rendement du cash-flow libre 3,7 %, dette nette 2,2 fois l'EBITDA. Moins cher que le maillon (PER 30,9) et que HEICO ou VSE, mais marge et ROIC (≈ 8 %) plus faibles. La « décote » du radar sur l'historique propre (48) est un artefact des années à charges ; en année normale l'action se traitait 18 à 23 fois. Baisse de 31 % depuis 153,71 $ (17 août 2026) : glissement en août, puis −7 % le 29 septembre à l'annonce du rachat de 65 % de MRO Holdings (VE 4,0 Md$, maintenance lourde en Amérique latine, 90 % de clients américains), financé par 1 915 M$ d'obligations à 7,1-7,4 % et environ 8,0 millions d'actions (+20 %). Levier pro forma ≈ 3,8 fois avec synergies et 100 % d'une filiale détenue à 65 %. Activité passagèrement solide, risque structurellement plus élevé ; piège possible modéré (bénéfice gonflé par un gain ponctuel, cycle haut). Rendement à cinq ans pondéré ≈ 4,5 % par an (nos hypothèses). Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 106.56,
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 3.5,
+     "09": 2,
+     "14": 3.5,
+     "15": 3
+    }
    }
   ],
   "ABNB": [
@@ -1038,7 +1728,17 @@
      "fcf": 4.5,
      "cap": 101
     },
-    "s": "Qualité 79/100, potentiel 50/100, valorisation 40/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Plateforme de location de courte durée, d'hôtels indépendants, d'expériences et de services, rémunérée à la commission. Douze mois au 30 septembre 2026 : chiffre d'affaires 13 933 M$, valeur brute des réservations 104,5 Md$, taux de prélèvement 13,3 %, marge d'exploitation 22,5 %, cash-flow libre 4 904 M$, trésorerie nette 10 219 M$ (hors 7 420 M$ de fonds des clients). La croissance réaccélère : nuitées et places +16 % et valeur des réservations +21 % au 3e trimestre 2026. Au cours de 184,07 $ (2026-12-10) : 34,5 fois le bénéfice comptable (5,33 $), VE / EBIT 31,8, rendement du cash-flow libre 4,5 % mais 2,9 % après rémunération en actions (12,7 % du chiffre d'affaires). Médiane du maillon commerce en ligne : PER 27,0 ; médiane propre 30,7 ; Booking 15,7 et Expedia 13,3 (étage 1). Environ 18 % du résultat vient des intérêts de la trésorerie. Pas de piège au sens de la méthode. Risques : réglementation (Espagne, Barcelone, New York), redressement de l'IRS sur 2013 (1,3 Md$), cycle du voyage. Rachats de 3,9 Md$ sur douze mois. Rendement à cinq ans pondéré d'environ 4 % par an (nos hypothèses), asymétrie à douze mois défavorable. Analyse, pas une recommandation."
+    "s": "Qualité 79/100, potentiel 50/100, valorisation 40/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Plateforme de location de courte durée, d'hôtels indépendants, d'expériences et de services, rémunérée à la commission. Douze mois au 30 septembre 2026 : chiffre d'affaires 13 933 M$, valeur brute des réservations 104,5 Md$, taux de prélèvement 13,3 %, marge d'exploitation 22,5 %, cash-flow libre 4 904 M$, trésorerie nette 10 219 M$ (hors 7 420 M$ de fonds des clients). La croissance réaccélère : nuitées et places +16 % et valeur des réservations +21 % au 3e trimestre 2026. Au cours de 184,07 $ (2026-12-10) : 34,5 fois le bénéfice comptable (5,33 $), VE / EBIT 31,8, rendement du cash-flow libre 4,5 % mais 2,9 % après rémunération en actions (12,7 % du chiffre d'affaires). Médiane du maillon commerce en ligne : PER 27,0 ; médiane propre 30,7 ; Booking 15,7 et Expedia 13,3 (étage 1). Environ 18 % du résultat vient des intérêts de la trésorerie. Pas de piège au sens de la méthode. Risques : réglementation (Espagne, Barcelone, New York), redressement de l'IRS sur 2013 (1,3 Md$), cycle du voyage. Rachats de 3,9 Md$ sur douze mois. Rendement à cinq ans pondéré d'environ 4 % par an (nos hypothèses), asymétrie à douze mois défavorable. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 184.07,
+    "pil": {
+     "02": 4,
+     "04": 4,
+     "05": 3.5,
+     "09": 4.5,
+     "14": 2,
+     "15": 2.5
+    }
    }
   ],
   "YETI": [
@@ -1057,7 +1757,17 @@
      "fcf": 9.2,
      "cap": 2.3
     },
-    "s": "Qualité 64/100, potentiel 60/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Marque premium de gobelets et bouteilles isothermes (58 % des ventes), glacières, sacs et équipement ; production entièrement sous-traitée, largement sortie de Chine ; vente directe 60 %, international 21 %. Exercice décalé (2025 : 53 semaines clos le 3 janvier 2026). Douze mois au 3 octobre 2026 : ventes 1 957 M$ (+4,8 %), marge opérationnelle comptable 12,4 % (moyenne dix ans 12,9 %), BPA 2,40 $, cash-flow libre 233,7 M$, trésorerie nette. Au cours de 34,79 $ (2026-12-10), capitalisation 2,53 Md$ (juste au-dessus du seuil des petites capitalisations) : PER 14,5 (11,9 sur l'objectif ajusté 2026), VE/EBIT 10,4, rendement du cash-flow libre 9,2 %. Maillon maison-équipement : PER 20,5, VE/EBIT 14,7 ; médiane propre sur dix ans : PER 27,4. Rachats de 275 M$ sur douze mois (10,9 % de la capitalisation actuelle, environ 8 % des actions, actions diluées −8,8 %), au-dessus du cash-flow libre. Baisse du cours : −12 % le 19 février 2026 (prises de bénéfices, changement de directeur financier), puis objectif 2026 abaissé le 12 novembre (États-Unis +1 %, vente directe en baisse, stock +22 %). Pas de piège au sens de la méthode : bénéfice ni de haut de cycle ni gonflé au total (remboursement IEEPA compensé par la provision de rappel). Structurel : marché américain mûr et gobelets disputés par Stanley et Owala ; passager : droits de douane, références à la mode. Rendement à cinq ans pondéré d'environ 6 % par an (nos hypothèses). Analyse, pas une recommandation."
+    "s": "Qualité 64/100, potentiel 60/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Marque premium de gobelets et bouteilles isothermes (58 % des ventes), glacières, sacs et équipement ; production entièrement sous-traitée, largement sortie de Chine ; vente directe 60 %, international 21 %. Exercice décalé (2025 : 53 semaines clos le 3 janvier 2026). Douze mois au 3 octobre 2026 : ventes 1 957 M$ (+4,8 %), marge opérationnelle comptable 12,4 % (moyenne dix ans 12,9 %), BPA 2,40 $, cash-flow libre 233,7 M$, trésorerie nette. Au cours de 34,79 $ (2026-12-10), capitalisation 2,53 Md$ (juste au-dessus du seuil des petites capitalisations) : PER 14,5 (11,9 sur l'objectif ajusté 2026), VE/EBIT 10,4, rendement du cash-flow libre 9,2 %. Maillon maison-équipement : PER 20,5, VE/EBIT 14,7 ; médiane propre sur dix ans : PER 27,4. Rachats de 275 M$ sur douze mois (10,9 % de la capitalisation actuelle, environ 8 % des actions, actions diluées −8,8 %), au-dessus du cash-flow libre. Baisse du cours : −12 % le 19 février 2026 (prises de bénéfices, changement de directeur financier), puis objectif 2026 abaissé le 12 novembre (États-Unis +1 %, vente directe en baisse, stock +22 %). Pas de piège au sens de la méthode : bénéfice ni de haut de cycle ni gonflé au total (remboursement IEEPA compensé par la provision de rappel). Structurel : marché américain mûr et gobelets disputés par Stanley et Owala ; passager : droits de douane, références à la mode. Rendement à cinq ans pondéré d'environ 6 % par an (nos hypothèses). Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 34.79,
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 2.5,
+     "09": 4,
+     "14": 4,
+     "15": 3
+    }
    }
   ],
   "KHC": [
@@ -1076,7 +1786,17 @@
      "fcf": 11.9,
      "cap": 27
     },
-    "s": "Qualité 51/100, potentiel 40/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Agroalimentaire de marque (Heinz, Philadelphia, Kraft, Oscar Mayer, Lunchables), coté au NYSE depuis septembre 2026. Douze mois au 26 septembre 2026 : ventes 24 778 M$, organique −0,9 % sur neuf mois (prix +0,8, volume/mix −1,7) après −3,4 % en 2025, marge brute 33,5 %, perte nette 3 477 M$ due à 7 442 M$ de dépréciations (marques Kraft, Oscar Mayer, Lunchables). BPA ajusté 2,35 $ ; objectif 2026 2,07-2,13 $ (−19 %). Au cours de 25,00 $ : PER ajusté 10,6 (11,9 sur 2026) contre ~14 pour le maillon, VE / EBIT ajusté 10,9, rendement du cash-flow libre 11,9 %, dividende 6,4 % (54 % du cash-flow libre). Dette nette / EBITDA ajusté 3,1 ; écart d'acquisition + marques = 72 % de l'actif, 12,8 Md$ de marques à moins de 20 % de marge ; redressement IRS proposé ~1,4 Md$ non provisionné. Scission annoncée le 2 septembre 2025, suspendue le 11 février 2026 par le nouveau PDG Steve Cahillane, aucune dette répartie. Berkshire (27,5 %) a fait enregistrer la revente possible de ses actions en janvier 2026, sans vente constatée au 30 septembre. Café nord-américain cédé (VE 650 M$, clôture mi-2027). Inflation 2027 de plus de 5 % annoncée. Piège possible : bénéfice en chute, le PER bas reflète un déclin des volumes plutôt qu'une anomalie. Rendement attendu à cinq ans d'environ 2,5 % par an (nos hypothèses), asymétrie défavorable. Analyse, pas une recommandation."
+    "s": "Qualité 51/100, potentiel 40/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Agroalimentaire de marque (Heinz, Philadelphia, Kraft, Oscar Mayer, Lunchables), coté au NYSE depuis septembre 2026. Douze mois au 26 septembre 2026 : ventes 24 778 M$, organique −0,9 % sur neuf mois (prix +0,8, volume/mix −1,7) après −3,4 % en 2025, marge brute 33,5 %, perte nette 3 477 M$ due à 7 442 M$ de dépréciations (marques Kraft, Oscar Mayer, Lunchables). BPA ajusté 2,35 $ ; objectif 2026 2,07-2,13 $ (−19 %). Au cours de 25,00 $ : PER ajusté 10,6 (11,9 sur 2026) contre ~14 pour le maillon, VE / EBIT ajusté 10,9, rendement du cash-flow libre 11,9 %, dividende 6,4 % (54 % du cash-flow libre). Dette nette / EBITDA ajusté 3,1 ; écart d'acquisition + marques = 72 % de l'actif, 12,8 Md$ de marques à moins de 20 % de marge ; redressement IRS proposé ~1,4 Md$ non provisionné. Scission annoncée le 2 septembre 2025, suspendue le 11 février 2026 par le nouveau PDG Steve Cahillane, aucune dette répartie. Berkshire (27,5 %) a fait enregistrer la revente possible de ses actions en janvier 2026, sans vente constatée au 30 septembre. Café nord-américain cédé (VE 650 M$, clôture mi-2027). Inflation 2027 de plus de 5 % annoncée. Piège possible : bénéfice en chute, le PER bas reflète un déclin des volumes plutôt qu'une anomalie. Rendement attendu à cinq ans d'environ 2,5 % par an (nos hypothèses), asymétrie défavorable. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 25.0,
+    "pil": {
+     "02": 2,
+     "04": 2.5,
+     "05": 3,
+     "09": 2.5,
+     "14": 3.5,
+     "15": 2
+    }
    }
   ],
   "PLAB": [
@@ -1095,7 +1815,17 @@
      "fcf": 3.9,
      "cap": 1.1
     },
-    "s": "Qualité 56/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Petite capitalisation. Fabricant indépendant de masques photographiques (IC 72 %, écrans 28 %), maillon matériaux ; exercice clos le 31 octobre. 2026 : CA 871,4 M$ (+2,6 %), BPA 2,09 $, marge opérationnelle 21,6 % (28,4 % en 2023), investissements 29,6 % du CA, cash-flow libre 44,6 M$. Au cours de 19,56 $ : PER 9,3 (médiane propre 16,7), 0,86 fois l'actif net, VE/EBIT 5,3 avec minoritaires, rendement FCF 3,9 %. Mais 15 fois le rythme du 1er trimestre 2027 (marge 14-18 %) : piège possible, bénéfice en chute. 83 % de la trésorerie (528,8 M$) dans les coentreprises détenues à 50,01 % avec DNP : trésorerie attribuable ≈ 6,20 $ par action. Taïwan 33 % des ventes et 28 % des usines, Chine 26 % et 31 % ; premier client 16 %, cinq premiers ≈ 50 %. Pas de dette, pas d'actionnaire de contrôle (BlackRock 16,5 %), famille Macricostas aux commandes, Deloitte depuis 1991. Chute de 64 % depuis 54,96 $ : réelle (−32 % le 28 mai 2026, −27 % en décembre), pas un fractionnement. Investissements annoncés à 300-350 M$ pour 2027 (cash-flow libre nul ou négatif) ; action collective d'actionnaires depuis le 6 juillet 2026. Disponibilité Trade Republic à vérifier. Analyse, pas une recommandation."
+    "s": "Qualité 56/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Petite capitalisation. Fabricant indépendant de masques photographiques (IC 72 %, écrans 28 %), maillon matériaux ; exercice clos le 31 octobre. 2026 : CA 871,4 M$ (+2,6 %), BPA 2,09 $, marge opérationnelle 21,6 % (28,4 % en 2023), investissements 29,6 % du CA, cash-flow libre 44,6 M$. Au cours de 19,56 $ : PER 9,3 (médiane propre 16,7), 0,86 fois l'actif net, VE/EBIT 5,3 avec minoritaires, rendement FCF 3,9 %. Mais 15 fois le rythme du 1er trimestre 2027 (marge 14-18 %) : piège possible, bénéfice en chute. 83 % de la trésorerie (528,8 M$) dans les coentreprises détenues à 50,01 % avec DNP : trésorerie attribuable ≈ 6,20 $ par action. Taïwan 33 % des ventes et 28 % des usines, Chine 26 % et 31 % ; premier client 16 %, cinq premiers ≈ 50 %. Pas de dette, pas d'actionnaire de contrôle (BlackRock 16,5 %), famille Macricostas aux commandes, Deloitte depuis 1991. Chute de 64 % depuis 54,96 $ : réelle (−32 % le 28 mai 2026, −27 % en décembre), pas un fractionnement. Investissements annoncés à 300-350 M$ pour 2027 (cash-flow libre nul ou négatif) ; action collective d'actionnaires depuis le 6 juillet 2026. Disponibilité Trade Republic à vérifier. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 19.56,
+    "pil": {
+     "02": 3,
+     "04": 2.5,
+     "05": 2,
+     "09": 4,
+     "14": 3.5,
+     "15": 2.5
+    }
    }
   ],
   "SFD": [
@@ -1114,7 +1844,17 @@
      "fcf": 12.7,
      "cap": 6.7
     },
-    "s": "Qualité 64/100, potentiel 60/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Premier transformateur de porc américain, intégré (élevage, abattage, produits transformés : Smithfield, Eckrich, Nathan's), contrôlé à 87 % par WH Group (288.HK), recoté en 2025. 2025 record (résultat d'exploitation ajusté 1 336 M$, BPA 2,55 $) ; 2026 : cycle du porc retourné (carcasse −35 %), amont de +385 M$ à ≈ −25 M$, objectif ramené à 900-1 000 M$ (−32 %), marge 4,2 % au 3e trimestre. Le transformé tient (≈ 1,1 Md$, parts de marché en hausse). Au cours de 18,47 $ : PER 8,1 sur douze mois, ≈ 10 sur 2026 estimé, VE/EBIT 7,3, cash-flow libre 12,7 % (9,9 % sur 2025), dividende 6,8 %, dette nette 0,5 fois l'EBITDA (≈ 0,8 après Nathan's). Maillon : PER 20,3, VE/EBIT 16,6. Piège possible au sens strict (bénéfice en chute depuis le sommet de 2025), mais la chute vient de l'amont cyclique ; la baisse de 37 % reflète trois baisses d'objectif et un flottant de 13 %. Risques : creux prolongé en 2027, dividende à la discrétion du conseil, sans formule publiée, conflits avec l'actionnaire de contrôle, export, peste porcine. Analyse, pas une recommandation."
+    "s": "Qualité 64/100, potentiel 60/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Premier transformateur de porc américain, intégré (élevage, abattage, produits transformés : Smithfield, Eckrich, Nathan's), contrôlé à 87 % par WH Group (288.HK), recoté en 2025. 2025 record (résultat d'exploitation ajusté 1 336 M$, BPA 2,55 $) ; 2026 : cycle du porc retourné (carcasse −35 %), amont de +385 M$ à ≈ −25 M$, objectif ramené à 900-1 000 M$ (−32 %), marge 4,2 % au 3e trimestre. Le transformé tient (≈ 1,1 Md$, parts de marché en hausse). Au cours de 18,47 $ : PER 8,1 sur douze mois, ≈ 10 sur 2026 estimé, VE/EBIT 7,3, cash-flow libre 12,7 % (9,9 % sur 2025), dividende 6,8 %, dette nette 0,5 fois l'EBITDA (≈ 0,8 après Nathan's). Maillon : PER 20,3, VE/EBIT 16,6. Piège possible au sens strict (bénéfice en chute depuis le sommet de 2025), mais la chute vient de l'amont cyclique ; la baisse de 37 % reflète trois baisses d'objectif et un flottant de 13 %. Risques : creux prolongé en 2027, dividende à la discrétion du conseil, sans formule publiée, conflits avec l'actionnaire de contrôle, export, peste porcine. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 18.47,
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 2.5,
+     "09": 4,
+     "14": 4,
+     "15": 3
+    }
    }
   ],
   "KGC": [
@@ -1133,7 +1873,17 @@
      "fcf": 11.8,
      "cap": 20.6
     },
-    "s": "Qualité 58/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Producteur d'or canadien (Ontario ; 40-F et 6-K à la SEC), environ 1,85 Moz en 2026 : Paracatu 33 %, Tasiast 27 %, Fort Knox 20 %, La Coipa 10 %. Production 2026-2027 abaissée de 2,0 à 1,84-1,86 Moz le 2026-09-23, AISC visé 1 850-1 900 $/oz (Newmont 1 520, Agnico 1 400-1 550) : producteur plus cher, donc plus sensible à l'or. Réserves 20,9 Moz à 2 000 $/oz (−4 % en 2025), environ 11 ans. Au cours de 18,98 $ : capitalisation 22,4 Md$, trésorerie nette 1,9 Md$, PER 7,0 sur douze mois, VE/EBIT 4,6, cash-flow libre 11,8 % (maillon : 20,8 ; 11,4 ; 6,2 %). Mais marge opérationnelle 52,9 % contre 21,3 % en moyenne sur dix ans, or vendu vers 4 450 $ : au cours actuel (3 805 $), bénéfice estimé vers 2,1 Md$, environ 11 fois, cash-flow libre 6,8 %. Piège possible : bénéfice trimestriel déjà en recul de 36 % depuis le 4e trimestre 2025, or −28,5 % depuis son plus haut, titre −50 %. Bilan solide, rachats (50 % du cash-flow libre), KPMG. 100 $/oz ≈ 123 M$ de bénéfice. Rendement attendu à 12 mois ≈ −5 %, asymétrie défavorable. Non éligible au PEA, retenue canadienne sur dividende (0,8 %). Analyse, pas une recommandation."
+    "s": "Qualité 58/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Producteur d'or canadien (Ontario ; 40-F et 6-K à la SEC), environ 1,85 Moz en 2026 : Paracatu 33 %, Tasiast 27 %, Fort Knox 20 %, La Coipa 10 %. Production 2026-2027 abaissée de 2,0 à 1,84-1,86 Moz le 2026-09-23, AISC visé 1 850-1 900 $/oz (Newmont 1 520, Agnico 1 400-1 550) : producteur plus cher, donc plus sensible à l'or. Réserves 20,9 Moz à 2 000 $/oz (−4 % en 2025), environ 11 ans. Au cours de 18,98 $ : capitalisation 22,4 Md$, trésorerie nette 1,9 Md$, PER 7,0 sur douze mois, VE/EBIT 4,6, cash-flow libre 11,8 % (maillon : 20,8 ; 11,4 ; 6,2 %). Mais marge opérationnelle 52,9 % contre 21,3 % en moyenne sur dix ans, or vendu vers 4 450 $ : au cours actuel (3 805 $), bénéfice estimé vers 2,1 Md$, environ 11 fois, cash-flow libre 6,8 %. Piège possible : bénéfice trimestriel déjà en recul de 36 % depuis le 4e trimestre 2025, or −28,5 % depuis son plus haut, titre −50 %. Bilan solide, rachats (50 % du cash-flow libre), KPMG. 100 $/oz ≈ 123 M$ de bénéfice. Rendement attendu à 12 mois ≈ −5 %, asymétrie défavorable. Non éligible au PEA, retenue canadienne sur dividende (0,8 %). Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 18.98,
+    "pil": {
+     "02": 3,
+     "04": 2,
+     "05": 2.5,
+     "09": 4.5,
+     "14": 3.5,
+     "15": 2.5
+    }
    }
   ],
   "FSM": [
@@ -1152,7 +1902,17 @@
      "fcf": 16.6,
      "cap": 2.3
     },
-    "s": "Qualité 59/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15 ; pas de couche mines). Producteur d'or moyen (≈ 290 000 onces équivalent or) : Séguéla (Côte d'Ivoire, 55 % des ventes), Lindero (Argentine, 31 %), Caylloma (Pérou, 13 %), Diamba Sud (Sénégal) en construction pour 2028. Douze mois au 30 septembre 2026 : CA 1 224,5 M$, EBIT 553,4 M$ (45 %), RN 302,4 M$, FCF 414,0 M$. Au cours de 8,44 $ : PER 8,3, VE/EBIT 4,1, FCF 16,6 %, trésorerie nette 260 M$ ; médiane du maillon : PER 20,8, VE/EBIT 11,4. Piège possible : la marge est un haut de cycle. Or réalisé 4 542 $ sur neuf mois, au comptant 3 781 $ le 7 décembre (record 5 589 $ fin janvier) ; AISC 2 286 $ au 3e trimestre, au-dessus de la fourchette ; BPA trimestriel 0,36 → 0,25 → 0,16 $. Recalculé à 3 800 $ l'once : BPA ≈ 0,75 $, PER ≈ 11. 750 M$ d'investissements de croissance sur deux ans, rachats suspendus ; FCF 2027 probablement négatif à l'or actuel, financé par la trésorerie et une ligne de 150 M$. Convertibles 2029 dans la monnaie (26 M d'actions). Rendement pondéré ≈ −7,5 % à 12 mois, ≈ +4 % par an à 5 ans. Non éligible PEA ; pas de dividende. Analyse, pas une recommandation."
+    "s": "Qualité 59/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15 ; pas de couche mines). Producteur d'or moyen (≈ 290 000 onces équivalent or) : Séguéla (Côte d'Ivoire, 55 % des ventes), Lindero (Argentine, 31 %), Caylloma (Pérou, 13 %), Diamba Sud (Sénégal) en construction pour 2028. Douze mois au 30 septembre 2026 : CA 1 224,5 M$, EBIT 553,4 M$ (45 %), RN 302,4 M$, FCF 414,0 M$. Au cours de 8,44 $ : PER 8,3, VE/EBIT 4,1, FCF 16,6 %, trésorerie nette 260 M$ ; médiane du maillon : PER 20,8, VE/EBIT 11,4. Piège possible : la marge est un haut de cycle. Or réalisé 4 542 $ sur neuf mois, au comptant 3 781 $ le 7 décembre (record 5 589 $ fin janvier) ; AISC 2 286 $ au 3e trimestre, au-dessus de la fourchette ; BPA trimestriel 0,36 → 0,25 → 0,16 $. Recalculé à 3 800 $ l'once : BPA ≈ 0,75 $, PER ≈ 11. 750 M$ d'investissements de croissance sur deux ans, rachats suspendus ; FCF 2027 probablement négatif à l'or actuel, financé par la trésorerie et une ligne de 150 M$. Convertibles 2029 dans la monnaie (26 M d'actions). Rendement pondéré ≈ −7,5 % à 12 mois, ≈ +4 % par an à 5 ans. Non éligible PEA ; pas de dividende. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 8.44,
+    "pil": {
+     "02": 3,
+     "04": 2.5,
+     "05": 2.5,
+     "09": 4,
+     "14": 3.5,
+     "15": 2.5
+    }
    }
   ],
   "BLBD": [
@@ -1171,7 +1931,17 @@
      "fcf": 12.5,
      "cap": 1.2
     },
-    "s": "Qualité 64/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Petite capitalisation. Un des trois constructeurs américains de bus scolaires (35 % des commandes 2026), Micro Bird racheté en totalité le 1er avril 2026 ; exercice clos le 3 octobre. 2026 : CA 1 805,9 M$ (+22 %, dont Micro Bird 248,2 M$ et prix +6,2 %, volume historique stable), EBIT 11,6 %, résultat comptable 294,5 M$ gonflé par un gain de réévaluation de 159,7 M$ : sous-jacent 157,1 M$ (4,63 $). Au cours de 39,72 $ : capitalisation 1 351 M$ en comptant 2,70 millions d'actions échangeables, PER 8,6 sous-jacent (4,6 comptable), VE/EBIT 6,2, cash-flow libre 12,5 %, trésorerie nette 52,8 M$. Le PER de 4 du radar est un artefact. Chute de 51 % : objectif 2027 d'EBITDA ajusté 120-140 M$ (−48 %) après 80 M$ d'investissements ponctuels (châssis Ford, progiciel, Type C, motorisation électrique), 200-220 M$ avant ; bus électriques 500-700 contre 965 (4e tour EPA Clean School Bus sans règles) ; normes EPA 2027, droits de douane, acier. Piège possible : marge EBIT 10-12 % en 2024-2026 contre 5 % en moyenne sur dix ans ; la direction elle-même ramène la marge normale vers 11-12 % d'EBITDA. Sur 2027 après investissements, PER ≈ 20 et cash-flow libre ≈ 1 %. Espérance à 12 mois nulle, +1 % par an à 5 ans. Pas de dividende ; non éligible au PEA. Analyse, pas une recommandation."
+    "s": "Qualité 64/100, potentiel 50/100, valorisation 70/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Petite capitalisation. Un des trois constructeurs américains de bus scolaires (35 % des commandes 2026), Micro Bird racheté en totalité le 1er avril 2026 ; exercice clos le 3 octobre. 2026 : CA 1 805,9 M$ (+22 %, dont Micro Bird 248,2 M$ et prix +6,2 %, volume historique stable), EBIT 11,6 %, résultat comptable 294,5 M$ gonflé par un gain de réévaluation de 159,7 M$ : sous-jacent 157,1 M$ (4,63 $). Au cours de 39,72 $ : capitalisation 1 351 M$ en comptant 2,70 millions d'actions échangeables, PER 8,6 sous-jacent (4,6 comptable), VE/EBIT 6,2, cash-flow libre 12,5 %, trésorerie nette 52,8 M$. Le PER de 4 du radar est un artefact. Chute de 51 % : objectif 2027 d'EBITDA ajusté 120-140 M$ (−48 %) après 80 M$ d'investissements ponctuels (châssis Ford, progiciel, Type C, motorisation électrique), 200-220 M$ avant ; bus électriques 500-700 contre 965 (4e tour EPA Clean School Bus sans règles) ; normes EPA 2027, droits de douane, acier. Piège possible : marge EBIT 10-12 % en 2024-2026 contre 5 % en moyenne sur dix ans ; la direction elle-même ramène la marge normale vers 11-12 % d'EBITDA. Sur 2027 après investissements, PER ≈ 20 et cash-flow libre ≈ 1 %. Espérance à 12 mois nulle, +1 % par an à 5 ans. Pas de dividende ; non éligible au PEA. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 39.72,
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 2.5,
+     "09": 4,
+     "14": 3.5,
+     "15": 2.5
+    }
    }
   ],
   "CMCSA": [
@@ -1190,7 +1960,17 @@
      "fcf": 18.3,
      "cap": 86
     },
-    "s": "Qualité 62/100, potentiel 60/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Premier câblo-opérateur américain plus NBCUniversal et Sky ; chaînes câblées scindées dans Versant le 2 janvier 2026, scission de NBCUniversal et Sky annoncée le 29 juin 2026 pour mi-2027. Douze mois au 30 septembre 2026 : CA 123,0 Md$, BPA 3,16 $ (ajusté 3,75 $), EBITDA ajusté 33,8 Md$, cash-flow libre 17,1 Md$. Au cours de 26,28 $ : PER 8,3 (7,0 ajusté) contre 12,1 en médiane du maillon et 14,7 en médiane propre ; VE/EBIT 9,6 ; VE/EBITDA 5,1 ; rendement FCF 18,3 % (14,8 % avec un impôt payé normalisé : presque nul sur douze mois) ; dividende 5,0 %. Dette nette 79,8 Md$, 2,4 fois l'EBITDA, échéances étalées. Le cœur du sujet est structurel : haut débit −557 000 clients en douze mois et revenu −4,7 % (fibre, accès fixe sans fil, fin des hausses de prix) ; compensé en partie par le mobile (+1,6 million de lignes), Peacock rentable et les entreprises. Le prix suppose un déclin de 7 à 10 % par an du cash-flow : bon marché sauf accélération du déclin. Risque de piège de valeur, pas de cycle. Gouvernance : 33 1/3 % des voix à Brian Roberts. Bénéfice 2025 gonflé par Hulu (1,89 $ par action). À surveiller. Analyse, pas une recommandation."
+    "s": "Qualité 62/100, potentiel 60/100, valorisation 80/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Premier câblo-opérateur américain plus NBCUniversal et Sky ; chaînes câblées scindées dans Versant le 2 janvier 2026, scission de NBCUniversal et Sky annoncée le 29 juin 2026 pour mi-2027. Douze mois au 30 septembre 2026 : CA 123,0 Md$, BPA 3,16 $ (ajusté 3,75 $), EBITDA ajusté 33,8 Md$, cash-flow libre 17,1 Md$. Au cours de 26,28 $ : PER 8,3 (7,0 ajusté) contre 12,1 en médiane du maillon et 14,7 en médiane propre ; VE/EBIT 9,6 ; VE/EBITDA 5,1 ; rendement FCF 18,3 % (14,8 % avec un impôt payé normalisé : presque nul sur douze mois) ; dividende 5,0 %. Dette nette 79,8 Md$, 2,4 fois l'EBITDA, échéances étalées. Le cœur du sujet est structurel : haut débit −557 000 clients en douze mois et revenu −4,7 % (fibre, accès fixe sans fil, fin des hausses de prix) ; compensé en partie par le mobile (+1,6 million de lignes), Peacock rentable et les entreprises. Le prix suppose un déclin de 7 à 10 % par an du cash-flow : bon marché sauf accélération du déclin. Risque de piège de valeur, pas de cycle. Gouvernance : 33 1/3 % des voix à Brian Roberts. Bénéfice 2025 gonflé par Hulu (1,89 $ par action). À surveiller. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 26.28,
+    "pil": {
+     "02": 3,
+     "04": 2.5,
+     "05": 3.5,
+     "09": 3.5,
+     "14": 4,
+     "15": 3
+    }
    }
   ],
   "CEG": [
@@ -1209,7 +1989,17 @@
      "fcf": 1.6,
      "cap": 75
     },
-    "s": "Qualité 74/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Premier exploitant nucléaire américain, 55 GW avec Calpine (repris le 7 janvier 2026, 21,8 Md$ plus 12,6 Md$ de dette ; six centrales cédées, dont 5,0 Md$ à LS Power le 25 novembre 2026). Producteur non régulé : prix de gros, capacité de PJM (environ 49 % du chiffre d'affaires) et contrats de 20 ans avec Microsoft (Crane, redémarrage au 2e semestre 2027), Meta (Clinton, juin 2027), Google et Amazon ; plancher du crédit 45U jusqu'en 2032. Douze mois au 30 septembre 2026 : BPA comptable 12,44 $, ajusté 12,65 $ (retenu ; objectif 2026 12,50-12,80 $). À 233,16 $ (10 décembre 2026) : PER 18,4 ajusté, 18,7 comptable (maillon 19,6, AEP 20,9) ; VE / EBITDA 13,8 (Calpine sur neuf mois) ; cash-flow libre 1,6 %, 31 % du résultat ; dette nette 22,8 Md$ (3,0 fois l'EBITDA), environ 16,9 Md$ après cessions ; Baa1 / BBB+. Plus bas multiple depuis 2022 après −38 % depuis le plus haut : politique de PJM, Congrès démocrate, co-location en attente de la FERC. La « base » de la direction ne fait qu'un peu plus de la moitié du BPA 2026 ; l'objectif 2029 de 11,40-11,90 $ porte sur cette base seule (6,65-6,75 $ en 2026), pas sur le total. Rendement attendu pondéré faible (≈ +2 % à 12 mois, ≈ +3 % par an à 5 ans). Non éligible PEA, dividende 0,7 %. Analyse, pas une recommandation."
+    "s": "Qualité 74/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Premier exploitant nucléaire américain, 55 GW avec Calpine (repris le 7 janvier 2026, 21,8 Md$ plus 12,6 Md$ de dette ; six centrales cédées, dont 5,0 Md$ à LS Power le 25 novembre 2026). Producteur non régulé : prix de gros, capacité de PJM (environ 49 % du chiffre d'affaires) et contrats de 20 ans avec Microsoft (Crane, redémarrage au 2e semestre 2027), Meta (Clinton, juin 2027), Google et Amazon ; plancher du crédit 45U jusqu'en 2032. Douze mois au 30 septembre 2026 : BPA comptable 12,44 $, ajusté 12,65 $ (retenu ; objectif 2026 12,50-12,80 $). À 233,16 $ (10 décembre 2026) : PER 18,4 ajusté, 18,7 comptable (maillon 19,6, AEP 20,9) ; VE / EBITDA 13,8 (Calpine sur neuf mois) ; cash-flow libre 1,6 %, 31 % du résultat ; dette nette 22,8 Md$ (3,0 fois l'EBITDA), environ 16,9 Md$ après cessions ; Baa1 / BBB+. Plus bas multiple depuis 2022 après −38 % depuis le plus haut : politique de PJM, Congrès démocrate, co-location en attente de la FERC. La « base » de la direction ne fait qu'un peu plus de la moitié du BPA 2026 ; l'objectif 2029 de 11,40-11,90 $ porte sur cette base seule (6,65-6,75 $ en 2026), pas sur le total. Rendement attendu pondéré faible (≈ +2 % à 12 mois, ≈ +3 % par an à 5 ans). Non éligible PEA, dividende 0,7 %. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 233.16,
+    "pil": {
+     "02": 4.5,
+     "04": 4,
+     "05": 3,
+     "09": 3.5,
+     "14": 3.5,
+     "15": 3
+    }
    }
   ],
   "AVA": [
@@ -1228,7 +2018,17 @@
      "fcf": -6.0,
      "cap": 2.9
     },
-    "s": "Qualité 63/100, potentiel 70/100, valorisation 70/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Compagnie régulée d'électricité et de gaz du Nord-Ouest américain (Washington, Idaho, Oregon) et d'Alaska (AEL&P), plus des participations non régulées. Douze mois au 30 septembre 2026 : BPA comptable 2,98 $ gonflé par des plus-values (ERock, Inc.), BPA « utility » 2,64 $ (retenu ; objectif 2026 2,52-2,72 $, croissance visée 4-6 % par an). À 38,06 $ (11 décembre 2026) : PER 14,4 (12,8 comptable) contre 19,4 pour la médiane du maillon et sa propre médiane de dix ans ; VE / EBITDA 10,2 (maillon 12,6) ; dette nette 3,4 Md$, 5,3 fois l'EBITDA ; cash-flow libre −6 % ; dividende 1,97 $, rendement 5,2 %, 75 % du BPA « utility ». Décote en partie méritée : rendement gagné visé à 9,0 % contre 9,5-9,8 % autorisés, départ d'un grand client industriel (avril 2026), centre de données en pause, liquidité de 225 M$ et actions à émettre (jusqu'à 110 M$ en 2027), risque d'incendie (Babb Road réglé 21 M$ en 2025). Catalyseur : décision de Washington sur le plan de quatre ans au plus tard le 15 décembre 2026 (10,2 % demandés, 9,625 % recommandés par le personnel). Rendement attendu pondéré ≈ +9,5 % à 12 mois et ≈ +9,7 % par an à 5 ans, dividende compris. Non éligible PEA. Analyse, pas une recommandation."
+    "s": "Qualité 63/100, potentiel 70/100, valorisation 70/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Compagnie régulée d'électricité et de gaz du Nord-Ouest américain (Washington, Idaho, Oregon) et d'Alaska (AEL&P), plus des participations non régulées. Douze mois au 30 septembre 2026 : BPA comptable 2,98 $ gonflé par des plus-values (ERock, Inc.), BPA « utility » 2,64 $ (retenu ; objectif 2026 2,52-2,72 $, croissance visée 4-6 % par an). À 38,06 $ (11 décembre 2026) : PER 14,4 (12,8 comptable) contre 19,4 pour la médiane du maillon et sa propre médiane de dix ans ; VE / EBITDA 10,2 (maillon 12,6) ; dette nette 3,4 Md$, 5,3 fois l'EBITDA ; cash-flow libre −6 % ; dividende 1,97 $, rendement 5,2 %, 75 % du BPA « utility ». Décote en partie méritée : rendement gagné visé à 9,0 % contre 9,5-9,8 % autorisés, départ d'un grand client industriel (avril 2026), centre de données en pause, liquidité de 225 M$ et actions à émettre (jusqu'à 110 M$ en 2027), risque d'incendie (Babb Road réglé 21 M$ en 2025). Catalyseur : décision de Washington sur le plan de quatre ans au plus tard le 15 décembre 2026 (10,2 % demandés, 9,625 % recommandés par le personnel). Rendement attendu pondéré ≈ +9,5 % à 12 mois et ≈ +9,7 % par an à 5 ans, dividende compris. Non éligible PEA. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 38.06,
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 3.5,
+     "09": 2.5,
+     "14": 3.5,
+     "15": 3.5
+    }
    }
   ],
   "AMT": [
@@ -1247,7 +2047,17 @@
      "fcf": 4.5,
      "cap": 81
     },
-    "s": "Qualité 74/100, potentiel 60/100, valorisation 60/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Premier propriétaire indépendant de tours de télécommunications au monde, plus des centres de données d'interconnexion (CoreSite, +17,4 % au 3e trimestre 2026). Rente contractuelle : marge brute de location proche de 100 %, cash-flow libre de douze mois 3,96 Md$ (120 % du résultat). Mais la croissance organique des loyers est tombée à 1,1 % au 3e trimestre (0 % aux États-Unis et au Canada, environ 4 % hors Dish) après le défaut de Dish (≈ 200 M$ de loyers par an perdus ; accord de 525 M$ payable d'ici le 31 décembre 2026). À 189,62 $ (11 décembre 2026) : 17,2 fois l'AFFO de douze mois (11,05 $), 17,1 fois l'objectif 2026 ; VE / EBITDA ajusté 17,9 avec minoritaires ; cash-flow libre 4,5 % (maillon 4,6 %) ; dividende 3,8 % (65 % de l'AFFO). Dette nette 35,7 Md$, 4,9 fois l'EBITDA (maillon 4,2), BBB / Baa3 / BBB+ stables, 5,4 Md$ à moins d'un an. Le cours suppose environ 3,5 % de croissance par an ; rendement attendu pondéré ≈ 7,8 %/an à 5 ans dividende compris, asymétrie 1,2 à 12 mois. Mixte : Dish et les taux sont passagers, la concentration sur trois opérateurs américains et l'international en recul sont structurels. Non éligible PEA. Analyse, pas une recommandation."
+    "s": "Qualité 74/100, potentiel 60/100, valorisation 60/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Premier propriétaire indépendant de tours de télécommunications au monde, plus des centres de données d'interconnexion (CoreSite, +17,4 % au 3e trimestre 2026). Rente contractuelle : marge brute de location proche de 100 %, cash-flow libre de douze mois 3,96 Md$ (120 % du résultat). Mais la croissance organique des loyers est tombée à 1,1 % au 3e trimestre (0 % aux États-Unis et au Canada, environ 4 % hors Dish) après le défaut de Dish (≈ 200 M$ de loyers par an perdus ; accord de 525 M$ payable d'ici le 31 décembre 2026). À 189,62 $ (11 décembre 2026) : 17,2 fois l'AFFO de douze mois (11,05 $), 17,1 fois l'objectif 2026 ; VE / EBITDA ajusté 17,9 avec minoritaires ; cash-flow libre 4,5 % (maillon 4,6 %) ; dividende 3,8 % (65 % de l'AFFO). Dette nette 35,7 Md$, 4,9 fois l'EBITDA (maillon 4,2), BBB / Baa3 / BBB+ stables, 5,4 Md$ à moins d'un an. Le cours suppose environ 3,5 % de croissance par an ; rendement attendu pondéré ≈ 7,8 %/an à 5 ans dividende compris, asymétrie 1,2 à 12 mois. Mixte : Dish et les taux sont passagers, la concentration sur trois opérateurs américains et l'international en recul sont structurels. Non éligible PEA. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 189.62,
+    "pil": {
+     "02": 4,
+     "04": 3.5,
+     "05": 4.5,
+     "09": 2.5,
+     "14": 3,
+     "15": 3
+    }
    }
   ],
   "VSNT": [
@@ -1266,7 +2076,17 @@
      "fcf": 23.4,
      "cap": 4.8
     },
-    "s": "Qualité 59/100, potentiel 60/100, valorisation 90/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Chaînes câblées de NBCUniversal (USA, CNBC, MS NOW, Golf Channel, E!, Syfy) et plateformes (Fandango, GolfNow, Full Swing), scindées de Comcast le 2 janvier 2026, cotées depuis le 5 janvier. Neuf mois 2026 : CA 4 925 M$ (−3,0 %), distribution −6,5 % (abonnés en baisse), plateformes +6,4 %, résultat net 544 M$ (−27 %), cash-flow libre 1 210 M$. À 37,86 $ (11 décembre 2026) : PER 7,4 comptable de douze mois (7,8 corrigé des frais financiers absents du 4e trimestre 2025), VE / EBITDA visé 2026 3,6, contre 28,5 et 13,1 en médiane du maillon médias ; rendement du cash-flow libre 23 % sur neuf mois seulement ; dette nette 1,9 Md$ (0,95 fois l'EBITDA), ligne de 750 M$ non tirée ; dividende 4,0 %, 457 M$ rendus en neuf mois. Le cours suppose environ −15 % par an de cash-flow, plus vite que le déclin observé (EBITDA visé −9 % contre 2025 autonome). Piège possible au sens d'un piège de valeur : bénéfice en baisse structurelle, 4e trimestre 2026 implicite faible, acquisitions qui reprennent. Rendement attendu pondéré ≈ +3 % à 12 mois, ≈ +7 % par an à 5 ans. Comptes 2025 « carve-out » : historique propre de trois trimestres. Non éligible PEA. Analyse, pas une recommandation."
+    "s": "Qualité 59/100, potentiel 60/100, valorisation 90/100 (confiance moyenne, passe rapide : piliers 02, 04, 05, 09, 14, 15). Chaînes câblées de NBCUniversal (USA, CNBC, MS NOW, Golf Channel, E!, Syfy) et plateformes (Fandango, GolfNow, Full Swing), scindées de Comcast le 2 janvier 2026, cotées depuis le 5 janvier. Neuf mois 2026 : CA 4 925 M$ (−3,0 %), distribution −6,5 % (abonnés en baisse), plateformes +6,4 %, résultat net 544 M$ (−27 %), cash-flow libre 1 210 M$. À 37,86 $ (11 décembre 2026) : PER 7,4 comptable de douze mois (7,8 corrigé des frais financiers absents du 4e trimestre 2025), VE / EBITDA visé 2026 3,6, contre 28,5 et 13,1 en médiane du maillon médias ; rendement du cash-flow libre 23 % sur neuf mois seulement ; dette nette 1,9 Md$ (0,95 fois l'EBITDA), ligne de 750 M$ non tirée ; dividende 4,0 %, 457 M$ rendus en neuf mois. Le cours suppose environ −15 % par an de cash-flow, plus vite que le déclin observé (EBITDA visé −9 % contre 2025 autonome). Piège possible au sens d'un piège de valeur : bénéfice en baisse structurelle, 4e trimestre 2026 implicite faible, acquisitions qui reprennent. Rendement attendu pondéré ≈ +3 % à 12 mois, ≈ +7 % par an à 5 ans. Comptes 2025 « carve-out » : historique propre de trois trimestres. Non éligible PEA. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 37.86,
+    "pil": {
+     "02": 2.5,
+     "04": 2.5,
+     "05": 3,
+     "09": 4,
+     "14": 4.5,
+     "15": 3
+    }
    }
   ],
   "GRMN": [
@@ -1285,7 +2105,17 @@
      "fcf": 2.8,
      "cap": 49
     },
-    "s": "Qualité 76/100, potentiel 50/100, valorisation 50/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Fabricant intégré d'appareils GPS (sport, plein air, aviation, marine, auto), société suisse cotée au NYSE. Douze mois au 26 septembre 2026 : CA 7 887 M$, marge d'exploitation 28,8 % (maillon 15 %), BPA 10,41 $ comptable, cash-flow libre 1 468 M$ (73 % du résultat) ; aucune dette, 4,1 Md$ de trésorerie et titres. À 276,86 $ (11 décembre 2026) : PER 26,6 (maillon 25,8, historique 23,6), 25,6 fois l'objectif 2026 de 10,80 $ ; VE / EBIT 21,7 ; cash-flow libre 2,8 % (2,1 % sur l'objectif 2026 d'environ 1,1 Md$). Le 28 octobre, objectif relevé pour la troisième fois mais deux signaux : marge brute 2027 annoncée en retour vers sa fourchette historique (coût des mémoires) et cash-flow libre 2026 abaissé (stocks, acomptes). Le 3e trimestre a bénéficié de 33 M$ de remboursements de droits de douane. Bénéfice de haut de marge : sur une marge normalisée de 25,5 %, le BPA 2026 serait proche de 9,50 $ (29 fois). Rendement attendu pondéré ≈ −3 % à 12 mois, ≈ +3,5 % par an à 5 ans, asymétrie 0,69. Dividende 4,20 $ (1,5 %), versé sur la réserve d'apports en capital (en principe sans retenue suisse, à confirmer). Non éligible PEA. Analyse, pas une recommandation."
+    "s": "Qualité 76/100, potentiel 50/100, valorisation 50/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Fabricant intégré d'appareils GPS (sport, plein air, aviation, marine, auto), société suisse cotée au NYSE. Douze mois au 26 septembre 2026 : CA 7 887 M$, marge d'exploitation 28,8 % (maillon 15 %), BPA 10,41 $ comptable, cash-flow libre 1 468 M$ (73 % du résultat) ; aucune dette, 4,1 Md$ de trésorerie et titres. À 276,86 $ (11 décembre 2026) : PER 26,6 (maillon 25,8, historique 23,6), 25,6 fois l'objectif 2026 de 10,80 $ ; VE / EBIT 21,7 ; cash-flow libre 2,8 % (2,1 % sur l'objectif 2026 d'environ 1,1 Md$). Le 28 octobre, objectif relevé pour la troisième fois mais deux signaux : marge brute 2027 annoncée en retour vers sa fourchette historique (coût des mémoires) et cash-flow libre 2026 abaissé (stocks, acomptes). Le 3e trimestre a bénéficié de 33 M$ de remboursements de droits de douane. Bénéfice de haut de marge : sur une marge normalisée de 25,5 %, le BPA 2026 serait proche de 9,50 $ (29 fois). Rendement attendu pondéré ≈ −3 % à 12 mois, ≈ +3,5 % par an à 5 ans, asymétrie 0,69. Dividende 4,20 $ (1,5 %), versé sur la réserve d'apports en capital (en principe sans retenue suisse, à confirmer). Non éligible PEA. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 276.86,
+    "pil": {
+     "02": 4,
+     "04": 4,
+     "05": 3,
+     "09": 4.5,
+     "14": 2.5,
+     "15": 2.5
+    }
    }
   ],
   "LMAT": [
@@ -1304,7 +2134,17 @@
      "fcf": 4.0,
      "cap": 1.56
     },
-    "s": "Qualité 80/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Petite capitalisation (1,70 Md$). Spécialiste des dispositifs de chirurgie vasculaire ouverte (greffons biologiques Artegraft et RestoreFlow, patchs, shunts, valvulotomes), vendus aux hôpitaux dans des niches que les grands groupes cèdent (actifs de B. Braun rachetés en octobre 2026, 19,2 M$). Douze mois au 30 septembre 2026 : ventes 269,4 M$ (+12 % organique au 3e trimestre, dont 7 points de prix), EBIT 74,7 M$ (27,7 %), BPA 2,75 $, marge brute comptable 71,7 % (maillon 57,6 %). À 74,12 $ (11 décembre 2026) : PER 27,0 (maillon 29,7, société 40,7 sur dix ans), VE / EBIT 19,8 (maillon 28,1), cash-flow libre 4,0 %, conversion 106 %, trésorerie nette 217 M$ après 172,5 M$ de convertibles à 2,50 % (2030, conversion à 119 $). −37 % depuis le plus haut de 117,39 $ : objectif de BPA 2026 abaissé deux fois (2,91 $ puis 2,89 puis 2,80 au milieu), charges +18 %, force de vente +13 %. Lettre d'avertissement de la FDA (août 2025) sur l'usine Artegraft, nouvelles observations en juin 2026 : les biologiques font 56 % des ventes. PDG fondateur à 6,5 %, Grant Thornton, aucun retard de dépôt. Pas un piège au sens de la méthode (BPA en hausse), mais un risque réglementaire binaire. Rendement attendu pondéré ≈ +6 % à 12 mois, ≈ +7 % par an à 5 ans. Non éligible PEA ; disponibilité Trade Republic à vérifier. Analyse, pas une recommandation."
+    "s": "Qualité 80/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Petite capitalisation (1,70 Md$). Spécialiste des dispositifs de chirurgie vasculaire ouverte (greffons biologiques Artegraft et RestoreFlow, patchs, shunts, valvulotomes), vendus aux hôpitaux dans des niches que les grands groupes cèdent (actifs de B. Braun rachetés en octobre 2026, 19,2 M$). Douze mois au 30 septembre 2026 : ventes 269,4 M$ (+12 % organique au 3e trimestre, dont 7 points de prix), EBIT 74,7 M$ (27,7 %), BPA 2,75 $, marge brute comptable 71,7 % (maillon 57,6 %). À 74,12 $ (11 décembre 2026) : PER 27,0 (maillon 29,7, société 40,7 sur dix ans), VE / EBIT 19,8 (maillon 28,1), cash-flow libre 4,0 %, conversion 106 %, trésorerie nette 217 M$ après 172,5 M$ de convertibles à 2,50 % (2030, conversion à 119 $). −37 % depuis le plus haut de 117,39 $ : objectif de BPA 2026 abaissé deux fois (2,91 $ puis 2,89 puis 2,80 au milieu), charges +18 %, force de vente +13 %. Lettre d'avertissement de la FDA (août 2025) sur l'usine Artegraft, nouvelles observations en juin 2026 : les biologiques font 56 % des ventes. PDG fondateur à 6,5 %, Grant Thornton, aucun retard de dépôt. Pas un piège au sens de la méthode (BPA en hausse), mais un risque réglementaire binaire. Rendement attendu pondéré ≈ +6 % à 12 mois, ≈ +7 % par an à 5 ans. Non éligible PEA ; disponibilité Trade Republic à vérifier. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 74.12,
+    "pil": {
+     "02": 3.5,
+     "04": 4,
+     "05": 4,
+     "09": 4.5,
+     "14": 3.5,
+     "15": 3
+    }
    }
   ],
   "CMI": [
@@ -1323,7 +2163,17 @@
      "fcf": 5.9,
      "cap": 54
     },
-    "s": "Qualité 74/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Premier motoriste indépendant (camions, pick-up Ram, engins), composants Meritor, distribution, et grands groupes électrogènes (Power Systems, EBITDA 25,4 % au 3e trimestre 2026) portés par les centres de données. Douze mois au 30 septembre 2026 : résultat 3 319 M$, BPA 23,97 $ comptable, 26,96 $ hors charges d'Accelera. À 427,12 $ (11 décembre 2026) : PER 17,8 (15,8 hors charges) contre 25,5 pour la médiane du maillon Machines ; VE / EBITDA 10,0 contre 15,2 ; cash-flow libre 5,9 % (conversion 104 %) ; dette nette 0,5 fois l'EBITDA, notes A / A2. Cours −41 % depuis le 25 juin malgré un 3e trimestre record : objectif 2026 ramené à +10 %, doute sur la durée des commandes des centres de données, achat anticipé de camions avant la norme EPA du 1er janvier 2027. Piège possible modéré (bénéfice 2026 proche d'un haut de cycle des camions), pas marquant : multiple proche de sa médiane sur 10 ans (15,5). Rendement attendu pondéré ≈ +3 % à 12 mois, ≈ +6 % par an à 5 ans ; asymétrie 1,0. Non éligible PEA, dividende 2,1 %. Analyse, pas une recommandation."
+    "s": "Qualité 74/100, potentiel 60/100, valorisation 70/100 (confiance moyenne, passe rapide, six piliers, notes non comparables à une analyse complète). Premier motoriste indépendant (camions, pick-up Ram, engins), composants Meritor, distribution, et grands groupes électrogènes (Power Systems, EBITDA 25,4 % au 3e trimestre 2026) portés par les centres de données. Douze mois au 30 septembre 2026 : résultat 3 319 M$, BPA 23,97 $ comptable, 26,96 $ hors charges d'Accelera. À 427,12 $ (11 décembre 2026) : PER 17,8 (15,8 hors charges) contre 25,5 pour la médiane du maillon Machines ; VE / EBITDA 10,0 contre 15,2 ; cash-flow libre 5,9 % (conversion 104 %) ; dette nette 0,5 fois l'EBITDA, notes A / A2. Cours −41 % depuis le 25 juin malgré un 3e trimestre record : objectif 2026 ramené à +10 %, doute sur la durée des commandes des centres de données, achat anticipé de camions avant la norme EPA du 1er janvier 2027. Piège possible modéré (bénéfice 2026 proche d'un haut de cycle des camions), pas marquant : multiple proche de sa médiane sur 10 ans (15,5). Rendement attendu pondéré ≈ +3 % à 12 mois, ≈ +6 % par an à 5 ans ; asymétrie 1,0. Non éligible PEA, dividende 2,1 %. Analyse, pas une recommandation.",
+    "type": "rapide",
+    "cours": 427.12,
+    "pil": {
+     "02": 4,
+     "04": 3.5,
+     "05": 3,
+     "09": 4.5,
+     "14": 3.5,
+     "15": 3
+    }
    }
   ],
   "SNDK": [
@@ -1342,7 +2192,25 @@
      "fcf": 17.7,
      "cap": 90
     },
-    "s": "Qualité 60/100, potentiel 63/100, valorisation 74/100 (confiance moyenne, analyse complète). Pur fabricant de mémoire flash NAND, scindé de Western Digital le 2025-02-21, production en coentreprise avec Kioxia au Japon. Sommet de cycle : 1er trimestre 2027 (clos le 2026-10-02) à 11 031 M$ de CA (+378 %), marge brute 85,0 %, résultat net 8 101 M$. Au cours de 85,99 $ (2026-12-11, après division 8 pour 1), capitalisation 97,9 Md$ : PER 5,5 sur douze mois, 3,1 sur l'objectif annualisé, VE / EBIT 4,4, cash-flow libre 17,7 %. Cours −70 % depuis le plus haut de juin. Mixte : les prix de contrat de la NAND sont attendus en baisse dès le 1er trimestre 2027 (TrendForce), YMTC monte, et la croissance vient à plus de 90 % du prix (volumes +10 % environ, stocks à 166 jours contre 115). Mais le cours suppose déjà −10 % par an de cash-flow, et 88,9 Md$ de contrats longs couvrent la moitié des volumes 2027 et les deux tiers de 2028. Ces contrats n'ont jamais traversé un creux ; planchers de prix dits en conférence, absents du 10-K ; garanties égales à 14 % du total. Pertes en 2024 et 2025. Point noir : 9,5 Md$ de rachats à environ 198 $ l'action. Rendement pondéré à cinq ans d'environ +5,3 % par an, asymétrie 3,5. Attendre les résultats de fin janvier 2027 : contrats restant à exécuter, marge brute guidée au-dessus ou en dessous de 80 %, renégociation éventuelle."
+    "s": "Qualité 60/100, potentiel 63/100, valorisation 74/100 (confiance moyenne, analyse complète). Pur fabricant de mémoire flash NAND, scindé de Western Digital le 2025-02-21, production en coentreprise avec Kioxia au Japon. Sommet de cycle : 1er trimestre 2027 (clos le 2026-10-02) à 11 031 M$ de CA (+378 %), marge brute 85,0 %, résultat net 8 101 M$. Au cours de 85,99 $ (2026-12-11, après division 8 pour 1), capitalisation 97,9 Md$ : PER 5,5 sur douze mois, 3,1 sur l'objectif annualisé, VE / EBIT 4,4, cash-flow libre 17,7 %. Cours −70 % depuis le plus haut de juin. Mixte : les prix de contrat de la NAND sont attendus en baisse dès le 1er trimestre 2027 (TrendForce), YMTC monte, et la croissance vient à plus de 90 % du prix (volumes +10 % environ, stocks à 166 jours contre 115). Mais le cours suppose déjà −10 % par an de cash-flow, et 88,9 Md$ de contrats longs couvrent la moitié des volumes 2027 et les deux tiers de 2028. Ces contrats n'ont jamais traversé un creux ; planchers de prix dits en conférence, absents du 10-K ; garanties égales à 14 % du total. Pertes en 2024 et 2025. Point noir : 9,5 Md$ de rachats à environ 198 $ l'action. Rendement pondéré à cinq ans d'environ +5,3 % par an, asymétrie 3,5. Attendre les résultats de fin janvier 2027 : contrats restant à exécuter, marge brute guidée au-dessus ou en dessous de 80 %, renégociation éventuelle.",
+    "type": "complète",
+    "cours": 85.99,
+    "pil": {
+     "02": 3,
+     "03": 3,
+     "04": 2.5,
+     "05": 3,
+     "06": 3,
+     "07": 2.5,
+     "08": 3.5,
+     "09": 4.5,
+     "10": 2.5,
+     "11": 3.5,
+     "12": 2,
+     "13": 3,
+     "14": 4,
+     "15": 3
+    }
    }
   ]
  }

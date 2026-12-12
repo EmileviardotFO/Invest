@@ -1,0 +1,538 @@
+{
+ "tk": "NEX.PA",
+ "name": "Nexans SA",
+ "place": "Euronext Paris",
+ "cur": "EUR",
+ "date": "2026-12-06",
+ "type": "complète",
+ "cours": 123.0,
+ "verdict": "attendre",
+ "notes": {
+  "q": 60,
+  "p": 60,
+  "v": 60,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "aucun",
+ "structurel": "Mixte : le titre recule sur un an alors que le secteur monte, signe d'un doute propre à la société (direction, rentabilité) et non au marché des câbles.",
+ "these": "Bon marché en apparence seulement : sur le bénéfice publié, le titre vaut 22 fois, pas 13. Croissance organique faible, résultat en baisse, rentabilité du capital en recul, direction changée en 2025. Reste la valeur d'entreprise la plus basse du secteur rapportée à l'EBITDA (environ 8 fois). Prysmian fait mieux sur presque tous les piliers.",
+ "histoire": "Issue des activités câbles d'Alcatel, cotée en 2001. Redressée de 2018 à 2025 sous Christopher Guérin, recentrée sur l'électrification. Julien Hueber lui succède le 13 octobre 2025 (titre −8 % ce jour-là). Actionnaire de référence : le groupe chilien Quiñenco.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Recentré sur l'électrification : réseaux, raccordement, haute tension sous-marine"
+   ],
+   "contre": []
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Raccordement (43 % du CA) : +21,9 % sur neuf mois avec les acquisitions ; réseaux (22 %) : +8,1 % en organique",
+    "Entrée aux États-Unis avec Republic Wire (juin 2026)"
+   ],
+   "contre": [
+    "Haute tension (23 % du CA) en recul de 1,4 % en organique ; le projet Great Sea Interconnector est exclu des prévisions de l'année"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Savoir-faire reconnu en haute tension"
+   ],
+   "contre": [
+    "Trois à quatre fois plus petit que Prysmian"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Carnet de haute tension de 7,8 Md€, soit plusieurs années d'activité du segment"
+   ],
+   "contre": [
+    "Carnet quasi stable depuis juin ; produits courants dépendants des volumes et du cuivre"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Continuité stratégique affichée"
+   ],
+   "contre": [
+    "Directeur général écarté en octobre 2025 après sept ans de redressement ; nouveau directeur financier"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "T3 2026 : +21,4 %, dont +9,0 % en organique"
+   ],
+   "contre": [
+    "Neuf mois : +3,9 % en organique, le reste vient des acquisitions (Republic Wire, Electro Cables, Cables RCT)"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Marge d'EBITDA ajusté de 11,9 %, 13,2 % dans l'électrification"
+   ],
+   "contre": [
+    "Rentabilité des capitaux employés en recul de 22,3 à 15,0 % ; résultat net des activités poursuivies en baisse de 14 % au premier semestre (122,8 M€)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Dette nette de 1,04 Md€ fin juin 2026, soit environ 1,2 fois l'EBITDA ; aucune échéance avant avril 2027"
+   ],
+   "contre": [
+    "Dette passée de 0,27 à 1,04 Md€ en six mois avec les acquisitions ; cash-flow libre du semestre en baisse (165 M€ contre 309 M€)"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Acquisitions ciblées pour sortir d'Europe ; 23 M€ de synergies attendues avec Republic Wire"
+   ],
+   "contre": [
+    "Trois acquisitions en dix-huit mois pour compenser une croissance organique faible"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 3,
+   "conf": "faible",
+   "pour": [],
+   "contre": []
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Cuivre, exécution des projets, taille"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Objectif médian des analystes : 168 € (+37 %)"
+   ],
+   "contre": [
+    "−5,8 % le jour d'une publication supérieure aux attentes ; −3,4 % encore le 4 décembre"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Valeur d'entreprise d'environ 8 fois l'EBITDA ajusté visé (6,4 Md€ pour 805 M€) : le plus bas du secteur",
+    "Rendement du cash-flow libre d'environ 5 %"
+   ],
+   "contre": [
+    "PER de 22,4 fois sur le bénéfice du premier semestre annualisé, et non 13 comme l'affiche Yahoo",
+    "Rentabilité des capitaux employés tombée de 22,3 à 15,0 % en un an"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Rattrapage possible si la nouvelle direction convainc"
+   ],
+   "contre": [
+    "Prysmian offre mieux pour à peine plus cher"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "22,4 fois",
+   "BPA 5,50 € (S1 2026 annualisé, activités poursuivies) : BPA de base 2,75 € sur six mois × 2 ; cours 123,00 €. Médiane des dix : 24,7"
+  ],
+  [
+   "Valeur d'entreprise / EBITDA 2026",
+   "8,0 fois",
+   "(5,4 + 1,0) / 0,81 Md€. EBITDA ajusté 2026, milieu de la prévision confirmée le 22 oct. (770 à 840 M€) ; dette nette publiée 1 038 M€ au 30 juin 2026. Fiabilité : prévision société."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "5,2 %",
+   "0,28 / 5,4 Md€ ; visé en 2026 (235 à 325 M€)"
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 2,8 % par an",
+   "rendement exigé 8 % − rendement du cash-flow"
+  ],
+  [
+   "PER prévu selon Yahoo (non retenu)",
+   "13,1 fois",
+   "repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "-27 %",
+   "plus haut 167,90 €"
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 9 % par an",
+   "moyenne pondérée des trois scénarios (jugement)"
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "2,7",
+   "hausse vers l'objectif moyen / baisse sous le plus bas annuel"
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "10 %",
+   "Yahoo, 12 derniers mois"
+  ],
+  [
+   "Dette nette",
+   "1,0 Md €",
+   "Yahoo, dernier bilan publié"
+  ],
+  [
+   "Carnet de haute tension",
+   "7,8 Md€",
+   "+0,7 % depuis fin juin 2026"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Retour vers l'objectif moyen des analystes, autour de 166 € (+35 %)."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Résultats conformes, multiple stable : entre 119 et 141 €."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Retour sous le plus bas de 52 semaines, vers 107 € (-13 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Bénéfice par action +11 % par an, multiple de 16 fois : autour de 253 € dans 5 ans, soit environ 17 % par an dividende compris."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Bénéfice par action +7 % par an, multiple de 13 fois : autour de 171 € dans 5 ans, soit environ 9 % par an dividende compris."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Bénéfice par action +1 % par an, multiple de 8 fois : autour de 79 € dans 5 ans, soit environ -6 % par an dividende compris."
+  }
+ ],
+ "risques": [
+  "Direction nouvelle, à juger sur pièces",
+  "Rentabilité faible : peu de marge d'erreur",
+  "Taille insuffisante face à Prysmian",
+  "Cuivre et exécution des projets"
+ ],
+ "changer": "Vers le haut : croissance organique durablement au-dessus de 7 %, objectifs relevés, offre de rachat. Vers le bas : avertissement sur résultats, cash-flow sous la fourchette.",
+ "faits": [
+  {
+   "d": "2026-10-22",
+   "t": "Neuf mois 2026 : CA 4,95 Md€ (+10,1 %, +3,9 % en organique) ; T3 +21,4 % ; objectifs 2026 confirmés (EBITDA ajusté 770-840 M€) ; titre −5,8 %"
+  },
+  {
+   "d": "2026-09-15",
+   "t": "Obligation de 500 M€ à 4,25 % (date exacte à préciser) pour refinancer l'achat de Republic Wire, consolidé depuis le 1er juin"
+  },
+  {
+   "d": "2026-07-29",
+   "t": "S1 2026 : CA standard 3,25 Md€, EBITDA ajusté 387,7 M€ (11,9 %), résultat net des activités poursuivies 122,8 M€ (−14 %), dette nette 1,04 Md€ ; carnet de haute tension 7,7 Md€ dont 1,2 Md€ pour le projet Great Sea Interconnector, bloqué"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02-24",
+   "t": "Résultats annuels 2026"
+  }
+ ],
+ "niveaux": "112,60 € (plus bas sur 52 semaines) ; 167,90 € (plus haut) ; objectif moyen des analystes 166 € (fourchette 130 à 190).",
+ "dividende": "Rendement de 2,4 %, mais près de 68 % du bénéfice publié.",
+ "acces": "Euronext Paris, en euros, éligible au PEA.",
+ "sensibilites": {
+  "Cuivre": -1,
+  "Taux d'intérêt": -1,
+  "Dollar": 0,
+  "Centres de données": 1,
+  "Bâtiment": 1,
+  "Réseaux électriques": 2,
+  "Prix de l'énergie": 0,
+  "Droits de douane": 0,
+  "Chine": 0,
+  "Réglementation": 1
+ },
+ "liens": [
+  [
+   "PRY.MI",
+   "concurrent"
+  ],
+  [
+   "ENR.DE",
+   "même cycle des réseaux"
+  ],
+  [
+   "HG=F",
+   "matière première"
+  ]
+ ],
+ "averifier": [
+  "Dette nette et levier",
+  "Objectifs 2028 du plan présenté en 2024",
+  "Raisons du départ de l'ancien directeur général",
+  "Part de Quiñenco au capital",
+  "Sort du projet Great Sea Interconnector",
+  "Marges sur 10 ans",
+  "Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+ ],
+ "sources": [
+  "Nexans : information financière des neuf premiers mois 2026 (22 oct. 2026)",
+  "Idéal Investisseur (détail par segment), AFP",
+  "AFP / Connaissance des énergies, Agefi-Dow Jones via ABC Bourse, Idéal Investisseur, BFM Bourse (oct. 2025)",
+  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+ ],
+ "series10": {
+  "unit": "Md€",
+  "note": "Dix exercices civils 2016-2025, en milliards d'euros. Chiffre d'affaires : une seule base sur toute la série, celui À COURS DES MÉTAUX COURANTS, c'est-à-dire du compte de résultat. La seconde base publiée par Nexans (« à cours des métaux constants »), qu'elle suit pour sa croissance organique, n'est pas utilisée : elle donne 1,4 à 1,7 Md€ de moins, et elle a elle-même changé de convention de cuivre (environ 1 500 €/t jusqu'en 2019, 5 000 €/t depuis 2020), ce qui rend ses deux périodes incomparables. Marge = EBITDA rapporté à ce même chiffre d'affaires à cours courants, donc CALCULÉE PAR NOUS et volontairement différente du taux publié par Nexans, qui rapporte l'EBITDA au chiffre d'affaires standard (11,9 % publié pour 2025 contre 9,3 % ici). L'EBITDA retenu est celui mis en avant par la société pour l'exercice : « EBITDA » de 2016 à 2022, « EBITDA ajusté » de 2023 à 2025, seule mesure publiée en tête ensuite ; l'écart entre les deux notions est faible là où les deux existent. Ce n'est PAS une marge d'exploitation. Résultat net part du groupe, et non le résultat net consolidé souvent mis en avant. Cash-flow libre publié et NON normalisé pour 2019, 2020, 2022, 2023, 2024 et 2025 — le flux « normalisé » mis en avant par la société est écarté car très supérieur (454 M€ pour 2023 et 2024 contre 234 et 313 publiés) ; pour 2016, 2017, 2018 et 2021 aucun flux n'est publié et le chiffre est calculé par nous, d'où deux exercices légèrement négatifs. Dividende au titre de l'exercice, à null en 2019 : la proposition de 0,40 € a été retirée en mars 2020 et rien n'a été versé. RUPTURE MAJEURE EN 2025 : les comptes sont établis sur les activités poursuivies après classement en cours de cession des métiers Industry & Solutions (AmerCable, Lynxeo, Autoelectric). Le recul apparent de 8,546 Md€ en 2024 à 7,810 Md€ en 2025 N'EST PAS une baisse d'activité : à périmètre retraité, 2024 vaut 6,917 Md€ et 2025 progresse de 12,9 %. Les lignes 2024 et 2025 ne sont donc pas comparables entre elles. Plus largement, la transformation « New Nexans » annoncée en février 2019 rétrécit le périmètre par cessions successives, chaque exercice portant un périmètre un peu plus étroit que le précédent.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 5.814,
+    "mop": 6.4,
+    "rn": 0.061,
+    "fcf": -0.016,
+    "div": 0.5
+   },
+   {
+    "y": 2017,
+    "ca": 6.37,
+    "mop": 6.5,
+    "rn": 0.125,
+    "fcf": -0.004,
+    "div": 0.7
+   },
+   {
+    "y": 2018,
+    "ca": 6.49,
+    "mop": 5.0,
+    "rn": 0.014,
+    "fcf": 0.056,
+    "div": 0.3
+   },
+   {
+    "y": 2019,
+    "ca": 6.735,
+    "mop": 6.1,
+    "rn": -0.122,
+    "fcf": 0.025,
+    "div": null
+   },
+   {
+    "y": 2020,
+    "ca": 5.979,
+    "mop": 5.8,
+    "rn": 0.078,
+    "fcf": 0.157,
+    "div": 0.7
+   },
+   {
+    "y": 2021,
+    "ca": 7.374,
+    "mop": 6.3,
+    "rn": 0.164,
+    "fcf": 0.195,
+    "div": 1.2
+   },
+   {
+    "y": 2022,
+    "ca": 8.369,
+    "mop": 7.2,
+    "rn": 0.245,
+    "fcf": 0.271,
+    "div": 2.1
+   },
+   {
+    "y": 2023,
+    "ca": 7.79,
+    "mop": 8.5,
+    "rn": 0.221,
+    "fcf": 0.234,
+    "div": 2.3
+   },
+   {
+    "y": 2024,
+    "ca": 8.546,
+    "mop": 9.4,
+    "rn": 0.279,
+    "fcf": 0.313,
+    "div": 2.6
+   },
+   {
+    "y": 2025,
+    "ca": 7.81,
+    "mop": 9.3,
+    "rn": 0.352,
+    "fcf": 0.344,
+    "div": 2.9
+   }
+  ]
+ },
+ "demande": {
+  "note": "Demande et coût de revient, 2016-2025. DEUX BASES, JAMAIS MÉLANGÉES : le métal est refacturé au client, et Nexans publie donc deux chiffres d'affaires — à cours des métaux COURANTS, celui du compte de résultat (5 814 M€ en 2016, 7 810 en 2025, dont 1 712 M€ d'effet métal), et à cours des métaux CONSTANTS, qui est la demande réelle (4 431 M€ en 2016, 6 098 en 2025). Attention, la base constante a CHANGÉ DE CONVENTION : environ 1 500 €/t de cuivre jusqu'en 2019, puis 5 000 €/t plus 1 200 d'aluminium depuis 2020 — le même exercice 2019 vaut 4 605 M€ dans l'ancienne et 6 489 dans la nouvelle, les deux périodes sont incomparables en niveau. La croissance organique, elle, est publiée sur base standard chaque année et reste comparable : toutes les valeurs d'org ci-dessous sont sur cette base. CE QUE LA SOCIÉTÉ NE PUBLIE PAS : aucune décomposition prix/volume, vérifié sur les dix communiqués annuels ; aucun ratio commandes sur facturation, aucune année, de sorte qu'on ne peut confronter les prises de commandes à la facturation autrement que par la variation du carnet ; aucun taux d'utilisation chiffré, seulement des formules (« plus de 90 % de charge », « charge visible jusqu'en 2030 ») ; et aucune MARGE DU CARNET, ce qui est le point aveugle central du dossier. mb = résultat brut publié divisé par le chiffre d'affaires à cours COURANTS, calculé par nous : 11,7 % (2019), 11,9 (2022), 13,7 (2024), 11,6 (2025). Avant 2019 Nexans ne publiait pas de résultat brut mais une marge sur coûts variables, non raccordable (31,9 % en 2017, 30,9 en 2018, sur base standard) — d'où les null. conc = null : la seule information est un PLAFOND, « aucun client au-delà de 10 % des ventes en 2024 et 2025 », pas une part mesurée. LECTURE DE LA MARGE, verdict explicite : la marge brute en pourcentage du chiffre d'affaires courant BAISSE en 2025, de 12,4 % (2024 au périmètre comparable) à 11,6 %, mais ce N'EST PAS une dégradation — le dénominateur gonfle de 12,9 % en portant du métal refacturé et 283 M€ de périmètre acquis, qui n'apportent pas de marge proportionnelle. Dans le même temps l'EBITDA ajusté passe de 571 à 728 M€, la marge d'EBITDA sur chiffre d'affaires standard monte de 10,3 à 11,9 % (+161 points de base), la rentabilité des capitaux employés de 18,0 à 21,3 %, le cash-flow libre de 177 à 344 M€ et le levier de 1,19 à 0,36 fois. La trajectoire de coût s'améliore. CE QUI RESTE INTRANCHABLE : on ne peut PAS vérifier si les prix négociés dans le carnet de transmission de 2022-2024 tiendront face à l'inflation de coût de 2026-2028, faute d'indice de prix et de marge de carnet publiés. CE QUE NEXANS QUITTE ET CE QU'IL GARDE — et une correction de chronologie : le plan « New Nexans » de novembre 2018 est un plan de COÛTS et d'organisation, pas une décision de périmètre. La décision sur la demande future est prise à la journée investisseurs du 17 FÉVRIER 2021 : devenir le premier pur acteur de l'électrification et « réorienter le reste du portefeuille par une série de cessions ». Métiers quittés : Berk-Tek (2020), métallurgie allemande (2020), Telecom Systems devenu Aginode (2023), AmerCable (clos le 2 janvier 2025), Lynxeo, et Autoelectric (environ 749 M€ de ventes, environ 14 000 salariés, valeur d'entreprise d'environ 207 M€, clôture prévue mi-2026). Métiers gardés et renforcés : les trois activités d'électrification, avec Centelsa, Reka, La Triveneta, Cables RCT et Electro Cables. JUGEMENT : Nexans sort volontairement des débouchés tirés par le cycle industriel, l'automobile et l'électronique grand public, pour se concentrer sur ceux tirés par la POLITIQUE PUBLIQUE et le capex régulé des réseaux. C'est un pari sur la nature de la demande, pas un retraitement comptable, et son prix est une dépendance accrue à la décision publique — la société exclut d'ailleurs de sa prévision 2026 le Great Sea Interconnector, 1,2 Md€ déjà inscrits au carnet, projet à décision politique. SEGMENTS 2025, base standard : PWR-Transmission 1 657 M€ (27 %, +29,8 %, marge d'EBITDA 12,3 %), projets clés en main, plus de 90 % de sous-marin, clients gestionnaires de réseau et États ; PWR-Grid 1 319 M€ (22 %, +5,5 %, marge 16,4 %, la plus élevée), demande régulée et récurrente ; PWR-Connect 2 340 M€ (38 %, +3,6 %, marge 12,3 %), bâtiment et rénovation, cyclique ; Autres 782 M€ (13 %, −9,3 %), en extinction gérée. CARNET : 7,7 Md€ fin 2025 (+4,2 %), plus de 90 % de sous-marin, visibilité jusqu'en 2028 ; mesure comptable plus stricte, 5 626 M€ d'obligations non encore satisfaites — l'écart tient aux contrats sécurisés mais pas encore entrés en vigueur. RÉGIONS, hors Transmission : Europe 53 %, Amérique du Nord 16, Amérique latine 14, Moyen-Orient et Afrique 10, Asie-Pacifique 7. Par pays, la Norvège passe de 1 281 à 1 668 M€ et l'Italie de 557 à 910 (Tyrrhenian Link) quand la France recule de 10 % : la demande se déplace vers les grands chantiers d'interconnexion. COÛT DE REVIENT : effet du stock outil publié (« core exposure »), +106 M€ en 2021, +44 en 2024, +24 en 2025 — positif quand le cuivre monte, et c'est la seule quantification publiée de l'effet cuivre, comptable et non commerciale. Plans d'économies : 333 M€ sur 2014-2017, 382 M€ d'amélioration d'EBITDA sur 2019-2021 contre 177 M€ de pression prix et d'inflation absorbés, puis PLUS AUCUN programme groupe chiffré à partir de 2023. Capex 383 M€ en 2025 (6,3 % du chiffre d'affaires standard) et environ 1,2 Md€ sur 2025-2028 ; extension de Halden achevée début 2024 doublant la capacité sous-marine haute tension, troisième navire câblier Electra en service mi-2026, usine de recyclage de cuivre à Lens jusqu'à 80 000 t/an, cuivre recyclé à 19,3 % en 2025 avec une cible de 25 % en 2028 — levier de coût de revient direct. SATURATION : PWR-Transmission, demande NON saturée à horizon 2030 mais CAPACITÉ saturée, usines chargées à plus de 90 % jusqu'en 2028 et environ 90 % du chiffre d'affaires du segment déjà sécurisé sur 2024-2028 — la contrainte est l'offre, et la croissance dépend de l'Electra et du prix par projet, pas de la conquête de volume ; PWR-Grid non saturée mais sa croissance réelle (+4,5 %, +3,1 %, +5,5 %) reste NETTEMENT SOUS les +7 % par an du marché adressable annoncé, écart non expliqué par les documents — perte de part, marché optimiste, ou capex public plus tardif, à trancher plus tard ; PWR-CONNECT LE PLUS PROCHE DE LA SATURATION, trois années proches de zéro en réel sur 38 % du chiffre d'affaires, la croissance affichée venant du périmètre bien plus que de la demande ; Autres saturées et en sortie organisée. SYNTHÈSE POUR CINQ ANS : la croissance organique moyenne des dix exercices publiés est de +2,6 % par an, et ce chiffre résume le dossier mieux que n'importe quelle marge. Le pari des cessions est de remplacer cette moyenne par les +3 à +5 % annoncés. Trois vérifications observables : PWR-Grid rejoint-il les +7 % du marché adressable, PWR-Connect sort-il de zéro autrement que par acquisitions, et l'Electra fait-il sauter le plafond de capacité sans céder sur le prix. Changement de direction à noter : Julien Hueber nommé directeur général le 13 octobre 2025, sans feuille de route nouvelle publiée depuis.",
+  "rows": [
+   {
+    "y": 2016,
+    "org": -1.2,
+    "px": null,
+    "vol": null,
+    "mb": null,
+    "carnet": 1.96,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2017,
+    "org": 5.1,
+    "px": null,
+    "vol": null,
+    "mb": null,
+    "carnet": null,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2018,
+    "org": -0.8,
+    "px": null,
+    "vol": null,
+    "mb": null,
+    "carnet": 1.25,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2019,
+    "org": 4.5,
+    "px": null,
+    "vol": null,
+    "mb": 11.7,
+    "carnet": 1.8,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2020,
+    "org": -8.6,
+    "px": null,
+    "vol": null,
+    "mb": 10.9,
+    "carnet": 1.4,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2021,
+    "org": 8.3,
+    "px": null,
+    "vol": null,
+    "mb": 10.6,
+    "carnet": 2.2,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2022,
+    "org": 6.3,
+    "px": null,
+    "vol": null,
+    "mb": 11.9,
+    "carnet": 3.5,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2023,
+    "org": -0.9,
+    "px": null,
+    "vol": null,
+    "mb": 12.8,
+    "carnet": 6.1,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2024,
+    "org": 5.1,
+    "px": null,
+    "vol": null,
+    "mb": 13.7,
+    "carnet": 7.4,
+    "bb": null,
+    "conc": null
+   },
+   {
+    "y": 2025,
+    "org": 8.3,
+    "px": null,
+    "vol": null,
+    "mb": 11.6,
+    "carnet": 7.7,
+    "bb": null,
+    "conc": null
+   }
+  ]
+ }
+}

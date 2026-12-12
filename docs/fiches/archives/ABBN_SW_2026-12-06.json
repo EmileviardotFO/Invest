@@ -1,0 +1,536 @@
+{
+ "tk": "ABBN.SW",
+ "name": "ABB Ltd",
+ "place": "SIX Zurich",
+ "cur": "CHF",
+ "date": "2026-12-06",
+ "type": "complète",
+ "cours": 70.52,
+ "verdict": "attendre : qualité élevée, prix exigeant",
+ "notes": {
+  "q": 81,
+  "p": 72,
+  "v": 56,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "aucun",
+ "structurel": "Sans objet : le titre monte (+21 % sur un an). La question est le prix, pas l'activité.",
+ "these": "La meilleure exécution du secteur : marge de 21 %, rentabilité du capital de 30 %, bilan presque sans dette, commandes en hausse de 40 %. Tout cela se paie : c'est la valeur la plus chère du groupe européen.",
+ "histoire": "Née en 1988 de la fusion du suédois ASEA (1883) et du suisse Brown Boveri (1891). Recentrage depuis 2018 : réseaux électriques cédés à Hitachi (2020), turbocompresseurs (Accelleron) mis en Bourse en 2022, robotique en cours de cession. Premier actionnaire : Investor AB (famille Wallenberg).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Numéro un ou deux mondial en électrification moyenne et basse tension, moteurs et automatismes de procédé"
+   ],
+   "contre": []
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Commandes des centres de données en hausse à trois chiffres ; États-Unis premier marché"
+   ],
+   "contre": [
+    "Automatismes de procédé et industrie plus cycliques"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Base installée mondiale, avance en courant continu ; marge brute de 40,6 %"
+   ],
+   "contre": []
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Carnet de 32,3 Md$ (+37 %), dont 26 % à livrer en 2026 et 41 % en 2027 ; ratio commandes sur facturation de 1,24",
+    "Investissements stables autour de 1 Md$ par an : croissance peu gourmande en capital"
+   ],
+   "contre": [
+    "Marge attendue en léger retrait au quatrième trimestre"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Organisation décentralisée qui a fait passer la marge de 11 à plus de 20 % en six ans"
+   ],
+   "contre": [
+    "Changement de directeur général en 2024 (Morten Wierod)"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "T3 2026 : commandes +40 %, CA +14 % en comparable"
+   ],
+   "contre": [
+    "Bénéfice par action −2 % au trimestre (couverture de change liée à l'achat de Rotork)"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "EBITA opérationnel de 6,0 Md$ sur neuf mois (+27 %) ; marge 2026 attendue en hausse d'au moins 270 points de base",
+    "Rentabilité des capitaux employés de 29,9 %, la plus haute du secteur"
+   ],
+   "contre": [
+    "Marge brute en recul de 60 points de base au trimestre (40,6 %)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Cash-flow libre de 3,7 Md$ sur neuf mois (+22 %), 4,6 Md$ en 2025 ; dette très faible",
+    "Environ 4,8 Md$ de trésorerie attendus de la vente de la robotique à SoftBank"
+   ],
+   "contre": []
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Recentrage cohérent : sortie de la robotique, réemploi dans l'automatisme de procédé",
+    "Rachats d'actions maintenus ; capacité à faire d'autres acquisitions"
+   ],
+   "contre": [
+    "Rotork payé environ 5,5 Md$ avec une prime de 60 % sur le cours moyen des trois mois précédents : la direction a dû défendre le prix"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Courant continu pour centres de données, électronique de puissance"
+   ],
+   "contre": []
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Franc suisse fort, cycle industriel, droits de douane"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Commandes records"
+   ],
+   "contre": [
+    "Avis moyen des analystes : conserver ; objectif moyen à 82 CHF (+17 %)"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "20 % sous son plus haut"
+   ],
+   "contre": [
+    "PER prévu de 23 fois et cours à 9 fois l'actif net : la qualité est déjà payée"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Très peu de risque de perte durable"
+   ],
+   "contre": [
+    "Rendement attendu modeste si le multiple se normalise"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER calculé sur les comptes publiés",
+   "30,0 fois",
+   "BPA 2,75 $ (neuf mois 2026 annualisés) : BPA de base 2,06 $ sur neuf mois × 4/3 ; cours 70,52 CHF = 82,59 $ (taux BCE du 4 déc. : 1 CHF = 1,171 $). Médiane des dix : 24,7"
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "18,7 fois",
+   "(149,8 + 1,3) / 8,09 Md$. EBITA opérationnel 2026 estimé : 6,00 Md$ sur neuf mois + environ 2,09 Md$ au 4e trimestre ; capitalisation recalculée : 1 814 M d'actions × 82,59 $. Dette nette LUE AU BILAN du rapport financier du 3e trimestre 2026 (30 septembre 2026) : dette totale 7 620 M$ (1 157 à court terme + 6 463 à long terme) − trésorerie et titres négociables 6 288 M$ (3 810 + 2 478) = 1 332 M$, conforme à la réconciliation publiée par ABB elle-même, et non 2,4 Md$ comme le relevé Yahoo l'indiquait. Fiabilité : bilan publié, EBITA du 4e trimestre estimé."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "3,5 %",
+   "5,26 / 149,8 Md$ ; 12 derniers mois : 4,6 − 3,05 + 3,71 Md$"
+  ],
+  [
+   "Croissance que le cours suppose",
+   "environ 4,8 % par an",
+   "rendement exigé 8 % − rendement du cash-flow"
+  ],
+  [
+   "PER prévu selon Yahoo (non retenu)",
+   "23,1 fois",
+   "repose sur des prévisions d'analystes non vérifiables ; voir le PER calculé"
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "-20 %",
+   "plus haut 88,56 CHF"
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ 10 % par an",
+   "moyenne pondérée des trois scénarios (jugement)"
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "0,7",
+   "hausse vers l'objectif moyen / baisse sous le plus bas annuel"
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "31 %",
+   "Yahoo, 12 derniers mois"
+  ],
+  [
+   "Dette nette",
+   "1,3 Md $",
+   "Au 30 septembre 2026, bilan et réconciliation du rapport financier du 3e trimestre 2026 : 7 620 − 6 288 = 1 332 M$. Définition d'ABB : dette totale moins trésorerie et titres négociables."
+  ],
+  [
+   "Rentabilité des capitaux employés",
+   "29,9 %",
+   "publié, T3 2026"
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Retour vers l'objectif moyen des analystes, autour de 82 CHF (+17 %)."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Résultats conformes, multiple stable : entre 68 et 81 CHF."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Retour sous le plus bas de 52 semaines, vers 54 CHF (-23 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "Favorable",
+   "p": 30,
+   "t": "Bénéfice par action +14 % par an, multiple de 25 fois : autour de 147 CHF dans 5 ans, soit environ 17 % par an dividende compris."
+  },
+  {
+   "n": "Central",
+   "p": 50,
+   "t": "Bénéfice par action +10 % par an, multiple de 22 fois : autour de 108 CHF dans 5 ans, soit environ 10 % par an dividende compris."
+  },
+  {
+   "n": "Défavorable",
+   "p": 20,
+   "t": "Bénéfice par action +4 % par an, multiple de 17 fois : autour de 63 CHF dans 5 ans, soit environ -1 % par an dividende compris."
+  }
+ ],
+ "risques": [
+  "Multiple élevé : toute déception sur les commandes serait sanctionnée",
+  "Cycle des centres de données",
+  "Intégration de Rotork",
+  "Franc suisse et droits de douane"
+ ],
+ "changer": "Vers le haut : repli du cours vers un PER de 20 sans dégradation des commandes. Vers le bas : ratio commandes sur facturation sous 1, marge sous 19 %.",
+ "faits": [
+  {
+   "d": "2026-10-20",
+   "t": "T3 2026 : commandes 12,1 Md$ (+40 %), CA 9,7 Md$ (+14 %), EBITA opérationnel 2,03 Md$ (20,8 %), carnet 32,3 Md$ ; coentreprise d'électrification avec Mitsubishi Electric"
+  },
+  {
+   "d": "2026-07-16",
+   "t": "Offre sur Rotork (vannes et actionneurs) : 503 pence par action, valeur d'entreprise d'environ 5,5 Md$, prime d'environ 60 % ; financée par les 4,8 Md$ de la vente de la robotique à SoftBank"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01-28",
+   "t": "Prochains résultats (date Yahoo, à confirmer)"
+  }
+ ],
+ "niveaux": "57,02 CHF (plus bas sur 52 semaines) ; 88,56 CHF (plus haut) ; objectif moyen des analystes 82 CHF (fourchette 60 à 99).",
+ "dividende": "Rendement de 1,3 %, environ 42 % du bénéfice ; rachats d'actions réguliers. Retenue à la source suisse de 35 %, en partie récupérable.",
+ "acces": "SIX Zurich, en francs suisses. Non éligible au PEA. Retenue suisse sur le dividende.",
+ "sensibilites": {
+  "Cuivre": -1,
+  "Taux d'intérêt": -1,
+  "Dollar": 0,
+  "Centres de données": 2,
+  "Bâtiment": 1,
+  "Réseaux électriques": 2,
+  "Prix de l'énergie": 0,
+  "Droits de douane": -1,
+  "Chine": 1,
+  "Réglementation": 1
+ },
+ "liens": [
+  [
+   "SU.PA",
+   "concurrent"
+  ],
+  [
+   "SIE.DE",
+   "concurrent"
+  ],
+  [
+   "ETN",
+   "concurrent"
+  ],
+  [
+   "ROK",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Résultats par division (électrification, mouvement, automatisme)",
+  "Date de finalisation de Rotork et de la vente de la robotique",
+  "Capitalisation en dollars (cours du franc)",
+  "Marges sur 10 ans",
+  "Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+ ],
+ "sources": [
+  "ABB : résultats du T3 2026 (20 oct. 2026), annonce Rotork (16 juil. 2026)",
+  "Quartr, Reuters via Euronext",
+  "ABB : résultats du T3 2026 (20 oct. 2026)",
+  "Quartr (synthèse de la conférence)",
+  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+ ],
+ "series10": {
+  "unit": "Md$",
+  "note": "Dix exercices civils 2016-2025, en MILLIARDS DE DOLLARS : ABB publie ses comptes en dollars, bien que l'action soit cotée en francs suisses à Zurich. Aucune conversion. Marge = MARGE D'EBITA OPÉRATIONNEL publiée par ABB, une seule définition sur les dix exercices. Résultat net part du groupe, activités abandonnées comprises : 2020 est gonflé par la plus-value sur Power Grids et 2021 par celle sur Dodge. Dividende par action en FRANCS SUISSES, devise différente de celle des comptes (0,94 CHF au titre de 2025, soumis à l'assemblée du 19 mars 2026). DEUX RUPTURES DE BASE, non lissées. Première : à partir de 2017 les comptes sont retraités de la cession de 80,1 % de Power Grids à Hitachi (finalisée le 1er juillet 2020) ; 2017 ressort à 25,20 Md$ retraité contre 34,31 Md$ publié à l'origine, et 2016 n'a JAMAIS été retraité — il reste Power Grids compris. La chute apparente de 33,83 à 25,20 Md$ entre 2016 et 2017 est un changement de périmètre comptable, pas une chute d'activité. Seconde : à partir de 2024 les comptes excluent la Robotique (cession à SoftBank convenue en octobre 2025, présentée en activité abandonnée avec seul 2024 retraité) ; 2024 ressort à 30,58 Md$ contre 32,85 Md$ publié en février 2025, et le recul apparent de 32,24 à 30,58 Md$ entre 2023 et 2024 est là encore un changement de périmètre. La série est comparable sur 2017-2023, puis sur 2024-2025, 2016 restant isolé. Cash-flow libre publié par ABB pour 2016, 2017, 2018, 2023, 2024 et 2025 ; ABB n'en a publié AUCUN de 2019 à 2022, ces quatre valeurs sont calculées par nous (flux d'exploitation des activités poursuivies − achats d'immobilisations) et ne sont donc pas strictement comparables aux autres années.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 33.83,
+    "mop": 12.4,
+    "rn": 1.9,
+    "fcf": 3.07,
+    "div": 0.76
+   },
+   {
+    "y": 2017,
+    "ca": 25.2,
+    "mop": 11.2,
+    "rn": 2.21,
+    "fcf": 2.93,
+    "div": 0.78
+   },
+   {
+    "y": 2018,
+    "ca": 27.66,
+    "mop": 10.9,
+    "rn": 2.17,
+    "fcf": 2.02,
+    "div": 0.8
+   },
+   {
+    "y": 2019,
+    "ca": 27.98,
+    "mop": 11.1,
+    "rn": 1.44,
+    "fcf": 1.14,
+    "div": 0.8
+   },
+   {
+    "y": 2020,
+    "ca": 26.13,
+    "mop": 11.1,
+    "rn": 5.15,
+    "fcf": 1.18,
+    "div": 0.8
+   },
+   {
+    "y": 2021,
+    "ca": 28.95,
+    "mop": 14.2,
+    "rn": 4.55,
+    "fcf": 2.52,
+    "div": 0.82
+   },
+   {
+    "y": 2022,
+    "ca": 29.45,
+    "mop": 15.3,
+    "rn": 2.48,
+    "fcf": 0.57,
+    "div": 0.84
+   },
+   {
+    "y": 2023,
+    "ca": 32.24,
+    "mop": 16.9,
+    "rn": 3.75,
+    "fcf": 3.67,
+    "div": 0.87
+   },
+   {
+    "y": 2024,
+    "ca": 30.58,
+    "mop": 18.2,
+    "rn": 3.94,
+    "fcf": 3.94,
+    "div": 0.9
+   },
+   {
+    "y": 2025,
+    "ca": 33.22,
+    "mop": 19.0,
+    "rn": 4.73,
+    "fcf": 4.57,
+    "div": 0.94
+   }
+  ]
+ },
+ "demande": {
+  "note": "Demande et coût de revient, 2016-2025, en dollars (devise des comptes). DEUX RUPTURES DE BASE, non lissées : 2016 et 2017 sont publiés AVEC Power Grids et 2016 n'a jamais été retraité, de sorte que le saut de marge brute entre 2017 (29,9 %) et 2018 (30,9 %) mesure surtout la sortie du réseau électrique ; à partir de 2024 la Robotique sort et seul 2024 a été retraité — la ligne 2024 retient la base retraitée (39,2 %) pour être comparable à 2025, les chiffres d'origine étant 37,4 % et un carnet d'environ 21,6 Md$. CE QU'ABB NE PUBLIE PAS : aucune décomposition prix/volume — la société va jusqu'à regrouper les deux dans son propre pont de résultat, un seul poste « volume/prix » de +328 M$ face à « opérations » de −107 M$ au 4e trimestre 2025, ce qui met la productivité en NÉGATIF sur ce trimestre. Le discours qualitatif est en revanche hiérarchisé et il est le fait le plus utile du dossier : le prix domine en 2021-2022 (« strong pricing execution » compensant l'inflation), puis « mainly price and leverage on higher volumes » en 2023, puis « operating leverage on higher volumes with additional support from price » en 2024, puis « higher volumes with support from positive pricing » en 2025, et au 3e trimestre 2026 le prix n'est plus qu'« a low single-digit rate ». LE MOTEUR EST DONC PASSÉ DU PRIX AU VOLUME ENTRE 2022 ET 2025. C'est exactement pourquoi la marge brute recule de 60 points de base au 3e trimestre 2026 (40,6 contre 41,2 %) alors que les volumes montent de 14 % : le prix ne couvre plus la totalité de l'inflation des intrants et des droits de douane. mb = marge brute publiée, de 28,8 % en 2016 à 41,1 % en 2025. conc = part du débouché dominant, l'industrie, en % du chiffre d'affaires 2025 (estimation de la direction : industrie 52 %, bâtiments 19 %, services aux collectivités 16 %, transport et infrastructures 14 %) ; aucune part du premier client n'est publiée, et le seuil de 10 % que mentionne la note géographique porte sur des PAYS, pas sur des clients. RÉGIONS, en % du chiffre d'affaires : Amériques de 29 (2018) à 37 (2025), première région dès 2024 ; Asie-Moyen-Orient-Afrique de 34 à 28 ; Europe stable à 34-36. États-Unis de 6 397 M$ (2021) à 9 660 (2025), soit 29 % du groupe. CHINE : baisse en valeur absolue cinq ans de suite, 4 932 M$ (2021) à 3 650 (2025), soit −26 %, alors qu'ABB y produit environ 85 % en local pour local et ne peut donc l'imputer ni au change ni aux douanes — cela ressemble à une perte de marché structurelle, pas à un passage à vide. DIVISIONS ET NATURE DE LA DEMANDE : Électrification 17 357 M$ en 2025 (52 % du groupe, +11 % comparable), portée structurellement par les centres de données et les réseaux, marge d'EBITA opérationnel de 13,3 % en 2019 à 23,5 % en 2025 ; Mouvement 8 247 M$ (25 %, +4 %), hybride, avec une partie courte cycle qui a stagné à 0 % en 2024 puis repart d'une base basse ; Automatisme 8 084 M$ (24 %, +3 %), le segment franchement cyclique, qui vit de carnet (10,1 Md$, davantage que l'Électrification à 9,4) et dont la marge RECULE de 15,1 à 14,0 %. INTRANTS : acier, cuivre, aluminium et pétrole, avec deux aveux constants dans les facteurs de risque — « nous ne couvrons pas entièrement » et le risque d'être « incapable de relever les prix » pour compenser. Chronologie : pénuries et inflation en 2021-2022, coûts salariaux en 2023, retour des matières en 2025 avec « rising copper and silver prices as well as tariffs ». Aucun volume acheté, aucune part des matières dans le coût des ventes, aucune couverture chiffrée. CE QU'ABB ATTRIBUE À SA PROGRESSION DE MARGE, et c'est décevant : la trajectoire est incontestable (marge d'EBITA opérationnel de 11,2 % en 2017 à 19,0 % en 2025 et 20,8 % au 3e trimestre 2026, marge brute +11 points en cinq ans), mais la société ne fournit AUCUNE décomposition quantifiée prix/volume/mix/productivité, ni au Capital Markets Day 2025, ni dans le rapport intégré. La hausse combine donc un effet de périmètre massif — sortie de Power Grids puis de la Robotique, deux activités à marge inférieure —, un rattrapage de prix en 2021-2023 et un levier d'exploitation sur des volumes records. La part de productivité pure n'est PAS démontrée. SATURATION : Électrification sur centres de données et réseaux, aucun signe de saturation (commandes +40 %, carnet 32,3 Md$ en hausse de 37 %, ratio 1,24) mais le carnet n'est livré qu'à 26 % en 2026 et 41 % en 2027, donc le chiffre d'affaires de 2028-2030 dépend de commandes pas encore prises ; bâtiments mûrs et saturés en Europe ; services aux collectivités portés par le renouvellement ; automatisme de procédé en bas de cycle, pas saturé mais pas moteur, marge déjà en recul ; Mouvement courte cycle, plafond atteint sur le cycle précédent ; Robotique, ABB a elle-même tranché en s'en séparant. Chine, seul vrai point de bascule. INTRANCHABLE : la soutenabilité d'une marge brute à 41 %. La demande est démontrée, le prix est démontré jusqu'en 2023 et faible aujourd'hui, mais le coût de revient unitaire n'est publié sous aucune forme. Le recul de 60 points de base au 3e trimestre 2026 avec des volumes en hausse de 14 % est le premier signal que l'inflation mord plus vite que le prix ne suit. Tant qu'ABB ne chiffre pas sa productivité, cette marge doit être lue comme le produit d'un périmètre assaini et d'un pic de volumes, non comme un acquis industriel.",
+  "rows": [
+   {
+    "y": 2016,
+    "org": -1,
+    "px": null,
+    "vol": null,
+    "mb": 28.8,
+    "carnet": 23.0,
+    "bb": 0.99,
+    "conc": null
+   },
+   {
+    "y": 2017,
+    "org": 1,
+    "px": null,
+    "vol": null,
+    "mb": 29.9,
+    "carnet": 22.41,
+    "bb": 0.97,
+    "conc": null
+   },
+   {
+    "y": 2018,
+    "org": 4,
+    "px": null,
+    "vol": null,
+    "mb": 30.9,
+    "carnet": 13.08,
+    "bb": 1.03,
+    "conc": null
+   },
+   {
+    "y": 2019,
+    "org": 1,
+    "px": null,
+    "vol": null,
+    "mb": 31.8,
+    "carnet": 13.32,
+    "bb": 1.02,
+    "conc": null
+   },
+   {
+    "y": 2020,
+    "org": -5,
+    "px": null,
+    "vol": null,
+    "mb": 30.1,
+    "carnet": 14.3,
+    "bb": 1.01,
+    "conc": null
+   },
+   {
+    "y": 2021,
+    "org": 8,
+    "px": null,
+    "vol": null,
+    "mb": 32.7,
+    "carnet": 16.61,
+    "bb": 1.1,
+    "conc": null
+   },
+   {
+    "y": 2022,
+    "org": 12,
+    "px": null,
+    "vol": null,
+    "mb": 33.0,
+    "carnet": 19.87,
+    "bb": 1.15,
+    "conc": null
+   },
+   {
+    "y": 2023,
+    "org": 14,
+    "px": null,
+    "vol": null,
+    "mb": 34.8,
+    "carnet": 21.6,
+    "bb": 1.05,
+    "conc": null
+   },
+   {
+    "y": 2024,
+    "org": 3,
+    "px": null,
+    "vol": null,
+    "mb": 39.2,
+    "carnet": 19.98,
+    "bb": 1.03,
+    "conc": null
+   },
+   {
+    "y": 2025,
+    "org": 7,
+    "px": null,
+    "vol": null,
+    "mb": 41.1,
+    "carnet": 25.28,
+    "bb": 1.11,
+    "conc": 52
+   }
+  ]
+ }
+}
