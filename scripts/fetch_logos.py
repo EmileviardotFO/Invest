@@ -21,6 +21,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -135,14 +136,23 @@ def plain(im):
 
 
 GOOGLE = "https://www.google.com/s2/favicons?domain={d}&sz=128"
+PROVIDERS = [
+    ("google", GOOGLE),
+    ("gstatic", "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&url=https://{d}&size=128"),
+    ("ddg", "https://icons.duckduckgo.com/ip3/{d}.ico"),
+]
 
 
 def google_default_hash():
-    try:
-        data, _ = get(GOOGLE.format(d="domaine-qui-nexiste-pas-invest-outlook.example"))
-        return hashlib.sha1(data).hexdigest()
-    except Exception:
-        return None
+    """Empreinte de la réponse générique de chaque service (domaine inexistant)."""
+    out = {}
+    for src, tpl in PROVIDERS:
+        try:
+            data, _ = get(tpl.format(d="domaine-qui-nexiste-pas-invest-outlook.example"))
+            out[src] = hashlib.sha1(data).hexdigest()
+        except Exception:
+            out[src] = None
+    return out
 
 
 def fetch_one(tk, name, sym, host, gdef):
@@ -170,19 +180,26 @@ def fetch_one(tk, name, sym, host, gdef):
         im = load_image(data)
         if im and min(im.size) >= 48 and not plain(im):
             return src, url, im
-    # À défaut : l'icône relevée par Google sur ce domaine précis (jamais l'icône générique)
-    for attempt in range(3):  # le service de Google limite le débit : on réessaie posément
-        try:
-            data, _ = get(GOOGLE.format(d=host))
-        except Exception:
-            time.sleep(2 + 3 * attempt)
-            continue
-        if gdef and hashlib.sha1(data).hexdigest() == gdef:
-            return None, None, None
-        im = load_image(data)
-        if im and min(im.size) >= 32 and not plain(im):
-            return "google", GOOGLE.format(d=host), im
-        return None, None, None
+    # À défaut : l'icône relevée sur ce domaine précis par Google, son service d'images, puis DuckDuckGo
+    # (jamais l'icône générique : chaque service est comparé à sa réponse pour un domaine qui n'existe pas)
+    for src, tpl in PROVIDERS:
+        for attempt in range(3):  # ces services limitent le débit : on réessaie posément
+            try:
+                data, _ = get(tpl.format(d=host))
+            except urllib.error.HTTPError as e:
+                if e.code == 404:
+                    break
+                time.sleep(2 + 3 * attempt)
+                continue
+            except Exception:
+                time.sleep(2 + 3 * attempt)
+                continue
+            if gdef.get(src) and hashlib.sha1(data).hexdigest() == gdef[src]:
+                break
+            im = load_image(data)
+            if im and min(im.size) >= 32 and not plain(im):
+                return src, tpl.format(d=host), im
+            break
     return None, None, None
 
 
@@ -310,7 +327,7 @@ def main():
         save(im, OUT / f"{fname(tk)}.png")
         return tk, {"domain": host, "status": "ok", "src": src, "url": url, "w": w, "h": h, "name": name, "d": date.today().isoformat()}
 
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(4) as ex:
         for tk, r in ex.map(run, jobs):
             index[tk] = r
     INDEX.write_text(json.dumps(dict(sorted(index.items())), ensure_ascii=False, indent=1), encoding="utf-8")
