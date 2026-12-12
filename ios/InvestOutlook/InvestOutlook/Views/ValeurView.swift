@@ -70,6 +70,7 @@ struct ValeurView: View {
                     FollowMenu(tk: tk)
                 }
                 priceCard(q)
+                CompositionCard(tk: tk)
                 if let a = a { analysisCard(a) }
                 if let all = store.core.analyses[tk], all.count > 1 { historyCard(all) }
                 if let f = fiche, !f["notes"].isNull || !f["series10"].isNull { FullAnalysis(f: f) }

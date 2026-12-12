@@ -244,6 +244,8 @@ struct ProduitView: View {
                     }
                 }
 
+                if let tk = l.ticker, !l.isBond { CompositionCard(tk: tk) }
+
                 if let tk = l.ticker, !l.isBond {
                     NavigationLink(value: Route.value(tk)) {
                         Label("Fiche complète : cours long, chiffres, analyse, presse", systemImage: "arrow.right.circle")

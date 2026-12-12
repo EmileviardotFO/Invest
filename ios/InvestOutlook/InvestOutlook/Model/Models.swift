@@ -148,6 +148,8 @@ struct Core {
     var analyses: [String: [Analysis]] = [:]
     var fiches: [String: String] = [:]
     var charts: Set<String> = []
+    /// Composition des ETF : symbole -> fichier docs/etf/<f>.json (scripts/fetch_holdings.py)
+    var etf: [String: String] = [:]
     var news: [NewsItem] = []
     var newsCats: [(id: String, name: String)] = []
     var logos: Set<String> = []
@@ -189,6 +191,7 @@ struct Core {
         for (tk, a) in j["an"].obj { analyses[tk] = Array(a.arr.map(Analysis.init).enumerated()).sorted { $0.element.d != $1.element.d ? $0.element.d > $1.element.d : $0.offset > $1.offset }.map { $0.element } }
         for (tk, f) in j["fiches"].obj { if let s = f["f"].str { fiches[tk] = s } }
         charts = Set(j["charts"].strings)
+        for (tk, f) in j["etf"].obj { if let s = f.str { etf[tk] = s } }
         news = j["news"].arr.compactMap { n in
             guard let url = n["url"].str, let title = n["title"].str else { return nil }
             return NewsItem(ticker: n["ticker"].str ?? "", date: n["date"].str ?? "", kind: n["kind"].str ?? "Presse",

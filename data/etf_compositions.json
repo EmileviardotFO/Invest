@@ -1,0 +1,23 @@
+{
+ "note": "Compositions relevées à la main sur le site de l'émetteur, datées et sourcées. Elles l'emportent sur Yahoo (scripts/fetch_holdings.py). Clé : symbole Yahoo de l'ETF ou ISIN. w = poids en % de l'actif ; tk = symbole Yahoo de la ligne quand on la suit.",
+ "etf": {
+  "WQTM.DE": {
+   "asof": "2026-12-10",
+   "src": "WisdomTree, fiche du fonds (dix premières lignes)",
+   "n": null,
+   "rows": [
+    {"name": "IonQ", "w": 5.86, "tk": "IONQ"},
+    {"name": "D-Wave Quantum", "w": 5.65, "tk": "QBTS"},
+    {"name": "Quantinuum", "w": 5.07, "tk": "QNT"},
+    {"name": "Rigetti Computing", "w": 4.78, "tk": "RGTI"},
+    {"name": "Infleqtion", "w": 4.03, "tk": "INFQ"},
+    {"name": "IBM", "w": 3.69, "tk": "IBM"},
+    {"name": "Fujitsu", "w": 3.65, "tk": "6702.T"},
+    {"name": "Amazon", "w": 3.03, "tk": "AMZN"},
+    {"name": "Alphabet (A)", "w": 2.95, "tk": "GOOGL"},
+    {"name": "Quantum Computing Inc.", "w": 2.85, "tk": "QUBT"}
+   ],
+   "sectors": [["Technologies de l'information", 81.99], ["Services de communication", 10.6], ["Industrie", 4.38], ["Consommation discrétionnaire", 3.03]]
+  }
+ }
+}

@@ -9,7 +9,7 @@ on:
   # Un changement des catégories de la page Marchés relance la collecte, sans attendre le soir
   push:
     branches: [main]
-    paths: ["data/marches/**", "data/marches.json", "scripts/fetch_market.py", "scripts/fetch_catalogue.py"]
+    paths: ["data/marches/**", "data/marches.json", "data/etf_compositions.json", "scripts/fetch_market.py", "scripts/fetch_catalogue.py", "scripts/fetch_holdings.py"]
 
 concurrency:
   group: update
@@ -36,6 +36,9 @@ jobs:
         continue-on-error: true
       - name: Marchés (catégories)
         run: python scripts/fetch_market.py
+        continue-on-error: true
+      - name: Composition des ETF (au plus une fois tous les 20 jours par fonds)
+        run: python scripts/fetch_holdings.py
         continue-on-error: true
       - name: EUR/USD (BCE)
         run: python scripts/fetch_fx.py

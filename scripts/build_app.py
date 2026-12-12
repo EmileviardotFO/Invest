@@ -85,6 +85,12 @@ def main():
         if F.get("tk"):
             fiches[F["tk"]] = {"f": f.stem, "full": bool(F.get("notes") and F.get("piliers"))}
     charts = sorted(p.stem for p in (DOCS / "charts").glob("*.json"))
+    # Composition des ETF (scripts/fetch_holdings.py) : symbole -> fichier docs/etf/<f>.json, chargé à la demande
+    etf_comp = {}
+    for f in sorted((DOCS / "etf").glob("*.json")) if (DOCS / "etf").exists() else []:
+        E = load(f)
+        if E.get("tk") and E.get("rows"):
+            etf_comp[E["tk"]] = f.stem
 
     news = load(DATA / "news.json", {"items": []})
     items = sorted(news.get("items", []), key=lambda x: (x.get("date", ""), bool(x.get("top"))), reverse=True)[:300]
@@ -117,6 +123,7 @@ def main():
         "an": analyses,
         "fiches": fiches,
         "charts": charts,
+        "etf": etf_comp,
         "news": news_rows,
         "newsCats": news_cats,
         "suivi": {"seuil": suivi.get("seuil"), "seuils": suivi.get("seuils", {}), "tickers": suivi.get("tickers", []),
