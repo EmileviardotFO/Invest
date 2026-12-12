@@ -4,184 +4,400 @@
  "place": "Nasdaq",
  "cur": "USD",
  "date": "2026-12-12",
- "type": "rapide",
- "cours": 268.17,
- "verdict": "à surveiller — la mieux notée des dix : leader scientifique du quantique, trésorerie nette de 139 Md$, 20 fois le résultat d'exploitation, cours 33 % sous son plus haut ; le quantique reste une option, pas une raison d'acheter",
+ "type": "complète",
+ "cours": 268.85,
+ "verdict": "attendre — entreprise de premier rang, mais à 268,85 $ le prix n'est pas une décote : PER hors plus-values d'environ 25, cash-flow libre de 0,6 % et actionnaires dilués pour financer l'IA ; zone d'intérêt vers 230 $ ; le quantique est une option gratuite, pas une raison d'acheter",
  "notes": {
-  "q": 89,
-  "p": 70,
-  "v": 70,
+  "q": 76,
+  "p": 76,
+  "v": 60,
   "conf": "moyenne"
  },
- "eliminatoires": "Aucun.",
- "structurel": "Passager : baisse de 33 % depuis le plus haut de 52 semaines (402,62 $) sans dégradation de l'activité visible dans les comptes ; le capex de l'IA absorbe le cash-flow libre.",
- "these": "Recherche, publicité, YouTube, cloud. Google Quantum AI est l'auteur des démonstrations les plus citées (Sycamore 2019, puce Willow). 20,1 fois le résultat d'exploitation, au niveau de sa médiane de dix ans (19,9) ; PER de 14 flatté par des plus-values latentes sur participations ; cash-flow libre réduit à 0,6 % de la capitalisation par le capex.",
- "histoire": "Fondée en 1998 par Larry Page et Sergey Brin, cotée en 2004, holding Alphabet créée en 2015. Sundar Pichai directeur général.",
+ "eliminatoires": "Aucun. Pas de risque de refinancement (trésorerie nette de 138,7 Md$), pas d'anomalie comptable ; la qualité des bénéfices est brouillée par les participations mais c'est publié.",
+ "structurel": "Mixte — l'activité est passagèrement mal jugée (CA +25 %, cloud +103 %, marge en hausse), mais le changement de modèle financier est structurel : capex à 34 % du CA, cash-flow libre négatif, fin des rachats et émissions d'actions.",
+ "these": "Le seul groupe qui possède tous les étages de l'IA (puces, modèles, cloud, distribution) et dont le cloud a doublé en un an. Mais l'action ne coûte pas 14 fois les bénéfices : hors plus-values sur SpaceX et Anthropic, c'est environ 25 fois, avec un cash-flow libre de 0,6 % et des actionnaires dilués. Le quantique (leader scientifique, premier contrat MIT) ne pèse rien dans les comptes.",
+ "histoire": "Fondée en 1998 par Larry Page et Sergey Brin, cotée en 2004, holding Alphabet créée en 2015 ; Sundar Pichai directeur général. Google Quantum AI créé en 2012 (Hartmut Neven). Rachats : YouTube (2006), Android (2005), DoubleClick (2008). 2026 : introduction en bourse de SpaceX (12 juin), augmentation de capital de 90 Md$ dont 10 Md$ souscrits par Berkshire Hathaway (juin). Fondateurs majoritaires en droits de vote (actions B).",
  "piliers": [
   {
    "id": "02",
    "nom": "Positionnement stratégique",
    "note": 5,
-   "conf": "faible",
+   "conf": "élevée",
    "pour": [
-    "Leader en recherche, cloud et IA",
-    "Puces maison (TPU)"
+    "Présent à tous les étages de l'IA : puces maison (TPU, vendues aussi en systèmes au T3 2026), modèles Gemini, cloud, distribution (Recherche, Android, Chrome, YouTube)",
+    "Seul hyperscaler qui ne dépend pas de Nvidia pour l'essentiel de son calcul"
    ],
    "contre": [
-    "Recherche en ligne menacée par l'IA conversationnelle"
+    "Dépendance au capex : 160 Md$ sur douze mois pour tenir le rang",
+    "La porte d'entrée (la recherche) est contestée par les assistants IA concurrents"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Cloud +103 % au T3 2026 (30,7 Md$), carnet de 561 Md$ dont 55 % à réaliser sous 24 mois",
+    "Aucun client > 10 % ; publicité mondiale en croissance, recherche +12 %"
+   ],
+   "contre": [
+    "Publicité encore environ 64 % du CA (82,0 / 127,6 Md$ au T3)",
+    "Carnet cloud concentré sur quelques grands contrats d'IA (Anthropic notamment) : part exacte non publiée"
    ]
   },
   {
    "id": "04",
    "nom": "Avantage concurrentiel",
-   "note": 4.5,
-   "conf": "faible",
+   "note": 4,
+   "conf": "moyenne",
    "pour": [
-    "Échelle, données, recherche quantique de premier rang"
+    "Marge d'exploitation 33 % sur douze mois, marge du cloud 36 % au T3 (contre 24 % un an plus tôt)",
+    "Gemini 4 en tête des classements de modèles fin octobre 2026 ; 1 milliard d'utilisateurs de l'application Gemini"
    ],
    "contre": [
-    "Procédures antitrust"
+    "Le mode IA de la recherche se monétise moins bien que la recherche classique (direction, 28 oct. 2026) : l'avantage se transforme, il ne s'agrandit pas",
+    "Modèles concurrents moins chers (septembre 2026) : pression sur les prix d'inférence"
    ]
   },
   {
    "id": "05",
    "nom": "Qualité du modèle économique",
-   "note": 4,
-   "conf": "faible",
+   "note": 3.5,
+   "conf": "moyenne",
    "pour": [
-    "Publicité et cloud récurrents, marge d'exploitation de 33 %"
+    "Revenus récurrents (publicité au fil de l'eau, abonnements, cloud sous contrat) ; carnet cloud = plus d'un an de CA",
+    "Pouvoir de prix intact dans la recherche (CA +12 % malgré le mode IA)"
    ],
    "contre": [
-    "Capex très élevé"
+    "Intensité capitalistique devenue lourde : capex = 34 % du CA sur douze mois, 89 % du cash d'exploitation",
+    "Cash-flow libre négatif deux trimestres de suite (−5,9 puis −9,1 Md$) ; capex 2027 « en hausse significative »"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Exécution du cloud au-delà des attentes (marges promises tenues)",
+    "Discipline de coûts : marge d'exploitation en hausse malgré l'amortissement"
+   ],
+   "contre": [
+    "Capex 2026 relevé deux fois (175-185 puis 195-205 Md$) ; fin des rachats et augmentation de capital de 90 Md$ en juin, revirement non annoncé un an plus tôt",
+    "Actions B à vote multiple : les fondateurs gardent le contrôle ; pas de prévision de résultat publiée"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Croissance entièrement organique : +25 % au T3 2026, 13e trimestre de suite à deux chiffres",
+    "Résultat d'exploitation +30 % au T3, plus vite que le CA"
+   ],
+   "contre": [
+    "Bénéfice par action brouillé par les participations (+6,26 $ au T2, −0,55 $ au T3)",
+    "Dilution nouvelle (émissions d'actions) au lieu de la réduction historique du nombre d'actions"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 4.5,
+   "conf": "moyenne",
+   "pour": [
+    "ROIC calculé de 24 % contre un coût du capital de 8,5 %",
+    "Marge d'exploitation 33,3 % sur douze mois contre 31 % en moyenne sur 3 ans"
+   ],
+   "contre": [
+    "Conversion du résultat en cash : 15 % du résultat d'exploitation après impôt, 8 % du résultat publié",
+    "Amortissements en forte hausse à venir (direction, février et octobre 2026)"
    ]
   },
   {
    "id": "09",
    "nom": "Santé financière et comptable",
-   "note": 4.5,
+   "note": 3.5,
    "conf": "moyenne",
    "pour": [
-    "Trésorerie nette de 139 Md$"
+    "Trésorerie nette de 138,7 Md$ au 30 sept. 2026 ; dette nette / EBITDA négative",
+    "Aucun risque de refinancement"
    ],
    "contre": [
-    "Cash-flow libre comprimé"
+    "Une partie des 265 Md$ de placements est sans doute la participation SpaceX, volatile (à vérifier)",
+    "Résultat net gonflé par 127 Md$ de « autres produits » sur neuf mois ; dette brute portée à 125 Md$ ; émissions d'actions"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Paris d'investissement exceptionnels : SpaceX (94 Md$ au 30 juin 2026, 4,9 %) et Anthropic",
+    "Actions émises en juin vers 350 $, bien au-dessus du cours actuel : opération favorable aux actionnaires existants"
+   ],
+   "contre": [
+    "Rachats : 0 $ sur neuf mois 2026 contre 39,8 Md$ un an plus tôt ; dividende = 54 % d'un cash-flow libre devenu faible",
+    "Rendement du capex de l'IA pas encore démontré par le cash"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "TPU, Gemini, Waymo ; quantique : démonstrations de référence (Willow, avantage vérifiable oct. 2025, culture d'états magiques oct. 2026)",
+    "Premier contrat commercial quantique (MIT, 9 déc. 2026)"
+   ],
+   "contre": [
+    "Retard signalé de Gemini 3.5 Pro en 2026 (codage) : l'avance n'est pas acquise",
+    "R&D massive sans visibilité sur la rentabilité des nouveaux paris"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Pas de démantèlement : recherche (sept. 2025) et ad tech (sept. 2026) réglés par des mesures de comportement",
+    "Diversification cloud / publicité"
+   ],
+   "contre": [
+    "Appels en cours, procédures en Europe et des États ; moniteur antitrust dans l'ad tech",
+    "Substitution de la recherche par les assistants IA ; dépendance au cycle d'investissement de l'IA"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Objectifs d'analystes 394-402 $ (moyenne, début déc. 2026, opinions), très au-dessus du cours",
+    "Croissance implicite du cours modérée si le capex se normalise"
+   ],
+   "contre": [
+    "Résultats du T3 sous le consensus (BPA ajusté 2,67 $ contre 3,02 $) : révisions probablement à la baisse (à vérifier)",
+    "Sensibilité forte au sentiment sur l'IA (25 nov., 10 déc. 2026)"
    ]
   },
   {
    "id": "14",
    "nom": "Valorisation",
-   "note": 3.5,
+   "note": 3,
    "conf": "moyenne",
    "pour": [
-    "VE / résultat d'exploitation de 20,1, au niveau de sa médiane historique"
+    "VE / résultat d'exploitation 20,2, au niveau de sa médiane de 10 ans (19,9) et sous Amazon (26,8)",
+    "PER publié de 14"
    ],
    "contre": [
-    "Cash-flow libre de 0,6 %"
+    "PER hors plus-values d'environ 25, au-dessus de sa médiane de 10 ans (23,5) : pas de décote réelle",
+    "Rendement du cash-flow libre de 0,6 %"
    ]
   },
   {
    "id": "15",
    "nom": "Scénarios et décision",
-   "note": 3.5,
+   "note": 3,
    "conf": "faible",
    "pour": [
-    "Baisse de 33 % qui ouvre un rendement correct si l'activité tient"
+    "Asymétrie favorable à 5 ans (3,7) : la qualité limite le risque de perte permanente",
+    "Baisse de 33 % sans dégradation des ventes"
    ],
    "contre": [
-    "Risque réglementaire"
+    "Espérance calculée de 6,5 % par an, sous le seuil de 10 %",
+    "Le rebond suppose que le capex rapporte, ce qui ne se verra pas avant 2027-2028"
    ]
   }
  ],
  "calculs": [
   [
    "Capitalisation",
-   "3 297 Md$",
-   "268,17 $ (clôture du 11 décembre 2026, pipeline) × actions de la page de garde."
+   "3 305 Md$",
+   "268,85 $ (clôture du 11 déc. 2026) × 12 294 M d'actions A, B et C au 30 sept. 2026 (communiqué T3). Hors 19,3 Md$ d'actions de préférence obligatoirement convertibles."
   ],
   [
    "Trésorerie nette",
    "138,7 Md$",
-   "265 098 M$ de trésorerie et placements − 126 431 M$ de dette (comptes SEC)."
+   "265 098 M$ de trésorerie et placements − 126 431 M$ de dette (comptes au 30 sept. 2026). Une partie des placements serait la participation SpaceX (à vérifier)."
   ],
   [
-   "VE / résultat d'exploitation",
-   "20,1 ×",
-   "3 158 Md$ / résultat d'exploitation sur douze mois (EBIT)."
+   "Résultat d'exploitation sur douze mois",
+   "157,0 Md$",
+   "121 042 M$ (neuf mois 2026) + 35 930 M$ (T4 2025). CA sur douze mois : 357 269 + 113 828 = 471 097 M$, marge 33,3 %."
   ],
   [
-   "PER",
+   "VE / résultat d'exploitation (EBIT)",
+   "20,2 ×",
+   "(3 305 − 138,7) / 157,0. 20,3 × en comptant les actions de préférence. Médiane de 10 ans : 19,9."
+  ],
+  [
+   "PER publié",
    "14,0 ×",
-   "Bénéfice publié sur douze mois, gonflé par des gains sur participations (marge nette 50 % contre 33,3 % de marge d'exploitation) : non représentatif."
+   "268,85 / 19,15 $ (BPA dilué : 16,33 $ sur neuf mois 2026 + 2,82 $ au T4 2025). Gonflé par 127,5 Md$ d'« autres produits » sur neuf mois (SpaceX, Anthropic)."
+  ],
+  [
+   "PER hors plus-values (estimation)",
+   "≈ 25,4 ×",
+   "Résultat d'exploitation 157,0 Md$ × (1 − 17 % d'impôt supposé) = 130,3 Md$, soit 10,60 $ par action. Médiane de 10 ans du PER : 23,5."
   ],
   [
    "Rendement du cash-flow libre",
    "0,6 %",
-   "Pipeline, comptes SEC."
+   "19 747 M$ sur douze mois (cash d'exploitation 179 551 − capex 159 804, communiqué T3) / 3 305 Md$."
+  ],
+  [
+   "Conversion en cash",
+   "8 % (15 % hors plus-values)",
+   "19,7 / 235,7 Md$ de résultat publié ; 19,7 / 130,3 Md$ de résultat d'exploitation après impôt."
+  ],
+  [
+   "ROIC − coût du capital",
+   "+15,7 points",
+   "130,3 / (677,5 de capitaux propres − 138,7 de trésorerie nette) = 24,2 % ; coût du capital 8,5 %. Capitaux propres gonflés par les plus-values latentes."
+  ],
+  [
+   "Croissance implicite du cours",
+   "7,4 %/an",
+   "8 % − 0,6 % de rendement du cash-flow libre. Peu parlant tant que le capex absorbe le cash."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "6,5 %/an",
+   "Favorable 30 % : BPA hors plus-values +15 %/an, PER 25 → +15,0 %/an. Central 45 % : +10 %/an, PER 22 → +7,5 %/an. Défavorable 25 % : +3 %/an, PER 16 → −5,5 %/an. Dividende 0,33 % compris."
+  ],
+  [
+   "Asymétrie",
+   "3,7 à 5 ans ; 1,7 à 12 mois",
+   "5 ans : +98 % (533 $) contre −27 % (197 $). 12 mois : +34 % (360 $) contre −20 % (215 $)."
+  ],
+  [
+   "Croissance du CA sur 3 ans",
+   "12,5 %/an (exercices) ; 16,6 %/an (douze mois)",
+   "402,8 / 282,8 Md$ (2025 / 2022) ; 471,1 / 297,1 Md$ (douze mois à sept. 2026 / sept. 2023)."
   ]
  ],
  "scen12": [
   {
    "n": "favorable",
-   "p": 35,
-   "t": "Cloud et IA rassurent : 320-360 $."
+   "p": 30,
+   "t": "T4 rassurant (cash-flow libre de nouveau positif, recherche réaccélère), capex 2027 accueilli comme rentable : 330-380 $."
   },
   {
    "n": "central",
    "p": 45,
-   "t": "250-310 $."
+   "t": "Cloud fort, recherche vers +10 %, cash-flow libre proche de zéro : 250-310 $."
   },
   {
    "n": "défavorable",
-   "p": 20,
-   "t": "Décision antitrust défavorable : 210-240 $."
+   "p": 25,
+   "t": "Capex 2027 au-delà de 250 Md$, recherche sous +8 %, nouvelles émissions d'actions, sentiment IA dégradé : 200-230 $."
   }
  ],
  "scen5": [
   {
    "n": "favorable",
-   "p": 35,
-   "t": "IA monétisée, quantique devenu une offre cloud."
+   "p": 30,
+   "t": "Le capex rapporte : cloud > 200 Md$ de CA, BPA hors plus-values +15 %/an, rachats repris ; environ 530 $ en 2031 (+15 %/an)."
   },
   {
    "n": "central",
    "p": 45,
-   "t": "Rendement de 8-11 % par an."
+   "t": "BPA +10 %/an, multiple ramené à 22 : environ 375 $ (+7,5 %/an)."
   },
   {
    "n": "défavorable",
-   "p": 20,
-   "t": "Recherche érodée par l'IA."
+   "p": 25,
+   "t": "Surinvestissement et recherche érodée : BPA +3 %/an, PER 16 : environ 200 $ (−5,5 %/an)."
   }
  ],
  "risques": [
-  "Érosion de la recherche par l'IA conversationnelle.",
-  "Antitrust.",
-  "Capex."
+  "Surinvestissement dans l'IA : capex qui ne rapporte pas assez, amortissements qui écrasent les marges (perte permanente possible).",
+  "Érosion de la recherche : le mode IA se monétise moins bien, les assistants concurrents captent les requêtes.",
+  "Dilution : programme d'émission à guichet ouvert de 40 Md$ (12,4 Md$ utilisés au T3) et actions de préférence convertibles.",
+  "Volatilité comptable des participations (SpaceX, Anthropic) : pertes possibles comme au T3 (−8,7 Md$).",
+  "Antitrust : appels sur la recherche et l'ad tech, Europe ; mesures de comportement qui peuvent réduire les marges."
  ],
- "changer": "Vers le haut : cash-flow libre en hausse. Vers le bas : recul des revenus de la recherche.",
+ "changer": "Vers le haut : cash-flow libre de nouveau positif sur un trimestre, recherche au-dessus de +12 %, reprise des rachats, ou cours vers 230 $ à fondamentaux inchangés. Vers le bas : capex 2027 supérieur à 250 Md$ sans accélération du cloud, croissance de la recherche sous +8 %, marge du cloud en recul, nouvelle émission d'actions.",
  "faits": [
   {
-   "d": "2026",
-   "t": "Puce quantique Willow et travaux de correction d'erreurs (Google Quantum AI)."
+   "d": "2026-02-04",
+   "t": "Résultats 2025 : CA 402,8 Md$ (+15 %), résultat d'exploitation 129,0 Md$, cash-flow libre 73,3 Md$ ; capex 2026 annoncé à 175-185 Md$."
+  },
+  {
+   "d": "2026-03-24",
+   "t": "Google Quantum AI ajoute les atomes neutres aux supraconducteurs (QuEra, société du portefeuille)."
+  },
+  {
+   "d": "2026-03-25",
+   "t": "Google fixe à 2029 sa migration vers la cryptographie post-quantique."
+  },
+  {
+   "d": "2026-06-02",
+   "t": "Augmentation de capital : 80 Md$ annoncés, portée à 90 Md$ (dont 10 Md$ de Berkshire à environ 350 $ et 19,3 Md$ d'actions de préférence convertibles)."
+  },
+  {
+   "d": "2026-07-22",
+   "t": "T2 : bénéfice net de 112,1 Md$ dont 77,1 Md$ de plus-values après impôt sur SpaceX et Anthropic."
+  },
+  {
+   "d": "2026-09-02",
+   "t": "Ad tech : pas de vente d'AdX, mesures de comportement et moniteur ; Google fait appel."
+  },
+  {
+   "d": "2026-10-15",
+   "t": "Culture d'états magiques sur Willow (Science) : erreurs divisées par 40, fidélité logique 99,99 %."
+  },
+  {
+   "d": "2026-10-28",
+   "t": "T3 : CA 127,6 Md$ (+25 %), cloud +103 %, recherche +12 %, cash-flow libre −9,1 Md$ ; capex 2027 « en hausse significative »."
+  },
+  {
+   "d": "2026-10-29",
+   "t": "Cours −12,6 %, plus forte baisse après résultats de son histoire (283,82 $)."
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Premier contrat commercial de Google Quantum AI : ordinateur quantique sur site au MIT, installation en 2027."
   }
  ],
  "dates": [
   {
+   "d": "2026-12-14",
+   "t": "Versement du dividende de 0,22 $"
+  },
+  {
    "d": "2027-02",
-   "t": "Résultats du 4e trimestre (date à confirmer)"
+   "t": "Résultats du T4 et de 2026, capex 2027 chiffré (date à confirmer)"
+  },
+  {
+   "d": "2027",
+   "t": "Installation du système quantique au MIT ; décisions d'appel antitrust"
   }
  ],
- "niveaux": "268,17 $ le 11 décembre 2026 ; plus haut de 52 semaines 402,62 $ (−33 %).",
- "dividende": "Dividende trimestriel modeste (rendement d'environ 0,3 %, à vérifier) ; rachats d'actions importants.",
- "acces": "Cotée à New York en dollars : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "niveaux": "268,85 $ le 11 déc. 2026 ; plus bas de 52 semaines 264,22 $ (nov. 2026) ; 230 $ = VE / EBIT d'environ 17,5 et PER hors plus-values d'environ 22, zone d'intérêt ; 330 $ = au-dessus, la marge de sécurité disparaît ; plus haut 402,62 $ (13 mai 2026).",
+ "dividende": "Versé depuis 2024 ; 0,22 $ par trimestre (déclaré en oct. 2026), soit 0,88 $ par an et 0,33 % de rendement. 10,7 Md$ versés sur douze mois = 54 % du cash-flow libre. Rachats arrêtés en 2026 (0 $ sur neuf mois). Retenue à la source américaine 15 % avec le formulaire W-8BEN.",
+ "acces": "Nasdaq, en dollars : non éligible au PEA, compte-titres. GOOGL = actions A avec droit de vote, GOOG = actions C sans droit de vote (même économie). Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
  "sensibilites": {
   "IA et calcul hybride": 1,
+  "annonces des grands groupes": 1,
+  "avancées scientifiques publiées": 1,
+  "cryptographie post-quantique": 1,
   "appétit pour le risque et taux": -1,
-  "réglementation": -1
+  "dilution": -1,
+  "budgets publics américains": 0,
+  "contrôle des exportations": 0,
+  "dollar": -1,
+  "concurrence entre modalités": 0
  },
  "liens": [
   [
-   "IBM",
+   "MSFT",
    "concurrent"
   ],
   [
@@ -189,18 +405,133 @@
    "concurrent"
   ],
   [
+   "META",
+   "concurrent"
+  ],
+  [
+   "IBM",
+   "concurrent"
+  ],
+  [
+   "NVDA",
+   "fournisseur"
+  ],
+  [
    "IONQ",
-   "distributeur"
+   "concurrent"
+  ],
+  [
+   "QNT",
+   "concurrent"
   ]
  ],
  "averifier": [
-  "Montant des gains latents sur participations",
-  "Montant du dividende"
+  "Part de la participation SpaceX dans les 208,8 Md$ de placements au 30 sept. 2026",
+  "Dette à court terme exacte (126 431 M$ total retenu contre 125 102 M$ à long terme)",
+  "Autres produits du T4 2025 (pour un PER hors plus-values exact) et taux d'impôt effectif",
+  "Sens des révisions du consensus après le T3",
+  "Budget de Google Quantum AI (non publié) et montant du contrat MIT",
+  "Multiples de Microsoft et Meta calculés sur leurs comptes (seules les sources de presse ont été lues)"
  ],
  "sources": [
-  "Comptes SEC et cours (pipeline Invest Outlook, 11 décembre 2026)"
+  "Alphabet, communiqué du T3 2026 (formulaire 8-K, SEC, 28 oct. 2026)",
+  "Alphabet, résultats du T4 2025 (4 févr. 2026)",
+  "Bloomberg et Cleary Gottlieb sur l'augmentation de capital (2-4 juin 2026)",
+  "Fortune et Associated Press sur le T2 2026 (22 juil. 2026)",
+  "Reuters via presse, CNBC sur le T3 et le capex 2027 (28-29 oct. 2026)",
+  "Bloomberg Law, National Law Review sur l'ad tech (2 et 17 sept. 2026)",
+  "Blog Google : Willow (9 déc. 2024), avantage vérifiable (22 oct. 2025), atomes neutres (24 mars 2026), cryptographie 2029 (25 mars 2026), états magiques (15 oct. 2026), MIT (9 déc. 2026)",
+  "Microsoft (28 oct. 2026), Meta (21 oct. 2026), Amazon (29 oct. 2026) : communiqués du T3",
+  "Cours : pipeline Invest Outlook (11 déc. 2026)"
  ],
- "depuis_la_derniere_fiche": "Première fiche.",
- "depuis": "Première fiche.",
- "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+ "note_methode": "Analyse complète sur les 15 piliers (référentiel methode/04), couches sectorielles logiciels-ia (maillon hyperscalers) et informatique-quantique (Alphabet noté sur son métier principal, le quantique comme option). Notes non comparables à la passe rapide du matin, renormalisée sur six piliers.",
+ "quantique": {
+  "resume": "Leader scientifique, poids économique nul aujourd'hui. Valeur pour l'actionnaire : une option incluse gratuitement, un atout pour le cloud et une avance en cryptographie post-quantique.",
+  "jalons": [
+   [
+    "2019",
+    "M1 : calcul « au-delà du classique » (Sycamore, 53 qubits)",
+    "fait"
+   ],
+   [
+    "2023",
+    "M2 : prototype de qubit logique",
+    "fait"
+   ],
+   [
+    "déc. 2024",
+    "Willow (105 qubits) : correction d'erreurs sous le seuil",
+    "fait"
+   ],
+   [
+    "oct. 2025",
+    "Premier avantage quantique vérifiable (Quantum Echoes)",
+    "fait"
+   ],
+   [
+    "oct. 2026",
+    "Culture d'états magiques : erreurs ÷ 40, fidélité logique 99,99 %",
+    "fait"
+   ],
+   [
+    "en cours",
+    "M3 : qubit logique à longue durée de vie (1 erreur pour 1 million d'étapes)",
+    "non annoncé"
+   ],
+   [
+    "2027-2028",
+    "Système sur site au MIT (installation 2027, laboratoire 2028)",
+    "à suivre"
+   ],
+   [
+    "M6",
+    "Ordinateur corrigé d'erreurs à environ 1 million de qubits physiques",
+    "sans date publiée"
+   ]
+  ],
+  "chiffres": "Willow : portes à un qubit 99,97 %, à deux qubits 99,88 %, lecture 99,5 % (oct. 2025). Estimation Google : RSA-2048 cassable avec moins d'un million de qubits bruités (mai 2025), d'où une migration post-quantique fixée à 2029 (mars 2026).",
+  "comparaison": "IBM vise Starling (machine tolérante aux fautes) en 2029 ; Quantinuum Sol en 2027 et Apollo en 2029, a fait tourner un calcul tolérant aux fautes sur Helios (98 qubits) le 2 déc. 2026. Google ne publie pas de date pour sa machine finale : avance sur la qualité des qubits, retard sur la commercialisation (premier contrat seulement en déc. 2026, pas d'offre cloud publique).",
+  "poids": "Aucun chiffre d'affaires quantique publié. Même un marché quantique de 10 Md$ en 2035 pèserait moins de 2 % du CA actuel d'Alphabet. Le cours n'intègre rien pour le quantique : c'est une option gratuite, à l'inverse des pure-players valorisés sur leur chiffre d'affaires futur.",
+  "pour_le_portefeuille": "Pour s'exposer au quantique, Alphabet est la ligne la moins risquée de WQTM, mais elle ne réagira presque pas à une percée quantique : elle bouge avec la publicité, le cloud et le capex. À ne pas acheter pour le quantique.",
+  "signaux": "Annonce du jalon M3 ; offre quantique dans Google Cloud ; chiffre d'affaires ou budget quantique publié ; deuxième client sur site ; preuve d'une application chimie ou matériaux utile."
+ },
+ "pairs": {
+  "note": "Maillon internet / hyperscalers, comptes du trimestre clos le 30 sept. 2026. Multiples des pairs : seul Amazon est calculé par nous (fiche du 12 déc.) ; Microsoft et Meta à vérifier.",
+  "rows": [
+   {
+    "tk": "GOOGL",
+    "cap": 3305,
+    "crois": 25,
+    "marge": 31.8,
+    "fcf": "0,6 % (12 mois)",
+    "mult": "VE/EBIT 20,2"
+   },
+   {
+    "tk": "MSFT",
+    "cap": 3500,
+    "crois": 19,
+    "marge": 49.7,
+    "fcf": "à vérifier",
+    "mult": "PER ≈ 25 (presse, à vérifier)"
+   },
+   {
+    "tk": "AMZN",
+    "cap": 2734,
+    "crois": 12,
+    "marge": 13.9,
+    "fcf": "−1,7 % (12 mois)",
+    "mult": "VE/EBIT 26,8"
+   },
+   {
+    "tk": "META",
+    "cap": 1440,
+    "crois": 26,
+    "marge": 20.1,
+    "fcf": "négatif au T3",
+    "mult": "à vérifier"
+   }
+  ]
+ },
+ "depuis_la_derniere_fiche": "Passe rapide du matin (même jour, cours 268,17 $) remplacée par une analyse complète à 268,85 $. Notes non comparables (6 piliers renormalisés le matin). Corrections : le PER de 14 masque un PER d'environ 25 hors plus-values, au-dessus de la médiane de 10 ans (23,5) — la décote du radar est illusoire ; 09 passe de 4,5 à 3,5 (cash-flow libre négatif deux trimestres, dette portée à 125 Md$) ; 05 de 4 à 3,5 (capex = 34 % du CA) ; 14 de 3,5 à 3 ; 15 de 3,5 à 3 (espérance 6,5 %/an). Oubli corrigé : rachats arrêtés et 90 Md$ d'actions émises en 2026. Nouveau : contrat quantique MIT (9 déc.). Verdict : de « à surveiller » à « attendre », zone d'intérêt vers 230 $.",
+ "depuis": "Passe rapide du matin (même jour, cours 268,17 $) remplacée par une analyse complète à 268,85 $. Notes non comparables (6 piliers renormalisés le matin). Corrections : le PER de 14 masque un PER d'environ 25 hors plus-values, au-dessus de la médiane de 10 ans (23,5) — la décote du radar est illusoire ; 09 passe de 4,5 à 3,5 (cash-flow libre négatif deux trimestres, dette portée à 125 Md$) ; 05 de 4 à 3,5 (capex = 34 % du CA) ; 14 de 3,5 à 3 ; 15 de 3,5 à 3 (espérance 6,5 %/an). Oubli corrigé : rachats arrêtés et 90 Md$ d'actions émises en 2026. Nouveau : contrat quantique MIT (9 déc.). Verdict : de « à surveiller » à « attendre », zone d'intérêt vers 230 $."
 }
