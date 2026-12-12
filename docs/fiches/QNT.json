@@ -1,0 +1,236 @@
+{
+ "tk": "QNT",
+ "name": "Quantinuum Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "rapide",
+ "cours": 51.52,
+ "verdict": "à surveiller — la meilleure technologie et le meilleur bilan des pure-players, au prix le plus élevé : environ 360 fois les ventes prévues en 2026",
+ "notes": {
+  "q": 69,
+  "p": 40,
+  "v": 10,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun : 1,94 Md$ de trésorerie au 30 septembre 2026, dette de 33 M$, environ 6,7 années de trésorerie. Réserve de gouvernance : structure à deux catégories d'actions (Up-C), Honeywell garde environ 49 % des droits de vote.",
+ "structurel": "Passager pour la hausse de 65 % de début décembre (avis de la NSA, présentation à la conférence UBS, record de décodage en temps réel) ; le fond reste un chiffre d'affaires de 31-34 M$ attendu en 2026 pour plus de 13 Md$ de capitalisation.",
+ "these": "Issue du rapprochement en 2021 de la division quantique de Honeywell et de Cambridge Quantum. Ions piégés, records de fidélité et de tolérance aux fautes, machine Helios en service, Sol prévue au 2e semestre 2027 et Apollo (tolérante aux fautes) en 2029. Entrée en bourse en juin 2026 (1,68 Md$ levés). Ventes 2026 prévues à 31-34 M$, commandes de plus de 120 M$. Valeur d'entreprise de 11,7 Md$ : 359 fois la prévision de ventes.",
+ "histoire": "Créée en novembre 2021 par la fusion de Honeywell Quantum Solutions et de Cambridge Quantum Computing (Royaume-Uni). Siège à Broomfield (Colorado). Introduction au Nasdaq le 4 juin 2026 à 60 $ (28 millions d'actions, 1,68 Md$). Honeywell reste actionnaire de contrôle (environ 49 % des droits de vote). Président-directeur général : Rajeeb Hazra.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Adossée à Honeywell (fabrication, aéronautique) et partenaire de GlobalFoundries et Infineon",
+    "Seule société à ions piégés retenue pour une aide CHIPS",
+    "Plateforme logicielle Nexus utilisée par 215 organisations"
+   ],
+   "contre": [
+    "Même technologie qu'IonQ",
+    "Machines encore expérimentales"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Records de fidélité et de qubits logiques publiés en 2026",
+    "Plus gros contrat cloud de son histoire signé avec une grande banque",
+    "Feuille de route publique jusqu'à 2029 tenue jusqu'ici"
+   ],
+   "contre": [
+    "Avance technique non encore traduite en ventes",
+    "Concurrence d'IBM et de Google, mieux financés"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Commandes 2026 attendues au-delà de 120 M$",
+    "Marge brute ajustée de 74,6 %"
+   ],
+   "contre": [
+    "Ventes de 9,1 M$ au 3e trimestre",
+    "Perte d'EBITDA ajusté de 80 M$ par trimestre"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "1 936 M$ de trésorerie, 33 M$ de dette",
+    "Environ 6,7 années de trésorerie au rythme de 2026"
+   ],
+   "contre": [
+    "Structure Up-C qui complique la lecture du résultat",
+    "Consommation de cash libre de 290 M$ sur douze mois"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 0.5,
+   "conf": "moyenne",
+   "pour": [
+    "Une partie de la prime paie la meilleure technologie"
+   ],
+   "contre": [
+    "359 fois la prévision de ventes 2026",
+    "Capitalisation égale à 7 fois la trésorerie"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Si Sol et Apollo arrivent à l'heure, c'est la mieux placée"
+   ],
+   "contre": [
+    "Le prix suppose déjà la réussite",
+    "Volatilité : cours entre 27 et 87 $ depuis l'introduction"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "13,57 Md$",
+   "51,52 $ (clôture du 11 décembre 2026, Investing.com, à confirmer) × 263,31 millions d'actions A et B (36,9 + 226,4 millions au 13 août 2026, 10-Q)."
+  ],
+  [
+   "Valeur d'entreprise",
+   "11 662 M$",
+   "Capitalisation + 32,65 M$ de dette − 1 936,1 M$ de trésorerie (30 septembre 2026)."
+  ],
+  [
+   "VE / ventes",
+   "359 × la prévision 2026",
+   "Prévision de la société : 31-34 M$ (milieu 32,5 M$)."
+  ],
+  [
+   "Années de trésorerie",
+   "≈ 6,7 ans",
+   "1 936 M$ / 290 M$ de cash-flow libre négatif sur douze mois."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Assemblage de Sol tenu au 1er trimestre 2027, prévision 2027 confirmée à plus du double de 2026 : 65-80 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Avancées techniques sans effet sur les ventes : 38-60 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Fin du blocage des actions des anciens actionnaires, ventes massives : 27-35 $ (plus bas depuis l'introduction : 27,11 $)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Premier ordinateur tolérant aux fautes commercial (Apollo 2029), ventes au-delà de 1 Md$ : forte hausse."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "Leader technique, ventes de quelques centaines de millions, toujours déficitaire."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Retard d'Apollo ou victoire d'une autre technologie : perte de plus de 60 %."
+  }
+ ],
+ "risques": [
+  "Prix qui suppose la réussite : toute dérive de la feuille de route coûte cher.",
+  "Contrôle d'Honeywell : intérêts d'un actionnaire majoritaire.",
+  "Concurrence d'IBM et Google.",
+  "Ventes d'actions des anciens actionnaires."
+ ],
+ "changer": "Vers le haut : ventes trimestrielles au-delà de 20 M$ ; Sol livrée à l'heure. Vers le bas : glissement de la feuille de route ; commandes 2026 sous 120 M$.",
+ "faits": [
+  {
+   "d": "2026-06-04",
+   "t": "Introduction au Nasdaq à 60 $ (1,68 Md$ levés)."
+  },
+  {
+   "d": "2026-11-05",
+   "t": "3e trimestre : 9,1 M$ de ventes (+233 %), perte nette de 118 M$, trésorerie de 1,94 Md$ ; prévision 2026 relevée à 31-34 M$."
+  },
+  {
+   "d": "2026-12-02",
+   "t": "+12,2 % après l'avis de la NSA ; +65 % sur la semaine."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-Q1",
+   "t": "Assemblage de Sol"
+  },
+  {
+   "d": "2027-02",
+   "t": "Résultats du 4e trimestre et prévision 2027 (date à confirmer)"
+  }
+ ],
+ "niveaux": "51,52 $ le 11 décembre 2026 (à confirmer) ; prix d'introduction 60 $ ; plus haut 86,79 $, plus bas 27,11 $.",
+ "dividende": "Aucun dividende.",
+ "acces": "Cotée à New York en dollars : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "sensibilites": {
+  "budgets publics américains": 2,
+  "appétit pour le risque et taux": -2,
+  "avancées scientifiques publiées": 2,
+  "cryptographie post-quantique": 1,
+  "concurrence entre modalités": -1,
+  "dilution": -2
+ },
+ "liens": [
+  [
+   "HON",
+   "actionnaire de contrôle"
+  ],
+  [
+   "IONQ",
+   "concurrent"
+  ],
+  [
+   "GFS",
+   "fournisseur"
+  ],
+  [
+   "IBM",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Cours de clôture du 11 décembre 2026",
+  "Nombre d'actions au 30 septembre 2026 (pris au 13 août)",
+  "Date de fin du blocage des actions après l'introduction"
+ ],
+ "sources": [
+  "Quantinuum, communiqué du 3e trimestre 2026 (8-K, 5 novembre 2026)",
+  "Quantinuum, 10-Q du 2e trimestre 2026 (page de garde)",
+  "Quantum Computing Report (novembre 2026)",
+  "Kalkine (10 décembre 2026), Investing.com (11 décembre 2026)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+}

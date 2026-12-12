@@ -1,0 +1,197 @@
+{
+ "tk": "6702.T",
+ "name": "Fujitsu Limited",
+ "place": "Bourse de Tokyo",
+ "cur": "JPY",
+ "date": "2026-12-12",
+ "type": "rapide",
+ "cours": 4046,
+ "verdict": "à surveiller — un groupe de services informatiques japonais correctement valorisé ; le quantique n'y est qu'un poste de recherche, ce n'est pas une façon de jouer le thème",
+ "notes": {
+  "q": 69,
+  "p": 60,
+  "v": 60,
+  "conf": "faible"
+ },
+ "eliminatoires": "Aucun. Ratio de fonds propres de 59,6 % (Kabuyoho) ; trésorerie nette à vérifier dans le rapport semestriel.",
+ "structurel": "Passager : cours entre 3 016 et 4 668 ¥ en 2026, au gré du marché japonais ; résultat d'exploitation en hausse, résultat net en baisse par effet de base (cessions de 2025).",
+ "these": "Numéro un des services informatiques au Japon, en mutation vers le conseil et le cloud (Uvance : commandes +51 % au 1er trimestre de l'exercice). Prévision de l'exercice clos en mars 2027 : 3 510 Md¥ de ventes, 415 Md¥ de résultat d'exploitation, bénéfice par action de 179,3 ¥, soit un PER de 22,6. Développe avec le RIKEN des machines quantiques supraconductrices : un poste de dépenses, pas de revenus.",
+ "histoire": "Fondée en 1935 comme filiale de Fuji Electric pour les télécommunications. Grand constructeur d'ordinateurs japonais (supercalculateurs K et Fugaku avec le RIKEN). Cession de Shinko Electric et de Fujitsu General en 2025. Recentrage sur les services (Uvance) et le processeur MONAKA (production prévue en 2027).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Prestataire souverain des administrations japonaises",
+    "Partenaire du RIKEN sur le quantique et les supercalculateurs"
+   ],
+   "contre": [
+    "Marché surtout japonais"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Base installée et relations de long terme"
+   ],
+   "contre": [
+    "Concurrence de NEC, Hitachi et des grands cabinets"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Services récurrents, marge d'exploitation ajustée des services de 11,8 % au 1er semestre"
+   ],
+   "contre": [
+    "Projets à prix fixes : dérapages possibles"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Ratio de fonds propres de 59,6 %"
+   ],
+   "contre": [
+    "Trésorerie nette non relevée ici"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 22,6 sur la prévision de la société"
+   ],
+   "contre": [
+    "Au-dessus de sa moyenne historique",
+    "Rendement du dividende de 1,4 %"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Croissance du résultat d'exploitation de 19 % prévue"
+   ],
+   "contre": [
+    "Pas d'exposition réelle au quantique"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "7 040 Md¥ (≈ 45,4 Md$)",
+   "4 046 ¥ (clôture du 10 décembre 2026, Minkabu) × 1 740 millions d'actions (Traders Web). Conversion à 155 ¥/$, taux à confirmer (BCE)."
+  ],
+  [
+   "PER",
+   "22,6 ×",
+   "Cours / bénéfice par action prévu par la société pour l'exercice clos en mars 2027 (179,3 ¥). Le bénéfice de l'exercice précédent (254,8 ¥) contenait des plus-values de cession."
+  ],
+  [
+   "Rendement du dividende",
+   "1,36 %",
+   "55 ¥ prévus / 4 046 ¥."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Prévision dépassée, Uvance en forte croissance : 4 600-4 800 ¥."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Prévision tenue : 3 800-4 400 ¥."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Marché japonais en baisse : 3 300-3 600 ¥."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Transformation réussie vers le conseil et l'IA souveraine."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance modérée, rendement de 6-8 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Perte de parts face aux cabinets mondiaux."
+  }
+ ],
+ "risques": [
+  "Change (yen).",
+  "Projets à prix fixes.",
+  "Dépendance au marché japonais."
+ ],
+ "changer": "Vers le haut : marge d'exploitation au-delà de 12 %. Vers le bas : prévision abaissée.",
+ "faits": [
+  {
+   "d": "2026-10-29",
+   "t": "Résultats semestriels : ventes de 1 626 Md¥ (+3,8 %), résultat d'exploitation ajusté de 113,9 Md¥ (−6,1 %), résultat net de 82,6 Md¥ (−68,5 %, effet des cessions de 2025) ; investissements accrus dans MONAKA et le quantique."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Résultats du 3e trimestre de l'exercice (date à confirmer)"
+  }
+ ],
+ "niveaux": "4 046 ¥ le 10 décembre 2026 ; plus haut de l'année 4 668 ¥ (15 janvier), plus bas 3 016 ¥ (1er mai).",
+ "dividende": "55 ¥ prévus pour l'exercice clos en mars 2027 (50 ¥ l'exercice précédent) ; rendement d'environ 1,4 %. Retenue à la source japonaise de 15,315 %, à vérifier selon la convention fiscale.",
+ "acces": "Cotée à Tokyo en yens : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "sensibilites": {
+  "yen": -1,
+  "budgets publics japonais": 1,
+  "avancées scientifiques publiées": 0,
+  "IA et calcul hybride": 1
+ },
+ "liens": [
+  [
+   "IBM",
+   "concurrent"
+  ],
+  [
+   "NVDA",
+   "partenaire"
+  ]
+ ],
+ "averifier": [
+  "Trésorerie nette et cash-flow libre au rapport semestriel",
+  "Taux de change BCE du jour",
+  "Accessibilité chez Trade Republic (cotation à Tokyo ou à Francfort)"
+ ],
+ "sources": [
+  "Fujitsu, résultats semestriels (29 octobre 2026), via Cloud Watch et RTTNews",
+  "Kabutan, Kabuyoho, Traders Web (données de marché)",
+  "Minkabu (cours du 10 décembre 2026)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+}

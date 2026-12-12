@@ -1,0 +1,211 @@
+{
+ "tk": "RGTI",
+ "name": "Rigetti Computing, Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "rapide",
+ "cours": 10.63,
+ "verdict": "éviter — chiffre d'affaires en baisse au 3e trimestre (1,4 M$), prévision annuelle suspendue à l'acceptation d'un seul système, et 240 fois les ventes",
+ "notes": {
+  "q": 36,
+  "p": 20,
+  "v": 10,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun : 497,1 M$ de trésorerie, pas de dette, environ 6 années de trésorerie. Mais le modèle reste à démontrer.",
+ "structurel": "Structurel : ventes de 1,41 M$ au 3e trimestre contre 1,95 M$ un an plus tôt, et la prévision 2026 d'environ 20 M$ exige 9 M$ au 4e trimestre, liés à l'acceptation d'une machine par le C-DAC indien.",
+ "these": "Fabrique ses propres puces supraconductrices dans sa fonderie de Berkeley. Fidélité médiane de 99,5 % sur sa machine de 108 qubits, mais les leaders sont au-delà de 99,9 %. Valeur d'entreprise de 3,15 Md$ pour 13 M$ de ventes sur douze mois.",
+ "histoire": "Fondée en 2013 par Chad Rigetti, ancien chercheur d'IBM, à Berkeley (Californie). Cotée en 2022 par fusion avec le SPAC Supernova Partners Acquisition Company II. Fonderie Fab-1 à Fremont. Accord de 100 M$ avec le département du Commerce en 2026 contre une participation minoritaire. Président-directeur général : Subodh Kulkarni.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Fabrication en interne",
+    "Accord fédéral de 100 M$"
+   ],
+   "contre": [
+    "Technologie la plus concurrencée (IBM, Google, Fujitsu sur les supraconducteurs)",
+    "Taille insuffisante face aux grands groupes"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Puces modulaires (chiplets)"
+   ],
+   "contre": [
+    "Fidélité en retard sur IBM et Google",
+    "Pas retenue à l'étape suivante d'un programme d'évaluation fédéral selon la presse"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 1,
+   "conf": "faible",
+   "pour": [
+    "Ventes de systèmes et contrats publics"
+   ],
+   "contre": [
+    "Ventes en baisse au 3e trimestre",
+    "Prévision dépendante d'un seul client"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "497,1 M$ de trésorerie, aucune dette"
+   ],
+   "contre": [
+    "Dilution de 44,7 % sur un an (pipeline SEC)",
+    "Résultat net aidé par 25,3 M$ de gain sur bons de souscription"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 0.5,
+   "conf": "moyenne",
+   "pour": [],
+   "contre": [
+    "242 fois les ventes sur douze mois",
+    "Capitalisation égale à 7,3 fois la trésorerie"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 1,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Le cours suppose un retournement commercial qui n'est pas visible"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "3,64 Md$",
+   "10,63 $ (clôture du 11 décembre 2026, pipeline) × actions de la page de garde."
+  ],
+  [
+   "Valeur d'entreprise",
+   "3 147 M$",
+   "Capitalisation − 497,1 M$ de trésorerie et placements, pas de dette."
+  ],
+  [
+   "VE / ventes",
+   "242 × les douze derniers mois, 157 × la prévision 2026",
+   "Douze mois : environ 13 M$ (comptes SEC) ; prévision : environ 20 M$."
+  ],
+  [
+   "Années de trésorerie",
+   "≈ 6 ans",
+   "497,1 M$ / perte non-GAAP annualisée (20,5 M$ × 4 = 82 M$)."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 15,
+   "t": "Machine du C-DAC acceptée, prévision tenue, contrat public important : 15-20 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Prévision manquée de peu, cours au gré du secteur : 7-12 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 40,
+   "t": "Acceptation repoussée, ventes 2026 sous 12 M$ : 5-7 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 10,
+   "t": "Les puces modulaires rattrapent les leaders."
+  },
+  {
+   "n": "central",
+   "p": 35,
+   "t": "Survie par contrats publics et émissions."
+  },
+  {
+   "n": "défavorable",
+   "p": 55,
+   "t": "Distancée par IBM et Google : perte durable de plus de 70 %."
+  }
+ ],
+ "risques": [
+  "Perte permanente : distancée sur sa propre technologie par IBM et Google.",
+  "Dépendance à un client (C-DAC).",
+  "Dilution.",
+  "Volatilité extrême."
+ ],
+ "changer": "Vers le haut : ventes trimestrielles au-delà de 10 M$ hors C-DAC ; fidélité au-delà de 99,7 % publiée. Vers le bas : prévision 2026 manquée.",
+ "faits": [
+  {
+   "d": "2026-11-10",
+   "t": "3e trimestre : 1,4 M$ de ventes, perte nette de 3,1 M$ (dont 25,3 M$ de gain sur bons), 497,1 M$ de trésorerie, accord CHIPS de 100 M$."
+  },
+  {
+   "d": "2026-12-01",
+   "t": "+11 % sans nouvelle propre, avec le rebond des valeurs technologiques."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-03",
+   "t": "Résultats du 4e trimestre : test de la prévision de 20 M$ (date à confirmer)"
+  }
+ ],
+ "niveaux": "10,63 $ le 11 décembre 2026 ; plus haut de 52 semaines 27,03 $ (−61 %).",
+ "dividende": "Aucun dividende.",
+ "acces": "Cotée à New York en dollars : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "sensibilites": {
+  "budgets publics américains": 2,
+  "appétit pour le risque et taux": -2,
+  "avancées scientifiques publiées": 2,
+  "cryptographie post-quantique": 1,
+  "concurrence entre modalités": -1,
+  "dilution": -2
+ },
+ "liens": [
+  [
+   "IBM",
+   "concurrent"
+  ],
+  [
+   "GOOGL",
+   "concurrent"
+  ],
+  [
+   "QBTS",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Acceptation de la machine du C-DAC"
+ ],
+ "sources": [
+  "Rigetti, communiqué du 3e trimestre 2026 (GlobeNewswire, 10 novembre 2026)",
+  "FourWeekMBA (novembre 2026) pour le détail des bons",
+  "Comptes SEC et cours (pipeline, 11 décembre 2026)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+}

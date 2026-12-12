@@ -1,0 +1,206 @@
+{
+ "tk": "GOOGL",
+ "name": "Alphabet Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "rapide",
+ "cours": 268.17,
+ "verdict": "à surveiller — la mieux notée des dix : leader scientifique du quantique, trésorerie nette de 139 Md$, 20 fois le résultat d'exploitation, cours 33 % sous son plus haut ; le quantique reste une option, pas une raison d'acheter",
+ "notes": {
+  "q": 89,
+  "p": 70,
+  "v": 70,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun.",
+ "structurel": "Passager : baisse de 33 % depuis le plus haut de 52 semaines (402,62 $) sans dégradation de l'activité visible dans les comptes ; le capex de l'IA absorbe le cash-flow libre.",
+ "these": "Recherche, publicité, YouTube, cloud. Google Quantum AI est l'auteur des démonstrations les plus citées (Sycamore 2019, puce Willow). 20,1 fois le résultat d'exploitation, au niveau de sa médiane de dix ans (19,9) ; PER de 14 flatté par des plus-values latentes sur participations ; cash-flow libre réduit à 0,6 % de la capitalisation par le capex.",
+ "histoire": "Fondée en 1998 par Larry Page et Sergey Brin, cotée en 2004, holding Alphabet créée en 2015. Sundar Pichai directeur général.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 5,
+   "conf": "faible",
+   "pour": [
+    "Leader en recherche, cloud et IA",
+    "Puces maison (TPU)"
+   ],
+   "contre": [
+    "Recherche en ligne menacée par l'IA conversationnelle"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4.5,
+   "conf": "faible",
+   "pour": [
+    "Échelle, données, recherche quantique de premier rang"
+   ],
+   "contre": [
+    "Procédures antitrust"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Publicité et cloud récurrents, marge d'exploitation de 33 %"
+   ],
+   "contre": [
+    "Capex très élevé"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie nette de 139 Md$"
+   ],
+   "contre": [
+    "Cash-flow libre comprimé"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "VE / résultat d'exploitation de 20,1, au niveau de sa médiane historique"
+   ],
+   "contre": [
+    "Cash-flow libre de 0,6 %"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Baisse de 33 % qui ouvre un rendement correct si l'activité tient"
+   ],
+   "contre": [
+    "Risque réglementaire"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "3 297 Md$",
+   "268,17 $ (clôture du 11 décembre 2026, pipeline) × actions de la page de garde."
+  ],
+  [
+   "Trésorerie nette",
+   "138,7 Md$",
+   "265 098 M$ de trésorerie et placements − 126 431 M$ de dette (comptes SEC)."
+  ],
+  [
+   "VE / résultat d'exploitation",
+   "20,1 ×",
+   "3 158 Md$ / résultat d'exploitation sur douze mois (EBIT)."
+  ],
+  [
+   "PER",
+   "14,0 ×",
+   "Bénéfice publié sur douze mois, gonflé par des gains sur participations (marge nette 50 % contre 33,3 % de marge d'exploitation) : non représentatif."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "0,6 %",
+   "Pipeline, comptes SEC."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 35,
+   "t": "Cloud et IA rassurent : 320-360 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "250-310 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Décision antitrust défavorable : 210-240 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 35,
+   "t": "IA monétisée, quantique devenu une offre cloud."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Rendement de 8-11 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Recherche érodée par l'IA."
+  }
+ ],
+ "risques": [
+  "Érosion de la recherche par l'IA conversationnelle.",
+  "Antitrust.",
+  "Capex."
+ ],
+ "changer": "Vers le haut : cash-flow libre en hausse. Vers le bas : recul des revenus de la recherche.",
+ "faits": [
+  {
+   "d": "2026",
+   "t": "Puce quantique Willow et travaux de correction d'erreurs (Google Quantum AI)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats du 4e trimestre (date à confirmer)"
+  }
+ ],
+ "niveaux": "268,17 $ le 11 décembre 2026 ; plus haut de 52 semaines 402,62 $ (−33 %).",
+ "dividende": "Dividende trimestriel modeste (rendement d'environ 0,3 %, à vérifier) ; rachats d'actions importants.",
+ "acces": "Cotée à New York en dollars : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "sensibilites": {
+  "IA et calcul hybride": 1,
+  "appétit pour le risque et taux": -1,
+  "réglementation": -1
+ },
+ "liens": [
+  [
+   "IBM",
+   "concurrent"
+  ],
+  [
+   "AMZN",
+   "concurrent"
+  ],
+  [
+   "IONQ",
+   "distributeur"
+  ]
+ ],
+ "averifier": [
+  "Montant des gains latents sur participations",
+  "Montant du dividende"
+ ],
+ "sources": [
+  "Comptes SEC et cours (pipeline Invest Outlook, 11 décembre 2026)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+}

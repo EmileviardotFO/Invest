@@ -1,0 +1,253 @@
+{
+ "tk": "IONQ",
+ "name": "IonQ, Inc.",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "rapide",
+ "cours": 28.83,
+ "verdict": "à surveiller — le seul pure-player avec un vrai chiffre d'affaires, mais la moitié vient d'une fonderie rachetée et le prix suppose encore des années de croissance très forte",
+ "notes": {
+  "q": 59,
+  "p": 40,
+  "v": 30,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun. Pas de risque de refinancement à 24 mois (liquidités d'environ 3,7 Md$ après l'augmentation de capital d'octobre 2026, dette de 66 M$). Réserve : le résultat net publié est faussé par la réévaluation des bons de souscription (gain de 896 M$ au 3e trimestre, perte au 2e).",
+ "structurel": "Passager pour les mouvements de décembre (hausse de 20 % après l'avis de la NSA du 2-3 décembre, recul de 6,7 % le 10 décembre avec le marché), structurel pour la question de fond : la croissance est en partie achetée (SkyWater) et le nombre d'actions a plus que doublé depuis fin 2024.",
+ "these": "Le seul pure-player à plus de 100 M$ de ventes : 173,8 M$ au 3e trimestre 2026, prévision annuelle relevée à 505-515 M$, carnet de 1,2 Md$. Mais 83,5 M$ du trimestre viennent de la fonderie SkyWater rachetée, et la perte d'exploitation (433 M$ au trimestre) ne se réduit pas. Valeur d'entreprise d'environ 8,9 Md$, soit 17,4 fois la prévision de ventes 2026 : le moins cher des pure-players, cher dans l'absolu.",
+ "histoire": "Fondée en 2015 à College Park (Maryland) par Chris Monroe et Jungsang Kim, issus de l'université du Maryland et de Duke. Cotée en 2021 par fusion avec un SPAC (dMY Technology Group III). Série d'acquisitions depuis 2024 (réseaux, capteurs, sécurité), puis rachat de la fonderie américaine SkyWater Technology en 2026. Niccolo de Masi président-directeur général.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Intégration complète : machines à ions piégés, logiciel, fonderie (SkyWater), réseaux et capteurs",
+    "Distribuée sur les clouds d'Amazon, Microsoft et Google",
+    "Clients publics et de défense, première société du secteur à dépasser 100 M$ de ventes annuelles (130 M$ en 2025)"
+   ],
+   "contre": [
+    "La technologie gagnante n'est pas désignée : supraconducteurs (IBM, Google) et atomes neutres avancent aussi",
+    "Une fonderie généraliste dilue le profil quantique",
+    "Dépendance aux budgets publics"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Carnet de 1,2 Md$ (doublé en un an) et capacité de la machine Superion 2027 annoncée vendue",
+    "Avance commerciale nette sur D-Wave, Rigetti et Quantinuum en chiffre d'affaires"
+   ],
+   "contre": [
+    "Quantinuum, sur la même technologie, publie les meilleurs records de fidélité et de tolérance aux fautes",
+    "Machines à ions plus lentes que les supraconductrices",
+    "Avance surtout achetée par acquisitions"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Carnet qui donne de la visibilité",
+    "Croissance du segment plateforme de 127 % au 3e trimestre (90,3 M$)"
+   ],
+   "contre": [
+    "Ventes de systèmes ponctuelles et contrats publics",
+    "La fonderie a des marges faibles",
+    "Perte d'EBITDA ajusté de 133,6 M$ au 3e trimestre, en hausse"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Environ 3,7 Md$ de trésorerie et placements après l'émission du 16 octobre 2026 (1,66 Md$ au 30 septembre + 1,99 Md$ nets)",
+    "Dette de 66 M$",
+    "Environ 7,8 années de trésorerie au rythme actuel de perte d'EBITDA ajusté"
+   ],
+   "contre": [
+    "Nombre d'actions plus que doublé depuis fin 2024",
+    "Résultat net brouillé par les bons de souscription (896 M$ de gain non monétaire au 3e trimestre)",
+    "146,9 M$ de rémunération en actions au seul 3e trimestre"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Le plus bas multiple des pure-players : 17,4 fois la prévision de ventes 2026",
+    "Capitalisation égale à 3,4 fois la trésorerie"
+   ],
+   "contre": [
+    "Aucun bénéfice d'exploitation, perte qui grandit",
+    "Un multiple de 17 fois les ventes suppose une croissance forte pendant des années",
+    "Une partie des ventes (fonderie) mériterait un multiple bien plus bas"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Si le carnet se convertit et que la perte se réduit à partir de 2027, le cours a de la marge",
+    "Trésorerie qui finance la feuille de route sans nouvelle émission avant longtemps"
+   ],
+   "contre": [
+    "Baisse plausible supérieure à la hausse plausible",
+    "Volatilité extrême : −60 % depuis le plus haut de 52 semaines (72,07 $)"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "12,5 Md$",
+   "28,83 $ (clôture du 11 décembre 2026, relevée par notre pipeline) × actions de la page de garde du dernier 10-Q."
+  ],
+  [
+   "Trésorerie retenue",
+   "3 652 M$",
+   "1 662 M$ de trésorerie et placements au 30 septembre 2026 + 1 990 M$ nets de l'émission close le 16 octobre 2026 (communiqué du 3e trimestre)."
+  ],
+  [
+   "Valeur d'entreprise",
+   "8 882 M$",
+   "Capitalisation + 66 M$ de dette − 3 652 M$."
+  ],
+  [
+   "VE / ventes",
+   "17,4 × la prévision 2026, 23,4 × les douze derniers mois",
+   "Prévision de la société : 505-515 M$ (milieu 510 M$) ; douze mois glissants : 380 M$ (comptes SEC)."
+  ],
+  [
+   "Années de trésorerie",
+   "≈ 7,8 ans",
+   "3 652 M$ / perte d'EBITDA ajusté annualisée (350,6 M$ sur neuf mois × 12/9 = 467 M$). Hors capex de la fonderie : à affiner."
+  ],
+  [
+   "PER",
+   "non significatif",
+   "Bénéfice publié faussé par les bons de souscription."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Prévision 2026 atteinte (trimestre record d'au moins 186,5 M$), première prévision 2027 au-dessus de 800 M$ : 40-50 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Prévision tenue mais perte qui ne baisse pas ; le secteur reste suspendu aux annonces : 22-35 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Trimestre manqué ou nouvelle émission d'actions ; rotation hors des valeurs spéculatives : 15-20 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 20,
+   "t": "IonQ devient un fournisseur de référence de machines tolérantes aux fautes, ventes au-delà de 2 Md$ et bénéfice : le cours peut être multiplié."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance surtout par acquisitions, pertes persistantes, dilution continue : cours proche d'aujourd'hui."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "Une autre technologie s'impose, la trésorerie s'épuise en acquisitions : perte durable de 60 % ou plus."
+  }
+ ],
+ "risques": [
+  "Perte permanente si une autre modalité gagne la course à la tolérance aux fautes.",
+  "Dilution continue : acquisitions et financement en actions.",
+  "Croissance achetée : la fonderie gonfle le chiffre d'affaires sans le profil de marge du quantique.",
+  "Dépendance aux budgets publics américains."
+ ],
+ "changer": "Vers le haut : perte d'EBITDA ajusté qui baisse deux trimestres de suite ; carnet qui grandit hors acquisitions ; nombre d'actions stable. Vers le bas : prévision 2026 manquée (4e trimestre sous 186,5 M$) ; nouvelle émission d'actions avant fin 2027.",
+ "faits": [
+  {
+   "d": "2026-10-16",
+   "t": "Augmentation de capital de 2,0 Md$ close (1,99 Md$ nets)."
+  },
+  {
+   "d": "2026-11-05",
+   "t": "3e trimestre : 173,8 M$ de ventes (+336 %), dont 90,3 M$ plateforme et 83,5 M$ fonderie ; prévision 2026 relevée à 505-515 M$ ; carnet 1,2 Md$."
+  },
+  {
+   "d": "2026-12-03",
+   "t": "+20 % en séance après l'avis de la NSA sur la cryptographie post-quantique."
+  },
+  {
+   "d": "2026-12-10",
+   "t": "−6,7 % à 30,02 $ avec le marché après la hausse des taux de la Fed."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats du 4e trimestre et première prévision 2027 (date à confirmer)"
+  }
+ ],
+ "niveaux": "28,83 $ le 11 décembre 2026 ; plus haut de 52 semaines 72,07 $ (−60 %). Repères : 20 $ (plus bas de l'automne, à vérifier), 40 $ (niveau d'avant la baisse d'octobre).",
+ "dividende": "Aucun dividende.",
+ "acces": "Cotée à New York en dollars : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "sensibilites": {
+  "budgets publics américains": 2,
+  "appétit pour le risque et taux": -2,
+  "avancées scientifiques publiées": 2,
+  "cryptographie post-quantique": 1,
+  "concurrence entre modalités": -1,
+  "dilution": -2
+ },
+ "liens": [
+  [
+   "QNT",
+   "concurrent (ions piégés)"
+  ],
+  [
+   "AMZN",
+   "distributeur (Braket)"
+  ],
+  [
+   "GOOGL",
+   "concurrent et distributeur"
+  ],
+  [
+   "IBM",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Capex de la fonderie SkyWater et consommation de cash libre complète",
+  "Plus bas de cours de l'automne 2026",
+  "Date des résultats du 4e trimestre"
+ ],
+ "sources": [
+  "IonQ, communiqué du 3e trimestre 2026 (8-K, pièce 99.1, 5 novembre 2026)",
+  "Quantum Computing Report, tableau des comptes du 3e trimestre 2026",
+  "Comptes SEC et cours de clôture (pipeline Invest Outlook, 11 décembre 2026)",
+  "Presse : Gotrade/TIKR (10 décembre 2026), Finviz (8 décembre 2026)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+}

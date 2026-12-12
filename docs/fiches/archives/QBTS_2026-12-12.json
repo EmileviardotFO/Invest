@@ -1,0 +1,227 @@
+{
+ "tk": "QBTS",
+ "name": "D-Wave Quantum Inc.",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "rapide",
+ "cours": 9.01,
+ "verdict": "éviter pour l'instant — chiffre d'affaires minuscule (13 M$ sur douze mois) pour une valeur d'entreprise de 3 Md$, et la seule des six dont la trésorerie couvre moins de quatre ans",
+ "notes": {
+  "q": 44,
+  "p": 30,
+  "v": 10,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun formellement : 503 M$ de trésorerie et placements, environ 3,5 années au rythme de consommation de 2026. À surveiller : le rachat annoncé de Davidson Technologies, payé surtout en actions selon la presse.",
+ "structurel": "Structurel : le chiffre d'affaires ne décolle pas (4,5 M$ au 3e trimestre, 2,9 et 3,1 M$ aux deux précédents) pendant que les charges ont presque doublé. La baisse de 61,6 % depuis janvier (au 3 décembre) n'est pas qu'une humeur de marché.",
+ "these": "Seule société à vendre du recuit quantique, utile en optimisation, et désormais aussi des machines à portes depuis le rachat de Quantum Circuits (253 M$ en janvier 2026). Ventes de 13,3 M$ sur douze mois pour 3,0 Md$ de valeur d'entreprise (223 fois). Carnet de 38,3 M$ et commandes de 37,4 M$ sur neuf mois : du progrès, mais à une échelle qui ne justifie pas le prix.",
+ "histoire": "Fondée en 1999 à Burnaby (Colombie-Britannique), pionnière commerciale du recuit quantique (premier système vendu en 2011 à Lockheed Martin). Cotée à New York en 2022 par fusion avec le SPAC DPCM Capital. Siège déplacé à Palo Alto. Rachat de Quantum Circuits en janvier 2026 (machines à portes en double rail). Accord de 100 M$ avec le département du Commerce en 2026, contre une participation minoritaire.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Seul fournisseur commercial de recuit quantique",
+    "Deux plateformes depuis 2026 (recuit et portes)",
+    "Accord fédéral de 100 M$ (CHIPS)"
+   ],
+   "contre": [
+    "Le recuit ne sert qu'à l'optimisation",
+    "Arrivée tardive sur les machines à portes, par acquisition"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Clients réels en optimisation (exemple publié : planification de réseau pour NTT Docomo)",
+    "Vingt-cinq ans d'expérience des systèmes livrés"
+   ],
+   "contre": [
+    "Avantage contesté : les algorithmes classiques rattrapent souvent le recuit",
+    "Aucune avance démontrée sur les machines à portes"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Carnet multiplié par plus de 13 en un an (38,3 M$)",
+    "Part commerciale montée à 52 % des ventes"
+   ],
+   "contre": [
+    "Marge brute tombée de 71,4 % à 52,9 % (plus de conseil)",
+    "Charges d'exploitation de 55,9 M$ par trimestre pour 4,5 M$ de ventes"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "503,4 M$ de trésorerie et placements au 30 septembre 2026",
+    "Bons de souscription remboursés : le résultat n'est plus faussé"
+   ],
+   "contre": [
+    "Consommation de cash d'exploitation de 109 M$ sur neuf mois, doublée en un an",
+    "Environ 3,5 années de trésorerie",
+    "Dilution de 39 % sur un an (pipeline SEC)"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 0.5,
+   "conf": "moyenne",
+   "pour": [
+    "Multiple redescendu par rapport à son propre historique"
+   ],
+   "contre": [
+    "223 fois les ventes des douze derniers mois",
+    "Capitalisation égale à 6,7 fois la trésorerie"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Un gros contrat public ou l'intégration de Davidson pourrait multiplier les ventes"
+   ],
+   "contre": [
+    "Baisse plausible nettement supérieure à la hausse plausible",
+    "Acquisition payée en actions = nouvelle dilution"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "3,39 Md$",
+   "9,01 $ (clôture du 11 décembre 2026, pipeline) × actions de la page de garde du 10-Q."
+  ],
+  [
+   "Valeur d'entreprise",
+   "2 961 M$",
+   "Capitalisation + 70 M$ de dette − 503,4 M$ de trésorerie et placements (30 septembre 2026)."
+  ],
+  [
+   "VE / ventes",
+   "223 ×",
+   "Ventes sur douze mois : 2,8 (T4 2025) + 2,9 + 3,1 + 4,5 M$ = 13,3 M$."
+  ],
+  [
+   "Années de trésorerie",
+   "≈ 3,5 ans",
+   "503,4 M$ / (109 M$ de cash d'exploitation sur neuf mois × 12/9)."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 20,
+   "t": "Rachat de Davidson conclu sans trop de dilution, ventes 2027 au-delà de 100 M$ : 14-18 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Ventes trimestrielles sous 10 M$, cours suspendu aux annonces du secteur : 7-11 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "Émission d'actions, retour vers le plus bas de 52 semaines (6,07 $) ou en dessous."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 15,
+   "t": "Le recuit trouve un marché industriel réel et l'acquisition apporte une base de revenus stable."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "Société qui survit par émissions successives, cours sans tendance."
+  },
+  {
+   "n": "défavorable",
+   "p": 45,
+   "t": "Technologie de recuit marginalisée, dilution répétée : perte durable de plus de 60 %."
+  }
+ ],
+ "risques": [
+  "Perte permanente : recuit marginalisé par les machines à portes ou par le calcul classique.",
+  "Trésorerie la plus courte du groupe : nouvelles émissions probables.",
+  "Acquisitions payées en actions.",
+  "Concentration de quelques gros contrats."
+ ],
+ "changer": "Vers le haut : ventes trimestrielles durablement au-dessus de 20 M$ ; consommation de cash qui baisse. Vers le bas : émission d'actions avant mi-2027 ; carnet qui recule.",
+ "faits": [
+  {
+   "d": "2026-01",
+   "t": "Rachat de Quantum Circuits pour 252,8 M$ nets de la trésorerie acquise."
+  },
+  {
+   "d": "2026-11-10",
+   "t": "3e trimestre : 4,5 M$ de ventes (+21 %), perte nette de 48,2 M$, carnet de 38,3 M$, 503,4 M$ de trésorerie ; accord CHIPS de 100 M$ signé."
+  },
+  {
+   "d": "2026-12-10",
+   "t": "−7 % avec le marché le jour de l'investisseur d'IBM."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-03",
+   "t": "Résultats du 4e trimestre 2026 (date à confirmer)"
+  }
+ ],
+ "niveaux": "9,01 $ le 11 décembre 2026 ; plus haut de 52 semaines 32,19 $, plus bas 6,07 $.",
+ "dividende": "Aucun dividende.",
+ "acces": "Cotée à New York en dollars : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "sensibilites": {
+  "budgets publics américains": 2,
+  "appétit pour le risque et taux": -2,
+  "avancées scientifiques publiées": 2,
+  "cryptographie post-quantique": 1,
+  "concurrence entre modalités": -1,
+  "dilution": -2
+ },
+ "liens": [
+  [
+   "IONQ",
+   "concurrent"
+  ],
+  [
+   "RGTI",
+   "concurrent"
+  ],
+  [
+   "QNT",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Conditions et prix exacts du rachat de Davidson Technologies",
+  "Part de l'accord CHIPS déjà versée"
+ ],
+ "sources": [
+  "D-Wave, communiqué du 3e trimestre 2026 (Business Wire, 10 novembre 2026)",
+  "Quantum Computing Report, tableau des comptes du 3e trimestre 2026",
+  "TIKR (10 décembre 2026) pour Davidson",
+  "Comptes SEC et cours (pipeline, 11 décembre 2026)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+}

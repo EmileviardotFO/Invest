@@ -1,0 +1,199 @@
+{
+ "tk": "AMZN",
+ "name": "Amazon.com, Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "rapide",
+ "cours": 252.87,
+ "verdict": "à surveiller — excellente société, prix proche de son plancher historique sur le résultat d'exploitation, mais cash-flow libre négatif à cause des investissements dans l'IA ; le quantique n'y compte pas",
+ "notes": {
+  "q": 85,
+  "p": 70,
+  "v": 60,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun.",
+ "structurel": "Passager : cours 11 % sous son plus haut, au rythme des inquiétudes sur les dépenses d'investissement dans l'IA.",
+ "these": "Commerce en ligne, publicité et cloud (AWS). Dans le quantique : accès aux machines des autres via Braket et puce maison Ocelot, sans effet dans les comptes. 26,8 fois le résultat d'exploitation contre une médiane de 68,6 sur dix ans ; cash-flow libre négatif (−1,7 % de la capitalisation) à cause du capex.",
+ "histoire": "Fondée en 1994 par Jeff Bezos à Seattle, cotée en 1997. AWS lancé en 2006. Andy Jassy directeur général depuis 2021.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 5,
+   "conf": "faible",
+   "pour": [
+    "Premier cloud mondial et premier commerce en ligne hors Chine"
+   ],
+   "contre": [
+    "Dépendance croissante aux puces Nvidia"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4.5,
+   "conf": "faible",
+   "pour": [
+    "Échelle, logistique, base de clients d'AWS"
+   ],
+   "contre": [
+    "Concurrence de Microsoft et Google dans le cloud"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Abonnements, publicité, cloud récurrents"
+   ],
+   "contre": [
+    "Capex très élevé"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Dette nette / EBITDA de 0,4"
+   ],
+   "contre": [
+    "Cash-flow libre négatif sur douze mois"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "26,8 fois le résultat d'exploitation contre 68,6 de médiane sur dix ans"
+   ],
+   "contre": [
+    "PER de 20,3 flatté par des plus-values sur participations"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Rendement attendu correct si le capex se transforme en ventes cloud"
+   ],
+   "contre": [
+    "Risque de surinvestissement dans l'IA"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "2 734 Md$",
+   "252,87 $ (clôture du 11 décembre 2026, pipeline) × actions de la page de garde."
+  ],
+  [
+   "VE / résultat d'exploitation",
+   "26,8 ×",
+   "2 800 Md$ / résultat d'exploitation sur douze mois (EBIT, comptes SEC)."
+  ],
+  [
+   "PER",
+   "20,3 ×",
+   "Bénéfice publié sur douze mois, gonflé par des gains sur participations (marge nette 16,9 % contre 13,1 % de marge d'exploitation)."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "−1,7 %",
+   "Cash-flow libre négatif sur douze mois / capitalisation."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 35,
+   "t": "Croissance d'AWS au-delà de 20 % : 290-310 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "230-280 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Recul des dépenses IA : 200-220 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 35,
+   "t": "Capex rentabilisé, marge en hausse."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Rendement de 8-10 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Surinvestissement et marges sous pression."
+  }
+ ],
+ "risques": [
+  "Surinvestissement dans l'IA.",
+  "Réglementation et concurrence.",
+  "Consommation."
+ ],
+ "changer": "Vers le haut : cash-flow libre redevenu positif. Vers le bas : ralentissement d'AWS.",
+ "faits": [
+  {
+   "d": "2026-10",
+   "t": "Résultats du 3e trimestre 2026 (détail dans les comptes SEC)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats du 4e trimestre (date à confirmer)"
+  }
+ ],
+ "niveaux": "252,87 $ le 11 décembre 2026 ; plus haut de 52 semaines 284,02 $.",
+ "dividende": "Aucun dividende.",
+ "acces": "Cotée à New York en dollars : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "sensibilites": {
+  "IA et calcul hybride": 1,
+  "appétit pour le risque et taux": -1,
+  "droits de douane": -1
+ },
+ "liens": [
+  [
+   "IONQ",
+   "partenaire (Braket)"
+  ],
+  [
+   "QNT",
+   "partenaire"
+  ],
+  [
+   "GOOGL",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Montant des gains sur participations dans le résultat"
+ ],
+ "sources": [
+  "Comptes SEC et cours (pipeline Invest Outlook, 11 décembre 2026)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+}

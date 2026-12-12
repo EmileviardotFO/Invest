@@ -1,0 +1,197 @@
+{
+ "tk": "QUBT",
+ "name": "Quantum Computing Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "rapide",
+ "cours": 5.55,
+ "verdict": "piège possible — se paie à peu près sa trésorerie, mais le chiffre d'affaires vient de sociétés rachetées à marge quasi nulle, et la crédibilité technique reste à établir",
+ "notes": {
+  "q": 36,
+  "p": 30,
+  "v": 60,
+  "conf": "faible"
+ },
+ "eliminatoires": "Aucun formellement (trésorerie d'environ 1,3 Md$, dette de 10 M$). Réserve : historique de critiques publiques sur la réalité commerciale de l'activité, à vérifier avant tout.",
+ "structurel": "Structurel : le marché ne donne presque aucune valeur à l'activité (valeur d'entreprise proche de zéro). La question n'est pas le cours mais l'usage que la direction fera de la trésorerie.",
+ "these": "Photonique intégrée (puces en niobate de lithium) et machines d'optimisation Dirac. Chiffre d'affaires de 9,5 M$ au 3e trimestre, presque entièrement apporté par trois sociétés rachetées en 2026, avec 4,5 % de marge brute. Trésorerie d'environ 1,3 Md$ pour 1,26 Md$ de capitalisation : on achète de la trésorerie et un pari sur son emploi.",
+ "histoire": "Société du New Jersey (Hoboken), cotée au Nasdaq. Dirigée par Yuping Huang (chercheur en photonique). Fonderies en Arizona (Tempe) et en Caroline du Nord. Rachats de Luminar Semiconductors, NuCrypt et NHanced Semiconductors au 1er semestre 2026.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Fonderie de photonique sur le sol américain"
+   ],
+   "contre": [
+    "Pas de place reconnue dans la course au calcul quantique"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 1,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Avantage technique non démontré par des résultats publiés et vérifiés"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Carnet de 39,1 M$"
+   ],
+   "contre": [
+    "Marge brute de 4,5 %",
+    "Ventes achetées"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie d'environ 1,3 Md$, dette de 10 M$",
+    "Produits financiers de 13 M$ au 3e trimestre"
+   ],
+   "contre": [
+    "Risque d'acquisitions coûteuses avec cette trésorerie"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Capitalisation de 0,97 fois la trésorerie : valeur d'entreprise proche de zéro"
+   ],
+   "contre": [
+    "Une décote sur trésorerie peut durer si la trésorerie se consume"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Plancher partiel : la trésorerie"
+   ],
+   "contre": [
+    "Pas de raison de rattrapage sans preuve commerciale"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "1 258 M$",
+   "5,55 $ (clôture du 11 décembre 2026, pipeline) × actions de la page de garde."
+  ],
+  [
+   "Valeur d'entreprise",
+   "-32 M$",
+   "Capitalisation + 10 M$ de dette − environ 1 300 M$ de trésorerie, placements et intérêts courus (communiqué du 3e trimestre)."
+  ],
+  [
+   "Capitalisation / trésorerie",
+   "0,97 ×",
+   "1 258 / 1 300."
+  ],
+  [
+   "Années de trésorerie",
+   "plus de 15 ans",
+   "Perte d'exploitation d'environ 28,6 M$ par trimestre, compensée à moitié par 13 M$ de produits financiers."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 20,
+   "t": "Résultats publiés et vérifiés sur Dirac, nouveaux contrats : 7-9 $."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Cours proche de la trésorerie par action : 5-6,5 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Acquisition coûteuse ou critiques nouvelles : 3,5-4,5 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 15,
+   "t": "La fonderie photonique devient un fournisseur reconnu."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Trésorerie peu à peu consommée."
+  },
+  {
+   "n": "défavorable",
+   "p": 40,
+   "t": "Trésorerie dispersée en acquisitions sans retour."
+  }
+ ],
+ "risques": [
+  "Crédibilité technique non établie.",
+  "Emploi de la trésorerie.",
+  "Marges très faibles des activités rachetées."
+ ],
+ "changer": "Vers le haut : marge brute au-delà de 30 % ; résultats techniques publiés et vérifiés. Vers le bas : nouvelle acquisition importante ; critiques publiques.",
+ "faits": [
+  {
+   "d": "2026-11-09",
+   "t": "3e trimestre : 9,5 M$ de ventes (contre 0,38 M$), marge brute 4,5 %, perte nette de 15,2 M$, trésorerie d'environ 1,3 Md$, carnet de 39,1 M$."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-03",
+   "t": "Résultats annuels 2026 (date à confirmer)"
+  }
+ ],
+ "niveaux": "5,55 $ le 11 décembre 2026 ; plus haut de 52 semaines 12,83 $. Trésorerie par action : environ 5,7 $ (à vérifier).",
+ "dividende": "Aucun dividende.",
+ "acces": "Cotée à New York en dollars : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "sensibilites": {
+  "budgets publics américains": 2,
+  "appétit pour le risque et taux": -2,
+  "avancées scientifiques publiées": 2,
+  "cryptographie post-quantique": 1,
+  "concurrence entre modalités": -1,
+  "dilution": -2
+ },
+ "liens": [
+  [
+   "IONQ",
+   "concurrent (photonique, réseaux)"
+  ]
+ ],
+ "averifier": [
+  "Nombre d'actions et trésorerie par action exacte",
+  "Rapports de vendeurs à découvert et réponses de la société"
+ ],
+ "sources": [
+  "QCi, communiqué du 3e trimestre 2026 (PR Newswire, 9 novembre 2026)",
+  "Quantum Computing Report (novembre 2026)",
+  "Comptes SEC et cours (pipeline, 11 décembre 2026)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+}

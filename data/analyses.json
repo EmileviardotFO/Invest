@@ -2328,6 +2328,306 @@
     "chg": "première analyse",
     "s": "Qualité 88/100, potentiel 75/100, valorisation 63/100 (confiance moyenne). Monopole mondial de la lithographie EUV ; la demande 2027-2028 dépasse la capacité et les clients versent des acomptes (9,3 Md€ à plus d'un an). Ventes 2026 visées 44-45 Md€ (+36 %), marge d'exploitation 44,4 % au 3e trimestre, ROIC ≈ 62 %, trésorerie nette ≈ 10 Md€. À 1 214,80 €, 28,5 fois le bénéfice 2026 estimé et 24,5 fois le résultat d'exploitation, 30 % sous le plus haut. Baisse d'un mois surtout passagère (démission du PDG de Nvidia, vente des valeurs de l'IA) ; le vrai risque est le MATCH Act américain, qui couperait les ventes et la maintenance de DUV en Chine (≈ 20 % des ventes). Renforcer par paliers ; zone d'achat franche vers 1 000 €. Rendement attendu ≈ 7,9 %/an à 5 ans, asymétrie 4,6."
    }
+  ],
+  "IONQ": [
+   {
+    "d": "2026-12-12",
+    "by": "Claude (passe rapide secteur quantique, piliers 02-04-05-09-14-15)",
+    "type": "rapide",
+    "cours": 28.83,
+    "verdict": "à surveiller — le seul pure-player avec un vrai chiffre d'affaires, mais la moitié vient d'une fonderie rachetée et le prix suppose encore des années de croissance très forte",
+    "n": {
+     "q": 59,
+     "p": 40,
+     "v": 30,
+     "conf": "moyenne",
+     "per": null,
+     "ev": 17.4,
+     "evk": "CA",
+     "fcf": null,
+     "cap": 12.5
+    },
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 2,
+     "09": 3.5,
+     "14": 1.5,
+     "15": 2
+    },
+    "chg": "Première analyse.",
+    "s": "Qualité 59/100, potentiel 40/100, valorisation 30/100 (confiance moyenne, passe rapide du secteur quantique : piliers 02, 04, 05, 09, 14, 15). Le seul pure-player à plus de 100 M$ de ventes : 173,8 M$ au 3e trimestre 2026, prévision annuelle relevée à 505-515 M$, carnet de 1,2 Md$. Mais 83,5 M$ du trimestre viennent de la fonderie SkyWater rachetée, et la perte d'exploitation (433 M$ au trimestre) ne se réduit pas. Valeur d'entreprise d'environ 8,9 Md$, soit 17,4 fois la prévision de ventes 2026 : le moins cher des pure-players, cher dans l'absolu. Verdict : à surveiller — le seul pure-player avec un vrai chiffre d'affaires, mais la moitié vient d'une fonderie rachetée et le prix suppose encore des années de croissance très forte."
+   }
+  ],
+  "QBTS": [
+   {
+    "d": "2026-12-12",
+    "by": "Claude (passe rapide secteur quantique, piliers 02-04-05-09-14-15)",
+    "type": "rapide",
+    "cours": 9.01,
+    "verdict": "éviter pour l'instant — chiffre d'affaires minuscule (13 M$ sur douze mois) pour une valeur d'entreprise de 3 Md$, et la seule des six dont la trésorerie couvre moins de quatre ans",
+    "n": {
+     "q": 44,
+     "p": 30,
+     "v": 10,
+     "conf": "moyenne",
+     "per": null,
+     "ev": 222.6,
+     "evk": "CA",
+     "fcf": null,
+     "cap": 3.4
+    },
+    "pil": {
+     "02": 2.5,
+     "04": 2.5,
+     "05": 1.5,
+     "09": 2.5,
+     "14": 0.5,
+     "15": 1.5
+    },
+    "chg": "Première analyse.",
+    "s": "Qualité 44/100, potentiel 30/100, valorisation 10/100 (confiance moyenne, passe rapide du secteur quantique : piliers 02, 04, 05, 09, 14, 15). Seule société à vendre du recuit quantique, utile en optimisation, et désormais aussi des machines à portes depuis le rachat de Quantum Circuits (253 M$ en janvier 2026). Ventes de 13,3 M$ sur douze mois pour 3,0 Md$ de valeur d'entreprise (223 fois). Carnet de 38,3 M$ et commandes de 37,4 M$ sur neuf mois : du progrès, mais à une échelle qui ne justifie pas le prix. Verdict : éviter pour l'instant — chiffre d'affaires minuscule (13 M$ sur douze mois) pour une valeur d'entreprise de 3 Md$, et la seule des six dont la trésorerie couvre moins de quatre ans."
+   }
+  ],
+  "QNT": [
+   {
+    "d": "2026-12-12",
+    "by": "Claude (passe rapide secteur quantique, piliers 02-04-05-09-14-15)",
+    "type": "rapide",
+    "cours": 51.52,
+    "verdict": "à surveiller — la meilleure technologie et le meilleur bilan des pure-players, au prix le plus élevé : environ 360 fois les ventes prévues en 2026",
+    "n": {
+     "q": 69,
+     "p": 40,
+     "v": 10,
+     "conf": "moyenne",
+     "per": null,
+     "ev": 358.8,
+     "evk": "CA",
+     "fcf": null,
+     "cap": 13.6
+    },
+    "pil": {
+     "02": 4,
+     "04": 4,
+     "05": 2,
+     "09": 4,
+     "14": 0.5,
+     "15": 2
+    },
+    "chg": "Première analyse.",
+    "s": "Qualité 69/100, potentiel 40/100, valorisation 10/100 (confiance moyenne, passe rapide du secteur quantique : piliers 02, 04, 05, 09, 14, 15). Issue du rapprochement en 2021 de la division quantique de Honeywell et de Cambridge Quantum. Ions piégés, records de fidélité et de tolérance aux fautes, machine Helios en service, Sol prévue au 2e semestre 2027 et Apollo (tolérante aux fautes) en 2029. Entrée en bourse en juin 2026 (1,68 Md$ levés). Ventes 2026 prévues à 31-34 M$, commandes de plus de 120 M$. Valeur d'entreprise de 11,7 Md$ : 359 fois la prévision de ventes. Verdict : à surveiller — la meilleure technologie et le meilleur bilan des pure-players, au prix le plus élevé : environ 360 fois les ventes prévues en 2026."
+   }
+  ],
+  "RGTI": [
+   {
+    "d": "2026-12-12",
+    "by": "Claude (passe rapide secteur quantique, piliers 02-04-05-09-14-15)",
+    "type": "rapide",
+    "cours": 10.63,
+    "verdict": "éviter — chiffre d'affaires en baisse au 3e trimestre (1,4 M$), prévision annuelle suspendue à l'acceptation d'un seul système, et 240 fois les ventes",
+    "n": {
+     "q": 36,
+     "p": 20,
+     "v": 10,
+     "conf": "moyenne",
+     "per": null,
+     "ev": 157.3,
+     "evk": "CA",
+     "fcf": null,
+     "cap": 3.6
+    },
+    "pil": {
+     "02": 2,
+     "04": 1.5,
+     "05": 1,
+     "09": 3,
+     "14": 0.5,
+     "15": 1
+    },
+    "chg": "Première analyse.",
+    "s": "Qualité 36/100, potentiel 20/100, valorisation 10/100 (confiance moyenne, passe rapide du secteur quantique : piliers 02, 04, 05, 09, 14, 15). Fabrique ses propres puces supraconductrices dans sa fonderie de Berkeley. Fidélité médiane de 99,5 % sur sa machine de 108 qubits, mais les leaders sont au-delà de 99,9 %. Valeur d'entreprise de 3,15 Md$ pour 13 M$ de ventes sur douze mois. Verdict : éviter — chiffre d'affaires en baisse au 3e trimestre (1,4 M$), prévision annuelle suspendue à l'acceptation d'un seul système, et 240 fois les ventes."
+   }
+  ],
+  "INFQ": [
+   {
+    "d": "2026-12-12",
+    "by": "Claude (passe rapide secteur quantique, piliers 02-04-05-09-14-15)",
+    "type": "rapide",
+    "cours": 8.42,
+    "verdict": "à creuser — le pure-player le moins cher (environ 31 fois les ventes prévues) avec des revenus déjà diversifiés dans les capteurs, mais une marge brute devenue négative au 3e trimestre",
+    "n": {
+     "q": 51,
+     "p": 50,
+     "v": 40,
+     "conf": "faible",
+     "per": null,
+     "ev": 30.8,
+     "evk": "CA",
+     "fcf": null,
+     "cap": 1.9
+    },
+    "pil": {
+     "02": 3,
+     "04": 2.5,
+     "05": 2,
+     "09": 3,
+     "14": 2,
+     "15": 2.5
+    },
+    "chg": "Première analyse.",
+    "s": "Qualité 51/100, potentiel 50/100, valorisation 40/100 (confiance faible, passe rapide du secteur quantique : piliers 02, 04, 05, 09, 14, 15). Ex-ColdQuanta, atomes neutres. Fait déjà la majorité de ses ventes dans les capteurs quantiques (horloges, navigation) pour la NASA et le Royaume-Uni. 30 qubits logiques démontrés en 2026, machine installée chez Nvidia. Prévision 2026 d'au moins 45,1 M$, carnet de 51,2 M$. Valeur d'entreprise d'environ 1,39 Md$, soit 30,8 fois les ventes prévues : de loin la moins chère des cinq pure-players sur ce critère. Verdict : à creuser — le pure-player le moins cher (environ 31 fois les ventes prévues) avec des revenus déjà diversifiés dans les capteurs, mais une marge brute devenue négative au 3e trimestre."
+   }
+  ],
+  "QUBT": [
+   {
+    "d": "2026-12-12",
+    "by": "Claude (passe rapide secteur quantique, piliers 02-04-05-09-14-15)",
+    "type": "rapide",
+    "cours": 5.55,
+    "verdict": "piège possible — se paie à peu près sa trésorerie, mais le chiffre d'affaires vient de sociétés rachetées à marge quasi nulle, et la crédibilité technique reste à établir",
+    "n": {
+     "q": 36,
+     "p": 30,
+     "v": 60,
+     "conf": "faible",
+     "per": null,
+     "ev": -1.7,
+     "evk": "CA",
+     "fcf": null,
+     "cap": 1.3
+    },
+    "pil": {
+     "02": 1.5,
+     "04": 1,
+     "05": 1.5,
+     "09": 3.5,
+     "14": 3,
+     "15": 1.5
+    },
+    "chg": "Première analyse.",
+    "s": "Qualité 36/100, potentiel 30/100, valorisation 60/100 (confiance faible, passe rapide du secteur quantique : piliers 02, 04, 05, 09, 14, 15). Photonique intégrée (puces en niobate de lithium) et machines d'optimisation Dirac. Chiffre d'affaires de 9,5 M$ au 3e trimestre, presque entièrement apporté par trois sociétés rachetées en 2026, avec 4,5 % de marge brute. Trésorerie d'environ 1,3 Md$ pour 1,26 Md$ de capitalisation : on achète de la trésorerie et un pari sur son emploi. Verdict : piège possible — se paie à peu près sa trésorerie, mais le chiffre d'affaires vient de sociétés rachetées à marge quasi nulle, et la crédibilité technique reste à établir."
+   }
+  ],
+  "IBM": [
+   {
+    "d": "2026-12-12",
+    "by": "Claude (passe rapide secteur quantique, piliers 02-04-05-09-14-15)",
+    "type": "rapide",
+    "cours": 275.86,
+    "verdict": "à surveiller — la façon la plus solide de s'exposer au quantique, payée 23 fois le bénéfice avec 5,6 % de rendement du cash-flow libre ; le quantique n'y pèsera pas avant 2028-2029",
+    "n": {
+     "q": 78,
+     "p": 60,
+     "v": 60,
+     "conf": "moyenne",
+     "per": 23.3,
+     "ev": null,
+     "evk": null,
+     "fcf": 5.6,
+     "cap": 260.7
+    },
+    "pil": {
+     "02": 4.5,
+     "04": 4,
+     "05": 4,
+     "09": 3,
+     "14": 3,
+     "15": 3
+    },
+    "chg": "Première analyse.",
+    "s": "Qualité 78/100, potentiel 60/100, valorisation 60/100 (confiance moyenne, passe rapide du secteur quantique : piliers 02, 04, 05, 09, 14, 15). Le plus grand parc d'ordinateurs quantiques au monde, environ 350 organisations clientes, plus de 10 Md$ d'investissement prévus sur cinq ans, machine tolérante aux fautes Starling en 2029. Objectif annoncé le 10 décembre 2026 : près de 5 Md$ de prises de commandes annuelles en 2030 et 30 Md$ de revenus potentiels en dix ans. Dans les comptes, le quantique reste invisible face à 69,9 Md$ de ventes. Verdict : à surveiller — la façon la plus solide de s'exposer au quantique, payée 23 fois le bénéfice avec 5,6 % de rendement du cash-flow libre ; le quantique n'y pèsera pas avant 2028-2029."
+   }
+  ],
+  "6702.T": [
+   {
+    "d": "2026-12-12",
+    "by": "Claude (passe rapide secteur quantique, piliers 02-04-05-09-14-15)",
+    "type": "rapide",
+    "cours": 4046,
+    "verdict": "à surveiller — un groupe de services informatiques japonais correctement valorisé ; le quantique n'y est qu'un poste de recherche, ce n'est pas une façon de jouer le thème",
+    "n": {
+     "q": 69,
+     "p": 60,
+     "v": 60,
+     "conf": "faible",
+     "per": 22.6,
+     "ev": null,
+     "evk": null,
+     "fcf": null,
+     "cap": 45.4
+    },
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 3.5,
+     "09": 4,
+     "14": 3,
+     "15": 3
+    },
+    "chg": "Première analyse.",
+    "s": "Qualité 69/100, potentiel 60/100, valorisation 60/100 (confiance faible, passe rapide du secteur quantique : piliers 02, 04, 05, 09, 14, 15). Numéro un des services informatiques au Japon, en mutation vers le conseil et le cloud (Uvance : commandes +51 % au 1er trimestre de l'exercice). Prévision de l'exercice clos en mars 2027 : 3 510 Md¥ de ventes, 415 Md¥ de résultat d'exploitation, bénéfice par action de 179,3 ¥, soit un PER de 22,6. Développe avec le RIKEN des machines quantiques supraconductrices : un poste de dépenses, pas de revenus. Verdict : à surveiller — un groupe de services informatiques japonais correctement valorisé ; le quantique n'y est qu'un poste de recherche, ce n'est pas une façon de jouer le thème."
+   }
+  ],
+  "AMZN": [
+   {
+    "d": "2026-12-12",
+    "by": "Claude (passe rapide secteur quantique, piliers 02-04-05-09-14-15)",
+    "type": "rapide",
+    "cours": 252.87,
+    "verdict": "à surveiller — excellente société, prix proche de son plancher historique sur le résultat d'exploitation, mais cash-flow libre négatif à cause des investissements dans l'IA ; le quantique n'y compte pas",
+    "n": {
+     "q": 85,
+     "p": 70,
+     "v": 60,
+     "conf": "moyenne",
+     "per": 20.3,
+     "ev": 26.8,
+     "evk": "EBIT",
+     "fcf": -1.7,
+     "cap": 2734.3
+    },
+    "pil": {
+     "02": 5,
+     "04": 4.5,
+     "05": 4,
+     "09": 3.5,
+     "14": 3,
+     "15": 3.5
+    },
+    "chg": "Première analyse.",
+    "s": "Qualité 85/100, potentiel 70/100, valorisation 60/100 (confiance moyenne, passe rapide du secteur quantique : piliers 02, 04, 05, 09, 14, 15). Commerce en ligne, publicité et cloud (AWS). Dans le quantique : accès aux machines des autres via Braket et puce maison Ocelot, sans effet dans les comptes. 26,8 fois le résultat d'exploitation contre une médiane de 68,6 sur dix ans ; cash-flow libre négatif (−1,7 % de la capitalisation) à cause du capex. Verdict : à surveiller — excellente société, prix proche de son plancher historique sur le résultat d'exploitation, mais cash-flow libre négatif à cause des investissements dans l'IA ; le quantique n'y compte pas."
+   }
+  ],
+  "GOOGL": [
+   {
+    "d": "2026-12-12",
+    "by": "Claude (passe rapide secteur quantique, piliers 02-04-05-09-14-15)",
+    "type": "rapide",
+    "cours": 268.17,
+    "verdict": "à surveiller — la mieux notée des dix : leader scientifique du quantique, trésorerie nette de 139 Md$, 20 fois le résultat d'exploitation, cours 33 % sous son plus haut ; le quantique reste une option, pas une raison d'acheter",
+    "n": {
+     "q": 89,
+     "p": 70,
+     "v": 70,
+     "conf": "moyenne",
+     "per": 14.0,
+     "ev": 20.1,
+     "evk": "EBIT",
+     "fcf": 0.6,
+     "cap": 3296.8
+    },
+    "pil": {
+     "02": 5,
+     "04": 4.5,
+     "05": 4,
+     "09": 4.5,
+     "14": 3.5,
+     "15": 3.5
+    },
+    "chg": "Première analyse.",
+    "s": "Qualité 89/100, potentiel 70/100, valorisation 70/100 (confiance moyenne, passe rapide du secteur quantique : piliers 02, 04, 05, 09, 14, 15). Recherche, publicité, YouTube, cloud. Google Quantum AI est l'auteur des démonstrations les plus citées (Sycamore 2019, puce Willow). 20,1 fois le résultat d'exploitation, au niveau de sa médiane de dix ans (19,9) ; PER de 14 flatté par des plus-values latentes sur participations ; cash-flow libre réduit à 0,6 % de la capitalisation par le capex. Verdict : à surveiller — la mieux notée des dix : leader scientifique du quantique, trésorerie nette de 139 Md$, 20 fois le résultat d'exploitation, cours 33 % sous son plus haut ; le quantique reste une option, pas une raison d'acheter."
+   }
   ]
  }
 }

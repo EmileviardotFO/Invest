@@ -1,0 +1,229 @@
+{
+ "tk": "INFQ",
+ "name": "Infleqtion, Inc.",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "rapide",
+ "cours": 8.42,
+ "verdict": "à creuser — le pure-player le moins cher (environ 31 fois les ventes prévues) avec des revenus déjà diversifiés dans les capteurs, mais une marge brute devenue négative au 3e trimestre",
+ "notes": {
+  "q": 51,
+  "p": 50,
+  "v": 40,
+  "conf": "faible"
+ },
+ "eliminatoires": "Aucun : 560 M$ de trésorerie (dont 28 M$ d'avantage temporaire de charges sociales), dette de 17 M$. À noter : ventes importantes d'actions par des administrateurs et un fonds (Maverick, 47,6 M$) et 121,8 millions d'actions enregistrées à la revente.",
+ "structurel": "Mixte : le cours a perdu près de la moitié depuis janvier, en partie par la pression des ventes d'anciens actionnaires (passager), en partie parce que le 3e trimestre a déçu (ventes en recul sur le trimestre précédent, marge brute négative).",
+ "these": "Ex-ColdQuanta, atomes neutres. Fait déjà la majorité de ses ventes dans les capteurs quantiques (horloges, navigation) pour la NASA et le Royaume-Uni. 30 qubits logiques démontrés en 2026, machine installée chez Nvidia. Prévision 2026 d'au moins 45,1 M$, carnet de 51,2 M$. Valeur d'entreprise d'environ 1,39 Md$, soit 30,8 fois les ventes prévues : de loin la moins chère des cinq pure-players sur ce critère.",
+ "histoire": "Fondée en 2007 à Boulder (Colorado) sous le nom de ColdQuanta, issue des travaux de l'université du Colorado (Dana Anderson). Rebaptisée Infleqtion, cotée au NYSE par fusion avec un SPAC (2025-2026), injection de capital de 528 M$ au 2e trimestre 2026. Siège à Louisville (Colorado). Directeur général : Matt Kinsella.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Deux métiers : calcul et capteurs, ces derniers déjà vendus",
+    "Clients publics de premier rang (NASA, gouvernement britannique, RIKEN)",
+    "Partenariat avec Nvidia"
+   ],
+   "contre": [
+    "Atomes neutres : technologie moins mûre pour le calcul",
+    "Dépendance aux agences publiques"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "30 qubits logiques en une seule opération",
+    "Feuille de route : 100 qubits logiques en 2028"
+   ],
+   "contre": [
+    "Concurrents bien financés sur les atomes neutres (QuEra, Pasqal, non cotés)"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Carnet de 51,2 M$",
+    "Ventes sur neuf mois de 32,6 M$, entièrement organiques"
+   ],
+   "contre": [
+    "Marge brute négative au 3e trimestre (−1,1 M$)",
+    "Contrats publics à prix fixes"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "532 M$ de trésorerie retenue, dette de 17 M$",
+    "Environ 6 années de trésorerie"
+   ],
+   "contre": [
+    "Perte d'exploitation de 34,5 M$ au 3e trimestre, multipliée par cinq en un an",
+    "Ventes massives d'actions d'initiés"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "30,8 fois la prévision de ventes, contre 17 à 360 fois pour les autres pure-players"
+   ],
+   "contre": [
+    "Reste cher dans l'absolu pour une société déficitaire"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Si le 4e trimestre tient la prévision (12,5 M$), le multiple redevient attractif dans le groupe"
+   ],
+   "contre": [
+    "Ventes d'actions qui pèsent sur le cours",
+    "Prévision exigeante pour le 4e trimestre"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "1,91 Md$",
+   "8,42 $ (11 décembre 2026, Robinhood/Finviz, à confirmer) × 226,25 millions d'actions (Stock Analysis, à vérifier au 10-Q)."
+  ],
+  [
+   "Trésorerie retenue",
+   "532 M$",
+   "560 M$ publiés au 30 septembre 2026 − 28 M$ d'avantage temporaire de charges sociales à reverser."
+  ],
+  [
+   "Valeur d'entreprise",
+   "1 390 M$",
+   "Capitalisation + 16,9 M$ de dette − 532 M$."
+  ],
+  [
+   "VE / ventes",
+   "30,8 × la prévision 2026",
+   "Prévision de la société : au moins 45,1 M$."
+  ],
+  [
+   "Années de trésorerie",
+   "≈ 6,2 ans",
+   "532 M$ / (16,3 M$ de cash d'exploitation + 5,2 M$ de capex au 3e trimestre) × 4."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "4e trimestre au niveau de la prévision, prévision 2027 en forte hausse : 12-15 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Prévision tenue de justesse, pression des ventes d'actions : 7-10 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Prévision manquée : retour vers le plus bas (5,76 $)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Les capteurs deviennent un métier rentable, le calcul suit."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance surtout publique, pertes persistantes."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Atomes neutres distancés, dilution : perte de plus de 60 %."
+  }
+ ],
+ "risques": [
+  "Dépendance aux agences publiques.",
+  "Pression des ventes d'actions des anciens actionnaires.",
+  "Marge brute négative si les contrats à prix fixes dérapent.",
+  "Concurrence sur les atomes neutres."
+ ],
+ "changer": "Vers le haut : marge brute redevenue positive ; prévision 2027 au-delà de 70 M$. Vers le bas : 4e trimestre sous 12 M$ ; nouvelle émission.",
+ "faits": [
+  {
+   "d": "2026-11-16",
+   "t": "3e trimestre : 9,1 M$ de ventes (+25 %), marge brute négative, 560 M$ de trésorerie, carnet de 51,2 M$, 30 qubits logiques."
+  },
+  {
+   "d": "2026-12-01",
+   "t": "+10,7 % : machine installée au centre de recherche quantique de Nvidia."
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Test avec JPMorganChase de qubits logiques sur un problème de crédits immobiliers."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-03",
+   "t": "Résultats du 4e trimestre (date à confirmer)"
+  }
+ ],
+ "niveaux": "8,42 $ le 11 décembre 2026 ; plus bas 5,76 $ (25 novembre 2026) ; plus haut 21,28 $.",
+ "dividende": "Aucun dividende.",
+ "acces": "Cotée à New York en dollars : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "sensibilites": {
+  "budgets publics américains": 2,
+  "appétit pour le risque et taux": -2,
+  "avancées scientifiques publiées": 2,
+  "cryptographie post-quantique": 1,
+  "concurrence entre modalités": -1,
+  "dilution": -2
+ },
+ "liens": [
+  [
+   "NVDA",
+   "partenaire"
+  ],
+  [
+   "QNT",
+   "concurrent"
+  ],
+  [
+   "IONQ",
+   "concurrent (capteurs)"
+  ]
+ ],
+ "averifier": [
+  "Nombre d'actions exact au 10-Q du 3e trimestre",
+  "Cours de clôture du 11 décembre 2026",
+  "Calendrier des ventes d'actions bloquées"
+ ],
+ "sources": [
+  "Infleqtion, communiqué du 3e trimestre 2026 (16 novembre 2026)",
+  "Earnings Whispers, Finviz (novembre 2026)",
+  "Morningstar, Finviz (11 décembre 2026) pour le cours"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+}

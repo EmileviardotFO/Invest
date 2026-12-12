@@ -1,0 +1,220 @@
+{
+ "tk": "IBM",
+ "name": "International Business Machines Corporation",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "rapide",
+ "cours": 275.86,
+ "verdict": "à surveiller — la façon la plus solide de s'exposer au quantique, payée 23 fois le bénéfice avec 5,6 % de rendement du cash-flow libre ; le quantique n'y pèsera pas avant 2028-2029",
+ "notes": {
+  "q": 78,
+  "p": 60,
+  "v": 60,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun. Dette nette d'environ 57 Md$, dont une partie finance l'activité de crédit-bail : ratio dette nette / EBITDA à vérifier (estimé autour de 3).",
+ "structurel": "Passager : le cours a baissé le jour même où IBM chiffrait son potentiel quantique (10 décembre, marché en baisse après la Fed). Le métier principal (logiciel, conseil, infrastructure) ne change pas.",
+ "these": "Le plus grand parc d'ordinateurs quantiques au monde, environ 350 organisations clientes, plus de 10 Md$ d'investissement prévus sur cinq ans, machine tolérante aux fautes Starling en 2029. Objectif annoncé le 10 décembre 2026 : près de 5 Md$ de prises de commandes annuelles en 2030 et 30 Md$ de revenus potentiels en dix ans. Dans les comptes, le quantique reste invisible face à 69,9 Md$ de ventes.",
+ "histoire": "Fondée en 1911 (Computing-Tabulating-Recording Company), rebaptisée IBM en 1924. Recentrée sur le logiciel et le cloud hybride depuis le rachat de Red Hat (2019) et la scission de Kyndryl (2021). Arvind Krishna président-directeur général depuis 2020.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4.5,
+   "conf": "faible",
+   "pour": [
+    "Leader du calcul quantique supraconducteur, logiciel Qiskit le plus utilisé",
+    "Fabrication de puces sur le sol américain",
+    "Premier bénéficiaire du programme fédéral (1 Md$)"
+   ],
+   "contre": [
+    "Activités historiques à faible croissance"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Feuille de route tenue étape par étape selon la société",
+    "Base de clients et réseau d'entreprises sans équivalent"
+   ],
+   "contre": [
+    "Google et Quantinuum aussi avancés sur la tolérance aux fautes"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Logiciel et conseil récurrents",
+    "Rendement du cash-flow libre de 5,6 %"
+   ],
+   "contre": [
+    "Infrastructure cyclique"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Cash-flow libre élevé et régulier"
+   ],
+   "contre": [
+    "Dette nette d'environ 57 Md$",
+    "Dilution de 1,3 % sur un an"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 23,3 proche de sa médiane de dix ans (20,1)",
+    "5,6 % de rendement du cash-flow libre"
+   ],
+   "contre": [
+    "Prime sur son historique",
+    "Croissance de 4 % par an sur cinq ans"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Option quantique gratuite dans un titre à dividende"
+   ],
+   "contre": [
+    "Potentiel limité si la croissance reste faible"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "260,7 Md$",
+   "275,86 $ (clôture du 11 décembre 2026, pipeline) × actions de la page de garde."
+  ],
+  [
+   "PER",
+   "23,3 ×",
+   "Cours / bénéfice publié sur douze mois glissants au 30 septembre 2026 (11 171 M$ de résultat net, comptes SEC)."
+  ],
+  [
+   "Dette nette",
+   "56 928 M$",
+   "67 054 M$ de dette − 10 126 M$ de trésorerie (comptes SEC)."
+  ],
+  [
+   "Valeur d'entreprise",
+   "317,6 Md$",
+   "Capitalisation + dette nette."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "5,6 %",
+   "Cash-flow libre sur douze mois / capitalisation (pipeline, comptes SEC)."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Croissance du logiciel au-delà de 8 %, premiers contrats quantiques chiffrés : 310-330 $."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance de 4-6 %, cours stable : 260-300 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Ralentissement du conseil : 230-250 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Starling livrée en 2029, quantique devenu une ligne de revenus."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Rendement proche du dividende plus la croissance du bénéfice : 6-9 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Quantique en retard, logiciel concurrencé par l'IA."
+  }
+ ],
+ "risques": [
+  "Retard de la feuille de route quantique.",
+  "Concurrence de l'IA générative sur le conseil et le logiciel.",
+  "Dette."
+ ],
+ "changer": "Vers le haut : prises de commandes quantiques publiées et en ligne avec l'objectif 2030. Vers le bas : croissance du logiciel sous 5 %.",
+ "faits": [
+  {
+   "d": "2026-06-02",
+   "t": "IBM annonce plus de 10 Md$ d'investissement dans le quantique sur cinq ans."
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Journée quantique : près de 5 Md$ de prises de commandes annuelles visées en 2030, 30 Md$ de revenus potentiels en dix ans ; le cours recule avec le marché."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Résultats du 4e trimestre 2026 (date à confirmer)"
+  }
+ ],
+ "niveaux": "275,86 $ le 11 décembre 2026 ; plus haut de 52 semaines 329,23 $ (−16 %).",
+ "dividende": "Dividende trimestriel ; taux de distribution de 56,7 % du bénéfice, rendement d'environ 3 % (pipeline, à vérifier) ; retenue à la source américaine de 15 % avec le formulaire W-8BEN.",
+ "acces": "Cotée à New York en dollars : non éligible au PEA, compte-titres. Fait partie de l'ETF WisdomTree Quantum Computing (WQTM).",
+ "sensibilites": {
+  "budgets publics américains": 1,
+  "appétit pour le risque et taux": -1,
+  "avancées scientifiques publiées": 1,
+  "dollar": -1,
+  "IA et calcul hybride": 1
+ },
+ "liens": [
+  [
+   "GOOGL",
+   "concurrent"
+  ],
+  [
+   "QNT",
+   "concurrent"
+  ],
+  [
+   "RGTI",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Dette nette / EBITDA d'IBM hors activité de crédit-bail",
+  "Montant exact du dividende annuel"
+ ],
+ "sources": [
+  "IBM, communiqué de la journée quantique (10 décembre 2026)",
+  "IBM, communiqué du 2 juin 2026",
+  "Comptes SEC et cours (pipeline, 11 décembre 2026)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+}
