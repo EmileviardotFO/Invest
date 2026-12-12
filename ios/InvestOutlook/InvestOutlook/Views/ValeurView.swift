@@ -14,6 +14,8 @@ struct ValeurView: View {
     @State private var selected: Date?
     @State private var copied = false
     @State private var loadingChart = false
+    @State private var noteSheet: NoteKind?
+    @State private var fullSheet = false
 
     struct Pt {
         var d: Date
@@ -181,15 +183,38 @@ struct ValeurView: View {
             CardTitle(title: "Dernière analyse", note: Fmt.date(a.d))
             if a.hasNotes {
                 HStack(spacing: 8) {
-                    NoteBox(label: "Qualité", value: a.q)
-                    NoteBox(label: "Potentiel", value: a.p)
-                    NoteBox(label: "Valorisation", value: a.v)
+                    ForEach(NoteKind.allCases) { k in
+                        Button { noteSheet = k } label: { NoteBox(label: k.label, value: k.value(a)) }
+                            .buttonStyle(.plain)
+                    }
                 }
+                Text("Touchez une note pour voir comment elle se construit.").font(.caption2).foregroundStyle(Color.sec)
             }
             if !a.verdict.isEmpty { Text(a.verdict).font(.system(size: 16, weight: .bold)) }
             Text(a.s).font(.subheadline).fixedSize(horizontal: false, vertical: true)
             Text([a.by, a.conf.map { "confiance \($0)" } ?? ""].filter { !$0.isEmpty }.joined(separator: " · "))
                 .font(.caption).foregroundStyle(Color.sec)
+            if fiche?["notes"].isNull == false {
+                Button { fullSheet = true } label: {
+                    HStack {
+                        Text("Lire l'analyse complète").font(.subheadline.bold())
+                        Spacer()
+                        Image(systemName: "chevron.right")
+                    }
+                    .foregroundStyle(Color.deep)
+                    .padding(.vertical, 10).padding(.horizontal, 12)
+                    .background(RoundedRectangle(cornerRadius: 12).fill(Color.white.opacity(0.5)))
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .sheet(item: $noteSheet) { k in
+            NavigationStack { NoteDetailView(kind: k, a: a, f: fiche) }
+        }
+        .sheet(isPresented: $fullSheet) {
+            if let f = fiche {
+                NavigationStack { FullAnalysisSheet(title: "Analyse complète · " + Fmt.date(f["date"].str), f: f) }
+            }
         }
     }
 
@@ -665,22 +690,25 @@ struct FollowMenu: View {
 /// Analyse complète (docs/fiches/<valeur>.json) rangée en tiroirs.
 struct FullAnalysis: View {
     var f: JSON
+    /// Plein écran : tous les tiroirs ouverts.
+    var openAll: Bool = false
 
     var body: some View {
         Card {
             CardTitle(title: "Analyse complète", note: [f["type"].str ?? "", Fmt.date(f["date"].str)].filter { !$0.isEmpty }.joined(separator: " · "))
             if let n = f["note_methode"].str { Text(n).font(.caption).foregroundStyle(Color.sec) }
+            if let n = f["complement"].str { Text(n).font(.caption).foregroundStyle(Color.sec).fixedSize(horizontal: false, vertical: true) }
             Drawer(title: "Structurel ou passager ?", open: true) { para(f["structurel"].str) }
-            Drawer(title: "Thèse") { para(f["these"].str) }
+            Drawer(title: "Thèse", open: openAll) { para(f["these"].str) }
             if !f["piliers"].arr.isEmpty {
-                Drawer(title: "Les 15 piliers") {
+                Drawer(title: "Les 15 piliers", open: openAll) {
                     ForEach(f["piliers"].arr.indices, id: \.self) { k in PillarRow(p: f["piliers"][k]) }
                 }
             }
-            if !f["scen12"].arr.isEmpty { Drawer(title: "Scénarios à 12 mois") { Scenarios(a: f["scen12"].arr) } }
-            if !f["scen5"].arr.isEmpty { Drawer(title: "Scénarios à 5 ans") { Scenarios(a: f["scen5"].arr) } }
+            if !f["scen12"].arr.isEmpty { Drawer(title: "Scénarios à 12 mois", open: openAll) { Scenarios(a: f["scen12"].arr) } }
+            if !f["scen5"].arr.isEmpty { Drawer(title: "Scénarios à 5 ans", open: openAll) { Scenarios(a: f["scen5"].arr) } }
             if !f["calculs"].arr.isEmpty {
-                Drawer(title: "Calculs faits maison") {
+                Drawer(title: "Calculs faits maison", open: openAll) {
                     ForEach(f["calculs"].arr.indices, id: \.self) { k in
                         let c = f["calculs"][k]
                         VStack(alignment: .leading, spacing: 2) {
@@ -695,15 +723,15 @@ struct FullAnalysis: View {
                     }
                 }
             }
-            if !f["series10"]["rows"].arr.isEmpty { Drawer(title: "Dix ans de comptes") { TenYears(s: f["series10"]) } }
-            if !f["risques"].arr.isEmpty { Drawer(title: "Risques") { Bullets(items: f["risques"].strings, color: .down) } }
-            Drawer(title: "Ce qui ferait changer d'avis") { para(f["changer"].str) }
-            if !f["dates"].arr.isEmpty { Drawer(title: "Agenda") { Bullets(items: dated(f["dates"])) } }
-            if !f["faits"].arr.isEmpty { Drawer(title: "Faits récents") { Bullets(items: dated(f["faits"])) } }
-            Drawer(title: "Niveaux de cours") { para(f["niveaux"].str) }
-            Drawer(title: "Dividende et accès") { para([f["dividende"].str, f["acces"].str].compactMap { $0 }.joined(separator: "\n\n")) }
+            if !f["series10"]["rows"].arr.isEmpty { Drawer(title: "Dix ans de comptes", open: openAll) { TenYears(s: f["series10"]) } }
+            if !f["risques"].arr.isEmpty { Drawer(title: "Risques", open: openAll) { Bullets(items: f["risques"].strings, color: .down) } }
+            Drawer(title: "Ce qui ferait changer d'avis", open: openAll) { para(f["changer"].str) }
+            if !f["dates"].arr.isEmpty { Drawer(title: "Agenda", open: openAll) { Bullets(items: dated(f["dates"])) } }
+            if !f["faits"].arr.isEmpty { Drawer(title: "Faits récents", open: openAll) { Bullets(items: dated(f["faits"])) } }
+            Drawer(title: "Niveaux de cours", open: openAll) { para(f["niveaux"].str) }
+            Drawer(title: "Dividende et accès", open: openAll) { para([f["dividende"].str, f["acces"].str].compactMap { $0 }.joined(separator: "\n\n")) }
             if !f["sensibilites"].obj.isEmpty {
-                Drawer(title: "Sensibilités") {
+                Drawer(title: "Sensibilités", open: openAll) {
                     let s = f["sensibilites"].obj.sorted { ($0.value.dbl ?? 0) > ($1.value.dbl ?? 0) }
                     ForEach(s.indices, id: \.self) { k in
                         let v = s[k].value.dbl
@@ -711,9 +739,9 @@ struct FullAnalysis: View {
                     }
                 }
             }
-            Drawer(title: "Histoire") { para(f["histoire"].str) }
-            if !f["averifier"].arr.isEmpty { Drawer(title: "À vérifier") { Bullets(items: f["averifier"].strings) } }
-            if !f["sources"].arr.isEmpty { Drawer(title: "Sources") { Bullets(items: f["sources"].strings) } }
+            Drawer(title: "Histoire", open: openAll) { para(f["histoire"].str) }
+            if !f["averifier"].arr.isEmpty { Drawer(title: "À vérifier", open: openAll) { Bullets(items: f["averifier"].strings) } }
+            if !f["sources"].arr.isEmpty { Drawer(title: "Sources", open: openAll) { Bullets(items: f["sources"].strings) } }
         }
     }
 
@@ -772,12 +800,7 @@ struct PillarRow: View {
                 HStack {
                     Text(p["nom"].str ?? "").font(.subheadline).foregroundStyle(Color.ink).multilineTextAlignment(.leading)
                     Spacer()
-                    HStack(spacing: 3) {
-                        ForEach(1...5, id: \.self) { k in
-                            RoundedRectangle(cornerRadius: 3).fill(note.map { Double(k) <= $0 } ?? false ? Color.deep : Color.deep.opacity(0.12))
-                                .frame(width: 14, height: 8)
-                        }
-                    }
+                    NoteDots(note: note)
                 }
                 .contentShape(Rectangle())
             }
@@ -785,7 +808,7 @@ struct PillarRow: View {
             if open {
                 if !p["pour"].arr.isEmpty { Text("Pour").font(.caption.bold()).foregroundStyle(Color.up); Bullets(items: p["pour"].strings, color: .up) }
                 if !p["contre"].arr.isEmpty { Text("Contre").font(.caption.bold()).foregroundStyle(Color.down); Bullets(items: p["contre"].strings, color: .down) }
-                Text("Note \(note.map { Fmt.num($0, 0) } ?? "non notée")/5 · confiance \(p["conf"].str ?? "–")").font(.caption2).foregroundStyle(Color.sec)
+                Text("Note \(Fmt.note5(note))\(note == nil ? "" : "/5") · confiance \(p["conf"].str ?? "–")").font(.caption2).foregroundStyle(Color.sec)
             }
         }
         .padding(.vertical, 2)

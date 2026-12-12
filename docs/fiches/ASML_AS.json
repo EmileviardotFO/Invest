@@ -16,7 +16,7 @@
  "eliminatoires": "Aucun. À surveiller de près : la loi américaine MATCH (fin des ventes et de la maintenance de DUV en Chine, environ 20 % des ventes 2026) et les accusations du secrétaire au Commerce sur un possible EUV en Chine (démenties, aucune preuve montrée).",
  "structurel": "Mixte, à dominante passagère — les fondamentaux accélèrent (ventes 2026 +36 %, marge brute 57,5 %, demande 2027-2028 supérieure à la capacité) ; la baisse d'un mois vient du secteur (démission du PDG de Nvidia le 12 novembre, vente des valeurs de l'IA) et d'un risque politique réel mais borné (MATCH Act).",
  "these": "Monopole mondial de la lithographie EUV, seul passage obligé vers les puces les plus avancées ; la demande dépasse ce qu'ASML peut produire en 2027 et 2028 et les clients versent des acomptes. Rentabilité exceptionnelle (marge d'exploitation 44 % au 3e trimestre, ROIC ≈ 62 %), trésorerie nette ≈ 10 Md€. Prix correct, pas bon marché : 28,5 fois le bénéfice 2026 estimé à partir des prévisions de la société, 24,5 fois le résultat d'exploitation, 30 % sous le plus haut.",
- "histoire": "Créée en 1984 en coentreprise entre Philips et ASM International (ASM Lithography), puis indépendante ; cotée à Amsterdam et au Nasdaq depuis 1995. Rachats clés : Cymer (source de lumière EUV, 2013), HMI (métrologie par faisceau d'électrons, 2016), participation de 24,9 % dans Carl Zeiss SMT (optiques, 2016), Berliner Glas (2020). EUV en production de série chez les clients vers 2019 ; premiers High NA livrés fin 2023, passés en production au 3e trimestre 2026. Christophe Fouquet PDG depuis avril 2024, Roger Dassen directeur financier. Environ 1,3 Md€ investis dans Mistral AI (2025). Pas d'actionnaire de contrôle. Ne pas confondre avec ASM International (ASM.AS).",
+ "histoire": "Créée en 1984 en coentreprise entre Philips et ASM International (ASM Lithography), puis indépendante ; cotée à Amsterdam et au Nasdaq depuis 1995. Rachats clés : Cymer (source de lumière EUV, 2013), HMI (métrologie par faisceau d'électrons, 2016), participation de 24,9 % dans Carl Zeiss SMT (optiques, 2016), Berliner Glas (2020). EUV en production de série chez les clients vers 2019 ; premiers High NA livrés fin 2023, passés en production au 3e trimestre 2026. Christophe Fouquet PDG depuis avril 2024, Roger Dassen directeur financier. Environ 1,3 Md€ investis dans Mistral AI (2025). Pas d'actionnaire de contrôle : BlackRock 6,83 % (déclarations SEC et AFM au 18/02/2026, site d'ASML), Capital Group autour de 5 % des droits de vote selon le registre de l'AFM (date de la déclaration à vérifier) ; une fondation néerlandaise peut émettre des actions de préférence en cas d'offre hostile. 385,4 M d'actions en circulation au 31/12/2025. Ne pas confondre avec ASM International (ASM.AS).",
  "piliers": [
   {
    "id": "02",
@@ -37,16 +37,16 @@
    "id": "03",
    "nom": "Marchés et expositions",
    "note": 3.5,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "Moteur structurel : l'IA pousse logique avancée et mémoire (HBM, DRAM) ; ventes 2026 +36 % visées",
     "Logique 54 % et mémoire 46 % des ventes de systèmes au 3e trimestre 2026 : deux moteurs",
-    "Clients qui veulent déjà réserver pour 2029 et 2030"
+    "Premier client à 23,9 % des ventes 2025 (≈ 7,8 Md€) : sous le seuil de 30 % de la grille ; clients qui veulent déjà réserver pour 2029-2030"
    ],
    "contre": [
-    "Chine ≈ 20 % des ventes 2026 (27 % en 2025 selon le CSIS), menacée par le MATCH Act",
-    "Clientèle très concentrée (TSMC, Samsung, SK Hynix, Intel, Micron) : part du premier client à vérifier dans le rapport annuel",
-    "Équipement de capacité : sensible au cycle d'investissement des fondeurs"
+    "Quatre clients au-dessus de 10 % des ventes font 61,2 % du total 2025, les deux premiers 38,0 % (16,6 % pour le premier en 2024) : concentration en hausse",
+    "Chine 29,1 % des ventes totales 2025 (9,5 Md€ ; 36,1 % en 2024) et 33 % des ventes de systèmes ; ≈ 20 % attendu en 2026, menacé par le MATCH Act",
+    "Trois pays font 79,6 % des ventes 2025 : Chine 29,1 %, Taïwan 25,5 % (8,34 Md€), Corée du Sud 25,0 % (≈ 8,2 Md€) ; États-Unis 12,5 %, Japon 4,3 %"
    ]
   },
   {
@@ -179,7 +179,7 @@
    "contre": [
     "MATCH Act : jusqu'à 5-7 Md€ de ventes chinoises en jeu (Morningstar) ; −10 % de CA 2028 selon JPMorgan",
     "Accusation américaine d'un EUV en Chine, démentie, sans preuve montrée : risque de sanction",
-    "Taïwan via TSMC, premier client probable"
+    "Taïwan (25,5 % des ventes 2025) et Corée du Sud (25,0 %) : deux zones de tension géopolitique pour la moitié du chiffre d'affaires"
    ]
   },
   {
@@ -371,6 +371,10 @@
    "t": "1er trimestre : CA 8 767 M€, marge brute 53,0 %, BPA 7,15 € ; prévision 2026 relevée à 36-40 Md€."
   },
   {
+   "d": "2026-02-25",
+   "t": "Rapport annuel 2025 : premier client 23,9 % des ventes (16,6 % en 2024), quatre clients au-dessus de 10 % = 61,2 % ; Chine 29,1 % des ventes totales (36,1 % en 2024), Taïwan 25,5 %, Corée du Sud 25,0 %, États-Unis 12,5 % ; plus de 44 000 salariés."
+  },
+  {
    "d": "2026-01-28",
    "t": "Exercice 2025 : CA 32 667 M€ (+15,6 %), marge brute 52,8 %, résultat net 9 609 M€, BPA 24,73 €, carnet 38,8 Md€ ; dividende 7,50 € (+17 %) ; rachat jusqu'à 12 Md€ d'ici fin 2028."
   }
@@ -447,25 +451,27 @@
   ]
  ],
  "averifier": [
-  "Dette exacte au 27 septembre 2026 (remboursement de l'obligation de juillet 2026 supposé)",
+  "Dette exacte au 27 septembre 2026 (remboursement de l'obligation de juillet 2026 supposé ; 3,68 Md€ en valeur comptable au 31/12/2025 dont 0,99 Md€ échu en juillet 2026)",
   "Résultat d'exploitation exact du 1er trimestre 2026 (36 % retenu) et du 4e trimestre 2025 (estimé 3,45 Md€)",
   "Traitement fiscal du gain sur Mistral AI",
-  "Part du premier client et des cinq premiers (rapport annuel 2025)",
-  "Principaux actionnaires",
-  "Ventilation géographique 2026 au-delà de « Chine ≈ 20 % »",
+  "Concentration clients 2025 (23,9 % / 38,0 % / 61,2 %) relevée via des extraits du 20-F publiés par des tiers : à recouper ligne à ligne dans la note sur la concentration du 20-F",
+  "Part de la Chine 2025 : 29,1 % des ventes totales d'après la ventilation géographique du 20-F (9,5 Md€), alors que le CSIS cite 27 % ; on retient le 20-F",
   "Nombre d'actions en fin d'année après les rachats du 4e trimestre (383,1 M retenu)",
-  "Historique 2021-2024 (CA 18,6 / 21,2 / 27,6 / 28,3 Md€) à recouper avec les rapports annuels"
+  "Chiffre d'affaires 2022 (21,2 Md€) à recouper ; 2021, 2023 et 2024 confirmés par les 20-F"
  ],
  "sources": [
   "ASML, communiqué et présentation du 3e trimestre 2026 (6-K, 2026-10-14)",
   "Transcription de l'appel aux investisseurs du 2026-10-14",
   "ASML, communiqués du 1er trimestre 2026 (2026-04-15) et du 4e trimestre 2025 (2026-01-28)",
   "ASML, rapport annuel 2025 (6-K, 2026-02-25)",
+  "ASML, rapport annuel 20-F 2025 (SEC, 2026-02-25) : ventilation géographique et concentration clients",
+  "ASML, page Actionnaires (principaux actionnaires au 18/02/2026) ; registre des participations de l'AFM",
   "ASML, transactions de rachat (2026-12-07)",
   "Euronext, clôture du 2026-12-11",
   "Bloomberg / TechCrunch (2026-06-19)",
   "NL Times, The Next Web, Wisevoter (2026-12-09 au 11)",
   "Morningstar (octobre 2026), MarketBeat (novembre 2026), MarketScreener (consensus et calendrier)"
  ],
- "depuis": "première fiche"
+ "depuis": "première fiche",
+ "complement": "Complété le 2026-12-12 (même jour) avec le rapport annuel 2025 : concentration clients, ventilation géographique, actionnaires. Notes inchangées ; confiance du pilier 03 relevée à élevée. La confiance globale reste moyenne : elle dépend du vote du MATCH Act et des résultats du 27 janvier."
 }

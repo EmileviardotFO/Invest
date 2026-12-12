@@ -270,6 +270,13 @@ jour même). Voir `ios/README.md` (installation, onglets, import du portefeuille
   (rendement 12 mois, versements par année en barres, croissance 5 ans), chiffres de la société, objectifs des analystes,
   comptes annuels, détenteurs, histoire (champ `info`, Yahoo et SEC). « Creuser avec Claude » adapte la demande à la
   classe du fichier (pépite, émergente, leader, piège) et au maillon (`Store.classContext`).
+- Notes cliquables (2026-12-12) : dans la carte « Dernière analyse » de la fiche, chaque note sur 100 ouvre `NoteDetailView`
+  (`Views/NoteDetailView.swift`) : pilier par pilier, points gagnés sur points possibles en barres (note × poids × 0,2, poids
+  ramenés sur 100 si un pilier n'est pas noté), arguments pour et contre au toucher, écart signalé si le recalcul diffère de
+  la note enregistrée, multiples et niveaux (valorisation), scénarios (potentiel), éliminatoires (qualité), piliers à confiance
+  moyenne ou faible et points à vérifier. « Lire l'analyse complète » ouvre `FullAnalysisSheet` (tous les tiroirs ouverts).
+  Pondérations recopiées dans `NoteKind.weights` : à modifier en même temps que le référentiel. Champ facultatif `complement`
+  d'une fiche : ajout du même jour (notes inchangées), affiché sous le titre de l'analyse complète.
 - Liens profonds : `investoutlook://v/<valeur>`, `secteur/<id>`, `valeurs`, `news` (à utiliser dans les notifications
   ntfy une fois l'app installée ; elles pointent encore vers le site).
 - Code écrit sans pouvoir compiler (pas de Xcode dans l'environnement de Claude) : erreurs de compilation à corriger
