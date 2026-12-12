@@ -215,6 +215,11 @@ jour même). Voir `ios/README.md` (installation, onglets, import du portefeuille
   valeur). Graphiques et analyses complètes lus à la demande dans `docs/charts/` et `docs/fiches/`. On corrige le
   script, jamais le JSON. 10 ans par secteur : pas d'historique collecté (fetch_market garde 3,5 ans hebdomadaires).
 - Privé : portefeuille (export CSV Trade Republic importé dans l'app, fichier local).
+  Portefeuille (dernier état, 2026-12-12) : mise en page RECOPIÉE de Trade Republic aux couleurs de la charte — nom du compte,
+  valeur et variation de la période, périodes en texte 1J 1S 1M 6M YTD 1A Max (Max par défaut), courbe seule (verte en gain,
+  rouge en perte) avec pointillés au point de départ, tuiles Investi / Plus-value / Revenus, sections Investissements, Fonds
+  communs de placement, Crypto, Obligations (en bas) ; chaque ligne : logo 30 px, nom, valeur, gain de la période à droite
+  (calculé avec `PHPoint.parts`) ; filtre discret « Tout ⌄ » gris en haut à droite ; textes un cran plus petits partout.
   Style « plateforme » retenu le 2026-12-12 (canevas, page « Nouvelle interface »), AUX COULEURS DE LA CHARTE : lignes
   flottantes sans carte (logo carré 42 px, nom, quantité en étiquette « ×… » puis valeur, écart ▲ ▼ à droite), pastilles de
   filtre (Tout par défaut, une ou plusieurs catégories détenues ; obligations toujours en bas), sélecteur « Depuis l'achat /

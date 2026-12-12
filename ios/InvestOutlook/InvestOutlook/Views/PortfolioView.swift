@@ -2,101 +2,84 @@ import SwiftUI
 import Charts
 import UniformTypeIdentifiers
 
-/// Portefeuille, style « plateforme » retenu le 2026-12-12 (couleurs de la charte) : en-tête flottant avec la valeur
-/// et la courbe, pastilles de filtre (Tout par défaut, une ou plusieurs catégories détenues), liste « Investissements »
-/// en lignes flottantes, obligations toujours en bas, écart depuis l'achat ou du jour au choix.
+/// Portefeuille, mise en page reprise de Trade Republic (décision du 2026-12-12) aux couleurs de la charte :
+/// nom du compte, valeur et variation de la période, périodes en texte (1J 1S 1M 6M YTD 1A Max), courbe seule avec la
+/// ligne pointillée du point de départ, petites tuiles, puis sections « Investissements », « Fonds communs de placement »,
+/// « Crypto » et « Obligations » (toujours en bas). Chaque ligne : logo, nom, valeur ; à droite le gain de la période.
+/// Filtre discret en haut à droite (Tout ou une ou plusieurs catégories détenues).
 struct PortfolioView: View {
     @EnvironmentObject var store: Store
     @State private var importing = false
     @State private var error: String?
     @State private var confirmWipe = false
     @State private var sel: Set<String> = []
-    @State private var mode = "achat"
+    @State private var span = "Max"
 
     static let cats: [(id: String, label: String)] = [
         ("etf", "ETF"), ("actions", "Actions"), ("pea", "PEA"), ("crypto", "Crypto"), ("oblig", "Obligations"),
     ]
+
+    /// Date de début d'une période (nil : depuis le départ).
+    static func start(_ span: String, from end: Date = Date()) -> Date? {
+        let cal = Calendar.current
+        switch span {
+        case "1J": return cal.startOfDay(for: end)
+        case "1S": return cal.date(byAdding: .day, value: -7, to: end)
+        case "1M": return cal.date(byAdding: .month, value: -1, to: end)
+        case "6M": return cal.date(byAdding: .month, value: -6, to: end)
+        case "YTD": return cal.date(from: cal.dateComponents([.year], from: end))
+        case "1A": return cal.date(byAdding: .year, value: -1, to: end)
+        default: return nil
+        }
+    }
+
+    /// Gain d'une ligne sur la période : variation de valeur moins les achats et ventes de la période.
+    func gain(_ l: Line) -> Double? {
+        let v = store.liveValue(l)
+        switch span {
+        case "1J": return store.dayChangeEUR(l)
+        case "Max": return l.cost.map { v - $0 }
+        default:
+            guard let s = Self.start(span) else { return nil }
+            let pts = store.history.points
+            guard let p0 = pts.first(where: { $0.d >= s }) ?? pts.last else { return l.cost.map { v - $0 } }
+            let inv = l.cost ?? (pts.last?.partsInv[l.isin] ?? 0)
+            return (v - (p0.parts[l.isin] ?? 0)) - (inv - (p0.partsInv[l.isin] ?? 0))
+        }
+    }
 
     var body: some View {
         let lines = store.lines
         let held = Set(lines.map(\.pocket))
         let cats = Self.cats.filter { held.contains($0.id) }
         let shown = lines.filter { sel.isEmpty || sel.contains($0.pocket) }
-        let main = shown.filter { !$0.isBond }.sorted { store.liveValue($0) > store.liveValue($1) }
-        let bonds = shown.filter(\.isBond).sorted { store.liveValue($0) > store.liveValue($1) }
+        let byValue: ([Line]) -> [Line] = { list in list.sorted { a, b in store.liveValue(a) > store.liveValue(b) } }
+        let funds = byValue(shown.filter { $0.kind == "Fonds" })
+        let crypto = byValue(shown.filter { $0.pocket == "crypto" })
+        let bonds = byValue(shown.filter(\.isBond))
+        let invest = byValue(shown.filter { !$0.isBond && $0.pocket != "crypto" && $0.kind != "Fonds" })
+        let title = sel.isEmpty ? "Portefeuille" : cats.filter { sel.contains($0.id) }.map(\.label).joined(separator: " · ")
         ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
+            VStack(alignment: .leading, spacing: 14) {
                 if store.portfolio == nil {
                     importCard
                 } else {
-                    HStack {
-                        Spacer()
-                        Menu {
-                            Button { withAnimation(.easeInOut(duration: 0.25)) { sel = [] } } label: {
-                                if sel.isEmpty { Label("Tout", systemImage: "checkmark") } else { Text("Tout") }
-                            }
-                            Divider()
-                            ForEach(cats, id: \.id) { c in
-                                Button {
-                                    withAnimation(.easeInOut(duration: 0.25)) {
-                                        if sel.contains(c.id) { sel.remove(c.id) } else { sel.insert(c.id) }
-                                        if sel.count == cats.count { sel = [] }
-                                    }
-                                } label: {
-                                    if sel.contains(c.id) { Label(c.label, systemImage: "checkmark") } else { Text(c.label) }
-                                }
-                            }
-                        } label: {
-                            HStack(spacing: 3) {
-                                Text(sel.isEmpty ? "Tout" : cats.filter { sel.contains($0.id) }.map(\.label).joined(separator: ", "))
-                                Image(systemName: "chevron.down").font(.system(size: 9, weight: .semibold))
-                            }
-                            .font(.caption).foregroundStyle(Color.sec)
-                        }
-                        .menuActionDismissBehavior(.disabled)
-                    }
-                    .padding(.bottom, -8)
-                    PortfolioHeader(lines: shown, only: sel.isEmpty ? nil : Set(shown.map(\.isin)),
-                                    title: sel.isEmpty ? "Mon portefeuille" : cats.filter { sel.contains($0.id) }.map(\.label).joined(separator: " · "))
                     HStack(alignment: .firstTextBaseline) {
-                        Text("Investissements").font(.system(size: 17, weight: .bold)).foregroundStyle(Color.ink)
+                        Text(title).font(.subheadline.weight(.semibold)).foregroundStyle(Color.sec)
                         Spacer()
-                        Menu {
-                            Picker("Écart", selection: $mode) {
-                                Text("Depuis l'achat").tag("achat")
-                                Text("Aujourd'hui").tag("jour")
-                            }
-                        } label: {
-                            HStack(spacing: 3) {
-                                Text(mode == "achat" ? "Depuis l'achat" : "Aujourd'hui")
-                                Image(systemName: "chevron.down").font(.system(size: 9, weight: .semibold))
-                            }
-                            .font(.caption.weight(.semibold)).foregroundStyle(Color.deep)
-                        }
+                        filterMenu(cats)
                     }
-                    .padding(.top, 4)
-                    LazyVStack(alignment: .leading, spacing: 0) {
-                        ForEach(main) { l in
-                            NavigationLink(value: Route.product(l.isin)) { PositionRow(line: l, mode: mode) }
-                                .buttonStyle(.plain)
-                                .transition(.opacity.combined(with: .offset(y: 10)))
-                        }
-                        if !bonds.isEmpty {
-                            if !main.isEmpty {
-                                Text("Obligations").font(.caption.bold()).textCase(.uppercase).tracking(0.8)
-                                    .foregroundStyle(Color.sec).padding(.top, 14).padding(.bottom, 2)
-                            }
-                            ForEach(bonds) { l in
-                                NavigationLink(value: Route.product(l.isin)) { PositionRow(line: l, mode: mode) }
-                                    .buttonStyle(.plain)
-                                    .transition(.opacity.combined(with: .offset(y: 10)))
-                            }
-                        }
-                    }
+                    PortfolioHeader(lines: shown, only: sel.isEmpty ? nil : Set(shown.map(\.isin)), span: $span)
+                    tiles(shown)
+                    section("Investissements", invest)
+                    section("Fonds communs de placement", funds)
+                    section("Crypto", crypto)
+                    section("Obligations", bonds)
                     footer(lines)
                 }
             }
             .padding(.horizontal, 18).padding(.bottom, 24)
+            .animation(.easeInOut(duration: 0.25), value: sel)
         }
         .refreshable {
             await store.syncTransactions()
@@ -124,6 +107,67 @@ struct PortfolioView: View {
         }
     }
 
+    func filterMenu(_ cats: [(id: String, label: String)]) -> some View {
+        Menu {
+            Button { sel = [] } label: {
+                if sel.isEmpty { Label("Tout", systemImage: "checkmark") } else { Text("Tout") }
+            }
+            Divider()
+            ForEach(cats, id: \.id) { c in
+                Button {
+                    if sel.contains(c.id) { sel.remove(c.id) } else { sel.insert(c.id) }
+                    if sel.count == cats.count { sel = [] }
+                } label: {
+                    if sel.contains(c.id) { Label(c.label, systemImage: "checkmark") } else { Text(c.label) }
+                }
+            }
+        } label: {
+            HStack(spacing: 3) {
+                Text(sel.isEmpty ? "Tout" : "\(sel.count) catégorie\(sel.count > 1 ? "s" : "")")
+                Image(systemName: "chevron.down").font(.system(size: 9, weight: .semibold))
+            }
+            .font(.caption).foregroundStyle(Color.sec)
+        }
+        .menuActionDismissBehavior(.disabled)
+    }
+
+    func tiles(_ lines: [Line]) -> some View {
+        let costed = lines.filter { $0.cost != nil }
+        let inv = costed.reduce(0) { $0 + ($1.cost ?? 0) }
+        let pl = costed.reduce(0) { $0 + store.liveValue($1) } - inv
+        let income = lines.reduce(0) { $0 + $1.income }
+        return HStack(spacing: 8) {
+            tile("Investi", Fmt.money(inv, "EUR"), .ink)
+            tile("Plus-value", Fmt.arrowEuros(pl), Fmt.color(pl))
+            tile("Revenus", Fmt.money(income, "EUR"), .ink)
+        }
+    }
+
+    func tile(_ label: String, _ value: String, _ color: Color) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(label).font(.caption2.weight(.medium)).foregroundStyle(Color.sec)
+            Text(value).font(.system(size: 13, weight: .semibold).monospacedDigit()).foregroundStyle(color).lineLimit(1).minimumScaleFactor(0.8)
+        }
+        .padding(.horizontal, 10).padding(.vertical, 8)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(Color.cardBg))
+    }
+
+    @ViewBuilder
+    func section(_ title: String, _ lines: [Line]) -> some View {
+        if !lines.isEmpty {
+            VStack(alignment: .leading, spacing: 0) {
+                Text(title).font(.system(size: 15, weight: .semibold)).foregroundStyle(Color.ink).padding(.bottom, 4)
+                ForEach(lines) { l in
+                    NavigationLink(value: Route.product(l.isin)) { PositionRow(line: l, gain: gain(l)) }
+                        .buttonStyle(.plain)
+                        .transition(.opacity)
+                }
+            }
+            .padding(.top, 6)
+        }
+    }
+
     var importCard: some View {
         Card {
             Text("Importe ton export Trade Republic").font(.headline)
@@ -136,17 +180,10 @@ struct PortfolioView: View {
     }
 
     func footer(_ lines: [Line]) -> some View {
-        let income = lines.reduce(0) { $0 + $1.income }
         let transfers = lines.filter { $0.costFromTransfer }
         return VStack(alignment: .leading, spacing: 8) {
-            Divider().overlay(Color.rule)
-            HStack {
-                Text("Coupons et dividendes reçus (nets)").font(.caption).foregroundStyle(Color.sec)
-                Spacer()
-                Text(Fmt.signedEuros(income)).font(.subheadline.bold().monospacedDigit()).foregroundStyle(Fmt.color(income))
-            }
             if !transfers.isEmpty {
-                Text("* Lignes reçues par transfert (\(transfers.map(\.label).joined(separator: ", "))) : Trade Republic ne donne pas leur prix d'achat, le prix de revient retenu est le cours au jour du transfert.")
+                Text("Lignes reçues par transfert (\(transfers.map(\.label).joined(separator: ", "))) : prix de revient = cours au jour du transfert, faute de prix d'achat.")
                     .font(.caption2).foregroundStyle(Color.sec)
             }
             if let m = store.portfolio?.meta {
@@ -158,211 +195,159 @@ struct PortfolioView: View {
                 Spacer()
                 Button(role: .destructive) { confirmWipe = true } label: { Label("Effacer", systemImage: "trash") }
             }
-            .font(.footnote)
+            .font(.caption)
             if let e = error { Text(e).font(.caption).foregroundStyle(Color.down) }
         }
-        .padding(.top, 8)
+        .padding(.top, 14)
     }
 }
 
-// MARK: - Carte de tête
+// MARK: - En-tête : valeur, variation de la période, périodes, courbe
 
 struct PortfolioHeader: View {
     @EnvironmentObject var store: Store
     var lines: [Line]
     /// Lignes retenues par le filtre (nil : tout le portefeuille)
     var only: Set<String>? = nil
-    var title = "Mon portefeuille"
-    @State private var span = "Départ"
+    @Binding var span: String
     @State private var selected: Date?
     @State private var appeared = false
-    @Namespace private var ns
 
-    static let spans = ["1M", "3M", "6M", "1A", "Départ"]
+    static let spans = ["1J", "1S", "1M", "6M", "YTD", "1A", "Max"]
 
-    func cut(_ pts: [PHPoint]) -> [PHPoint] {
-        guard let end = pts.last?.d else { return pts }
-        let cal = Calendar.current
-        let from: Date? = {
-            switch span {
-            case "1M": return cal.date(byAdding: .month, value: -1, to: end)
-            case "3M": return cal.date(byAdding: .month, value: -3, to: end)
-            case "6M": return cal.date(byAdding: .month, value: -6, to: end)
-            case "1A": return cal.date(byAdding: .year, value: -1, to: end)
-            default: return nil
-            }
-        }()
-        guard let f = from else { return pts }
-        return pts.filter { $0.d >= f }
+    struct Pt: Identifiable {
+        var id: Date { d }
+        var d: Date
+        var v: Double
+        var inv: Double
     }
 
-    /// Historique, dont le dernier point est remplacé par la valeur en direct.
-    func withNow(value: Double, invested: Double) -> [PHPoint] {
-        var all = store.history.points.map { $0.only(only) }
+    /// Points de la période et valeur de départ (ligne pointillée).
+    func series(value: Double, invested: Double) -> (pts: [Pt], base: Double, gain: Double, pct: Double?) {
+        if span == "1J" {
+            let lp = LivePortfolio.compute(lines: lines, live: store.live, eurusd: store.core.eurusd)
+            let pts = lp.curve.map { Pt(d: $0.t, v: $0.v, inv: 0) }
+            let base = lp.prevValue > 0 ? lp.prevValue : (pts.first?.v ?? value)
+            let g = value - base
+            return (pts, base, g, base > 0 ? g / base * 100 : nil)
+        }
+        var all = store.history.points.map { $0.only(only) }.map { Pt(d: $0.d, v: $0.v, inv: $0.inv) }
         if let last = all.last, Calendar.current.isDateInToday(last.d) { all.removeLast() }
-        if !all.isEmpty { all.append(PHPoint(d: Date(), v: value, inv: invested)) }
-        return all
+        if !all.isEmpty { all.append(Pt(d: Date(), v: value, inv: invested)) }
+        let pts: [Pt] = {
+            guard let s = PortfolioView.start(span) else { return all }
+            let c = all.filter { $0.d >= s }
+            return c.count >= 2 ? c : all
+        }()
+        guard let a = pts.first, let b = pts.last else { return (pts, value, 0, nil) }
+        let g = (b.v - a.v) - (b.inv - a.inv)
+        let basis = a.v + max(0, b.inv - a.inv)
+        return (pts, a.v, g, basis > 0 ? g / basis * 100 : nil)
     }
 
     var body: some View {
         let value = lines.reduce(0) { $0 + store.liveValue($1) }
-        let costed = lines.filter { $0.cost != nil }
-        let invested = costed.reduce(0) { $0 + ($1.cost ?? 0) }
-        let pl = costed.reduce(0) { $0 + store.liveValue($1) } - invested
-        let plPct: Double? = invested > 0 ? pl / invested * 100 : nil
-        let day = lines.compactMap { store.dayChangeEUR($0) }.reduce(0, +)
-        let pts = cut(withNow(value: value, invested: invested + lines.filter { $0.cost == nil }.reduce(0) { $0 + $1.value }))
-        let point = selected.flatMap { s in pts.min { abs($0.d.timeIntervalSince(s)) < abs($1.d.timeIntervalSince(s)) } }
-        let gain: Double? = {
-            guard let a = pts.first, let b = pts.last else { return nil }
-            return (b.v - a.v) - (b.inv - a.inv)
-        }()
-        let gainPct: Double? = {
-            guard let a = pts.first, let b = pts.last, let g = gain else { return nil }
-            let base = a.v + max(0, b.inv - a.inv)
-            return base > 0 ? g / base * 100 : nil
-        }()
-        let up = (gain ?? pl) >= 0
-        let lo = pts.map { min($0.v, $0.inv) }.min() ?? 0
-        let hi = pts.map { max($0.v, $0.inv) }.max() ?? 1
+        let invested = lines.reduce(0) { $0 + ($1.cost ?? $1.value) }
+        let s = series(value: value, invested: invested)
+        let point = selected.flatMap { t in s.pts.min { abs($0.d.timeIntervalSince(t)) < abs($1.d.timeIntervalSince(t)) } }
+        let up = s.gain >= 0
+        let col = up ? Color.up : Color.down
+        let vals = s.pts.map(\.v) + [s.base]
+        let lo = vals.min() ?? 0
+        let hi = vals.max() ?? 1
         let shown = point?.v ?? value
 
-        VStack(alignment: .leading, spacing: 10) {
-            HStack {
-                Eyebrow(text: title)
-                Spacer()
-                if let t = store.liveAt {
-                    Circle().fill(Color.up).frame(width: 7, height: 7)
-                    Text("en direct · " + t.formatted(date: .omitted, time: .shortened)).font(.caption).foregroundStyle(Color.sec)
-                }
-            }
-            HStack(alignment: .firstTextBaseline, spacing: 10) {
-                Text(Fmt.euros(shown))
-                    .font(.system(size: 28, weight: .bold).monospacedDigit())
-                    .foregroundStyle(Color.deep)
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .firstTextBaseline, spacing: 8) {
+                Text(Fmt.money(shown, "EUR"))
+                    .font(.system(size: 26, weight: .bold).monospacedDigit())
+                    .foregroundStyle(Color.ink)
                     .contentTransition(.numericText(value: shown))
                     .animation(.snappy, value: shown)
                 if let p = point {
-                    Text(Fmt.arrowEuros(p.pl)).font(.footnote.bold().monospacedDigit()).foregroundStyle(Fmt.color(p.pl))
-                } else {
-                    Text(Fmt.arrowEuros(pl, 0) + " · " + Fmt.pct(plPct))
-                        .font(.footnote.bold().monospacedDigit()).foregroundStyle(Fmt.color(pl))
+                    Text(Fmt.date(Fmt.isoDay.string(from: p.d))).font(.caption).foregroundStyle(Color.sec)
+                } else if let pct = s.pct {
+                    Text((up ? "▲ " : "▼ ") + Fmt.num(abs(pct), 2) + " %")
+                        .font(.system(size: 13, weight: .semibold).monospacedDigit()).foregroundStyle(col)
                 }
             }
-            Group {
-                if let p = point {
-                    Text("\(Fmt.date(Fmt.isoDay.string(from: p.d))) · investi \(Fmt.euros(p.inv))")
-                } else {
-                    Text("Plus-value latente depuis le départ · aujourd'hui ") + Text(Fmt.signedEuros(day)).foregroundColor(Fmt.color(day)).bold()
+            HStack(spacing: 0) {
+                ForEach(Self.spans, id: \.self) { p in
+                    Button {
+                        withAnimation(.easeInOut(duration: 0.3)) { span = p; selected = nil }
+                    } label: {
+                        Text(p).font(.system(size: 13, weight: span == p ? .bold : .medium))
+                            .foregroundStyle(span == p ? Color.ink : Color.sec)
+                            .frame(maxWidth: .infinity)
+                    }
+                    .buttonStyle(.plain)
                 }
             }
-            .font(.caption).foregroundStyle(Color.sec)
-
             ZStack {
-                if pts.count > 2 {
+                if s.pts.count >= 2 {
                     Chart {
-                        ForEach(pts) { p in
-                            AreaMark(x: .value("Date", p.d), yStart: .value("Bas", lo), yEnd: .value("Valeur", p.v))
-                                .foregroundStyle(LinearGradient(colors: [(up ? Color.up : Color.down).opacity(0.20), .clear], startPoint: .top, endPoint: .bottom))
-                                .interpolationMethod(.monotone)
-                            LineMark(x: .value("Date", p.d), y: .value("Valeur", p.v), series: .value("Série", "Valeur"))
-                                .foregroundStyle(up ? Color.up : Color.down)
-                                .lineStyle(StrokeStyle(lineWidth: 2.2, lineCap: .round, lineJoin: .round))
-                                .interpolationMethod(.monotone)
-                            LineMark(x: .value("Date", p.d), y: .value("Investi", p.inv), series: .value("Série", "Investi"))
-                                .foregroundStyle(Color.sec.opacity(0.75))
-                                .lineStyle(StrokeStyle(lineWidth: 1.3, dash: [4, 4]))
+                        RuleMark(y: .value("Départ", s.base))
+                            .foregroundStyle(Color.sec.opacity(0.45))
+                            .lineStyle(StrokeStyle(lineWidth: 1, dash: [2, 3]))
+                        ForEach(s.pts) { p in
+                            LineMark(x: .value("Date", p.d), y: .value("Valeur", p.v))
+                                .foregroundStyle(col)
+                                .lineStyle(StrokeStyle(lineWidth: 1.8, lineCap: .round, lineJoin: .round))
+                                .interpolationMethod(.linear)
                         }
                         if let p = point {
-                            RuleMark(x: .value("Date", p.d)).foregroundStyle(Color.ink.opacity(0.3))
-                            PointMark(x: .value("Date", p.d), y: .value("Valeur", p.v)).foregroundStyle(Color.deep).symbolSize(60)
+                            RuleMark(x: .value("Date", p.d)).foregroundStyle(Color.sec.opacity(0.4))
+                            PointMark(x: .value("Date", p.d), y: .value("Valeur", p.v)).foregroundStyle(col).symbolSize(40)
                         }
                     }
-                    .chartYScale(domain: lo...(hi > lo ? hi : lo + 1))
+                    .chartXAxis(.hidden)
                     .chartYAxis(.hidden)
-                    .chartXAxis { AxisMarks(values: .automatic(desiredCount: 4)) { _ in AxisValueLabel(format: .dateTime.month(.abbreviated).year(.twoDigits)) } }
+                    .chartYScale(domain: lo...(hi > lo ? hi : lo + 1))
                     .chartXSelection(value: $selected)
-                    .animation(.easeInOut(duration: 0.45), value: span)
                     .mask(alignment: .leading) {
                         GeometryReader { g in Rectangle().frame(width: appeared ? g.size.width : 0) }
                     }
-                    .onAppear { withAnimation(.easeOut(duration: 1.0)) { appeared = true } }
+                    .onAppear { withAnimation(.easeOut(duration: 0.9)) { appeared = true } }
                 } else if store.historyLoading {
-                    ProgressView("Calcul de l'historique…").font(.caption)
+                    ProgressView().controlSize(.small)
                 } else {
-                    Text("L'historique se calcule dès que les cours sont chargés.").font(.caption).foregroundStyle(Color.sec)
+                    Text(span == "1J" ? "Pas encore de cotation aujourd'hui." : "L'historique se calcule dès que les cours sont chargés.")
+                        .font(.caption).foregroundStyle(Color.sec)
                 }
             }
-            .frame(height: 140)
-
-            HStack(spacing: 14) {
-                Label("valeur", systemImage: "minus").foregroundStyle(up ? Color.up : Color.down)
-                Label("investi", systemImage: "ellipsis").foregroundStyle(Color.sec)
-                Spacer()
-                if let g = gain, span != "Départ" {
-                    Text("\(Fmt.signedEuros(g, 0)) · \(Fmt.pct(gainPct)) sur \(span)").bold().foregroundStyle(Fmt.color(g))
-                }
-            }
-            .font(.caption2)
-
-            HStack(spacing: 6) {
-                ForEach(Self.spans, id: \.self) { s in
-                    Button {
-                        withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) { span = s; selected = nil }
-                    } label: {
-                        Text(s).font(.system(size: 12, weight: span == s ? .bold : .medium))
-                            .foregroundStyle(span == s ? Color.white : Color.sec)
-                            .lineLimit(1).fixedSize()
-                            .frame(maxWidth: .infinity).padding(.vertical, 5)
-                            .background {
-                                if span == s { Capsule().fill(Color.deep).matchedGeometryEffect(id: "span", in: ns) }
-                            }
-                    }
-                    .buttonStyle(.plain)
-                    .frame(maxWidth: .infinity)
-                }
-            }
+            .frame(height: 180)
         }
     }
 }
 
-// MARK: - Ligne flottante
+// MARK: - Ligne
 
-/// Ligne fine : logo, nom, somme investie ; plus-value (ou variation du jour) à droite, ▲ vert / ▼ rouge.
+/// Ligne fine : logo, nom, valeur ; à droite le gain de la période choisie (▲ vert / ▼ rouge).
 struct PositionRow: View {
     @EnvironmentObject var store: Store
     var line: Line
-    var mode: String = "achat"
+    var gain: Double?
 
     var body: some View {
         let v = store.liveValue(line)
-        let delta: Double? = mode == "achat" ? line.cost.map { v - $0 } : store.dayChangeEUR(line)
-        let pct: Double? = mode == "achat"
-            ? line.cost.flatMap { $0 > 0 ? (v - $0) / $0 * 100 : nil }
-            : line.ticker.flatMap { store.live[$0]?.change }
         HStack(spacing: 12) {
-            Logo(item: Item(tk: line.logoKey, name: line.label, sym: ""), size: 32)
-            VStack(alignment: .leading, spacing: 2) {
+            Logo(item: Item(tk: line.logoKey, name: line.label, sym: ""), size: 30)
+            VStack(alignment: .leading, spacing: 1) {
                 Text(line.label).font(.system(size: 14, weight: .semibold)).foregroundStyle(Color.ink).lineLimit(1)
-                Text(line.cost.map { Fmt.money($0, "EUR") + " investis" + (line.costFromTransfer ? "*" : "") } ?? Fmt.money(v, "EUR"))
-                    .font(.system(size: 12).monospacedDigit()).foregroundStyle(Color.sec).lineLimit(1)
+                Text(Fmt.money(v, "EUR")).font(.system(size: 12).monospacedDigit()).foregroundStyle(Color.sec)
+                    .contentTransition(.numericText(value: v))
             }
             Spacer(minLength: 8)
-            VStack(alignment: .trailing, spacing: 1) {
-                if let d = delta {
-                    Text(Fmt.arrowEuros(d))
-                        .font(.system(size: 14, weight: .semibold).monospacedDigit())
-                        .foregroundStyle(Fmt.color(d))
-                        .contentTransition(.numericText(value: d))
-                    if let p = pct {
-                        Text(Fmt.pct(p)).font(.system(size: 11).monospacedDigit()).foregroundStyle(Fmt.color(p))
-                    }
-                } else {
-                    Text("–").font(.caption).foregroundStyle(Color.sec)
-                }
+            if let g = gain {
+                Text(Fmt.arrowEuros(g))
+                    .font(.system(size: 13, weight: .semibold).monospacedDigit())
+                    .foregroundStyle(Fmt.color(g))
+                    .contentTransition(.numericText(value: g))
+            } else {
+                Text("–").font(.caption).foregroundStyle(Color.sec)
             }
         }
-        .padding(.vertical, 8)
+        .padding(.vertical, 7)
         .contentShape(Rectangle())
     }
 }
