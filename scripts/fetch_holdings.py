@@ -57,6 +57,17 @@ def pct(x):
     return x
 
 
+SECTEURS = {"technology": "Technologie", "financial services": "Finance", "healthcare": "Santé",
+            "consumer cyclical": "Consommation cyclique", "communication services": "Communication",
+            "industrials": "Industrie", "consumer defensive": "Consommation de base", "energy": "Énergie",
+            "utilities": "Services publics", "realestate": "Immobilier", "real estate": "Immobilier",
+            "basic materials": "Matériaux"}
+
+
+def fr_sectors(rows):
+    return [[SECTEURS.get(str(n).lower(), n), v] for n, v in rows]
+
+
 def from_yahoo(sym):
     import yfinance as yf
     fd = yf.Ticker(sym).funds_data
@@ -86,10 +97,20 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     manual = json.loads(MANUAL.read_text(encoding="utf-8")).get("etf", {}) if MANUAL.exists() else {}
     done = 0
-    for tk, meta in universe().items():
+    # Les ETF à proxy passent après les autres (ils recopient un fichier déjà écrit)
+    for tk, meta in sorted(universe().items(), key=lambda kv: bool((manual.get(kv[0]) or {}).get("proxy"))):
         path = OUT / f"{safe(tk)}.json"
         m = manual.get(tk) or (manual.get(meta.get("isin")) if meta.get("isin") else None)
-        if m:
+        if m and m.get("proxy"):
+            # ETF synthétique : le panier détenu n'est pas l'exposition ; on montre l'indice via un ETF physique
+            pp = OUT / f"{safe(m['proxy'])}.json"
+            if not pp.exists():
+                continue
+            P = json.loads(pp.read_text(encoding="utf-8"))
+            data = {"rows": P["rows"], "sectors": P.get("sectors", []), "asof": P.get("asof"), "n": P.get("n"),
+                    "lu": P.get("lu"), "src": m["src"] + " — lignes de " + (P.get("name") or m["proxy"]) + ", " + P.get("src", "")}
+            m = None
+        elif m:
             data = {"rows": [[r["name"], r["w"], r.get("tk")] for r in m["rows"]], "sectors": m.get("sectors", []),
                     "src": m["src"], "asof": m.get("asof"), "n": m.get("n")}
         else:
@@ -109,8 +130,9 @@ def main():
             if not data:
                 print(f"{tk} : pas de composition disponible")
                 continue
+        data["sectors"] = fr_sectors(data.get("sectors") or [])
         top = round(sum(r[1] for r in data["rows"] if r[1]), 2)
-        out = {"tk": tk, "name": meta.get("name"), "isin": meta.get("isin"), "lu": data["asof"] if m else TODAY, "asof": data["asof"],
+        out = {"tk": tk, "name": meta.get("name"), "isin": meta.get("isin"), "lu": data.get("lu") or (data["asof"] if m else TODAY), "asof": data["asof"],
                "src": data["src"], "n": data["n"], "top": top, "other": round(max(0.0, 100 - top), 2) if top else None,
                "rows": data["rows"], "sectors": data["sectors"]}
         path.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
