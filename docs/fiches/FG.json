@@ -1,0 +1,531 @@
+{
+ "tk": "FG",
+ "name": "F&G Annuities & Life, Inc.",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "complète",
+ "cours": 19.17,
+ "verdict": "à surveiller — décote réelle sur les fonds propres (0,37 fois hors AOCI, 0,61 fois AOCI compris) mais pas sur le bénéfice récurrent (6,1 fois le bénéfice ajusté, pas 2,4) ; rentabilité de 6,7 %, moitié de celle des pairs, bénéfice ajusté en baisse depuis deux ans : ni pépite confirmée, ni émergente",
+ "notes": {
+  "q": 48,
+  "p": 59,
+  "v": 77,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère déclenché, deux points sous surveillance. (1) Refinancement : 500 M$ d'obligations à 7,40 % arrivent à échéance en janvier 2028 (13 mois) ; la holding est notée au dernier cran de la catégorie investissement (BBB- S&P, Baa3 Moody's) et Moody's a une perspective négative depuis octobre 2026 : refinançable aujourd'hui, mais cher (dette à 7 % en moyenne). (2) Gouvernance : société contrôlée à environ 71-72 % par Fidelity National Financial (FNF), présidée par William Foley ; pas de défaillance relevée, mais l'actionnaire minoritaire ne pèse pas. Pas d'anomalie comptable ; le bénéfice comptable de 7,56 $ par action sur douze mois est régulier mais non récurrent.",
+ "structurel": "mixte — La chute du 10 décembre 2026 (−8,5 %, plus bas de 52 semaines) est sectorielle et passagère dans sa cause immédiate (hausse des taux de la Fed, peur sur le crédit privé, tous les assureurs vie touchés). Mais la baisse de 45 % sur un an a un fond structurel : le bénéfice ajusté par action recule depuis deux ans (4,30 $ en 2024, 3,64 $ en 2025, 3,12 $ sur douze mois), la rentabilité des fonds propres est tombée de 10,3 % à 6,7 %, les actifs conservés ne croissent plus (56,2 Md$ contre 56,6 Md$ un an plus tôt) et les placements alternatifs rapportent 5 à 9 % quand le modèle en suppose 12 %.",
+ "these": "Assureur américain de rentes indexées (76,2 Md$ d'actifs avant réassurance), filiale à 71-72 % de FNF, placements gérés par Blackstone. Le PER de 2,4 du radar est un artefact : la hausse des taux a fait baisser la valeur comptable des engagements (gain de 648 M$ au 3e trimestre 2026, passé en résultat) pendant que la perte sur les obligations passait en capitaux propres (AOCI de −1,5 à −2,6 Md$) ; les fonds propres ont baissé de 4,9 à 4,5 Md$ en neuf mois. Sur le bénéfice ajusté, le titre vaut 6,1 fois, comme ses pairs. La vraie décote est sur l'actif net (0,37 fois hors AOCI) et paie une rentabilité de 6,7 %, un levier de 12,8 fois et 31 % de crédit privé et d'alternatifs. Intéressant seulement si la rentabilité remonte vers 10 % : à prouver sur deux ou trois trimestres.",
+ "histoire": "Fondée en 1959 (10-K 2025) sous le nom Fidelity & Guaranty Life ; siège à Des Moines (Iowa) ; CIK SEC 1934850. Rachetée par Fidelity National Financial (FNF, assurance de titres immobiliers) en juin 2020 ; auparavant cotée sous le nom FGL Holdings après un rachat mené en 2017 par un véhicule de William Foley avec Blackstone (étapes d'avant 2020 à relire dans le 10-K). Retour en bourse le 1er décembre 2022 : FNF distribue 15 % du capital à ses actionnaires (symbole FG, NYSE). 31 décembre 2025 : FNF distribue encore environ 12 % (16,28 millions d'actions) et garde environ 70 %. 1er mars 2026 : vente de la filiale des Bermudes F&G Life Re à Ancient Financial Holdings. 30 juin 2026 : Chris Blunt (directeur général depuis 2019, venu de Blackstone) cède la direction à Conor Murphy (arrivé en avril 2025 comme directeur financier, ex-Resolution Life US et Brighthouse) ; Michael Bailey devient directeur financier. Ne pas confondre avec Fidelity Investments ni avec FNF elle-même.",
+ "piliers": [
+  {
+   "id": "01",
+   "nom": "Identité et historique",
+   "note": null,
+   "conf": "élevée",
+   "pour": [
+    "F&G Annuities & Life, Inc., NYSE : FG, Delaware, siège à Des Moines ; fondée en 1959.",
+    "Filiale cotée de FNF (environ 71-72 % du capital), flottant d'environ 28 %."
+   ],
+   "contre": [
+    "Histoire de propriétaires financiers successifs ; trois changements de contrôle depuis 2011 (à relire)."
+   ]
+  },
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Fabricant de rentes indexées et de contrats à taux garanti, besoin porté par le vieillissement américain.",
+    "Trois sources de revenus : marge d'intérêt sur les actifs conservés, commissions de réassurance en flux, distribution détenue (Peak Altitude)."
+   ],
+   "contre": [
+    "Maillon remplaçable : produit banalisé vendu par des courtiers indépendants qui comparent les taux.",
+    "Dépendances : Blackstone pour la gestion des placements, réassureurs partenaires pour la moitié des ventes, FNF pour un cran de notation chez Moody's."
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Ventes de base au détail record au 3e trimestre 2026 : 2,1 Md$ (+24 % sur un an), rentes indexées 2 143 M$.",
+    "Marché américain des rentes à un niveau record en 2025 (environ 461 Md$, chiffre secondaire à relire chez LIMRA)."
+   ],
+   "contre": [
+    "100 % États-Unis, un seul métier, très sensible aux taux.",
+    "Ventes brutes en recul : 8,9 Md$ sur neuf mois 2026 contre 11,2 Md$ (rentes à taux garanti et transferts de retraites volontairement réduits)."
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Réseau de distribution élargi depuis 2020 (courtiers, banques, institutionnels) ; coûts ramenés de 0,60 % à 0,46 % des actifs.",
+    "Accès aux placements privés de Blackstone."
+   ],
+   "contre": [
+    "Note de solidité A- / A3, sous celle des grands concurrents ; perspective négative chez Moody's.",
+    "Rentabilité des fonds propres de 6,7 % contre 12 à 17 % chez Corebridge, CNO et Jackson : pas d'avantage visible dans les chiffres.",
+    "Concurrents adossés à des gérants d'actifs (Athene-Apollo, Global Atlantic-KKR) mieux capitalisés."
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Revenus récurrents : marge sur 56 Md$ d'actifs conservés, 92 % des rentes au détail protégées par des pénalités de rachat.",
+    "Bascule vers des revenus de commissions peu gourmands en capital : 15 % du bénéfice ajusté fin 2025, objectif 25 % fin 2028."
+   ],
+   "contre": [
+    "Métier à fort levier (12,8 fois les fonds propres) : le résultat dépend du crédit et des taux.",
+    "Rachats élevés quand les taux montent : flux nets des rentes négatifs cinq trimestres de suite (−592 M$ au 3e trimestre 2026)."
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Objectif de croissance des actifs tenu : +44 % fin 2025 sur la base de 51 Md$ de 2023, pour +50 % visés.",
+    "Objectif de coûts en avance (0,46 % pour 0,45 % visés fin 2027)."
+   ],
+   "contre": [
+    "Objectifs de rentabilité 2023 non tenus en publié : rendement des actifs de 1,06 % (2024) à 0,69 %, rentabilité des fonds propres de 10,3 % à 6,7 %.",
+    "Société contrôlée (FNF, William Foley président) ; directeur général et directeur financier changés en 2025-2026."
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 2,
+   "conf": "élevée",
+   "pour": [
+    "Actifs avant réassurance +7 % sur un an (76,2 Md$)."
+   ],
+   "contre": [
+    "La croissance de 34,6 % par an du chiffre d'affaires sur trois ans est un effet de base : 2 349 M$ en 2022 (année de pertes latentes), puis 4 500, 5 744 et 5 731 M$ ; −0,2 % en 2025 et −5,7 % sur neuf mois 2026.",
+    "Bénéfice ajusté par action en baisse : 4,30 $ (2024), 3,64 $ (2025), 3,12 $ (douze mois).",
+    "Actifs conservés à plat : la croissance part chez les réassureurs."
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 2,
+   "conf": "élevée",
+   "pour": [
+    "Ratio de coûts en baisse de 14 points de base depuis fin 2024.",
+    "Dépréciations de crédit faibles : 0,02 % sur neuf mois 2026, 0,06 % en moyenne sur cinq ans."
+   ],
+   "contre": [
+    "Rentabilité ajustée des fonds propres hors AOCI de 6,7 % sur douze mois, sous un coût du capital de 10 à 12 %.",
+    "Placements alternatifs à 5 % annualisés au 3e trimestre 2026 (6 % au 2e, 8 % au 1er) pour 12 % supposés : manque de 153 M$ sur neuf mois, déjà 165 M$ un an plus tôt."
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Ratio de solvabilité RBC d'environ 430 % fin 2025 pour une cible de 400 %.",
+    "Dette sur capitaux hors AOCI de 24,3 %, sous la cible de 25 % ; 97 % des obligations en catégorie investissement."
+   ],
+   "contre": [
+    "AOCI compris, la dette pèse 33,7 % des capitaux ; pertes latentes de 4,7 Md$ sur les obligations (8,5 % du coût).",
+    "Holding au dernier cran de la catégorie investissement, perspective négative chez Moody's ; dette à 7 % en moyenne (165 M$ d'intérêts par an).",
+    "Écart énorme entre résultat comptable (1 040 M$ sur douze mois) et résultat ajusté (414 M$)."
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Dividende relevé chaque année (0,22 → 0,25 → 0,26 $ par trimestre), couvert trois fois par le bénéfice ajusté.",
+    "Rachats de 4,52 millions d'actions à 26,44 $ en 2026, soit la moitié de l'actif net par action : créateur de valeur sur le papier."
+   ],
+   "contre": [
+    "Rachats faits 38 % au-dessus du cours actuel ; aucun au 3e trimestre.",
+    "Environ 700 M$ investis dans la distribution (Peak Altitude) pour environ 80 M$ d'EBITDA 2025 (8,75 fois) ; revue stratégique ouverte en juin 2026, sans calendrier."
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Lancement des rentes indexées enregistrées (RILA) ; véhicule de réassurance avec capitaux tiers (1 Md$ de capacité, 0,8 Md$ restant)."
+   ],
+   "contre": [
+    "Aucun avantage technologique propre ; innovation financière facilement copiée."
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Logiciel sous 5 % et infrastructures d'IA sous 3 % du portefeuille conservé ; exposition liée à Blackstone d'environ 2 %."
+   ],
+   "contre": [
+    "Crédit privé 12,5 Md$ (24 % du portefeuille conservé, dont 8,3 % sous la catégorie investissement) et alternatifs 4,1 Md$ : 5 % de perte sur ces deux poches coûterait environ 16 % des fonds propres après impôt.",
+    "Projet de la NAIC de charges en capital sur la réassurance dans des juridictions non réciproques (Caïmans, véhicule tiers).",
+    "Perte du cran de soutien de FNF chez Moody's."
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Attentes très basses : le cours suppose une rentabilité durable d'environ 4 % des fonds propres hors AOCI.",
+    "Deux avis seulement, tous deux neutres ; objectif moyen 24 $ (Barclays 24 $ le 2026-10-07)."
+   ],
+   "contre": [
+    "Révisions en baisse ; bénéfice ajusté sous le consensus de février 2026.",
+    "Flottant étroit (environ 28 %) et nouvelle distribution possible par FNF."
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "0,37 fois l'actif net hors AOCI (51,37 $) et 0,61 fois AOCI compris (31,48 $) ; médiane du maillon 1,5 fois.",
+    "6,1 fois le bénéfice ajusté de douze mois ; rendement du dividende 5,4 %."
+   ],
+   "contre": [
+    "Sur le bénéfice récurrent, pas moins cher que Jackson (environ 3,7 fois), Lincoln (4,7 fois) ou Corebridge (6,2 fois) : la décote sur l'actif net reflète la faible rentabilité.",
+    "Le PER de 2,4 du radar n'est pas une mesure valable."
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Espérance à 12 mois d'environ +10 % dividende compris.",
+    "Fort levier à la hausse si la rentabilité revient vers 10 %."
+   ],
+   "contre": [
+    "Espérance à 5 ans d'environ 7 % par an, sous le seuil de 10 %.",
+    "Asymétrie de 1,2 seulement ; scénario défavorable à −30 %."
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "2 510 M$ (2 312 M€)",
+   "19,17 $ (clôture du 2026-12-11, pipeline) × 130 944 220 actions au 31 octobre 2026 (page de garde du 10-Q) ; EUR/USD BCE 1,0855 du 2026-12-10. Les actions de préférence convertibles (250 M$) ajouteront environ 5 à 6 millions d'actions (dilué : 135 millions)."
+  ],
+  [
+   "PER comptable",
+   "2,5",
+   "19,17 / 7,56 $ ; douze mois = 0,92 + 1,78 − 0,62 + 5,48. Non représentatif : le 3e trimestre 2026 contient 648 M$ d'effets de valeur de marché favorables."
+  ],
+  [
+   "PER ajusté",
+   "6,1",
+   "19,17 / 3,12 $ ; bénéfice ajusté de la société sur douze mois = 0,91 + 0,82 + 0,65 + 0,74, avec les alternatifs à leur rendement réel (pas aux 12 % supposés)."
+  ],
+  [
+   "Cours / actif net",
+   "0,61 (AOCI compris) ; 0,37 (hors AOCI)",
+   "19,17 / 31,48 $ et 19,17 / 51,37 $ au 30 septembre 2026."
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "6,7 % hors AOCI (société) ; 10,0 % AOCI compris (nous)",
+   "414 M$ de bénéfice ajusté sur douze mois / 4 124 M$ de fonds propres ordinaires (4 374 − 250 de préférence)."
+  ],
+  [
+   "Rentabilité implicite du cours",
+   "≈ 4,1 %",
+   "0,373 × 11 % de coût du capital : le cours suppose une rentabilité durable de 4 % des fonds propres hors AOCI."
+  ],
+  [
+   "VE / résultat, cash-flow libre, ROIC",
+   "sans objet (assureur)",
+   "Le flux d'exploitation (3 212 M$ sur neuf mois) inclut les dépôts des assurés : pas un cash-flow libre. Substituts : actif net, rentabilité des fonds propres, RBC."
+  ],
+  [
+   "Dividende",
+   "5,4 % ; 33 % du bénéfice ajusté",
+   "1,04 $ annualisé (0,26 × 4) / 19,17 ; 1,04 / 3,12."
+  ],
+  [
+   "Levier",
+   "12,8 fois ; dette / capitaux 24,3 % hors AOCI, 33,7 % AOCI compris",
+   "52 842 M$ de placements conservés / 4 124 M$ ; 2 270 / (2 270 + 7 063) et 2 270 / (2 270 + 4 458)."
+  ],
+  [
+   "Croissance du chiffre d'affaires",
+   "+34,6 %/an sur 3 ans ; −0,2 % en 2025 ; −5,7 % sur neuf mois 2026",
+   "(5 731 / 2 349)^(1/3) − 1 ; 5 731 / 5 744 ; 3 739 / 3 966 (10-K et 10-Q)."
+  ],
+  [
+   "Repli depuis le plus haut",
+   "−45,1 %",
+   "19,17 / 34,93 $ (plus haut de 52 semaines, pipeline)."
+  ],
+  [
+   "Pairs (bénéfice ajusté annualisé, nos calculs, bases non homogènes)",
+   "JXN ≈ 3,7 ; LNC ≈ 4,7 ; CRBG ≈ 6,2 ; CNO 1,24 fois l'actif net hors AOCI",
+   "112,26 / (7,55 × 4) ; 34,98 / (5,61 / 3 × 4) ; 30,42 / (1,22 × 4) ; 51,18 / 41,29. Cours du pipeline au 2026-12-11."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 6,8 %/an pondéré",
+   "Base 3,12 $. Favorable 25 % : +10 %/an, PER 8 → 40 $, +21 %/an dividende compris. Central 45 % : +3 %/an, PER 6,5 → 23,5 $, +10 %/an. Défavorable 30 % : −8 %/an, PER 4,5 → 9,3 $, −9,5 %/an. Hypothèses à nous."
+  ],
+  [
+   "Scénarios à 12 mois et asymétrie",
+   "espérance ≈ +10 % ; asymétrie 1,2",
+   "26 $ (+36 %), 21 $ (+10 %), 13,5 $ (−30 %), plus 5,4 % de dividende ; 35,6 / 29,6."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Alternatifs de retour vers 10 %, crédit privé sans accident, Moody's stabilise, cession de Peak Altitude avec gain : 0,5 fois l'actif net hors AOCI, environ 26 $ (+36 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Bénéfice ajusté autour de 3,2 $, rachats des assurés encore élevés, multiple à 6,5 : environ 21 $ (+10 %), plus 5,4 % de dividende."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Pertes sur le crédit privé ou les alternatifs, dégradation de Moody's, charges NAIC sur la réassurance : 0,43 fois l'actif net AOCI compris, environ 13,5 $ (−30 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Revenus de commissions à 25 % du bénéfice, rentabilité des fonds propres vers 10-11 %, bénéfice ajusté +10 %/an (5,0 $), PER de 8 : environ 40 $, +21 %/an dividende compris."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Rentabilité de 7-8 %, bénéfice ajusté +3 %/an (3,6 $), PER de 6,5 : environ 23,5 $, +10 %/an dividende compris."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Cycle de crédit sur les placements privés, notation dégradée, ventes en recul : bénéfice ajusté −8 %/an (2,1 $), PER de 4,5 : environ 9 $, −9,5 %/an avec un dividende réduit."
+  }
+ ],
+ "risques": [
+  "Perte permanente — crédit : 12,5 Md$ de crédit privé et 4,1 Md$ d'alternatifs pour 4,1 Md$ de fonds propres ordinaires ; un cycle de défauts entamerait le capital réglementaire et forcerait une levée de fonds au plus bas.",
+  "Perte permanente — notation : perspective négative de Moody's (A3 pour l'assureur, Baa3 pour la holding) ; une dégradation renchérit la dette et ferme des réseaux de distribution.",
+  "Taux en hausse : rachats des assurés, pertes latentes sur les obligations (AOCI −2,6 Md$), amortissement accéléré des frais d'acquisition jusqu'en 2027.",
+  "Réglementation : charges en capital envisagées par la NAIC sur la réassurance hors des États-Unis (Caïmans, véhicule tiers).",
+  "Actionnaire de contrôle : FNF décide seule (nouvelle distribution d'actions, opérations entre parties liées) ; flottant étroit."
+ ],
+ "changer": "Plus positif : rentabilité ajustée des fonds propres hors AOCI de retour au-dessus de 9 % sur douze mois ; alternatifs à 10 % ou plus deux trimestres de suite ; actifs conservés en hausse ; Moody's à « stable » ; cession de Peak Altitude au-dessus des 700 M$ investis ; rachats d'actions repris sous 20 $. Plus négatif : dépréciations de crédit au-dessus de 0,15 % par an ; RBC sous 400 % ; dégradation de la holding en catégorie spéculative ; refinancement des 500 M$ de 2028 au-dessus de 8 % ; bénéfice ajusté sous 0,65 $ par trimestre ; baisse du dividende.",
+ "faits": [
+  {
+   "d": "2025-12-31",
+   "t": "FNF distribue environ 12 % du capital de F&G à ses actionnaires (16,28 millions d'actions) et garde environ 70 %."
+  },
+  {
+   "d": "2026-02-19",
+   "t": "Exercice 2025 : bénéfice ajusté 482 M$ (3,64 $ par action) contre 546 M$ (4,30 $) ; ventes brutes 14,6 Md$ ; RBC environ 430 %."
+  },
+  {
+   "d": "2026-03-01",
+   "t": "Vente de F&G Life Re (Bermudes) à Ancient Financial Holdings : environ 102 M$ en numéraire et 19,9 % du véhicule acquéreur ; −10 M$ de bénéfice ajusté par trimestre avant réemploi."
+  },
+  {
+   "d": "2026-03",
+   "t": "Nouveau programme de rachat d'actions de 100 M$ sur trois ans ; 120 M$ rachetés sur neuf mois à 26,44 $ en moyenne."
+  },
+  {
+   "d": "2026-06-16",
+   "t": "Chris Blunt quitte la direction générale au 30 juin (reste administrateur et dirige Peak Altitude, dont la cession est à l'étude) ; Conor Murphy lui succède, Michael Bailey directeur financier."
+  },
+  {
+   "d": "2026-10",
+   "t": "Moody's confirme les notes (A3 assureur) mais passe la perspective à négative : profil autonome réévalué avec et sans le cran de soutien de FNF."
+  },
+  {
+   "d": "2026-11-05",
+   "t": "3e trimestre 2026 : résultat net 736 M$ (5,48 $) dont 648 M$ d'effets de valeur de marché ; bénéfice ajusté 96 M$ (0,74 $) contre 165 M$ (1,22 $) ; ventes au détail record 2,1 Md$ ; alternatifs à 5 % annualisés."
+  },
+  {
+   "d": "2026-11",
+   "t": "Dividende trimestriel relevé de 0,25 à 0,26 $ (+4 %), détachement le 17 décembre, versement le 31 décembre 2026."
+  },
+  {
+   "d": "2026-12-10",
+   "t": "−8,5 % à 18,46 $, plus bas de 52 semaines, sans nouvelle propre : vente générale des assureurs vie après la hausse des taux de la Fed du 9 décembre et les craintes sur les actifs privés (MetLife −7,6 %)."
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Clôture à 19,17 $ (pipeline Invest Outlook)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-17",
+   "t": "Détachement du dividende de 0,26 $ (versé le 31 décembre)"
+  },
+  {
+   "d": "2027-01-15",
+   "t": "Fin de période des actions de préférence convertibles obligatoires 6,875 % (conversion en actions ordinaires, à confirmer)"
+  },
+  {
+   "d": "2027-02",
+   "t": "Résultats du 4e trimestre et de l'exercice 2026 (vers le 18-20 février, à confirmer) ; RBC de fin d'année"
+  },
+  {
+   "d": "2027",
+   "t": "Issue de la revue stratégique de Peak Altitude ; décision de Moody's ; règles NAIC sur la réassurance"
+  },
+  {
+   "d": "2028-01-13",
+   "t": "Échéance de 500 M$ d'obligations à 7,40 %"
+  }
+ ],
+ "niveaux": "19,17 $ au 11 décembre 2026 ; plus bas de 52 semaines 18,03 $ en séance le 10 décembre (clôture 18,46 $), plus haut 34,93 $. Repères calculés par nous : actif net AOCI compris 31,48 $ ; hors AOCI 51,37 $ ; 0,5 fois hors AOCI = 26 $ ; 8 fois le bénéfice ajusté = 25 $ ; rachats 2026 de la société à 26,44 $ ; objectif Barclays 24 $ ; 0,43 fois l'actif net AOCI compris = 13,5 $.",
+ "dividende": "0,26 $ par trimestre à partir du versement du 31 décembre 2026 (0,25 $ en 2026, 0,22 $ puis 0,25 $ en 2025), soit 1,04 $ annualisé : 5,4 % au cours du 11 décembre, 33 % du bénéfice ajusté de douze mois. Relevé chaque année depuis la cotation de 2022 (série complète à relever). Rachats : 120 M$ sur neuf mois 2026, programme de 100 M$ ouvert, « opportuniste ».",
+ "acces": "NYSE, en dollars. Société américaine : non éligible au PEA, compte-titres. Retenue à la source américaine de 15 % sur le dividende avec le formulaire W-8BEN. Capitalisation moyenne (2,5 Md$), flottant d'environ 28 % (0,7 Md$). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "taux longs américains": -1,
+  "écarts de crédit et défauts du crédit privé": -2,
+  "rendement des placements alternatifs": 2,
+  "marchés actions (rentes indexées, alternatifs)": 1,
+  "notation financière": -2,
+  "réglementation NAIC de la réassurance": -1,
+  "demande de rentes (vieillissement)": 1,
+  "décisions de FNF": -1,
+  "dollar": 0
+ },
+ "liens": [
+  [
+   "FNF",
+   "maison mère, environ 71-72 % du capital"
+  ],
+  [
+   "BX",
+   "gérant des placements"
+  ],
+  [
+   "CRBG",
+   "concurrent, rentes"
+  ],
+  [
+   "JXN",
+   "concurrent, rentes"
+  ],
+  [
+   "LNC",
+   "concurrent"
+  ],
+  [
+   "CNO",
+   "concurrent, rentes indexées"
+  ],
+  [
+   "EQH",
+   "concurrent, en fusion avec Corebridge"
+  ],
+  [
+   "APO",
+   "concurrent via Athene"
+  ],
+  [
+   "KKR",
+   "concurrent via Global Atlantic"
+  ],
+  [
+   "WFC",
+   "autre fiche finance"
+  ]
+ ],
+ "averifier": [
+  "Objectifs de la journée investisseurs d'octobre 2023 (rendement des actifs, rentabilité des fonds propres visés) : chiffres exacts non relus.",
+  "RBC au 30 septembre 2026 (seul le niveau de fin 2025, environ 430 %, a été lu).",
+  "Hausse des taux de la Fed du 9 décembre 2026 : lue dans des sources secondaires, pas dans le communiqué de la Fed.",
+  "Conditions de conversion des actions de préférence et dilution exacte.",
+  "Ligne de crédit de la holding et liquidité disponible ; plan de refinancement de l'échéance de janvier 2028.",
+  "Détail du gain de 648 M$ (garanties de marché 355 M$, révision des hypothèses 297 M$ : recoupement à faire dans le 10-Q).",
+  "Commissions versées à Blackstone et opérations avec FNF (10-K, parties liées).",
+  "Multiples des pairs : annualisés sur des trimestres, bases non homogènes ; à refaire sur douze mois publiés.",
+  "Taille du marché américain des rentes (LIMRA) et part de marché de F&G.",
+  "Étapes d'avant 2020 (cotation de 2013, rachat de 2017).",
+  "Disponibilité Trade Republic.",
+  "Pas de fiche complète d'un autre assureur vie dans le dépôt : comparaison aux médianes de l'étage 1."
+ ],
+ "sources": [
+  "F&G, communiqué du 3e trimestre 2026 (8-K, pièce 99.1, 2026-11-05) — sec.gov/Archives/edgar/data/0001934850/000193485026000105/",
+  "F&G, supplément financier du 3e trimestre 2026 (même 8-K)",
+  "F&G, 10-Q au 30 septembre 2026 — sec.gov/Archives/edgar/data/0001934850/000193485026000110/",
+  "F&G, communiqué de l'exercice 2025 (2026-02-19) et 10-K 2025 (2026-02-26) ; 10-K 2024",
+  "F&G, communiqué du 2026-06-16 (direction) ; FNF, communiqués de distribution (2025-11-07 et décembre 2025)",
+  "Conférence du 3e trimestre 2026 (transcription Motley Fool, 2026-11-06)",
+  "Résultats du 3e trimestre 2026 de Corebridge (2026-11-02), Jackson (8-K 2026-11-03), Lincoln (2026-11-05), CNO (2026-10-29)",
+  "Presse et données secondaires : GuruFocus et MarketBeat (2026-12-10), Morningstar (cours du 2026-12-10), ThinkAdvisor (2026-06-16)",
+  "Étage 1 Invest Outlook : data/fundamentals/us.json, data/sectors.json, data/radar.json ; cours du pipeline au 2026-12-11 ; EUR/USD BCE du 2026-12-10"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche. La valeur sortait du radar comme pépite (qualité 86, décote 97, PER 2,4) et émergente (+34,6 %/an) : l'analyse ramène la qualité à 48 et écarte les deux classements — PER gonflé par des gains de valeur de marché, croissance due à l'année de base 2022.",
+ "note_methode": "Analyse complète, quinze piliers. Couche sectorielle « assurance » écrite ce jour dans le projet (methode/secteurs/assurance.md) : PER comptable, VE et cash-flow libre écartés au profit du cours sur actif net avec et sans AOCI, du bénéfice ajusté, de la rentabilité des fonds propres et du RBC. Pondérations inchangées.",
+ "classes": "Pépite : non confirmée (qualité 48, sous le seuil de 65) — à surveiller. Émergente : fausse piste (croissance de 34,6 %/an due à la base 2022 ; chiffre d'affaires en recul depuis 2025).",
+ "series10": {
+  "unit": "M$",
+  "note": "Chiffre d'affaires comptable total (10-K 2024 et 2025) et bénéfice ajusté attribuable aux actionnaires ordinaires (communiqués). Le chiffre d'affaires inclut les plus et moins-values constatées : 2022 est une année de base déprimée. Séries d'avant 2022 non relevées.",
+  "rows": [
+   {
+    "y": 2022,
+    "ca": 2349,
+    "mop": null,
+    "rn": null,
+    "fcf": null,
+    "div": null
+   },
+   {
+    "y": 2023,
+    "ca": 4500,
+    "mop": null,
+    "rn": null,
+    "fcf": null,
+    "div": null
+   },
+   {
+    "y": 2024,
+    "ca": 5744,
+    "mop": null,
+    "rn": 546,
+    "fcf": null,
+    "div": null
+   },
+   {
+    "y": 2025,
+    "ca": 5731,
+    "mop": null,
+    "rn": 482,
+    "fcf": null,
+    "div": 0.91
+   }
+  ]
+ }
+}
