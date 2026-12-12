@@ -1,0 +1,471 @@
+{
+ "tk": "ASML.AS",
+ "name": "ASML Holding N.V.",
+ "place": "Euronext Amsterdam",
+ "cur": "EUR",
+ "date": "2026-12-12",
+ "type": "complète",
+ "cours": 1214.8,
+ "verdict": "renforcer",
+ "notes": {
+  "q": 88,
+  "p": 75,
+  "v": 63,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun. À surveiller de près : la loi américaine MATCH (fin des ventes et de la maintenance de DUV en Chine, environ 20 % des ventes 2026) et les accusations du secrétaire au Commerce sur un possible EUV en Chine (démenties, aucune preuve montrée).",
+ "structurel": "Mixte, à dominante passagère — les fondamentaux accélèrent (ventes 2026 +36 %, marge brute 57,5 %, demande 2027-2028 supérieure à la capacité) ; la baisse d'un mois vient du secteur (démission du PDG de Nvidia le 12 novembre, vente des valeurs de l'IA) et d'un risque politique réel mais borné (MATCH Act).",
+ "these": "Monopole mondial de la lithographie EUV, seul passage obligé vers les puces les plus avancées ; la demande dépasse ce qu'ASML peut produire en 2027 et 2028 et les clients versent des acomptes. Rentabilité exceptionnelle (marge d'exploitation 44 % au 3e trimestre, ROIC ≈ 62 %), trésorerie nette ≈ 10 Md€. Prix correct, pas bon marché : 28,5 fois le bénéfice 2026 estimé à partir des prévisions de la société, 24,5 fois le résultat d'exploitation, 30 % sous le plus haut.",
+ "histoire": "Créée en 1984 en coentreprise entre Philips et ASM International (ASM Lithography), puis indépendante ; cotée à Amsterdam et au Nasdaq depuis 1995. Rachats clés : Cymer (source de lumière EUV, 2013), HMI (métrologie par faisceau d'électrons, 2016), participation de 24,9 % dans Carl Zeiss SMT (optiques, 2016), Berliner Glas (2020). EUV en production de série chez les clients vers 2019 ; premiers High NA livrés fin 2023, passés en production au 3e trimestre 2026. Christophe Fouquet PDG depuis avril 2024, Roger Dassen directeur financier. Environ 1,3 Md€ investis dans Mistral AI (2025). Pas d'actionnaire de contrôle. Ne pas confondre avec ASM International (ASM.AS).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Seul fabricant au monde de machines EUV : aucune puce de 5 nm et moins ne se fabrique sans elles",
+    "Fournit aussi la majorité des machines DUV immersion et une base installée qui génère des services",
+    "Chaîne d'approvisionnement sécurisée par la participation dans Zeiss SMT, fournisseur exclusif des optiques"
+   ],
+   "contre": [
+    "Dépend de Zeiss pour les optiques et d'environ 5 100 fournisseurs (rapport annuel 2025)",
+    "Le gouvernement néerlandais et Washington décident de qui peut acheter les machines"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Moteur structurel : l'IA pousse logique avancée et mémoire (HBM, DRAM) ; ventes 2026 +36 % visées",
+    "Logique 54 % et mémoire 46 % des ventes de systèmes au 3e trimestre 2026 : deux moteurs",
+    "Clients qui veulent déjà réserver pour 2029 et 2030"
+   ],
+   "contre": [
+    "Chine ≈ 20 % des ventes 2026 (27 % en 2025 selon le CSIS), menacée par le MATCH Act",
+    "Clientèle très concentrée (TSMC, Samsung, SK Hynix, Intel, Micron) : part du premier client à vérifier dans le rapport annuel",
+    "Équipement de capacité : sensible au cycle d'investissement des fondeurs"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Monopole EUV bâti en plus de 20 ans ; High NA désormais en production, avance qui se renforce",
+    "Base installée de plus de 300 EUV (document cité par Bloomberg, juin 2026) qui nourrit services et mises à niveau",
+    "Marge brute passée de 51,3 % (2024) à 57,5 % (T3 2026) : pouvoir de prix démontré"
+   ],
+   "contre": [
+    "Prototype d'EUV chinois signalé fin 2025 par Reuters, menace à très long terme",
+    "Canon promeut la lithographie par nano-impression, alternative de niche à ce jour"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Services et mises à niveau (IBM) 28 % du CA au 3e trimestre 2026, en hausse d'environ 50 % sur l'année",
+    "Acomptes clients à plus d'un an de 9,3 Md€ (contre 3,4 Md€ fin 2025) : visibilité et financement par les clients",
+    "Intensité capitalistique faible : capex ≈ 4 % du CA"
+   ],
+   "contre": [
+    "Ventes de systèmes encore ≈ 72 % du CA, dépendantes du capex des clients",
+    "Ne publie plus le carnet de commandes trimestriel en 2026 : visibilité plus difficile à mesurer"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Prévision 2026 relevée trois fois (34-39, puis 36-40, puis 44-45 Md€)",
+    "Communication régulière sur la capacité et les acomptes ; directeur financier en poste de longue date"
+   ],
+   "contre": [
+    "Relation tendue avec Washington depuis juin 2026 (accusation sur l'EUV en Chine)",
+    "L'objectif 2030 de 44-60 Md€ fixé en 2024 est déjà atteint au bas de la fourchette en 2026 : objectifs prudents ou peu lisibles"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Croissance entièrement interne : CA +36 % visé en 2026, +55 % au 3e trimestre",
+    "BPA plus rapide que le CA (levier sur une marge brute en hausse)",
+    "Services +67,6 % sur un an au 3e trimestre"
+   ],
+   "contre": [
+    "Une partie du BPA 2026 vient de la réévaluation de Mistral AI (≈ 1,1 € par action)",
+    "Croissance tirée par un cycle d'investissement IA dont la durée est incertaine"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Marge d'exploitation 44,4 % au 3e trimestre 2026 (32,8 % un an plus tôt)",
+    "ROIC ≈ 62 % calculé sur le résultat d'exploitation 2026 estimé, contre un coût du capital de 8,5 %",
+    "Conversion en cash supérieure à 100 % depuis deux ans"
+   ],
+   "contre": [
+    "Marge du 4e trimestre attendue à 57 %, sous le pic du 3e trimestre porté par des mises à niveau très rentables"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Trésorerie nette ≈ 10,0 Md€ (12,7 Md€ de liquidités contre ≈ 2,7 Md€ d'obligations)",
+    "Dette obligataire à coupons de 0,25 % à 2,25 %, échéances échelonnées jusqu'en 2032",
+    "Cash-flow libre 2025 de 11,0 Md€ pour 9,6 Md€ de résultat net"
+   ],
+   "contre": [
+    "Le cash-flow libre de 12 mois (≈ 21 Md€) est gonflé par les acomptes : réversible si les commandes ralentissent",
+    "Stocks élevés : 11,9 Md€ au 3e trimestre"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Dividende ≈ 30 % du BPA et ≈ 27 % du cash-flow libre 2025, en hausse de 17 % pour 2025",
+    "Programme de rachat de 12 Md€ sur 2026-2028",
+    "Investissement dans Mistral AI déjà réévalué en gain"
+   ],
+   "contre": [
+    "Rachats du 3e trimestre à ≈ 1 454 € en moyenne, au-dessus du cours actuel",
+    "Historique de rachats importants à des cours élevés (2021)"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "R&D ≈ 4,7 Md€ en 2025 et ≈ 1,2 Md€ par trimestre en 2026",
+    "High NA en production depuis le 3e trimestre 2026 ; NXE:3800F et nouvelle génération DUV prévues en 2027",
+    "Initiative avec TSMC sur les masques de 12 pouces pour le High NA"
+   ],
+   "contre": [
+    "Le High NA n'est pas encore adopté en volume par tous les clients",
+    "Risque à très long terme d'une filière EUV chinoise indépendante"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Le gouvernement néerlandais défend activement ASML à Washington",
+    "Morningstar estime que la demande hors Chine peut absorber une grande partie des ventes chinoises menacées"
+   ],
+   "contre": [
+    "MATCH Act : jusqu'à 5-7 Md€ de ventes chinoises en jeu (Morningstar) ; −10 % de CA 2028 selon JPMorgan",
+    "Accusation américaine d'un EUV en Chine, démentie, sans preuve montrée : risque de sanction",
+    "Taïwan via TSMC, premier client probable"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Prévisions relevées toute l'année ; consensus très majoritairement à l'achat",
+    "Le titre a perdu 30 % depuis son plus haut : les attentes implicites se sont réduites"
+   ],
+   "contre": [
+    "Titre très sensible au sentiment sur l'IA et aux nouvelles de Washington",
+    "Les objectifs d'analystes ne sont que des opinions ; la fourchette est large"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER 2026 de 28,5 (29,3 hors gain Mistral), sous les niveaux de 35 à 40 souvent payés ces dernières années",
+    "VE / résultat d'exploitation 2026 de 24,5"
+   ],
+   "contre": [
+    "Rendement du cash-flow libre normalisé ≈ 3,2 % seulement",
+    "Plus cher qu'Applied Materials (PER normalisé ≈ 24 selon Morningstar)"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Asymétrie favorable à 5 ans (4,6)",
+    "Le scénario central reste positif malgré un MATCH Act voté"
+   ],
+   "contre": [
+    "Rendement attendu à 5 ans ≈ 7,9 %/an, sous la barre des 10 %",
+    "À 12 mois, espérance proche de zéro : le vote du MATCH Act est binaire"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "PER sur 12 mois",
+   "34,7 fois (35,8 hors gain Mistral)",
+   "BPA 12 mois 35,04 € = BPA 2025 24,73 − 9 mois 2025 17,38 + 9 mois 2026 27,69 (7,15 + 7,59 + 12,95). Gain Mistral ≈ 1,12 €/action après impôt de 16,1 %. Cours 1 214,80 € au 11 décembre."
+  ],
+  [
+   "PER sur l'exercice 2026 estimé",
+   "28,5 fois (29,3 hors gain)",
+   "BPA 2026 ≈ 42,6 € : 9 mois publiés + 4e trimestre calculé au milieu de la prévision de la société (14,7 Md€ × 57 % − 1,2 R&D − 0,4 SG&A, impôt 17 %, 381 M d'actions) ≈ 14,9 €."
+  ],
+  [
+   "PER 2027 (consensus, opinion)",
+   "23,9 fois",
+   "Résultat net 2027 du consensus MarketScreener 19,2 Md€ / 378 M d'actions ≈ 50,8 €."
+  ],
+  [
+   "Valeur d'entreprise / résultat d'exploitation 2026",
+   "24,5 fois",
+   "VE 455,3 Md€ = capitalisation 465,4 Md€ (383,1 M d'actions × 1 214,80 €) − trésorerie nette 10,0 Md€. EBIT 2026 estimé 18,6 Md€ (9 mois 11,8 + T4 6,8). 29,9 fois sur 12 mois."
+  ],
+  [
+   "Trésorerie nette",
+   "≈ 10,0 Md€",
+   "Liquidités et placements 12 735 M€ au 3e trimestre − obligations ≈ 2 692 M€ (valeurs comptables 2025, obligation de juillet 2026 supposée remboursée)."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "4,5 % sur 12 mois ; ≈ 3,2 % normalisé",
+   "12 mois ≈ 20,96 Md€ (9 mois 2026 ≈ 10,06 + T4 2025 10,9), gonflé par les acomptes. Normalisé : 95 % du résultat net 2026 hors gain (≈ 15,9 Md€). 2025 : 2,4 %."
+  ],
+  [
+   "Conversion en cash",
+   "156 % sur 12 mois ; 114 % en 2025",
+   "Cash-flow libre / résultat net (12 mois 13,48 Md€ ; 2025 9,61 Md€)."
+  ],
+  [
+   "ROIC − coût du capital",
+   "+54 points",
+   "ROIC ≈ 62 % = EBIT 2026 estimé 18,6 × (1 − 17 %) / (capitaux propres 22,06 + dette 2,69 Md€), contre 8,5 %."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "≈ 4,8 %/an",
+   "8 % − 3,2 % de rendement du cash-flow normalisé."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 7,9 %/an",
+   "Moyenne pondérée : 30 % × 17,9 % + 45 % × 8,4 % + 25 % × (−5,1 %), dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "4,6 à 5 ans ; 0,75 à 12 mois",
+   "5 ans : (2 660 − 1 215) / (1 215 − 900). 12 mois : +20 % / −26 %."
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "−30,2 %",
+   "Plus haut 1 741 €, plus bas 866,40 € (Euronext)."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "MATCH Act écarté ou adouci, prévision 2027 à +20-25 % le 27 janvier, BPA 2027 ≈ 52 €, 28 fois = 1 456 € (+20 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "MATCH voté avec délai de 150 jours et transition, la demande hors Chine compense, BPA 2027 ≈ 50 €, 25 fois = 1 250 € (+3 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "MATCH voté sans aménagement et pause du capex IA, BPA 2027 ≈ 47 €, 19 fois = 893 € (−26 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "CA vers 80 Md€ en 2030, marge brute 60 %, BPA 2031 ≈ 95 €, PER 28 = 2 660 € : ≈ +18 %/an dividende compris."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "BPA +12 %/an à ≈ 73 €, PER 24 = 1 755 € : ≈ +8,4 %/an."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Retournement du cycle en 2029-2030 et perte de la Chine, BPA ≈ 50 €, PER 18 = 900 € : ≈ −5 %/an."
+  }
+ ],
+ "risques": [
+  "Chine : MATCH Act ou contrôles néerlandais élargis (fin des ventes DUV et de la maintenance ; 5-7 Md€ de ventes en jeu selon Morningstar, −10 % de CA 2028 selon JPMorgan) — perte en partie définitive.",
+  "Cycle : capex IA des hyperscalers et des fondeurs qui ralentit après 2028, sur une capacité portée à +60 % — perte de bénéfices temporaire mais forte.",
+  "Relation avec Washington (accusation sur l'EUV en Chine) : sanctions, amende, perte de confiance.",
+  "Concentration clients (TSMC, Samsung, SK Hynix, Intel, Micron) et Taïwan via TSMC.",
+  "Exécution de la montée en cadence et du High NA ; à très long terme, EUV chinois concurrent."
+ ],
+ "changer": "À la baisse : MATCH Act voté sans période de transition et appliqué par les Pays-Bas ; prévision 2027 sous +10 % le 27 janvier ; acomptes à plus d'un an en baisse d'un trimestre à l'autre ; marge brute trimestrielle sous 53 % ; sanction américaine liée à l'EUV. À la hausse : MATCH écarté ; prévision 2027 à +20 % ou plus avec marge ≥ 57 % ; objectifs 2030 relevés au-dessus de 60 Md€ le 10 juin 2027.",
+ "faits": [
+  {
+   "d": "2026-12-11",
+   "t": "+2,5 % à 1 214,80 € (Euronext), avec la baisse des taux et l'échec provisoire du MATCH Act."
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Le Congrès ne vote pas la loi de défense (motifs étrangers à ASML) ; reprise des discussions le 14 décembre, vote visé d'ici le 18."
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Le MATCH Act est intégré au projet de loi de défense (NDAA 2027) ; le ministre néerlandais Sjoerdsma fait pression à Washington."
+  },
+  {
+   "d": "2026-11-25",
+   "t": "−6 % ; le gouvernement néerlandais conteste le MATCH Act."
+  },
+  {
+   "d": "2026-11-12",
+   "t": "Démission de Jensen Huang chez Nvidia ; les valeurs du secteur reculent."
+  },
+  {
+   "d": "2026-11-05",
+   "t": "−9,3 % au Nasdaq dans une vente générale des semi-conducteurs (MarketBeat)."
+  },
+  {
+   "d": "2026-10-14",
+   "t": "3e trimestre record : CA 11 662 M€ (+55 %), marge brute 57,5 %, résultat d'exploitation 5 173 M€ (44,4 %), résultat net 4 960 M€ dont ≈ 0,5 Md€ de réévaluation de Mistral AI, BPA 12,95 €, cash-flow libre 11,4 Md€ porté par les acomptes ; prévision 2026 portée à 44-45 Md€ ; offre 2027-2028 insuffisante ; Chine ≈ 20 % des ventes 2026."
+  },
+  {
+   "d": "2026-07-15",
+   "t": "2e trimestre : CA 9 326 M€, marge brute 54,0 %, BPA 7,59 € ; capacité EUV bas NA et DUV immersion +30 % prévue en 2027."
+  },
+  {
+   "d": "2026-06-19",
+   "t": "Le secrétaire américain au Commerce dit craindre qu'un EUV soit arrivé en Chine ; ASML dément, aucune preuve montrée (Bloomberg)."
+  },
+  {
+   "d": "2026-04-15",
+   "t": "1er trimestre : CA 8 767 M€, marge brute 53,0 %, BPA 7,15 € ; prévision 2026 relevée à 36-40 Md€."
+  },
+  {
+   "d": "2026-01-28",
+   "t": "Exercice 2025 : CA 32 667 M€ (+15,6 %), marge brute 52,8 %, résultat net 9 609 M€, BPA 24,73 €, carnet 38,8 Md€ ; dividende 7,50 € (+17 %) ; rachat jusqu'à 12 Md€ d'ici fin 2028."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-14",
+   "t": "Reprise des débats au Congrès sur la loi de défense (MATCH Act)"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Date limite visée pour le vote de la loi de défense"
+  },
+  {
+   "d": "2027-01-27",
+   "t": "Résultats du 4e trimestre et de l'exercice 2026, premières indications 2027, dividende 2026"
+  },
+  {
+   "d": "2027-04-28",
+   "t": "Résultats du 1er trimestre 2027 (date indicative)"
+  },
+  {
+   "d": "2027-06-10",
+   "t": "Journée investisseurs : nouveaux objectifs long terme"
+  }
+ ],
+ "niveaux": "1 300 € : au-dessus, PER 2026 > 30 et la marge de sécurité disparaît. 1 150-1 215 € : zone actuelle, PER 2026 ≈ 27-28,5, prix des rachats de début décembre (1 207-1 247 €). 1 000 € : PER 2026 ≈ 24, celui d'Applied Materials : zone d'achat franche. 866 € : plus bas sur 52 semaines, scénario défavorable. 1 741 € : plus haut sur 52 semaines.",
+ "dividende": "2025 : 7,50 € (+17 %), soit 3 acomptes de 1,60 € + solde de 2,70 €. 2026 : acomptes de 1,88 € (juillet et novembre). Versé sur 12 mois : 8,06 €, rendement 0,66 %. Distribution ≈ 30 % du BPA 2025, ≈ 27 % du cash-flow libre 2025. Rachats en plus : 12 Md€ sur 2026-2028.",
+ "acces": "Euronext Amsterdam, en euros (symbole ASML, ISIN NL0010273215) ; aussi au Nasdaq en dollars (même action ordinaire). Éligible au PEA (société de l'Union européenne). Retenue à la source néerlandaise de 15 % sur le dividende, imputable en France selon la convention fiscale (à vérifier selon le compte).",
+ "sensibilites": {
+  "intelligence artificielle": 2,
+  "centres de données": 2,
+  "smartphone": 0,
+  "automobile": -1,
+  "taux d'intérêt": -1,
+  "dollar": -1,
+  "droits de douane": -1,
+  "Chine": -2,
+  "Taïwan": -1,
+  "réglementation": -2
+ },
+ "liens": [
+  [
+   "TSM",
+   "client"
+  ],
+  [
+   "INTC",
+   "client"
+  ],
+  [
+   "MU",
+   "client"
+  ],
+  [
+   "005930.KS",
+   "client"
+  ],
+  [
+   "000660.KS",
+   "client"
+  ],
+  [
+   "NVDA",
+   "client indirect"
+  ],
+  [
+   "AMAT",
+   "pair du maillon équipements"
+  ],
+  [
+   "PLAB",
+   "lien : masques EUV"
+  ]
+ ],
+ "averifier": [
+  "Dette exacte au 27 septembre 2026 (remboursement de l'obligation de juillet 2026 supposé)",
+  "Résultat d'exploitation exact du 1er trimestre 2026 (36 % retenu) et du 4e trimestre 2025 (estimé 3,45 Md€)",
+  "Traitement fiscal du gain sur Mistral AI",
+  "Part du premier client et des cinq premiers (rapport annuel 2025)",
+  "Principaux actionnaires",
+  "Ventilation géographique 2026 au-delà de « Chine ≈ 20 % »",
+  "Nombre d'actions en fin d'année après les rachats du 4e trimestre (383,1 M retenu)",
+  "Historique 2021-2024 (CA 18,6 / 21,2 / 27,6 / 28,3 Md€) à recouper avec les rapports annuels"
+ ],
+ "sources": [
+  "ASML, communiqué et présentation du 3e trimestre 2026 (6-K, 2026-10-14)",
+  "Transcription de l'appel aux investisseurs du 2026-10-14",
+  "ASML, communiqués du 1er trimestre 2026 (2026-04-15) et du 4e trimestre 2025 (2026-01-28)",
+  "ASML, rapport annuel 2025 (6-K, 2026-02-25)",
+  "ASML, transactions de rachat (2026-12-07)",
+  "Euronext, clôture du 2026-12-11",
+  "Bloomberg / TechCrunch (2026-06-19)",
+  "NL Times, The Next Web, Wisevoter (2026-12-09 au 11)",
+  "Morningstar (octobre 2026), MarketBeat (novembre 2026), MarketScreener (consensus et calendrier)"
+ ],
+ "depuis": "première fiche"
+}
