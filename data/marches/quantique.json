@@ -1,7 +1,7 @@
 {
  "id": "quantique",
  "name": "Informatique quantique",
- "updated": "2026-12-07",
+ "updated": "2026-12-12",
  "insight": {
   "dir": "down",
   "headline": "Technologie réelle, marché minuscule, valorisations extrêmes : les trois pure-players valent ensemble plus de vingt fois le marché qu'ils servent.",
@@ -31,13 +31,33 @@
  },
  "etfs": [
   {
-   "name": "VanEck Quantum Computing UCITS ETF",
-   "isin": "à vérifier",
-   "tk": "",
-   "sym": "",
-   "domain": "vaneck.com",
+   "name": "WisdomTree Quantum Computing UCITS ETF",
+   "isin": "IE000W8WMSL2",
+   "tk": "WQTM.DE",
+   "sym": "WQTM",
+   "alts": [
+    "WQTM.MI",
+    "WQTM.PA",
+    "WQTM.L"
+   ],
+   "domain": "wisdomtree.eu",
+   "ter": 0.5,
    "etf": true,
-   "desc": "Panier de sociétés exposées au quantique. Composition et frais à vérifier avant tout usage : les ETF thématiques récents sont souvent concentrés et chers."
+   "desc": "Réplique l'indice WisdomTree Classiq Quantum Computing : environ 50 sociétés, les pure-players (IonQ, D-Wave, Quantinuum, Rigetti, Infleqtion) pesant autour de 5 % chacun, complétés par IBM, Fujitsu, Amazon et Alphabet. Capitalisant, domicilié en Irlande, non éligible au PEA. Disponible chez Trade Republic."
+  },
+  {
+   "name": "VanEck Quantum Computing UCITS ETF",
+   "isin": "IE0007Y8Y157",
+   "tk": "QUTM.DE",
+   "sym": "QUTM",
+   "alts": [
+    "QNTM.L",
+    "QNTM.MI"
+   ],
+   "domain": "vaneck.com",
+   "ter": 0.55,
+   "etf": true,
+   "desc": "Réplique l'indice MarketVector Global Quantum Leaders : une trentaine de lignes, plus concentré que WisdomTree et plus orienté vers les grands groupes détenteurs de brevets (Samsung, Intel, Siemens, Nokia, Infineon). Le plus gros ETF quantique européen. Non éligible au PEA."
   }
  ],
  "companies": [
@@ -112,6 +132,42 @@
    "domain": "gf.com",
    "sub": "Fabrication",
    "desc": "Fonderie retenue pour fabriquer des puces quantiques sur le sol américain, avec 375 M$ du programme fédéral. Vend des pelles, pas de l'or."
+  },
+  {
+   "name": "Infleqtion",
+   "tk": "INFQ",
+   "sym": "INFQ",
+   "pays": "États-Unis",
+   "domain": "infleqtion.com",
+   "sub": "Atomes neutres",
+   "desc": "Ex-ColdQuanta, cotée à New York depuis 2026. Atomes neutres pour le calcul et surtout les capteurs quantiques (horloges, navigation), vendus en grande partie à des agences publiques comme la NASA."
+  },
+  {
+   "name": "Quantum Computing Inc.",
+   "tk": "QUBT",
+   "sym": "QUBT",
+   "pays": "États-Unis",
+   "domain": "quantumcomputinginc.com",
+   "sub": "Photonique",
+   "desc": "Photonique intégrée et fonderie de puces en niobate de lithium ; chiffre d'affaires surtout tiré de sociétés rachetées en 2026. Trésorerie d'environ 1,3 Md$, proche de sa capitalisation."
+  },
+  {
+   "name": "Fujitsu",
+   "tk": "6702.T",
+   "sym": "6702",
+   "pays": "Japon",
+   "domain": "fujitsu.com",
+   "sub": "Quantique dans un groupe",
+   "desc": "Groupe japonais de services informatiques ; développe avec le RIKEN des ordinateurs quantiques supraconducteurs. Le quantique y reste un poste de recherche, pas une ligne de chiffre d'affaires."
+  },
+  {
+   "name": "Amazon",
+   "tk": "AMZN",
+   "sym": "AMZN",
+   "pays": "États-Unis",
+   "domain": "amazon.com",
+   "sub": "Quantique dans un groupe",
+   "desc": "Distribue les machines des autres via son cloud (Amazon Braket) et développe sa propre puce (Ocelot). Le quantique est invisible dans ses comptes."
   }
  ],
  "basket": [
