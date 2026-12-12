@@ -98,7 +98,9 @@ enum PortfolioHistory {
         var q: [String: Double] = [:]
         var cost: [String: Double] = [:]
         var lastPx: [String: Double] = [:]
-        var pending: [String] = []  // transferts sans prix : prix de revient = premier cours connu
+        var pending: [String] = []
+        var cash = 0.0
+        var cashCost = 0.0  // transferts sans prix : prix de revient = premier cours connu
         var k = 0
         var day = Calendar.current.startOfDay(for: firstDay)
         let end = Date()
@@ -114,7 +116,16 @@ enum PortfolioHistory {
                     let avg = held > 0 ? (cost[r.isin] ?? 0) / held : 0
                     cost[r.isin, default: 0] -= avg * (-r.q)
                     q[r.isin] = held + r.q
+                    // Le produit de la vente reste compté (en liquidités) jusqu'à son réinvestissement :
+                    // sans cela la courbe plonge entre une vente et le rachat suivant.
+                    cash += r.amt + r.fee
+                    cashCost += avg * (-r.q)
                 } else {
+                    if r.type == "BUY" && cash > 0 {
+                        let use = min(cash, -r.amt)
+                        cashCost -= cashCost * use / cash
+                        cash -= use
+                    }
                     q[r.isin, default: 0] += r.q
                     if r.type == "FREE_RECEIPT" && r.amt == 0 {
                         pending.append(r.isin)
@@ -132,8 +143,8 @@ enum PortfolioHistory {
                 out.transferCost[isin, default: 0] += c
                 return false
             }
-            var v = 0.0
-            var inv = 0.0
+            var v = max(0, cash)
+            var inv = max(0, cashCost)
             for (isin, qq) in q where qq > 1e-9 {
                 let c = cost[isin] ?? 0
                 inv += c

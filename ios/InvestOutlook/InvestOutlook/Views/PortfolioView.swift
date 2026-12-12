@@ -267,14 +267,14 @@ struct PortfolioHeader: View {
                     } label: {
                         Text(s).font(.system(size: 13, weight: span == s ? .bold : .semibold))
                             .foregroundStyle(span == s ? Color.white : Color.sec)
+                            .lineLimit(1).fixedSize()
                             .frame(maxWidth: .infinity).padding(.vertical, 7)
                             .background {
                                 if span == s { Capsule().fill(Color.deep).matchedGeometryEffect(id: "span", in: ns) }
                             }
                     }
                     .buttonStyle(.plain)
-                    .frame(maxWidth: s == "Départ" ? .infinity : nil)
-                    .layoutPriority(s == "Départ" ? 1 : 0)
+                    .frame(maxWidth: .infinity)
                 }
             }
         }
