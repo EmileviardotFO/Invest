@@ -29,6 +29,10 @@
    {
     "dir": "down",
     "text": "La démonstration la plus citée (un calcul en 200 secondes contre 10 000 ans sur un supercalculateur) date de Google en 2019 et a été contestée par IBM, qui l'a ramenée à deux jours et demi sur une machine classique. Rien de tout cela n'a d'usage commercial à ce jour."
+   },
+   {
+    "dir": "up",
+    "text": "Les deux expositions les moins dépendantes du vainqueur technologique : la cryptographie post-quantique, imposée par la réglementation (Thales, Infineon, NXP), et les fournisseurs (froid, lasers, électronique de contrôle). Mais les fournisseurs spécialisés sont surtout non cotés (Bluefors, Quantum Design), et les cotés vivent d'abord de l'IA ou d'autres marchés : leur part quantique est infime."
    }
   ],
   "note": "Secteur de suivi, pas de conviction. Page ouverte le 7 décembre 2026 parce qu'un thème dont tout le monde parle mérite d'être mesuré, pas suivi."
@@ -172,6 +176,69 @@
    "domain": "amazon.com",
    "sub": "Quantique dans un groupe",
    "desc": "Distribue les machines des autres via son cloud (Amazon Braket) et développe sa propre puce (Ocelot). Le quantique est invisible dans ses comptes."
+  },
+  {
+   "name": "Thales",
+   "tk": "HO.PA",
+   "sym": "HO",
+   "pays": "France",
+   "domain": "thalesgroup.com",
+   "sub": "Cryptographie post-quantique",
+   "desc": "Groupe de défense et de technologies (22,1 Md€ de ventes en 2025). Le mieux placé des groupes européens sur le post-quantique selon Citi : modules de sécurité (HSM), chiffreurs, cartes SIM et puces déjà post-quantiques ; capteurs quantiques renforcés par le rachat d'Exail. Éligible au PEA. Le quantique y reste une petite part : on achète surtout de la défense."
+  },
+  {
+   "name": "Infineon",
+   "tk": "IFX.DE",
+   "sym": "IFX",
+   "pays": "Allemagne",
+   "domain": "infineon.com",
+   "sub": "Cryptographie post-quantique",
+   "desc": "Premier fabricant européen de puces sécurisées (cartes, passeports, objets connectés) ; prépare ses éléments sécurisés au post-quantique et fournit Quantinuum. Éligible au PEA. Le quantique y est une option dans un groupe de semi-conducteurs de puissance."
+  },
+  {
+   "name": "NXP Semiconductors",
+   "tk": "NXPI",
+   "sym": "NXPI",
+   "pays": "Pays-Bas (coté à New York)",
+   "domain": "nxp.com",
+   "sub": "Cryptographie post-quantique",
+   "desc": "Cité avec Thales parmi les leaders du marché post-quantique (MarketsandMarkets) pour ses puces sécurisées. Cotée au Nasdaq, non éligible au PEA."
+  },
+  {
+   "name": "Air Liquide",
+   "tk": "AI.PA",
+   "sym": "AI",
+   "pays": "France",
+   "domain": "airliquide.com",
+   "sub": "Fournisseur (cryogénie)",
+   "desc": "Gaz industriels ; via Cryoconcept, l'un des fabricants de réfrigérateurs à dilution qui refroidissent les machines quantiques supraconductrices. Part du quantique infime dans un groupe de 27 Md€ de ventes. Éligible au PEA."
+  },
+  {
+   "name": "Coherent",
+   "tk": "COHR",
+   "sym": "COHR",
+   "pays": "États-Unis",
+   "domain": "coherent.com",
+   "sub": "Fournisseur (lasers, photonique)",
+   "desc": "Lasers et composants optiques, indispensables aux ions piégés, aux atomes neutres et à la photonique. Son cours suit surtout les besoins de l'IA (Nvidia a investi dans ses capacités en 2026)."
+  },
+  {
+   "name": "Keysight Technologies",
+   "tk": "KEYS",
+   "sym": "KEYS",
+   "pays": "États-Unis",
+   "domain": "keysight.com",
+   "sub": "Fournisseur (électronique de contrôle)",
+   "desc": "Instruments de mesure et électronique de contrôle des qubits ; cité parmi les acteurs du post-quantique. Le quantique y reste marginal."
+  },
+  {
+   "name": "Hamamatsu Photonics",
+   "tk": "6965.T",
+   "sym": "6965",
+   "pays": "Japon",
+   "domain": "hamamatsu.com",
+   "sub": "Fournisseur (photonique, détecteurs)",
+   "desc": "Capteurs de lumière et détecteurs de photons utilisés par plusieurs technologies quantiques. Coté à Tokyo."
   }
  ],
  "basket": [
