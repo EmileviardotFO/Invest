@@ -1,0 +1,475 @@
+{
+ "tk": "CENX",
+ "name": "Century Aluminum Company",
+ "place": "Nasdaq (États-Unis)",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "complète",
+ "cours": 27.65,
+ "verdict": "attendre — piège confirmé au sens du radar : marge et bénéfice au sommet du cycle, payés par un aluminium et une prime du Midwest qui ont déjà reculé ; pas cher même au prix du jour, mais sans marge de sécurité tant que la question des droits de douane sur l'aluminium canadien n'est pas tranchée",
+ "notes": {
+  "q": 46,
+  "p": 49,
+  "v": 67,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun déclenché. Trésorerie nette de 232,7 M$ au 30 sept. 2026 (713,0 M$ de trésorerie contre 480,3 M$ de dette à long terme, sans échéance à moins d'un an ; 10-Q et communiqué du T3 2026). Liquidités totales 1 161,5 M$. Points de vigilance non éliminatoires : Glencore détient 36,4 % du capital et a acheté 54,0 % des ventes 2025 (10-K 2025) — dépendance, pas défaillance de gouvernance ; engagement à venir dans 40 % d'une fonderie de 750 kt en Oklahoma, financement pas encore arrêté.",
+ "structurel": "Mixte. Ce qui est passager : la flambée de l'aluminium (Ormuz fermé après le début de la guerre avec l'Iran fin février 2026, LME au comptant 3 665,5 $/t le 13 avril) et de la prime du Midwest (droits de 50 %). Ce qui est structurel pour le bénéfice : il ne se répétera pas, car le LME est retombé vers 2 740 $/t (11 déc.) et la prime à 1 984 $/t (−18 % en un mois) ; la baisse du titre (−60 % depuis le plus haut) suit donc les fondamentaux à venir, pas une panique. Ce qui s'est amélioré durablement : bilan en trésorerie nette, trois fonderies à pleine capacité, Hawesville vendu.",
+ "these": "Premier producteur d'aluminium primaire aux États-Unis (Mt. Holly, Sebree) plus l'Islande (Grundartangi). Au cours de 27,65 $ : 3,2 fois le bénéfice des douze derniers mois et 2,5 fois l'EBITDA ajusté, mais ces chiffres viennent du sommet du cycle et d'une plus-value de 287,9 M$. Au prix du métal du jour, l'EBITDA retomberait vers 740 M$ par an (notre calcul), 3,6 fois ; si la prime du Midwest perd l'essentiel du droit de douane, vers 200 M$, 13 fois. Dix ans de pertes cumulées (−377 M$) rappellent ce qu'est le métier hors sommet.",
+ "histoire": "Société du Delaware, siège à Chicago ; introduite en bourse en 1996 (à vérifier dans le 10-K). Glencore, négociant suisse, est l'actionnaire de référence (36,4 % fin 2025) et le premier acheteur du métal. Rachète en 2014 la part d'Alcoa dans Mt. Holly (à vérifier). Fonderie de Hawesville (Kentucky) arrêtée en août 2022 pour cause d'électricité trop chère, vendue le 2 février 2026 à une filiale de TeraWulf (200 M$ + 6,8 % d'un futur centre de données, avec option de vente à 300 M$). Raffinerie d'alumine de Jamalco (Jamaïque) : 55 %, l'État jamaïcain détient 45 %. 2 906 salariés fin 2025. Janvier 2026 : accord avec Emirates Global Aluminium pour 40 % d'une fonderie de 750 kt à Inola (Oklahoma).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Seul grand producteur d'aluminium primaire coté purement américain avec Alcoa : Mt. Holly 230 kt, Sebree 220 kt, plus Grundartangi 320 kt en Islande (10-K 2025)",
+    "Métal jugé stratégique par Washington (section 232, 500 M$ promis par le département de l'Énergie au projet de nouvelle fonderie)",
+    "Intégration amont partielle : Jamalco a fourni environ 320 kt d'alumine, 31 % de sa production, aux fonderies en 2025"
+   ],
+   "contre": [
+    "Maillon le plus énergivore de la chaîne : l'électricité décide de la survie (Hawesville arrêté en 2022 pour cette raison)",
+    "Alumine surtout achetée : 500 kt/an à Glencore jusqu'à fin 2028 et environ 540 kt/an à Concord jusqu'à fin 2029, prix indexés sur le LME",
+    "Position stratégique accordée par la politique douanière, réversible"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Demande d'aluminium portée par les réseaux électriques, l'automobile et les centres de données ; stocks mondiaux au plus bas fin T3 2026 selon la direction",
+    "Expéditions en hausse : 173 483 t au T3 2026 contre 130 632 t au T2 (communiqué du 2026-11-05)",
+    "Islande vendue en Europe : prime européenne vers 575 $/t (conférence du T3)"
+   ],
+   "contre": [
+    "Glencore a représenté environ 54,0 % des ventes 2025 (10-K) : dépendance > 30 %",
+    "Marchandise pure : prix fixé par le LME et la prime régionale, sans différenciation",
+    "Environ 57 % des expéditions du T3 aux États-Unis (98 183 t sur 173 483 t), donc exposées à la prime du Midwest et aux décisions douanières"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Grundartangi alimentée en électricité géothermique et hydraulique sous contrats longs (échéances 2026 à 2036)",
+    "Mt. Holly sous contrat avec Santee Cooper jusqu'à fin 2031",
+    "Savoir-faire de redémarrage : ligne 2 de Grundartangi remise en route environ six mois plus tôt que prévu"
+   ],
+   "contre": [
+    "Avantage de prix aux États-Unis créé par un droit de douane, donc politique et réversible",
+    "Sebree sur un contrat indexé sur le marché (Kenergy, jusqu'au 31 mai 2028) : canicule du T3 = électricité plus chère",
+    "Aucune différenciation de produit ; Alcoa, Rio Tinto et Hydro produisent le même métal à plus grande échelle"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 1.5,
+   "conf": "élevée",
+   "pour": [
+    "Cash-flow très élevé quand le cycle est porteur : 365 M$ de flux d'exploitation au T3 2026",
+    "Capex de croissance 2026 (environ 125 M$) achevé",
+    "Prix réalisés liés au marché : tout le levier à la hausse"
+   ],
+   "contre": [
+    "Aucune part récurrente, preneur de prix, carnet sans valeur prix",
+    "Décalage d'un à trois mois entre le marché et le prix réalisé : la baisse de l'automne arrive dans les comptes du T4 2026 et du T1 2027",
+    "Accidents d'exploitation lourds : panne d'une série de cuves en Islande en octobre 2025, instabilité à Mt. Holly en 2026"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Redémarrages tenus : Mt. Holly (50 kt) à fin juin 2026 comme annoncé, ligne 2 de Grundartangi fin juillet, en avance",
+    "Vente de Hawesville bien structurée : 200 M$ et une option de vente à 300 M$, adossée au bail de 401 MW signé par TeraWulf avec Anthropic (10-Q du T3)",
+    "Trésorerie construite plutôt que dépensée au sommet"
+   ],
+   "contre": [
+    "Décision d'investissement d'Oklahoma promise pour fin 2026, repoussée à « dans les prochains mois » le 2026-11-05",
+    "Retours aux actionnaires annoncés puis reportés jusqu'à cette décision",
+    "Rémunération en actions de 47,0 M$ en 2025 (éléments exceptionnels du communiqué annuel) ; actionnaire de contrôle qui est aussi le premier client et fournisseur"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Volumes en vraie hausse après les redémarrages : environ 694 kt par an au rythme du T3 (notre calcul), contre 647 kt expédiées en 2025",
+    "Aucune acquisition dans la croissance récente",
+    "Croissance du CA sur douze mois +18,5 % contre 2025 (2 996,2 M$ contre 2 527,9 M$)"
+   ],
+   "contre": [
+    "Essentiel de la hausse dû au prix : ventes de métal primaire +59 % sur un an pour environ +7 % de tonnage (T3)",
+    "CA sur trois ans : −3,1 % par an (2022 : 2 777 M$ ; 2025 : 2 528 M$)",
+    "Bénéfice qui croît bien plus vite que le CA : effet de levier du prix, qui joue aussi à la baisse"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 2,
+   "conf": "élevée",
+   "pour": [
+    "Marge opérationnelle du T3 2026 : 30,4 % (292,3 / 961,2 M$)",
+    "ROIC des douze derniers mois 31 % hors plus-value de Hawesville (notre calcul, impôt normatif de 21 %)",
+    "EBITDA ajusté de 1 060,5 M$ sur douze mois"
+   ],
+   "contre": [
+    "Marge opérationnelle moyenne sur 10 ans : −0,8 % (somme des EBIT 2015-2025 / somme des CA, étage 1)",
+    "Résultat net cumulé 2015-2025 : −377 M$ ; cash-flow libre cumulé : −370 M$",
+    "ROIC de cycle inférieur au coût du capital (11 %) : la règle donnerait 1, relevé à 2 par la remise à niveau des actifs"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie nette 232,7 M$ (hors 41,6 M$ de trésorerie restreinte) : dette nette / EBITDA −0,2",
+    "Première grosse échéance en 2032 (400 M$ d'obligations garanties à 6,875 %) ; convertibles de 86,3 M$ en 2028",
+    "Fonds propres passés de 929,9 à 1 846,6 M$ en neuf mois"
+   ],
+   "contre": [
+    "Cash-flow libre / résultat net : 60 % sur douze mois, sous le seuil de 90 %",
+    "Bénéfice 2026 gonflé par des éléments non récurrents (plus-value de 287,9 M$, indemnités d'assurance) et un impôt très bas (11,6 M$ au T3 sur environ 290 M$ de résultat avant impôt)",
+    "Engagement futur dans l'Oklahoma (40 % de l'apport) pas encore chiffré ; dilution moyenne 1,4 % par an"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Produit de Hawesville réinvesti dans des redémarrages rapides et peu chers",
+    "Pas d'acquisition chère au sommet",
+    "Rachat de 55 % de Jamalco en 2023 qui sécurise une partie de l'alumine"
+   ],
+   "contre": [
+    "Aucun dividende, aucun rachat malgré 532,7 M$ de cash-flow libre sur douze mois",
+    "Le cash du sommet est réservé à un projet géant (fonderie de 750 kt) décidé en haut de cycle",
+    "Historique de dix ans de cash-flow libre négatif"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Le projet d'Oklahoma utiliserait la technologie de cuves EX d'EGA, la plus récente",
+    "Aluminium islandais bas carbone, valorisable en Europe avec le CBAM"
+   ],
+   "contre": [
+    "Pas de R&D propre significative",
+    "Fonderies américaines anciennes (Mt. Holly date de 1980)"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Bilan capable d'encaisser une baisse",
+    "Assurances qui ont couvert l'essentiel de la panne islandaise (83 M$ reçus à fin T1 2026)"
+   ],
+   "contre": [
+    "Droits de douane : une exemption de l'aluminium canadien ferait fondre la prime du Midwest (−18 % en un mois sur ce seul pari)",
+    "Électricité : Sebree au prix du marché, un contrat de Grundartangi arrive à échéance dès 2026 (10-K, à vérifier lequel)",
+    "Exploitation : pannes, canicules, ouragans et qualité de la bauxite à Jamalco (plusieurs trimestres pour corriger)"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Le cours suppose déjà un cash-flow libre en baisse d'environ 11 % par an (notre calcul)",
+    "Riley Securities garde l'achat (objectif 64 $), Barclays neutre à 39 $"
+   ],
+   "contre": [
+    "Révisions en baisse : Riley 72 → 64 $ (2026-11-03), Barclays 40 → 39 $ (2026-11-09), Argus 31 $, Zacks « vente forte »",
+    "Prévision d'EBITDA du T4 de 275-300 M$, en baisse sur le T3"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "PER 3,2 sur douze mois (3,5 ajusté), VE/EBITDA 2,5, cash-flow libre 19,5 % ; médiane du maillon : PER 15,3, cash-flow libre 5,8 %",
+    "Au prix du jour du métal (EBITDA estimé 740 M$) : VE/EBITDA 3,6, bas pour un fondeur",
+    "Trésorerie nette et option Hawesville (300 M$, environ 3 $ par action, pas avant fin 2028)"
+   ],
+   "contre": [
+    "Multiples du sommet : sans valeur pour un métier cyclique",
+    "Avec une prime du Midwest privée de l'essentiel du droit (EBITDA vers 200-250 M$), VE/EBITDA vers 11-13",
+    "Alcoa se paie 6,2 fois ses bénéfices, Constellium 4,9 : tout le secteur est décoté pour la même raison"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "12 mois : espérance environ +18 %, asymétrie 2,0",
+    "Option sur une décision douanière favorable ou une reprise des tensions au Moyen-Orient"
+   ],
+   "contre": [
+    "5 ans : espérance proche de 0 %/an (−1 %) avec trois scénarios très dispersés",
+    "Tout dépend de deux variables politiques (droits de douane, Iran) que personne ne prévoit"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours et capitalisation",
+   "27,65 $ ; 2 737 M$",
+   "Cours : dernier échange du 11 déc. 2026 (MarketBeat, plus bas de séance 27,30 $ ; l'étage 1 retient 28,14 $). Actions : 99,0 M (page de garde, étage 1 : 2 786 M$ / 28,14 $). 27,65 × 99,0 = 2 737 M$."
+  ],
+  [
+   "Douze derniers mois (T4 2025 + T1, T2, T3 2026)",
+   "CA 2 996,2 M$ ; RN part du groupe 891,2 M$ ; RN ajusté 827,8 M$ ; EBITDA ajusté 1 060,5 M$",
+   "CA 633,7 + 649,2 + 752,1 + 961,2. RN 1,8 + 337,5 + 249,3 + 302,6. RN ajusté 128,2 + 170,7 + 257,3 + 271,6. EBITDA ajusté part du groupe 170,6 + 231,4 + 326,9 + 331,6 (communiqués du 2026-05-07 et du 2026-11-05)."
+  ],
+  [
+   "PER",
+   "3,24 comptable ; 3,49 ajusté",
+   "BPA dilués 0,02 + 3,23 + 2,39 + 2,89 = 8,53 $ ; ajustés 1,25 + 1,63 + 2,46 + 2,58 = 7,92 $. Le comptable inclut la plus-value de Hawesville (287,9 M$, environ 2,75 $ par action)."
+  ],
+  [
+   "Valeur d'entreprise",
+   "2 639 M$",
+   "2 737 − trésorerie nette 232,7 (713,0 de trésorerie − 480,3 de dette, trésorerie restreinte de 41,6 exclue) + intérêts minoritaires 134,6 (1 846,6 − 1 712,0, part de l'État jamaïcain dans Jamalco). Retraites non ajoutées (à relever)."
+  ],
+  [
+   "VE / EBITDA ajusté",
+   "2,5 (douze mois) ; 3,6 au prix du jour ; 11,7 en scénario défavorable",
+   "2 639 / 1 060,5. Au prix du jour : 2 639 / 741. Défavorable : 2 639 / 225."
+  ],
+  [
+   "VE / EBIT",
+   "2,9 ; 4,2 hors plus-value",
+   "EBIT douze mois 920 M$ (étage 1, marge 30,7 %). La plus-value de 287,9 M$ semble incluse : 2 639 / 632 = 4,2 (à vérifier dans le compte de résultat du T1)."
+  ],
+  [
+   "Cash-flow libre et rendement",
+   "532,7 M$ ; 19,5 %",
+   "Neuf mois 2026 : 630,9 − 172,2 = 458,7 M$. T4 2025 : 85 (exercice 2025, étage 1) − 11,0 (neuf mois 2025) = 74. Total 532,7 / 2 737. Le flux d'exploitation inclut des indemnités d'assurance (à isoler)."
+  ],
+  [
+   "Conversion en cash",
+   "60 % (sur RN comptable) ; 64 % (sur RN ajusté)",
+   "532,7 / 891,2 et 532,7 / 827,8."
+  ],
+  [
+   "ROIC − coût du capital",
+   "+34 pts sur douze mois ; +20 pts hors plus-value ; négatif sur un cycle",
+   "ROIC = EBIT × 0,79 / (fonds propres 1 846,6 + dette 480,3 − trésorerie 713,0 = 1 613,9) : 45 % ; hors plus-value 31 %. Coût du capital pris à 11 % (valeur risquée). Marge opérationnelle moyenne 2015-2025 : −0,8 %."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "−11,5 %/an",
+   "8 % − 19,5 %. Le marché anticipe déjà une forte baisse du cash-flow."
+  ],
+  [
+   "EBITDA au prix du jour (notre estimation)",
+   "environ 741 M$ par an",
+   "Base : milieu de la prévision du T4 (287,5 M$ × 4 = 1 150) calculée à un LME décalé de 3 150 $/t. LME au comptant 2 740 $ : −410 $ × 694 kt = −285 M$. Prime du Midwest 1 984 $ contre environ 2 300 $ supposés : −316 $ × 393 kt aux États-Unis = −124 M$. Hypothèses [H] : prime supposée, coûts constants, crédit 45X de 80 M$ non compté."
+  ],
+  [
+   "EBITDA en scénario défavorable",
+   "environ 190-250 M$",
+   "LME 2 500 $ (−240 $ × 694 kt) et prime du Midwest 1 000 $ (−984 $ × 393 kt) : −551 M$ de plus."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "environ −1 %/an",
+   "favorable 25 % : 48 $ (+11,7 %/an) ; central 45 % : 30 $ (+1,6 %/an) ; défavorable 30 % : 12 $ (−15,4 %/an). Pas de dividende."
+  ],
+  [
+   "Espérance et asymétrie à 12 mois",
+   "+18 % ; 2,0",
+   "favorable 51,4 $, central 31,5 $, défavorable 15,8 $ ; pondéré 32,5 $. (51,4 − 27,65) / (27,65 − 15,8)."
+  ],
+  [
+   "Écart au plus haut de 52 semaines",
+   "−60 %",
+   "27,65 / 68,77 (plus haute clôture, étage 1) ; −61 % contre 70,43 $ en séance (Investing.com)."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Tension durable au Moyen-Orient ou pas d'exemption canadienne : LME vers 3 200 $, prime du Midwest vers 2 200 $, EBITDA 2027 vers 1 050 M$ ; 4,5 fois plus 500 M$ de trésorerie nette − minoritaires = 51 $ (+86 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Prix du jour à peu près tenus, droit réduit sur le Canada mais pas supprimé : EBITDA 2027 vers 700 M$ ; 4 fois plus 450 M$ de trésorerie nette − minoritaires = 31,5 $ (+14 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Exemption de l'aluminium canadien et paix durable : prime du Midwest vers 1 000 $, LME vers 2 500 $, EBITDA vers 225 M$ ; 6 fois (multiple de creux) = 15,8 $ (−43 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Droits maintenus, Oklahoma construit vers 2030 avec l'argent public et la dette du projet, 40 % de 750 kt en plus : BPA vers 6 $, 8 fois = 48 $ (+11,7 %/an)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Cycle moyen, droits réduits : EBITDA de mi-cycle vers 500 M$, BPA vers 3 $, 10 fois = 30 $ (+1,6 %/an)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Droits supprimés, surcapacité chinoise, renouvellement d'électricité plus cher en Islande ou à Sebree, apport en capital pour l'Oklahoma : BPA vers 1 $, 12 fois = 12 $ (−15,4 %/an)."
+  }
+ ],
+ "risques": [
+  "Droits de douane : une exemption de l'aluminium canadien ou une baisse du droit de 50 % retirerait la majeure partie de la prime du Midwest, soit plusieurs centaines de millions d'EBITDA (risque de perte durable de bénéfice).",
+  "Prix de l'aluminium : retour de l'offre du Golfe ; LME déjà −25 % depuis le pic d'avril 2026.",
+  "Projet d'Oklahoma : apport de 40 % décidé en haut de cycle, retard, risque de dilution ou d'endettement.",
+  "Électricité : Sebree au prix du marché, échéances des contrats islandais à partir de 2026, Kenergy jusqu'en mai 2028.",
+  "Glencore : 36,4 % du capital et 54 % des ventes ; conditions de prix et de vente fixées avec un actionnaire de contrôle."
+ ],
+ "changer": "Plus positif : prime du Midwest stabilisée au-dessus de 1 800 $/t après la décision sur le Canada ; décision d'Oklahoma avec un apport de Century inférieur à environ 400 M$ et sans augmentation de capital ; lancement d'un rachat d'actions ; cours sous 20 $ (environ 2,5 fois l'EBITDA estimé au prix du jour). Plus négatif : exemption totale du Canada ; prévision du T1 2027 sous 150 M$ d'EBITDA ; augmentation de capital ; nouvelle panne de cuves.",
+ "faits": [
+  {
+   "d": "2026-01-26",
+   "t": "Accord de développement avec EGA : Century prendra 40 % d'une fonderie de 750 kt à Inola (Oklahoma), construction annoncée pour fin 2026."
+  },
+  {
+   "d": "2026-02-02",
+   "t": "Vente de Hawesville à une filiale de TeraWulf : 200 M$ et 6,8 % du futur centre de données, option de vente à 300 M$ un an après la mise en service d'au moins 375 MW ; plus-value de 287,9 M$."
+  },
+  {
+   "d": "2026-02-19",
+   "t": "Exercice 2025 : CA 2 527,9 M$, RN part du groupe 41,8 M$, EBITDA ajusté 425,1 M$, expéditions 647 112 t."
+  },
+  {
+   "d": "2026-04-13",
+   "t": "LME aluminium au comptant 3 665,5 $/t, plus haut de quatre ans (blocus des ports iraniens)."
+  },
+  {
+   "d": "2026-05-07",
+   "t": "T1 2026 : CA 649,2 M$, RN 337,5 M$ dont la plus-value de Hawesville, EBITDA ajusté 231,4 M$."
+  },
+  {
+   "d": "2026-06-15",
+   "t": "Titre −9,5 % à 55,36 $ avec Alcoa sur l'accord provisoire États-Unis-Iran ; LME −4,4 % à 3 380 $."
+  },
+  {
+   "d": "2026-07-06",
+   "t": "TeraWulf signe avec Anthropic un bail de 20 ans pour environ 401 MW sur le site de Hawesville, livraison fin 2027 - début 2028."
+  },
+  {
+   "d": "2026-08-06",
+   "t": "T2 2026 : CA 752,1 M$, RN 249,3 M$, EBITDA ajusté 326,9 M$ ; redémarrages de Mt. Holly et de la ligne 2 de Grundartangi achevés."
+  },
+  {
+   "d": "2026-11-05",
+   "t": "T3 2026 : CA 961,2 M$, RN 302,6 M$ (2,89 $ par action), EBITDA ajusté 331,6 M$, trésorerie 713,0 M$ ; prévision T4 275-300 M$ ; décision sur l'Oklahoma « dans les prochains mois » ; retours aux actionnaires reportés."
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Prime du Midwest à 90 cents/lb (1 984 $/t), −18 % en un mois sur des paris d'exemption canadienne ; LME sous 2 740 $ ; titre à un plus bas de 52 semaines (27,30 $ en séance)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats du T4 2026 et prévision du T1 2027 (19 février l'an dernier ; date à confirmer)"
+  },
+  {
+   "d": "2027",
+   "t": "Décision finale d'investissement de l'Oklahoma (« dans les prochains mois »)"
+  },
+  {
+   "d": "2027",
+   "t": "Crédit d'impôt 45X attendu (environ 80 M$)"
+  },
+  {
+   "d": "2028-05-31",
+   "t": "Fin du contrat d'électricité de Sebree (Kenergy)"
+  },
+  {
+   "d": "2028-12",
+   "t": "Fin du contrat d'alumine avec Glencore ; convertibles de 86,3 M$ à échéance en 2028"
+  },
+  {
+   "d": "2029",
+   "t": "Option de vente de la part Hawesville (300 M$) exerçable au plus tôt un an après la mise en service"
+  }
+ ],
+ "niveaux": "27,65 $ le 11 décembre 2026 (≈ 25,55 € au taux BCE de 1,082 du même jour) (plus bas de 52 semaines 27,30 $ en séance) ; plus haut 68,77 $ en clôture (70,43 $ en séance) : −60 %. Repères calculés par nous : trésorerie nette 2,35 $ par action ; option Hawesville environ 3 $ (non actualisée) ; scénario central 31,5 $ ; 20 $ ≈ 2,5 fois l'EBITDA au prix du jour (zone d'intérêt) ; 15,8 $ = scénario défavorable.",
+ "dividende": "Aucun dividende ni rachat ; retours aux actionnaires reportés jusqu'à la décision sur l'Oklahoma (conférence du 2026-11-05). Historique du dividende et autorisation de rachat : à vérifier dans le 10-K.",
+ "acces": "Nasdaq, en dollars. Société américaine : non éligible au PEA, compte-titres. Pas de retenue à la source (pas de dividende). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "prix de l'aluminium (LME)": 2,
+  "prime du Midwest / droits de douane": 2,
+  "électricité": -2,
+  "alumine et matières (coke, fioul)": -1,
+  "dollar": -1,
+  "taux (financement de l'Oklahoma)": -1,
+  "Chine (exportations)": -1,
+  "Moyen-Orient (offre du Golfe)": 1,
+  "carbone (CBAM, métal islandais)": 1,
+  "centres de données et réseaux": 1
+ },
+ "liens": [
+  [
+   "AA",
+   "concurrent (Alcoa, PER 6,2, −57 % depuis son plus haut)"
+  ],
+  [
+   "NHY.OL",
+   "concurrent (Norsk Hydro)"
+  ],
+  [
+   "RIO",
+   "concurrent (Rio Tinto, aluminium)"
+  ],
+  [
+   "CSTM",
+   "aval, client-type (Constellium)"
+  ],
+  [
+   "KALU",
+   "aval (Kaiser Aluminum)"
+  ],
+  [
+   "GLEN.L",
+   "actionnaire de référence (36,4 %), premier acheteur (54 % des ventes 2025) et fournisseur d'alumine"
+  ],
+  [
+   "WULF",
+   "partenaire (TeraWulf, centre de données de Hawesville)"
+  ]
+ ],
+ "averifier": "Clôture exacte du 11 décembre 2026 ; date du plus haut de 52 semaines ; place de la plus-value de Hawesville dans le résultat d'exploitation du T1 ; indemnités d'assurance comprises dans le flux d'exploitation ; engagements de retraite (à ajouter à la VE) ; contrat d'électricité islandais échu en 2026 et son renouvellement ; prix de conversion des convertibles 2028 ; historique du dividende et autorisation de rachat ; reports déficitaires américains et taux d'impôt normal ; apport de Century dans l'Oklahoma ; prime du Midwest réellement réalisée au T3 ; disponibilité Trade Republic. Médianes du maillon faussées par les aciéristes et les alliages spéciaux.",
+ "sources": "Communiqués Century du 2026-02-19 (exercice 2025), 2026-05-07 (T1), 2026-11-05 (T3, 8-K et pièce 99.1) ; 10-K 2025 ; 10-Q du T1 et du T3 2026 ; transcription du T3 (2026-11-05) ; communiqué Century-EGA (2026-01-26) ; Reuters via Kitco (2026-01-26) ; S&P Global (2026-06-16) ; Earnings Whispers via Finviz (2026-11-05) ; MarketBeat et Investing.com (2026-12-11) ; Reuters via Hashtag Investing (prime du Midwest, 2026-12-11) ; BigMint (LME, 2026-12-10) ; étage 1 Invest Outlook (comptes SEC, maillon acier-aluminium, 2026-12-11).",
+ "depuis_la_derniere_fiche": "Première fiche. Le radar notait 88/100 (qualité 75, décote 100) sur des comptes de sommet : notre analyse donne qualité 46, potentiel 49, valorisation 67 et confirme le drapeau « piège ».",
+ "note_methode": "Analyse complète avec la couche sectorielle methode/secteurs/mines-materiaux.md écrite le même jour. Notes : qualité = 0,2 × (3×12 + 2×16 + 1,5×16 + 2,5×8 + 2,5×10 + 2×12 + 3,5×12 + 2,5×8 + 1,5×6) = 46 ; potentiel = 0,2 × (2,5×30 + 2×25 + 3×15 + 2,5×30) = 49 ; valorisation = 0,2 × (3,5×70 + 3×30) = 67."
+}
