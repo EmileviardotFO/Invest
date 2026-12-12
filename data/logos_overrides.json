@@ -1,5 +1,5 @@
 {
- "_note": "Corrections à la main : domain = site officiel confirmé à la main (passe la vérification du nom), exclude = ne jamais afficher de logo (contrats à terme, fonds dont le site est celui du gérant). Revue du 2026-12-09 : domaines officiels confirmés pour les sociétés que la vérification automatique du nom écartait à tort (BMW → bmwgroup.com, Disney → thewaltdisneycompany.com…). Fonds et obligations sans cotation Yahoo : clé = ISIN (logo de l'émetteur, ou du gérant pour un fonds, comme Trade Republic).",
+ "_note": "Corrections à la main : domain = site officiel confirmé à la main (passe la vérification du nom), exclude = ne jamais afficher de logo (contrats à terme, fonds dont le site est celui du gérant). Revue du 2026-12-09 : domaines officiels confirmés pour les sociétés que la vérification automatique du nom écartait à tort (BMW → bmwgroup.com, Disney → thewaltdisneycompany.com…). Fonds et obligations sans cotation Yahoo : clé = ISIN (logo de l'émetteur, ou du gérant pour un fonds, comme Trade Republic). « icone »: true = logo d'en-tête du site écarté à la revue visuelle du 2026-12-12 (photo, badge, réseau social, marque) : icône du site seulement.",
  "2330.TW": {
   "domain": "tsmc.com"
  },
@@ -109,7 +109,8 @@
   "domain": "edpr-investors.com"
  },
  "EL": {
-  "domain": "elcompanies.com"
+  "domain": "elcompanies.com",
+  "icone": true
  },
  "EQT.ST": {
   "domain": "eqtgroup.com"
@@ -142,10 +143,12 @@
   "domain": "gf.com"
  },
  "GOOG": {
-  "domain": "abc.xyz"
+  "domain": "abc.xyz",
+  "icone": true
  },
  "GOOGL": {
-  "domain": "abc.xyz"
+  "domain": "abc.xyz",
+  "icone": true
  },
  "GPC": {
   "domain": "genpt.com"
@@ -190,7 +193,8 @@
   "domain": "iggroup.com"
  },
  "IHG.L": {
-  "domain": "ihgplc.com"
+  "domain": "ihgplc.com",
+  "icone": true
  },
  "IMI.L": {
   "domain": "imiplc.com"
@@ -422,5 +426,104 @@
  },
  "FR0000944696": {
   "domain": "amundi.com"
+ },
+ "ACCO": {
+  "icone": true
+ },
+ "ACNB": {
+  "icone": true
+ },
+ "ADC": {
+  "icone": true
+ },
+ "AMD": {
+  "icone": true
+ },
+ "ANIP": {
+  "icone": true
+ },
+ "ARDT": {
+  "icone": true
+ },
+ "BOH": {
+  "icone": true
+ },
+ "DECK": {
+  "icone": true
+ },
+ "EFSC": {
+  "icone": true
+ },
+ "FCX": {
+  "icone": true
+ },
+ "IDA": {
+  "icone": true
+ },
+ "ITT": {
+  "icone": true
+ },
+ "LR.PA": {
+  "icone": true
+ },
+ "LSCC": {
+  "icone": true
+ },
+ "NI": {
+  "icone": true
+ },
+ "NIC": {
+  "icone": true
+ },
+ "MTH": {
+  "icone": true
+ },
+ "OTIS": {
+  "icone": true
+ },
+ "PRI": {
+  "icone": true
+ },
+ "PPH.L": {
+  "icone": true
+ },
+ "PNW": {
+  "icone": true
+ },
+ "PRIM": {
+  "icone": true
+ },
+ "SLG": {
+  "icone": true
+ },
+ "SPFI": {
+  "icone": true
+ },
+ "SXC": {
+  "icone": true
+ },
+ "UAA": {
+  "icone": true
+ },
+ "UMH": {
+  "icone": true
+ },
+ "VOD.L": {
+  "icone": true
+ },
+ "NVEC": {
+  "icone": true
+ },
+ "WLDN": {
+  "icone": true
+ },
+ "LAW": {
+  "icone": true
+ },
+ "NEM": {
+  "icone": true
+ },
+ "RPC": {
+  "icone": true
  }
 }

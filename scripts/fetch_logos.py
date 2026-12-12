@@ -161,6 +161,7 @@ def plain(im):
 
 
 GOOGLE = "https://www.google.com/s2/favicons?domain={d}&sz=128"
+NOIMG = set()  # valeurs dont le logo d'en-tête s'est révélé faux à la revue (override "icone": true) : icônes seulement
 PROVIDERS = [
     ("google", GOOGLE),
     ("gstatic", "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&url=https://{d}&size=128"),
@@ -198,9 +199,11 @@ def fetch_one(tk, name, sym, host, gdef):
         # Logo d'en-tête : seulement si son adresse ou son texte porte le nom de la société (sinon photo, marque, réseau social)
         toks = [w for w in norm(name or "").split() if w not in STOP and len(w) >= 3]
         toks += [t for t in [norm(sym or "").replace(" ", "")] + [l.replace("-", "") for l in labels(host)] if len(t) >= 2]
-        for src, hint in p.logos:
-            h = norm(urllib.parse.unquote(hint)).replace(" ", "").replace("-", "").replace("_", "")
-            if any(t.replace(" ", "") in h for t in toks):
+        for src, hint in ([] if tk in NOIMG else p.logos):
+            # le nom du FICHIER doit dire « logo » et porter le nom de la société (pas seulement le texte alternatif)
+            path = urllib.parse.unquote(urllib.parse.urlparse(src).path).lower()
+            h = norm(path).replace(" ", "").replace("-", "").replace("_", "")
+            if "logo" in path and any(t.replace(" ", "") in h for t in toks):
                 svgs.append(("site", urllib.parse.urljoin(final, src)))
         break
     cands.append(("site", f"https://{host}/apple-touch-icon.png"))
@@ -307,6 +310,7 @@ def main():
     index = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else {}
     over = json.loads((DATA / "logos_overrides.json").read_text(encoding="utf-8")) if (DATA / "logos_overrides.json").exists() else {}
     over = {k: v for k, v in over.items() if not k.startswith("_")}
+    NOIMG.update(k for k, v in over.items() if v.get("icone"))
     # Valeurs et site officiel déclaré
     todo = {}
     prof = json.loads((DATA / "profiles.json").read_text(encoding="utf-8")) if (DATA / "profiles.json").exists() else {}
