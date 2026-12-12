@@ -1,0 +1,448 @@
+{
+ "tk": "SBET",
+ "name": "Sharplink, Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "complète",
+ "cours": 4.2,
+ "verdict": "éviter — enveloppe cotée autour de 895 117 ethers, sans dette, à 0,67 fois son actif net ; la décote paie des frais de ~3,3 % par an et un modèle d'émission cassé, pas une anomalie",
+ "notes": {
+  "q": 32,
+  "p": 46,
+  "v": 60,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Menace sur le modèle : déclenché. Une société de trésorerie crypto ne crée de valeur par action qu'en émettant au-dessus de son actif net ; à 0,67 fois, ce mécanisme est à l'arrêt et le staking (~35 M$/an à 1 450 $) ne couvre plus les frais (~44 M$/an). Solvabilité : non déclenché (aucune dette). Comptes : rien relevé.",
+ "structurel": "Mixte. La chute du cours (−64 % sous le plus haut de 52 semaines) suit celle de l'ether (−55 % sur un an) : cette part est cyclique. La décote sur l'actif net, elle, est structurelle : elle capitalise des frais sans rapport avec ceux d'un ETF.",
+ "these": "Ce n'est ni une société de crédit ni une société de croissance : c'est de l'ether staké dans une enveloppe cotée, sans dette. Acheter SBET, c'est acheter l'ETH avec 33 % de décote mais ~3 % de frais par an et un risque de dilution. La thèse ne vaut que si l'on croit à la fois à l'ETH et à la fermeture de la décote ; sinon l'ether en direct ou un ETF fait mieux.",
+ "histoire": "SharpLink, fondée en 2019 à Minneapolis (marketing d'affiliation pour les paris sportifs). Société du Delaware, CIK SEC 1981535, SIC 6199, ISIN US8200144058, siège à Miami. 2025-05-30 : mandats de gestion Galaxy et ParaFi, lancement de la trésorerie ETH en juin 2025 ; Joseph Lubin (cofondateur d'Ethereum, Consensys) président ; Joseph Chalom (ex-BlackRock) directeur général. 3,2 Md$ levés en 2025. 2025-08-21 : programme de rachat de 1,5 Md$. Février 2026 : SharpLink Gaming devient Sharplink, Inc. Étapes antérieures à 2025 (fusion, cessions, regroupement d'actions) : à relire au 10-K.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 1.5,
+   "conf": "élevée",
+   "pour": [
+    "2e détenteur coté d'ether : 895 117 ETH au 2026-11-02, soit 0,73 % de l'offre (122,29 M ETH)",
+    "Capital permanent, sans dette : peut immobiliser l'ETH en staking et en stratégies on-chain"
+   ],
+   "contre": [
+    "Simple enveloppe autour d'un actif : remplaçable par l'ether en direct ou un ETF avec staking, à frais bien plus bas",
+    "Ne fixe ni le prix de l'ETH ni le rendement du staking",
+    "Classée à tort en crédit à la consommation (SIC 6199) : aucune activité de crédit"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2,
+   "conf": "élevée",
+   "pour": [
+    "Exposition pure à Ethereum, y compris le rendement de staking (~2,6-2,7 %/an en ETH)",
+    "Adoption institutionnelle d'Ethereum (stablecoins, tokenisation) mise en avant par la direction"
+   ],
+   "contre": [
+    "Un seul actif : ETH à ~1 450 $ le 2026-12-11, −55 % sur un an, −29 % sur un mois",
+    "Marketing d'affiliation résiduel : 0,4 M$ au T3 2026, en baisse de 30 %"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 1,
+   "conf": "élevée",
+   "pour": [
+    "Proximité de Consensys et de Joseph Lubin (accès aux protocoles)",
+    "Absence de dette, rare chez les sociétés de trésorerie crypto"
+   ],
+   "contre": [
+    "Aucune barrière : n'importe qui peut détenir et staker de l'ETH",
+    "Bitmine pèse 6,8 fois plus (6,10 M ETH) et capte l'essentiel des flux",
+    "Sous l'actif net, la société ne peut plus émettre d'actions de façon relutive : son seul levier de croissance est coupé"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Revenu de staking récurrent : 13,1 M$ au T3 2026, 35,7 M$ sur 9 mois",
+    "Pas d'investissements matériels"
+   ],
+   "contre": [
+    "Revenu perçu en ETH et proportionnel au cours : ~35 M$/an à 1 450 $ contre ~44 M$ de frais généraux (rythme du T3)",
+    "Seuil d'équilibre du staking face aux frais : ETH à ~1 820 $ (notre calcul)",
+    "Aucun pouvoir de prix"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Pas de dette malgré la mode des convertibles : personne ne peut forcer une vente d'ETH",
+    "Gestion internalisée au 2026-05-31 (fin des mandats Galaxy et ParaFi) : 3,1 M$ de frais en moins par trimestre",
+    "Rachats d'actions sous l'actif net (4,69 $ en juin, 4,85 $ en novembre 2026)"
+   ],
+   "contre": [
+    "3,2 Md$ levés en 2025 pour acheter l'ETH à ~3 700 $ en moyenne (notre estimation) : la valeur a été divisée par 2,5",
+    "Programme de rachat de 1,5 Md$ annoncé en août 2025 : ~52 M$ exécutés en seize mois (3,5 %)",
+    "Juin 2026 : 75 M$ levés en actions et bons alors que le titre cotait sous l'actif net ; président lié à Consensys ; rémunération en actions ~39 M$ sur douze mois (étage 1)"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 1,
+   "conf": "élevée",
+   "pour": [
+    "Revenu passé de 3,7 M$ (2024) à 28,1 M$ (2025) puis 52,9 M$ sur douze mois"
+   ],
+   "contre": [
+    "Croissance entièrement achetée par émission d'actions (dilution de 242 % par an sur 3 ans selon l'étage 1), aucune croissance organique",
+    "Le métier d'origine recule",
+    "Perte nette de 1 063 M$ sur douze mois"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 1,
+   "conf": "moyenne",
+   "pour": [
+    "Rendement du staking au-dessus de l'indice CESR (2,63 %) chaque mois du T3 2026 selon la direction"
+   ],
+   "contre": [
+    "Rendement de ~2,7 % sur l'actif, mangé par ~3,3 % de frais généraux rapportés à l'actif net",
+    "Rentabilité des capitaux très inférieure à un coût du capital de 12 %",
+    "Résultat dominé par la variation de juste valeur, pas par l'exploitation"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Aucune dette ; 6,1 M$ de passifs pour 2 171,8 M$ d'actifs au 2026-09-30",
+    "47,9 M$ de trésorerie au 2026-09-30",
+    "Pas de critère de solvabilité à 24 mois"
+   ],
+   "contre": [
+    "Frais payés en dollars, revenus en ETH : il faudra vendre de l'ETH ou émettre des actions",
+    "Comptabilité mixte (ETH natif en juste valeur, jetons de staking liquide au coût déprécié) : 268,8 M$ de dépréciations sur 9 mois",
+    "Fonds propres comptables du 30 septembre (2 165,7 M$) périmés : ETH −46 % depuis"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Rachats sous l'actif net : relutifs en ETH par action",
+    "ETH par millier d'actions en légère hausse en 2026 (4,01 → ~4,15 dilué, notre calcul)"
+   ],
+   "contre": [
+    "Achats massifs au plus haut de 2025",
+    "100 M$ engagés dans le fonds Galaxy Sharplink Onchain Yield et une participation dans Blockspace : risque ajouté pour quelques dizaines de points de base",
+    "Rachats symboliques au regard de la décote"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Staking natif et liquide (Lido, LsETH, weETH), stratégies on-chain",
+    "Exposé à la feuille de route d'Ethereum"
+   ],
+   "contre": [
+    "Risque de contrat intelligent et de décrochage des jetons de staking liquide",
+    "Ne développe pas de technologie propre"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Sans dette : résiste à une baisse prolongée sans vente forcée"
+   ],
+   "contre": [
+    "Cours de l'ETH, pénalités de validateur (slashing), conservation",
+    "Statut réglementaire (Investment Company Act) et fiscalité des trésoreries crypto",
+    "32 % des ETH en jetons de staking liquide (291 164 sur 895 117)"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Le cours n'attend rien : 0,67 fois notre actif net",
+    "7 analystes à l'achat, objectifs de 8 à 17 $ (opinions)",
+    "Morgan Stanley a doublé sa ligne au T3 2026 (13F)"
+   ],
+   "contre": [
+    "Objectifs en baisse : TD Cowen 13 → 11 $ le 2026-12-11, B. Riley 14 → 11 $ le 2026-11-10",
+    "Plus bas d'un an à 4,06 $ le 2026-12-08",
+    "Tout le secteur cote sous son actif net"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "0,67 fois l'actif net estimé (6,29 $ par action) ; 0,70 fois la seule valeur des ETH",
+    "0,42 fois les fonds propres du 30 septembre (9,97 $)"
+   ],
+   "contre": [
+    "Décote proche de celle de Bitmine (0,78 fois selon CoinGecko, base valeur d'entreprise)",
+    "Décote à peu près égale aux frais capitalisés : ~3,3 % par an de frais ÷ 10 % ≈ 33 %",
+    "PER sans signification (perte de 1 063 M$ sur douze mois)"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Asymétrie à 12 mois de 3,1 si l'ETH revient à son niveau de septembre",
+    "Pas de perte forcée par la dette"
+   ],
+   "contre": [
+    "Espérance à 5 ans (~4 %/an) inférieure à celle de l'ETH staké en direct sous les mêmes hypothèses (~6 %/an)",
+    "Tout dépend d'un seul cours, imprévisible"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "904 M$ (833 M€)",
+   "4,20 $ (clôture du 2026-12-11, pipeline) × 215 206 265 actions = 903,9 M$ ; actions = 217 267 066 en circulation au 2026-09-30 (bilan) − 2 060 801 rachetées les 19-20 novembre 2026 (8-K) ; émissions éventuelles depuis non connues. ÷ 1,0855 (EUR/USD BCE du 2026-12-10)."
+  ],
+  [
+   "Actif net estimé",
+   "1 355 M$, soit 6,29 $ par action",
+   "895 117 ETH (2026-11-02) × 1 450 $ (2026-12-11) = 1 297,9 M$ ; + trésorerie 47,9 − 10,0 de rachat = 37,9 M$ ; + participations 24,8 M$ (valeur du 30 septembre) ; − passifs 6,1 M$. Jetons de staking liquide comptés à leur équivalent ETH. Dépenses du 4e trimestre non déduites."
+  ],
+  [
+   "Cours / actif net",
+   "0,67 (décote de 33 %)",
+   "903,9 ÷ 1 354,6. Sur la seule valeur des ETH : 903,9 ÷ 1 297,9 = 0,70."
+  ],
+  [
+   "Cours / fonds propres comptables",
+   "0,42",
+   "4,20 ÷ 9,97 $ (2 165,7 M$ ÷ 217 267 066 actions au 2026-09-30). Base périmée : ETH natif valorisé ~2 681 $ au 30 septembre."
+  ],
+  [
+   "PER",
+   "non significatif",
+   "Résultat net sur douze mois : −734,6 + 0,1 − 328,4 = −1 062,9 M$ (exercice 2025 − 9 mois 2025 + 9 mois 2026), dominé par les variations de juste valeur."
+  ],
+  [
+   "Chiffre d'affaires sur douze mois",
+   "52,9 M$",
+   "28,1 − 12,3 + 37,0 M$ ; staking ~96 %."
+  ],
+  [
+   "Staking contre frais",
+   "~35 M$ contre ~44 M$ par an",
+   "895 117 × 2,7 % × 1 450 $ = 35,0 M$ ; frais généraux du T3 2026 : 11,0 M$ × 4 = 44,1 M$. Équilibre pour un ETH à ~1 820 $. Frais ÷ actif net = 3,3 % par an."
+  ],
+  [
+   "ETH par millier d'actions",
+   "4,16",
+   "895 117 ÷ 215 206 265 × 1 000 ; 4,01 dilué fin 2025 (société)."
+  ],
+  [
+   "Prix de revient moyen estimé",
+   "~3 700 $ par ETH",
+   "3,2 Md$ levés en 2025 ÷ 864 597 ETH détenus fin 2025 : ordre de grandeur, le chiffre exact est au 10-K."
+  ],
+  [
+   "Perte estimée du 4e trimestre 2026",
+   "~0,8 Md$",
+   "603 953 ETH natifs × (2 681 − 1 450 $) = 744 M$, plus ~60 M$ de dépréciation des jetons portés au coût (~1 660 $ par ETH). Estimation si l'ETH finit l'année à 1 450 $."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "non calculé",
+   "Tableau de flux non relu ; le staking est perçu en ETH, les frais payés en dollars : flux d'exploitation en dollars négatif par construction."
+  ],
+  [
+   "ROIC − coût du capital",
+   "très négatif",
+   "Résultat d'exploitation hors juste valeur ≈ 35 − 44 = −9 M$ sur ~1 355 M$ d'actif net, face à un coût du capital de 12 %."
+  ],
+  [
+   "Rendement attendu",
+   "12 mois : ~+15 % ; 5 ans : ~+4 % par an",
+   "12 mois : 0,20 × 129 % + 0,45 × 10 % − 0,35 × 42 %. 5 ans : 0,25 × 36 % + 0,40 × 5,5 % − 0,35 × 21 %. Hypothèses sur l'ETH, non prévisions. ETH staké en direct, mêmes hypothèses : ~6 % par an."
+  ],
+  [
+   "Asymétrie à 12 mois",
+   "3,1",
+   "+129 % ÷ −42 %."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 20,
+   "t": "ETH revient à 2 600 $ (niveau du 30 septembre 2026), décote ramenée à 15 % : ~9,6 $, soit +129 %."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "ETH autour de 1 500 $, cours à 0,70 fois l'actif net : ~4,6 $, soit +10 %."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "ETH à 900 $, décote à 40 %, émissions ou ventes d'ETH pour payer les frais : ~2,4 $, soit −42 %."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "ETH triplé (~4 350 $, sous son record de 4 950 $), frais dilués à ~1 % de l'actif, retour à l'actif net : ~+36 % par an."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "ETH +5 % par an, staking ≈ frais, décote inchangée : ~+5,5 % par an, moins que l'ETH staké en direct (~7,5 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "ETH divisé par deux, frais financés par dilution ou ventes, décote à 50 % : ~−21 % par an (−69 % cumulés)."
+  }
+ ],
+ "risques": [
+  "Perte permanente : baisse durable de l'ether, seul actif (96 % du bilan).",
+  "Perte permanente : érosion de l'ETH par action si les frais (~44 M$/an) sont financés par des émissions sous l'actif net ou des ventes d'ETH.",
+  "Décote qui s'installe ou s'élargit (Forum Markets, ex-ETHZilla, vend ses ETH pour rembourser ses convertibles).",
+  "Technique : slashing, faille d'un protocole de staking liquide (32 % des ETH), fonds on-chain de 100 M$.",
+  "Réglementaire et gouvernance : statut de société d'investissement, liens avec Consensys."
+ ],
+ "changer": "Vers le haut : rachats d'au moins 100 M$ par trimestre sous l'actif net ; frais généraux sous 2 % de l'actif net ; ETH durablement au-dessus de 1 820 $ (staking > frais) ; retour du cours au-dessus de l'actif net. Vers le bas : émission d'actions sous l'actif net ; première dette ou convertible ; vente d'ETH pour payer les frais ; ETH par millier d'actions sous 4,0.",
+ "faits": [
+  {
+   "d": "2026-12-11",
+   "t": "TD Cowen abaisse son objectif de 13 à 11 $ (achat). ETH ~1 450 $, −29 % en un mois. Clôture SBET 4,20 $."
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Plus bas d'un an à 4,06 $."
+  },
+  {
+   "d": "2026-11-23",
+   "t": "Rachat de 2 060 801 actions à 4,8525 $ (10 M$) les 19-20 novembre."
+  },
+  {
+   "d": "2026-11-09",
+   "t": "T3 2026 : CA 13,5 M$ (+24 %), résultat net 751,4 M$ dont 676,7 M$ de gains latents (ETH +72 % sur le trimestre) ; 895 117 ETH au 2 novembre."
+  },
+  {
+   "d": "2026-09-28",
+   "t": "200 M$ d'ETH stakés via Lido (wstETH)."
+  },
+  {
+   "d": "2026-08",
+   "t": "Fonds Galaxy Sharplink Onchain Yield : 125 M$ dont 100 M$ de Sharplink."
+  },
+  {
+   "d": "2026-06-30",
+   "t": "75 M$ levés (actions et bons), 10 000 ETH achetés à 1 611 $, 2 132 773 actions rachetées à 4,69 $."
+  },
+  {
+   "d": "2026-05-31",
+   "t": "Fin des mandats de gestion Galaxy et ParaFi, gestion internalisée."
+  },
+  {
+   "d": "2026-03-09",
+   "t": "Exercice 2025 : CA 28,1 M$, perte nette 734,6 M$ ; 864 597 ETH fin 2025."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-03",
+   "t": "Résultats du 4e trimestre et de l'exercice 2026 (début mars, date à confirmer) : perte attendue, ETH par action, frais, rachats"
+  },
+  {
+   "d": "2027-05",
+   "t": "Résultats du 1er trimestre 2027 (date à confirmer)"
+  }
+ ],
+ "niveaux": "4,20 $ au 2026-12-11. 6,29 $ = actif net estimé à 1 450 $ l'ETH (bouge de ~0,42 $ par tranche de 100 $ sur l'ETH). 4,06 $ = plus bas d'un an (2026-12-08). 4,69-4,85 $ = prix des rachats de la société. 11,53-12,29 $ = plus haut de 52 semaines selon les sources. ETH 1 820 $ = seuil où le staking couvre les frais.",
+ "dividende": "Aucun dividende, aucun prévu. Retour à l'actionnaire par rachats : ~52 M$ depuis août 2025 sur 1,5 Md$ autorisés.",
+ "acces": "Nasdaq (SBET), en dollars ; aussi coté à Francfort (7710). Société américaine : non éligible au PEA, compte-titres. Pas de dividende, donc pas de retenue à la source. Petite capitalisation ; disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "cours de l'ether": 2,
+  "rendement du staking": 1,
+  "décote des sociétés de trésorerie crypto": -2,
+  "frais généraux": -1,
+  "émissions d'actions": -2,
+  "réglementation crypto américaine": 1,
+  "taux et appétit pour le risque": 1,
+  "risque technique (slashing, staking liquide)": -1
+ },
+ "liens": [
+  [
+   "BMNR",
+   "concurrent : 1er détenteur coté d'ETH (6,10 M)"
+  ],
+  [
+   "BTBT",
+   "concurrent : 128 636 ETH"
+  ],
+  [
+   "FRMM",
+   "concurrent : ex-ETHZilla, 69 802 ETH, vend pour se désendetter"
+  ],
+  [
+   "MSTR",
+   "concurrent : modèle équivalent sur le bitcoin"
+  ],
+  [
+   "ETH-USD",
+   "sous-jacent"
+  ]
+ ],
+ "averifier": [
+  "Nombre d'actions au 12 décembre : émissions au fil de l'eau (ATM) éventuelles depuis le 30 septembre, bons de souscription de l'offre de juin 2026",
+  "Prix et conditions exacts de l'offre de 75 M$ de juin 2026 (prime ou non sur l'actif net)",
+  "Prix de revient moyen des ETH et tableau de flux de trésorerie (10-K 2025, 10-Q du T3 2026)",
+  "Valeur actuelle du fonds on-chain (100 M$) et de la participation Blockspace",
+  "Rémunération en actions (39,2 M$ sur douze mois selon l'étage 1) et participation de Consensys",
+  "Histoire avant 2025 ; disponibilité chez Trade Republic",
+  "Multiples des pairs : 0,78 pour Bitmine (CoinGecko), 0,25 ou 0,70 pour Forum Markets selon les sources, non recalculés par nous"
+ ],
+ "sources": [
+  "Sharplink, communiqué des résultats du 3e trimestre 2026 (2026-11-09) : compte de résultat, bilan, actions, ETH",
+  "Sharplink, 8-K du 2026-11-23 (rachat) et du 2026-06-30 (offre, achat d'ETH, rachat) — SEC",
+  "Sharplink, 10-K 2025 et 10-Q 2026 (SEC) : programme de rachat, fin des mandats de gestion",
+  "Sharplink, résultats 2025 (2026-03-09) ; The Block, Decrypt (2026-03-09)",
+  "Transcription de la conférence du T3 2026 (Motley Fool, Investing.com, 2026-11-09)",
+  "CoinDesk, Fortune : cours de l'ETH au 2026-12-11",
+  "Bitmine, 8-K du 2026-12-07 ; CoinGecko et CoinStats (trésoreries ETH, 2026-12-10)",
+  "MarketBeat, GuruFocus (2026-12-11) : objectifs d'analystes",
+  "Pipeline Invest Outlook : cours du 2026-12-11, étage 1 SEC, médianes du maillon"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Pas de couche sectorielle : la société est une trésorerie d'ether, pas un prêteur. Les médianes du maillon crédit à la consommation (PER 12,6, cours/fonds propres 2,0, rentabilité 18,3 %) ne s'appliquent pas ; comparaison faite avec les sociétés de trésorerie crypto et l'ETH en direct. Reclassée dans le maillon crypto. Les ratios du radar (croissance de 100 % par an, marge de −2 006 %, décote 100/100) sont des artefacts du changement de métier et de la juste valeur."
+}
