@@ -29,23 +29,37 @@ struct PortfolioView: View {
                 if store.portfolio == nil {
                     importCard
                 } else {
-                    PortfolioHeader(lines: shown, only: sel.isEmpty ? nil : Set(shown.map(\.isin)),
-                                    title: sel.isEmpty ? "Mon portefeuille" : cats.filter { sel.contains($0.id) }.map(\.label).joined(separator: " · "))
-                    ScrollView(.horizontal, showsIndicators: false) {
-                        HStack(spacing: 8) {
-                            Button { withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) { sel = [] } } label: { Chip(text: "Tout", on: sel.isEmpty) }
+                    HStack {
+                        Spacer()
+                        Menu {
+                            Button { withAnimation(.easeInOut(duration: 0.25)) { sel = [] } } label: {
+                                if sel.isEmpty { Label("Tout", systemImage: "checkmark") } else { Text("Tout") }
+                            }
+                            Divider()
                             ForEach(cats, id: \.id) { c in
                                 Button {
-                                    withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) {
+                                    withAnimation(.easeInOut(duration: 0.25)) {
                                         if sel.contains(c.id) { sel.remove(c.id) } else { sel.insert(c.id) }
+                                        if sel.count == cats.count { sel = [] }
                                     }
-                                } label: { Chip(text: c.label, on: sel.contains(c.id)) }
+                                } label: {
+                                    if sel.contains(c.id) { Label(c.label, systemImage: "checkmark") } else { Text(c.label) }
+                                }
                             }
+                        } label: {
+                            HStack(spacing: 3) {
+                                Text(sel.isEmpty ? "Tout" : cats.filter { sel.contains($0.id) }.map(\.label).joined(separator: ", "))
+                                Image(systemName: "chevron.down").font(.system(size: 9, weight: .semibold))
+                            }
+                            .font(.caption).foregroundStyle(Color.sec)
                         }
-                        .buttonStyle(.plain)
+                        .menuActionDismissBehavior(.disabled)
                     }
+                    .padding(.bottom, -8)
+                    PortfolioHeader(lines: shown, only: sel.isEmpty ? nil : Set(shown.map(\.isin)),
+                                    title: sel.isEmpty ? "Mon portefeuille" : cats.filter { sel.contains($0.id) }.map(\.label).joined(separator: " · "))
                     HStack(alignment: .firstTextBaseline) {
-                        Text("Investissements").font(.system(size: 22, weight: .heavy)).foregroundStyle(Color.ink)
+                        Text("Investissements").font(.system(size: 17, weight: .bold)).foregroundStyle(Color.ink)
                         Spacer()
                         Menu {
                             Picker("Écart", selection: $mode) {
@@ -53,13 +67,14 @@ struct PortfolioView: View {
                                 Text("Aujourd'hui").tag("jour")
                             }
                         } label: {
-                            HStack(spacing: 4) {
+                            HStack(spacing: 3) {
                                 Text(mode == "achat" ? "Depuis l'achat" : "Aujourd'hui")
-                                Image(systemName: "chevron.down").font(.caption.bold())
+                                Image(systemName: "chevron.down").font(.system(size: 9, weight: .semibold))
                             }
-                            .font(.subheadline.bold()).foregroundStyle(Color.deep)
+                            .font(.caption.weight(.semibold)).foregroundStyle(Color.deep)
                         }
                     }
+                    .padding(.top, 4)
                     LazyVStack(alignment: .leading, spacing: 0) {
                         ForEach(main) { l in
                             NavigationLink(value: Route.product(l.isin)) { PositionRow(line: l, mode: mode) }
@@ -223,15 +238,15 @@ struct PortfolioHeader: View {
             }
             HStack(alignment: .firstTextBaseline, spacing: 10) {
                 Text(Fmt.euros(shown))
-                    .font(.system(size: 36, weight: .heavy).monospacedDigit())
+                    .font(.system(size: 28, weight: .bold).monospacedDigit())
                     .foregroundStyle(Color.deep)
                     .contentTransition(.numericText(value: shown))
                     .animation(.snappy, value: shown)
                 if let p = point {
-                    Text(Fmt.signedEuros(p.pl)).font(.subheadline.bold().monospacedDigit()).foregroundStyle(Fmt.color(p.pl))
+                    Text(Fmt.arrowEuros(p.pl)).font(.footnote.bold().monospacedDigit()).foregroundStyle(Fmt.color(p.pl))
                 } else {
-                    Text(Fmt.signedEuros(pl, 0) + " · " + Fmt.pct(plPct))
-                        .font(.subheadline.bold().monospacedDigit()).foregroundStyle(Fmt.color(pl))
+                    Text(Fmt.arrowEuros(pl, 0) + " · " + Fmt.pct(plPct))
+                        .font(.footnote.bold().monospacedDigit()).foregroundStyle(Fmt.color(pl))
                 }
             }
             Group {
@@ -278,7 +293,7 @@ struct PortfolioHeader: View {
                     Text("L'historique se calcule dès que les cours sont chargés.").font(.caption).foregroundStyle(Color.sec)
                 }
             }
-            .frame(height: 170)
+            .frame(height: 140)
 
             HStack(spacing: 14) {
                 Label("valeur", systemImage: "minus").foregroundStyle(up ? Color.up : Color.down)
@@ -295,10 +310,10 @@ struct PortfolioHeader: View {
                     Button {
                         withAnimation(.spring(response: 0.3, dampingFraction: 0.8)) { span = s; selected = nil }
                     } label: {
-                        Text(s).font(.system(size: 13, weight: span == s ? .bold : .semibold))
+                        Text(s).font(.system(size: 12, weight: span == s ? .bold : .medium))
                             .foregroundStyle(span == s ? Color.white : Color.sec)
                             .lineLimit(1).fixedSize()
-                            .frame(maxWidth: .infinity).padding(.vertical, 7)
+                            .frame(maxWidth: .infinity).padding(.vertical, 5)
                             .background {
                                 if span == s { Capsule().fill(Color.deep).matchedGeometryEffect(id: "span", in: ns) }
                             }
@@ -313,7 +328,7 @@ struct PortfolioHeader: View {
 
 // MARK: - Ligne flottante
 
-/// Ligne « plateforme » : logo carré, nom, quantité en étiquette puis valeur ; écart à droite (▲ ▼).
+/// Ligne fine : logo, nom, somme investie ; plus-value (ou variation du jour) à droite, ▲ vert / ▼ rouge.
 struct PositionRow: View {
     @EnvironmentObject var store: Store
     var line: Line
@@ -325,36 +340,29 @@ struct PositionRow: View {
         let pct: Double? = mode == "achat"
             ? line.cost.flatMap { $0 > 0 ? (v - $0) / $0 * 100 : nil }
             : line.ticker.flatMap { store.live[$0]?.change }
-        HStack(spacing: 14) {
-            Logo(item: Item(tk: line.logoKey, name: line.label, sym: ""), size: 42)
-            VStack(alignment: .leading, spacing: 5) {
-                Text(line.label).font(.system(size: 15, weight: .bold)).foregroundStyle(Color.ink).lineLimit(1)
-                HStack(spacing: 8) {
-                    Text("×" + Fmt.qtyShort(line))
-                        .font(.system(size: 12, weight: .semibold).monospacedDigit()).foregroundStyle(Color.sec)
-                        .padding(.horizontal, 6).padding(.vertical, 2)
-                        .background(RoundedRectangle(cornerRadius: 5).fill(Color.deep.opacity(0.07)))
-                    Text(Fmt.money(v, "EUR")).font(.system(size: 14, weight: .bold).monospacedDigit()).foregroundStyle(Color.ink)
-                        .contentTransition(.numericText(value: v))
-                        .animation(.snappy, value: v)
-                }
+        HStack(spacing: 12) {
+            Logo(item: Item(tk: line.logoKey, name: line.label, sym: ""), size: 32)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(line.label).font(.system(size: 14, weight: .semibold)).foregroundStyle(Color.ink).lineLimit(1)
+                Text(line.cost.map { Fmt.money($0, "EUR") + " investis" + (line.costFromTransfer ? "*" : "") } ?? Fmt.money(v, "EUR"))
+                    .font(.system(size: 12).monospacedDigit()).foregroundStyle(Color.sec).lineLimit(1)
             }
             Spacer(minLength: 8)
-            VStack(alignment: .trailing, spacing: 3) {
+            VStack(alignment: .trailing, spacing: 1) {
                 if let d = delta {
-                    Text((d > 0.004 ? "▲ " : d < -0.004 ? "▼ " : "") + Fmt.num(abs(d), 2) + " €" + (line.costFromTransfer && mode == "achat" ? "*" : ""))
-                        .font(.system(size: 15, weight: .bold).monospacedDigit())
-                        .foregroundStyle(d > 0.004 ? Color.up : d < -0.004 ? Color.down : Color.sec)
+                    Text(Fmt.arrowEuros(d))
+                        .font(.system(size: 14, weight: .semibold).monospacedDigit())
+                        .foregroundStyle(Fmt.color(d))
                         .contentTransition(.numericText(value: d))
                     if let p = pct {
-                        Text(Fmt.pct(p)).font(.caption.monospacedDigit()).foregroundStyle(Color.sec)
+                        Text(Fmt.pct(p)).font(.system(size: 11).monospacedDigit()).foregroundStyle(Fmt.color(p))
                     }
                 } else {
-                    Text(mode == "achat" ? "prix d'achat inconnu" : "–").font(.caption).foregroundStyle(Color.sec)
+                    Text("–").font(.caption).foregroundStyle(Color.sec)
                 }
             }
         }
-        .padding(.vertical, 10)
+        .padding(.vertical, 8)
         .contentShape(Rectangle())
     }
 }

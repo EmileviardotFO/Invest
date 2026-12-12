@@ -15,11 +15,13 @@ struct MesValeursView: View {
                     Text("Suivis").tag(1)
                 }
                 .pickerStyle(.segmented)
-                .padding(.horizontal, 14).padding(.bottom, 6)
+                .controlSize(.small)
+                .padding(.horizontal, 18).padding(.bottom, 4)
                 if mode == 0 { PortfolioView() } else { FollowView() }
             }
             .sandBackground()
             .navigationTitle("Mes valeurs")
+            .navigationBarTitleDisplayMode(.inline)
             .navigationDestination(for: Route.self) { r in RouteView(route: r) }
         }
     }
@@ -58,7 +60,7 @@ struct FollowView: View {
                         }
                         Button { newList = true } label: {
                             Image(systemName: "plus").font(.system(size: 13, weight: .bold)).foregroundStyle(Color.deep)
-                                .frame(width: 32, height: 32).background(Circle().fill(Color.deep.opacity(0.09)))
+                                .frame(width: 26, height: 26).background(Circle().fill(Color.deep.opacity(0.09)))
                         }
                         .accessibilityLabel("Nouvelle liste")
                     }
@@ -66,7 +68,7 @@ struct FollowView: View {
                 }
                 if let l = list {
                     HStack(alignment: .firstTextBaseline) {
-                        Text(l.name).font(.system(size: 22, weight: .heavy)).foregroundStyle(Color.ink)
+                        Text(l.name).font(.system(size: 17, weight: .bold)).foregroundStyle(Color.ink)
                         Spacer()
                         Menu {
                             Picker("Période", selection: $period) {
@@ -77,7 +79,7 @@ struct FollowView: View {
                                 Text(Self.periods.first { $0.0 == period }?.1 ?? "")
                                 Image(systemName: "chevron.down").font(.caption.bold())
                             }
-                            .font(.subheadline.bold()).foregroundStyle(Color.deep)
+                            .font(.caption.weight(.semibold)).foregroundStyle(Color.deep)
                         }
                     }
                     LazyVStack(alignment: .leading, spacing: 0) {
@@ -157,33 +159,31 @@ struct FollowRow: View {
             return (last / px - 1) * 100
         }()
         let ch: Double? = period == "d1" ? store.dayChange(item.tk) : store.quote(item.tk)?.perf[period]
-        HStack(spacing: 14) {
-            Logo(item: it, size: 42)
-            VStack(alignment: .leading, spacing: 5) {
-                Text(it.name).font(.system(size: 15, weight: .bold)).foregroundStyle(Color.ink).lineLimit(1)
+        HStack(spacing: 12) {
+            Logo(item: it, size: 32)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(it.name).font(.system(size: 14, weight: .semibold)).foregroundStyle(Color.ink).lineLimit(1)
                 HStack(spacing: 6) {
                     Text(it.sym.isEmpty ? it.tk : it.sym)
-                        .font(.system(size: 12, weight: .semibold)).foregroundStyle(Color.sec)
-                        .padding(.horizontal, 6).padding(.vertical, 2)
-                        .background(RoundedRectangle(cornerRadius: 5).fill(Color.deep.opacity(0.07)))
+                        .font(.system(size: 12)).foregroundStyle(Color.sec)
                     if let s = since {
-                        Text(Fmt.pct(s) + " depuis l'ajout").font(.system(size: 12, weight: .semibold)).foregroundStyle(Fmt.color(s)).lineLimit(1)
+                        Text("· " + Fmt.pct(s) + " depuis l'ajout").font(.system(size: 12)).foregroundStyle(Fmt.color(s)).lineLimit(1)
                     }
                 }
             }
             Spacer(minLength: 8)
             VStack(alignment: .trailing, spacing: 3) {
-                Text(p.map { Fmt.money($0.0, $0.1) } ?? "–").font(.system(size: 15, weight: .bold).monospacedDigit()).foregroundStyle(Color.ink)
+                Text(p.map { Fmt.money($0.0, $0.1) } ?? "–").font(.system(size: 14, weight: .semibold).monospacedDigit()).foregroundStyle(Color.ink)
                 if let c = ch {
-                    Text((c >= 0 ? "▲ " : "▼ ") + Fmt.num(abs(c), 1) + " %")
-                        .font(.system(size: 13, weight: .bold).monospacedDigit()).foregroundStyle(Fmt.color(c))
+                    Text((c > 0.05 ? "▲ " : c < -0.05 ? "▼ " : "") + Fmt.num(abs(c), 1) + " %")
+                        .font(.system(size: 12, weight: .medium).monospacedDigit()).foregroundStyle(Fmt.color(c))
                         .contentTransition(.numericText(value: c))
                 } else {
                     Text("–").font(.caption).foregroundStyle(Color.sec)
                 }
             }
         }
-        .padding(.vertical, 9)
+        .padding(.vertical, 8)
         .contentShape(Rectangle())
     }
 }

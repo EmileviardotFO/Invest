@@ -73,8 +73,8 @@ struct Chip: View {
     var on: Bool = false
     var body: some View {
         Text(text)
-            .font(.system(size: 13, weight: .semibold))
-            .padding(.horizontal, 12).padding(.vertical, 7)
+            .font(.system(size: 12, weight: .medium))
+            .padding(.horizontal, 10).padding(.vertical, 5)
             .foregroundStyle(on ? Color.white : Color.deep)
             .background(Capsule().fill(on ? Color.deep : Color.deep.opacity(0.09)))
     }

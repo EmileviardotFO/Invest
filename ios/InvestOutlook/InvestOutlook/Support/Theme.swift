@@ -68,6 +68,14 @@ enum Fmt {
         return num(x, abs(x) >= 1000 ? 0 : 2) + " " + symbol(cur)
     }
 
+    /// Montant avec flèche : ▲ en hausse, ▼ en baisse (la couleur vient de Fmt.color).
+    static func arrowEuros(_ x: Double?, _ digits: Int? = nil) -> String {
+        guard let x = x, x.isFinite else { return "–" }
+        let d = digits ?? (abs(x) >= 1000 ? 0 : 2)
+        let a = x > 0.05 ? "▲ " : (x < -0.05 ? "▼ " : "")
+        return a + num(abs(x), d) + " €"
+    }
+
     /// Montant signé en euros : 2 décimales sous 1 000 €, sinon entier (ou digits imposé).
     static func signedEuros(_ x: Double?, _ digits: Int? = nil) -> String {
         guard let x = x, x.isFinite else { return "–" }

@@ -10,6 +10,7 @@ struct InvestOutlookApp: App {
             RootView()
                 .environmentObject(store)
                 .tint(Color.deep)
+                .dynamicTypeSize(.small)  // interface plus épurée : textes un cran plus petits partout
                 .onOpenURL { store.handle($0) }
                 .task { await store.load() }
                 .onChange(of: phase) { _, p in
