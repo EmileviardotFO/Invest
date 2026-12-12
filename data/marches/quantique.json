@@ -4,15 +4,19 @@
  "updated": "2026-12-12",
  "insight": {
   "dir": "down",
-  "headline": "Technologie réelle, marché minuscule, valorisations extrêmes : les trois pure-players valent ensemble plus de vingt fois le marché qu'ils servent.",
+  "headline": "Technologie réelle, marché minuscule : les six pure-players du top 10 de WQTM ont un profil de loterie — des gains possibles de ×3 à ×5, mais une espérance de rendement à cinq ans proche de zéro ou négative au prix du 12 décembre 2026.",
   "points": [
+   {
+    "dir": "down",
+    "text": "Analyses complètes du 12 décembre 2026 (15 piliers) : meilleure qualité pour Quantinuum (60/100), puis IonQ (49), Infleqtion (46), D-Wave (39), Rigetti (33), QCi (29). Rendement attendu à cinq ans selon nos scénarios : Infleqtion +3 %/an, Quantinuum +2 %, IonQ −1 %, QCi −3,5 %, D-Wave −6 %, Rigetti −13 %. Détail dans chaque fiche."
+   },
    {
     "dir": "up",
     "text": "Septembre 2026 : le département du Commerce américain a signé des accords d'environ 2 Md$ avec neuf sociétés, en prenant une participation minoritaire dans chacune. IBM touche 1 Md$ à lui seul, soit plus que les trois pure-players réunis (100 M$ chacun pour D-Wave, Rigetti et Quantinuum)."
    },
    {
     "dir": "up",
-    "text": "IonQ est la première société cotée du secteur à dépasser 100 M$ de chiffre d'affaires annuel : 130 M$ en 2025, contre 24,6 M$ pour D-Wave et environ 13 M$ pour Rigetti."
+    "text": "IonQ est la première société cotée du secteur à dépasser 100 M$ de chiffre d'affaires annuel (130 M$ en 2025, 505-515 M$ prévus en 2026), mais environ la moitié vient désormais de la fonderie SkyWater rachetée en 2026."
    },
    {
     "dir": "down",
@@ -172,24 +176,29 @@
  ],
  "basket": [
   {
-   "tk": "IONQ",
-   "why": "Le seul chiffre d'affaires significatif du secteur et la trésorerie la plus confortable.",
-   "risk": "Environ 90 fois les ventes, aucune rentabilité, dépendance aux clouds tiers pour distribuer."
+   "tk": "QNT",
+   "why": "La meilleure technologie (records de fidélité) et le meilleur bilan des pure-players : 1,94 Md$ de trésorerie.",
+   "risk": "Environ 360 fois les ventes prévues en 2026 ; un client a fait 60 % des ventes 2025 ; contrôle d'Honeywell."
   },
   {
-   "tk": "QBTS",
-   "why": "Le recuit quantique a des clients qui paient aujourd'hui, pas dans dix ans.",
-   "risk": "Approche limitée à l'optimisation ; dilution continue par ventes d'actions au fil de l'eau."
+   "tk": "INFQ",
+   "why": "La moins chère des pure-players (31 fois les ventes) et des ventes déjà réelles dans les capteurs.",
+   "risk": "Marge brute négative au 3e trimestre, retraitement de deux contrats publics, ventes d'actions des anciens actionnaires."
+  },
+  {
+   "tk": "IONQ",
+   "why": "Le seul chiffre d'affaires à l'échelle commerciale et environ 3,7 Md$ de liquidités.",
+   "risk": "Croissance surtout achetée, dilution, perte d'exploitation de 433 M$ au 3e trimestre."
   },
   {
    "tk": "IBM",
    "why": "Premier bénéficiaire du programme fédéral, sans le risque de survie d'un pure-player.",
-   "risk": "Le quantique ne changera rien aux comptes avant longtemps : exposition diluée."
+   "risk": "Le quantique ne changera rien aux comptes avant 2028-2029."
   },
   {
-   "tk": "GFS",
-   "why": "Fournisseur de la chaîne plutôt que pari sur une technologie gagnante.",
-   "risk": "Dépend du cycle des semi-conducteurs bien plus que du quantique."
+   "tk": "GOOGL",
+   "why": "Leader scientifique, trésorerie nette de 139 Md$, 20 fois le résultat d'exploitation.",
+   "risk": "Le quantique est une option, pas une raison d'acheter."
   }
  ]
 }

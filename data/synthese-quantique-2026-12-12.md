@@ -1,4 +1,4 @@
-# Informatique quantique — synthèse de la passe rapide du 12 décembre 2026
+# Informatique quantique — synthèse du 12 décembre 2026 (passe rapide puis analyses complètes des pure-players)
 
 Dix valeurs : les dix premières lignes de l'ETF WisdomTree Quantum Computing UCITS (WQTM, IE000W8WMSL2) au 10 décembre
 2026, qui pèsent ensemble 41,6 % du fonds. Passe rapide : piliers 02, 04, 05, 09, 14, 15 seulement ; notes
@@ -10,16 +10,37 @@ du 11 décembre 2026 (10 décembre pour Fujitsu). Le détail de chaque calcul es
 
 Règle de la couche : **on ne compare pas les pure-players aux grands groupes.** Le tableau est donc en deux parties.
 
-## 1. Les pure-players (valeur d'entreprise / chiffre d'affaires)
+## 1. Les pure-players — analyses complètes (15 piliers), même jour
 
-| Valeur | Poids WQTM | Cours | Qualité | Potentiel | Valorisation | VE | VE / ventes | Années de trésorerie | Verdict |
-|---|---|---|---|---|---|---|---|---|---|
-| **IONQ** IonQ | 5,86 % | 28,83 $ | 59 | 40 | 30 | 8,9 Md$ | 17,4 × prévision 2026 (23,4 × 12 mois) | ≈ 7,8 | à surveiller |
-| **INFQ** Infleqtion | 4,03 % | 8,42 $ | 51 | 50 | 40 | 1,4 Md$ | 30,8 × prévision 2026 | ≈ 6,2 | à creuser |
-| **QNT** Quantinuum | 5,07 % | 51,52 $ | 69 | 40 | 10 | 11,7 Md$ | 359 × prévision 2026 | ≈ 6,7 | à surveiller |
-| **QBTS** D-Wave | 5,65 % | 9,01 $ | 44 | 30 | 10 | 3,0 Md$ | 223 × 12 mois | ≈ 3,5 | éviter pour l'instant |
-| **RGTI** Rigetti | 4,78 % | 10,63 $ | 36 | 20 | 10 | 3,1 Md$ | 242 × 12 mois (157 × prévision) | ≈ 6 | éviter |
-| **QUBT** QCi | 2,85 % | 5,55 $ | 36 | 30 | 60 | ≈ 0 | non significatif | > 15 | piège possible |
+| Valeur | Poids WQTM | Cours | Qualité | Potentiel | Valorisation | VE / ventes | Années de trésorerie | Rendement attendu 5 ans | Asymétrie | Verdict |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **QNT** Quantinuum | 5,07 % | 51,52 $ | **60** | 52 | 19 | 359 × prévision 2026 | ≈ 6,7 | +1,7 %/an | 3,5 | à surveiller |
+| **IONQ** IonQ | 5,86 % | 28,83 $ | 49 | **55** | 36 | 17,4 × prévision 2026 | ≈ 7,8 | −1,0 %/an | 4,4 | à surveiller |
+| **INFQ** Infleqtion | 4,03 % | 8,42 $ | 46 | 51 | **40** | 30,8 × prévision 2026 | ≈ 6,2 | **+3,3 %/an** | **4,9** | à creuser |
+| **QBTS** D-Wave | 5,65 % | 9,01 $ | 39 | 40 | 19 | 223 × 12 mois | ≈ 3,5 | −6,4 %/an | 4,0 | éviter pour l'instant |
+| **RGTI** Rigetti | 4,78 % | 10,63 $ | 33 | 31 | 19 | 242 × 12 mois | ≈ 6 | −12,7 %/an | 3,6 | éviter |
+| **QUBT** QCi | 2,85 % | 5,55 $ | 29 | 34 | 54 | non significatif | > 15 | −3,5 %/an | 3,1 | éviter (gouvernance) |
+
+Rendement attendu et asymétrie : calculés par script à partir de nos trois scénarios à cinq ans (prix cibles écrits
+dans chaque fiche, champ `scen5`), sans dividende. Ce sont des hypothèses, pas des prévisions.
+
+**Le constat central : un profil de loterie.** Les six ont une asymétrie forte (le gain du scénario favorable vaut 3 à
+5 fois la perte du scénario défavorable), mais le scénario défavorable est jugé le plus probable ou presque pour quatre
+d'entre elles. Résultat : une espérance de rendement à cinq ans proche de zéro ou négative. Ce sont des options, pas
+des placements de fond. Seule Infleqtion ressort légèrement positive, parce qu'elle est la moins chère.
+
+Ce qui fait la différence entre elles :
+- **Quantinuum** : meilleure technologie et meilleur bilan, mais un client a fait 60 % des ventes 2025 (S-1) et le prix
+  suppose déjà la réussite.
+- **IonQ** : seule échelle commerciale, mais la croissance est surtout achetée (Oxford Ionics plus de 1 Md$, SkyWater
+  1,8 Md$) et payée en actions.
+- **Infleqtion** : environ 75 % des ventes viennent des capteurs et du temps, un débouché réel ; mais retraitement de
+  deux contrats publics au 2e trimestre et marge brute négative au 3e.
+- **D-Wave** : tout dépend du rachat de Davidson (plus de 100 M$ de ventes, rentable), dont le prix n'est pas publié et
+  dont le mode de paiement est contradictoire selon les analystes (numéraire pour Wedbush, surtout actions pour Jefferies).
+- **Rigetti** : ventes en recul, 4e trimestre suspendu à un système de 8,4 M$ en Inde, retard technique sur IBM et Google.
+- **QCi** : critère éliminatoire de gouvernance (rapports de vendeurs à découvert fin 2024 et début 2025, actions
+  collectives en 2025, non jugées).
 
 ## 2. Les grands groupes (le quantique y est une option)
 
@@ -67,7 +88,14 @@ Règle de la couche : **on ne compare pas les pure-players aux grands groupes.**
   n'en dépendent pas.
 - Sensibilités communes : budgets publics américains (+2), taux et appétit pour le risque (−2), dilution (−2).
 
-## 5. Suite proposée
+## 5. Ce qui a changé dans la journée
 
-Analyse complète d'IonQ et d'Infleqtion ; suivi des résultats du 4e trimestre (février-mars 2027), qui testent trois
+La passe rapide du matin (6 piliers) a été complétée l'après-midi pour les six pure-players : piliers 03, 06, 07,
+08, 10, 11, 12, 13 ajoutés, notes recalculées sur 15 piliers (non comparables aux notes rapides, qui étaient
+renormalisées). Verdicts inchangés sauf QCi, passée de « piège possible » à « éviter » (critère de gouvernance), et
+Rigetti, D-Wave confirmées en « éviter ». Panier de la page Quantique revu : Quantinuum, Infleqtion, IonQ, IBM, Alphabet.
+
+## 6. Suite proposée
+
+Grands groupes (IBM, Alphabet, Amazon, Fujitsu) en analyse complète plus tard ; prix et paiement de Davidson (D-Wave) ; suivi des résultats du 4e trimestre (février-mars 2027), qui testent trois
 prévisions exigeantes (IonQ, Rigetti, Infleqtion).

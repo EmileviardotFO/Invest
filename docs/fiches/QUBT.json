@@ -4,16 +4,16 @@
  "place": "Nasdaq",
  "cur": "USD",
  "date": "2026-12-12",
- "type": "rapide",
+ "type": "complète",
  "cours": 5.55,
- "verdict": "piège possible — se paie à peu près sa trésorerie, mais le chiffre d'affaires vient de sociétés rachetées à marge quasi nulle, et la crédibilité technique reste à établir",
+ "verdict": "éviter — critère de gouvernance : allégations de vendeurs à découvert (2024-2025) et actions collectives sur la réalité de l'activité, non tranchées ; la trésorerie (environ 1,3 Md$) ne suffit pas à compenser",
  "notes": {
-  "q": 36,
-  "p": 30,
-  "v": 60,
+  "q": 29,
+  "p": 34,
+  "v": 54,
   "conf": "faible"
  },
- "eliminatoires": "Aucun formellement (trésorerie d'environ 1,3 Md$, dette de 10 M$). Réserve : historique de critiques publiques sur la réalité commerciale de l'activité, à vérifier avant tout.",
+ "eliminatoires": "Gouvernance : rapports d'Iceberg Research (novembre-décembre 2024) et de Capybara Research (janvier 2025) contestant la fonderie et les liens avec la NASA, suivis d'actions collectives en 2025 contre la société et d'anciens dirigeants. Rien n'est jugé, mais le doute suffit à classer la valeur en « éviter ».",
  "structurel": "Structurel : le marché ne donne presque aucune valeur à l'activité (valeur d'entreprise proche de zéro). La question n'est pas le cours mais l'usage que la direction fera de la trésorerie.",
  "these": "Photonique intégrée (puces en niobate de lithium) et machines d'optimisation Dirac. Chiffre d'affaires de 9,5 M$ au 3e trimestre, presque entièrement apporté par trois sociétés rachetées en 2026, avec 4,5 % de marge brute. Trésorerie d'environ 1,3 Md$ pour 1,26 Md$ de capitalisation : on achète de la trésorerie et un pari sur son emploi.",
  "histoire": "Société du New Jersey (Hoboken), cotée au Nasdaq. Dirigée par Yuping Huang (chercheur en photonique). Fonderies en Arizona (Tempe) et en Caroline du Nord. Rachats de Luminar Semiconductors, NuCrypt et NHanced Semiconductors au 1er semestre 2026.",
@@ -22,7 +22,7 @@
    "id": "02",
    "nom": "Positionnement stratégique",
    "note": 1.5,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Fonderie de photonique sur le sol américain"
    ],
@@ -31,10 +31,22 @@
    ]
   },
   {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Aéronautique, défense, industrie via les sociétés rachetées"
+   ],
+   "contre": [
+    "Activité quantique propre quasi nulle"
+   ]
+  },
+  {
    "id": "04",
    "nom": "Avantage concurrentiel",
    "note": 1,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [],
    "contre": [
     "Avantage technique non démontré par des résultats publiés et vérifiés"
@@ -44,7 +56,7 @@
    "id": "05",
    "nom": "Qualité du modèle économique",
    "note": 1.5,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Carnet de 39,1 M$"
    ],
@@ -54,10 +66,44 @@
    ]
   },
   {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 1,
+   "conf": "moyenne",
+   "pour": [
+    "Direction renouvelée (Yuping Huang)"
+   ],
+   "contre": [
+    "Allégations publiques et actions collectives en 2025",
+    "Aucun achat d'initié récent selon Quiver"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 1,
+   "conf": "moyenne",
+   "pour": [],
+   "contre": [
+    "Croissance entièrement achetée (Luminar Semiconductors, NuCrypt, NHanced)"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 0.5,
+   "conf": "élevée",
+   "pour": [],
+   "contre": [
+    "Marge brute de 4,5 %",
+    "Perte d'exploitation d'environ 28,6 M$ par trimestre"
+   ]
+  },
+  {
    "id": "09",
    "nom": "Santé financière et comptable",
    "note": 3.5,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "Trésorerie d'environ 1,3 Md$, dette de 10 M$",
     "Produits financiers de 13 M$ au 3e trimestre"
@@ -67,10 +113,53 @@
    ]
   },
   {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [],
+   "contre": [
+    "Trésorerie utilisée pour des acquisitions à faible marge"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Puces en niobate de lithium"
+   ],
+   "contre": [
+    "Résultats de la machine Dirac non vérifiés par des tiers"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Contentieux boursiers",
+    "Crédibilité"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Valeur prisée des particuliers, forte volatilité"
+   ]
+  },
+  {
    "id": "14",
    "nom": "Valorisation",
    "note": 3,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "Capitalisation de 0,97 fois la trésorerie : valeur d'entreprise proche de zéro"
    ],
@@ -84,10 +173,12 @@
    "note": 1.5,
    "conf": "faible",
    "pour": [
+    "Plancher partiel : la trésorerie",
     "Plancher partiel : la trésorerie"
    ],
    "contre": [
-    "Pas de raison de rattrapage sans preuve commerciale"
+    "Pas de raison de rattrapage sans preuve commerciale",
+    "Espérance de rendement à cinq ans d'environ −3,5 % par an"
    ]
   }
  ],
@@ -111,6 +202,26 @@
    "Années de trésorerie",
    "plus de 15 ans",
    "Perte d'exploitation d'environ 28,6 M$ par trimestre, compensée à moitié par 13 M$ de produits financiers."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "-3,5 % par an",
+   "Moyenne pondérée des rendements annuels des trois scénarios à cinq ans (22,0 % / -2,1 % / -14,7 %), sans dividende. Prix cibles : nos hypothèses, écrites dans scen5."
+  ],
+  [
+   "Asymétrie",
+   "3,10",
+   "Hausse du scénario favorable (+170 %) / baisse du scénario défavorable (−55 %)."
+  ],
+  [
+   "ROIC − coût du capital",
+   "fortement négatif",
+   "Résultat d'exploitation négatif ; coût du capital pris à 12 % (valeur risquée)."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "non calculable",
+   "Cash-flow libre négatif : la formule 8 % − rendement du cash-flow libre ne s'applique pas. Le cours suppose plusieurs années de croissance au-delà de 50 % par an."
   ]
  ],
  "scen12": [
@@ -134,17 +245,17 @@
   {
    "n": "favorable",
    "p": 15,
-   "t": "La fonderie photonique devient un fournisseur reconnu."
+   "t": "Fonderie photonique reconnue : environ 15 $."
   },
   {
    "n": "central",
    "p": 45,
-   "t": "Trésorerie peu à peu consommée."
+   "t": "Trésorerie consommée lentement : environ 5 $."
   },
   {
    "n": "défavorable",
    "p": 40,
-   "t": "Trésorerie dispersée en acquisitions sans retour."
+   "t": "Trésorerie dispersée : environ 2,5 $."
   }
  ],
  "risques": [
@@ -191,7 +302,7 @@
   "Quantum Computing Report (novembre 2026)",
   "Comptes SEC et cours (pipeline, 11 décembre 2026)"
  ],
- "depuis_la_derniere_fiche": "Première fiche.",
- "depuis": "Première fiche.",
- "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+ "depuis_la_derniere_fiche": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (5.55). Notes rapides q 36 / p 30 / v 60 → complètes q 29 / p 34 / v 54 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans -3,5 %/an, asymétrie 3,10. Verdict : éviter.",
+ "depuis": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (5.55). Notes rapides q 36 / p 30 / v 60 → complètes q 29 / p 34 / v 54 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans -3,5 %/an, asymétrie 3,10. Verdict : éviter.",
+ "note_methode": "Analyse complète (15 piliers) du 12 décembre 2026, faite à partir de la passe rapide du même jour. Pure-player : valorisation jugée sur VE / chiffre d'affaires et années de trésorerie (couche methode/secteurs/informatique-quantique.md)."
 }

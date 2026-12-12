@@ -4,16 +4,16 @@
  "place": "NYSE",
  "cur": "USD",
  "date": "2026-12-12",
- "type": "rapide",
+ "type": "complète",
  "cours": 8.42,
- "verdict": "à creuser — le pure-player le moins cher (environ 31 fois les ventes prévues) avec des revenus déjà diversifiés dans les capteurs, mais une marge brute devenue négative au 3e trimestre",
+ "verdict": "à creuser — la seule pure-player dont l'espérance à cinq ans est positive dans nos scénarios (+3 % par an) grâce au prix le plus bas ; deux réserves avant toute décision : le retraitement de deux contrats publics et les ventes d'actions des anciens actionnaires",
  "notes": {
-  "q": 51,
-  "p": 50,
+  "q": 46,
+  "p": 51,
   "v": 40,
   "conf": "faible"
  },
- "eliminatoires": "Aucun : 560 M$ de trésorerie (dont 28 M$ d'avantage temporaire de charges sociales), dette de 17 M$. À noter : ventes importantes d'actions par des administrateurs et un fonds (Maverick, 47,6 M$) et 121,8 millions d'actions enregistrées à la revente.",
+ "eliminatoires": "Aucun. Réserve comptable : chiffre d'affaires du 2e trimestre corrigé (de 12,6 à 13,5 M$) après une « correction non significative » sur deux contrats publics — pas une anomalie au sens éliminatoire, mais à suivre.",
  "structurel": "Mixte : le cours a perdu près de la moitié depuis janvier, en partie par la pression des ventes d'anciens actionnaires (passager), en partie parce que le 3e trimestre a déçu (ventes en recul sur le trimestre précédent, marge brute négative).",
  "these": "Ex-ColdQuanta, atomes neutres. Fait déjà la majorité de ses ventes dans les capteurs quantiques (horloges, navigation) pour la NASA et le Royaume-Uni. 30 qubits logiques démontrés en 2026, machine installée chez Nvidia. Prévision 2026 d'au moins 45,1 M$, carnet de 51,2 M$. Valeur d'entreprise d'environ 1,39 Md$, soit 30,8 fois les ventes prévues : de loin la moins chère des cinq pure-players sur ce critère.",
  "histoire": "Fondée en 2007 à Boulder (Colorado) sous le nom de ColdQuanta, issue des travaux de l'université du Colorado (Dana Anderson). Rebaptisée Infleqtion, cotée au NYSE par fusion avec un SPAC (2025-2026), injection de capital de 528 M$ au 2e trimestre 2026. Siège à Louisville (Colorado). Directeur général : Matt Kinsella.",
@@ -22,7 +22,7 @@
    "id": "02",
    "nom": "Positionnement stratégique",
    "note": 3,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Deux métiers : calcul et capteurs, ces derniers déjà vendus",
     "Clients publics de premier rang (NASA, gouvernement britannique, RIKEN)",
@@ -34,10 +34,23 @@
    ]
   },
   {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Environ 75 % des ventes dans les capteurs et le temps (horloges, radiofréquence), un débouché réel aujourd'hui",
+    "Clients : ministère américain de la Défense, DARPA, NASA, Lockheed Martin, Nvidia, Royaume-Uni"
+   ],
+   "contre": [
+    "Forte dépendance aux budgets publics américains et britanniques"
+   ]
+  },
+  {
    "id": "04",
    "nom": "Avantage concurrentiel",
    "note": 2.5,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "30 qubits logiques en une seule opération",
     "Feuille de route : 100 qubits logiques en 2028"
@@ -50,7 +63,7 @@
    "id": "05",
    "nom": "Qualité du modèle économique",
    "note": 2,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Carnet de 51,2 M$",
     "Ventes sur neuf mois de 32,6 M$, entièrement organiques"
@@ -61,10 +74,46 @@
    ]
   },
   {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Prévision 2026 tenue (au moins 45,1 M$)"
+   ],
+   "contre": [
+    "Correction de la comptabilisation de deux contrats publics au 2e trimestre",
+    "Ventes d'actions d'un administrateur et d'un fonds (47,6 M$)"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Croissance 100 % organique et 100 % quantique (+57 % sur neuf mois)"
+   ],
+   "contre": [
+    "Ralentissement à +25 % au 3e trimestre, ventes en baisse sur le trimestre précédent"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 1,
+   "conf": "élevée",
+   "pour": [],
+   "contre": [
+    "Marge brute négative au 3e trimestre",
+    "Perte d'exploitation de 34,5 M$ pour 9,1 M$ de ventes"
+   ]
+  },
+  {
    "id": "09",
    "nom": "Santé financière et comptable",
    "note": 3,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "532 M$ de trésorerie retenue, dette de 17 M$",
     "Environ 6 années de trésorerie"
@@ -75,10 +124,61 @@
    ]
   },
   {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Rachat ciblé de Morton Photonics (photonique)",
+    "Trésorerie réservée à la feuille de route"
+   ],
+   "contre": [
+    "Sortie de bourse par SPAC : coût de structure élevé pour les actionnaires"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "30 qubits logiques démontrés en 2026, 100 visés en 2028",
+    "Machine connectée à 576 GPU Nvidia"
+   ],
+   "contre": [
+    "Atomes neutres : concurrence de QuEra et Pasqal, non cotées"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Capteurs déjà utilisés en mission (station spatiale)"
+   ],
+   "contre": [
+    "Retraitement comptable",
+    "Contrats publics à prix fixes"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Objectifs d'analystes au double du cours selon TipRanks"
+   ],
+   "contre": [
+    "121,8 millions d'actions enregistrées à la revente : pression vendeuse"
+   ]
+  },
+  {
    "id": "14",
    "nom": "Valorisation",
    "note": 2,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "30,8 fois la prévision de ventes, contre 17 à 360 fois pour les autres pure-players"
    ],
@@ -92,11 +192,14 @@
    "note": 2.5,
    "conf": "faible",
    "pour": [
-    "Si le 4e trimestre tient la prévision (12,5 M$), le multiple redevient attractif dans le groupe"
+    "Si le 4e trimestre tient la prévision (12,5 M$), le multiple redevient attractif dans le groupe",
+    "Asymétrie la plus forte du groupe (×4,9)",
+    "Espérance de rendement à cinq ans d'environ +3 % par an"
    ],
    "contre": [
     "Ventes d'actions qui pèsent sur le cours",
-    "Prévision exigeante pour le 4e trimestre"
+    "Prévision exigeante pour le 4e trimestre",
+    "Prévision du 4e trimestre exigeante"
    ]
   }
  ],
@@ -125,6 +228,26 @@
    "Années de trésorerie",
    "≈ 6,2 ans",
    "532 M$ / (16,3 M$ de cash d'exploitation + 5,2 M$ de capex au 3e trimestre) × 4."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "3,3 % par an",
+   "Moyenne pondérée des rendements annuels des trois scénarios à cinq ans (33,0 % / 1,3 % / -18,6 %), sans dividende. Prix cibles : nos hypothèses, écrites dans scen5."
+  ],
+  [
+   "Asymétrie",
+   "4,90",
+   "Hausse du scénario favorable (+316 %) / baisse du scénario défavorable (−64 %)."
+  ],
+  [
+   "ROIC − coût du capital",
+   "fortement négatif",
+   "Résultat d'exploitation négatif ; coût du capital pris à 12 % (valeur risquée)."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "non calculable",
+   "Cash-flow libre négatif : la formule 8 % − rendement du cash-flow libre ne s'applique pas. Le cours suppose plusieurs années de croissance au-delà de 50 % par an."
   ]
  ],
  "scen12": [
@@ -148,17 +271,17 @@
   {
    "n": "favorable",
    "p": 25,
-   "t": "Les capteurs deviennent un métier rentable, le calcul suit."
+   "t": "Capteurs rentables, calcul qui suit : environ 35 $."
   },
   {
    "n": "central",
    "p": 45,
-   "t": "Croissance surtout publique, pertes persistantes."
+   "t": "Croissance publique, pertes : environ 9 $."
   },
   {
    "n": "défavorable",
    "p": 30,
-   "t": "Atomes neutres distancés, dilution : perte de plus de 60 %."
+   "t": "Atomes neutres distancés : environ 3 $."
   }
  ],
  "risques": [
@@ -223,7 +346,7 @@
   "Earnings Whispers, Finviz (novembre 2026)",
   "Morningstar, Finviz (11 décembre 2026) pour le cours"
  ],
- "depuis_la_derniere_fiche": "Première fiche.",
- "depuis": "Première fiche.",
- "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+ "depuis_la_derniere_fiche": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (8.42). Notes rapides q 51 / p 50 / v 40 → complètes q 46 / p 51 / v 40 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans 3,3 %/an, asymétrie 4,90. Verdict : à creuser.",
+ "depuis": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (8.42). Notes rapides q 51 / p 50 / v 40 → complètes q 46 / p 51 / v 40 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans 3,3 %/an, asymétrie 4,90. Verdict : à creuser.",
+ "note_methode": "Analyse complète (15 piliers) du 12 décembre 2026, faite à partir de la passe rapide du même jour. Pure-player : valorisation jugée sur VE / chiffre d'affaires et années de trésorerie (couche methode/secteurs/informatique-quantique.md)."
 }

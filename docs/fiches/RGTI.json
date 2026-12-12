@@ -4,16 +4,16 @@
  "place": "Nasdaq",
  "cur": "USD",
  "date": "2026-12-12",
- "type": "rapide",
+ "type": "complète",
  "cours": 10.63,
- "verdict": "éviter — chiffre d'affaires en baisse au 3e trimestre (1,4 M$), prévision annuelle suspendue à l'acceptation d'un seul système, et 240 fois les ventes",
+ "verdict": "éviter — qualité la plus faible des six (33), ventes en recul et prévision suspendue à un seul système ; l'espérance de rendement à cinq ans ressort à −13 % par an selon nos scénarios",
  "notes": {
-  "q": 36,
-  "p": 20,
-  "v": 10,
+  "q": 33,
+  "p": 31,
+  "v": 19,
   "conf": "moyenne"
  },
- "eliminatoires": "Aucun : 497,1 M$ de trésorerie, pas de dette, environ 6 années de trésorerie. Mais le modèle reste à démontrer.",
+ "eliminatoires": "Aucun : 497,1 M$ sans dette. Pas de critère éliminatoire, mais une menace sérieuse sur le modèle : distancée sur sa propre technologie par IBM et Google.",
  "structurel": "Structurel : ventes de 1,41 M$ au 3e trimestre contre 1,95 M$ un an plus tôt, et la prévision 2026 d'environ 20 M$ exige 9 M$ au 4e trimestre, liés à l'acceptation d'une machine par le C-DAC indien.",
  "these": "Fabrique ses propres puces supraconductrices dans sa fonderie de Berkeley. Fidélité médiane de 99,5 % sur sa machine de 108 qubits, mais les leaders sont au-delà de 99,9 %. Valeur d'entreprise de 3,15 Md$ pour 13 M$ de ventes sur douze mois.",
  "histoire": "Fondée en 2013 par Chad Rigetti, ancien chercheur d'IBM, à Berkeley (Californie). Cotée en 2022 par fusion avec le SPAC Supernova Partners Acquisition Company II. Fonderie Fab-1 à Fremont. Accord de 100 M$ avec le département du Commerce en 2026 contre une participation minoritaire. Président-directeur général : Subodh Kulkarni.",
@@ -22,7 +22,7 @@
    "id": "02",
    "nom": "Positionnement stratégique",
    "note": 2,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Fabrication en interne",
     "Accord fédéral de 100 M$"
@@ -33,10 +33,22 @@
    ]
   },
   {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Clients publics (C-DAC, AFRL, Royaume-Uni)"
+   ],
+   "contre": [
+    "Le 4e trimestre dépend à 90 % d'un système de 8,4 M$ pour le C-DAC indien"
+   ]
+  },
+  {
    "id": "04",
    "nom": "Avantage concurrentiel",
    "note": 1.5,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Puces modulaires (chiplets)"
    ],
@@ -49,7 +61,7 @@
    "id": "05",
    "nom": "Qualité du modèle économique",
    "note": 1,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Ventes de systèmes et contrats publics"
    ],
@@ -59,10 +71,44 @@
    ]
   },
   {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Subodh Kulkarni dirige depuis 2022"
+   ],
+   "contre": [
+    "Lancement de Cepheus retardé début 2026",
+    "Ventes du 3e trimestre 60 % sous les attentes"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 1,
+   "conf": "moyenne",
+   "pour": [],
+   "contre": [
+    "Ventes du 3e trimestre en baisse de 28 % sur un an",
+    "Croissance 2026 dépendante d'une seule livraison"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 0.5,
+   "conf": "élevée",
+   "pour": [],
+   "contre": [
+    "Perte d'exploitation de 33,2 M$ au 3e trimestre pour 1,4 M$ de ventes"
+   ]
+  },
+  {
    "id": "09",
    "nom": "Santé financière et comptable",
    "note": 3,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "497,1 M$ de trésorerie, aucune dette"
    ],
@@ -72,10 +118,60 @@
    ]
   },
   {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Pas d'acquisition coûteuse",
+    "Levée de 350 M$ en 2025 qui finance la feuille de route"
+   ],
+   "contre": [
+    "Dilution de 45 % sur un an"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Puces modulaires (chiplets), fonderie interne"
+   ],
+   "contre": [
+    "Fidélité de 99,5 % contre plus de 99,9 % chez les leaders",
+    "Objectif de 300 qubits repoussé à mi-2028"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [],
+   "contre": [
+    "Concurrence frontale d'IBM, Google et Fujitsu",
+    "Dépendance à un client indien"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Objectifs d'analystes au double du cours (médiane 40 $ début 2026, à mettre à jour)"
+   ],
+   "contre": [
+    "Position vendeuse historiquement élevée",
+    "Cours −61 % depuis le plus haut"
+   ]
+  },
+  {
    "id": "14",
    "nom": "Valorisation",
    "note": 0.5,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [],
    "contre": [
     "242 fois les ventes sur douze mois",
@@ -89,7 +185,9 @@
    "conf": "faible",
    "pour": [],
    "contre": [
-    "Le cours suppose un retournement commercial qui n'est pas visible"
+    "Le cours suppose un retournement commercial qui n'est pas visible",
+    "Baisse plausible de 76 %",
+    "Espérance de rendement à cinq ans d'environ −13 % par an"
    ]
   }
  ],
@@ -113,6 +211,26 @@
    "Années de trésorerie",
    "≈ 6 ans",
    "497,1 M$ / perte non-GAAP annualisée (20,5 M$ × 4 = 82 M$)."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "-12,7 % par an",
+   "Moyenne pondérée des rendements annuels des trois scénarios à cinq ans (30,3 % / -5,5 % / -25,1 %), sans dividende. Prix cibles : nos hypothèses, écrites dans scen5."
+  ],
+  [
+   "Asymétrie",
+   "3,61",
+   "Hausse du scénario favorable (+276 %) / baisse du scénario défavorable (−76 %)."
+  ],
+  [
+   "ROIC − coût du capital",
+   "fortement négatif",
+   "Résultat d'exploitation négatif ; coût du capital pris à 12 % (valeur risquée)."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "non calculable",
+   "Cash-flow libre négatif : la formule 8 % − rendement du cash-flow libre ne s'applique pas. Le cours suppose plusieurs années de croissance au-delà de 50 % par an."
   ]
  ],
  "scen12": [
@@ -136,17 +254,17 @@
   {
    "n": "favorable",
    "p": 10,
-   "t": "Les puces modulaires rattrapent les leaders."
+   "t": "Les puces modulaires rattrapent les leaders : environ 40 $."
   },
   {
    "n": "central",
    "p": 35,
-   "t": "Survie par contrats publics et émissions."
+   "t": "Survie par contrats publics : environ 8 $."
   },
   {
    "n": "défavorable",
    "p": 55,
-   "t": "Distancée par IBM et Google : perte durable de plus de 70 %."
+   "t": "Distancée : environ 2,5 $."
   }
  ],
  "risques": [
@@ -205,7 +323,7 @@
   "FourWeekMBA (novembre 2026) pour le détail des bons",
   "Comptes SEC et cours (pipeline, 11 décembre 2026)"
  ],
- "depuis_la_derniere_fiche": "Première fiche.",
- "depuis": "Première fiche.",
- "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+ "depuis_la_derniere_fiche": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (10.63). Notes rapides q 36 / p 20 / v 10 → complètes q 33 / p 31 / v 19 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans -12,7 %/an, asymétrie 3,61. Verdict : éviter.",
+ "depuis": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (10.63). Notes rapides q 36 / p 20 / v 10 → complètes q 33 / p 31 / v 19 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans -12,7 %/an, asymétrie 3,61. Verdict : éviter.",
+ "note_methode": "Analyse complète (15 piliers) du 12 décembre 2026, faite à partir de la passe rapide du même jour. Pure-player : valorisation jugée sur VE / chiffre d'affaires et années de trésorerie (couche methode/secteurs/informatique-quantique.md)."
 }

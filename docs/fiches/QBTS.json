@@ -4,16 +4,16 @@
  "place": "NYSE",
  "cur": "USD",
  "date": "2026-12-12",
- "type": "rapide",
+ "type": "complète",
  "cours": 9.01,
- "verdict": "éviter pour l'instant — chiffre d'affaires minuscule (13 M$ sur douze mois) pour une valeur d'entreprise de 3 Md$, et la seule des six dont la trésorerie couvre moins de quatre ans",
+ "verdict": "éviter pour l'instant — ventes trop faibles pour le prix ; le rachat de Davidson (plus de 100 M$ de ventes, conditions non publiées) peut changer le profil, à réexaminer à sa conclusion au 1er trimestre 2027",
  "notes": {
-  "q": 44,
-  "p": 30,
-  "v": 10,
+  "q": 39,
+  "p": 40,
+  "v": 19,
   "conf": "moyenne"
  },
- "eliminatoires": "Aucun formellement : 503 M$ de trésorerie et placements, environ 3,5 années au rythme de consommation de 2026. À surveiller : le rachat annoncé de Davidson Technologies, payé surtout en actions selon la presse.",
+ "eliminatoires": "Aucun formellement ; environ 3,5 années de trésorerie au rythme de 2026. Le prix et le mode de paiement de Davidson (numéraire selon Wedbush, surtout actions selon Jefferies) ne sont pas publiés : c'est le point à vérifier en priorité.",
  "structurel": "Structurel : le chiffre d'affaires ne décolle pas (4,5 M$ au 3e trimestre, 2,9 et 3,1 M$ aux deux précédents) pendant que les charges ont presque doublé. La baisse de 61,6 % depuis janvier (au 3 décembre) n'est pas qu'une humeur de marché.",
  "these": "Seule société à vendre du recuit quantique, utile en optimisation, et désormais aussi des machines à portes depuis le rachat de Quantum Circuits (253 M$ en janvier 2026). Ventes de 13,3 M$ sur douze mois pour 3,0 Md$ de valeur d'entreprise (223 fois). Carnet de 38,3 M$ et commandes de 37,4 M$ sur neuf mois : du progrès, mais à une échelle qui ne justifie pas le prix.",
  "histoire": "Fondée en 1999 à Burnaby (Colombie-Britannique), pionnière commerciale du recuit quantique (premier système vendu en 2011 à Lockheed Martin). Cotée à New York en 2022 par fusion avec le SPAC DPCM Capital. Siège déplacé à Palo Alto. Rachat de Quantum Circuits en janvier 2026 (machines à portes en double rail). Accord de 100 M$ avec le département du Commerce en 2026, contre une participation minoritaire.",
@@ -22,7 +22,7 @@
    "id": "02",
    "nom": "Positionnement stratégique",
    "note": 2.5,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Seul fournisseur commercial de recuit quantique",
     "Deux plateformes depuis 2026 (recuit et portes)",
@@ -34,10 +34,24 @@
    ]
   },
   {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Part commerciale montée à 52 % des ventes au 3e trimestre",
+    "Davidson apporterait un accès direct à la défense américaine"
+   ],
+   "contre": [
+    "Ventes de 13 M$ sur douze mois : quelques contrats font l'année",
+    "Recuit limité à l'optimisation"
+   ]
+  },
+  {
    "id": "04",
    "nom": "Avantage concurrentiel",
    "note": 2.5,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Clients réels en optimisation (exemple publié : planification de réseau pour NTT Docomo)",
     "Vingt-cinq ans d'expérience des systèmes livrés"
@@ -51,7 +65,7 @@
    "id": "05",
    "nom": "Qualité du modèle économique",
    "note": 1.5,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Carnet multiplié par plus de 13 en un an (38,3 M$)",
     "Part commerciale montée à 52 % des ventes"
@@ -62,10 +76,47 @@
    ]
   },
   {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Alan Baratz dirige depuis 2020, stratégie constante sur le recuit"
+   ],
+   "contre": [
+    "Prix de Davidson non publié à l'annonce",
+    "Rémunération en actions élevée (268 % du chiffre d'affaires selon nos comptes SEC)"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Commandes de 37,4 M$ sur neuf mois (+611 %)"
+   ],
+   "contre": [
+    "Ventes trimestrielles entre 2,8 et 4,5 M$ depuis un an",
+    "Croissance future surtout achetée (Quantum Circuits, Davidson)"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 0.5,
+   "conf": "élevée",
+   "pour": [],
+   "contre": [
+    "Perte d'exploitation de 53,5 M$ au 3e trimestre pour 4,5 M$ de ventes",
+    "Marge brute en recul de 71,4 % à 52,9 %"
+   ]
+  },
+  {
    "id": "09",
    "nom": "Santé financière et comptable",
    "note": 2.5,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "503,4 M$ de trésorerie et placements au 30 septembre 2026",
     "Bons de souscription remboursés : le résultat n'est plus faussé"
@@ -77,10 +128,60 @@
    ]
   },
   {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [],
+   "contre": [
+    "Quantum Circuits payé 252,8 M$ en numéraire en janvier 2026 : un tiers de la trésorerie",
+    "Davidson : prix inconnu"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Machine Advantage2 en service",
+    "Passage aux machines à portes en double rail"
+   ],
+   "contre": [
+    "Avantage du recuit contesté par les méthodes classiques"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Clientèle publique élargie avec Davidson"
+   ],
+   "contre": [
+    "Dilution répétée",
+    "Intégration d'une société de services de défense, métier différent"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Objectifs d'analystes très au-dessus du cours (Wedbush 30 $)"
+   ],
+   "contre": [
+    "Baisse de 61,6 % depuis janvier au 3 décembre",
+    "Cours très sensible aux annonces"
+   ]
+  },
+  {
    "id": "14",
    "nom": "Valorisation",
    "note": 0.5,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "Multiple redescendu par rapport à son propre historique"
    ],
@@ -99,7 +200,8 @@
    ],
    "contre": [
     "Baisse plausible nettement supérieure à la hausse plausible",
-    "Acquisition payée en actions = nouvelle dilution"
+    "Acquisition payée en actions = nouvelle dilution",
+    "Espérance de rendement à cinq ans d'environ −6 % par an selon nos scénarios"
    ]
   }
  ],
@@ -123,6 +225,26 @@
    "Années de trésorerie",
    "≈ 3,5 ans",
    "503,4 M$ / (109 M$ de cash d'exploitation sur neuf mois × 12/9)."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "-6,4 % par an",
+   "Moyenne pondérée des rendements annuels des trois scénarios à cinq ans (31,2 % / -2,3 % / -22,6 %), sans dividende. Prix cibles : nos hypothèses, écrites dans scen5."
+  ],
+  [
+   "Asymétrie",
+   "3,99",
+   "Hausse du scénario favorable (+288 %) / baisse du scénario défavorable (−72 %)."
+  ],
+  [
+   "ROIC − coût du capital",
+   "fortement négatif",
+   "Résultat d'exploitation négatif ; coût du capital pris à 12 % (valeur risquée)."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "non calculable",
+   "Cash-flow libre négatif : la formule 8 % − rendement du cash-flow libre ne s'applique pas. Le cours suppose plusieurs années de croissance au-delà de 50 % par an."
   ]
  ],
  "scen12": [
@@ -146,17 +268,17 @@
   {
    "n": "favorable",
    "p": 15,
-   "t": "Le recuit trouve un marché industriel réel et l'acquisition apporte une base de revenus stable."
+   "t": "Davidson intégré, recuit adopté dans la défense : environ 35 $."
   },
   {
    "n": "central",
    "p": 40,
-   "t": "Société qui survit par émissions successives, cours sans tendance."
+   "t": "Survie par émissions : environ 8 $."
   },
   {
    "n": "défavorable",
    "p": 45,
-   "t": "Technologie de recuit marginalisée, dilution répétée : perte durable de plus de 60 %."
+   "t": "Recuit marginalisé : environ 2,5 $."
   }
  ],
  "risques": [
@@ -221,7 +343,7 @@
   "TIKR (10 décembre 2026) pour Davidson",
   "Comptes SEC et cours (pipeline, 11 décembre 2026)"
  ],
- "depuis_la_derniere_fiche": "Première fiche.",
- "depuis": "Première fiche.",
- "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+ "depuis_la_derniere_fiche": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (9.01). Notes rapides q 44 / p 30 / v 10 → complètes q 39 / p 40 / v 19 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans -6,4 %/an, asymétrie 3,99. Verdict : éviter pour l'instant.",
+ "depuis": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (9.01). Notes rapides q 44 / p 30 / v 10 → complètes q 39 / p 40 / v 19 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans -6,4 %/an, asymétrie 3,99. Verdict : éviter pour l'instant.",
+ "note_methode": "Analyse complète (15 piliers) du 12 décembre 2026, faite à partir de la passe rapide du même jour. Pure-player : valorisation jugée sur VE / chiffre d'affaires et années de trésorerie (couche methode/secteurs/informatique-quantique.md)."
 }

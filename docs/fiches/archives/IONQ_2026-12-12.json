@@ -4,16 +4,16 @@
  "place": "NYSE",
  "cur": "USD",
  "date": "2026-12-12",
- "type": "rapide",
+ "type": "complète",
  "cours": 28.83,
- "verdict": "à surveiller — le seul pure-player avec un vrai chiffre d'affaires, mais la moitié vient d'une fonderie rachetée et le prix suppose encore des années de croissance très forte",
+ "verdict": "à surveiller — le seul pure-player à l'échelle commerciale, mais la croissance est surtout achetée et l'espérance de rendement à cinq ans est nulle au prix actuel ; profil de loterie (hausse possible ×4, baisse possible −72 %)",
  "notes": {
-  "q": 59,
-  "p": 40,
-  "v": 30,
+  "q": 49,
+  "p": 55,
+  "v": 36,
   "conf": "moyenne"
  },
- "eliminatoires": "Aucun. Pas de risque de refinancement à 24 mois (liquidités d'environ 3,7 Md$ après l'augmentation de capital d'octobre 2026, dette de 66 M$). Réserve : le résultat net publié est faussé par la réévaluation des bons de souscription (gain de 896 M$ au 3e trimestre, perte au 2e).",
+ "eliminatoires": "Aucun. Liquidités d'environ 3,7 Md$ pour une perte d'EBITDA ajusté d'environ 470 M$ par an : pas de refinancement nécessaire avant 2028. Réserve : acquisitions de plus de 3 Md$ en deux ans, largement payées en actions.",
  "structurel": "Passager pour les mouvements de décembre (hausse de 20 % après l'avis de la NSA du 2-3 décembre, recul de 6,7 % le 10 décembre avec le marché), structurel pour la question de fond : la croissance est en partie achetée (SkyWater) et le nombre d'actions a plus que doublé depuis fin 2024.",
  "these": "Le seul pure-player à plus de 100 M$ de ventes : 173,8 M$ au 3e trimestre 2026, prévision annuelle relevée à 505-515 M$, carnet de 1,2 Md$. Mais 83,5 M$ du trimestre viennent de la fonderie SkyWater rachetée, et la perte d'exploitation (433 M$ au trimestre) ne se réduit pas. Valeur d'entreprise d'environ 8,9 Md$, soit 17,4 fois la prévision de ventes 2026 : le moins cher des pure-players, cher dans l'absolu.",
  "histoire": "Fondée en 2015 à College Park (Maryland) par Chris Monroe et Jungsang Kim, issus de l'université du Maryland et de Duke. Cotée en 2021 par fusion avec un SPAC (dMY Technology Group III). Série d'acquisitions depuis 2024 (réseaux, capteurs, sécurité), puis rachat de la fonderie américaine SkyWater Technology en 2026. Niccolo de Masi président-directeur général.",
@@ -22,7 +22,7 @@
    "id": "02",
    "nom": "Positionnement stratégique",
    "note": 3.5,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Intégration complète : machines à ions piégés, logiciel, fonderie (SkyWater), réseaux et capteurs",
     "Distribuée sur les clouds d'Amazon, Microsoft et Google",
@@ -35,10 +35,24 @@
    ]
   },
   {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Ventes réparties entre calcul, réseaux, capteurs, sécurité et fonderie",
+    "Clients publics américains et internationaux, plus les trois grands clouds"
+   ],
+   "contre": [
+    "Dépendance aux budgets publics, part exacte non relevée",
+    "La fonderie expose à des clients de semi-conducteurs sans lien avec le quantique"
+   ]
+  },
+  {
    "id": "04",
    "nom": "Avantage concurrentiel",
    "note": 3,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Carnet de 1,2 Md$ (doublé en un an) et capacité de la machine Superion 2027 annoncée vendue",
     "Avance commerciale nette sur D-Wave, Rigetti et Quantinuum en chiffre d'affaires"
@@ -53,7 +67,7 @@
    "id": "05",
    "nom": "Qualité du modèle économique",
    "note": 2,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Carnet qui donne de la visibilité",
     "Croissance du segment plateforme de 127 % au 3e trimestre (90,3 M$)"
@@ -65,10 +79,49 @@
    ]
   },
   {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Prévision 2026 relevée deux fois (450-460 puis 505-515 M$)",
+    "Direction expérimentée en fusions-acquisitions (Niccolo de Masi)"
+   ],
+   "contre": [
+    "Président et directeur général cumulés",
+    "146,9 M$ de rémunération en actions au seul 3e trimestre 2026, plus que la plateforme ne facture",
+    "Changement de stratégie permanent par acquisitions"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Plateforme quantique +127 % au 3e trimestre (90,3 M$)"
+   ],
+   "contre": [
+    "Environ la moitié du chiffre d'affaires du trimestre vient de la fonderie SkyWater, rachetée en 2026",
+    "Nombre d'actions plus que doublé depuis fin 2024 : la croissance par action est bien plus faible"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 1,
+   "conf": "élevée",
+   "pour": [],
+   "contre": [
+    "Perte d'exploitation de 433,1 M$ au 3e trimestre pour 173,8 M$ de ventes",
+    "Rendement du capital investi d'environ −31 % (comptes SEC, douze mois)"
+   ]
+  },
+  {
    "id": "09",
    "nom": "Santé financière et comptable",
    "note": 3.5,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "Environ 3,7 Md$ de trésorerie et placements après l'émission du 16 octobre 2026 (1,66 Md$ au 30 septembre + 1,99 Md$ nets)",
     "Dette de 66 M$",
@@ -81,10 +134,63 @@
    ]
   },
   {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Intégration verticale cohérente (puces, réseaux, capteurs)"
+   ],
+   "contre": [
+    "Oxford Ionics (plus de 1 Md$, 2025), SkyWater (1,8 Md$, 2026, dont 770 M$ en numéraire), ID Quantique, Lightsynq, Capella, Vector Atomic, Skyloom : acquisitions chères, payées surtout en actions, rendement non démontré"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Feuille de route vers 256 qubits physiques fin 2026 et 10 000 fin 2027",
+    "Technologie de contrôle électronique d'Oxford Ionics sur puce"
+   ],
+   "contre": [
+    "Fidélité inférieure à celle de Quantinuum sur la même technologie",
+    "Objectifs ambitieux encore à tenir"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Production aux États-Unis (fonderie de confiance)"
+   ],
+   "contre": [
+    "Contrôle des exportations",
+    "Intégration de nombreuses acquisitions",
+    "Bons de souscription qui rendent le résultat illisible"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Couverture par de grandes banques, objectifs entre 80 et 100 $ début 2026 selon la presse (à mettre à jour)"
+   ],
+   "contre": [
+    "Volatilité extrême, cours divisé par 2,5 depuis le plus haut",
+    "Attentes implicites très élevées"
+   ]
+  },
+  {
    "id": "14",
    "nom": "Valorisation",
    "note": 1.5,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "Le plus bas multiple des pure-players : 17,4 fois la prévision de ventes 2026",
     "Capitalisation égale à 3,4 fois la trésorerie"
@@ -102,11 +208,13 @@
    "conf": "faible",
    "pour": [
     "Si le carnet se convertit et que la perte se réduit à partir de 2027, le cours a de la marge",
-    "Trésorerie qui finance la feuille de route sans nouvelle émission avant longtemps"
+    "Trésorerie qui finance la feuille de route sans nouvelle émission avant longtemps",
+    "Asymétrie favorable : hausse plausible ×4 contre baisse plausible de 72 %"
    ],
    "contre": [
     "Baisse plausible supérieure à la hausse plausible",
-    "Volatilité extrême : −60 % depuis le plus haut de 52 semaines (72,07 $)"
+    "Volatilité extrême : −60 % depuis le plus haut de 52 semaines (72,07 $)",
+    "Espérance de rendement à cinq ans d'environ −1 % par an selon nos scénarios"
    ]
   }
  ],
@@ -140,6 +248,26 @@
    "PER",
    "non significatif",
    "Bénéfice publié faussé par les bons de souscription."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "-1,0 % par an",
+   "Moyenne pondérée des rendements annuels des trois scénarios à cinq ans (33,0 % / 0,8 % / -22,6 %), sans dividende. Prix cibles : nos hypothèses, écrites dans scen5."
+  ],
+  [
+   "Asymétrie",
+   "4,38",
+   "Hausse du scénario favorable (+316 %) / baisse du scénario défavorable (−72 %)."
+  ],
+  [
+   "ROIC − coût du capital",
+   "fortement négatif",
+   "Résultat d'exploitation négatif ; coût du capital pris à 12 % (valeur risquée)."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "non calculable",
+   "Cash-flow libre négatif : la formule 8 % − rendement du cash-flow libre ne s'applique pas. Le cours suppose plusieurs années de croissance au-delà de 50 % par an."
   ]
  ],
  "scen12": [
@@ -163,17 +291,17 @@
   {
    "n": "favorable",
    "p": 20,
-   "t": "IonQ devient un fournisseur de référence de machines tolérantes aux fautes, ventes au-delà de 2 Md$ et bénéfice : le cours peut être multiplié."
+   "t": "Fournisseur de référence des machines tolérantes aux fautes, ventes au-delà de 2 Md$ : environ 120 $ (+33 % par an)."
   },
   {
    "n": "central",
    "p": 45,
-   "t": "Croissance surtout par acquisitions, pertes persistantes, dilution continue : cours proche d'aujourd'hui."
+   "t": "Croissance surtout achetée, pertes et dilution persistantes : environ 30 $ (+1 % par an)."
   },
   {
    "n": "défavorable",
    "p": 35,
-   "t": "Une autre technologie s'impose, la trésorerie s'épuise en acquisitions : perte durable de 60 % ou plus."
+   "t": "Une autre technologie s'impose : environ 8 $ (−23 % par an)."
   }
  ],
  "risques": [
@@ -247,7 +375,7 @@
   "Comptes SEC et cours de clôture (pipeline Invest Outlook, 11 décembre 2026)",
   "Presse : Gotrade/TIKR (10 décembre 2026), Finviz (8 décembre 2026)"
  ],
- "depuis_la_derniere_fiche": "Première fiche.",
- "depuis": "Première fiche.",
- "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+ "depuis_la_derniere_fiche": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (28.83). Notes rapides q 59 / p 40 / v 30 → complètes q 49 / p 55 / v 36 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans -1,0 %/an, asymétrie 4,38. Verdict : à surveiller.",
+ "depuis": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (28.83). Notes rapides q 59 / p 40 / v 30 → complètes q 49 / p 55 / v 36 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans -1,0 %/an, asymétrie 4,38. Verdict : à surveiller.",
+ "note_methode": "Analyse complète (15 piliers) du 12 décembre 2026, faite à partir de la passe rapide du même jour. Pure-player : valorisation jugée sur VE / chiffre d'affaires et années de trésorerie (couche methode/secteurs/informatique-quantique.md)."
 }

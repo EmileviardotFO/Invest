@@ -4,16 +4,16 @@
  "place": "Nasdaq",
  "cur": "USD",
  "date": "2026-12-12",
- "type": "rapide",
+ "type": "complète",
  "cours": 51.52,
- "verdict": "à surveiller — la meilleure technologie et le meilleur bilan des pure-players, au prix le plus élevé : environ 360 fois les ventes prévues en 2026",
+ "verdict": "à surveiller — la meilleure société du secteur (qualité 60), mais au prix le plus exigeant : espérance de rendement à cinq ans proche de zéro ; à reconsidérer sur une baisse forte ou si les ventes 2027 dépassent nettement 65 M$",
  "notes": {
-  "q": 69,
-  "p": 40,
-  "v": 10,
+  "q": 60,
+  "p": 52,
+  "v": 19,
   "conf": "moyenne"
  },
- "eliminatoires": "Aucun : 1,94 Md$ de trésorerie au 30 septembre 2026, dette de 33 M$, environ 6,7 années de trésorerie. Réserve de gouvernance : structure à deux catégories d'actions (Up-C), Honeywell garde environ 49 % des droits de vote.",
+ "eliminatoires": "Aucun : 1,94 Md$ de trésorerie, dette de 33 M$. Gouvernance : structure à deux catégories, Honeywell environ 49 % des droits de vote ; à surveiller, pas éliminatoire.",
  "structurel": "Passager pour la hausse de 65 % de début décembre (avis de la NSA, présentation à la conférence UBS, record de décodage en temps réel) ; le fond reste un chiffre d'affaires de 31-34 M$ attendu en 2026 pour plus de 13 Md$ de capitalisation.",
  "these": "Issue du rapprochement en 2021 de la division quantique de Honeywell et de Cambridge Quantum. Ions piégés, records de fidélité et de tolérance aux fautes, machine Helios en service, Sol prévue au 2e semestre 2027 et Apollo (tolérante aux fautes) en 2029. Entrée en bourse en juin 2026 (1,68 Md$ levés). Ventes 2026 prévues à 31-34 M$, commandes de plus de 120 M$. Valeur d'entreprise de 11,7 Md$ : 359 fois la prévision de ventes.",
  "histoire": "Créée en novembre 2021 par la fusion de Honeywell Quantum Solutions et de Cambridge Quantum Computing (Royaume-Uni). Siège à Broomfield (Colorado). Introduction au Nasdaq le 4 juin 2026 à 60 $ (28 millions d'actions, 1,68 Md$). Honeywell reste actionnaire de contrôle (environ 49 % des droits de vote). Président-directeur général : Rajeeb Hazra.",
@@ -22,7 +22,7 @@
    "id": "02",
    "nom": "Positionnement stratégique",
    "note": 4,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Adossée à Honeywell (fabrication, aéronautique) et partenaire de GlobalFoundries et Infineon",
     "Seule société à ions piégés retenue pour une aide CHIPS",
@@ -34,10 +34,23 @@
    ]
   },
   {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Finance, pharmacie, matériaux, défense : clients de premier rang (banque mondiale, deux pharmas du top 5, RIKEN)"
+   ],
+   "contre": [
+    "Un client a fait 60 % des ventes 2025 et l'État américain 16 % (S-1)",
+    "Ventes 2026 de 31-34 M$ seulement"
+   ]
+  },
+  {
    "id": "04",
    "nom": "Avantage concurrentiel",
    "note": 4,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Records de fidélité et de qubits logiques publiés en 2026",
     "Plus gros contrat cloud de son histoire signé avec une grande banque",
@@ -52,7 +65,7 @@
    "id": "05",
    "nom": "Qualité du modèle économique",
    "note": 2,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Commandes 2026 attendues au-delà de 120 M$",
     "Marge brute ajustée de 74,6 %"
@@ -63,10 +76,50 @@
    ]
   },
   {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Prévision relevée au 3e trimestre",
+    "Feuille de route publiée et tenue jusqu'ici",
+    "Rajeeb Hazra, ancien d'Intel, à la tête depuis 2024"
+   ],
+   "contre": [
+    "Actionnaire de contrôle (Honeywell) à la fois client et partenaire",
+    "Rémunération en actions supérieure au chiffre d'affaires"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Ventes de cloud et de services multipliées par trois sur neuf mois hors location ponctuelle de 2025",
+    "Croissance 100 % organique"
+   ],
+   "contre": [
+    "Base minuscule"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 1,
+   "conf": "élevée",
+   "pour": [
+    "Marge brute ajustée de 74,6 %"
+   ],
+   "contre": [
+    "Perte d'exploitation de 132,8 M$ au 3e trimestre pour 9,1 M$ de ventes"
+   ]
+  },
+  {
    "id": "09",
    "nom": "Santé financière et comptable",
    "note": 4,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "1 936 M$ de trésorerie, 33 M$ de dette",
     "Environ 6,7 années de trésorerie au rythme de 2026"
@@ -77,10 +130,61 @@
    ]
   },
   {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie de l'introduction réservée à la feuille de route, pas d'acquisition coûteuse"
+   ],
+   "contre": [
+    "Consommation de cash qui monte avec Sol et Apollo"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4.5,
+   "conf": "faible",
+   "pour": [
+    "Records de fidélité et de qubits logiques, décodage en temps réel sur GPU",
+    "Sol au 2e semestre 2027, Apollo tolérante aux fautes en 2029"
+   ],
+   "contre": [
+    "Jalons futurs non garantis (la société le dit elle-même)"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Partenaires de fabrication solides (GlobalFoundries, Infineon, Honeywell)"
+   ],
+   "contre": [
+    "Concentration client",
+    "Conflits d'intérêts possibles avec Honeywell"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Couverture large, avis à l'achat ; objectifs de 50 à 60 $ en novembre-décembre (BofA, Morgan Stanley, Cantor, BTIG)"
+   ],
+   "contre": [
+    "Objectifs déjà atteints par le cours",
+    "Vente d'actions des anciens actionnaires à la fin du blocage"
+   ]
+  },
+  {
    "id": "14",
    "nom": "Valorisation",
    "note": 0.5,
-   "conf": "moyenne",
+   "conf": "élevée",
    "pour": [
     "Une partie de la prime paie la meilleure technologie"
    ],
@@ -95,11 +199,13 @@
    "note": 2,
    "conf": "faible",
    "pour": [
-    "Si Sol et Apollo arrivent à l'heure, c'est la mieux placée"
+    "Si Sol et Apollo arrivent à l'heure, c'est la mieux placée",
+    "La seule dont le scénario favorable repose sur un leadership technique déjà démontré"
    ],
    "contre": [
     "Le prix suppose déjà la réussite",
-    "Volatilité : cours entre 27 et 87 $ depuis l'introduction"
+    "Volatilité : cours entre 27 et 87 $ depuis l'introduction",
+    "Espérance de rendement à cinq ans d'environ +2 % par an"
    ]
   }
  ],
@@ -123,6 +229,26 @@
    "Années de trésorerie",
    "≈ 6,7 ans",
    "1 936 M$ / 290 M$ de cash-flow libre négatif sur douze mois."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "1,7 % par an",
+   "Moyenne pondérée des rendements annuels des trois scénarios à cinq ans (28,4 % / -0,6 % / -21,9 %), sans dividende. Prix cibles : nos hypothèses, écrites dans scen5."
+  ],
+  [
+   "Asymétrie",
+   "3,52",
+   "Hausse du scénario favorable (+249 %) / baisse du scénario défavorable (−71 %)."
+  ],
+  [
+   "ROIC − coût du capital",
+   "fortement négatif",
+   "Résultat d'exploitation négatif ; coût du capital pris à 12 % (valeur risquée)."
+  ],
+  [
+   "Croissance que le cours suppose",
+   "non calculable",
+   "Cash-flow libre négatif : la formule 8 % − rendement du cash-flow libre ne s'applique pas. Le cours suppose plusieurs années de croissance au-delà de 50 % par an."
   ]
  ],
  "scen12": [
@@ -146,17 +272,17 @@
   {
    "n": "favorable",
    "p": 30,
-   "t": "Premier ordinateur tolérant aux fautes commercial (Apollo 2029), ventes au-delà de 1 Md$ : forte hausse."
+   "t": "Apollo tient 2029, ventes au-delà de 1 Md$ : environ 180 $."
   },
   {
    "n": "central",
    "p": 40,
-   "t": "Leader technique, ventes de quelques centaines de millions, toujours déficitaire."
+   "t": "Leader technique, toujours déficitaire : environ 50 $."
   },
   {
    "n": "défavorable",
    "p": 30,
-   "t": "Retard d'Apollo ou victoire d'une autre technologie : perte de plus de 60 %."
+   "t": "Retard d'Apollo ou autre technologie gagnante : environ 15 $."
   }
  ],
  "risques": [
@@ -230,7 +356,7 @@
   "Quantum Computing Report (novembre 2026)",
   "Kalkine (10 décembre 2026), Investing.com (11 décembre 2026)"
  ],
- "depuis_la_derniere_fiche": "Première fiche.",
- "depuis": "Première fiche.",
- "note_methode": "Passe rapide du secteur informatique quantique (dix premières lignes de l'ETF WisdomTree Quantum Computing au 10 décembre 2026) : seuls les piliers 02, 04, 05, 09, 14 et 15 sont notés. Les trois notes sur 100 sont calculées sur les pondérations des seuls piliers disponibles, renormalisées (qualité sur 02+04+05+09, potentiel sur le seul pilier 15, valorisation sur le seul pilier 14). Elles ne se comparent pas aux notes d'une analyse complète. Pure-players : valorisation jugée sur la valeur d'entreprise rapportée au chiffre d'affaires, pas sur le PER (couche methode/secteurs/informatique-quantique.md)."
+ "depuis_la_derniere_fiche": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (51.52). Notes rapides q 69 / p 40 / v 10 → complètes q 60 / p 52 / v 19 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans 1,7 %/an, asymétrie 3,52. Verdict : à surveiller.",
+ "depuis": "Passe rapide (6 piliers) complétée en analyse complète (15 piliers) le même jour, même cours (51.52). Notes rapides q 69 / p 40 / v 10 → complètes q 60 / p 52 / v 19 (non comparables : la rapide était renormalisée). Ajout des piliers 03, 06, 07, 08, 10, 11, 12, 13 ; rendement attendu à 5 ans 1,7 %/an, asymétrie 3,52. Verdict : à surveiller.",
+ "note_methode": "Analyse complète (15 piliers) du 12 décembre 2026, faite à partir de la passe rapide du même jour. Pure-player : valorisation jugée sur VE / chiffre d'affaires et années de trésorerie (couche methode/secteurs/informatique-quantique.md)."
 }
