@@ -101,8 +101,8 @@ class Icons(HTMLParser):
             # Logo affiché dans l'en-tête du site officiel (souvent un SVG) : src, alt ou classe contenant « logo »
             src = a.get("src") or a.get("data-src") or ""
             hint = " ".join([src, a.get("alt") or "", a.get("class") or "", a.get("id") or ""]).lower()
-            if src and "logo" in hint and not src.startswith("data:") and len(self.logos) < 3:
-                self.logos.append(src)
+            if src and "logo" in hint and not src.startswith("data:") and len(self.logos) < 4:
+                self.logos.append((src, hint))
             return
         if tag != "link":
             return
@@ -141,13 +141,23 @@ def load_image(data):
 
 
 def plain(im):
-    """Image vide ou d'une seule couleur."""
-    ex = im.convert("RGBA").getextrema()
+    """Image vide, d'une seule couleur, ou presque sans encre (logo blanc prévu pour un fond sombre)."""
+    im = im.convert("RGBA")
+    ex = im.getextrema()
     alpha_max = ex[3][1]
     if alpha_max < 20:
         return True
     rgb = [hi - lo for lo, hi in ex[:3]]
-    return max(rgb) < 12
+    if max(rgb) < 12:
+        return True
+    small = im.copy()
+    small.thumbnail((96, 96))
+    px = list(small.getdata())
+    opaque = [p for p in px if p[3] > 128]
+    if not opaque:
+        return True
+    ink = sum(1 for r, g, b, a in opaque if min(r, g, b) < 215)
+    return ink / len(opaque) < 0.012
 
 
 GOOGLE = "https://www.google.com/s2/favicons?domain={d}&sz=128"
@@ -185,7 +195,13 @@ def fetch_one(tk, name, sym, host, gdef):
         for rank, size, href in sorted(p.found, key=lambda x: (-x[0], -x[1])):
             (svgs if href.lower().split("?")[0].endswith(".svg") else cands).append(("site", urllib.parse.urljoin(final, href)))
         cands.append(("site", urllib.parse.urljoin(final, "/apple-touch-icon.png")))
-        svgs += [("site", urllib.parse.urljoin(final, src)) for src in p.logos]
+        # Logo d'en-tête : seulement si son adresse ou son texte porte le nom de la société (sinon photo, marque, réseau social)
+        toks = [w for w in norm(name or "").split() if w not in STOP and len(w) >= 3]
+        toks += [t for t in [norm(sym or "").replace(" ", "")] + [l.replace("-", "") for l in labels(host)] if len(t) >= 2]
+        for src, hint in p.logos:
+            h = norm(urllib.parse.unquote(hint)).replace(" ", "").replace("-", "").replace("_", "")
+            if any(t.replace(" ", "") in h for t in toks):
+                svgs.append(("site", urllib.parse.urljoin(final, src)))
         break
     cands.append(("site", f"https://{host}/apple-touch-icon.png"))
     cands.append(("site", f"https://www.{host}/apple-touch-icon.png"))
