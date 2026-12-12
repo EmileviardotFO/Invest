@@ -1,0 +1,16 @@
+name: Logos (diagnostic)
+on: workflow_dispatch
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import urllib.request
+          UA={"User-Agent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"}
+          for d in ["prysmian.com","legrand.com","tsmc.com","corteva.com","xtrackers.com"]:
+            for u in [f"https://www.{d}/", f"https://www.google.com/s2/favicons?domain={d}&sz=128", f"https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&url=https://{d}&size=128", f"https://icons.duckduckgo.com/ip3/{d}.ico", f"https://www.{d}/favicon.ico"]:
+              try:
+                r=urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=10); b=r.read(); print(r.status,len(b),r.headers.get('content-type'),u)
+              except Exception as e: print('ERR',repr(e)[:120],u)
+          PY
