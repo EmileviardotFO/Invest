@@ -1,0 +1,534 @@
+{
+ "tk": "REGN",
+ "name": "Regeneron Pharmaceuticals, Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-12",
+ "type": "complète",
+ "cours": 1041.0,
+ "verdict": "attendre — très bonne entreprise, mais le cours a déjà payé la reprise et la falaise de Dupixent (mars 2031) entre dans l'horizon des 5 ans",
+ "notes": {
+  "q": 73,
+  "p": 64,
+  "v": 63,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun. Trésorerie nette de 16,2 Md$ au 30 septembre 2026, dette brute de 2,7 Md$ (obligations et crédit-bail), aucun refinancement en jeu à 24 mois. Pas d'anomalie comptable relevée. Gouvernance : deux fondateurs aux commandes depuis 1988 et une catégorie d'actions A (1,8 million de titres) à droits de vote renforcés — à surveiller, pas éliminatoire. Le contentieux (enquêtes du ministère de la Justice, plainte antitrust de Novartis) n'est pas chiffré par la société.",
+ "structurel": "Structurel pour l'essentiel, avec deux effets ponctuels à ne pas extrapoler. Le cours a gagné environ 60 % en six mois parce que les fondamentaux ont tourné : chiffre d'affaires +36 % au 3e trimestre 2026, BPA non-GAAP +70 %, Dupixent +35 % (6,5 Md$ dans le trimestre), EYLEA HD +62 %, Libtayo +51 %. Mais 268 M$ de la hausse trimestrielle viennent de la fin du remboursement des frais de développement avancés par Sanofi (solde apuré au 30 juin 2026) : un gain permanent mais qui ne se répétera pas en croissance, et le 4e trimestre portera 1,0 Md$ de paiement initial de Sanofi, ponctuel. Une partie du mouvement de décembre est aussi sectorielle (rallye de la biotechnologie du 2 décembre, sans nouvelle propre à Regeneron).",
+ "these": "Une machine à anticorps maison (VelocImmune) qui vit à 50 % de sa part des profits de Dupixent, commercialisé par Sanofi, et à environ 30 % de la franchise EYLEA en déclin. Bilan de forteresse (16,2 Md$ de trésorerie nette, 156 $ par action), 38 % du chiffre d'affaires réinvestis en recherche, quatre autorisations en 2026. À 1 041 $, 18,9 fois le BPA non-GAAP et 18,8 fois l'EBIT en valeur d'entreprise : un prix juste pour la qualité, pas une décote, alors que le brevet américain de composition de Dupixent expire en mars 2031.",
+ "histoire": "Fondée en 1988 à Tarrytown (New York) par Leonard Schleifer (président-directeur général) et George Yancopoulos (directeur scientifique), toujours aux commandes en décembre 2026. Plateforme de souris génétiquement humanisées VelocImmune, à l'origine de la plupart de ses anticorps. EYLEA (aflibercept, maladies de la rétine) autorisé en 2011 aux États-Unis, commercialisé hors des États-Unis par Bayer. Alliance d'anticorps avec Sanofi depuis 2007 : Praluent (2015), Kevzara, et surtout Dupixent (2017, dermatite atopique, puis asthme, polypose nasale, œsophagite à éosinophiles, BPCO, urticaire…). Libtayo (immunothérapie anticancéreuse) passé entièrement sous contrôle de Regeneron en 2022. Anticorps anti-COVID REGEN-COV en 2020-2021, qui a gonflé le chiffre d'affaires 2021. Premier dividende trimestriel en 2025 (0,88 $), porté à 0,94 $ en janvier 2026. EYLEA HD (8 mg) lancé fin 2023 pour remplacer EYLEA face aux biosimilaires (dont Pavblu d'Amgen). En 2026 : Otarmeni (thérapie génique de la surdité, avril), Pasatru (FOP, août), Livsayis (cemdisiran, myasthénie, 18 novembre).",
+ "acces": "Nasdaq, en dollars, société américaine : non éligible au PEA, détention en compte-titres ordinaire. Dividende quasi symbolique (0,36 %) : retenue à la source américaine de 15 % avec le formulaire W-8BEN (convention fiscale France–États-Unis), imputable sur l'impôt français. Exposition au dollar intégrale. Disponibilité chez Trade Republic : à vérifier.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Maillon biotechnologie rentable qui invente, fabrique (usines de Rensselaer et Limerick) et vend ses propres anticorps : il détient la propriété intellectuelle de ses quatre produits phares",
+    "Qui paie : aux États-Unis, assureurs privés et Medicare (Dupixent réalise 74 % de ses ventes aux États-Unis en 2025) ; la demande est peu sensible au prix",
+    "Accord d'avril 2026 avec le gouvernement américain : trois ans d'exemption de droits de douane en échange de prix « nation la plus favorisée » pour Medicaid et les futurs lancements"
+   ],
+   "contre": [
+    "Dépendance à Sanofi, qui commercialise Dupixent et enregistre ses ventes : Regeneron ne contrôle ni le prix ni la force de vente de la moitié de son chiffre d'affaires",
+    "Dépendance au sous-traitant Catalent Indiana (groupe Novo Nordisk) pour le remplissage de la seringue pré-remplie d'EYLEA HD, bloquée depuis 2025 par une inspection de la FDA"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Dupixent : 17,4 Md$ de ventes mondiales sur neuf mois 2026 (+35 %), marché de l'inflammation de type 2 en croissance structurelle, BPCO et urticaire en relais",
+    "Libtayo (+44 % sur neuf mois) et les lancements de 2026 (Livsayis, Pasatru, Lynozyfic) ouvrent l'oncologie, l'hématologie et la neurologie"
+   ],
+   "contre": [
+    "Concentration extrême : la collaboration Sanofi (Dupixent et Kevzara) pèse 50,0 % du chiffre d'affaires des neuf premiers mois 2026 ; avec la franchise EYLEA (estimée à 30 %) et Libtayo (11,4 %), trois lignes font environ 90 %",
+    "Franchise EYLEA en déclin : ventes mondiales EYLEA + EYLEA HD −15 % sur neuf mois, EYLEA classique −47 % face aux biosimilaires et à Vabysmo de Roche",
+    "Calendrier des pertes d'exclusivité : brevet américain de composition de Dupixent en mars 2031 (Sanofi vise une protection prolongée par des brevets de formulation) ; EYLEA déjà concurrencé"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Plateforme VelocImmune et centre de génétique (Regeneron Genetics Center) : productivité de découverte démontrée, plupart des produits inventés en interne",
+    "Dupixent est le traitement biologique de référence en dermatite atopique et dans huit autres indications : avance de plusieurs années sur Ebglyss (Lilly) et Nemluvio (Galderma)",
+    "EYLEA HD regagne du terrain : demande des médecins +20 % sur le trimestre selon la direction (appel du 30 octobre 2026), intervalles de dosage jusqu'à 20 semaines autorisés en avril 2026"
+   ],
+   "contre": [
+    "La barrière principale est un brevet qui expire (mars 2031 pour Dupixent), pas une habitude qui dure",
+    "Franchise rétine : Regeneron a perdu la position dominante d'EYLEA ; la seringue pré-remplie d'EYLEA HD, standard du marché, n'est toujours pas autorisée en décembre 2026"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Traitements chroniques, renouvelés à vie : revenu de nature récurrente",
+    "Marge brute non-GAAP sur ventes de produits de 86 % (3e trimestre 2026) ; la part Dupixent arrive en profit partagé, sans coûts commerciaux",
+    "Faible intensité capitalistique : investissements de 1,0 Md$ sur douze mois, 6,0 % du chiffre d'affaires"
+   ],
+   "contre": [
+    "Durée de vie restante pondérée courte : la moitié du chiffre d'affaires repose sur un brevet de 2031",
+    "Revenu de collaboration dépendant des comptes et des décisions de Sanofi ; créances en hausse de 1,8 Md$ en neuf mois (paiement décalé de la part des profits)"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Fondateurs scientifiques en place depuis 38 ans, culture d'innovation interne, peu d'acquisitions coûteuses",
+    "Quatre autorisations de nouvelles molécules ou thérapies en 2025-2026 (Lynozyfic, Otarmeni, Pasatru, Livsayis) ; frais commerciaux et administratifs revus à la baisse en octobre 2026"
+   ],
+   "contre": [
+    "Objectifs ratés : seringue d'EYLEA HD (refus en octobre 2025, décision attendue au 2e trimestre 2026, puis « avant fin 2026 »), échec de fianlimab contre Keytruda en mélanome (mai 2026, −12 % en préséance)",
+    "La transition EYLEA → EYLEA HD a été plus lente que l'érosion d'EYLEA : ventes américaines de la franchise −27 % en 2025",
+    "Catégorie d'actions A à droits de vote renforcés et succession des deux fondateurs non annoncée [à vérifier dans la circulaire 2026]"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Croissance 100 % organique : chiffre d'affaires sur douze mois de 16,9 Md$, +17,8 % sur l'exercice 2025",
+    "Portée par le volume (Dupixent, EYLEA HD, Libtayo), le prix net d'EYLEA HD étant en baisse"
+   ],
+   "contre": [
+    "Croissance de 5,6 % par an seulement sur 2022-2025 ; l'accélération de 2026 inclut un effet mécanique : 268 M$ par trimestre de remboursement Sanofi disparus depuis le 30 juin 2026",
+    "Le 4e trimestre 2026 portera 1,0 Md$ de paiement initial ponctuel de Sanofi : la base de 2027 sera flatteuse à battre",
+    "BPA comptable sur douze mois +9 % seulement (45,24 $ contre 41,48 $) : les produits financiers ont baissé"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Marge d'exploitation de 28,8 % sur douze mois et 40,0 % au 3e trimestre 2026",
+    "ROIC de 24 % sur capitaux investis hors trésorerie excédentaire, soit environ 15,5 points au-dessus d'un coût du capital de 8,5 %"
+   ],
+   "contre": [
+    "Recherche de 38 à 41 % du chiffre d'affaires, deux fois la norme du secteur (15 à 25 %) : la marge dépend de la discipline de ce budget",
+    "Marge d'exploitation retombée à 24,9 % en 2025 (28,1 % en 2024) avant de remonter : elle suit le cycle des produits"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Trésorerie et placements de 18,9 Md$ pour 2,7 Md$ de dette et crédit-bail : trésorerie nette de 16,2 Md$, environ trois fois l'EBITDA",
+    "Incorporels de 1,3 Md$ seulement pour 33,5 Md$ de capitaux propres : pas de survaleur d'acquisitions à déprécier",
+    "Rachats qui absorbent la dilution : actions diluées 105,6 millions au 3e trimestre 2026 contre 107,2 millions un an plus tôt"
+   ],
+   "contre": [
+    "Conversion du résultat en cash de 79 % sur douze mois, freinée par la hausse des créances sur Sanofi",
+    "Écart persistant entre BPA comptable et non-GAAP (45,24 $ contre 55,14 $ sur douze mois), surtout les rémunérations en actions"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Priorité affichée à la recherche interne (6,6 à 6,7 Md$ prévus en 2026) et 9 Md$ engagés dans l'outil industriel et de recherche aux États-Unis",
+    "Rachats de 3,1 Md$ sur douze mois (programme de 3,0 Md$ autorisé en avril 2026, 2,2 Md$ restants au 30 septembre) ; dividende modeste et couvert à 10 % par le cash-flow libre"
+   ],
+   "contre": [
+    "Distribution totale d'environ 91 % du cash-flow libre sur douze mois : la trésorerie ne grossit plus, et ne sert pas à racheter du pipeline avant 2031",
+    "Rendement de la recherche inégal : fianlimab et l'un des deux essais de phase III d'itepekimab (BPCO, 2025) ont échoué [à vérifier pour itepekimab]"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Environ 50 candidats en clinique (octobre 2026) ; phases III en obésité, anticoagulation (anticorps anti-facteur XI), myélome, lymphome ; phase III en stéatose hépatique (ARNi CIDEB) lancée au 4e trimestre 2026",
+    "Successeurs de Dupixent : quatre anticorps à longue action inventés par Regeneron ajoutés à l'alliance Sanofi en octobre 2026 (1,0 Md$ d'avance, jusqu'à 7,0 Md$ d'étapes), entrée en phase pivotale visée vers 2029",
+    "Diversification technologique : bispécifiques, ARN interférents (Livsayis), thérapie génique (Otarmeni)"
+   ],
+   "contre": [
+    "Les successeurs de Dupixent arriveront en phase pivotale vers 2029-2031 : trop tard pour amortir seuls la falaise de 2031",
+    "Jamais de valeur chiffrée sur un pipeline : un échec de phase III déplace le cours de 10 à 20 % (fianlimab, mai 2026)"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Exemption de droits de douane pour trois ans (accord d'avril 2026) ; production en grande partie aux États-Unis et en Irlande",
+    "Verdict favorable contre Amgen (antitrust Praluent, mai 2025) : 135,6 M$ de dommages et 271,2 M$ punitifs, recours en cours"
+   ],
+   "contre": [
+    "Prix « nation la plus favorisée » imposé aux lancements futurs : les nouveaux produits gagneront moins aux États-Unis",
+    "Contentieux non chiffrés : enquêtes et actions qui tam du ministère de la Justice (la cour d'appel du 9e circuit a partiellement relancé l'une d'elles le 19 août 2026), plainte antitrust de Novartis demandant des dommages triplés",
+    "Négociation des prix par Medicare : exposition de Dupixent et d'EYLEA non relevée [à vérifier]"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Révisions en hausse : BPA non-GAAP du 3e trimestre de 20,07 $ contre 16,11 $ attendus ; la direction parle d'une de ses « meilleures années »",
+    "Attentes implicites modestes : environ 4,5 % de croissance annuelle du cash-flow libre supposée par le cours"
+   ],
+   "contre": [
+    "Environ +60 % en six mois et plus haut de l'année le 3 décembre : les bonnes nouvelles connues sont largement dans le cours",
+    "Consensus d'analystes très acheteur : peu de marge de surprise positive sur le sentiment"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER non-GAAP de 18,9 sur douze mois, 16,0 hors trésorerie nette ; PER comptable de 23,0 (19,6 hors trésorerie)",
+    "VE / EBIT de 18,8 et rendement du cash-flow libre de 3,6 % pour une société sans dette"
+   ],
+   "contre": [
+    "Au niveau de sa médiane de PER sur 10 ans (19,6 selon notre fichier) : pas de décote historique",
+    "Un multiple proche de l'historique alors que la moitié des revenus a une date d'expiration dans l'horizon d'investissement : la falaise n'est pas décotée",
+    "Multiples des pairs (Vertex, Amgen, Gilead, argenx) non recalculés dans cette passe : comparaison au maillon reprise du radar du fichier (décote 60/100)"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie nette de 156 $ par action et rachats continus : coussin en cas de déception",
+    "Scénario favorable crédible : Dupixent protégé au-delà de 2031 par la formulation et les successeurs, pipeline diversifié qui prend le relais"
+   ],
+   "contre": [
+    "Espérance pondérée d'environ 2,4 % par an sur cinq ans, dividende compris, avec nos hypothèses",
+    "Asymétrie à 12 mois défavorable (0,9) : après +60 % en six mois, la baisse plausible dépasse la hausse plausible"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "107,7 Md$",
+   "1 041 $ (cours de la plateforme au 11 décembre 2026) × 103,448 millions d'actions (101 630 713 ordinaires + 1 817 146 de catégorie A au 22 octobre 2026, page de garde du 10-Q du 3e trimestre)."
+  ],
+  [
+   "Trésorerie nette",
+   "16 151,5 M$",
+   "Trésorerie 3 659,1 + placements courants 5 642,0 + placements non courants 9 557,4 = 18 858,5 M$, moins dette à long terme 1 987,0 et crédit-bail financier 720,0 au 30 septembre 2026 (10-Q). Ne compte pas le paiement de 1,0 Md$ de Sanofi attendu au 4e trimestre."
+  ],
+  [
+   "Valeur d'entreprise",
+   "91,5 Md$",
+   "107 689 − 16 151,5 M$."
+  ],
+  [
+   "Chiffre d'affaires sur douze mois",
+   "16 896,2 M$",
+   "Exercice 2025 14 342,9 − neuf mois 2025 10 458,6 + neuf mois 2026 13 011,9. +17,8 % sur l'exercice 2025."
+  ],
+  [
+   "Résultat d'exploitation (EBIT) sur douze mois",
+   "4 864,5 M$",
+   "3 577,9 − 2 698,0 + 3 984,6 (« income from operations » publié). Marge 28,8 %. Hors produits financiers (693,0 M$ sur neuf mois 2026, intérêts de la trésorerie et titres détenus)."
+  ],
+  [
+   "VE / EBIT",
+   "18,8 fois",
+   "91 538 / 4 864,5. Base EBIT, pas EBITDA. Le fichier entreprises affiche 19,1 (cours et nombre d'actions légèrement différents)."
+  ],
+  [
+   "PER comptable sur douze mois",
+   "23,0 fois",
+   "BPA dilué : 41,48 (2025) − 33,61 (neuf mois 2025) + 37,37 (neuf mois 2026) = 45,24 $. 1 041 / 45,24. Hors trésorerie nette (156 $ par action) : 19,6 fois. Le fichier affiche 20,4 sur une autre base [écart à réconcilier]."
+  ],
+  [
+   "PER non-GAAP sur douze mois",
+   "18,9 fois",
+   "44,31 − 32,87 + 43,70 = 55,14 $. Hors trésorerie : 16,0 fois. Le non-GAAP exclut surtout les rémunérations en actions."
+  ],
+  [
+   "Cash-flow libre sur douze mois",
+   "3 826,3 M$",
+   "Flux d'exploitation 4 978,9 − 3 808,2 + 3 675,3 = 4 846,0 ; investissements 898,4 − 649,7 + 771,0 = 1 019,7."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "3,55 %",
+   "3 826,3 / 107 689. Pas gonflé par des acomptes : au contraire freiné par 1,8 Md$ de hausse des créances en neuf mois."
+  ],
+  [
+   "Conversion du résultat en cash",
+   "79 %",
+   "3 826,3 / 4 817,4 M$ de résultat net sur douze mois (4 504,9 − 3 660,3 + 3 972,8)."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "−3,0 fois (estimation)",
+   "EBITDA = 4 864,5 + environ 501 M$ d'amortissements (367,9 sur neuf mois 2026 + estimation d'un trimestre 2025 au rythme de 2025). Le fichier affiche −1,1 [écart à réconcilier : probablement sans les placements non courants]."
+  ],
+  [
+   "ROIC − coût du capital",
+   "24,0 % − 8,5 % ≈ +15,5 points",
+   "EBIT 4 864,5 × (1 − 14,4 % d'impôt effectif neuf mois 2026) = 4 164 M$ / (33 498,5 de capitaux propres − 16 151,5 de trésorerie nette) = 17 347 M$. En gardant toute la trésorerie dans les capitaux investis : 11,5 %. Le fichier affiche 14,9 %."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 4,5 % par an",
+   "8 % − 3,55 %."
+  ],
+  [
+   "Concentration",
+   "Sanofi 50,0 % ; Libtayo 11,4 % ; Bayer 6,4 %",
+   "Neuf mois 2026 sur 13 011,9 M$ : collaboration Sanofi 6 503,4 (Dupixent + Kevzara), Libtayo 1 477,6, collaboration Bayer 830,3 (EYLEA hors États-Unis). Ventes américaines d'EYLEA + EYLEA HD non publiées sur neuf mois : environ 3,1 Md$ estimés par différence, franchise EYLEA totale ≈ 30 % [estimation]."
+  ],
+  [
+   "Part des États-Unis",
+   "Dupixent 74,1 %",
+   "13 187,0 / 17 806,7 M$ de ventes mondiales 2025. Part américaine du chiffre d'affaires total de Regeneron non publiée, mais la quasi-totalité des ventes de produits en propre (hors Libtayo reste du monde) est américaine."
+  ],
+  [
+   "Recherche / chiffre d'affaires",
+   "40,8 % (2025) ; 38,2 % (neuf mois 2026)",
+   "5 850,2 / 14 342,9 ; 4 969,8 / 13 011,9 (GAAP)."
+  ],
+  [
+   "Marge d'exploitation",
+   "28,1 % (2024) → 24,9 % (2025) → 28,8 % (douze mois) → 40,0 % (T3 2026)",
+   "3 990,7 / 14 202,0 ; 3 577,9 / 14 342,9 ; 4 864,5 / 16 896,2 ; 2 048,2 / 5 115,8."
+  ],
+  [
+   "Croissance du chiffre d'affaires 2022-2025",
+   "5,6 % par an",
+   "(14 342,9 / 12 172,9)^(1/3) − 1, cohérent avec le fichier entreprises."
+  ],
+  [
+   "Distribution",
+   "Dividendes ≈ 10 % du FCF ; avec rachats ≈ 91 %",
+   "Rachats 3 096,5 M$ sur douze mois (3,5 Md$ en 2025 − 2 766,9 + 2 363,4) ; dividendes ≈ 383 M$ (290,3 sur neuf mois 2026 + estimation du 4e trimestre 2025)."
+  ],
+  [
+   "Rendement attendu à cinq ans",
+   "≈ 2,4 % par an pondéré",
+   "Favorable (25 %) : BPA non-GAAP 2031 de 105 $ × 16 = 1 680 $, +10,4 % par an dividende compris ; central (50 %) : 85 $ × 14 = 1 190 $, +3,1 % ; défavorable (25 %) : 65 $ × 11 = 715 $, −6,9 %. Hypothèses de BPA : les nôtres, base 2026 sous-jacente estimée à environ 63 $ hors paiement initial de Sanofi."
+  ],
+  [
+   "Asymétrie",
+   "1,96 à cinq ans ; 0,88 à douze mois",
+   "Cinq ans : +61 % / −31 %. Douze mois : +15 % (1 200 $) / −17 % (860 $)."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Résultats annuels fin janvier au-dessus des attentes, seringue d'EYLEA HD autorisée, Ordspono autorisé en février 2027, Livsayis qui démarre : 1 150-1 250 $."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Dupixent continue à +20-30 %, EYLEA HD compense à peu près EYLEA, BPA sous-jacent 2027 autour de 65-70 $, multiple stable : 980-1 100 $."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Ralentissement de Dupixent face aux nouveaux entrants, EYLEA HD qui plafonne, nouvel échec de phase III ou durcissement des prix américains, rotation hors de la biotechnologie après le rallye : 820-900 $."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Dupixent protégé au-delà de 2031 par les brevets de formulation, successeurs en phase pivotale, anticorps anti-facteur XI et oncologie qui prennent le relais : BPA d'environ 105 $ en 2031 et 16 fois, environ 10 % par an."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Biosimilaires de Dupixent annoncés pour 2031-2032, pipeline qui compense en partie, rachats qui soutiennent le BPA : environ 85 $ et 14 fois, environ 3 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Biosimilaires dès 2031, prix américains alignés sur l'étranger, échecs en obésité et anticoagulation : environ 65 $ et 11 fois, environ −7 % par an."
+  }
+ ],
+ "risques": [
+  "Expiration du brevet américain de composition de Dupixent en mars 2031 : 50 % du chiffre d'affaires de Regeneron, dans l'horizon de 5 ans — risque de perte permanente si la défense par les brevets de formulation échoue.",
+  "Pression politique sur les prix américains : accord « nation la plus favorisée » d'avril 2026 sur les lancements futurs, négociation Medicare, exemption de droits de douane limitée à trois ans.",
+  "Échecs cliniques en série dans les programmes de relais (fianlimab déjà raté face à Keytruda ; obésité et facteur XI à venir).",
+  "Érosion de la franchise EYLEA plus rapide que la montée d'EYLEA HD, aggravée tant que la seringue pré-remplie reste bloquée.",
+  "Contentieux non chiffrés : actions qui tam du ministère de la Justice, plainte antitrust de Novartis."
+ ],
+ "changer": "Vers le haut : repli du cours vers 830-900 $ (15 à 16 fois le BPA non-GAAP de douze mois, environ 14 fois hors trésorerie) sans dégradation des fondamentaux ; décision de justice ou accord qui protège Dupixent au-delà de 2031 ; résultats positifs de phase III en anticoagulation (facteur XI) ou en obésité ; seringue d'EYLEA HD autorisée et EYLEA HD au-dessus de 800 M$ par trimestre aux États-Unis. Vers le bas : croissance de Dupixent sous 15 % sur deux trimestres ; ventes américaines de la franchise EYLEA en baisse de plus de 10 % sur un an ; acquisition de plus de 10 Md$ financée par dette ; extension de la négociation Medicare à Dupixent avant 2031.",
+ "faits": [
+  {
+   "d": "2026-01-30",
+   "t": "Exercice 2025 : chiffre d'affaires 14 342,9 M$ (+1 %), BPA dilué 41,48 $ (+8 %), non-GAAP 44,31 $ (−3 %) ; Dupixent 17,8 Md$ (+26 %) ; ventes américaines EYLEA + EYLEA HD 4,4 Md$ (−27 %) ; rachats 3,5 Md$."
+  },
+  {
+   "d": "2026-04-02",
+   "t": "EYLEA HD autorisé par la FDA avec des intervalles jusqu'à 20 semaines en DMLA et œdème maculaire diabétique."
+  },
+  {
+   "d": "2026-04-23",
+   "t": "Accord avec le gouvernement américain : prix « nation la plus favorisée » pour Medicaid et les futurs lancements, Praluent sur TrumpRx, Otarmeni gratuit aux États-Unis, trois ans sans droits de douane."
+  },
+  {
+   "d": "2026-05-15",
+   "t": "Échec de la phase III de fianlimab + cemiplimab contre Keytruda en mélanome de première ligne (survie sans progression non significative) ; essai contre Opdualag en cours. Action en baisse d'environ 12 % avant l'ouverture le lundi suivant."
+  },
+  {
+   "d": "2026-06-30",
+   "t": "Solde des frais de développement avancés par Sanofi entièrement remboursé : la part des profits Dupixent n'est plus amputée (268,1 M$ de déduction au 3e trimestre 2025)."
+  },
+  {
+   "d": "2026-08",
+   "t": "Pasatru (garetosmab) autorisé par la FDA dans la fibrodysplasie ossifiante progressive ; Libtayo autorisé au Japon en adjuvant."
+  },
+  {
+   "d": "2026-10-01",
+   "t": "Avenant à l'alliance Sanofi : quatre anticorps à longue action successeurs de Dupixent, 1,0 Md$ d'avance (comptabilisé au 4e trimestre) et jusqu'à 7,0 Md$ d'étapes ; règlement du procès contre Sanofi."
+  },
+  {
+   "d": "2026-10-30",
+   "t": "3e trimestre 2026 : chiffre d'affaires 5 115,8 M$ (+36 %), BPA dilué 18,45 $ (+35 %), non-GAAP 20,07 $ (+70 %) contre 16,11 $ attendus ; Dupixent 6,5 Md$ (+35 %), EYLEA HD États-Unis 699 M$ (+62 %), EYLEA 400 M$ (−41 %), Libtayo 550 M$ (+51 %). Action +13,3 % le jour même."
+  },
+  {
+   "d": "2026-11-18",
+   "t": "Livsayis (cemdisiran) autorisé par la FDA dans la myasthénie généralisée, quatre injections par an : premier ARN interférent de Regeneron, en concurrence avec Vyvgart d'argenx."
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Action +2,9 % lors du rallye de la biotechnologie, sans annonce propre ; la direction évoque aux conférences Evercore et Citi un Dupixent en route vers plus de 25 Md$ annualisés."
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Plus haute clôture de l'année ; environ +60 % en six mois."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12",
+   "t": "Décision de la FDA sur la seringue pré-remplie d'EYLEA HD, attendue « avant la fin de 2026 » selon la direction [à confirmer]"
+  },
+  {
+   "d": "2027-01",
+   "t": "Résultats du 4e trimestre et de l'exercice 2026, avec 1,0 Md$ de paiement initial de Sanofi (fin janvier, date exacte à confirmer)"
+  },
+  {
+   "d": "2027-02",
+   "t": "Décision de la FDA sur Ordspono (odronextamab) dans le lymphome diffus à grandes cellules B"
+  },
+  {
+   "d": "2027-03",
+   "t": "Décision de la FDA sur la demande complémentaire de Libtayo"
+  },
+  {
+   "d": "2027-S1",
+   "t": "Lancement de la phase III de baloncibart (POTS)"
+  },
+  {
+   "d": "2031-03",
+   "t": "Expiration du brevet américain de composition de Dupixent"
+  }
+ ],
+ "niveaux": "1 041 $ au 11 décembre 2026 (plateforme) : +0,5 % sur un jour, +8,5 % sur un mois, +39,4 % sur un an. Plus haut historique d'environ 1 201 $ en 2024 ; environ 698 $ le 15 mai 2026 avant l'échec de fianlimab. Repères calculés par nous : 15 fois le BPA non-GAAP de douze mois (55,14 $) ≈ 827 $ ; 18 fois ≈ 993 $ ; 13 fois un BPA sous-jacent 2026 estimé à 63 $ ≈ 819 $. Trésorerie nette : 156 $ par action, plancher comptable partiel.",
+ "dividende": "Premier dividende en 2025 : 0,88 $ par trimestre. Porté à 0,94 $ en janvier 2026 (+6,8 %), soit 3,76 $ annualisés et 0,36 % au cours actuel ; dernier versement le 3 décembre 2026 (inscription le 20 novembre). Environ 10 % du cash-flow libre ; avec les rachats (3,1 Md$ sur douze mois), environ 91 %. Pas de valeur de rendement : le retour passe par les rachats.",
+ "sensibilites": {
+  "prix américains et Medicare": -2,
+  "droits de douane sur les médicaments": -1,
+  "dollar": 1,
+  "taux d'intérêt": 1,
+  "traitements de l'obésité": 1,
+  "volumes d'actes hospitaliers": 0,
+  "biosimilaires et génériques": -2,
+  "contentieux": -1,
+  "financement de la biotechnologie": 0,
+  "réglementation": -1
+ },
+ "liens": [
+  [
+   "SAN.PA",
+   "partenaire (Dupixent, Kevzara, successeurs) et payeur de la moitié du chiffre d'affaires"
+  ],
+  [
+   "BAYN.DE",
+   "partenaire (EYLEA hors États-Unis)"
+  ],
+  [
+   "AMGN",
+   "concurrent (biosimilaire Pavblu d'EYLEA, Repatha contre Praluent) et pair du maillon"
+  ],
+  [
+   "ROG.SW",
+   "concurrent (Vabysmo en rétine)"
+  ],
+  [
+   "ARGX.BR",
+   "concurrent (Vyvgart contre Livsayis en myasthénie) et pair du maillon"
+  ],
+  [
+   "MRK",
+   "concurrent (Keytruda contre Libtayo)"
+  ],
+  [
+   "LLY",
+   "concurrent (Ebglyss en dermatite atopique ; obésité)"
+  ],
+  [
+   "VRTX",
+   "pair du maillon"
+  ],
+  [
+   "GILD",
+   "pair du maillon"
+  ]
+ ],
+ "pairs": "Maillon biotechnologies rentables (chiffres des sociétés, 3e trimestre 2026) : Amgen 10,4 Md$ de chiffre d'affaires (+8 %), marge d'exploitation GAAP 37,5 %, prévision 2026 de 38,9 à 39,7 Md$ ; Gilead 8,3 Md$ de ventes de produits (+13 %), marge brute non-GAAP 88,1 % ; Vertex 3,44 Md$ (+12 %), prévision 2026 de 13,15 à 13,25 Md$, endetté de 4,5 Md$ pour Crinetics ; argenx 1,72 Md$ de Vyvgart (+54 %), résultat d'exploitation 486 M$ sur 1 751 M$ (27,8 %). Regeneron (16,9 Md$ sur douze mois, +36 % au trimestre, 40,0 % de marge d'exploitation au trimestre) est le troisième par la taille derrière Amgen et Gilead, le deuxième par la croissance derrière argenx, et le seul avec une trésorerie nette de cette ampleur. Médiane de croissance trimestrielle des quatre pairs : environ 12,5 %. Multiples des pairs non recalculés dans cette passe.",
+ "strategie": "Priorités annoncées : investir dans la science interne (6,6-6,7 Md$ de recherche en 2026, environ 50 molécules), défendre et prolonger Dupixent avec Sanofi (indications nouvelles, successeurs à longue action), convertir EYLEA vers EYLEA HD, diversifier (oncologie, hématologie, neurologie, cardiométabolique). Capital : peu d'acquisitions (recherche acquise 250 M$ sur neuf mois 2026), rachats réguliers, dividende depuis 2025, 9 Md$ d'investissements industriels et de recherche aux États-Unis. Tenu : rachats, croissance de Dupixent, autorisations en série, maîtrise des frais commerciaux. Raté : calendrier de la seringue d'EYLEA HD, défense de la franchise EYLEA en 2024-2025, fianlimab.",
+ "averifier": [
+  "Écarts avec le fichier entreprises : PER 20,4 contre 23,0 (comptable) ou 18,9 (non-GAAP) calculés ici ; dette nette/EBITDA −1,1 contre −3,0 ; ROIC 14,9 % contre 24,0 % ou 11,5 % selon le traitement de la trésorerie",
+  "Amortissements du 4e trimestre 2025 non relevés (EBITDA estimé)",
+  "Ventes américaines d'EYLEA + EYLEA HD sur neuf mois 2026 : estimées par différence",
+  "Dividendes versés au 4e trimestre 2025 : estimés",
+  "Exposition de Dupixent et d'EYLEA à la négociation des prix Medicare",
+  "Échec d'un essai de phase III d'itepekimab en BPCO en 2025 : de mémoire, à relire",
+  "Droits de vote des actions de catégorie A et plan de succession des fondateurs (circulaire 2026)",
+  "Décision sur la seringue d'EYLEA HD : pas encore annoncée au 12 décembre selon nos recherches",
+  "Multiples des pairs (Vertex, Amgen, Gilead, argenx) et cours au 11 décembre",
+  "Données de phase III d'un anticorps anti-IL-33 en asthme citées par une source secondaire début décembre : non confirmées par un communiqué",
+  "Disponibilité chez Trade Republic"
+ ],
+ "sources": [
+  "Regeneron, communiqué de résultats du 3e trimestre 2026, 2026-10-30 (tableaux de résultats, ventes par produit, bilan, cash-flow libre, prévisions)",
+  "Regeneron, 10-Q au 30 septembre 2026 (actions au 22 octobre, bilan, flux, contentieux, rachats)",
+  "Regeneron, communiqué de résultats de l'exercice 2025 (8-K), 2026-01-30",
+  "Regeneron, communiqués du 2026-04-02 (EYLEA HD), 2026-04-23 (accord avec le gouvernement), 2026-05-15 (fianlimab), 2026-11-18 (Livsayis)",
+  "Maison Blanche, fiche du 2026-04-23 sur l'accord avec Regeneron",
+  "MedCity News et BioCentury, octobre 2026 (avenant Sanofi, brevet de 2031) ; Fierce Pharma, 2026-04-23 (défense des brevets de Dupixent par Sanofi)",
+  "Amgen (2026-11-03), Gilead (2026-10-29), Vertex (2026-11-02), argenx (2026-10-22) : communiqués de résultats du 3e trimestre",
+  "Investing.com (2026-10-30), Kalkine (2026-12-02), Trefis (2026-12-04 et 2026-12-10) pour les mouvements de cours",
+  "Cours : plateforme Invest Outlook au 11 décembre 2026"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche."
+}
