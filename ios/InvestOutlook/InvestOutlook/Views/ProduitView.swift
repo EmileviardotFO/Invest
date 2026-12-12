@@ -110,6 +110,12 @@ struct ProduitView: View {
         let up = (pts.last?.v ?? 0) >= (pts.first?.v ?? 0)
         let buys = txs.filter { $0.type == "BUY" && $0.px > 0 }.compactMap { t in Fmt.parse(t.d).map { Pt(d: $0, v: t.px) } }
             .filter { b in (pts.first.map { b.d >= $0.d } ?? false) && b.v >= lo && b.v <= hi }
+        // Achat le plus proche du doigt (à 3 jours près) : prix réellement payé, à comparer à la clôture du jour
+        let buyNear: Tx? = point.flatMap { p in
+            txs.filter { $0.type == "BUY" && $0.px > 0 }
+                .compactMap { t in Fmt.parse(t.d).map { (t, abs($0.timeIntervalSince(p.d))) } }
+                .filter { $0.1 < 3 * 86400 }.min { $0.1 < $1.1 }?.0
+        }
         let B = store.core.bonds[isin]
         let unitLabel = l.isBond ? "€ / \(l.isin.hasPrefix("US") ? "$" : "€") de nominal" : "€"
 
@@ -140,8 +146,13 @@ struct ProduitView: View {
                         }
                         Spacer()
                     }
-                    Text(point.map { Fmt.date(Fmt.isoDay.string(from: $0.d)) } ?? (l.ticker.flatMap { store.live[$0] } != nil ? "en direct" : l.src))
-                        .font(.caption).foregroundStyle(Color.sec)
+                    if let b = buyNear, let p = point {
+                        Text("Achat du \(Fmt.date(b.d)) : \(Fmt.num(abs(b.q), abs(b.q) < 1 ? 6 : 3)) à \(Fmt.num(b.px, b.px < 10 ? 4 : 2)) € (prix payé) · clôture du \(Fmt.date(Fmt.isoDay.string(from: p.d))) : \(Fmt.num(p.v, p.v < 10 ? 4 : 2)) €")
+                            .font(.caption).foregroundStyle(Color.deep)
+                    } else {
+                        Text(point.map { Fmt.date(Fmt.isoDay.string(from: $0.d)) } ?? (l.ticker.flatMap { store.live[$0] } != nil ? "en direct" : l.src))
+                            .font(.caption).foregroundStyle(Color.sec)
+                    }
                     if pts.count >= 3 || (l.isBond && pts.count >= 2) {
                         Chart {
                             ForEach(pts) { p in

@@ -221,60 +221,82 @@ struct PortfolioHeader: View {
 
     static let spans = ["1J", "1S", "1M", "6M", "YTD", "1A", "Max"]
 
+    /// Point de la courbe de performance : gain cumulé en euros et en % depuis le début de la période.
     struct Pt: Identifiable {
         var id: Date { d }
         var d: Date
-        var v: Double
-        var inv: Double
+        var g: Double
+        var pct: Double
     }
 
-    /// Points de la période et valeur de départ (ligne pointillée).
-    func series(value: Double, invested: Double) -> (pts: [Pt], base: Double, gain: Double, pct: Double?) {
+    /// Courbe en % autour de 0 : les versements ne font plus sauter la courbe, seule la performance compte.
+    /// Gain de la période = variation de (valeur − montant investi) ; base = valeur au départ + versements nets depuis.
+    /// En « Max », le dernier point vaut donc plus-value latente ÷ montant investi (le chiffre des tuiles).
+    func series(value: Double, invested: Double) -> [Pt] {
         if span == "1J" {
             let lp = LivePortfolio.compute(lines: lines, live: store.live, eurusd: store.core.eurusd)
-            let pts = lp.curve.map { Pt(d: $0.t, v: $0.v, inv: 0) }
-            let base = lp.prevValue > 0 ? lp.prevValue : (pts.first?.v ?? value)
-            let g = value - base
-            return (pts, base, g, base > 0 ? g / base * 100 : nil)
+            let base = lp.prevValue > 0 ? lp.prevValue : (lp.curve.first?.v ?? value)
+            guard base > 0 else { return [] }
+            return lp.curve.map { Pt(d: $0.t, g: $0.v - base, pct: ($0.v - base) / base * 100) }
         }
-        var all = store.history.points.map { $0.only(only) }.map { Pt(d: $0.d, v: $0.v, inv: $0.inv) }
+        var all = store.history.points.map { $0.only(only) }
         if let last = all.last, Calendar.current.isDateInToday(last.d) { all.removeLast() }
-        if !all.isEmpty { all.append(Pt(d: Date(), v: value, inv: invested)) }
-        let pts: [Pt] = {
-            guard let s = PortfolioView.start(span) else { return all }
+        if !all.isEmpty { all.append(PHPoint(d: Date(), v: value, inv: invested)) }
+        // On ne commence qu'une fois quelque chose détenu (pas de longue ligne plate à zéro)
+        all = Array(all.drop { $0.inv <= 0 && $0.v <= 0 })
+        var pts = all
+        if let s = PortfolioView.start(span) {
             let c = all.filter { $0.d >= s }
-            return c.count >= 2 ? c : all
-        }()
-        guard let a = pts.first, let b = pts.last else { return (pts, value, 0, nil) }
-        let g = (b.v - a.v) - (b.inv - a.inv)
-        let basis = a.v + max(0, b.inv - a.inv)
-        return (pts, a.v, g, basis > 0 ? g / basis * 100 : nil)
+            if c.count >= 2 { pts = c }
+        }
+        guard let a = pts.first else { return [] }
+        let pl0 = a.v - a.inv
+        return pts.map { p in
+            let g = (p.v - p.inv) - pl0
+            let base = a.v + max(0, p.inv - a.inv)
+            return Pt(d: p.d, g: g, pct: base > 0 ? g / base * 100 : 0)
+        }
     }
 
     var body: some View {
         let value = lines.reduce(0) { $0 + store.liveValue($1) }
         let invested = lines.reduce(0) { $0 + ($1.cost ?? $1.value) }
-        let s = series(value: value, invested: invested)
-        let point = selected.flatMap { t in s.pts.min { abs($0.d.timeIntervalSince(t)) < abs($1.d.timeIntervalSince(t)) } }
-        let up = s.gain >= 0
-        let col = up ? Color.up : Color.down
-        let vals = s.pts.map(\.v) + [s.base]
-        let lo = vals.min() ?? 0
-        let hi = vals.max() ?? 1
-        let shown = point?.v ?? value
+        let pts = series(value: value, invested: invested)
+        let point = selected.flatMap { t in pts.min { abs($0.d.timeIntervalSince(t)) < abs($1.d.timeIntervalSince(t)) } }
+        let last = pts.last
+        let shownPct = point?.pct ?? last?.pct
+        let shownG = point?.g ?? last?.g
+        let lo = min(0, pts.map(\.pct).min() ?? 0)
+        let hi = max(0, pts.map(\.pct).max() ?? 0)
+        let pad = max((hi - lo) * 0.08, 0.2)
+        let top = hi + pad
+        let bottom = lo - pad
+        // Vert au-dessus de 0 %, rouge en dessous : dégradé coupé net à la hauteur du zéro
+        let zero = (top - 0) / (top - bottom)
+        let split = LinearGradient(stops: [
+            .init(color: .up, location: 0), .init(color: .up, location: zero),
+            .init(color: .down, location: zero), .init(color: .down, location: 1),
+        ], startPoint: .top, endPoint: .bottom)
+        let fill = LinearGradient(stops: [
+            .init(color: Color.up.opacity(0.22), location: 0), .init(color: Color.up.opacity(0.04), location: zero),
+            .init(color: Color.down.opacity(0.04), location: zero), .init(color: Color.down.opacity(0.22), location: 1),
+        ], startPoint: .top, endPoint: .bottom)
 
         VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
-                Text(Fmt.money(shown, "EUR"))
+                Text(Fmt.money(value, "EUR"))
                     .font(.system(size: 22, weight: .bold).monospacedDigit())
                     .foregroundStyle(Color.ink)
-                    .contentTransition(.numericText(value: shown))
-                    .animation(.snappy, value: shown)
+                    .contentTransition(.numericText(value: value))
+                    .animation(.snappy, value: value)
+                if let pc = shownPct, let g = shownG {
+                    Text((pc > 0.005 ? "▲ " : pc < -0.005 ? "▼ " : "") + Fmt.num(abs(pc), 2) + " % · " + Fmt.num(abs(g), 2) + " €")
+                        .font(.system(size: 12, weight: .semibold).monospacedDigit()).foregroundStyle(Fmt.color(pc))
+                        .contentTransition(.numericText(value: pc))
+                }
+                Spacer()
                 if let p = point {
-                    Text(Fmt.date(Fmt.isoDay.string(from: p.d))).font(.caption).foregroundStyle(Color.sec)
-                } else if let pct = s.pct {
-                    Text((up ? "▲ " : "▼ ") + Fmt.num(abs(pct), 2) + " %")
-                        .font(.system(size: 12, weight: .semibold).monospacedDigit()).foregroundStyle(col)
+                    Text(Fmt.date(Fmt.isoDay.string(from: p.d))).font(.caption2).foregroundStyle(Color.sec)
                 }
             }
             HStack(spacing: 0) {
@@ -290,25 +312,37 @@ struct PortfolioHeader: View {
                 }
             }
             ZStack {
-                if s.pts.count >= 2 {
+                if pts.count >= 2 {
                     Chart {
-                        RuleMark(y: .value("Départ", s.base))
-                            .foregroundStyle(Color.sec.opacity(0.45))
-                            .lineStyle(StrokeStyle(lineWidth: 1, dash: [2, 3]))
-                        ForEach(s.pts) { p in
-                            LineMark(x: .value("Date", p.d), y: .value("Valeur", p.v))
-                                .foregroundStyle(col)
+                        ForEach(pts) { p in
+                            AreaMark(x: .value("Date", p.d), yStart: .value("Zéro", 0), yEnd: .value("Performance", p.pct))
+                                .foregroundStyle(fill)
+                                .interpolationMethod(.linear)
+                            LineMark(x: .value("Date", p.d), y: .value("Performance", p.pct))
+                                .foregroundStyle(split)
                                 .lineStyle(StrokeStyle(lineWidth: 1.8, lineCap: .round, lineJoin: .round))
                                 .interpolationMethod(.linear)
                         }
+                        RuleMark(y: .value("Zéro", 0))
+                            .foregroundStyle(Color.sec.opacity(0.5))
+                            .lineStyle(StrokeStyle(lineWidth: 1, dash: [2, 3]))
                         if let p = point {
                             RuleMark(x: .value("Date", p.d)).foregroundStyle(Color.sec.opacity(0.4))
-                            PointMark(x: .value("Date", p.d), y: .value("Valeur", p.v)).foregroundStyle(col).symbolSize(40)
+                            PointMark(x: .value("Date", p.d), y: .value("Performance", p.pct))
+                                .foregroundStyle(p.pct >= 0 ? Color.up : Color.down).symbolSize(40)
                         }
                     }
                     .chartXAxis(.hidden)
-                    .chartYAxis(.hidden)
-                    .chartYScale(domain: lo...(hi > lo ? hi : lo + 1))
+                    .chartYScale(domain: bottom...top)
+                    .chartYAxis {
+                        AxisMarks(position: .trailing, values: .automatic(desiredCount: 3)) { v in
+                            AxisValueLabel {
+                                if let d = v.as(Double.self) {
+                                    Text((d > 0 ? "+" : "") + Fmt.num(d, abs(d) < 10 ? 1 : 0) + " %").font(.system(size: 9)).foregroundStyle(Color.sec)
+                                }
+                            }
+                        }
+                    }
                     .chartXSelection(value: $selected)
                     .mask(alignment: .leading) {
                         GeometryReader { g in Rectangle().frame(width: appeared ? g.size.width : 0) }

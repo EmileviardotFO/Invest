@@ -226,6 +226,10 @@ jour même). Voir `ios/README.md` (installation, onglets, import du portefeuille
   Mode sombre (2026-12-12) : toutes les couleurs de `Theme.swift` suivent le réglage du téléphone (`Color.dyn(clair, sombre)`) :
   fond presque noir, cartes anthracite, teintes de la charte éclaircies ; vignettes « flottantes » (`.floating`, liseré clair et
   ombre) pour que logos et vignettes noires des ETF (`Color.fundTile`, anthracite en sombre) se détachent du fond.
+  Courbe du portefeuille EN % AUTOUR DE 0 (2026-12-12) : gain de la période = variation de (valeur − investi), base = valeur
+  au départ + versements nets ; vert au-dessus de 0, rouge en dessous ; les versements ne font plus sauter la courbe.
+  Fiche produit : au doigt sur un point d'achat, prix réellement payé (Trade Republic) et clôture du jour (Yahoo) ;
+  l'écart vient de l'heure d'achat et, pour la crypto, de l'écart de prix du courtier (1 à 4 % relevés sur le bitcoin).
   chaque ligne : nom, valeur, gain de la période à droite
   (calculé avec `PHPoint.parts`) ; filtre discret « Tout ⌄ » gris en haut à droite ; textes un cran plus petits partout.
   Style « plateforme » retenu le 2026-12-12 (canevas, page « Nouvelle interface »), AUX COULEURS DE LA CHARTE : lignes
