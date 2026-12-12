@@ -93,11 +93,19 @@ class Icons(HTMLParser):
     def __init__(self):
         super().__init__()
         self.found = []
+        self.logos = []
 
     def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "img":
+            # Logo affiché dans l'en-tête du site officiel (souvent un SVG) : src, alt ou classe contenant « logo »
+            src = a.get("src") or a.get("data-src") or ""
+            hint = " ".join([src, a.get("alt") or "", a.get("class") or "", a.get("id") or ""]).lower()
+            if src and "logo" in hint and not src.startswith("data:") and len(self.logos) < 3:
+                self.logos.append(src)
+            return
         if tag != "link":
             return
-        a = dict(attrs)
         rel = (a.get("rel") or "").lower()
         if "icon" in rel and a.get("href"):
             size = 0
@@ -115,6 +123,13 @@ def get(url, limit=3_000_000):
 
 
 def load_image(data):
+    head = data[:400].lstrip().lower()
+    if head.startswith(b"<svg") or (head.startswith(b"<?xml") and b"<svg" in data[:2000].lower()):
+        try:
+            import cairosvg
+            data = cairosvg.svg2png(bytestring=data, output_width=512)
+        except Exception:
+            return None
     try:
         im = Image.open(io.BytesIO(data))
         if getattr(im, "n_frames", 1) > 1:
@@ -158,6 +173,8 @@ def google_default_hash():
 def fetch_one(tk, name, sym, host, gdef):
     # Vérification 2 : d'abord les icônes déclarées par le site officiel
     cands = []
+    svgs = []
+    small = None
     for base in (f"https://{host}/", f"https://www.{host}/"):
         try:
             html, final = get(base, 800_000)
@@ -166,20 +183,24 @@ def fetch_one(tk, name, sym, host, gdef):
         p = Icons()
         p.feed(html.decode("utf-8", "ignore"))
         for rank, size, href in sorted(p.found, key=lambda x: (-x[0], -x[1])):
-            if not href.lower().endswith(".svg"):
-                cands.append(("site", urllib.parse.urljoin(final, href)))
+            (svgs if href.lower().split("?")[0].endswith(".svg") else cands).append(("site", urllib.parse.urljoin(final, href)))
         cands.append(("site", urllib.parse.urljoin(final, "/apple-touch-icon.png")))
+        svgs += [("site", urllib.parse.urljoin(final, src)) for src in p.logos]
         break
     cands.append(("site", f"https://{host}/apple-touch-icon.png"))
     cands.append(("site", f"https://www.{host}/apple-touch-icon.png"))
-    for src, url in cands[:7]:
+    # 1. icônes bitmap du site d'au moins 48 px ; 2. icônes et logos SVG du site (rendus en 256 px)
+    for src, url in cands[:7] + svgs[:5]:
         try:
             data, _ = get(url)
         except Exception:
             continue
         im = load_image(data)
-        if im and min(im.size) >= 48 and not plain(im):
-            return src, url, im
+        if im and not plain(im):
+            if min(im.size) >= 48:
+                return src, url, im
+            if small is None and min(im.size) >= 16:
+                small = (src, url, im)
     # À défaut : l'icône relevée sur ce domaine précis par Google, son service d'images, puis DuckDuckGo
     # (jamais l'icône générique : chaque service est comparé à sa réponse pour un domaine qui n'existe pas)
     for src, tpl in PROVIDERS:
@@ -197,9 +218,15 @@ def fetch_one(tk, name, sym, host, gdef):
             if gdef.get(src) and hashlib.sha1(data).hexdigest() == gdef[src]:
                 break
             im = load_image(data)
-            if im and min(im.size) >= 32 and not plain(im):
-                return src, tpl.format(d=host), im
+            if im and not plain(im):
+                if min(im.size) >= 32:
+                    return src, tpl.format(d=host), im
+                if small is None and min(im.size) >= 16:
+                    small = (src, tpl.format(d=host), im)
             break
+    # Dernier recours : la petite icône (16 px) du site ou d'un service, plutôt que rien
+    if small:
+        return small
     return None, None, None
 
 

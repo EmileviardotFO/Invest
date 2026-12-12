@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pillow yfinance
+      - run: pip install pillow yfinance cairosvg
       - name: Logos
         run: python scripts/fetch_logos.py ${{ inputs.force && '--force' || '' }}
       - name: Données de l'app
