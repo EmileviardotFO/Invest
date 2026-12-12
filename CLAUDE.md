@@ -218,7 +218,10 @@ jour même). Voir `ios/README.md` (installation, onglets, import du portefeuille
   Portefeuille (dernier état, 2026-12-12) : mise en page RECOPIÉE de Trade Republic aux couleurs de la charte — nom du compte,
   valeur et variation de la période, périodes en texte 1J 1S 1M 6M YTD 1A Max (Max par défaut), courbe seule (verte en gain,
   rouge en perte) avec pointillés au point de départ, tuiles Investi / Plus-value / Revenus, sections Investissements, Fonds
-  communs de placement, Crypto, Obligations (en bas) ; chaque ligne : logo 30 px, nom, valeur, gain de la période à droite
+  communs de placement, Crypto, Obligations (en bas) — remplacées le même jour par « Actions et ETF », « PEA », « Crypto »,
+  « Obligations » ; ETF et fonds : vignette NOIRE harmonisée avec un libellé court (champ `short` de `data/instruments.json`,
+  sinon déduit du nom par `Line.fundLabel`), pas de logo d'émetteur (`LineIcon`) ; logos 26 px, textes 13/11 ;
+  chaque ligne : nom, valeur, gain de la période à droite
   (calculé avec `PHPoint.parts`) ; filtre discret « Tout ⌄ » gris en haut à droite ; textes un cran plus petits partout.
   Style « plateforme » retenu le 2026-12-12 (canevas, page « Nouvelle interface »), AUX COULEURS DE LA CHARTE : lignes
   flottantes sans carte (logo carré 42 px, nom, quantité en étiquette « ×… » puis valeur, écart ▲ ▼ à droite), pastilles de

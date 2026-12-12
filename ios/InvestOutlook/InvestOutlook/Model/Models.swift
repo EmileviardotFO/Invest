@@ -125,6 +125,7 @@ struct Instrument {
     var refDate: String?
     var refSrc: String?
     var logo: String? = nil
+    var short: String? = nil
 }
 
 struct Bond {
@@ -207,7 +208,8 @@ struct Core {
         for (isin, i) in j["instruments"].obj {
             instruments[isin] = Instrument(ticker: i["ticker"].str, name: i["name"].str ?? isin, kind: i["kind"].str ?? "",
                                            expo: i["expo"].str ?? "", ccy: i["ccy"].str ?? "EUR", ref: i["ref"].dbl,
-                                           refDate: i["ref_date"].str, refSrc: i["ref_src"].str, logo: i["logo"].str)
+                                           refDate: i["ref_date"].str, refSrc: i["ref_src"].str, logo: i["logo"].str,
+                                    short: i["short"].str)
         }
         for (isin, b) in j["bonds"].obj {
             bonds[isin] = Bond(name: b["name"].str ?? isin, ccy: b["ccy"].str ?? "EUR", maturity: b["maturity"].str ?? "",

@@ -64,6 +64,19 @@ struct Line: Identifiable {
     var income: Double = 0
     var first: String = ""
     var bondPct: Double? = nil
+    var short: String? = nil
+
+    /// ETF et fonds : vignette noire harmonisée avec un libellé court (« S&P 500 »), pas de logo d'émetteur.
+    var isFund: Bool { kind == "ETF" || kind == "Fonds" }
+    var fundLabel: String {
+        if let s = short, !s.isEmpty { return s }
+        let n = label.uppercased()
+        for (k, v) in [("S&P 500", "S&P 500"), ("NASDAQ", "NASDAQ"), ("SEMICONDUCTOR", "SEMI"), ("WORLD", "MONDE"), ("MONDE", "MONDE"),
+                       ("EUROPE", "EUROPE"), ("FRANCE", "FRANCE"), ("EMERGING", "ÉMERGENTS"), ("BIG DATA", "IA"), ("DIVIDEND", "DIV")] where n.contains(k) {
+            return v
+        }
+        return String(label.split(separator: " ").prefix(2).joined(separator: " ")).uppercased()
+    }
 
     var pl: Double? { cost.map { value - $0 } }
     var plPct: Double? {
@@ -274,7 +287,7 @@ enum PortfolioIO {
             return Line(isin: p.isin, label: I?.name ?? B?.name ?? p.name, kind: kind, expo: I?.expo ?? "", acct: p.acct,
                         ticker: ticker, q: p.q, value: value, cost: cost, src: src, estimated: est,
                         logoKey: B?.logo ?? I?.logo ?? I?.ticker ?? p.isin, transfer: p.transfer, costFromTransfer: fromTransfer,
-                        income: inc[p.isin] ?? 0, first: p.first, bondPct: pct)
+                        income: inc[p.isin] ?? 0, first: p.first, bondPct: pct, short: I?.short)
         }.sorted { $0.value > $1.value }
     }
 }

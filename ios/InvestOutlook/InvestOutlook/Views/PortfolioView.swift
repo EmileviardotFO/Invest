@@ -54,10 +54,10 @@ struct PortfolioView: View {
         let cats = Self.cats.filter { held.contains($0.id) }
         let shown = lines.filter { sel.isEmpty || sel.contains($0.pocket) }
         let byValue: ([Line]) -> [Line] = { list in list.sorted { a, b in store.liveValue(a) > store.liveValue(b) } }
-        let funds = byValue(shown.filter { $0.kind == "Fonds" })
-        let crypto = byValue(shown.filter { $0.pocket == "crypto" })
-        let bonds = byValue(shown.filter(\.isBond))
-        let invest = byValue(shown.filter { !$0.isBond && $0.pocket != "crypto" && $0.kind != "Fonds" })
+        let pea = byValue(shown.filter(\.isPEA))
+        let crypto = byValue(shown.filter { $0.pocket == "crypto" && !$0.isPEA })
+        let bonds = byValue(shown.filter { $0.isBond && !$0.isPEA })
+        let invest = byValue(shown.filter { !$0.isBond && !$0.isPEA && $0.pocket != "crypto" })
         let title = sel.isEmpty ? "Portefeuille" : cats.filter { sel.contains($0.id) }.map(\.label).joined(separator: " · ")
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
@@ -71,8 +71,8 @@ struct PortfolioView: View {
                     }
                     PortfolioHeader(lines: shown, only: sel.isEmpty ? nil : Set(shown.map(\.isin)), span: $span)
                     tiles(shown)
-                    section("Investissements", invest)
-                    section("Fonds communs de placement", funds)
+                    section("Actions et ETF", invest)
+                    section("PEA", pea)
                     section("Crypto", crypto)
                     section("Obligations", bonds)
                     footer(lines)
@@ -157,7 +157,13 @@ struct PortfolioView: View {
     func section(_ title: String, _ lines: [Line]) -> some View {
         if !lines.isEmpty {
             VStack(alignment: .leading, spacing: 0) {
-                Text(title).font(.system(size: 15, weight: .semibold)).foregroundStyle(Color.ink).padding(.bottom, 4)
+                HStack(alignment: .firstTextBaseline) {
+                    Text(title).font(.system(size: 13, weight: .semibold)).foregroundStyle(Color.ink)
+                    Spacer()
+                    Text(Fmt.money(lines.reduce(0) { $0 + store.liveValue($1) }, "EUR"))
+                        .font(.system(size: 11).monospacedDigit()).foregroundStyle(Color.sec)
+                }
+                .padding(.bottom, 2)
                 ForEach(lines) { l in
                     NavigationLink(value: Route.product(l.isin)) { PositionRow(line: l, gain: gain(l)) }
                         .buttonStyle(.plain)
@@ -260,7 +266,7 @@ struct PortfolioHeader: View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
                 Text(Fmt.money(shown, "EUR"))
-                    .font(.system(size: 26, weight: .bold).monospacedDigit())
+                    .font(.system(size: 22, weight: .bold).monospacedDigit())
                     .foregroundStyle(Color.ink)
                     .contentTransition(.numericText(value: shown))
                     .animation(.snappy, value: shown)
@@ -268,7 +274,7 @@ struct PortfolioHeader: View {
                     Text(Fmt.date(Fmt.isoDay.string(from: p.d))).font(.caption).foregroundStyle(Color.sec)
                 } else if let pct = s.pct {
                     Text((up ? "▲ " : "▼ ") + Fmt.num(abs(pct), 2) + " %")
-                        .font(.system(size: 13, weight: .semibold).monospacedDigit()).foregroundStyle(col)
+                        .font(.system(size: 12, weight: .semibold).monospacedDigit()).foregroundStyle(col)
                 }
             }
             HStack(spacing: 0) {
@@ -276,7 +282,7 @@ struct PortfolioHeader: View {
                     Button {
                         withAnimation(.easeInOut(duration: 0.3)) { span = p; selected = nil }
                     } label: {
-                        Text(p).font(.system(size: 13, weight: span == p ? .bold : .medium))
+                        Text(p).font(.system(size: 12, weight: span == p ? .bold : .medium))
                             .foregroundStyle(span == p ? Color.ink : Color.sec)
                             .frame(maxWidth: .infinity)
                     }
@@ -315,14 +321,15 @@ struct PortfolioHeader: View {
                         .font(.caption).foregroundStyle(Color.sec)
                 }
             }
-            .frame(height: 180)
+            .frame(height: 160)
         }
     }
 }
 
 // MARK: - Ligne
 
-/// Ligne fine : logo, nom, valeur ; à droite le gain de la période choisie (▲ vert / ▼ rouge).
+/// Ligne fine : vignette (logo de la société, ou vignette noire « S&P 500 » pour un ETF ou un fonds), nom, valeur ;
+/// à droite le gain de la période choisie (▲ vert / ▼ rouge).
 struct PositionRow: View {
     @EnvironmentObject var store: Store
     var line: Line
@@ -330,24 +337,50 @@ struct PositionRow: View {
 
     var body: some View {
         let v = store.liveValue(line)
-        HStack(spacing: 12) {
-            Logo(item: Item(tk: line.logoKey, name: line.label, sym: ""), size: 30)
-            VStack(alignment: .leading, spacing: 1) {
-                Text(line.label).font(.system(size: 14, weight: .semibold)).foregroundStyle(Color.ink).lineLimit(1)
-                Text(Fmt.money(v, "EUR")).font(.system(size: 12).monospacedDigit()).foregroundStyle(Color.sec)
+        HStack(spacing: 10) {
+            LineIcon(line: line, size: 26)
+            VStack(alignment: .leading, spacing: 0) {
+                Text(line.label).font(.system(size: 13, weight: .medium)).foregroundStyle(Color.ink).lineLimit(1)
+                Text(Fmt.money(v, "EUR")).font(.system(size: 11).monospacedDigit()).foregroundStyle(Color.sec)
                     .contentTransition(.numericText(value: v))
             }
             Spacer(minLength: 8)
             if let g = gain {
                 Text(Fmt.arrowEuros(g))
-                    .font(.system(size: 13, weight: .semibold).monospacedDigit())
+                    .font(.system(size: 12, weight: .semibold).monospacedDigit())
                     .foregroundStyle(Fmt.color(g))
                     .contentTransition(.numericText(value: g))
             } else {
-                Text("–").font(.caption).foregroundStyle(Color.sec)
+                Text("–").font(.caption2).foregroundStyle(Color.sec)
             }
         }
-        .padding(.vertical, 7)
+        .padding(.vertical, 6)
         .contentShape(Rectangle())
+    }
+}
+
+/// Vignette d'une ligne du portefeuille : ETF et fonds harmonisés (carré noir, libellé court en blanc),
+/// sinon logo vérifié de la société ou de l'émetteur.
+struct LineIcon: View {
+    var line: Line
+    var size: CGFloat = 26
+
+    var body: some View {
+        if line.isFund {
+            RoundedRectangle(cornerRadius: size * 0.22, style: .continuous)
+                .fill(Color.black)
+                .frame(width: size, height: size)
+                .overlay(
+                    Text(line.fundLabel)
+                        .font(.system(size: size * 0.24, weight: .heavy))
+                        .foregroundStyle(.white)
+                        .multilineTextAlignment(.center)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.5)
+                        .padding(size * 0.08)
+                )
+        } else {
+            Logo(item: Item(tk: line.logoKey, name: line.label, sym: ""), size: size)
+        }
     }
 }

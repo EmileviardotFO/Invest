@@ -116,7 +116,7 @@ struct ProduitView: View {
         return ScrollView {
             VStack(alignment: .leading, spacing: 12) {
                 HStack(spacing: 12) {
-                    Logo(item: Item(tk: l.logoKey, name: l.label, sym: ""), size: 54)
+                    LineIcon(line: l, size: 44)
                     VStack(alignment: .leading, spacing: 2) {
                         Text(l.label).font(.system(size: 22, weight: .heavy)).foregroundStyle(Color.ink)
                             .fixedSize(horizontal: false, vertical: true)
