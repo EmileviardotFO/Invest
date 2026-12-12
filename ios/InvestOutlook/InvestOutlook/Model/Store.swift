@@ -321,7 +321,10 @@ final class Store: ObservableObject {
         guard let r = try? await GitHubSync.get("transactions-placements.csv", token: t),
               let text = String(data: r.data, encoding: .utf8),
               let p = try? PortfolioIO.importTR(text) else { return }
-        if p.tx.count != portfolio?.tx.count || p.meta.to != portfolio?.meta.to {
+        // Une ligne complétée après coup (prix de revient d'un transfert repris d'un relevé officiel) ne change ni le
+        // nombre de lignes ni la dernière date : on compare aussi la somme des montants et des quantités.
+        func sig(_ f: PortfolioFile?) -> Double { (f?.tx ?? []).reduce(0) { $0 + $1.amt + $1.q } }
+        if p.tx.count != portfolio?.tx.count || p.meta.to != portfolio?.meta.to || abs(sig(p) - sig(portfolio)) > 0.001 {
             PortfolioIO.save(p)
             portfolio = p
             await buildHistory(force: true)

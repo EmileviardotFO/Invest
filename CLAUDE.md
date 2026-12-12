@@ -225,6 +225,11 @@ jour même). Voir `ios/README.md` (installation, onglets, import du portefeuille
   puis une carte par poche (Obligations, PEA, ETF, Crypto, Actions) dépliable, lignes avec logo, nom complet, plus-value € et %.
   Historique recalculé dans le téléphone (`Model/PortfolioHistory.swift`) : quantités du jour × clôtures Yahoo, change du jour ;
   obligations au prix payé puis à l'estimation ; lignes transférées sans prix (PEA) : prix de revient = cours au jour du transfert.
+  Quand un relevé officiel de l'ancien teneur de compte donne le prix de revient d'une ligne transférée, on le reporte dans la
+  colonne `amount` (négatif, `price` laissé vide) de sa ligne `FREE_RECEIPT` de `transactions-placements.csv` (dépôt privé) :
+  la ligne est alors traitée comme un achat à ce coût et la mention « cours au jour du transfert » disparaît. Relevés et
+  détail du calcul dans le dossier `pea/` du dépôt privé (jamais ici). `Store.syncTransactions` recharge aussi quand seuls
+  des montants ont changé (signature = somme des montants et des quantités).
   Fiche produit (`Views/ProduitView.swift`, route `.product(ISIN)`) : prix moyen tracé sur la courbe, achats en points, revenus nets,
   rendement actuariel et prochain coupon pour une obligation. Logos : champ `logo` de `data/instruments.json` (sinon ticker, sinon ISIN).
   Valeurs sans fichier de graphique (sociétés du fichier, fonds) : cours et historique lus chez Yahoo depuis le téléphone
