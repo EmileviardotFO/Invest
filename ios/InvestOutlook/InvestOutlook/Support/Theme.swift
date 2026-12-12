@@ -75,6 +75,18 @@ enum Fmt {
         return (x >= 0 ? "+" : "−") + num(abs(x), d) + " €"
     }
 
+    /// Quantité courte pour l'étiquette « ×… » (jusqu'à 6 décimales, sans zéros inutiles).
+    static func qtyShort(_ l: Line) -> String {
+        let q = l.q
+        if l.isBond { return num(q, 0) + (l.isin.hasPrefix("US") ? " $" : " €") }
+        let f = NumberFormatter()
+        f.locale = Locale(identifier: "fr_FR")
+        f.numberStyle = .decimal
+        f.minimumFractionDigits = 0
+        f.maximumFractionDigits = q < 1 ? 6 : (q < 100 ? 4 : 0)
+        return f.string(from: NSNumber(value: q)) ?? num(q, 2)
+    }
+
     /// Quantité détenue, dans l'unité de la ligne.
     static func quantity(_ l: Line) -> String {
         let q = l.q

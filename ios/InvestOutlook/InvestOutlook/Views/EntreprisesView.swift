@@ -46,15 +46,20 @@ struct EntreprisesView: View {
 
     var body: some View {
         NavigationStack(path: $store.pathCos) {
-            List {
-                if !q.isEmpty {
-                    let res = SearchIndex.search(q, store: store, limit: 60)
-                    Section("\(res.count) résultat\(res.count > 1 ? "s" : "")") {
-                        ForEach(res) { it in
-                            NavigationLink(value: Route.value(it.tk)) { ValueRow(it.tk, sub: [it.sym, store.sectorName(it.cat), it.pays].filter { !$0.isEmpty }.joined(separator: " · ")) }
+            Group {
+            if !q.isEmpty {
+                ScrollView {
+                    SearchResults(items: SearchIndex.search(q, store: store, limit: 60), query: q) { it in
+                        NavigationLink(value: Route.value(it.tk)) {
+                            ValueRow(it.tk, sub: [it.sym, store.sectorName(it.cat), it.pays].filter { !$0.isEmpty }.joined(separator: " · "))
                         }
+                        .buttonStyle(.plain)
                     }
-                } else {
+                    .padding(.horizontal, 18)
+                }
+            } else {
+            List {
+                Group {
                     Section {
                         ScrollView(.horizontal, showsIndicators: false) {
                             HStack(spacing: 6) {
@@ -96,6 +101,8 @@ struct EntreprisesView: View {
             }
             .listStyle(.insetGrouped)
             .scrollContentBackground(.hidden)
+            }
+            }
             .sandBackground()
             .searchable(text: $q, prompt: "Société, symbole, secteur, pays…")
             .navigationTitle("Entreprises")

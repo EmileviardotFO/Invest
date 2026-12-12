@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct Card<Content: View>: View {
     var tint: Color?
@@ -80,12 +81,17 @@ struct Chip: View {
 }
 
 /// Logo vérifié (docs/logos, pris sur le site officiel et contrôlé par scripts/fetch_logos.py), sinon initiales.
-/// Jamais de logo deviné ou générique.
+/// Jamais de logo deviné ou générique. Images gardées en mémoire : pas de clignotement au défilement.
+final class LogoCache {
+    static let shared = NSCache<NSString, UIImage>()
+}
+
 struct Logo: View {
     @EnvironmentObject var store: Store
     var item: Item
     var domain: String? = nil
     var size: CGFloat = 34
+    @State private var img: UIImage?
 
     var initials: String {
         String((item.sym.isEmpty ? item.name : item.sym).filter { $0.isLetter || $0.isNumber }.prefix(3)).uppercased()
@@ -99,26 +105,31 @@ struct Logo: View {
 
     var body: some View {
         ZStack {
-            RoundedRectangle(cornerRadius: size * 0.27).fill(Color.white)
-            RoundedRectangle(cornerRadius: size * 0.27).stroke(Color.rule)
-            if let url = url {
-                AsyncImage(url: url) { phase in
-                    if let img = phase.image {
-                        img.resizable().scaledToFit().padding(size * 0.1)
-                    } else {
-                        Text(initials).font(.system(size: size * 0.3, weight: .heavy)).foregroundStyle(Color.deep)
-                    }
-                }
+            RoundedRectangle(cornerRadius: size * 0.24, style: .continuous).fill(Color.white)
+            RoundedRectangle(cornerRadius: size * 0.24, style: .continuous).stroke(Color.rule.opacity(0.7), lineWidth: 0.6)
+            if let img = img ?? url.flatMap({ LogoCache.shared.object(forKey: $0.absoluteString as NSString) }) {
+                Image(uiImage: img).resizable().interpolation(.high).scaledToFit().padding(size * 0.12)
+                    .transition(.opacity)
             } else {
                 Text(initials).font(.system(size: size * 0.3, weight: .heavy)).foregroundStyle(Color.deep)
+                    .minimumScaleFactor(0.6)
             }
         }
         .frame(width: size, height: size)
-        .clipShape(RoundedRectangle(cornerRadius: size * 0.27))
+        .task(id: url) { await load() }
+    }
+
+    func load() async {
+        guard let url = url else { return }
+        let key = url.absoluteString as NSString
+        if let c = LogoCache.shared.object(forKey: key) { img = c; return }
+        guard let (data, resp) = try? await URLSession.shared.data(from: url),
+              (resp as? HTTPURLResponse)?.statusCode == 200, let ui = UIImage(data: data) else { return }
+        LogoCache.shared.setObject(ui, forKey: key)
+        withAnimation(.easeOut(duration: 0.25)) { img = ui }
     }
 }
 
-/// Ligne d'une valeur (logo, nom, sous-titre, cours, variation ou contenu à droite).
 struct ValueRow<Trailing: View>: View {
     @EnvironmentObject var store: Store
     var tk: String
@@ -136,7 +147,7 @@ struct ValueRow<Trailing: View>: View {
     var body: some View {
         let it = store.item(tk)
         HStack(spacing: 11) {
-            Logo(item: it, domain: store.quote(tk)?.web)
+            Logo(item: it, domain: store.quote(tk)?.web, size: 40)
             VStack(alignment: .leading, spacing: 2) {
                 Text(it.name).font(.system(size: 15, weight: .semibold)).foregroundStyle(Color.ink).lineLimit(1)
                 HStack(spacing: 4) {

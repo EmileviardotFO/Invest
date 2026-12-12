@@ -9,7 +9,18 @@ struct PHPoint: Identifiable {
     var d: Date
     var v: Double
     var inv: Double
+    /// Valeur et prix de revient de chaque ligne (ISIN) ce jour-là, pour la courbe d'une sélection
+    var parts: [String: Double] = [:]
+    var partsInv: [String: Double] = [:]
     var pl: Double { v - inv }
+
+    /// Point restreint à une sélection de lignes (nil : tout le portefeuille, liquidités comprises).
+    func only(_ isins: Set<String>?) -> PHPoint {
+        guard let s = isins else { return self }
+        var v = 0.0, inv = 0.0
+        for k in s { v += parts[k] ?? 0; inv += partsInv[k] ?? 0 }
+        return PHPoint(d: d, v: v, inv: inv)
+    }
 }
 
 struct PortfolioHistoryResult {
@@ -145,18 +156,24 @@ enum PortfolioHistory {
             }
             var v = max(0, cash)
             var inv = max(0, cashCost)
+            var parts: [String: Double] = [:]
+            var partsInv: [String: Double] = [:]
             for (isin, qq) in q where qq > 1e-9 {
                 let c = cost[isin] ?? 0
-                inv += c
+                var lv: Double
                 if let p = lastPx[isin] {
-                    v += qq * p
+                    lv = qq * p
                 } else if let u = unit[isin], !isBond(isin) || key == today {
-                    v += qq * u
+                    lv = qq * u
                 } else {
-                    v += c
+                    lv = c
                 }
+                inv += c
+                v += lv
+                parts[isin] = lv
+                partsInv[isin] = c
             }
-            if inv > 0 || v > 0 { out.points.append(PHPoint(d: day, v: v, inv: inv)) }
+            if inv > 0 || v > 0 { out.points.append(PHPoint(d: day, v: v, inv: inv, parts: parts, partsInv: partsInv)) }
             guard let next = Calendar.current.date(byAdding: .day, value: 1, to: day) else { break }
             day = next
         }

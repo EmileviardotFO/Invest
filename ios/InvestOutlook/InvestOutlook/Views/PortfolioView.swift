@@ -2,58 +2,86 @@ import SwiftUI
 import Charts
 import UniformTypeIdentifiers
 
-/// Portefeuille (proposition B retenue le 2026-12-09) : carte de tête avec la valeur en direct et la courbe
-/// depuis le départ (valeur et montant investi), puis une carte par poche, dépliable, avec logos et plus-values.
+/// Portefeuille, style « plateforme » retenu le 2026-12-12 (couleurs de la charte) : en-tête flottant avec la valeur
+/// et la courbe, pastilles de filtre (Tout par défaut, une ou plusieurs catégories détenues), liste « Investissements »
+/// en lignes flottantes, obligations toujours en bas, écart depuis l'achat ou du jour au choix.
 struct PortfolioView: View {
     @EnvironmentObject var store: Store
     @State private var importing = false
     @State private var error: String?
     @State private var confirmWipe = false
-    @State private var closed: Set<String> = []
+    @State private var sel: Set<String> = []
+    @State private var mode = "achat"
 
-    struct Pocket: Identifiable {
-        var id: String
-        var title: String
-        var icon: String
-        var tint: Color
-        var lines: [Line]
-    }
-
-    static let pocketDefs: [(id: String, title: String, icon: String, tint: Color)] = [
-        ("oblig", "Obligations", "doc.text.fill", Color(hex: 0x6b5b95)),
-        ("pea", "Mon PEA", "shield.lefthalf.filled", Color.deep),
-        ("etf", "Mes ETF", "chart.bar.fill", Color(hex: 0x2f7d6d)),
-        ("crypto", "Crypto", "bitcoinsign", Color(hex: 0xd4892a)),
-        ("actions", "Mes actions", "chart.line.uptrend.xyaxis", Color(hex: 0x4a6fa5)),
+    static let cats: [(id: String, label: String)] = [
+        ("etf", "ETF"), ("actions", "Actions"), ("pea", "PEA"), ("crypto", "Crypto"), ("oblig", "Obligations"),
     ]
-
-    func pockets(_ lines: [Line]) -> [Pocket] {
-        Self.pocketDefs.map { d in Pocket(id: d.id, title: d.title, icon: d.icon, tint: d.tint, lines: lines.filter { $0.pocket == d.id }) }
-            .filter { !$0.lines.isEmpty }
-            .sorted { a, b in
-                a.lines.reduce(0) { $0 + store.liveValue($1) } > b.lines.reduce(0) { $0 + store.liveValue($1) }
-            }
-    }
-
-    func binding(_ id: String) -> Binding<Bool> {
-        Binding(get: { !closed.contains(id) }, set: { if $0 { closed.remove(id) } else { closed.insert(id) } })
-    }
 
     var body: some View {
         let lines = store.lines
+        let held = Set(lines.map(\.pocket))
+        let cats = Self.cats.filter { held.contains($0.id) }
+        let shown = lines.filter { sel.isEmpty || sel.contains($0.pocket) }
+        let main = shown.filter { !$0.isBond }.sorted { store.liveValue($0) > store.liveValue($1) }
+        let bonds = shown.filter(\.isBond).sorted { store.liveValue($0) > store.liveValue($1) }
         ScrollView {
-            VStack(spacing: 12) {
+            VStack(alignment: .leading, spacing: 16) {
                 if store.portfolio == nil {
                     importCard
                 } else {
-                    PortfolioHeader(lines: lines)
-                    ForEach(pockets(lines)) { p in
-                        PocketCard(pocket: p, open: binding(p.id))
+                    PortfolioHeader(lines: shown, only: sel.isEmpty ? nil : Set(shown.map(\.isin)),
+                                    title: sel.isEmpty ? "Mon portefeuille" : cats.filter { sel.contains($0.id) }.map(\.label).joined(separator: " · "))
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            Button { withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) { sel = [] } } label: { Chip(text: "Tout", on: sel.isEmpty) }
+                            ForEach(cats, id: \.id) { c in
+                                Button {
+                                    withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) {
+                                        if sel.contains(c.id) { sel.remove(c.id) } else { sel.insert(c.id) }
+                                    }
+                                } label: { Chip(text: c.label, on: sel.contains(c.id)) }
+                            }
+                        }
+                        .buttonStyle(.plain)
+                    }
+                    HStack(alignment: .firstTextBaseline) {
+                        Text("Investissements").font(.system(size: 22, weight: .heavy)).foregroundStyle(Color.ink)
+                        Spacer()
+                        Menu {
+                            Picker("Écart", selection: $mode) {
+                                Text("Depuis l'achat").tag("achat")
+                                Text("Aujourd'hui").tag("jour")
+                            }
+                        } label: {
+                            HStack(spacing: 4) {
+                                Text(mode == "achat" ? "Depuis l'achat" : "Aujourd'hui")
+                                Image(systemName: "chevron.down").font(.caption.bold())
+                            }
+                            .font(.subheadline.bold()).foregroundStyle(Color.deep)
+                        }
+                    }
+                    LazyVStack(alignment: .leading, spacing: 0) {
+                        ForEach(main) { l in
+                            NavigationLink(value: Route.product(l.isin)) { PositionRow(line: l, mode: mode) }
+                                .buttonStyle(.plain)
+                                .transition(.opacity.combined(with: .offset(y: 10)))
+                        }
+                        if !bonds.isEmpty {
+                            if !main.isEmpty {
+                                Text("Obligations").font(.caption.bold()).textCase(.uppercase).tracking(0.8)
+                                    .foregroundStyle(Color.sec).padding(.top, 14).padding(.bottom, 2)
+                            }
+                            ForEach(bonds) { l in
+                                NavigationLink(value: Route.product(l.isin)) { PositionRow(line: l, mode: mode) }
+                                    .buttonStyle(.plain)
+                                    .transition(.opacity.combined(with: .offset(y: 10)))
+                            }
+                        }
                     }
                     footer(lines)
                 }
             }
-            .padding(.horizontal, 14).padding(.bottom, 24)
+            .padding(.horizontal, 18).padding(.bottom, 24)
         }
         .refreshable {
             await store.syncTransactions()
@@ -95,14 +123,12 @@ struct PortfolioView: View {
     func footer(_ lines: [Line]) -> some View {
         let income = lines.reduce(0) { $0 + $1.income }
         let transfers = lines.filter { $0.costFromTransfer }
-        return Card {
+        return VStack(alignment: .leading, spacing: 8) {
+            Divider().overlay(Color.rule)
             HStack {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("Coupons et dividendes reçus").font(.caption).foregroundStyle(Color.sec)
-                    Text(Fmt.signedEuros(income)).font(.system(size: 17, weight: .bold).monospacedDigit()).foregroundStyle(Fmt.color(income))
-                }
+                Text("Coupons et dividendes reçus (nets)").font(.caption).foregroundStyle(Color.sec)
                 Spacer()
-                Text("nets d'impôt retenu").font(.caption2).foregroundStyle(Color.sec)
+                Text(Fmt.signedEuros(income)).font(.subheadline.bold().monospacedDigit()).foregroundStyle(Fmt.color(income))
             }
             if !transfers.isEmpty {
                 Text("* Lignes reçues par transfert (\(transfers.map(\.label).joined(separator: ", "))) : Trade Republic ne donne pas leur prix d'achat, le prix de revient retenu est le cours au jour du transfert.")
@@ -117,9 +143,10 @@ struct PortfolioView: View {
                 Spacer()
                 Button(role: .destructive) { confirmWipe = true } label: { Label("Effacer", systemImage: "trash") }
             }
-            .font(.subheadline)
+            .font(.footnote)
             if let e = error { Text(e).font(.caption).foregroundStyle(Color.down) }
         }
+        .padding(.top, 8)
     }
 }
 
@@ -128,6 +155,9 @@ struct PortfolioView: View {
 struct PortfolioHeader: View {
     @EnvironmentObject var store: Store
     var lines: [Line]
+    /// Lignes retenues par le filtre (nil : tout le portefeuille)
+    var only: Set<String>? = nil
+    var title = "Mon portefeuille"
     @State private var span = "Départ"
     @State private var selected: Date?
     @State private var appeared = false
@@ -153,7 +183,7 @@ struct PortfolioHeader: View {
 
     /// Historique, dont le dernier point est remplacé par la valeur en direct.
     func withNow(value: Double, invested: Double) -> [PHPoint] {
-        var all = store.history.points
+        var all = store.history.points.map { $0.only(only) }
         if let last = all.last, Calendar.current.isDateInToday(last.d) { all.removeLast() }
         if !all.isEmpty { all.append(PHPoint(d: Date(), v: value, inv: invested)) }
         return all
@@ -182,9 +212,9 @@ struct PortfolioHeader: View {
         let hi = pts.map { max($0.v, $0.inv) }.max() ?? 1
         let shown = point?.v ?? value
 
-        Card {
+        VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Eyebrow(text: "Mon portefeuille")
+                Eyebrow(text: title)
                 Spacer()
                 if let t = store.liveAt {
                     Circle().fill(Color.up).frame(width: 7, height: 7)
@@ -281,99 +311,50 @@ struct PortfolioHeader: View {
     }
 }
 
-// MARK: - Poches
+// MARK: - Ligne flottante
 
-struct PocketCard: View {
-    @EnvironmentObject var store: Store
-    var pocket: PortfolioView.Pocket
-    @Binding var open: Bool
-
-    var body: some View {
-        let total = pocket.lines.reduce(0) { $0 + store.liveValue($1) }
-        let costed = pocket.lines.filter { $0.cost != nil }
-        let inv = costed.reduce(0) { $0 + ($1.cost ?? 0) }
-        let pl = costed.reduce(0) { $0 + store.liveValue($1) } - inv
-        VStack(spacing: 0) {
-            Button {
-                withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) { open.toggle() }
-            } label: {
-                HStack(spacing: 11) {
-                    RoundedRectangle(cornerRadius: 9, style: .continuous).fill(pocket.tint)
-                        .frame(width: 32, height: 32)
-                        .overlay(Image(systemName: pocket.icon).font(.system(size: 15, weight: .bold)).foregroundStyle(.white))
-                    VStack(alignment: .leading, spacing: 1) {
-                        Text(pocket.title).font(.system(size: 17, weight: .bold)).foregroundStyle(Color.ink)
-                        Text("\(pocket.lines.count) ligne\(pocket.lines.count > 1 ? "s" : "")").font(.caption).foregroundStyle(Color.sec)
-                    }
-                    Spacer()
-                    VStack(alignment: .trailing, spacing: 1) {
-                        Text(Fmt.euros(total)).font(.system(size: 16, weight: .bold).monospacedDigit()).foregroundStyle(Color.ink)
-                            .contentTransition(.numericText(value: total))
-                        if inv > 0 {
-                            Text(Fmt.signedEuros(pl, 0) + " · " + Fmt.pct(pl / inv * 100))
-                                .font(.caption.bold().monospacedDigit()).foregroundStyle(Fmt.color(pl))
-                        }
-                    }
-                    Image(systemName: "chevron.down").font(.caption.bold()).foregroundStyle(Color.sec)
-                        .rotationEffect(.degrees(open ? 0 : -90))
-                }
-                .contentShape(Rectangle())
-            }
-            .buttonStyle(.plain)
-            if open {
-                VStack(spacing: 0) {
-                    ForEach(pocket.lines) { l in
-                        Divider().overlay(Color.rule).padding(.leading, 43)
-                        NavigationLink(value: Route.product(l.isin)) { PositionRow(line: l) }
-                            .buttonStyle(.plain)
-                    }
-                }
-                .padding(.top, 6)
-                .transition(.opacity.combined(with: .move(edge: .top)))
-            }
-        }
-        .padding(14)
-        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Color.cardBg))
-        .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Color.rule, lineWidth: 1))
-        .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
-    }
-}
-
+/// Ligne « plateforme » : logo carré, nom, quantité en étiquette puis valeur ; écart à droite (▲ ▼).
 struct PositionRow: View {
     @EnvironmentObject var store: Store
     var line: Line
+    var mode: String = "achat"
 
     var body: some View {
         let v = store.liveValue(line)
-        let pl = line.cost.map { v - $0 }
-        let plPct: Double? = line.cost.flatMap { $0 > 0 ? (v - $0) / $0 * 100 : nil }
-        let day = line.ticker.flatMap { store.live[$0]?.change }
-        HStack(spacing: 11) {
-            Logo(item: Item(tk: line.logoKey, name: line.label, sym: ""), size: 36)
-            VStack(alignment: .leading, spacing: 2) {
-                Text(line.label).font(.system(size: 15, weight: .semibold)).foregroundStyle(Color.ink)
-                    .lineLimit(2).multilineTextAlignment(.leading).fixedSize(horizontal: false, vertical: true)
-                Text(Fmt.quantity(line) + (line.isPEA ? " · PEA" : ""))
-                    .font(.caption).foregroundStyle(Color.sec).lineLimit(1)
+        let delta: Double? = mode == "achat" ? line.cost.map { v - $0 } : store.dayChangeEUR(line)
+        let pct: Double? = mode == "achat"
+            ? line.cost.flatMap { $0 > 0 ? (v - $0) / $0 * 100 : nil }
+            : line.ticker.flatMap { store.live[$0]?.change }
+        HStack(spacing: 14) {
+            Logo(item: Item(tk: line.logoKey, name: line.label, sym: ""), size: 42)
+            VStack(alignment: .leading, spacing: 5) {
+                Text(line.label).font(.system(size: 15, weight: .bold)).foregroundStyle(Color.ink).lineLimit(1)
+                HStack(spacing: 8) {
+                    Text("×" + Fmt.qtyShort(line))
+                        .font(.system(size: 12, weight: .semibold).monospacedDigit()).foregroundStyle(Color.sec)
+                        .padding(.horizontal, 6).padding(.vertical, 2)
+                        .background(RoundedRectangle(cornerRadius: 5).fill(Color.deep.opacity(0.07)))
+                    Text(Fmt.money(v, "EUR")).font(.system(size: 14, weight: .bold).monospacedDigit()).foregroundStyle(Color.ink)
+                        .contentTransition(.numericText(value: v))
+                        .animation(.snappy, value: v)
+                }
             }
-            Spacer(minLength: 6)
-            VStack(alignment: .trailing, spacing: 2) {
-                Text(Fmt.money(v, "EUR")).font(.system(size: 15, weight: .bold).monospacedDigit()).foregroundStyle(Color.ink)
-                    .contentTransition(.numericText(value: v))
-                    .animation(.snappy, value: v)
-                if let pl = pl {
-                    Text(Fmt.signedEuros(pl) + " · " + Fmt.pct(plPct) + (line.costFromTransfer ? "*" : ""))
-                        .font(.caption.bold().monospacedDigit()).foregroundStyle(Fmt.color(pl))
+            Spacer(minLength: 8)
+            VStack(alignment: .trailing, spacing: 3) {
+                if let d = delta {
+                    Text((d > 0.004 ? "▲ " : d < -0.004 ? "▼ " : "") + Fmt.num(abs(d), 2) + " €" + (line.costFromTransfer && mode == "achat" ? "*" : ""))
+                        .font(.system(size: 15, weight: .bold).monospacedDigit())
+                        .foregroundStyle(d > 0.004 ? Color.up : d < -0.004 ? Color.down : Color.sec)
+                        .contentTransition(.numericText(value: d))
+                    if let p = pct {
+                        Text(Fmt.pct(p)).font(.caption.monospacedDigit()).foregroundStyle(Color.sec)
+                    }
                 } else {
-                    Text("prix de revient inconnu").font(.caption2).foregroundStyle(Color.sec)
-                }
-                if let d = day {
-                    Text("aujourd'hui " + Fmt.pct(d)).font(.caption2.monospacedDigit()).foregroundStyle(Fmt.color(d))
+                    Text(mode == "achat" ? "prix d'achat inconnu" : "–").font(.caption).foregroundStyle(Color.sec)
                 }
             }
-            Image(systemName: "chevron.right").font(.caption2.bold()).foregroundStyle(Color.rule)
         }
-        .padding(.vertical, 9)
+        .padding(.vertical, 10)
         .contentShape(Rectangle())
     }
 }

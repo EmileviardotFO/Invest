@@ -215,7 +215,12 @@ jour même). Voir `ios/README.md` (installation, onglets, import du portefeuille
   valeur). Graphiques et analyses complètes lus à la demande dans `docs/charts/` et `docs/fiches/`. On corrige le
   script, jamais le JSON. 10 ans par secteur : pas d'historique collecté (fetch_market garde 3,5 ans hebdomadaires).
 - Privé : portefeuille (export CSV Trade Republic importé dans l'app, fichier local).
-  Écran Portefeuille = proposition B retenue le 2026-12-09 (canevas claude.ai « Portefeuille — 4 propositions ») avec une COURBE :
+  Style « plateforme » retenu le 2026-12-12 (canevas, page « Nouvelle interface »), AUX COULEURS DE LA CHARTE : lignes
+  flottantes sans carte (logo carré 42 px, nom, quantité en étiquette « ×… » puis valeur, écart ▲ ▼ à droite), pastilles de
+  filtre (Tout par défaut, une ou plusieurs catégories détenues ; obligations toujours en bas), sélecteur « Depuis l'achat /
+  Aujourd'hui » ; Suivis en pastilles de listes + lignes resserrées (`FollowRow`) ; recherche animée en fondu
+  (`SearchResults`, Entreprises et ajout à une liste) ; logos gardés en mémoire (`LogoCache`).
+  Écran Portefeuille (version précédente) = proposition B retenue le 2026-12-09 (canevas claude.ai « Portefeuille — 4 propositions ») avec une COURBE :
   carte de tête (valeur en direct, plus-value latente, courbe valeur + montant investi en pointillés, périodes 1M 3M 6M 1A Départ),
   puis une carte par poche (Obligations, PEA, ETF, Crypto, Actions) dépliable, lignes avec logo, nom complet, plus-value € et %.
   Historique recalculé dans le téléphone (`Model/PortfolioHistory.swift`) : quantités du jour × clôtures Yahoo, change du jour ;
