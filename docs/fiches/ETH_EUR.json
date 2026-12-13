@@ -1,0 +1,484 @@
+{
+ "tk": "ETH-EUR",
+ "name": "Ether (ETH), réseau Ethereum",
+ "place": "crypto-actif, plateformes d'échange",
+ "cur": "EUR",
+ "date": "2026-12-13",
+ "type": "complète",
+ "cours": 1367,
+ "verdict": "attendre — couche de règlement de référence (stablecoins, actifs tokenisés) mais l'ether capte très peu de cette activité ; attendre la fin des sorties d'ETF et les jalons Glamsterdam (26 janv. 2027) et Hegotá (T1 2027)",
+ "notes": {
+  "q": 59,
+  "p": 62,
+  "v": 40,
+  "conf": "faible"
+ },
+ "eliminatoires": "Aucun déclenché (pas de dette ni d'émetteur). À surveiller : risque quantique (signatures ECDSA des comptes, BLS des validateurs) ; protection de la couche d'exécution visée au T1 2027 (Hegotá), consensus sans date ferme, sécurité complète visée à décembre 2029.",
+ "structurel": "Mixte. La chute de décembre (−25 % en cinq séances, plus bas à 1 242 $ le 5 déc., plus bas depuis janvier 2023) suit tout le marché : avis NSA du 2 déc., hausse de la Fed le 9 déc., 10 semaines de sorties d'ETF (~3,4 Md$). Mais l'effondrement des revenus de la couche 1 (REV T3 40,6 M$, −35 %), captés par les couches 2, est structurel.",
+ "these": "Couche de règlement de référence : ~54 % des stablecoins et ~50 % des actifs tokenisés. Mais l'ether ne capte presque rien de cette activité (REV 0,16 Md$/an contre 1,6 Md$ d'émission) et son offre croît de ~0,9 %/an. À 1 367 €, décote réelle sur l'historique (−70 % du sommet), mais le prix suit les flux et le bitcoin, pas l'usage.",
+ "histoire": "Livre blanc de Vitalik Buterin fin 2013 ; prévente publique en 2014 ; réseau lancé le 30 juillet 2015 (72 M ETH à la genèse) ; scission Ethereum / Ethereum Classic après le piratage de The DAO (2016) ; EIP-1559, brûlage des frais (août 2021) ; passage à la preuve d'enjeu le 15 sept. 2022 ; retraits du staking (avril 2023) ; Dencun, blobs pour les couches 2 (mars 2024) ; ETF au comptant américains le 23 juillet 2024 ; Pectra (mai 2025) ; plus haut historique 4 946 $ le 24 août 2025 ; Fusaka le 3 déc. 2025 ; équipe post-quantique créée en janvier 2026 ; Glamsterdam sur Sepolia le 6 oct. 2026 ; plus gros détenteur coté : Bitmine (6,10 M ETH au 6 déc. 2026).",
+ "piliers": [
+  {
+   "id": "01",
+   "nom": "Identité et historique",
+   "note": null,
+   "conf": "élevée",
+   "pour": [
+    "Jeton natif d'Ethereum, preuve d'enjeu depuis 2022 ; Fondation Ethereum (Suisse) et une dizaine d'équipes clientes indépendantes"
+   ],
+   "contre": [
+    "Pas de société ni de comptes : données du réseau à la place ; ne pas confondre avec Ethereum Classic (ETC), les ETF ETHA/FETH/ETHE, Bitmine (BMNR) ou Sharplink (SBET)"
+   ]
+  },
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "~54 % des stablecoins émis (fin oct. 2026)",
+    "50 % des actifs tokenisés, 165,7 Md$ (Token Terminal, 23 nov.)",
+    "Transferts de stablecoins 25,8 T$ sur janv.-oct. 2026 (+61 %)"
+   ],
+   "contre": [
+    "Part des actifs tokenisés en recul (53,2 % en octobre)",
+    "Tron domine les volumes d'USDT, Robinhood Chain et Base captent l'activité"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Stablecoins et tokenisation : marchés en croissance structurelle",
+    "Pas de dépendance à une application dominante"
+   ],
+   "contre": [
+    "Activité qui part vers les couches 2 (≈1 270 opérations/s contre ~20 sur la couche 1, T2)",
+    "Transactions couche 1 T3 199,3 M, en baisse sur T2 (203,9 M)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Effet de réseau de liquidité et confiance institutionnelle (BlackRock, Fidelity, émetteurs de stablecoins)",
+    "Décentralisation et historique sans panne"
+   ],
+   "contre": [
+    "Coûts de migration faibles par nature",
+    "Parts qui s'érodent face à Solana, Tron, Hyperliquid et aux chaînes d'entreprises"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique (captation de valeur)",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Brûlage des frais de base (EIP-1559)",
+    "Frais applicatifs 1,79 Md$ au T2 2026 (DefiLlama)"
+   ],
+   "contre": [
+    "REV T3 40,6 M$ (Bitwise), −35 % sur T2 ; ~162 M$/an",
+    "Émission ~1,64 Md$/an = 10 fois le REV ; 96 % du rendement du staking vient de l'émission",
+    "Robinhood Chain a encaissé 51 M$ au T3, plus que la couche 1"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Feuille de route livrée : Dencun, Pectra, Fusaka (déc. 2025)",
+    "Mobilisation rapide sur le post-quantique (« mode guerre » du 8 déc.)"
+   ],
+   "contre": [
+    "Glamsterdam glisse de juin 2026 à janvier 2027 (test Hoodi reporté du 26 oct. au 15 déc.)",
+    "Réaction post-quantique accélérée après l'avis NSA plutôt qu'anticipée"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Transactions couche 1 T2 +68 % sur un an ; transferts de stablecoins +61 %",
+    "Staking record 43,8 M ETH"
+   ],
+   "contre": [
+    "REV en dollars T2 −51 % sur un an, T3 −35 % sur T2",
+    "Utilisateurs actifs mensuels −30 % au T2 (9,2 M)"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle (fiabilité)",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Aucune panne de la couche 1, plusieurs clients logiciels indépendants",
+    "Débit record ~26 transactions/s au T2"
+   ],
+   "contre": [
+    "Finalité ~13 minutes (rapide visée plus tard)",
+    "Rendement des validateurs en baisse (2,63 % au T3)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "« Bilan » du réseau",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Inflation nette ~0,87 %/an, la plus faible des grandes couches 1 en preuve d'enjeu",
+    "35,9 % de l'offre stakée"
+   ],
+   "contre": [
+    "Bitmine 4,99 % et ETF ~4,3 % de l'offre : concentration",
+    "Signatures ECDSA vulnérables au quantique ; staking liquide concentré (à chiffrer)"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Politique monétaire",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Émission modérée (~0,9 % brut) et dégressive quand le stake augmente"
+   ],
+   "contre": [
+    "Pas de plafond d'offre ; thèse « ultrasound money » abandonnée (offre 120,5 M à la Fusion → 122,3 M)",
+    "Proposition EIP-8363 de rehausser la captation, non adoptée"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Premier écosystème de développeurs ; ePBS et listes d'accès en bloc avec Glamsterdam",
+    "Feuille de route post-quantique publique (Hegotá T1 2027, complète en déc. 2029) ; zkEVM, finalité rapide"
+   ],
+   "contre": [
+    "Retards répétés des fourches",
+    "Couche de consensus post-quantique sans date"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Statut de marchandise de fait aux États-Unis, ETF autorisés",
+    "Pas de panne majeure"
+   ],
+   "contre": [
+    "Quantique : avis NSA du 2 déc. 2026",
+    "CLARITY Act bloqué au Sénat (49-50, 15 sept.), nouveau Congrès en janvier",
+    "Ventes forcées possibles des trésoreries cotées (Bitmine, Sharplink sous leur actif net)"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Premier jour d'entrées ETF le 9 déc. (+6,1 M$) après 16 séances de sorties",
+    "RSI quotidien 27,7 le 8 déc. (survente)"
+   ],
+   "contre": [
+    "Sorties record : −1,607 Md$ en octobre, −1,15 à −1,3 Md$ en novembre, 10 semaines ~3,4 Md$",
+    "Le cours suppose ~7,9 %/an de croissance pour un rendement REV de 0,09 % : prime monétaire"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "−70 % depuis le plus haut historique, plus bas depuis janvier 2023",
+    "Capitalisation / frais applicatifs ~25"
+   ],
+   "contre": [
+    "Capitalisation / REV 1 117 (Solana 114)",
+    "Rendement REV 0,09 % ; staking réel 1,8 %"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Asymétrie 5,3 à 5 ans",
+    "Espérance 12 mois +8 %"
+   ],
+   "contre": [
+    "Espérance 5 ans 6,7 %/an hors staking, sous le seuil de 10 %",
+    "Baisse plausible −39 % à 12 mois"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours en dollars",
+   "1 483,9 $",
+   "1 367 € (plateforme, 2026-12-12) × 1,0855 (EUR/USD BCE du 2026-12-10, dernier taux trouvé)."
+  ],
+  [
+   "Offre",
+   "122,3 M ETH",
+   "Bitmine, communiqué du 2026-12-07 ; recoupement Bitwise : 43,8 M stakés = 35,9 % → ~122,0 M. Etherscan/CoinGecko ~120,7 M (autre définition, écart 1,3 %)."
+  ],
+  [
+   "Capitalisation",
+   "181,5 Md$ (167,2 Md€)",
+   "1 483,9 × 122,3 M."
+  ],
+  [
+   "REV annualisé",
+   "162,4 M$",
+   "REV T3 2026 40,6 M$ (Bitwise ; ARK ~41 M$) × 4."
+  ],
+  [
+   "Capitalisation / REV",
+   "1 117",
+   "181,5 Md$ ÷ 162,4 M$ ; rendement REV 0,09 %. Solana : 114."
+  ],
+  [
+   "Capitalisation / frais applicatifs",
+   "25",
+   "Frais applicatifs T2 2026 1,79 Md$ × 4 = 7,16 Md$ (frais bruts, non comparables aux revenus applicatifs de Solana)."
+  ],
+  [
+   "Émission",
+   "1,108 M ETH/an = 1,64 Md$",
+   "43,8 M ETH stakés × 2,53 % (part émission du rendement T3) ; 0,91 % de l'offre ; 10,1 fois le REV."
+  ],
+  [
+   "Inflation nette observée",
+   "0,87 %/an",
+   "121,53 M (ultrasound.money, 2026-03-15) → 122,3 M (2026-12-06) sur 266 jours."
+  ],
+  [
+   "Staking réel",
+   "1,8 %",
+   "2,63 % nominal (Bitwise T3) − 0,87 %."
+  ],
+  [
+   "Croissance implicite",
+   "~7,9 %/an",
+   "8 % − 0,09 % ; ordre de grandeur, le prix contient une prime monétaire."
+  ],
+  [
+   "Rendement attendu",
+   "+8,0 % à 12 mois ; 6,7 %/an à 5 ans",
+   "Scénarios pondérés 25/45/30, hors staking."
+  ],
+  [
+   "Asymétrie",
+   "1,7 (12 mois) ; 5,3 (5 ans)",
+   "+68 % / −39 % ; +339 % / −63 %."
+  ],
+  [
+   "Détention concentrée",
+   "ETF ~4,3 %, Bitmine 4,99 %",
+   "5,25 M ETH (ETF, 25 nov.) et 6,10 M ETH (Bitmine, 6 déc.) ÷ 122,3 M."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Le bitcoin se reprend, retour des flux ETF, Glamsterdam et Hegotá livrés : ~2 300 € (+68 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Marché en range, Fed et BCE restrictives : ~1 450 € (+6 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Nouvelle jambe baissière, rupture des 1 242 $, ventes de trésoreries cotées : ~830 € (−39 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Couche de règlement de la finance tokenisée, frais de couche 1 relancés : ~6 000 € (+34,4 %/an)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Usage en hausse, captation faible : ~2 000 € (+7,9 %/an)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Valeur captée par les couches 2 et les chaînes concurrentes, retard post-quantique : ~500 € (−18,2 %/an)."
+  }
+ ],
+ "risques": [
+  "Perte permanente : la valeur migre vers les couches 2 (Robinhood Chain au-dessus de la couche 1 au T3) et vers Tron, Solana, Hyperliquid, sans retour vers l'ether.",
+  "Perte permanente : échec ou retard de la migration post-quantique (consensus sans date).",
+  "Captation insuffisante : émission 10 fois le REV, offre +0,9 %/an.",
+  "Concentration : Bitmine 5 % et ETF 4,3 % de l'offre ; ventes forcées si la décote des trésoreries persiste.",
+  "Réglementation américaine bloquée, nouveau Congrès en janvier."
+ ],
+ "changer": "Vers le haut : 4 semaines de flux ETF positifs ; Glamsterdam actif le 26 janv. 2027 sans incident ; Hegotá livré au T1 2027 avec une date pour le consensus ; REV trimestriel > 60 M$ ; part des actifs tokenisés de nouveau > 53 % ; bitcoin durablement > 60 000 $. Vers le bas : clôture hebdomadaire sous 1 242 $ (1 144 €) ; Glamsterdam reporté au-delà de mars 2027 ; REV trimestriel < 30 M$ ; part des actifs tokenisés < 45 % ; vente nette d'ETH par Bitmine.",
+ "faits": [
+  {
+   "d": "2026-12-10",
+   "t": "Réunion des développeurs : Hegotá allégé pour accélérer un consensus post-quantique (pq-orbit)."
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Fed : 2e hausse de 2026 ; ETF ether +6,1 M$, premier jour d'entrées après 16 séances de sorties ; clôture 1 510 $."
+  },
+  {
+   "d": "2026-12-08",
+   "t": "La Fondation Ethereum passe en « mode guerre » post-quantique, Hegotá visé au T1 2027."
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Bitmine : 6 101 827 ETH (4,99 % de l'offre), 5,23 M stakés."
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Plus bas à 1 242 $ (plus bas depuis janv. 2023), clôture 1 328 $ ; −25 % en cinq séances."
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Glamsterdam : date cible du 26 janv. 2027, sous réserve du test Hoodi du 15 déc."
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Avis NSA, CISA et ONCD pressant la migration post-quantique ; vente sur tout le marché."
+  },
+  {
+   "d": "2026-11",
+   "t": "ETH −26,2 % ; ETF −1,15 à −1,3 Md$ ; 10 semaines de sorties ~3,4 Md$."
+  },
+  {
+   "d": "2026-11-23",
+   "t": "Actifs tokenisés sur Ethereum 165,7 Md$, 50 % du marché (53,2 % en octobre)."
+  },
+  {
+   "d": "2026-10-20",
+   "t": "Bitwise T3 : 43,8 M ETH stakés (record), rendement 2,63 %, REV 40,6 M$ (63 M$ au T2)."
+  },
+  {
+   "d": "2026-10",
+   "t": "ETF ether −1,607 Md$, record mensuel."
+  },
+  {
+   "d": "2026-09-15",
+   "t": "Le Sénat bloque le CLARITY Act (49-50)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-15",
+   "t": "Glamsterdam sur le réseau de test Hoodi (19 h 12 UTC)"
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Décision de la BCE (hausse attendue, sondage Reuters)"
+  },
+  {
+   "d": "2027-01",
+   "t": "Rapport Bitwise T4 sur le staking (à confirmer) ; nouveau Congrès américain"
+  },
+  {
+   "d": "2027-01-26",
+   "t": "Glamsterdam sur le réseau principal (date provisoire)"
+  },
+  {
+   "d": "2027-T1",
+   "t": "Hegotá : signatures post-quantiques sur la couche d'exécution (objectif)"
+  }
+ ],
+ "niveaux": "1 367 € (1 483,9 $) au 2026-12-12. 1 144 € (1 242 $) = plus bas du 5 déc., plus bas depuis janvier 2023 ; 1 223 € (1 328 $) = clôture la plus basse de 2026 ; 1 484 € (1 611 $) = niveau d'avant l'avis NSA ; 1 532 € (1 663 $) = ouverture de décembre ; 1 677 € (1 820 $) = seuil où le staking couvre les frais de Sharplink ; 4 556 € (4 946 $) = plus haut historique.",
+ "dividende": "Aucun. Staking ~2,6 % nominal, ~1,8 % net d'inflation (staking direct, ETP ou ETF avec staking) ; détention simple = dilution ~0,9 %/an.",
+ "acces": "Crypto-actif : jamais éligible au PEA. Détention directe (plateforme d'échange ou courtier) ou ETP/ETN Ethereum cotés en Europe, certains avec staking. Disponibilité chez Trade Republic à vérifier. Fiscalité française des actifs numériques à vérifier pour 2027.",
+ "sensibilites": {
+  "bitcoin et appétit pour le risque": 2,
+  "taux de la Fed et dollar": -2,
+  "flux des ETF": 2,
+  "réglementation américaine": 1,
+  "activité spéculative (mèmes)": 0,
+  "stablecoins et actifs tokenisés": 2,
+  "politique d'émission": -1,
+  "risque quantique": -2,
+  "ventes des trésoreries cotées": -2,
+  "concurrence des autres réseaux": -1
+ },
+ "liens": [
+  [
+   "BTC-EUR",
+   "référence de marché"
+  ],
+  [
+   "SOL-EUR",
+   "concurrent"
+  ],
+  [
+   "BMNR",
+   "détenteur"
+  ],
+  [
+   "SBET",
+   "détenteur"
+  ],
+  [
+   "COIN",
+   "fournisseur"
+  ],
+  [
+   "HOOD",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Taux BCE du 11 décembre",
+  "Offre exacte (122,3 M contre 120,7 M selon la définition)",
+  "Cours ETH-EUR depuis une source de marché",
+  "REV d'octobre-novembre 2026",
+  "Encours exact des ETF au 12 décembre",
+  "Part du staking liquide (Lido) et concentration des validateurs",
+  "Prix de revient moyen de Bitmine",
+  "Disponibilité de l'ETH et des ETP avec staking chez Trade Republic",
+  "Fiscalité française des actifs numériques en 2027",
+  "Statut de l'ETH dans l'interprétation SEC-CFTC de mars 2026"
+ ],
+ "sources": [
+  "Bitwise, rapport staking T3 2026 via The Block et FXStreet (2026-10-20/21)",
+  "ARK Invest, DeFi Quarterly T3 2026 via Coinotag (2026-10-22)",
+  "Bitmine, communiqué PRNewswire (2026-12-07)",
+  "Fondation Ethereum : blog (2026-09-07, 2026-12-01, 2026-12-08), ethereum.org (Glamsterdam)",
+  "Bankless (2026-12-03)",
+  "Cointelegraph (2026-09-29, 2026-12-09)",
+  "Crypto Briefing (2026-11-23, nov. 2026, 2026-12-10)",
+  "TradingNews (2026-12-08 à 10)",
+  "Fortune (2026-12-09, 2026-12-10)",
+  "Coinotag, RootData (2026-12-10)",
+  "ultrasound.money via MEXC (2026-03-15) ; 247 Wall St (2026-10-05)",
+  "Cryptonews / DefiLlama (T2 2026)",
+  "DLA Piper, Orrick (CLARITY Act, sept.-oct. 2026) ; crypto.news (nov. 2026)",
+  "Banca d'Italia, taux de référence BCE du 2026-12-10 ; OANDA (sondage Reuters BCE, 2026-12-09)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Crypto-actif sans émetteur : couche methode/secteurs/crypto-actifs.md. Pas de PER, ROIC ni cash-flow : remplacés par capitalisation / REV, émission / REV et staking réel. Pondérations inchangées."
+}
