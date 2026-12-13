@@ -1,0 +1,138 @@
+{
+ "id": "tokenisation",
+ "name": "Tokenisation — tableau de veille",
+ "updated": "2026-12-13",
+ "eyebrow": "Tokenisation des actifs réels · concurrence, cours, adoption",
+ "headline": "Le thème se juge sur trois choses : la croissance des encours tokenisés, la capacité des spécialistes à en tirer des revenus, et l'arrivée des infrastructures historiques (DTCC, Nasdaq, NYSE). Le cours ne dit que le prix d'entrée.",
+ "tickers": [
+  "SECZ",
+  "FIGR"
+ ],
+ "indicators": [
+  {
+   "id": "secz_bas",
+   "name": "Securitize sous 4 $",
+   "auto": "below",
+   "ticker": "SECZ",
+   "level": 4.0,
+   "margin": 10,
+   "rule": "Sous 4 $, la trésorerie (1,83 $ par action) dépasse 45 % du cours : zone d'intérêt si le chiffre d'affaires du T4 tient ; à confirmer par les résultats.",
+   "why": "Plancher théorique proche ; ventes possibles à la fin du blocage du sponsor (janvier 2027).",
+   "source": "10-Q du 3e trimestre 2026, calcul Invest Outlook"
+  },
+  {
+   "id": "secz_haut",
+   "name": "Securitize au-dessus de 10 $",
+   "auto": "above",
+   "ticker": "SECZ",
+   "level": 10.0,
+   "margin": 10,
+   "rule": "Au-dessus de 10 $ (prix du PIPE) : le marché reprend confiance ; vérifier que les revenus suivent avant de renforcer.",
+   "why": "Prix payé par les investisseurs de la cotation en juillet 2026.",
+   "source": "S-1 du 31 juillet 2026"
+  },
+  {
+   "id": "secz_cours",
+   "name": "Cours de Securitize",
+   "auto": "value",
+   "ticker": "SECZ",
+   "unit": "$",
+   "rule": "Le 11 décembre 2026 : 4,98 $, −71 % depuis le plus haut (17,01 $).",
+   "why": "Repère entre les deux seuils.",
+   "source": "Robinhood, pipeline à partir du prochain passage"
+  },
+  {
+   "id": "figr_cours",
+   "name": "Cours de Figure",
+   "auto": "value",
+   "ticker": "FIGR",
+   "unit": "$",
+   "rule": "Le 3 décembre 2026 : 26,06 $, −67 % depuis le plus haut (78 $).",
+   "why": "Le spécialiste rentable du thème (prêts immobiliers sur blockchain).",
+   "source": "MEXC, pipeline à partir du prochain passage"
+  },
+  {
+   "id": "rwa_total",
+   "name": "Actifs réels tokenisés (RWA.xyz)",
+   "value": "42,9 Md$ le 9 décembre 2026",
+   "date": "2026-12-13",
+   "status": "ok",
+   "rule": "Croissance de plus de 10 % par bimestre : adoption qui accélère ; recul deux bimestres de suite : alerte.",
+   "why": "Taille du marché, hors stablecoins.",
+   "source": "RWA.xyz"
+  },
+  {
+   "id": "classement",
+   "name": "Ondo contre Securitize",
+   "value": "4,04 contre 3,81 Md$ (octobre 2026)",
+   "date": "2026-12-13",
+   "status": "watch",
+   "rule": "Écart qui se creuse au profit d'Ondo deux bimestres de suite : Securitize perd la bataille de la gamme.",
+   "why": "Ondo est passé n° 1 en octobre 2026.",
+   "source": "RWA.xyz via Finance Magnates"
+  },
+  {
+   "id": "buidl",
+   "name": "Taille de BUIDL (BlackRock)",
+   "value": "≈ 1,8 Md$ le 8 novembre 2026",
+   "date": "2026-12-13",
+   "status": "watch",
+   "rule": "Sous 1,5 Md$ : la moitié des encours de Securitize fond ; au-dessus de 2,5 Md$ : retour au niveau d'avril 2026.",
+   "why": "≈ 47 % de la valeur comptée chez Securitize.",
+   "source": "RWA.xyz via Finance Magnates"
+  },
+  {
+   "id": "secz_ca",
+   "name": "Chiffre d'affaires trimestriel de Securitize",
+   "value": "18,6 M$ au 3e trimestre 2026, EBITDA ajusté −2,0 M$",
+   "date": "2026-12-13",
+   "status": "watch",
+   "rule": "Deux trimestres au-dessus de 20 M$ avec EBITDA ajusté positif : passage possible à l'achat (voir la fiche).",
+   "why": "Le revenu ne suit pas encore les encours.",
+   "source": "8-K du 9 novembre 2026"
+  }
+ ],
+ "calendar": [
+  {
+   "d": "2026-12",
+   "t": "Clôture du rachat de River One par Securitize (4e trimestre)"
+  },
+  {
+   "d": "2027-01",
+   "t": "Fin du blocage de six mois des actions du sponsor Cantor (date exacte à vérifier)"
+  },
+  {
+   "d": "2027-02-20",
+   "t": "Résultats du 4e trimestre de Securitize (date estimée)"
+  },
+  {
+   "d": "2027-02-25",
+   "t": "Résultats du 4e trimestre de Figure (date estimée)"
+  },
+  {
+   "d": "2027-02-13",
+   "t": "Édition n° 2 du dossier tokenisation (mise à jour bimestrielle)"
+  }
+ ],
+ "alerts": [
+  {
+   "id": "secz4",
+   "ticker": "SECZ",
+   "below": 4.0,
+   "label": "Securitize sous 4 $ : la trésorerie dépasse 45 % du cours (vérifier le T4)"
+  },
+  {
+   "id": "secz10",
+   "ticker": "SECZ",
+   "above": 10.0,
+   "label": "Securitize au-dessus de 10 $ (prix du PIPE) : vérifier que les revenus suivent"
+  }
+ ],
+ "reading": "Une baisse des cours avec des encours et des revenus qui montent est passagère ; une baisse accompagnée d'un trimestre raté, de sorties de BUIDL ou d'une perte de clients au profit du DTCC est structurelle. Dossier complet : docs/rapports/tokenisation-2026-12-13.pdf.",
+ "sources": [
+  "Dossier Invest Outlook « La tokenisation des actifs réels » (13 décembre 2026)",
+  "Securitize, 8-K et 10-Q du 3e trimestre 2026",
+  "RWA.xyz",
+  "Figure, communiqué du 3e trimestre 2026"
+ ]
+}
