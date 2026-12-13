@@ -1,0 +1,501 @@
+{
+ "tk": "MSTR",
+ "name": "Strategy Inc",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "date": "2026-12-13",
+ "type": "complète",
+ "cours": 60.16,
+ "verdict": "éviter",
+ "notes": {
+  "q": 37,
+  "p": 39,
+  "v": 57,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "menace sur le modèle — à 0,96 fois l'actif net, l'émission d'actions ne crée plus de BTC par action ; 1,45 Md$/an d'obligations (3,5 % de la réserve) sont payés par dilution ou ventes de BTC (BTC par action −5,7 % en un an) ; s'y ajoute l'éliminatoire partiel du sous-jacent (fiche BTC-EUR : doute cryptographique sur secp256k1). Refinancement à 24 mois non déclenché : 5,9 Md$ d'options de vente d'ici sept. 2028 contre 4,5 Md$ de trésorerie et 41 Md$ de BTC liquides",
+ "structurel": "mixte, à dominante structurelle — la chute suit le bitcoin (cyclique) avec un levier ~1,5, mais la perte de la prime (mNAV 2,5 fin 2024 → ~1), la sortie de MSCI et un modèle qui émet des actions pour servir ses préférentielles ne se réparent pas avec le cours du BTC seul",
+ "these": "Strategy est aujourd'hui un bitcoin à levier (45 % de dette et préférentielles sur l'actif) avec un coût de portage de ~3,5 %/an, vendu à peu près à son actif net. La prime qui rendait la machine relutive a disparu. Pour qui veut du bitcoin, un ETF fait mieux ; pour qui veut du levier, le prix ne paie pas le risque de dilution et de queue.",
+ "histoire": "MicroStrategy fondée en 1989 par Michael Saylor et Sanju Bansal (logiciel d'analyse décisionnelle) ; Nasdaq en 1998 ; retraitement des comptes et accord avec la SEC en 2000 ; premier achat de bitcoin en août 2020 ; Phong Le directeur général et Saylor président exécutif en août 2022 ; comptabilité en juste valeur du BTC en janv. 2025 ; entrée au Nasdaq-100 en déc. 2024 ; renommée Strategy en février 2025 ; préférentielles STRK, STRF, STRD, STRC, STRE émises de février à novembre 2025 ; plus haut de 543 $ en novembre 2024 ; ventes de BTC et réserve en dollars en 2026 ; Saylor détient 32,8 % des droits de vote (classe B)",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "~20 fois le deuxième détenteur coté (XXI, ASST, Metaplanet ~43 000 BTC)",
+    "84 % du marché du « crédit numérique » coté selon la société (16 Md$ de préférentielles, oct. 2026)",
+    "Accès aux marchés de capitaux sans équivalent : 21,23 Md$ levés en 2026 au 25 oct."
+   ],
+   "contre": [
+    "Remplaçable par un ETF bitcoin au comptant, sans levier ni frais de structure",
+    "Sortie des indices MSCI le 30 nov. 2026"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2,
+   "conf": "élevée",
+   "pour": [
+    "Logiciel : 495 M$ de CA sur 12 mois, abonnements en hausse (+49 % au T3)"
+   ],
+   "contre": [
+    "98,8 % de l'actif = un seul actif, le bitcoin",
+    "CA logiciel en recul de 1,5 %/an sur 3 ans"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Taille, notoriété et liquidité de l'action (1er émetteur d'actions américain en 2025)",
+    "Gamme de préférentielles unique (STRF, STRC, STRK, STRD, STRE)"
+   ],
+   "contre": [
+    "La prime qui faisait l'avantage a disparu (mNAV ~2,5 fin 2024 → ~1)",
+    "Modèle copié par des dizaines de trésoreries, toutes sous pression"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 1.5,
+   "conf": "élevée",
+   "pour": [
+    "Réserve en dollars de 3,70 Md$ (~2,6 ans d'obligations)"
+   ],
+   "contre": [
+    "Aucun flux récurrent pour payer ~1,45 Md$/an de dividendes préférentiels et intérêts (3,5 % de la réserve BTC)",
+    "Le portage se paie par émission d'actions ou vente de BTC"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Transparence : tableau de bord quotidien, 8-K hebdomadaires",
+    "Rachat de 1,5 Md$ d'obligations 2029 à 92 % du nominal (mai 2026)"
+   ],
+   "contre": [
+    "« Ne jamais vendre » rompu : 6 948 BTC vendus en 2026 sous le prix de revient",
+    "BTC Yield négatif en 2026 (−3,7 % au 25 oct.) malgré l'objectif de croissance du BTC par action",
+    "Saylor 32,8 % des voix (classe B) ; départ du directeur financier le 5 nov. 2026"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 1.5,
+   "conf": "élevée",
+   "pour": [
+    "BTC détenus +26 % en 2026 au 25 oct."
+   ],
+   "contre": [
+    "Croissance achetée par émission : actions +39 % en un an",
+    "BTC par action diluée −5,7 % sur un an"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 1,
+   "conf": "élevée",
+   "pour": [
+    "Marge brute logiciel 71 % (T3 2026)"
+   ],
+   "contre": [
+    "Résultat hors BTC ≈ 0 (−2,6 M$ au T3)",
+    "Perte nette 12 mois −14,9 Md$ attribuable aux ordinaires ; ROIC très inférieur au coût du capital (~12 %)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Aucune échéance avant l'option de vente du 15 sept. 2027 (1,01 Md$)",
+    "Trésorerie 4,51 Md$ et 41 Md$ de BTC liquides",
+    "Convertibles à coupon 0 à 2,25 %"
+   ],
+   "contre": [
+    "Dette + préférentielles ~18,7 Md$ = 45 % de la réserve BTC",
+    "5,9 Md$ d'options de vente d'ici sept. 2028, conversions hors de la monnaie (149,77 à 672,40 $)",
+    "Actif net de l'ordinaire nul sous ~16 600 $ le BTC"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Obligations rachetées sous le pair ; réserve en dollars constituée"
+   ],
+   "contre": [
+    "Actions émises vers 1 fois l'actif net pour racheter du STRC (292,7 M$ début déc.) : dilution sans BTC",
+    "BTC achetés en 2025 vers 90 000 $, vendus en 2026 vers 60 000 $"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Logiciel d'analyse avec IA ; dividendes quotidiens, titres « tokenisables »"
+   ],
+   "contre": [
+    "Logiciel en stagnation",
+    "Sous-jacent exposé au doute cryptographique (fiche BTC-EUR)"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Pas de nantissement des BTC ; préférentielles sans échéance"
+   ],
+   "contre": [
+    "Levier sur un actif volatil",
+    "Indices (MSCI fait, Nasdaq-100 à vérifier), taux, risque quantique"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Sentiment au plus bas (−67 % sur un an, −88 % depuis le plus haut) : attentes modestes",
+    "Sortie MSCI déjà exécutée"
+   ],
+   "contre": [
+    "Fed en hausse ; flux des ETF bitcoin négatifs",
+    "Vendeurs naturels : arbitragistes des convertibles, ETF à levier"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Cours ≈ actif net (0,96) : on ne paie plus de prime"
+   ],
+   "contre": [
+    "Pas de décote face aux pairs (Metaplanet ~0,4, SBET 0,67)",
+    "Le levier et le portage justifient une décote ; PER et « décote 93 » du radar sans objet"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Asymétrie forte à 5 ans si le BTC repart (6,4)"
+   ],
+   "contre": [
+    "Espérance pondérée −2,8 % à 12 mois et −0,8 %/an à 5 ans",
+    "Queue défavorable : fonds propres effacés"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours",
+   "",
+   "Cours 60,16 $ (plateforme, clôture 11 déc.). Bitcoin 48 484 $ (même base que la fiche BTC-EUR, 12 déc.)."
+  ],
+  [
+   "Actions",
+   "",
+   "Actions de base 434,276 M (classe A 414,635 M + classe B 19,640 M, strategy.com au 6 déc.) ; dilué « ADSO » 463,812 M."
+  ],
+  [
+   "Capitalisation",
+   "",
+   "Capitalisation 60,16 × 434,276 M = 26,13 Md$ (24,07 Md€ à 1,0855 $/€, BCE 10 déc.) ; sur ADSO 27,90 Md$."
+  ],
+  [
+   "Réserve",
+   "",
+   "Réserve BTC 853 000 × 48 484 = 41,36 Md$. Prix de revient 64,32 Md$ (75 409 $/BTC) → moins-value latente −22,96 Md$ (−36 %)."
+  ],
+  [
+   "Trésorerie",
+   "",
+   "Trésorerie : USD Reserve 3,70 Md$ + USD Cash 0,81 Md$ = 4,51 Md$ (8-K du 7 déc.)."
+  ],
+  [
+   "Convertibles",
+   "",
+   "Convertibles 6,714 Md$ au nominal (2028 : 1 010 ; 2029 : 1 500 ; 2030A : 800 ; 2030B : 2 000 ; 2031 : 604 ; 2032 : 800 M$), coupons 0 à 2,25 %, prix de conversion 149,77 à 672,40 $, tous très hors de la monnaie."
+  ],
+  [
+   "Dette",
+   "",
+   "Dette + préférentielles au nominal ≈ 18,66 Md$ (déduit du tableau de bord : réserve 44 719 − réserve nette 26 064 M$, 10 déc.) → préférentielles ≈ 11,94 Md$. Au 30 sept. (10-Q) : 6,71 + 14,11 = 20,82 Md$ ; écart attribué aux rachats de STRC, à vérifier."
+  ],
+  [
+   "Valeur",
+   "",
+   "Valeur d'entreprise = 26,13 + 18,66 − 4,51 = 40,27 Md$ ; mNAV = 40,27 / 41,36 = 0,97 (société : 1,08 à 64,33 $ le 10 déc., base diluée)."
+  ],
+  [
+   "Actif",
+   "",
+   "Actif net par action = (41,36 + 4,51 − 18,66) / 434,276 M = 62,67 $ ; cours / actif net = 0,96."
+  ],
+  [
+   "Levier",
+   "",
+   "Levier : (dette + préf.) / BTC = 45 % brut, 34 % net de trésorerie."
+  ],
+  [
+   "Obligations",
+   "",
+   "Obligations annuelles (dividendes préférentiels + intérêts) ≈ 1,45 Md$ (1,76 Md$ en juillet, réduites par les rachats de STRC ; 4,83 Md$ = 40 mois en oct.) = 3,5 % de la réserve BTC/an ; couverture 2,6 ans (USD Reserve) ou 3,1 ans (toute la trésorerie)."
+  ],
+  [
+   "Options",
+   "",
+   "Options de vente des porteurs de convertibles d'ici sept. 2028 : 5,91 Md$ (15 sept. 2027 : 1,01 ; 2028 : 4,90)."
+  ],
+  [
+   "Dilution",
+   "",
+   "Dilution : 312,1 M d'actions (déc. 2025) → 434,3 M (déc. 2026) = +39 % ; BTC par action diluée −5,7 % (1,950 → 1,839 BTC pour 1 000 actions)."
+  ],
+  [
+   "Logiciel",
+   "",
+   "Logiciel : CA 2025 = 477,2 M$ ; 2022 = 499,3 M$ → −1,5 %/an sur 3 ans. CA 12 mois = 372,1 (9 mois 2026) + 123,0 (T4 2025) = 495,1 M$. Résultat opérationnel 12 mois ≈ −1 891,6 − 17 400 = −19,3 Md$ → marge −3 897 % (plateforme : −3 905,9 %). Hors bitcoin : −2,6 M$ au T3 2026."
+  ],
+  [
+   "BPA",
+   "",
+   "BPA dilué 12 mois = −42,93 (T4 2025) − 6,27 (9 mois 2026) = −49,20 $ → PER non significatif. Perte latente estimée au T4 2026 ≈ −29,7 Md$ (847 666 BTC de 83 554 à 48 484 $)."
+  ],
+  [
+   "FCF",
+   "",
+   "FCF ≈ −1,5 Md$/an (obligations + logiciel) → rendement −5,7 % ; croissance implicite ≈ 8 % + 5,7 % = 13,7 %/an du bitcoin (ordre de grandeur)."
+  ],
+  [
+   "Scénarios",
+   "",
+   "Scénarios 12 mois (BTC de la fiche BTC-EUR) : 0,20 × 144 % + 0,45 × (−9 %) + 0,35 × (−78 %) = −2,8 % ; asymétrie 1,8."
+  ],
+  [
+   "Scénarios",
+   "",
+   "Scénarios 5 ans : 0,25 × 48,4 % + 0,40 × 11,0 % + 0,35 × (−49,4 %) = −0,8 %/an ; asymétrie 620 % / 97 % = 6,4."
+  ],
+  [
+   "Notes",
+   "",
+   "Notes : qualité (3×12 + 2×16 + 1,5×16 + 2×8 + 1,5×10 + 1×12 + 2×12 + 2×8 + 1,5×6) × 0,2 = 37 ; potentiel (2×30 + 1,5×25 + 2,5×15 + 2×30) × 0,2 = 39 ; valorisation (3×70 + 2,5×30) × 0,2 = 57."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 20,
+   "t": "BTC ~81 400 $, prime revenue (1,2 × l'actif net), ~147 $ (+144 %)"
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "BTC ~49 900 $, obligations payées par la trésorerie, 0,9 × l'actif net, ~55 $ (−9 %)"
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "BTC ~23 900 $, actif net ~10 $, valeur d'option, ~13 $ (−78 %)"
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "BTC ~217 000 $, conversions, 1,3 × l'actif net, ~433 $ (+48 %/an)"
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "BTC ~86 800 $, obligations financées par dilution (520 M d'actions), ~101 $ (+11 %/an)"
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "BTC ~8 700 $ (choc cryptographique), fonds propres effacés par 18,7 Md$ de créances prioritaires, ~2 $ (−49 %/an)"
+  }
+ ],
+ "risques": [
+  "perte permanente — chute durable du BTC : sous ~16 600 $ ((18,66 − 4,51 Md$) / 853 000 BTC), l'actif net de l'ordinaire est nul",
+  "perte permanente — risque cryptographique du bitcoin (fiche BTC-EUR)",
+  "dilution continue pour servir 1,45 Md$/an de préférentielles si l'actif net reste sous 1",
+  "mur d'options de vente de 5,9 Md$ en 2027-2028 qui forcerait des ventes de BTC",
+  "gouvernance concentrée (Saylor 32,8 % des voix), départ du CFO, sortie de MSCI et autres indices"
+ ],
+ "changer": "vers le haut — cours durablement au-dessus de 1,2 fois l'actif net (émission redevenue relutive), BTC par action en hausse sur deux trimestres, STRC au-dessus de 99 $ avec émissions reprises, BTC au-dessus de 75 409 $ (prix de revient), propositions post-quantiques soutenues fin janv. 2027 ; vers le bas — nouvelles ventes de BTC, taux STRC relevé au-dessus de 12 %, USD Reserve sous 12 mois d'obligations, sortie du Nasdaq-100, émission d'actions sous l'actif net pour payer des dividendes, BTC sous 40 782 $",
+ "faits": [
+  {
+   "d": "2026-12-11",
+   "t": "−6,5 % à 60,16 $ ; BTC ~48 500 $ après la hausse de taux de la Fed du 9 déc. et deux hausses signalées pour 2027 ; Saylor : « Bitcoin is secure »"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "−8,2 % ; à 64,33 $, mNAV 1,08 selon la société, BTC 47 138 $"
+  },
+  {
+   "d": "2026-12-07",
+   "t": "8-K : 4 371 371 actions vendues (319,7 M$) dont 292,7 M$ pour racheter 3 033 157 STRC et 24,1 M$ pour 500 BTC à 48 270 $ ; 853 000 BTC à 75 409 $ ; USD Reserve 3,70 Md$, USD Cash 813,5 M$"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "clôture 64,40 $, ~−20 % sur la semaine, sous 70 $ pour la première fois depuis février 2024 ; BTC −17 % sur la séance"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "−15,5 % à 70,96 $ sur l'avertissement quantique (volume 95,8 M d'actions)"
+  },
+  {
+   "d": "2026-11-30",
+   "t": "sortie des indices MSCI USA, World et ACWI après la clôture (liste finale du 12 nov.)"
+  },
+  {
+   "d": "2026-11-05",
+   "t": "départ du directeur financier Andrew Kang ; Phong Le assure l'intérim, Reza Virasteh directeur financier au 1er janv. 2027"
+  },
+  {
+   "d": "2026-10-29",
+   "t": "T3 : CA 125,4 M$ (−3 %), marge brute 71 %, résultat opérationnel 20,91 Md$ (gain sur BTC), BPA dilué 44,75 $ ; STRC « revenu au pair » après 2,04 Md$ de rachats à 97,39 $ ; dividendes quotidiens (STRC dès le 1er nov.)"
+  },
+  {
+   "d": "2026-06 à 08",
+   "t": "6 948 BTC vendus pour 431,7 M$ sous le prix de revient ; STRC jusqu'à ~71 $ ; taux STRC porté à 12 %"
+  },
+  {
+   "d": "2026-05-26",
+   "t": "rachat de 1,5 Md$ d'obligations 2029 pour 1,38 Md$ (−8 %)"
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-14",
+   "t": "8-K hebdomadaire (rachats de STRC, ventes d'actions, BTC)"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "prise d'effet de la reconstitution annuelle du Nasdaq-100 (maintien de MSTR à vérifier)"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Reza Virasteh directeur financier ; dividendes quotidiens sur STRF, STRK, STRD (paiement le 4 janv.)"
+  },
+  {
+   "d": "2027-01-31",
+   "t": "propositions de signatures post-quantiques pour Bitcoin (au plus tard)"
+  },
+  {
+   "d": "2027-02",
+   "t": "résultats du T4 et de l'exercice 2026 (date à confirmer ; perte latente estimée ~30 Md$)"
+  },
+  {
+   "d": "2027-09-15",
+   "t": "option de vente des obligations 2028 (1,01 Md$)"
+  },
+  {
+   "d": "2028-03 à 09",
+   "t": "options de vente 2030B, 2029, 2030A, 2031 (4,90 Md$)"
+  }
+ ],
+ "niveaux": "~13 $ = scénario défavorable ; 16 600 $ de BTC = actif net de l'ordinaire nul ; 60,16 $ = cours ≈ actif net (62,67 $) ; 64,40 $ = clôture du 4 déc. ; 75 $ ≈ 1,2 fois l'actif net (émission relutive) à BTC constant ; ~194 $ = plus haut de 52 semaines ; 149,77 $ = premier prix de conversion (2030A)",
+ "dividende": "aucun sur l'action ordinaire, aucun prévu ; préférentielles : STRF 10 %, STRC 12 % variable, STRK 8 %, STRD 10 %, STRE 10 %, ~1,45 Md$/an payés quotidiennement ; rachats d'actions ordinaires autorisés 1,0 Md$, non utilisés ; hors PEA, pas de retenue à la source faute de dividende",
+ "acces": "Nasdaq, USD ; non éligible au PEA ; compte-titres ; pas de dividende sur l'ordinaire, donc pas de retenue à la source ; STRE cotée à Luxembourg en euros",
+ "sensibilites": {
+  "cours du bitcoin": 2,
+  "prime sur l'actif net (mNAV)": 2,
+  "taux de la Fed et dollar": -2,
+  "demande pour les préférentielles (STRC au pair)": 1,
+  "dilution et émissions d'actions": -2,
+  "risque quantique et cryptographique": -2,
+  "indices (MSCI, Nasdaq-100)": -1,
+  "réglementation crypto américaine": 1,
+  "ventes des trésoreries cotées": -1,
+  "logiciel": 0
+ },
+ "liens": [
+  [
+   "BTC-EUR",
+   "sous-jacent"
+  ],
+  [
+   "SBET",
+   "concurrent"
+  ],
+  [
+   "XXI",
+   "concurrent"
+  ],
+  [
+   "3350.T",
+   "concurrent"
+  ],
+  [
+   "ASST",
+   "concurrent"
+  ],
+  [
+   "MARA",
+   "concurrent"
+  ],
+  [
+   "COIN",
+   "fournisseur : dépositaire"
+  ]
+ ],
+ "averifier": [
+  "nominal exact des préférentielles au 6 déc. (11,94 Md$ déduit contre 14,11 Md$ au 30 sept.)",
+  "obligations annuelles exactes après rachats",
+  "cours de STRC en décembre (~97,8 $ mi-nov.)",
+  "reconstitution du Nasdaq-100 annoncée vers le 11 déc. 2026",
+  "ventes d'actions de novembre",
+  "multiples des pairs (The Block, date inconnue)",
+  "objectif de BTC Yield 2025 (relevé jusqu'à 30 % ?)",
+  "histoire avant 2020 à relire au 10-K",
+  "cours BTC du 11 déc. à la clôture de Nasdaq",
+  "taux BCE du 11 déc."
+ ],
+ "sources": [
+  "Strategy, communiqué T3 2026 (8-K, 2026-10-29)",
+  "10-Q T3 2026 (2026-11-02, via sec-api et Crowdfunded Wealth)",
+  "8-K du 2026-12-07 et précédents (SEC)",
+  "strategy.com, tableaux BTC, dette et actions (2026-12-10)",
+  "communiqué T4 2025 (2026-02-05)",
+  "The Block (2026-05 à 2026-12-07)",
+  "Cointelegraph (2026-05-26, 2026-11-12)",
+  "ETF Stream (MSCI, nov. 2026)",
+  "TIKR (2026-12-11)",
+  "Unusual Whales (2026-12-03, 2026-12-10)",
+  "Gotrade (2026-12-03)",
+  "Crypto Briefing (2026-11 à 2026-12)",
+  "AMINA Bank (août 2026)",
+  "CryptoSlate (2026-08-27)",
+  "TechFlow (déc. 2026)",
+  "fiches BTC-EUR et SBET (2026-12-12/13)"
+ ],
+ "depuis_la_derniere_fiche": "première fiche",
+ "note_methode": "Analyse complète, grille société + couche crypto-actifs (sous-jacent bitcoin). Ratios calculés par nous (script) ; préférentielles au nominal déduit du tableau de bord de la société au 10 déc. (à vérifier)."
+}
