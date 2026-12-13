@@ -1,7 +1,7 @@
 {
  "id": "bitcoin",
  "name": "Tableau de veille bitcoin",
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "eyebrow": "Bitcoin · les indicateurs des jours et semaines à venir",
  "headline": "Trois rendez-vous cette semaine : la réouverture des ETF lundi, la déclaration hebdomadaire de Strategy, puis la Fed mercredi soir.",
  "tickers": [
@@ -98,7 +98,7 @@
    "value": "Tether : aucune sortie depuis le 22 oct.",
    "date": "2026-12-05",
    "status": "watch",
-   "rule": "Alerte si plus de 100 BTC sortent d'une adresse suivie entre deux relevés. Pour les autres détenteurs (Strategy, ETF, Metaplanet), alertes gratuites à régler sur Arkham.",
+   "rule": "Alerte si plus de 100 BTC sortent d'une adresse suivie entre deux relevés (moindre sortie pour les clés de Satoshi). Pour les autres détenteurs (Strategy, ETF, Metaplanet), alertes gratuites à régler sur Arkham.",
    "why": "Deux adresses publiques sont relevées chaque soir : la réserve de Tether et la saisie Bitfinex du gouvernement américain. Strategy et les ETF, répartis chez des dépositaires, ne peuvent pas être suivis ainsi. Une sortie n'est pas toujours une vente (changement de dépositaire, restitution judiciaire).",
    "source": "mempool.space · attribution Arkham",
    "link": {
@@ -106,6 +106,16 @@
     "url": "https://intel.arkm.com/"
    },
    "auto": "onchain"
+  },
+  {
+   "id": "satoshi",
+   "name": "Clés de Satoshi : le signal d'alarme",
+   "value": "Aucune dépense connue (relevé chaque soir à partir du 14 déc.)",
+   "date": "2026-12-13",
+   "status": "watch",
+   "rule": "Alerte à la moindre sortie (seuil 0,0001 BTC) des clés du bloc de genèse et du bloc 9, sous forme d'adresse ou de sortie P2PK. Une dépense voudrait dire que Satoshi est revenu ou que la clé a été cassée : dans les deux cas, choc immédiat sur le cours.",
+   "why": "Ce sont les deux seules clés attribuées à Satoshi avec une source solide. Elles ne couvrent pas les ~22 000 sorties de ses 1,1 M BTC : un attaquant pourrait commencer ailleurs. Un suivi complet des pièces anciennes demande un nœud complet ou un service payant (Glassnode, Arkham). Attention aux fausses étiquettes : Arkham a été piraté le 5 déc. et de faux « Satoshi » y ont été ajoutés.",
+   "source": "mempool.space et blockstream.info (relevé automatique) · attribution : bitcoin.com, jugement COPA c. Wright"
   },
   {
    "id": "menace",
@@ -181,6 +191,38 @@
    "label": "États-Unis (saisie Bitfinex)",
    "address": "bc1qazcm763858nkj2dj986etajv6wquslv8uxwczt",
    "source": "Adresse publiée par Arkham (mai 2023), saisie du FBI de 2022"
+  },
+  {
+   "id": "satoshi_b9_p2pk",
+   "label": "Satoshi, bloc 9 (sortie P2PK)",
+   "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+   "source": "Clé du bloc 9, miné par Satoshi Nakamoto : elle a payé les 10 BTC envoyés à Hal Finney (bloc 170, 12 janv. 2009). Attribution : liste « Notable » de l'explorateur bitcoin.com ; jugement COPA c. Wright (Haute Cour de Londres, 2024). Clé vérifiée : son hachage redonne l'adresse 12cbQLTFMXRnSzktFkuoG3eHoMeFtpTu3S.",
+   "seuil": 0.0001,
+   "titre": "Mouvement d'une clé de Satoshi"
+  },
+  {
+   "id": "satoshi_b9_addr",
+   "label": "Satoshi, bloc 9 (adresse 12cbQ…)",
+   "address": "12cbQLTFMXRnSzktFkuoG3eHoMeFtpTu3S",
+   "source": "Clé du bloc 9, miné par Satoshi Nakamoto : elle a payé les 10 BTC envoyés à Hal Finney (bloc 170, 12 janv. 2009). Attribution : liste « Notable » de l'explorateur bitcoin.com ; jugement COPA c. Wright (Haute Cour de Londres, 2024). Clé vérifiée : son hachage redonne l'adresse 12cbQLTFMXRnSzktFkuoG3eHoMeFtpTu3S. Le solde de l'adresse vient surtout de dons reçus depuis.",
+   "seuil": 0.0001,
+   "titre": "Mouvement d'une clé de Satoshi"
+  },
+  {
+   "id": "satoshi_genese_p2pk",
+   "label": "Satoshi, bloc de genèse (sortie P2PK)",
+   "pubkey": "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f",
+   "source": "Clé du bloc de genèse (3 janv. 2009), la seule qui ne peut appartenir qu'au créateur selon le jugement COPA c. Wright ; la récompense du bloc de genèse est inutilisable, mais l'adresse reçoit des dons dépensables par le détenteur de la clé. Clé vérifiée : son hachage redonne 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.",
+   "seuil": 0.0001,
+   "titre": "Mouvement d'une clé de Satoshi"
+  },
+  {
+   "id": "satoshi_genese_addr",
+   "label": "Satoshi, bloc de genèse (adresse 1A1zP…)",
+   "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+   "source": "Clé du bloc de genèse (3 janv. 2009), la seule qui ne peut appartenir qu'au créateur selon le jugement COPA c. Wright ; la récompense du bloc de genèse est inutilisable, mais l'adresse reçoit des dons dépensables par le détenteur de la clé. Clé vérifiée : son hachage redonne 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.",
+   "seuil": 0.0001,
+   "titre": "Mouvement d'une clé de Satoshi"
   }
  ],
  "onchain_threshold": 100

@@ -86,7 +86,11 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
 - Analyse d'un ETF : entrée `type: "ETF"` dans `data/analyses.json` (sans notes sur 100), détail dans `data/analyse-etf-<symbole>-<date>.md` ; `build_app.py` écarte ces entrées du fichier des entreprises. Premier : WQTM.DE.
 - `scripts/fetch_onchain.py` → `data/onchain.json` : solde quotidien d'adresses bitcoin publiques listées dans
   `onchain` du fichier de veille (API ouvertes mempool.space / blockstream.info). N'ajouter une adresse que si son
-  attribution est confirmée par une source citée. Sortie supérieure à `onchain_threshold` BTC = notification.
+  attribution est confirmée par une source citée. Sortie supérieure à `onchain_threshold` BTC = notification ; champ
+  `seuil` (BTC) et `titre` propres à une entrée. Entrée `pubkey` au lieu d'`address` = sortie P2PK des débuts (pas
+  d'adresse) : lue par le scripthash Esplora (SHA-256 du script, les deux ordres d'octets essayés). Depuis le 2026-12-13 :
+  clés de Satoshi (bloc de genèse et bloc 9, adresse et P2PK, clés vérifiées par hachage), seuil 0,0001 BTC = signal
+  d'alarme cryptographique. Elles ne couvrent pas les ~22 000 sorties de Satoshi (nœud complet ou service payant requis).
 - Tuiles des fiches secteur : champ `pop` {title, unit, pts[{k,v}], note, signed?, auto:'monthly'?} = bulle avec
   mini-graphique en barres au survol ou au toucher (`bindPops`).
 - Fiche secteur : graphique du cours en barres (30 jours, 1 an, 5 ans) quand une tuile a un champ `live`.

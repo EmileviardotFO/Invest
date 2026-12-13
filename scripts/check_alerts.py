@@ -120,11 +120,12 @@ def main():
     # Sorties d'adresses bitcoin suivies (data/onchain.json) : une notification par adresse et par jour
     oc = DATA / "onchain.json"
     if oc.exists():
-        thr = {}
+        thr, titre = {}, {}
         for vf in sorted((DATA / "veille").glob("*.json")):
             v = json.loads(vf.read_text(encoding="utf-8"))
             for w in v.get("onchain", []):
-                thr[w["id"]] = v.get("onchain_threshold", 100)
+                thr[w["id"]] = w.get("seuil", v.get("onchain_threshold", 100))  # seuil propre à l'adresse s'il existe
+                titre[w["id"]] = w.get("titre", "Sortie de bitcoins d'un grand détenteur")
         for eid, e in json.loads(oc.read_text(encoding="utf-8"))["entities"].items():
             h = e.get("history", [])
             if len(h) < 2:
@@ -132,7 +133,7 @@ def main():
             delta = h[-1]["btc"] - h[-2]["btc"]
             key = f"onchain:{eid}:{h[-1]['d']}"
             if delta <= -thr.get(eid, 100) and key not in sent:
-                notify("Sortie de bitcoins d'un grand détenteur", f"{e['label']} : {delta:,.0f} BTC depuis le {h[-2]['d']} (reste {h[-1]['btc']:,.0f} BTC)".replace(",", " "))
+                notify(titre.get(eid, "Sortie de bitcoins d'un grand détenteur"), f"{e['label']} : {delta:,.4f} BTC depuis le {h[-2]['d']} (reste {h[-1]['btc']:,.0f} BTC)".replace(",", " "))
                 sent[key] = today
     # Récapitulatif des news « à la une » (data/news.json, champ top) : une notification par soir, titres pas encore envoyés
     nf_ = DATA / "news.json"
