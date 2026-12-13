@@ -1,0 +1,508 @@
+{
+ "tk": "BTC-EUR",
+ "name": "Bitcoin (BTC), réseau Bitcoin",
+ "place": "crypto-actif, plateformes d'échange",
+ "cur": "EUR",
+ "date": "2026-12-13",
+ "type": "complète",
+ "cours": 44665,
+ "verdict": "à surveiller — valorisation historiquement basse (sous le prix réalisé, au prix de revient des détenteurs de long terme), mais la solidité de la signature secp256k1 est désormais mise en doute par ses propres mainteneurs ; aucun renfort tant que les propositions post-quantiques (fin janvier 2027) et leur calendrier d'activation ne sont pas connus",
+ "notes": {
+  "q": 58,
+  "p": 53,
+  "v": 77,
+  "conf": "faible"
+ },
+ "eliminatoires": "Menace existentielle sur le modèle : partiellement déclenchée (crédible, non prouvée). Le NYT (7 déc.) rapporte une faiblesse des courbes elliptiques trouvée par Anthropic et OpenAI ; le 12 déc., Tim Ruffing, mainteneur de libsecp256k1, juge probable que secp256k1 soit touché et fait de la migration la priorité. Aucune preuve publique d'attaque (Blockstream, Bitfinex, 11 déc.). Conséquence : verdict jamais « renforcer » tant que la migration n'a pas de calendrier.",
+ "structurel": "Mixte, avec une part structurelle plus lourde qu'au premier passage. Passager : liquidations (plus de 7 Md$ en deux jours), hausse de la Fed le 9 déc., sorties d'ETF. Structurel : la question cryptographique, qui ne se règle ni par le prix ni par la Fed, et un budget de sécurité qui repose sur un cours sous le coût des mineurs.",
+ "these": "Bitcoin est probablement à un plancher de valorisation (cours / prix réalisé 0,94, sous le CVDD, au prix de revient des détenteurs de long terme), comme en 2015, 2018 et 2022. Mais cette fois le doute porte sur la sécurité du réseau, pas sur la demande. La décision dépend d'un fait daté : des propositions post-quantiques fin janvier 2027 avec un large soutien, puis une date d'activation.",
+ "histoire": "Livre blanc de Satoshi Nakamoto le 31 oct. 2008 ; bloc de genèse le 3 janv. 2009 ; divisions par deux de l'émission en 2012, 2016, 2020 et avril 2024 ; SegWit et scission Bitcoin Cash en 2017 ; Taproot en nov. 2021 ; ETF au comptant américains en janv. 2024 ; record 126 198 $ le 6 oct. 2025 ; BIP-360 fusionné en brouillon le 11 fév. 2026 ; 20 M de BTC minés le 9 mars 2026 ; déc. 2026 : choc cryptographique (NSA, Anthropic, OpenAI) et design de mise à niveau post-quantique.",
+ "piliers": [
+  {
+   "id": "01",
+   "nom": "Identité et historique",
+   "note": null,
+   "conf": "élevée",
+   "pour": [
+    "Jeton natif du réseau Bitcoin, preuve de travail, bloc de genèse le 3 janv. 2009 ; offre plafonnée à 21 M"
+   ],
+   "contre": [
+    "Pas de société ni de comptes : données du réseau à la place ; ne pas confondre avec Bitcoin Cash (BCH), WBTC, les ETF IBIT/FBTC/GBTC ou Strategy (MSTR)"
+   ]
+  },
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4.5,
+   "conf": "moyenne",
+   "pour": [
+    "Actif de référence du marché crypto (~54 % de la capitalisation crypto le 12 déc.), seul à avoir des ETF au comptant massifs, des trésoreries d'entreprises et des réserves d'États",
+    "Rôle unique et simple : réserve de valeur à offre fixe, sans émetteur"
+   ],
+   "contre": [
+    "Le rôle de « valeur refuge » n'a pas tenu en 2026 : −45 à −48 % sur l'année et 12,6 onces d'or par bitcoin contre 39,9 en décembre 2024",
+    "Toute la valeur repose sur la confiance dans une cryptographie aujourd'hui contestée"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Demande diversifiée : particuliers (environ deux tiers de l'offre), ETF (~6 %), entreprises, États"
+   ],
+   "contre": [
+    "Les acheteurs marginaux de 2024-2025 (ETF, trésoreries) sont devenus vendeurs nets en 2026 : plus de 7 Md$ de sorties d'ETF sur l'année",
+    "Strategy seule détient 4,24 % de l'offre"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Effet de réseau, liquidité et notoriété sans équivalent ; puissance de calcul la plus élevée de toutes les chaînes (~0,96 à 1 ZH/s)",
+    "Aucun concurrent crédible comme « or numérique »"
+   ],
+   "contre": [
+    "Le concurrent réel est l'or, qui a mieux tenu",
+    "Effet de réseau inutile si la signature est cassée : l'avantage est conditionnel à la migration"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique (captation de valeur)",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Offre fixe : la valeur est entièrement une prime monétaire, sans dilution au-delà de 0,82 %/an"
+   ],
+   "contre": [
+    "Frais ~1,3 % des revenus des mineurs : la sécurité est payée presque uniquement par l'émission, qui sera divisée par deux en 2028",
+    "Émission = 77 fois les frais : budget de sécurité dépendant du cours"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Gouvernance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Réaction rapide des développeurs : design d'une mise à niveau publié le 7 déc. par dix contributeurs majeurs, propositions promises fin janvier 2027",
+    "Soutien du Bitcoin Security Consortium (BlackRock, Fidelity, Coinbase, Strategy)"
+   ],
+   "contre": [
+    "Pas d'autorité : un soft fork demande un large consensus, sans calendrier ; le « tripwire » est déjà contesté (Shinobi, 12 déc.)",
+    "Aucune position sur les pièces exposées qui ne peuvent pas migrer (Satoshi)"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Détention institutionnelle passée d'environ 1 % à 17 % de l'offre en dix ans"
+   ],
+   "contre": [
+    "Demande des ETF inversée en 2026 (~−274 000 BTC sur un an selon CryptoQuant)",
+    "Usage transactionnel en recul : frais au plus bas depuis 2016"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle (fiabilité)",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Aucune panne du réseau ; ajustement de la difficulté qui fonctionne (5 baisses de 5 % ou plus en 2026, un record)"
+   ],
+   "contre": [
+    "Mineurs sous l'eau : cours (48 484 $) 39 % sous le coût de production cash des mineurs cotés (~80 000 $, CoinShares, T4 2025) ; hashprice record bas 20,08 $/PH/jour",
+    "Mineurs qui basculent vers l'IA : la puissance de calcul pourrait reculer encore"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé du réseau (« bilan »)",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Inflation 0,82 %/an et décroissante ; pas de dette ni de contrepartie"
+   ],
+   "contre": [
+    "7,12 M BTC (35,4 % de l'offre) derrière une clé publique visible (Glassnode, 10 nov.) : exposés si l'attaque est confirmée",
+    "Le mainteneur de libsecp256k1 juge probable que secp256k1 soit concerné (12 déc.) ; Ledger a confirmé une faille Taproot dans d'anciennes versions"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Politique monétaire",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Calendrier d'émission inchangé depuis 2009, crédible et connu jusqu'en 2140",
+    "Prochaine division par deux en avril 2028"
+   ],
+   "contre": [
+    "La rigidité du calendrier fragilise la sécurité si le prix baisse"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Design concret en cinq jours : sortie de type P2MR, signatures SHRINCS (hachage) et P-521",
+    "Fireblocks propose un format post-quantique utilisable sans soft fork (1er déc.)"
+   ],
+   "contre": [
+    "BIP-360 en brouillon depuis février 2026 sans activation ; rien n'est déployé",
+    "Signatures SHRINCS jusqu'à 5 777 octets : coût en place dans les blocs"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 1,
+   "conf": "faible",
+   "pour": [
+    "Strategy est moins fragile qu'elle n'en a l'air : 40 mois de dividendes et d'intérêts couverts en dollars (25 oct.), actions préférentielles perpétuelles"
+   ],
+   "contre": [
+    "Risque de perte permanente : attaque sur secp256k1 avant migration, ou vol des pièces non migrables (1,1 M BTC de Satoshi = 6,7 ans d'émission)",
+    "Désaccord sur le gel des anciennes pièces (BIP-361) : scission possible",
+    "Fed en hausse (4,00-4,25 %), mineurs en capitulation"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Attentes au plus bas : indice peur/avidité à 5-7, plus de 12 M BTC sous leur prix de revient, porteurs d'ETF en perte de ~40 %",
+    "Semaine du 7 au 11 déc. : entrées nettes dans les ETF"
+   ],
+   "contre": [
+    "Flux encore fragiles (−197 M$ le 11 déc.) et levier qui se reconstitue",
+    "Corrélation aux valeurs technologiques et à l'IA"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "Cours / prix réalisé 0,94 ; sous le CVDD (49 316 $) et au niveau du prix de revient des détenteurs de long terme (47 930 $) : configuration des planchers de 2015, 2018 et 2022",
+    "12,6 onces d'or par bitcoin, proche des plus bas de 2022 (9)"
+   ],
+   "contre": [
+    "Aucun flux pour ancrer un prix : la prime monétaire peut se contracter bien plus",
+    "Aux trois derniers cycles, le recul a atteint 77 à 85 % (19 000 à 29 000 $ ici) ; on en est à −61,6 %"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Asymétrie à 5 ans de 4,2 : le gain favorable est quatre fois la perte défavorable"
+   ],
+   "contre": [
+    "Espérance à 12 mois légèrement négative (−2,8 %) et à 5 ans de 3,5 %/an seulement, sous le seuil de 10 %/an",
+    "Issue binaire : dépend de faits attendus fin janvier 2027"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours en dollars",
+   "48 484 $",
+   "44 665 € (plateforme, 2026-12-12) × 1,0855 (EUR/USD BCE du 2026-12-10, dernier taux trouvé). Recoupement : 47 731 à 48 020 $ le 12 déc. (presse)."
+  ],
+  [
+   "Offre",
+   "20,13 M BTC",
+   "20 M le 9 mars 2026 (The Block) + 450 BTC/jour × 278 jours."
+  ],
+  [
+   "Capitalisation",
+   "976 Md$ (899 Md€)",
+   "48 484 × 20,13 M."
+  ],
+  [
+   "Émission",
+   "164 250 BTC/an = 0,82 % = 7,96 Md$",
+   "450 BTC/jour × 365."
+  ],
+  [
+   "Frais",
+   "~2 150 BTC/an ≈ 0,10 Md$",
+   "1,29 % des revenus des mineurs sur 24 h (mempool.space, 6 déc.)."
+  ],
+  [
+   "Capitalisation / frais",
+   "~9 400",
+   "Rendement des frais 0,01 % ; émission / frais = 77."
+  ],
+  [
+   "Revenu des mineurs",
+   "21,8 M$/jour",
+   "450 × 48 484 ; recoupement hashprice 20,08 $/PH × ~960 000 PH = 19,3 M$."
+  ],
+  [
+   "Cours / coût cash des mineurs",
+   "−39 %",
+   "48 484 / 79 995 $ (coût cash moyen des mineurs cotés, CoinShares, T4 2025 ; donnée ancienne)."
+  ],
+  [
+   "Cours / prix réalisé",
+   "0,94",
+   "51 570 $ (CryptoQuant, 8 déc.)."
+  ],
+  [
+   "Cours / CVDD",
+   "−1,7 %",
+   "CVDD 49 316 $ (Glassnode, 9 déc.)."
+  ],
+  [
+   "Cours / prix de revient long terme",
+   "+1,2 %",
+   "47 930 $ (Glassnode, début déc.)."
+  ],
+  [
+   "Cours / prix de revient court terme",
+   "−29,7 %",
+   "~69 000 $ (Glassnode, début déc.)."
+  ],
+  [
+   "Recul depuis le record",
+   "−61,6 %",
+   "126 198 $ le 6 oct. 2025. Cycles passés : −77 à −85 %, soit 19 000 à 29 000 $ ici."
+  ],
+  [
+   "Bitcoin en onces d'or",
+   "12,6",
+   "48 020 $ (12 déc.) / 3 824 $ l'once (7 déc.). 39,9 en déc. 2024, ~9 en nov. 2022."
+  ],
+  [
+   "Offre exposée",
+   "7,12 M BTC (35,4 %) = 345 Md$",
+   "Glassnode, 10 nov. 2026 : 4,33 M par réutilisation d'adresses (migrables), 1,92 M par type de script dont 1,71 M en P2PK (1,1 M de Satoshi, non migrables) et ~0,22 M en Taproot."
+  ],
+  [
+   "Pièces de Satoshi",
+   "1,1 M BTC = 53 Md$ = 6,7 ans d'émission",
+   "Ordre de grandeur du choc d'offre si elles étaient volées."
+  ],
+  [
+   "Strategy",
+   "853 000 BTC (4,24 %), coût 75 409 $ (−36 %)",
+   "Obligations annuelles ≈ 1,45 Md$ (4,83 Md$ de réserve = 40 mois, 25 oct.) ≈ 29 900 BTC/an = 0,15 % de l'offre."
+  ],
+  [
+   "ETF américains",
+   "~1,2 M BTC (~6 %)",
+   "Encours ~58,7 Md$ (~9 déc.) / ~49 000 $. Porteurs moyens en perte d'environ 40 % (prix de revient ~80 000 $ déduit de Glassnode)."
+  ],
+  [
+   "Croissance implicite",
+   "~8 %/an",
+   "8 % − 0,01 % : ordre de grandeur, prix entièrement fait de prime monétaire."
+  ],
+  [
+   "Rendement attendu",
+   "−2,8 % à 12 mois ; +3,5 %/an à 5 ans",
+   "Pondération des scénarios ; asymétrie 1,3 (12 mois) et 4,2 (5 ans)."
+  ],
+  [
+   "Notes",
+   "58 / 53 / 77",
+   "Qualité (4,5×12+4×16+2×16+2,5×8+2×10+3×12+2×12+4,5×8+1×6)×0,2 ; potentiel (3×30+2,5×25+3,5×15+2×30)×0,2 ; valorisation (4×70+3,5×30)×0,2."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 20,
+   "t": "Propositions post-quantiques fin janvier largement soutenues, aucune preuve d'attaque sur secp256k1, retour des ETF : ~75 000 € (+68 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Range de 40 000 à 60 000 $, débat sur la migration sans date ferme, Fed restrictive : ~46 000 € (+3 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "Attaque crédibilisée (démonstration partielle, mouvement de pièces anciennes), désaccord des développeurs, capitulation des mineurs : ~22 000 € (−51 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Migration activée sans casse, pièces exposées traitées par consensus, Bitcoin redevient « or numérique » des institutions : ~200 000 € (+35 %/an)."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "Migration lente mais réussie, adoption plus modeste, budget de sécurité tendu : ~80 000 € (+12 %/an)."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "Vol de pièces exposées ou scission sur leur gel, confiance rompue : ~8 000 € (−29 %/an)."
+  }
+ ],
+ "risques": [
+  "Perte permanente : attaque pratique sur secp256k1 avant la migration — 7,12 M BTC exposés, et toute pièce au moment de sa dépense",
+  "Perte permanente : 1,1 M BTC de Satoshi non migrables ; les geler (BIP-361) divise la communauté, ne rien faire expose à un choc d'offre de 6,7 ans d'émission",
+  "Budget de sécurité : cours sous le coût des mineurs, frais ~1 % des revenus, division par deux en 2028, bascule des mineurs vers l'IA",
+  "Demande : ETF vendeurs nets en 2026 (plus de 7 Md$), porteurs en perte d'environ 40 %",
+  "Fed : hausses prévues en 2027 ; Strategy (moins urgent : 40 mois de réserve)"
+ ],
+ "changer": "Vers le haut — propositions post-quantiques publiées fin janvier 2027 avec un large soutien et un calendrier d'activation ; déclaration officielle ou démonstration que secp256k1 n'est pas touché ; 4 semaines d'entrées nettes dans les ETF ; clôture hebdomadaire au-dessus de 59 000 $ (54 350 €). Vers le bas — preuve publique ou démonstration partielle d'une attaque sur une courbe de 256 bits ; mouvement inexpliqué de pièces P2PK anciennes ; propositions reportées ou rejet du design ; clôture hebdomadaire sous 40 782 $ (37 570 €) ; trois baisses de difficulté de suite.",
+ "faits": [
+  {
+   "d": "2026-12-12",
+   "t": "Tim Ruffing, mainteneur de libsecp256k1 : « Why Bitcoin needs to move off secp256k1 quickly » ; il juge probable que les courbes de 256 bits, dont secp256k1, soient touchées, et redoute une attaque « précalcul unique puis clé par clé à bas coût »."
+  },
+  {
+   "d": "2026-12-12",
+   "t": "BTC 47 731 à 48 020 $ ; −45 à −48 % depuis le début de l'année ; ETF −197,2 M$ le 11 déc. mais semaine en entrées nettes ; Ledger confirme une faille Taproot dans d'anciennes versions de son application ; le « tripwire » du design critiqué (Shinobi)."
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Bitfinex et Blockstream : aucune démonstration vérifiable que secp256k1 soit cassée."
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Fed à 4,00-4,25 % (2e hausse de 2026) ; cours sous le CVDD (49 316 $), signal des planchers de 2015, 2018 et 2022 ; 10 développeurs proposent SHRINCS et P-521."
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Design de mise à niveau publié (P2MR, SHRINCS, P-521, tripwire), sans calendrier ni position sur les pièces exposées ; NYT : faiblesse des courbes elliptiques trouvée par Anthropic (octobre) et OpenAI (novembre) ; Strategy à 853 000 BTC."
+  },
+  {
+   "d": "2026-12-05",
+   "t": "Plus bas à 40 782 $ ; déclaration commune Anthropic-OpenAI : pas de menace immédiate."
+  },
+  {
+   "d": "2026-12-04",
+   "t": "−17 % sur la séance, plus de 7 Md$ de liquidations en deux jours ; Standard Chartered abaisse son objectif fin 2026 à 60 000 $."
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Avis NSA, CISA et ONCD pressant la migration post-quantique."
+  },
+  {
+   "d": "2026-11-10",
+   "t": "Glassnode : 7,12 M BTC (35,4 %) derrière une clé publique visible, record."
+  },
+  {
+   "d": "2026-10-25",
+   "t": "Strategy : réserve en dollars de 4,83 Md$, 40 mois de dividendes et d'intérêts couverts."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-17",
+   "t": "Décision de la BCE"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "Ajustement de difficulté suivant (date approximative)"
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Compte rendu de la réunion de la Fed"
+  },
+  {
+   "d": "2027-01",
+   "t": "Nouveau Congrès américain"
+  },
+  {
+   "d": "2027-01-31",
+   "t": "Propositions de signatures post-quantiques promises par les développeurs (au plus tard)"
+  },
+  {
+   "d": "2028-04",
+   "t": "Division par deux de l'émission (1,5625 BTC par bloc)"
+  }
+ ],
+ "niveaux": "17 400 à 26 700 € (19 000 à 29 000 $) = recul de 77 à 85 % des cycles passés ; 37 570 € (40 782 $) = plus bas du 5 déc. ; 44 154 € (47 930 $) = prix de revient long terme ; 45 432 € (49 316 $) = CVDD ; 47 508 € (51 570 $) = prix réalisé ; 54 353 € (59 000 $) = seuil de retournement (21Shares) ; 63 565 € (69 000 $) = prix de revient court terme ; 69 469 € (75 409 $) = prix de revient de Strategy ; 116 258 € (126 198 $) = record.",
+ "dividende": "Aucun ; pas de staking (preuve de travail) ; dilution 0,82 %/an, divisée par deux en 2028.",
+ "acces": "Jamais éligible au PEA. Détention directe (plateforme, ex. Trade Republic : conservation par le courtier) ou ETP/ETN cotés en Europe. Fiscalité française : flat tax 31,4 % depuis le 1er janv. 2026 (12,8 % d'impôt + 18,6 % de prélèvements sociaux), option pour le barème ; prix moyen pondéré ; échanges crypto contre crypto non imposés ; formulaires 2086 et 3916-bis. Point cryptographique : en garde chez un courtier, la protection dépend de ses pratiques d'adresses (11,6 % de l'offre exposée est liée aux plateformes) ; en garde personnelle, éviter la réutilisation d'adresses.",
+ "sensibilites": {
+  "appétit pour le risque": 2,
+  "taux de la Fed et dollar": -2,
+  "flux des ETF": 2,
+  "réglementation américaine": 1,
+  "activité spéculative (mèmes)": 0,
+  "stablecoins et actifs tokenisés": 0,
+  "politique d'émission": 1,
+  "risque quantique et cryptographique": -2,
+  "ventes des trésoreries cotées": -1,
+  "concurrence des autres réseaux": 0
+ },
+ "liens": [
+  [
+   "ETH-EUR",
+   "concurrent"
+  ],
+  [
+   "SOL-EUR",
+   "concurrent"
+  ],
+  [
+   "MSTR",
+   "détenteur"
+  ],
+  [
+   "IREN",
+   "fournisseur"
+  ],
+  [
+   "COIN",
+   "fournisseur"
+  ],
+  [
+   "SBET",
+   "lié"
+  ]
+ ],
+ "averifier": [
+  "Taux BCE du 11 décembre et cours BTC-EUR depuis une source de marché",
+  "Résultat de l'ajustement de difficulté du ~12 déc.",
+  "Courbes visées par la faiblesse signalée : secp256k1 ou non (aucune confirmation officielle)",
+  "Coût cash des mineurs en 2026 (donnée CoinShares de T4 2025)",
+  "Réserve et obligations de Strategy à fin novembre 2026, mNAV actuel",
+  "Encours des ETF en BTC (estimé)",
+  "Engagement des 83 sociétés de la Blockchain Association (relayé par une lettre d'information, source Reuters à lire)",
+  "Pratiques d'adresses de Trade Republic pour la conservation du bitcoin",
+  "Montant exact de l'or (3 824 $ au 7 déc.) au 12 déc."
+ ],
+ "sources": [
+  "Delving Bitcoin : Tim Ruffing (2026-12-12) ; « Design for a Bitcoin cryptography upgrade » (2026-12-07)",
+  "Blog Bitfinex (2026-12-11) ; Blockstream via KuCoin (déc. 2026) ; Halborn, avis technique (2026-12-03)",
+  "Glassnode : offre exposée (mai et 10 nov. 2026), CVDD via Crypto Briefing (2026-12-09)",
+  "CryptoQuant via Crypto Briefing (2026-12-08)",
+  "The Block (2026-03-09, 2026-12-04, 2026-12-07, 2026-12-08, 2026-12-09)",
+  "Bankless (NYT, 2026-12-08) ; TechCrunch (2026-12-05)",
+  "Bloomberg (2026-12-04, 2026-12-10) ; AFP via BSS (2026-12-05)",
+  "CoinShares via The Block et CoinDesk (mars 2026) ; mempool.space via BlockchainReporter (2026-12-06)",
+  "Strategy, 8-K via RootData (2026-12-07) ; Zacks via Nasdaq (oct. 2026)",
+  "TokenPost (2026-12-12) ; Bitcoin News Digest et BitDigest (2026-12-12) ; FXStreet (or, 2026-12-07)",
+  "Moneyvox, Waltio, Cryptoactu (fiscalité 2026)",
+  "Banca d'Italia, taux de référence BCE du 2026-12-10"
+ ],
+ "depuis_la_derniere_fiche": "Approfondissement du même jour (cours inchangé, 44 665 €). Notes : qualité 61 → 58, potentiel 52 → 53, valorisation 67 → 77. Piliers : 08 3,5 → 3 (mineurs 39 % sous leur coût), 09 2,5 → 2 et 12 1,5 → 1 (le mainteneur de libsecp256k1 juge secp256k1 probablement touché ; 35,4 % de l'offre exposée), 11 2 → 2,5 (design concret), 13 3 → 3,5 et 14 3,5 → 4 (sous le CVDD, au prix de revient long terme), 15 2,5 → 2. Scénarios 12 mois : 20/45/35 % (au lieu de 25/45/30), espérance −2,8 % ; 5 ans +3,5 %/an. Risque Strategy revu à la baisse (40 mois de réserve). Éliminatoire « menace existentielle » : partiellement déclenché. Verdict inchangé : à surveiller.",
+ "note_methode": "Pas de comptes : données du réseau à la place (couche crypto-actifs). Piliers 08 et 10 notés sur la fiabilité et la politique monétaire ; 14 sur le prix réalisé, le CVDD, les prix de revient et le rapport à l'or."
+}

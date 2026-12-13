@@ -3291,6 +3291,80 @@
     "chg": "Première fiche.",
     "s": "Qualité 59/100, potentiel 62/100, valorisation 40/100 (confiance faible). 1 367 € (1 483,9 $) le 2026-12-12 : −25 % en un mois, −48 % sur un an, plus bas à 1 242 $ le 5 déc. (plus bas depuis janv. 2023). Cause surtout de marché : avis NSA du 2 déc., Fed, 10 semaines de sorties d'ETF (~3,4 Md$). Le réseau reste la couche de règlement de référence (~54 % des stablecoins, 50 % des actifs tokenisés) mais capte peu : REV T3 40,6 M$ (−35 %), capitalisation 181,5 Md$ = 1 117 fois le REV, émission 10 fois le REV, offre +0,87 %/an, staking réel 1,8 %. Jalons : Glamsterdam 26 janv. 2027, Hegotá post-quantique T1 2027. Scénarios 12 mois : 2 300 / 1 450 / 830 € (25/45/30 %) ; 5 ans : 6,7 %/an hors staking, asymétrie 5,3. Repère : 1 144 € (plus bas). Verdict : attendre. Pas de PEA."
    }
+  ],
+  "BTC-EUR": [
+   {
+    "d": "2026-12-13",
+    "by": "Claude (projet Investissement, analyse complète)",
+    "type": "complète",
+    "cours": 44665,
+    "verdict": "à surveiller — valorisation historique basse mais solidité de la signature de Bitcoin contestée",
+    "n": {
+     "q": 61,
+     "p": 52,
+     "v": 67,
+     "conf": "faible",
+     "per": null,
+     "ev": null,
+     "evk": null,
+     "fcf": null,
+     "cap": 898.9
+    },
+    "pil": {
+     "02": 4.5,
+     "03": 3,
+     "04": 4,
+     "05": 2,
+     "06": 2.5,
+     "07": 2,
+     "08": 3.5,
+     "09": 2.5,
+     "10": 4.5,
+     "11": 2,
+     "12": 1.5,
+     "13": 3,
+     "14": 3.5,
+     "15": 2.5
+    },
+    "chg": "Première fiche.",
+    "s": "Qualité 61, potentiel 52, valorisation 67 (confiance faible). 44 665 € (48 484 $) le 2026-12-12 : −30,8 % sur un mois, −41,9 % sur un an, plus bas 40 782 $ le 5 déc. Causes : avis NSA du 2 déc. puis rapport du NYT (7 déc.) sur une faiblesse des courbes elliptiques trouvée par Anthropic et OpenAI, liquidations, Fed (4,00-4,25 %), ETF −6,2 Md$ en novembre. Capitalisation 976 Md$ sur 20,13 M BTC ; émission 0,82 %/an = 77 fois les frais ; cours / prix réalisé 0,94 ; Strategy 853 000 BTC à 75 409 $. Scénarios 12 mois 75 000 / 47 000 / 25 000 € (25/45/30 %). Verdict : à surveiller. Pas de PEA."
+   },
+   {
+    "d": "2026-12-13",
+    "by": "Claude (projet Investissement, approfondissement)",
+    "type": "complète",
+    "cours": 44665,
+    "verdict": "à surveiller — plancher de valorisation probable, mais secp256k1 mise en doute par ses mainteneurs ; aucun renfort avant les propositions post-quantiques de fin janvier 2027 et leur calendrier",
+    "n": {
+     "q": 58,
+     "p": 53,
+     "v": 77,
+     "conf": "faible",
+     "per": null,
+     "ev": null,
+     "evk": null,
+     "fcf": null,
+     "cap": 898.9
+    },
+    "pil": {
+     "02": 4.5,
+     "03": 3,
+     "04": 4,
+     "05": 2,
+     "06": 2.5,
+     "07": 2,
+     "08": 3,
+     "09": 2,
+     "10": 4.5,
+     "11": 2.5,
+     "12": 1,
+     "13": 3.5,
+     "14": 4,
+     "15": 2
+    },
+    "chg": "Approfondissement du même jour. Qualité 61 → 58, potentiel 52 → 53, valorisation 67 → 77. 08 3,5 → 3 (mineurs 39 % sous leur coût cash), 09 2,5 → 2 et 12 1,5 → 1 (Tim Ruffing, mainteneur de libsecp256k1, juge secp256k1 probablement touchée ; 35,4 % de l'offre exposée), 11 2 → 2,5, 13 3 → 3,5, 14 3,5 → 4 (sous le CVDD, au prix de revient long terme), 15 2,5 → 2. Scénarios 12 mois 20/45/35 %. Risque Strategy revu à la baisse (40 mois de réserve). Éliminatoire partiellement déclenché.",
+    "s": "Qualité 58, potentiel 53, valorisation 77 (confiance faible). 44 665 € (48 484 $). Valorisation de plancher : cours / prix réalisé 0,94, sous le CVDD (49 316 $), au prix de revient long terme (47 930 $), 12,6 onces d'or par bitcoin. Mais le 12 déc., le mainteneur de libsecp256k1 juge probable que la faiblesse touche secp256k1 ; 7,12 M BTC (35,4 %) ont une clé publique visible, dont 1,1 M de Satoshi non migrables (6,7 ans d'émission). Design de mise à niveau publié le 7 déc. (SHRINCS, P-521), sans calendrier ; propositions promises fin janvier 2027. Mineurs 39 % sous leur coût cash. Strategy couverte 40 mois. Scénarios 12 mois 75 000 / 46 000 / 22 000 € (20/45/35 %), espérance −2,8 % ; 5 ans +3,5 %/an, asymétrie 4,2. Flat tax 31,4 %. Verdict : à surveiller."
+   }
   ]
  }
 }
