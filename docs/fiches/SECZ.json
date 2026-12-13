@@ -1,0 +1,392 @@
+{
+ "tk": "SECZ",
+ "name": "Securitize Corp.",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-13",
+ "type": "complète",
+ "cours": 4.98,
+ "verdict": "à surveiller — la plateforme cotée de référence de la tokenisation, mais le chiffre d'affaires ne suit pas les actifs, la moitié des actifs dépend de BUIDL et Ondo est passé devant ; le cours est soutenu par la trésorerie",
+ "notes": {
+  "q": 52,
+  "p": 59,
+  "v": 46,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun : 298,9 M$ de trésorerie, aucune dette, perte d'EBITDA ajusté de 2 M$ au 3e trimestre.",
+ "structurel": "Mixte : la chute de 71 % depuis le plus haut (17,01 $) mêle une part passagère (sortie de SPAC, marché crypto baissier) et une part structurelle (monétisation faible, perte de la première place, dépendance à BUIDL).",
+ "these": "Seule plateforme cotée « pure » de la tokenisation, avec la pile réglementée la plus complète et BlackRock comme client et actionnaire. Mais le CA ne suit pas les actifs (+15 % sur neuf mois), la moitié des actifs dépend d'un fonds et aucun contrat de durée n'est publié. Trésorerie de 1,83 $ par action (37 % du cours).",
+ "histoire": "Fondée en 2017 par Carlos Domingo et Jamie Finn. Séries A (2018-2020), série B de 48 M$ en juin 2021 (Morgan Stanley, Blockchain Capital), tour de 47 M$ mené par BlackRock en mai 2024. Agent de transfert de BUIDL depuis mars 2024 ; rachat de MG Stover (avril 2025). Fusion avec le SPAC Cantor Equity Partners II (accord d'octobre 2025, valeur de 1,25 Md$, close le 1er juillet 2026) ; cotée au NYSE le 2 juillet 2026. Détention : Blockchain Capital 6,0 %, Carlos Domingo 5,4 %, Morgan Stanley ~5,3 %, Cantor ~3,7 %, BlackRock ~1,7 %, ARK ~1,6 %.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Pile réglementée la plus complète : agent de transfert SEC, courtier, ATS, RIA, administration de fonds, agrément UE",
+    "Agent de transfert de BUIDL (BlackRock) et partenaire de Computershare et du NYSE"
+   ],
+   "contre": [
+    "Maillon remplaçable : aucun contrat de durée ni d'exclusivité publié",
+    "Les grands acteurs peuvent internaliser"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Marché des actifs tokenisés passé de 11,8 à 32,2 Md$ en un an (juin 2026)",
+    "Nouveaux débouchés : actions tokenisées, financement adossé à des actifs (River One)"
+   ],
+   "contre": [
+    "BUIDL ≈ 47 % des actifs comptés par RWA.xyz",
+    "Deux clients = 21 % du CA 2025"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Licences difficiles à obtenir, réputation auprès de BlackRock, Apollo, KKR",
+    "Base installée de 669 fonds administrés"
+   ],
+   "contre": [
+    "Ondo n° 1 depuis octobre 2026, avec dix fois plus de produits",
+    "Commissions basses (quelques points de base selon les estimations)"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Qualité du modèle économique",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Commissions récurrentes sur l'actif et administration de fonds",
+    "Peu d'investissements matériels"
+   ],
+   "contre": [
+    "Le CA ne suit pas les actifs : −5 % au 2e trimestre quand les actifs gagnaient 16 %",
+    "Actifs administrés en baisse de 29 %"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Fondateur aux commandes depuis 2017, 5,4 % du capital",
+    "Conseil avec des représentants de BlackRock, Morgan Stanley et Blockchain Capital"
+   ],
+   "contre": [
+    "Premier trimestre coté très en dessous des attentes (14,4 M$ contre 20,6 M$)",
+    "Rachat d'actions décidé alors que la société perd de l'argent"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "CA du 3e trimestre +29 % sur le trimestre précédent",
+    "Actifs tokenisés moyens +39 %"
+   ],
+   "contre": [
+    "CA +15 % sur neuf mois, bien sous la croissance du marché",
+    "Croissance en partie achetée (MG Stover, River One)"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 1,
+   "conf": "élevée",
+   "pour": [
+    "EBITDA ajusté qui se rapproche de l'équilibre (−2,0 M$ au T3)"
+   ],
+   "contre": [
+    "Pertes d'exploitation, ROIC négatif",
+    "Coût des services en hausse en part du CA"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "298,9 M$ de trésorerie, aucune dette (30 sept. 2026)",
+    "Consommation de trésorerie faible"
+   ],
+   "contre": [
+    "Perte nette de 66,3 M$ au T3 dont ~60 M$ de charges liées à la cotation",
+    "Dilution potentielle : earnout, bons, plans d'actions"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Rachats ciblés pour élargir l'offre (administration de fonds, financement adossé)"
+   ],
+   "contre": [
+    "Rachat d'actions de 50 M$ sans cash-flow libre positif",
+    "Prix de River One non publié"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Premières actions émises nativement en jetons au moment de la cotation",
+    "Outils d'émission sur plus de 10 réseaux"
+   ],
+   "contre": [
+    "Technologie reproductible par des acteurs mieux financés"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Cadre américain favorable depuis 2025 (exemption d'innovation de la SEC)"
+   ],
+   "contre": [
+    "Dépendance à un fonds et à quelques clients",
+    "Surplomb de SPAC : fins de blocage, bons, earnout"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Analystes à l'achat, objectifs de 10 à 15 $",
+    "ARK renforce"
+   ],
+   "contre": [
+    "Deux trimestres ratés sur le bénéfice par action",
+    "Cours au plus bas annuel, sentiment négatif"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "VE nette de trésorerie : 516 M$",
+    "Trésorerie = 37 % de la capitalisation"
+   ],
+   "contre": [
+    "VE/CA 7,8 pour une croissance de 15 % et des pertes",
+    "Pas de PER ni de cash-flow libre positif"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Asymétrie à 5 ans de 4,1"
+   ],
+   "contre": [
+    "Espérance de rendement de 3,5 %/an seulement",
+    "Forte dispersion des scénarios"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Capitalisation",
+   "814 M$",
+   "4,98 $ (clôture du 11 décembre 2026) × 163 536 181 actions (10-Q, 13 novembre 2026) ; 753 M€ à 1,082 $/€ (BCE)."
+  ],
+  [
+   "Valeur d'entreprise",
+   "516 M$",
+   "814 − 298,9 M$ de trésorerie, aucune dette (30 septembre 2026)."
+  ],
+  [
+   "CA douze mois",
+   "66,3 M$ [E]",
+   "T4 2025 estimé 13,8 M$ (CA 2025 ≈ 59,6 M$ déduit de la concentration clients, moins 45,8 M$ sur neuf mois) + 52,5 M$ sur neuf mois 2026."
+  ],
+  [
+   "VE/CA",
+   "7,8",
+   "516 / 66,3 ; capitalisation/CA 12,3."
+  ],
+  [
+   "Trésorerie par action",
+   "1,83 $",
+   "298,9 / 163,5 ; 37 % du cours."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "+3,5 %/an",
+   "0,25 × 29,3 % + 0,45 × 3,8 % + 0,30 × (−18,4 %)."
+  ],
+  [
+   "Asymétrie",
+   "2,0 à 12 mois ; 4,1 à 5 ans",
+   "81 / 40 ; 261 % / 64 %."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "CA trimestriel au-dessus de 20 M$, EBITDA ajusté positif, BUIDL et Securitize Stocks en croissance : ~9 $ (+81 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance lente, marché crypto atone : ~5,5 $ (+10 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Nouveau trimestre raté, sorties de BUIDL, ventes à la fin des blocages : ~3 $ (−40 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "La tokenisation devient le standard, CA ~350 M$ en 2031, VE/CA 8 : ~18 $ (+29 %/an)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "CA ~165 M$, marges minces, VE/CA 5 : ~6 $ (+4 %/an)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Métier banalisé, grands acteurs en interne, CA ~80 M$ : ~1,8 $ (−18 %/an)."
+  }
+ ],
+ "risques": [
+  "Perte permanente : banalisation, les gestionnaires et grandes infrastructures captent la marge.",
+  "Concentration : BUIDL ~47 % des actifs comptés, deux clients 21 % du CA, aucun contrat de durée publié.",
+  "Concurrence : Ondo n° 1 avec dix fois plus de produits.",
+  "Dilution et surplomb de SPAC : earnout, bons, fin des blocages vers janvier 2027.",
+  "Réglementation : dépend de la bienveillance actuelle de la SEC."
+ ],
+ "changer": "Vers le haut : deux trimestres de CA au-dessus de 20 M$ avec EBITDA ajusté positif ; BUIDL sous 35 % des actifs ; contrat pluriannuel ou exclusif publié ; recettes de Securitize Stocks publiées. Vers le bas : CA trimestriel sous 15 M$ ; perte d'un mandat majeur ; trésorerie sous 200 M$ ; émission d'actions nouvelles.",
+ "faits": [
+  {
+   "d": "2026-07-02",
+   "t": "Première cotation au NYSE ; actions émises aussi en jetons (Solana, Avalanche)."
+  },
+  {
+   "d": "2026-08-12",
+   "t": "2e trimestre : CA 14,4 M$ (−5 %) contre 20,6 M$ attendus ; −27,5 % le 13 août."
+  },
+  {
+   "d": "2026-09-24",
+   "t": "ARK tokenise son fonds ARKVX via Securitize ; plus haut historique de l'action à 17,01 $ en septembre."
+  },
+  {
+   "d": "2026-10",
+   "t": "Ondo dépasse Securitize en actifs tokenisés (RWA.xyz) ; lancement de Securitize Stocks."
+  },
+  {
+   "d": "2026-11-09",
+   "t": "3e trimestre : CA 18,6 M$ (+13 %), perte nette 66,3 M$ dont ~60 M$ de charges de cotation, EBITDA ajusté −2,0 M$ ; rachat de River One ; rachat d'actions de 50 M$."
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Clôture à 4,98 $, plus bas annuel (4,82 $ en séance)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-31",
+   "t": "Clôture attendue du rachat de River One"
+  },
+  {
+   "d": "2027-01",
+   "t": "Fin du blocage de six mois des actions du sponsor (date à vérifier)"
+  },
+  {
+   "d": "2027-02-20",
+   "t": "Résultats du 4e trimestre 2026 (date estimée)"
+  }
+ ],
+ "niveaux": "4,98 $ le 11 décembre 2026 ; 4,82 $ = plus bas de séance ; 1,83 $ = trésorerie par action ; 10 $ = prix du PIPE ; 17,01 $ = plus haut historique ; 15/20/25 $ = seuils de l'earnout.",
+ "dividende": "Aucun dividende ; rachat d'actions de 50 M$ jusqu'à fin 2027.",
+ "acces": "Cotée à New York en dollars (aussi à Tradegate, ISIN US81517B1017) : non éligible au PEA, compte-titres. Détenue par les ETF ARK ARKF, ARKK et ARKW.",
+ "sensibilites": {
+  "stablecoins et actifs tokenisés": 2,
+  "réglementation américaine": 2,
+  "appétit pour le risque et bitcoin": 1,
+  "taux de la Fed": 1,
+  "concurrence des plateformes": -2,
+  "flux de BUIDL": 2
+ },
+ "liens": [
+  [
+   "ONDO",
+   "concurrent"
+  ],
+  [
+   "FIGR",
+   "concurrent"
+  ],
+  [
+   "BLK",
+   "client et actionnaire"
+  ],
+  [
+   "APO",
+   "client"
+  ],
+  [
+   "KKR",
+   "client"
+  ],
+  [
+   "ETH-EUR",
+   "réseau principal"
+  ]
+ ],
+ "averifier": [
+  "Présence dans l'ETF TKNX",
+  "Date exacte des fins de blocage",
+  "Flux de trésorerie sur neuf mois",
+  "Prix de River One",
+  "Part de BUIDL dans le CA",
+  "Nombre de 314,8 M d'actions cité dans le S-1 contre 163,5 M au 10-Q"
+ ],
+ "sources": [
+  "Securitize, communiqué du 3e trimestre 2026 (8-K, 9 novembre 2026) et 10-Q",
+  "Communiqué du 2e trimestre 2026 (8-K)",
+  "S-1 du 31 juillet 2026 et 424B3 (détention, concentration clients, blocages)",
+  "13D de Carlos Domingo (1er juillet 2026)",
+  "Communiqué de fusion (PR Newswire, 28 octobre 2025)",
+  "Blockworks, The Block (série B, 21 juin 2021) ; Fortune (1er mai 2024)",
+  "Finance Magnates (10 novembre 2026, données RWA.xyz)",
+  "Cointelegraph, CoinDesk (12-13 août 2026)",
+  "Achats ARK : Crypto Times, Stocktwits (juillet-août 2026)",
+  "Cours : Robinhood (11 décembre 2026) ; 13F relevés par Yahoo (30 septembre 2026) ; BCE"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "depuis": "Première fiche.",
+ "note_methode": "Analyse complète (15 piliers) du 13 décembre 2026. Pas de couche sectorielle fintech : socle commun ; valorisation jugée sur VE/CA et trésorerie par action (pertes, pas de PER)."
+}
