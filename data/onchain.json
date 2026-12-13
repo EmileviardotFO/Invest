@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Généré par scripts/fetch_onchain.py (mempool.space, blockstream.info). Soldes confirmés.",
  "entities": {
   "tether": {
@@ -45,6 +45,11 @@
      "d": "2026-12-12",
      "btc": 96932.407,
      "tx": 196
+    },
+    {
+     "d": "2026-12-13",
+     "btc": 96932.407,
+     "tx": 196
     }
    ]
   },
@@ -84,10 +89,59 @@
      "d": "2026-12-12",
      "btc": 94643.4883,
      "tx": 184
+    },
+    {
+     "d": "2026-12-13",
+     "btc": 94643.4883,
+     "tx": 184
     }
    ],
    "label": "États-Unis (saisie Bitfinex)",
    "address": "bc1qazcm763858nkj2dj986etajv6wquslv8uxwczt"
+  },
+  "satoshi_b9_p2pk": {
+   "history": [
+    {
+     "d": "2026-12-13",
+     "btc": 18.0,
+     "tx": 6
+    }
+   ],
+   "label": "Satoshi, bloc 9 (sortie P2PK)",
+   "address": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3"
+  },
+  "satoshi_b9_addr": {
+   "history": [
+    {
+     "d": "2026-12-13",
+     "btc": 0.4441,
+     "tx": 135
+    }
+   ],
+   "label": "Satoshi, bloc 9 (adresse 12cbQ…)",
+   "address": "12cbQLTFMXRnSzktFkuoG3eHoMeFtpTu3S"
+  },
+  "satoshi_genese_p2pk": {
+   "history": [
+    {
+     "d": "2026-12-13",
+     "btc": 50.0104,
+     "tx": 19
+    }
+   ],
+   "label": "Satoshi, bloc de genèse (sortie P2PK)",
+   "address": "04678afdb0fe5548271967f1a67130b7105cd6a828e03909a67962e0ea1f61deb649f6bc3f4cef38c4f35504e51ec112de5c384df7ba0b8d578a4c702b6bf11d5f"
+  },
+  "satoshi_genese_addr": {
+   "history": [
+    {
+     "d": "2026-12-13",
+     "btc": 57.8258,
+     "tx": 67880
+    }
+   ],
+   "label": "Satoshi, bloc de genèse (adresse 1A1zP…)",
+   "address": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa"
   }
  }
 }
