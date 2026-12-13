@@ -1,0 +1,467 @@
+{
+ "tk": "SOL-EUR",
+ "name": "Solana (SOL)",
+ "place": "crypto-actif, plateformes d'échange",
+ "cur": "EUR",
+ "date": "2026-12-13",
+ "type": "complète",
+ "cours": 53.78,
+ "verdict": "attendre — usage record mais le prix suit le bitcoin et les flux ; captation de valeur faible ; attendre la stabilisation du marché et les jalons (flux ETF, SIMD-0550, post-quantique au 31 mars 2027)",
+ "notes": {
+  "q": 55,
+  "p": 62,
+  "v": 47,
+  "conf": "faible"
+ },
+ "eliminatoires": "Aucun déclenché (pas de dette ni d'émetteur). À surveiller : risque quantique sur les signatures Ed25519 (avis NSA du 2026-12-02), sans menace immédiate selon la NSA ; protection visée au 31 mars 2027.",
+ "structurel": "Mixte. La chute de décembre (−30 % en un mois, plus bas à 52,10 $) suit tout le marché crypto : bitcoin ~−50 % sous son sommet, hausse de la Fed le 9 décembre, avis NSA, liquidations. L'usage du réseau reste au plus haut. Mais la faible captation de valeur (REV ~0,3 Md$/an contre ~1,3 Md$ d'émission) est structurelle.",
+ "these": "Réseau le plus utilisé pour les échanges décentralisés et les transferts de stablecoins, Alpenglow livré. Le jeton capte peu de cette activité : frais minuscules par conception, inflation ~3,5 % qui dilue qui ne stake pas. À 54 €, le prix suit le bitcoin et les flux, pas l'usage.",
+ "histoire": "Projet lancé par Anatoly Yakovenko (livre blanc « preuve d'historique », 2017), Solana Labs ; réseau principal en bêta en mars 2020 ; staking et inflation activés en 2021 (8 %, −15 %/an, plancher 1,5 %) ; pannes répétées 2021-2023 ; Anza détaché de Solana Labs en janvier 2024 ; plus haut ~293-296 $ en janvier 2025 ; SIMD-0228 rejeté en mars 2025 ; ETF américains : REX-Osprey (juillet 2025), BSOL, FSOL, GSOL (28 oct. 2025) ; Firedancer 1.0 (mai 2026) ; Alpenglow (21 oct. 2026) ; plus gros détenteur coté : Forward Industries (~8,7 M SOL au 9 nov. 2026).",
+ "piliers": [
+  {
+   "id": "01",
+   "nom": "Identité et historique",
+   "note": null,
+   "conf": "élevée",
+   "pour": [
+    "Jeton natif du réseau Solana, preuve d'enjeu ; développement porté par la Solana Foundation, Anza (Agave) et Jump Crypto (Firedancer)"
+   ],
+   "contre": [
+    "Pas de société, pas de comptes : les données du réseau remplacent les comptes publiés"
+   ]
+  },
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Premier réseau pour les échanges décentralisés (~36 % du volume mondial à mi-2026)",
+    "32-36 % des transferts de stablecoins ajustés aux pics de 2026 ; 27 % des transferts en novembre (DefiLlama)"
+   ],
+   "contre": [
+    "Couche de base remplaçable : coûts de migration faibles pour les applications",
+    "Seulement ~5 % de l'encours mondial de stablecoins"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Stablecoins, paiements et actifs tokenisés en croissance structurelle",
+    "Revenus applicatifs T3 2026 : 299,1 M$ (+48 %)"
+   ],
+   "contre": [
+    "Pump = 41 % des revenus applicatifs du T3 : dépendance aux mèmes",
+    "Stablecoins −1,81 Md$ en novembre (12,80 Md$)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Effet de réseau de liquidité, frais médians 0,0005 $",
+    "Finalité ~150 ms depuis Alpenglow (21 oct. 2026)"
+   ],
+   "contre": [
+    "Concurrence d'Ethereum et ses couches 2, Hyperliquid, Tron (stablecoins)",
+    "Avantage technique copiable, rien ne verrouille les utilisateurs"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "REV T3 2026 75,7 M$ (+48 %), 1re hausse depuis le T4 2024",
+    "Recettes au-dessus des coûts des opérateurs en août et septembre"
+   ],
+   "contre": [
+    "Captation faible par conception : ~303 M$ de REV annualisé contre ~1,31 Md$ d'émission",
+    "98 % des revenus des stakers viennent de l'émission, pas de l'usage"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Alpenglow livré début du T4, quasi dans la cible annoncée (fin T3-début T4)",
+    "Vote de désinflation SGP-0002 adopté le 2026-08-28"
+   ],
+   "contre": [
+    "Vote adopté de justesse (67,0 %), toujours pas activé en décembre",
+    "Proposition de brûlage SGP-0003 rejetée (53,9 %)"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Record de 14,2 Md de transactions hors votes au T3",
+    "~150 M de transactions et ~7 M d'utilisateurs actifs par jour cités le 10 déc. (non officiel)"
+   ],
+   "contre": [
+    "Frais sur 12 mois −18 % au T2 2026 (221 M$, Fidelity)",
+    "Part du volume tirée par robots et mèmes"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Frais médians jamais au-dessus de 0,0007 $ au T3 malgré l'activité record",
+    "Deux clients indépendants (Agave, Firedancer 1.0 depuis mai 2026)"
+   ],
+   "contre": [
+    "Pas de ROIC : noté sur fiabilité ; pannes de 2026 non vérifiées",
+    "Rentabilité des validateurs fragile, nombre de validateurs en baisse"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Aucune dette, rien à refinancer",
+    "Taux de stake élevé (~68 %) : sécurité économique"
+   ],
+   "contre": [
+    "Inflation ~3,5 % : dilution des non-stakers",
+    "~43 % du stake chez deux hébergeurs ; signatures Ed25519 exposées au risque quantique"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Désinflation −30 %/an votée : plancher 1,5 % vers 2029 au lieu de 2032"
+   ],
+   "contre": [
+    "Gate SIMD-0550 pas encore programmé",
+    "Émission versée presque entièrement aux stakers, peu de brûlage"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Alpenglow en service, Rotor à venir",
+    "Feuille de route post-quantique datée (31 mars 2027), essai à ~18 400 tx/s tout post-quantique"
+   ],
+   "contre": [
+    "Signatures post-quantiques bien plus lourdes : limites de taille de transaction",
+    "Exécution de la migration non encore prouvée"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "NSA : pas de menace immédiate et généralisée",
+    "Fondation réactive (plan publié dès le 3 décembre)"
+   ],
+   "contre": [
+    "CLARITY Act bloqué au Sénat (49-50, 15 sept.)",
+    "Trésoreries cotées tentées de vendre (Forward ~1,5 % de l'offre)",
+    "Risque quantique sur toute la crypto"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Indice peur/avidité à 5/100 : attentes très basses",
+    "Encours ETF encore ~0,7 Md$ dans BSOL"
+   ],
+   "contre": [
+    "ETF −65 M$ en novembre, −12,2 M$ le 8 déc.",
+    "Fed restrictive : hausse du 9 déc., 4,6 % visé fin 2027 ; cours sous toutes ses moyennes mobiles"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Capitalisation / REV 114 contre ~1 100 pour l'Ether",
+    "Cours −52 % sur un an, −80 % sous le plus haut"
+   ],
+   "contre": [
+    "Rendement REV de 0,87 % : le prix repose sur une prime monétaire",
+    "Aucun flux ne justifie le prix sur 5 ans sans hausse forte de la captation"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Espérance 5 ans ~8 %/an hors staking, asymétrie 6,3",
+    "12 mois : espérance ~+10 %, asymétrie 1,9"
+   ],
+   "contre": [
+    "Scénario défavorable 30 % à −66 % sur 5 ans",
+    "Probabilités subjectives, dépendantes du bitcoin"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours en dollars",
+   "58,38 $",
+   "53,78 € (plateforme, 2026-12-12) × 1,0855 (EUR/USD BCE du 2026-12-10, dernier taux trouvé)."
+  ],
+  [
+   "Offre en circulation",
+   "593,6 M SOL",
+   "34,4 Md$ ÷ 57,95 $ (Global Banking & Finance, 2026-12-11). Offre totale 638,8 M (CoinMarketCap, 2026-12-06)."
+  ],
+  [
+   "Capitalisation",
+   "34,65 Md$ (31,9 Md€)",
+   "58,38 × 593,6 M ; entièrement diluée : 58,38 × 638,8 M = 37,3 Md$."
+  ],
+  [
+   "Capitalisation / REV",
+   "114 (96 au rythme de septembre)",
+   "REV T3 2026 75,7 M$ × 4 = 302,8 M$ ; septembre 30,1 M$ × 12 = 361 M$. Rendement REV = 0,87 %."
+  ],
+  [
+   "Capitalisation / revenus applicatifs",
+   "29",
+   "299,1 M$ × 4 = 1 196 M$."
+  ],
+  [
+   "Émission / REV",
+   "4,3",
+   "Inflation 3,82 % (juin) × 0,85^0,5 = 3,52 % estimée en décembre ; × 638,8 M = 22,5 M SOL/an × 58,38 $ = 1,31 Md$."
+  ],
+  [
+   "Staking réel",
+   "~2,9 %",
+   "6,38 % (rendement réseau T2 2026, Coinbase) − 3,52 %."
+  ],
+  [
+   "Comparaison Ether",
+   "~1 100 fois le REV",
+   "~1 506 $ × ~120,7 M ETH = 182 Md$ ; REV T3 41,1 M$ × 4 (offre ETH non revérifiée)."
+  ],
+  [
+   "Croissance implicite",
+   "~7 %/an",
+   "8 % − 0,87 %, ordre de grandeur : le prix contient une prime monétaire."
+  ],
+  [
+   "Rendement attendu",
+   "12 mois +10,5 % ; 5 ans 8,0 %/an hors staking",
+   "12 mois : 0,25 × 76,6 % + 0,45 × 7,8 % − 0,30 × 40,5 %. 5 ans : 0,25 × 38,7 % + 0,45 × 9,1 % − 0,30 × 19,3 % par an."
+  ],
+  [
+   "Asymétrie",
+   "1,9 (12 mois) ; 6,3 (5 ans)",
+   "76,6 ÷ 40,5 ; 413 ÷ 66."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Le bitcoin se reprend, retour des flux ETF, protection post-quantique livrée en mars : ~95 € (+77 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Marché crypto en range, Fed restrictive : ~58 € (+8 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Nouvelle jambe baissière, ventes de trésoreries cotées, rupture des 52 $ : ~32 € (−40 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Couche de règlement des stablecoins et actifs tokenisés, REV ×10 : ~276 € (+38,7 %/an)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Usage en hausse, captation faible : ~83 € (+9,1 %/an)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Perte de parts, réglementation hostile ou crypto en déclin : ~18 € (−19,3 %/an)."
+  }
+ ],
+ "risques": [
+  "Perte permanente : marché crypto durablement baissier, Solana à bêta élevé amplifie le bitcoin.",
+  "Perte permanente : activité qui migre vers un concurrent (Ethereum et couches 2, Hyperliquid, Tron), coûts de migration faibles.",
+  "Captation insuffisante : émission ~4 fois le REV, dilution des non-stakers.",
+  "Risque quantique et exécution de la migration (taille des signatures, échéance du 31 mars 2027).",
+  "Ventes des trésoreries cotées (Forward ~1,5 % de l'offre) et réglementation américaine bloquée."
+ ],
+ "changer": "Vers le haut : 4 semaines de flux ETF positifs ; REV T4 ≥ 75 M$ malgré la baisse du cours ; activation de SIMD-0550 datée ; protection post-quantique livrée au 31 mars 2027 ; stablecoins au-dessus de 15 Md$ ; bitcoin durablement au-dessus de 60 000 $. Vers le bas : clôture hebdomadaire sous 52 $ (48 €) ; panne majeure ; retard post-quantique ; ventes de Forward au-delà d'1 M SOL ; REV trimestriel sous 50 M$ ; part des transferts de stablecoins sous 20 %.",
+ "faits": [
+  {
+   "d": "2026-12-10",
+   "t": "SOL ~60 $ ; ETF américains −12,22 M$ le 8 déc. (FSOL, BSOL), ~−65 M$ sur novembre."
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Fed +25 pb à 4,00-4,25 %, médiane fin 2027 à 4,6 % ; bitcoin vers 48 000 $."
+  },
+  {
+   "d": "2026-12-04",
+   "t": "−16 % en une séance, plus bas à 52,10 $ (Coinbase), plus bas depuis nov. 2023, liquidations."
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Feuille de route post-quantique : protection des avoirs au 31 mars 2027 ; essai à ~18 400 tx/s le 1er déc."
+  },
+  {
+   "d": "2026-12-02",
+   "t": "Avis NSA pressant la migration post-quantique (EdDSA, BLS cités) ; vente sur toute la crypto."
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Stablecoins sur Solana −1,81 Md$ en novembre, à 12,80 Md$."
+  },
+  {
+   "d": "2026-11-17",
+   "t": "Kyle Samani (Forward Industries) n'exclut pas de vendre des SOL."
+  },
+  {
+   "d": "2026-10-21",
+   "t": "Alpenglow actif sur le réseau principal (finalité ~150 ms)."
+  },
+  {
+   "d": "2026-10-15",
+   "t": "Blockworks T3 : REV 75,7 M$ (+48 %), revenus applicatifs 299,1 M$."
+  },
+  {
+   "d": "2026-09-15",
+   "t": "CLARITY Act bloqué au Sénat (49-50)."
+  },
+  {
+   "d": "2026-08-28",
+   "t": "SGP-0002 adopté (67,0 %) : désinflation −30 %/an, pas encore activée."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-17",
+   "t": "Décision de la BCE"
+  },
+  {
+   "d": "2026-12",
+   "t": "Agave 4.5 prévue (comptes par transaction 64 → 96)"
+  },
+  {
+   "d": "2027-01",
+   "t": "Rapport Blockworks T4 2026 (à confirmer)"
+  },
+  {
+   "d": "2027-01",
+   "t": "Nouveau Congrès : sort du CLARITY Act"
+  },
+  {
+   "d": "2027-03-31",
+   "t": "Protection post-quantique visée sur le réseau principal"
+  }
+ ],
+ "niveaux": "53,78 € (58,38 $) au 2026-12-12. 48,0 € (52,10 $) = plus bas du 4-5 déc. ; 55,4 € (60,13 $) = plus bas de juin, ancien plancher ; 69-76 € (75-83 $) = prix d'achat récents de Forward ; 73,5 € = moyenne 50 jours (79,82 $) ; 79,6 € = moyenne 200 jours (86,36 $) ; 28-37 € (30-40 $) = zone suivante si 52 $ cède.",
+ "dividende": "Aucun. Staking ~6,4 % nominal, ~2,9 % net d'inflation (staking direct ou ETP avec staking) ; détention simple = dilution ~3,5 %/an.",
+ "acces": "Crypto-actif : jamais éligible au PEA. Détention directe (plateforme d'échange ou courtier) ou ETP/ETN Solana cotés en Europe, certains avec staking. Disponibilité chez Trade Republic à vérifier. Fiscalité française des actifs numériques à vérifier pour 2027.",
+ "sensibilites": {
+  "bitcoin et appétit pour le risque": 2,
+  "taux de la Fed et dollar": -2,
+  "flux des ETF": 2,
+  "réglementation américaine": 1,
+  "activité spéculative (mèmes)": 1,
+  "stablecoins et actifs tokenisés": 2,
+  "politique d'émission": 1,
+  "risque quantique": -2,
+  "ventes des trésoreries cotées": -1,
+  "concurrence des autres réseaux": -1
+ },
+ "liens": [
+  [
+   "BTC-EUR",
+   "référence de marché"
+  ],
+  [
+   "ETH-EUR",
+   "concurrent"
+  ],
+  [
+   "FWDI",
+   "détenteur"
+  ],
+  [
+   "HSDT",
+   "détenteur"
+  ],
+  [
+   "SBET",
+   "pair"
+  ],
+  [
+   "COIN",
+   "fournisseur"
+  ]
+ ],
+ "averifier": [
+  "Taux BCE du 11 décembre",
+  "Cours SOL-EUR depuis une source de marché",
+  "Date d'activation de SIMD-0550",
+  "Inflation exacte de décembre 2026",
+  "Ventes effectives de Forward (traqueurs non officiels)",
+  "Pannes du réseau en 2026",
+  "Offre ETH pour la comparaison",
+  "Disponibilité de SOL et des ETP Solana chez Trade Republic",
+  "Fiscalité française des actifs numériques en 2027",
+  "Flux ETF après le 8 décembre"
+ ],
+ "sources": [
+  "Blockworks, rapport T3 2026 sur Solana (2026-10-15)",
+  "Fidelity Digital Assets, Signals Report T3 2026",
+  "Solana Foundation : page Alpenglow (nov. 2026), annonce post-quantique (2026-12-03)",
+  "Cointelegraph (2026-10-21, 2026-12-03)",
+  "The Block (2026-11-10, 2026-12-09)",
+  "TokenPost (2026-12-10)",
+  "Global Banking & Finance (2026-12-11)",
+  "Cryptoticker (2026-12-05)",
+  "Solana Compass (déc. 2026)",
+  "Coinbase, rapport validateurs T2 2026",
+  "Forum Solana SIMD-0550 ; crypto.news (vote du 2026-08-28)",
+  "Orrick, DLA Piper (CLARITY Act)",
+  "Banca d'Italia, taux de référence BCE du 2026-12-10"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Crypto-actif sans émetteur : couche methode/secteurs/crypto-actifs.md (créée le 2026-12-13). Pas de PER, ROIC ni cash-flow : remplacés par capitalisation / REV, émission / REV et staking réel. Pondérations inchangées."
+}
