@@ -343,6 +343,46 @@ qui prennent la suite de `data/queue.json`. Revue le dimanche 21 h 19 ; extensio
   de contrôle, dépendance à un client ou à un produit, financement des 24 prochains mois, émissions d'actions récentes,
   qualité de l'auditeur et retards de dépôt à la SEC.
 
+### Étage 1 Europe — rapports ESEF (2026-12-14)
+
+- `scripts/fundamentals_eu.py` (job `europe` du workflow `fundamentals.yml`, chaque nuit après les États-Unis, et à la demande
+  avec les entrées `europe_seule`, `limite`, `budget`) : mêmes indicateurs et mêmes formules que `fundamentals_us.py`, dont il
+  réutilise `finish`, `aggregate`, `sanity`, les cours Yahoo et le classement. Sources : **filings.xbrl.org** (XBRL International,
+  rapports ESEF collectés auprès des mécanismes officiels : AMF, AFM, FSMA, CONSOB, CNMV, CMVM, FI suédoise, Nasdaq Helsinki,
+  Virk, Oslo Børs, OeKB, LuxSE, PAP, Athex ; Royaume-Uni via la FCA, même format, taxonomie IFRS), faits lus en xBRL-JSON
+  (sans dimension) ; change **BCE** ; Yahoo pour la clôture, la devise de cotation et l'industrie des valeurs non classées.
+  Pas d'adresse mail : l'en-tête User-Agent donne le lien du dépôt.
+- Couverture : FR, NL, BE, IT, ES, PT, FI, SE, DK, NO, AT, LU, GB, PL, GR. **Allemagne et Irlande absentes de filings.xbrl.org,
+  Suisse hors ESEF** : `data/hors_esef.json` (avec la raison pour chaque valeur classée à la main non couverte). Rapports
+  déposés à la main dans `data/manuel/<SYMBOLE>/` : listés dans `hors_esef.json`, lecture automatique pas encore écrite.
+- Différences avec les États-Unis : **pas de douze mois glissants** (seuls les rapports annuels sont balisés : tous les ratios
+  portent sur le dernier exercice publié, `fye`) ; historique court (ESEF depuis 2020-2021, `MIN_YEARS` = 2 ; lecture d'un
+  rapport sur deux, chacun donnant deux exercices, `MAX_FILINGS` = 4) ; pas de page de garde : actions = 
+  `NumberOfSharesOutstanding`, sinon moyenne pondérée, contrôlées par le résultat par action (écart de plus de 2 fois = le
+  BPA fait foi : erreur d'échelle vue sur Alm. Brand) ; résultat d'exploitation : `ProfitLossFromOperatingActivities`, sinon
+  extension de la société reconnue par son nom (`EXT`), sinon avant impôt + charges − produits financiers. Montants en
+  millions de la devise des comptes (`cur`) ; `mc`, `ca_e`, `rn_e`, `ve_e` en M€ ; `mc_usd` en M$ (seuils 300 M$ et 2 Md$
+  communs, médianes « ensemble »). `fin` = maillon financier, sinon comptes de banque ou d'assurance.
+- Correspondance LEI → symbole : `data/fundamentals/eu_map.json` (public : LEI et symboles seulement). D'abord le classement à
+  la main (nom et pays), puis la recherche Yahoo sur le nom déposé (ressemblance des noms ≥ 0,5, place du pays). Une erreur se
+  corrige à la main dans ce fichier : `"how": "manuel"` avec le bon `tk` (ou `"tk": null` pour écarter), jamais écrasé.
+- Téléchargements : chaque rapport n'est lu qu'une fois (extrait compact gardé par `actions/cache`, clé `eu-facts-`) ; chaque
+  nuit `DL_BUDGET_MIN` minutes au plus (8 en parallèle), dernier rapport de chaque société d'abord, puis les plus anciens ;
+  `reste_a_telecharger` dans `data/fundamentals_eu_meta.json`. Les rapports pèsent souvent des dizaines de Mo : la couverture
+  complète de l'historique prend plusieurs nuits.
+- Classement : environ 700 grandes valeurs européennes classées à la main le 2026-12-14 dans
+  `data/classification_overrides.json` (champs `nom`, `pays`, `main`) ; les autres par l'industrie Yahoo ; le reste
+  « à classer », listé dans `a_classer` de `fundamentals_eu_meta.json`.
+- Sorties : `data/fundamentals/eu.json`, `eu_series.json`, `data/fundamentals_eu_meta.json` (balises retenues, `diagnostic` =
+  balises candidates quand dette, résultat d'exploitation ou chiffre d'affaires manquent, `controle`, `couverture` par pays,
+  `a_classer`, `alertes`), `data/hors_esef.json`. `data/sectors.json` garde `secteurs` / `maillons` (États-Unis) et reçoit
+  `eu`, `ensemble` (États-Unis + Europe, mc en Md$) et `ecart_eu_us` (PER et VE/EBIT médians par maillon, écart en %).
+- Radar : `scripts/radar.py` lit les deux zones et classe chaque société **contre les sociétés de sa zone** (champ `zone`,
+  `mc` en M$ pour toutes). File : `build_queue.py` ajoute à chaque passage les leaders européens manquants (3 premiers du
+  maillon européen en « complete », 4e à 10e en « rapide ») et le radar européen (60 lignes « todo » au plus), entrelacés au
+  rythme d'une passe puis alternés par blocs de 7 avec les « todo » existants ; emile et promotion gardent leur place.
+  Champs `zone: "eu"`, `pays`, `place` (Euronext Paris…).
+
 ## Charte (reprise de Salmon Outlook)
 
 Fond Sand `#ebe4d6`, cartes `rgba(251,247,239,.95)`, filets `#dbd0bd`. Encre propre à la plateforme :

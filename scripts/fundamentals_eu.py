@@ -54,6 +54,8 @@ WORKERS = 8                      # téléchargements simultanés (rester courtoi
 RETRY_DAYS = 60                  # une société introuvable chez Yahoo est recherchée de nouveau après ce délai
 STEP_YEARS = 2                   # un rapport annuel donne deux exercices : on lit un rapport sur deux
 MAX_FILINGS = 4                  # rapports lus par société (8 exercices au plus)
+MAX_AGE_DAYS = 760               # dernier exercice lu de plus de ~25 mois : société écartée (rapport récent manquant)
+PB_MAX = 40                      # cours / fonds propres au-delà duquel on cherche une erreur d'échelle des actions
 LIMIT = int(os.environ.get("EU_LIMIT", "0"))  # essai : nombre maximal de sociétés (0 = toutes)
 
 BASE = "https://filings.xbrl.org"
@@ -88,7 +90,9 @@ LOG = []
 # (expressions EXT_*), documentées dans fundamentals_eu_meta.json.
 I = "ifrs-full"
 DUR = {
-    "ca": [(I, "Revenue"), (I, "RevenueFromContractsWithCustomers"), (I, "InsuranceRevenue")],
+    "ca": [(I, "Revenue"), (I, "RevenueFromContractsWithCustomers"), (I, "InsuranceRevenue"), (I, "RevenueFromSaleOfGoods"),
+           (I, "RevenueAndOperatingIncome")],
+    "svc": [(I, "RevenueFromRenderingOfServices")],
     "mb": [(I, "GrossProfit")],
     "cogs": [(I, "CostOfSales")],
     "ebit": [(I, "ProfitLossFromOperatingActivities")],
@@ -97,6 +101,7 @@ DUR = {
     "tax": [(I, "IncomeTaxExpenseContinuingOperations")],
     "fcost": [(I, "FinanceCosts")],
     "fincome": [(I, "FinanceIncome")],
+    "fnet": [(I, "FinanceIncomeCost")],
     "da": [(I, "DepreciationAndAmortisationExpense"),
            (I, "AdjustmentsForDepreciationAndAmortisationExpense"),
            (I, "DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss"),
@@ -129,7 +134,22 @@ INST = {
     "loyers_c": [(I, "CurrentLeaseLiabilities")],
     "fp": [(I, "EquityAttributableToOwnersOfParent"), (I, "Equity")],
     "so": [(I, "NumberOfSharesOutstanding")],
+    "fl_nc": [(I, "NoncurrentFinancialLiabilities")],
+    "fl_c": [(I, "CurrentFinancialLiabilities")],
 }
+# composantes de la dette quand l'emprunt total n'est pas balisé : (non courant, courant)
+DEBT_PARTS = [("NoncurrentPortionOfNoncurrentLoansReceived", "CurrentLoansReceivedAndCurrentPortionOfNoncurrentLoansReceived"),
+              ("NoncurrentPortionOfNoncurrentBondsIssued", "CurrentBondsIssuedAndCurrentPortionOfNoncurrentBondsIssued"),
+              ("NoncurrentPortionOfOtherNoncurrentBorrowings", "OtherCurrentBorrowingsAndCurrentPortionOfOtherNoncurrentBorrowings"),
+              ("NoncurrentPortionOfNoncurrentSecuredBankLoansReceived",
+               "CurrentSecuredBankLoansReceivedAndCurrentPortionOfNoncurrentSecuredBankLoansReceived"),
+              ("NoncurrentPortionOfNoncurrentNotesAndDebenturesIssued",
+               "CurrentNotesAndDebenturesIssuedAndCurrentPortionOfNoncurrentNotesAndDebenturesIssued"),
+              (None, "CurrentCommercialPapersIssued")]
+for _k, (_a, _b) in enumerate(DEBT_PARTS):
+    if _a:
+        INST[f"part{_k}_nc"] = [(I, _a)]
+    INST[f"part{_k}_c"] = [(I, _b)]
 # extensions (nom local, sans préfixe) : utilisées seulement quand aucune balise ifrs-full ne donne l'exercice
 EXT = {
     "ca": r"^(Total)?(Net)?(Revenues?|Sales|NetSales|Turnover|NetBankingIncome|NetRevenues?|TotalRevenues?)$",
@@ -267,7 +287,9 @@ def by_entity(filings):
     Plusieurs rapports pour une même clôture (langues, corrections) : le moins d'erreurs, puis le plus récent."""
     E = {}
     for a in filings:
-        e = E.setdefault(a["lei"], {"name": None, "cc": a.get("country"), "per": {}})
+        e = E.setdefault(a["lei"], {"name": None, "cc": a.get("country"), "ccs": [], "per": {}})
+        if a.get("country") and a["country"] not in e["ccs"]:
+            e["ccs"].append(a["country"])  # une société peut déposer dans deux pays (AstraZeneca : Royaume-Uni et Suède)
         if a.get("ename"):
             e["name"] = a["ename"]
         k = a["period_end"]
@@ -284,7 +306,7 @@ def by_entity(filings):
 # ---------------------------------------------------------------- 2. LEI -> symbole Yahoo
 STOP = set("""sa se nv n v ab publ asa as a s plc spa p ag oyj abp bv group groupe gruppo grupo holding holdings the de la le les
 et and company co ltd limited sca scs societe europeenne anonima sociedad anonyme aktiebolag aktieselskab corp corporation
-inc international ab oy ltd groep gruppe gruppen koncern sgps s.a spa sicaf sicav ord shares class b a reit plc. nyrt ad dd d.d sab public""".split())
+inc international ab oy ltd groep gruppe gruppen koncern aktiebolaget spolka akcyjna anonymi etaireia sgps s.a spa sicaf sicav ord shares class b a reit plc. nyrt ad dd d.d sab public""".split())
 
 
 def norm(s):
@@ -330,16 +352,19 @@ def yahoo_search(q):
 def map_entities(E, hand, mp):
     """Complète mp (eu_map.json) : d'abord les sociétés classées à la main (nom et pays), puis la recherche Yahoo."""
     today = date.today()
-    taken = {v["tk"]: k for k, v in mp.items() if v.get("tk")}
     # 2a. classement à la main : pour chaque symbole, la société du même pays dont le nom contient tous les mots du nom
     #     retenu, avec le moins de mots en trop (écarte les filiales émettrices d'obligations : « … Home Loan SFH »)
+    for lei in [l for l, v in mp.items() if v.get("how") == "main"]:
+        del mp[lei]  # recalculé à chaque passage : le classement à la main peut avoir changé
+    taken = {v["tk"]: k for k, v in mp.items() if v.get("tk")}
     by_cc = {}
     for lei, e in E.items():
         if e.get("name"):
-            by_cc.setdefault(e["cc"], []).append((lei, set(norm(e["name"]))))
+            for cc in e["ccs"]:
+                by_cc.setdefault(cc, []).append((lei, set(norm(e["name"]))))
     n_hand = 0
     for tk, h in hand.items():
-        if tk in taken:
+        if tk in taken and (mp.get(taken[tk]) or {}).get("how") == "manuel":
             continue
         suf = "." + tk.rsplit(".", 1)[1]
         ccs = [cc for cc, (_, sufs) in COUNTRIES.items() if suf in sufs]
@@ -347,15 +372,24 @@ def map_entities(E, hand, mp):
         if not want:
             continue
         best = None
-        for cc in ccs:
-            for lei, toks in by_cc.get(cc, []):
-                m = mp.get(lei) or {}
-                if want <= toks and not m.get("tk") and m.get("how") != "manuel":
-                    k = (len(toks - want), len(E[lei]["name"]), lei)
-                    if k[0] <= 4 and (best is None or k < best):
-                        best = k
+        for strict, pool in ((False, ccs), (True, [c for c in by_cc if c not in ccs])):
+            if best:
+                break
+            # second tour (autre pays de dépôt : Unilever, RELX déposent aux Pays-Bas) : nom identique exigé
+            for cc in pool:
+                for lei, toks in by_cc.get(cc, []):
+                    m = mp.get(lei) or {}
+                    if want <= toks and m.get("how") not in ("manuel", "main"):
+                        k = (len(toks - want), len(E[lei]["name"]), lei)
+                        if k[0] <= (0 if strict else 4) and (best is None or k < best):
+                            best = k
         if best:
             lei = best[2]
+            old = (mp.get(lei) or {}).get("tk")
+            if old and taken.get(old) == lei:
+                del taken[old]  # le classement à la main l'emporte sur la recherche Yahoo
+            if tk in taken and taken[tk] != lei:
+                mp[taken[tk]] = dict(mp[taken[tk]], tk=None, note=f"{tk} attribué à la main à {lei}")
             mp[lei] = {"tk": tk, "name": E[lei]["name"], "cc": E[lei]["cc"], "how": "main", "d": today.isoformat()}
             taken[tk] = lei
             n_hand += 1
@@ -368,7 +402,7 @@ def map_entities(E, hand, mp):
             continue
         if m and m.get("d") and (today - date.fromisoformat(m["d"])).days < RETRY_DAYS:
             continue
-        if not e.get("name") or e["cc"] not in COUNTRIES:
+        if not e.get("name") or not any(cc in COUNTRIES for cc in e["ccs"]):
             continue
         todo.append(lei)
     n_ok = n_try = 0
@@ -379,7 +413,7 @@ def map_entities(E, hand, mp):
         if not q:
             continue
         n_try += 1
-        sufs = COUNTRIES[e["cc"]][1]
+        sufs = [x for cc in e["ccs"] if cc in COUNTRIES for x in COUNTRIES[cc][1]]
         cands = []
         for sym, nm in yahoo_search(q):
             suf = "." + sym.rsplit(".", 1)[1] if "." in sym else ""
@@ -388,6 +422,7 @@ def map_entities(E, hand, mp):
             s = sim(nm, e["name"])
             if s >= 0.5:
                 cands.append((s, -sufs.index(suf), sym, nm))
+                # déjà classé à la main sous un autre symbole de la même société ? (AZN.ST / AZN.L) : on garde la main
         if cands:
             s, _, sym, nm = max(cands)
             other = taken.get(sym)
@@ -588,9 +623,17 @@ def debt_at(F, cur, at):
     dnc = F.instant("dlt_nc", cur, at)[0]
     bor = F.instant("bor", cur, at)[0]
     short = dct if dct is not None else ((dlc or 0) + (dst or 0) if (dlc is not None or dst is not None) else None)
-    if short is None and dnc is None:
-        return bor
-    return (short or 0) + (dnc or 0)
+    if short is not None or dnc is not None:
+        return (short or 0) + (dnc or 0), "emprunts"
+    if bor is not None:
+        return bor, "emprunts"
+    parts = [F.instant(k, cur, at)[0] for k in INST if k.startswith("part")]
+    if any(x is not None for x in parts):
+        return sum(x for x in parts if x is not None), "composantes"  # prêts + obligations + autres emprunts
+    a, b = F.instant("fl_nc", cur, at)[0], F.instant("fl_c", cur, at)[0]
+    if a is not None or b is not None:
+        return (a or 0) + (b or 0), "passifs financiers"  # approché : comprend dérivés et autres passifs financiers
+    return None, None
 
 
 def cash_at(F, cur, at):
@@ -629,11 +672,15 @@ def company(lei, exs):
     def ebit_of(en):
         e = g("ebit", en)
         if e is None and g("pretax", en) is not None:
-            fc, fi = g("fcost", en), g("fincome", en)
+            fc, fi, fn = g("fcost", en), g("fincome", en), g("fnet", en)
+            lab = "calcul : avant impôt + charges − produits financiers"
             if fc is not None or fi is not None:
-                tags.setdefault("ebit", {}).setdefault("calcul : avant impôt + charges − produits financiers", 0)
-                tags["ebit"]["calcul : avant impôt + charges − produits financiers"] += 1
-                return g("pretax", en) + abs(fc or 0) - abs(fi or 0)
+                e = g("pretax", en) + abs(fc or 0) - abs(fi or 0)
+            elif fn is not None:
+                e = g("pretax", en) - fn  # résultat financier net (négatif = charge)
+            if e is not None:
+                tags.setdefault("ebit", {}).setdefault(lab, 0)
+                tags["ebit"][lab] += 1
         return e
 
     def implied(en, keys=("epsd", "epsb")):
@@ -660,6 +707,10 @@ def company(lei, exs):
     rows = []
     for en in ends:
         ca, rn = g("ca", en), g("rn", en)
+        if A["ca"].get(en) and A["ca"][en][1] == f"{I}:RevenueFromSaleOfGoods":
+            sv = A["svc"].get(en)
+            if sv:
+                ca += sv[0]
         ebit = ebit_of(en)
         mb = g("mb", en)
         if mb is None and ca is not None and g("cogs", en) is not None:
@@ -674,10 +725,11 @@ def company(lei, exs):
         sh, _ = shares_of(en)
         rows.append({"end": en, "y": US.fy_label(en), "ca": ca, "mb": mb, "ebit": ebit, "rn": rn, "da": da, "fcf": fcf,
                      "cfo": cfo, "div": abs(g("div", en)) if g("div", en) is not None else None, "actd": sh,
-                     "actd0": (sh0, None, filed0 or en.isoformat()), "dette": debt_at(F, cur, en),
+                     "actd0": (sh0, None, filed0 or en.isoformat()), "dette": debt_at(F, cur, en)[0],
                      "tres": cash_at(F, cur, en), "fp": F.instant("fp", cur, en)[0]})
     last = rows[-1]
     en = last["end"]
+    dette_src = debt_at(F, cur, en)[1]
     T = {"end": en, "ca": last["ca"], "mb": last["mb"], "ebit": last["ebit"], "rn": last["rn"], "da": last["da"],
          "cfo": last["cfo"], "fcf": last["fcf"], "div": last["div"],
          "rachats": abs(g("rachats", en)) if g("rachats", en) is not None else None,
@@ -711,6 +763,7 @@ def company(lei, exs):
             diag[key] = sorted(set(cands))[:12]
     return {"lei": lei, "cur": cur, "rows": rows, "T": T, "dette": last["dette"], "tres": last["tres"], "fp": last["fp"],
             "fp_d": en, "loyers": loy, "so": so, "so_d": so_d, "sd": sd, "tags": tags, "fin_tags": fin_tags, "diag": diag,
+            "dette_src": dette_src,
             "name_xbrl": F.txt.get(f"{I}:NameOfReportingEntityOrOtherMeansOfIdentification"),
             "n_rapports": len(exs)}
 
@@ -869,6 +922,8 @@ def main():
                         futs[pool.submit(fetch_filing, nxt[1])] = nxt[0]
                 break
     left = len(pending) - n_dl
+    n_err = sum(1 for v in exs.values() for x in v if x and x.get("err"))
+    log(f"Rapports illisibles ou non téléchargés : {n_err}")
     log(f"Téléchargés : {n_dl} ; reportés au prochain passage (temps écoulé) : {left} ({time.time() - t0:.0f} s)")
 
     comps = {}
@@ -891,10 +946,14 @@ def main():
     save_map()
 
     # univers : capitalisation >= 300 M$ ; petites capitalisations : échanges suffisants
-    keep, info = [], {}
+    keep, info, perimes = [], {}, []
     for tk, lei in tks.items():
         c, p = comps[lei], px.get(tk)
         if not p:
+            continue
+        fye = c["rows"][-1]["end"]
+        if (date.today() - fye).days > MAX_AGE_DAYS:
+            perimes.append([tk, fye.isoformat()])  # dernier rapport lu trop ancien : écarté, pas de ratio périmé
             continue
         pc = price_cur(tk, by_tk.get(tk))
         last, pcm = to_major(p["last"], pc)
@@ -904,6 +963,25 @@ def main():
             sh, src = c["sd"], "moyenne pondérée"
         if (ovr.get(tk) or {}).get("exclu"):
             continue
+        # contrôle d'échelle du nombre d'actions par le cours / fonds propres (actions publiées × 10, × 100, × 1 000 :
+        # vu sur Alm. Brand, GVS, Bioton, Polar Capital) : on divise par la puissance de 10 qui rend le ratio plausible
+        px_rep0 = conv(last, pcm, c["cur"], rates)
+        scale = 1
+        if sh and px_rep0 and c["fp"] and c["fp"] > 0 and px_rep0 * sh / c["fp"] > PB_MAX:
+            pb = px_rep0 * sh / c["fp"]
+            for k_ in (10, 100, 1000, 10000):
+                if 0.3 <= pb / k_ <= 15:
+                    scale = k_
+                    break
+            if scale > 1:
+                for row in c["rows"]:
+                    if row["actd"] and 0.3 <= row["actd"] / sh <= 3:
+                        row["actd"] /= scale
+                    a0 = row["actd0"]
+                    if a0[0] and 0.3 <= a0[0] / sh <= 3:
+                        row["actd0"] = (a0[0] / scale, a0[1], a0[2])
+                sh /= scale
+                src += f" ÷ {scale} (échelle corrigée)"
         mc_usd = conv(last * sh, pcm, "USD", rates) if sh else None
         if not mc_usd or mc_usd < MIN_MCAP:
             continue
@@ -911,7 +989,7 @@ def main():
         if mc_usd < REF_MCAP and (adv or 0) < MIN_ADV_SMALL:
             continue
         keep.append(tk)
-        info[tk] = {"pc": pc, "pcm": pcm, "last": last, "sh": sh, "src": src, "mc_usd": mc_usd, "adv": adv}
+        info[tk] = {"pc": pc, "pcm": pcm, "last": last, "sh": sh, "src": src, "mc_usd": mc_usd, "adv": adv, "scale": scale}
     US.yahoo_months(px, keep)
     log(f"Univers (capitalisation ≥ {MIN_MCAP / 1e6:.0f} M$) : {len(keep)} sociétés")
 
@@ -984,6 +1062,11 @@ def main():
         if r.get("hi52") is not None:
             r["hi52"] = US.r1(r["hi52"], 2)
         f = US.sanity(r)
+        if k.get("scale", 1) > 1:
+            f.append(f"nombre d'actions publié à corriger (÷ {k['scale']}) : vérifier le rapport")
+        if not fin and c.get("dette_src") in ("composantes", "passifs financiers"):
+            f.append(f"dette lue par {c['dette_src']} : à vérifier")
+            r["dette_src"] = c["dette_src"]
         if not c["tags"].get("ebit") and not fin:
             f.append("résultat d'exploitation introuvable")
         if f:
@@ -1076,6 +1159,7 @@ def main():
              "balises_bilan": {k: [f"{a}:{b}" for a, b in v] for k, v in INST.items()},
              "extensions": EXT, "balises_retenues": tag_use, "formules": FORMULES, "controle": checks,
              "diagnostic": {mp[l]["tk"]: c["diag"] for l, c in list(comps.items()) if c.get("diag")},
+             "perimes": perimes,
              "a_classer": sorted(a_classer, key=lambda x: -(x[4] or 0)), "alertes": flagged, "journal": LOG}
     (DATA / "fundamentals_eu_meta.json").write_text(json.dumps(metaj, ensure_ascii=False, indent=1, default=str),
                                                     encoding="utf-8")
