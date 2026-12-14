@@ -118,8 +118,10 @@ DUR = {
     "sbc": [(I, "AdjustmentsForSharebasedPayments"), (I, "ExpenseFromSharebasedPaymentTransactionsWithEmployees")],
     "actd": [(I, "AdjustedWeightedAverageShares")],
     "actb": [(I, "WeightedAverageShares")],
-    "epsb": [(I, "BasicEarningsLossPerShare"), (I, "BasicAndDilutedEarningsLossPerShare")],
-    "epsd": [(I, "DilutedEarningsLossPerShare"), (I, "BasicAndDilutedEarningsLossPerShare")],
+    "epsb": [(I, "BasicEarningsLossPerShare"), (I, "BasicAndDilutedEarningsLossPerShare"),
+             (I, "BasicEarningsLossPerShareFromContinuingOperations")],
+    "epsd": [(I, "DilutedEarningsLossPerShare"), (I, "BasicAndDilutedEarningsLossPerShare"),
+             (I, "DilutedEarningsLossPerShareFromContinuingOperations")],
 }
 INST = {
     "cash": [(I, "CashAndCashEquivalents")],
@@ -583,7 +585,8 @@ class Facts:
                     if u not in SHARE_UNITS and not u.endswith("shares"):
                         continue
                 elif per_share:
-                    if not (u.startswith(f"iso4217:{cur}") and "shares" in u):
+                    # devise du BPA parfois mal balisée (Wolters Kluwer : AED pour EUR) : toute devise par action admise
+                    if not (u.startswith("iso4217:") and "shares" in u):
                         continue
                 elif u != f"iso4217:{cur}":
                     continue
@@ -691,7 +694,7 @@ def company(lei, exs):
         rn = g("rn", en)
         for k in keys:
             eps = g(k, en)
-            if rn and eps and eps > 0 and rn > 0:
+            if rn and eps and rn / eps > 0:  # perte et BPA négatif : même calcul
                 return rn / eps
         return None
 
@@ -1039,7 +1042,7 @@ def main():
         fin = bool(maillons[mai]["fin"]) if mai else c["fin_tags"]
         # on réutilise US.finish : comptes en « USD » fictifs = devise des comptes, cours converti
         c2 = dict(c, cur="USD", so=k["sh"], sd=None, cik=None)
-        meta = {"tk": tk, "name": (by_tk.get(tk) or {}).get("name") or c.get("name_xbrl") or tk, "exch": tk.rsplit(".", 1)[1],
+        meta = {"tk": tk, "name": (ovr.get(tk) or {}).get("nom") or (by_tk.get(tk) or {}).get("name") or c.get("name_xbrl") or tk, "exch": tk.rsplit(".", 1)[1],
                 "sic": 6000 if fin else None}
         months = {}
         for ym, v in (p.get("months") or {}).items():
