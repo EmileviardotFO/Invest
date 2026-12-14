@@ -5,7 +5,7 @@
   "REF_MCAP": 2000000000.0,
   "MIN_ADV_SMALL": 1000000.0,
   "MIN_YEARS": 2,
-  "DL_BUDGET_MIN": 80.0,
+  "DL_BUDGET_MIN": 12.0,
   "SEARCH_BUDGET": 2500,
   "STEP_YEARS": 2,
   "MAX_FILINGS": 4,
@@ -50,12 +50,12 @@
   },
   "BE": {
    "societes": 112,
-   "couvertes": 21,
+   "couvertes": 22,
    "reliees": 78
   },
   "IT": {
    "societes": 223,
-   "couvertes": 30,
+   "couvertes": 31,
    "reliees": 125
   },
   "ES": {
@@ -75,7 +75,7 @@
   },
   "SE": {
    "societes": 441,
-   "couvertes": 139,
+   "couvertes": 140,
    "reliees": 312
   },
   "DK": {
@@ -113,7 +113,7 @@
    "reliees": 33
   }
  },
- "reste_a_telecharger": 215,
+ "reste_a_telecharger": 0,
  "balises_duree": {
   "ca": [
    "ifrs-full:Revenue",
@@ -286,9 +286,9 @@
  },
  "balises_retenues": {
   "ca": {
-   "ifrs-full:Revenue": 1379,
-   "ifrs-full:RevenueFromContractsWithCustomers": 263,
-   "ifrs-full:RevenueAndOperatingIncome": 88,
+   "ifrs-full:Revenue": 1390,
+   "ifrs-full:RevenueFromContractsWithCustomers": 264,
+   "ifrs-full:RevenueAndOperatingIncome": 90,
    "CASAP3_2021_FR:NetBankingIncome": 1,
    "ifrs-full:InsuranceRevenue": 36,
    "ifrs-full:RevenueFromSaleOfGoods": 47,
@@ -297,15 +297,16 @@
    "evli:NetRevenue": 1,
    "BOU:NetBankingIncome": 1,
    "know:NetSales": 1,
-   "c:Revenue": 1
+   "c:Revenue": 1,
+   "panoro:TotalRevenues": 1
   },
   "rn": {
-   "ifrs-full:ProfitLossAttributableToOwnersOfParent": 1514,
-   "ifrs-full:ProfitLoss": 526
+   "ifrs-full:ProfitLossAttributableToOwnersOfParent": 1520,
+   "ifrs-full:ProfitLoss": 530
   },
   "ebit": {
-   "ifrs-full:ProfitLossFromOperatingActivities": 1692,
-   "calcul : avant impôt + charges − produits financiers": 123,
+   "ifrs-full:ProfitLossFromOperatingActivities": 1694,
+   "calcul : avant impôt + charges − produits financiers": 124,
    "bcs:OperatingIncome": 1,
    "fnacdarty:OperatingIncome": 1,
    "vicat:EBIT": 1,
@@ -313,60 +314,61 @@
    "fundingcircle:OperatingIncome": 1,
    "genf:OperatingProfit": 1,
    "CPIFI:OperatingResult": 1,
+   "thermador:OperatingProfit": 1,
    "trai:OperatingResult": 1
   },
   "dep": {
-   "ifrs-full:DepreciationExpense": 61
+   "ifrs-full:DepreciationExpense": 64
   },
   "amort": {
-   "ifrs-full:AmortisationExpense": 28
+   "ifrs-full:AmortisationExpense": 29
   },
   "cfo": {
-   "ifrs-full:CashFlowsFromUsedInOperatingActivities": 1852,
-   "ifrs-full:CashFlowsFromUsedInOperations": 60
+   "ifrs-full:CashFlowsFromUsedInOperatingActivities": 1857,
+   "ifrs-full:CashFlowsFromUsedInOperations": 63
   },
   "capex": {
-   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": 1187,
-   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets": 343
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": 1198,
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets": 344
   },
   "epsd": {
-   "ifrs-full:DilutedEarningsLossPerShare": 1621
+   "ifrs-full:DilutedEarningsLossPerShare": 1623
   },
   "div": {
-   "ifrs-full:DividendsPaid": 118,
-   "ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities": 459,
-   "ifrs-full:DividendsPaidClassifiedAsFinancingActivities": 1027
+   "ifrs-full:DividendsPaid": 121,
+   "ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities": 463,
+   "ifrs-full:DividendsPaidClassifiedAsFinancingActivities": 1035
   },
   "da": {
-   "ifrs-full:DepreciationAndAmortisationExpense": 535,
-   "ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 247,
-   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense": 416,
+   "ifrs-full:DepreciationAndAmortisationExpense": 542,
+   "ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 249,
+   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense": 420,
    "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpenseAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 176
   },
   "rachats": {
    "ifrs-full:PaymentsToAcquireOrRedeemEntitysShares": 650
   },
   "tax": {
-   "ifrs-full:IncomeTaxExpenseContinuingOperations": 1827
+   "ifrs-full:IncomeTaxExpenseContinuingOperations": 1828
   },
   "pretax": {
-   "ifrs-full:ProfitLossBeforeTax": 1791
+   "ifrs-full:ProfitLossBeforeTax": 1792
   },
   "epsb": {
-   "ifrs-full:BasicEarningsLossPerShare": 1690
+   "ifrs-full:BasicEarningsLossPerShare": 1691
   },
   "sbc": {
-   "ifrs-full:AdjustmentsForSharebasedPayments": 529,
+   "ifrs-full:AdjustmentsForSharebasedPayments": 530,
    "ifrs-full:ExpenseFromSharebasedPaymentTransactionsWithEmployees": 26
   },
   "fcost": {
-   "ifrs-full:FinanceCosts": 104
+   "ifrs-full:FinanceCosts": 105
   },
   "cogs": {
-   "ifrs-full:CostOfSales": 116
+   "ifrs-full:CostOfSales": 117
   },
   "mb": {
-   "ifrs-full:GrossProfit": 711
+   "ifrs-full:GrossProfit": 714
   },
   "fincome": {
    "ifrs-full:FinanceIncome": 81
@@ -8286,6 +8288,10 @@
    "2020-12-31"
   ],
   [
+   "STRAP.CO",
+   "2021-12-31"
+  ],
+  [
    "SVRS.WA",
    "2023-12-31"
   ],
@@ -8352,6 +8358,13 @@
  ],
  "a_classer": [
   [
+   "GVS.MI",
+   "GVS S.P.A.",
+   "Italie",
+   "",
+   116484.0
+  ],
+  [
    "HLUN-B.CO",
    "H. LUNDBECK A/S",
    "Danemark",
@@ -8364,6 +8377,13 @@
    "Suède",
    "",
    2288.0
+  ],
+  [
+   "ENRO.ST",
+   "Eniro Group AB",
+   "Suède",
+   "",
+   2250.0
   ],
   [
    "GIMB.BR",
@@ -9617,12 +9637,6 @@
    ]
   ],
   [
-   "HTWS.L",
-   [
-    "nombre d'actions publié à corriger (÷ 10) : vérifier le rapport"
-   ]
-  ],
-  [
    "IDR.MC",
    [
     "dette introuvable : balise à vérifier"
@@ -9972,8 +9986,7 @@
    "RMV.L",
    [
     "dette introuvable : balise à vérifier",
-    "ROIC > 150 %",
-    "nombre d'actions publié à corriger (÷ 10) : vérifier le rapport"
+    "ROIC > 150 %"
    ]
   ],
   [
@@ -10341,6 +10354,12 @@
    ]
   ],
   [
+   "ENRO.ST",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "FSG.L",
    [
     "marge brute > 90 % hors logiciel"
@@ -10380,6 +10399,12 @@
    "GTT.PA",
    [
     "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
+   "GVS.MI",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -10470,8 +10495,7 @@
   [
    "SBRE.L",
    [
-    "dette introuvable : balise à vérifier",
-    "résultat d'exploitation introuvable"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -10534,30 +10558,15 @@
   "BCE : 45 devises ; EUR/USD 1.082",
   "Rapports listés : 16080 (FR 1188, NL 658, BE 709, IT 874, ES 733, PT 275, FI 1169, SE 1841, DK 2251, NO 1199, AT 601, LU 266, GB 2987, PL 876, GR 711, IE 0, DE 0)",
   "Correspondances par le classement à la main : 721",
-  "Recherche Yahoo : 2 sociétés cherchées, 1 trouvées (1 s) ; 0 reportées au prochain passage",
-  "Rapports à lire : 4782 (2417 déjà en cache, 2365 à télécharger)",
-  "Échec https://filings.xbrl.org/XLEZHWWOI4HFQDGL4793/2020-12-31/ESEF/PL/0/3 skons_sprawozdanie finansowe_2020.json (URL can't contain control characters. '/XLEZHWWOI4HFQDGL4793/2020-12-31/ESEF/PL/0/3 skons_sprawozdanie finansowe_2020.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/NMH2KF074RKAGTH4CM63/2020-12-31/ESEF/PL/0/2020_12_GK_BNPPARIBAS_Sprawozdanie skonsolidowane.jso (URL can't contain control characters. '/NMH2KF074RKAGTH4CM63/2020-12-31/ESEF/PL/0/2020_12_GK_BNPPARIBAS_Sprawozdanie skonsolidowane.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/259400YLRTOBISHBVX41/2020-12-31/ESEF/PL/0/PL_Skonsolidowane Sprawozdanie Finansowe ING Bank Sla (URL can't contain control characters. '/259400YLRTOBISHBVX41/2020-12-31/ESEF/PL/0/PL_Skonsolidowane Sprawozdanie Finansowe ING Bank Slaski_2020.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/259400NXH0FT0MF6PV21/2020-12-31/ESEF/PL/0/Skonsolidowane sprawozdanie finansowe.json (URL can't contain control characters. '/259400NXH0FT0MF6PV21/2020-12-31/ESEF/PL/0/Skonsolidowane sprawozdanie finansowe.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/MKP1B7E76TN04CD85Z79/2020-12-31/ESEF/PL/0/SF_GRUPA BOS_31_12_2020.json (URL can't contain control characters. '/MKP1B7E76TN04CD85Z79/2020-12-31/ESEF/PL/0/SF_GRUPA BOS_31_12_2020.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/5967007LIEEXZXKC2G83/2023-12-31/ESEF/NO/0/Aquila Holdings ASA-2023-12-31-en.json (URL can't contain control characters. '/5967007LIEEXZXKC2G83/2023-12-31/ESEF/NO/0/Aquila Holdings ASA-2023-12-31-en.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/529900BIDQN2AOKV6N08/2023-12-31/ESEF/NO/0/Annual Report 2023 Elopak ASA ESEF-2023-12-31-en.json (URL can't contain control characters. '/529900BIDQN2AOKV6N08/2023-12-31/ESEF/NO/0/Annual Report 2023 Elopak ASA ESEF-2023-12-31-en.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/5967007LIEEXZXH9Q807/2023-12-31/ESEF/NO/0/Eqva ASA-2023-12-31-en.json (URL can't contain control characters. '/5967007LIEEXZXH9Q807/2023-12-31/ESEF/NO/0/Eqva ASA-2023-12-31-en.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/25940046GV7I3I2ZN618/2021-12-31/ESEF/PL/0/21 YE GTC IFRS FS Conso PLN Financial statements_fina (URL can't contain control characters. '/25940046GV7I3I2ZN618/2021-12-31/ESEF/PL/0/21 YE GTC IFRS FS Conso PLN Financial statements_final.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/2594007UWMET14SZLP96/2020-12-31/ESEF/PL/0/Skonsolidowane sprawozdanie finansowe GK Kino Polska  (URL can't contain control characters. '/2594007UWMET14SZLP96/2020-12-31/ESEF/PL/0/Skonsolidowane sprawozdanie finansowe GK Kino Polska TV SA za 2020 r..json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/259400O6XNB3600CYB37/2021-12-31/ESEF/PL/0/Polimex Mostostal-2021-12-31-pl.json (URL can't contain control characters. '/259400O6XNB3600CYB37/2021-12-31/ESEF/PL/0/Polimex Mostostal-2021-12-31-pl.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/54930050TPKOLSE1ZZ71/2022-12-31/ESEF/NO/0/Wilhelmsen Holding-2022-12-31-en.json (URL can't contain control characters. '/54930050TPKOLSE1ZZ71/2022-12-31/ESEF/NO/0/Wilhelmsen Holding-2022-12-31-en.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/969500IKELAA58Q3C212/2022-03-31/ESEF/FR/0/AVENIR TELECOM-2022-03-31-fr.json (URL can't contain control characters. '/969500IKELAA58Q3C212/2022-03-31/ESEF/FR/0/AVENIR TELECOM-2022-03-31-fr.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/5967007LIEEXZXKC2G83/2021-12-31/ESEF/NO/0/Carbon TransitionASA-2021-12-31-en.json (URL can't contain control characters. '/5967007LIEEXZXKC2G83/2021-12-31/ESEF/NO/0/Carbon TransitionASA-2021-12-31-en.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/5967007LIEEXZXJOX483/2021-12-31/ESEF/NO/0/Medistim ASA-2021-12-31-en.json (URL can't contain control characters. '/5967007LIEEXZXJOX483/2021-12-31/ESEF/NO/0/Medistim ASA-2021-12-31-en.json' (found at least ' '))",
-  "Échec https://filings.xbrl.org/7437009IVYWGEE4S7B77/2021-12-31/ESEF/FI/1/Optomed Oyj-2021-12-31-en.json (URL can't contain control characters. '/7437009IVYWGEE4S7B77/2021-12-31/ESEF/FI/1/Optomed Oyj-2021-12-31-en.json' (found at least ' '))",
-  "Rapports illisibles ou non téléchargés : 31",
-  "Téléchargés : 2150 ; reportés au prochain passage (temps écoulé) : 215 (5304 s)",
-  "Sociétés avec au moins 2 exercices lisibles : 1898",
-  "Cours trouvés : 1889 sur 1898",
+  "Recherche Yahoo : 0 sociétés cherchées, 0 trouvées (0 s) ; 0 reportées au prochain passage",
+  "Rapports à lire : 4782 (4567 déjà en cache, 215 à télécharger)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXHGO849/2021-12-31/ESEF/NO/0/SOLSTAD OFFSHORE ASA-2021-12-31-en.json (URL can't contain control characters. '/5967007LIEEXZXHGO849/2021-12-31/ESEF/NO/0/SOLSTAD OFFSHORE ASA-2021-12-31-en.json' (found at least ' '))",
+  "Rapports illisibles ou non téléchargés : 32",
+  "Téléchargés : 215 ; reportés au prochain passage (temps écoulé) : 0 (935 s)",
+  "Sociétés avec au moins 2 exercices lisibles : 1899",
+  "Cours trouvés : 1890 sur 1899",
   "Fiches Yahoo lues : 800",
-  "Univers (capitalisation ≥ 300 M$) : 705 sociétés",
+  "Univers (capitalisation ≥ 300 M$) : 708 sociétés",
   "BGEO.L : pas de taux BCE pour GBP -> GEL",
   "SEPL.L : pas de taux BCE pour GBP -> NGN"
  ]
