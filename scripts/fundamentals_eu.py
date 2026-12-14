@@ -762,7 +762,7 @@ def company(lei, exs):
                         cands.append(f"{c}={v_ / 1e6:.0f}")
             diag[key] = sorted(set(cands))[:12]
     return {"lei": lei, "cur": cur, "rows": rows, "T": T, "dette": last["dette"], "tres": last["tres"], "fp": last["fp"],
-            "fp_d": en, "loyers": loy, "so": so, "so_d": so_d, "sd": sd, "tags": tags, "fin_tags": fin_tags, "diag": diag,
+            "fp_d": en, "loyers": loy, "so": so, "so_d": so_d, "sd": sd, "tags": tags, "fin_tags": fin_tags, "diag": diag, "si": si,
             "dette_src": dette_src,
             "name_xbrl": F.txt.get(f"{I}:NameOfReportingEntityOrOtherMeansOfIdentification"),
             "n_rapports": len(exs)}
@@ -941,19 +941,23 @@ def main():
     px = US.yahoo_prices(tks)
     log(f"Cours trouvés : {len(px)} sur {len(tks)}")
     by_tk = {v["tk"]: v for v in mp.values() if v.get("tk")}
-    need_ind = {tk for tk in tks if not (ovr.get(tk) or {}).get("maillon")}
+    # industrie Yahoo (quoteSummary) refusée depuis GitHub Actions le 2026-12-14 (« Invalid Crumb ») : désactivée par défaut
+    need_ind = {tk for tk in tks if not (ovr.get(tk) or {}).get("maillon")} if os.environ.get("EU_INDUSTRY") else set()
     yahoo_meta(mp, [tk for tk in tks if tk in px], need_ind)
     save_map()
 
     # univers : capitalisation >= 300 M$ ; petites capitalisations : échanges suffisants
-    keep, info, perimes = [], {}, []
+    keep, info, perimes, why_out = [], {}, [], {}
     for tk, lei in tks.items():
         c, p = comps[lei], px.get(tk)
         if not p:
+            why_out[tk] = "cours Yahoo introuvable"
             continue
         fye = c["rows"][-1]["end"]
         if (date.today() - fye).days > MAX_AGE_DAYS:
             perimes.append([tk, fye.isoformat()])  # dernier rapport lu trop ancien : écarté, pas de ratio périmé
+            why_out[tk] = (f"dernier rapport ESEF disponible : exercice clos le {fye.isoformat()} (plus récent absent de "
+                           "filings.xbrl.org ou illisible) ; écartée pour ne pas publier de ratio périmé")
             continue
         pc = price_cur(tk, by_tk.get(tk))
         last, pcm = to_major(p["last"], pc)
@@ -962,31 +966,43 @@ def main():
         if c["sd"] and (sh is None or sh < 0.6 * c["sd"] or sh > 3 * c["sd"]):
             sh, src = c["sd"], "moyenne pondérée"
         if (ovr.get(tk) or {}).get("exclu"):
+            why_out[tk] = "exclue à la main (fonds coté, action de préférence, société rachetée)"
             continue
-        # contrôle d'échelle du nombre d'actions par le cours / fonds propres (actions publiées × 10, × 100, × 1 000 :
-        # vu sur Alm. Brand, GVS, Bioton, Polar Capital) : on divise par la puissance de 10 qui rend le ratio plausible
+        # contrôle d'échelle du nombre d'actions (actions publiées × 10, × 100, × 1 000 : vu sur Alm. Brand, GVS, Bioton,
+        # Polar Capital). 1) résultat par action publié : s'il existe, il fait foi ; 2) sinon cours / fonds propres : on
+        # divise par la puissance de 10 qui rend le ratio plausible
         px_rep0 = conv(last, pcm, c["cur"], rates)
         scale = 1
-        if sh and px_rep0 and c["fp"] and c["fp"] > 0 and px_rep0 * sh / c["fp"] > PB_MAX:
+        if sh and c.get("si") and not 0.5 <= sh / c["si"] <= 2:
+            for k_ in (10, 100, 1000, 10000):
+                if 0.5 <= sh / c["si"] / k_ <= 2:
+                    scale = k_
+                    break
+            if scale == 1:
+                sh, src = c["si"], "résultat / BPA"
+        elif sh and not c.get("si") and px_rep0 and c["fp"] and c["fp"] > 0 and px_rep0 * sh / c["fp"] > PB_MAX:
             pb = px_rep0 * sh / c["fp"]
             for k_ in (10, 100, 1000, 10000):
                 if 0.3 <= pb / k_ <= 15:
                     scale = k_
                     break
-            if scale > 1:
-                for row in c["rows"]:
-                    if row["actd"] and 0.3 <= row["actd"] / sh <= 3:
-                        row["actd"] /= scale
-                    a0 = row["actd0"]
-                    if a0[0] and 0.3 <= a0[0] / sh <= 3:
-                        row["actd0"] = (a0[0] / scale, a0[1], a0[2])
-                sh /= scale
-                src += f" ÷ {scale} (échelle corrigée)"
+        if scale > 1:
+            for row in c["rows"]:
+                if row["actd"] and 0.3 <= row["actd"] / sh <= 3:
+                    row["actd"] /= scale
+                a0 = row["actd0"]
+                if a0[0] and 0.3 <= a0[0] / sh <= 3:
+                    row["actd0"] = (a0[0] / scale, a0[1], a0[2])
+            sh /= scale
+            src += f" ÷ {scale} (échelle corrigée)"
         mc_usd = conv(last * sh, pcm, "USD", rates) if sh else None
         if not mc_usd or mc_usd < MIN_MCAP:
+            why_out[tk] = ("nombre d'actions introuvable" if not sh else "devise sans taux BCE" if mc_usd is None
+                           else f"capitalisation calculée {mc_usd / 1e6:.0f} M$ < 300 M$")
             continue
         adv = conv(to_major(p["adv"], pc)[0], pcm, "USD", rates) if p.get("adv") else None
         if mc_usd < REF_MCAP and (adv or 0) < MIN_ADV_SMALL:
+            why_out[tk] = "petite capitalisation trop peu échangée (moins de 1 M$ par jour)"
             continue
         keep.append(tk)
         info[tk] = {"pc": pc, "pcm": pcm, "last": last, "sh": sh, "src": src, "mc_usd": mc_usd, "adv": adv, "scale": scale}
@@ -1109,10 +1125,8 @@ def main():
             why = "aucun dépôt ESEF relié à ce symbole (société absente de filings.xbrl.org ou nom trop différent)"
         elif mapped_tk[tk] not in comps:
             why = "dépôts trouvés mais comptes illisibles ou moins de 2 exercices (ou rapports pas encore téléchargés)"
-        elif tk not in px:
-            why = "cours Yahoo introuvable"
         else:
-            why = "sous le seuil de capitalisation ou d'échanges, ou devise sans taux BCE"
+            why = why_out.get(tk, "erreur de calcul (voir le journal)")
         files = sorted(x.name for x in (man_dir / tk).glob("*")) if (man_dir / tk).is_dir() else []
         hors.append({"tk": tk, "nom": v.get("nom"), "pays": v.get("pays"), "maillon": v.get("maillon"), "raison": why,
                      "manuel": files or None})
