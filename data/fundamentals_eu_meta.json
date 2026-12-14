@@ -1,0 +1,445 @@
+{
+ "updated": "2026-12-14",
+ "parametres": {
+  "MIN_MCAP": 300000000.0,
+  "REF_MCAP": 2000000000.0,
+  "MIN_ADV_SMALL": 1000000.0,
+  "MIN_YEARS": 2,
+  "DL_BUDGET_MIN": 10.0,
+  "SEARCH_BUDGET": 2500,
+  "STEP_YEARS": 2,
+  "MAX_FILINGS": 4,
+  "pays": {
+   "FR": "France",
+   "NL": "Pays-Bas",
+   "BE": "Belgique",
+   "IT": "Italie",
+   "ES": "Espagne",
+   "PT": "Portugal",
+   "FI": "Finlande",
+   "SE": "Suède",
+   "DK": "Danemark",
+   "NO": "Norvège",
+   "AT": "Autriche",
+   "LU": "Luxembourg",
+   "GB": "Royaume-Uni",
+   "PL": "Pologne",
+   "GR": "Grèce",
+   "IE": "Irlande",
+   "DE": "Allemagne"
+  }
+ },
+ "sources": {
+  "comptes": "https://filings.xbrl.org/api/filings (include=entity), fichiers xBRL-JSON de chaque dépôt",
+  "change": [
+   "https://data-api.ecb.europa.eu/service/data/EXR/D..EUR.SP00.A?lastNObservations=5&format=csvdata",
+   "https://data-api.ecb.europa.eu/service/data/EXR/M..EUR.SP00.E?startPeriod={y}-01&format=csvdata"
+  ],
+  "cours": "Yahoo Finance via yfinance : clôtures quotidiennes sur un an et mensuelles, devise de cotation ; aucun ratio Yahoo"
+ },
+ "couverture": {
+  "FR": {
+   "societes": 291,
+   "couvertes": 6,
+   "reliees": 200
+  },
+  "NL": {
+   "societes": 162,
+   "couvertes": 5,
+   "reliees": 102
+  },
+  "BE": {
+   "societes": 112,
+   "couvertes": 3,
+   "reliees": 78
+  },
+  "IT": {
+   "societes": 223,
+   "couvertes": 2,
+   "reliees": 126
+  },
+  "ES": {
+   "societes": 139,
+   "couvertes": 3,
+   "reliees": 93
+  },
+  "PT": {
+   "societes": 47,
+   "reliees": 19
+  },
+  "FI": {
+   "societes": 169,
+   "reliees": 117
+  },
+  "SE": {
+   "societes": 441,
+   "couvertes": 4,
+   "reliees": 311
+  },
+  "DK": {
+   "societes": 369,
+   "couvertes": 2,
+   "reliees": 79
+  },
+  "NO": {
+   "societes": 290,
+   "couvertes": 3,
+   "reliees": 161
+  },
+  "AT": {
+   "societes": 86,
+   "reliees": 44
+  },
+  "LU": {
+   "societes": 80,
+   "couvertes": 1,
+   "reliees": 21
+  },
+  "GB": {
+   "societes": 775,
+   "couvertes": 3,
+   "reliees": 376
+  },
+  "PL": {
+   "societes": 318,
+   "couvertes": 1,
+   "reliees": 13
+  },
+  "GR": {
+   "societes": 114,
+   "reliees": 3
+  }
+ },
+ "reste_a_telecharger": 0,
+ "balises_duree": {
+  "ca": [
+   "ifrs-full:Revenue",
+   "ifrs-full:RevenueFromContractsWithCustomers",
+   "ifrs-full:InsuranceRevenue"
+  ],
+  "mb": [
+   "ifrs-full:GrossProfit"
+  ],
+  "cogs": [
+   "ifrs-full:CostOfSales"
+  ],
+  "ebit": [
+   "ifrs-full:ProfitLossFromOperatingActivities"
+  ],
+  "rn": [
+   "ifrs-full:ProfitLossAttributableToOwnersOfParent",
+   "ifrs-full:ProfitLoss"
+  ],
+  "pretax": [
+   "ifrs-full:ProfitLossBeforeTax"
+  ],
+  "tax": [
+   "ifrs-full:IncomeTaxExpenseContinuingOperations"
+  ],
+  "fcost": [
+   "ifrs-full:FinanceCosts"
+  ],
+  "fincome": [
+   "ifrs-full:FinanceIncome"
+  ],
+  "da": [
+   "ifrs-full:DepreciationAndAmortisationExpense",
+   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense",
+   "ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss",
+   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpenseAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss"
+  ],
+  "dep": [
+   "ifrs-full:DepreciationExpense"
+  ],
+  "amort": [
+   "ifrs-full:AmortisationExpense"
+  ],
+  "cfo": [
+   "ifrs-full:CashFlowsFromUsedInOperatingActivities",
+   "ifrs-full:CashFlowsFromUsedInOperations"
+  ],
+  "capex": [
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities",
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipment",
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets"
+  ],
+  "div": [
+   "ifrs-full:DividendsPaidClassifiedAsFinancingActivities",
+   "ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities",
+   "ifrs-full:DividendsPaid"
+  ],
+  "rachats": [
+   "ifrs-full:PaymentsToAcquireOrRedeemEntitysShares"
+  ],
+  "sbc": [
+   "ifrs-full:AdjustmentsForSharebasedPayments",
+   "ifrs-full:ExpenseFromSharebasedPaymentTransactionsWithEmployees"
+  ],
+  "actd": [
+   "ifrs-full:AdjustedWeightedAverageShares"
+  ],
+  "actb": [
+   "ifrs-full:WeightedAverageShares"
+  ],
+  "epsb": [
+   "ifrs-full:BasicEarningsLossPerShare"
+  ],
+  "epsd": [
+   "ifrs-full:DilutedEarningsLossPerShare"
+  ]
+ },
+ "balises_bilan": {
+  "cash": [
+   "ifrs-full:CashAndCashEquivalents"
+  ],
+  "plac": [
+   "ifrs-full:CurrentInvestments",
+   "ifrs-full:ShorttermDepositsNotClassifiedAsCashEquivalents"
+  ],
+  "dlt_nc": [
+   "ifrs-full:NoncurrentPortionOfNoncurrentBorrowings",
+   "ifrs-full:LongtermBorrowings",
+   "ifrs-full:NoncurrentBorrowings"
+  ],
+  "dlt_c": [
+   "ifrs-full:CurrentPortionOfNoncurrentBorrowings"
+  ],
+  "dct": [
+   "ifrs-full:CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings"
+  ],
+  "dst": [
+   "ifrs-full:ShorttermBorrowings"
+  ],
+  "bor": [
+   "ifrs-full:Borrowings"
+  ],
+  "loyers": [
+   "ifrs-full:LeaseLiabilities"
+  ],
+  "loyers_nc": [
+   "ifrs-full:NoncurrentLeaseLiabilities"
+  ],
+  "loyers_c": [
+   "ifrs-full:CurrentLeaseLiabilities"
+  ],
+  "fp": [
+   "ifrs-full:EquityAttributableToOwnersOfParent",
+   "ifrs-full:Equity"
+  ],
+  "so": [
+   "ifrs-full:NumberOfSharesOutstanding"
+  ]
+ },
+ "extensions": {
+  "ca": "^(Total)?(Net)?(Revenues?|Sales|NetSales|Turnover|NetBankingIncome|NetRevenues?|TotalRevenues?)$",
+  "ebit": "^(Operating(Profit|Income|Result)(Loss)?|ProfitLossFromOperations|OperatingProfitLoss|ProfitFromOperations|IncomeFromOperations|ResultFromOperatingActivities|EBIT)$"
+ },
+ "balises_retenues": {
+  "ca": {
+   "ifrs-full:Revenue": 29,
+   "ifrs-full:RevenueFromContractsWithCustomers": 7,
+   "CASAP3_2021_FR:NetBankingIncome": 1,
+   "ifrs-full:InsuranceRevenue": 4
+  },
+  "rn": {
+   "ifrs-full:ProfitLossAttributableToOwnersOfParent": 36,
+   "ifrs-full:ProfitLoss": 5
+  },
+  "ebit": {
+   "ifrs-full:ProfitLossFromOperatingActivities": 33,
+   "calcul : avant impôt + charges − produits financiers": 3
+  },
+  "dep": {
+   "ifrs-full:DepreciationExpense": 4
+  },
+  "amort": {
+   "ifrs-full:AmortisationExpense": 2
+  },
+  "cfo": {
+   "ifrs-full:CashFlowsFromUsedInOperatingActivities": 40
+  },
+  "capex": {
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": 24,
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets": 7
+  },
+  "epsd": {
+   "ifrs-full:DilutedEarningsLossPerShare": 33
+  },
+  "div": {
+   "ifrs-full:DividendsPaid": 3,
+   "ifrs-full:DividendsPaidClassifiedAsFinancingActivities": 25,
+   "ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities": 12
+  },
+  "da": {
+   "ifrs-full:DepreciationAndAmortisationExpense": 11,
+   "ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 4,
+   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense": 9,
+   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpenseAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 7
+  },
+  "rachats": {
+   "ifrs-full:PaymentsToAcquireOrRedeemEntitysShares": 19
+  },
+  "tax": {
+   "ifrs-full:IncomeTaxExpenseContinuingOperations": 39
+  },
+  "pretax": {
+   "ifrs-full:ProfitLossBeforeTax": 35
+  },
+  "epsb": {
+   "ifrs-full:BasicEarningsLossPerShare": 14
+  },
+  "sbc": {
+   "ifrs-full:AdjustmentsForSharebasedPayments": 15
+  },
+  "fcost": {
+   "ifrs-full:FinanceCosts": 3
+  },
+  "cogs": {
+   "ifrs-full:CostOfSales": 2
+  },
+  "mb": {
+   "ifrs-full:GrossProfit": 9
+  },
+  "fincome": {
+   "ifrs-full:FinanceIncome": 1
+  }
+ },
+ "formules": {
+  "mc": "capitalisation = dernier cours de clôture Yahoo (converti dans la devise des comptes au taux BCE du jour ; cours en pence divisés par 100) × actions en circulation : ifrs-full:NumberOfSharesOutstanding au dernier bilan ; sinon (ou si l'écart dépasse 0,6 à 3 fois) nombre moyen pondéré d'actions de base du dernier exercice (WeightedAverageShares) ; sinon résultat part du groupe / résultat de base par action",
+  "dette": "dette financière = emprunts courants (CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings, sinon ShorttermBorrowings + CurrentPortionOfNoncurrentBorrowings) + emprunts non courants (NoncurrentPortionOfNoncurrentBorrowings, sinon LongtermBorrowings) ; sinon Borrowings ; loyers (IFRS 16) à part",
+  "tres": "trésorerie = CashAndCashEquivalents + CurrentInvestments (sinon dépôts à court terme hors équivalents)",
+  "ve": "valeur d'entreprise = capitalisation + dette financière − trésorerie (sans les loyers)",
+  "ebitda": "EBITDA = résultat d'exploitation + amortissements (DepreciationDepletionAndAmortization, sinon dépréciation + amortissement des incorporels)",
+  "fcf": "cash-flow libre = flux de trésorerie d'exploitation − investissements corporels",
+  "pe": "PER = capitalisation / résultat net part du groupe sur douze mois glissants (null si résultat ≤ 0)",
+  "ev_ebit": "VE / résultat d'exploitation sur douze mois glissants (null si ≤ 0)",
+  "ev_ebitda": "VE / EBITDA sur douze mois glissants (null si ≤ 0)",
+  "fcf_y": "rendement du cash-flow libre = cash-flow libre douze mois / capitalisation, en %",
+  "nd_ebitda": "dette nette / EBITDA = (dette − trésorerie) / EBITDA douze mois (négatif = trésorerie nette)",
+  "mb/mop/mn": "marges brute, opérationnelle, nette = poste / chiffre d'affaires douze mois, en % ; marge brute = GrossProfit, sinon chiffre d'affaires − coût des ventes",
+  "roic": "ROIC = résultat d'exploitation × (1 − taux d'impôt effectif borné entre 0 et 35 %, 21 % si introuvable) / (fonds propres + dette − trésorerie) au dernier bilan, en %",
+  "g1/g3/g5": "croissance annuelle composée du chiffre d'affaires sur 1, 3 et 5 exercices, en %",
+  "mop_sd": "stabilité : écart-type de la marge opérationnelle annuelle sur 10 exercices au plus, en points",
+  "dil": "dilution annuelle = croissance composée des actions diluées moyennes sur 3 exercices, en % (négatif = rachats nets)",
+  "payout": "taux de distribution = dividendes versés / résultat net, douze mois, en %",
+  "rend_act": "rendement actionnaire = (dividendes + rachats) douze mois / capitalisation, en %",
+  "sbc": "rémunération en actions / chiffre d'affaires, douze mois, en %",
+  "pb/roe": "financières (SIC 6000-6499) : cours / fonds propres = capitalisation / fonds propres ; rentabilité des fonds propres = résultat net douze mois / fonds propres au dernier bilan, en %",
+  "ttm": "pas de douze mois glissants : seuls les rapports annuels sont obligatoirement balisés (les rapports semestriels ne le sont pas) ; tous les ratios portent sur le dernier exercice publié (champ fye)",
+  "dd": "baisse depuis le plus haut de 52 semaines = dernier cours / plus haut des clôtures sur 52 semaines − 1, en %",
+  "historique": "PER et VE/EBIT d'un exercice = clôture Yahoo du mois de fin d'exercice convertie au taux BCE de fin de mois × actions diluées moyennes du premier rapport qui publie l'exercice (ramenées aux divisions ultérieures) / résultat de l'exercice ; ESEF obligatoire depuis 2020-2021 : 5 à 7 exercices au plus",
+  "exercice": "un exercice est daté par l'année de sa clôture, sauf clôture de janvier à mars, datée de l'année précédente",
+  "source": "rapport financier annuel au format ESEF (ou format équivalent de la FCA), faits sans dimension, valeur du dépôt le plus récent pour chaque exercice (chiffres retraités)",
+  "ebit": "résultat d'exploitation = ifrs-full:ProfitLossFromOperatingActivities ; sinon extension de la société dont le nom local correspond à EXT['ebit'] ; sinon résultat avant impôt + charges financières − produits financiers",
+  "actd": "actions diluées moyennes = AdjustedWeightedAverageShares ; sinon WeightedAverageShares ; sinon résultat part du groupe / résultat dilué (puis de base) par action",
+  "devises": "montants en millions de la devise des comptes (champ cur) ; mc, ca_e, rn_e, ve_e en millions d'euros (taux BCE du jour) ; mc_usd en millions de dollars, pour les seuils et les médianes communes",
+  "fin": "financières (maillon financier de data/classification.json, ou, sans classement, comptes de banque ou d'assurance) : cours / fonds propres et rentabilité des fonds propres, pas de valeur d'entreprise"
+ },
+ "controle": {},
+ "a_classer": [],
+ "alertes": [
+  [
+   "A2A.MI",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "AAK.ST",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "ABDN.L",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "AC.PA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "ACS.MC",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "ADYEN.AS",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "AED.BR",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "AF.PA",
+   [
+    "ROIC > 150 %"
+   ]
+  ],
+  [
+   "AFRY.ST",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "AIR.PA",
+   [
+    "dette introuvable : balise à vérifier",
+    "résultat d'exploitation introuvable"
+   ]
+  ],
+  [
+   "AKRBP.OL",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "AKSO.OL",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "ALM.MC",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "AMBU-B.CO",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "AMP.MI",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ]
+ ],
+ "journal": [
+  "BCE : 45 devises ; EUR/USD 1.082",
+  "Rapports listés : 16080 (FR 1188, NL 658, BE 709, IT 874, ES 733, PT 275, FI 1169, SE 1841, DK 2251, NO 1199, AT 601, LU 266, GB 2987, PL 876, GR 711, IE 0, DE 0)",
+  "Correspondances par le classement à la main : 560",
+  "Recherche Yahoo : 2473 sociétés cherchées, 1184 trouvées (1058 s) ; 556 reportées au prochain passage",
+  "Rapports à lire : 106 (0 déjà en cache, 106 à télécharger)",
+  "Téléchargés : 106 ; reportés au prochain passage (temps écoulé) : 0 (1738 s)",
+  "Sociétés avec au moins 2 exercices lisibles : 40",
+  "Cours trouvés : 39 sur 40",
+  "Fiches Yahoo lues : 39",
+  "Univers (capitalisation ≥ 300 M$) : 33 sociétés"
+ ]
+}
