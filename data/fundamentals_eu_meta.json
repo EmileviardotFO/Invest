@@ -40,27 +40,27 @@
  "couverture": {
   "FR": {
    "societes": 291,
-   "couvertes": 90,
+   "couvertes": 104,
    "reliees": 200
   },
   "NL": {
    "societes": 162,
-   "couvertes": 56,
+   "couvertes": 66,
    "reliees": 103
   },
   "BE": {
    "societes": 112,
-   "couvertes": 22,
+   "couvertes": 24,
    "reliees": 78
   },
   "IT": {
    "societes": 223,
-   "couvertes": 31,
+   "couvertes": 36,
    "reliees": 125
   },
   "ES": {
    "societes": 139,
-   "couvertes": 31,
+   "couvertes": 47,
    "reliees": 93
   },
   "PT": {
@@ -70,37 +70,37 @@
   },
   "FI": {
    "societes": 169,
-   "couvertes": 26,
+   "couvertes": 32,
    "reliees": 117
   },
   "SE": {
    "societes": 441,
-   "couvertes": 140,
+   "couvertes": 147,
    "reliees": 312
   },
   "DK": {
    "societes": 369,
-   "couvertes": 25,
+   "couvertes": 28,
    "reliees": 79
   },
   "NO": {
    "societes": 290,
-   "couvertes": 44,
+   "couvertes": 47,
    "reliees": 161
   },
   "AT": {
    "societes": 86,
-   "couvertes": 15,
+   "couvertes": 16,
    "reliees": 44
   },
   "LU": {
    "societes": 80,
-   "couvertes": 6,
+   "couvertes": 7,
    "reliees": 22
   },
   "GB": {
    "societes": 775,
-   "couvertes": 203,
+   "couvertes": 238,
    "reliees": 454
   },
   "PL": {
@@ -194,11 +194,13 @@
   ],
   "epsb": [
    "ifrs-full:BasicEarningsLossPerShare",
-   "ifrs-full:BasicAndDilutedEarningsLossPerShare"
+   "ifrs-full:BasicAndDilutedEarningsLossPerShare",
+   "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations"
   ],
   "epsd": [
    "ifrs-full:DilutedEarningsLossPerShare",
-   "ifrs-full:BasicAndDilutedEarningsLossPerShare"
+   "ifrs-full:BasicAndDilutedEarningsLossPerShare",
+   "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations"
   ]
  },
  "balises_bilan": {
@@ -337,8 +339,9 @@
    "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets": 344
   },
   "epsd": {
-   "ifrs-full:DilutedEarningsLossPerShare": 1623,
-   "ifrs-full:BasicAndDilutedEarningsLossPerShare": 193
+   "ifrs-full:DilutedEarningsLossPerShare": 1627,
+   "ifrs-full:BasicAndDilutedEarningsLossPerShare": 193,
+   "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations": 133
   },
   "div": {
    "ifrs-full:DividendsPaid": 121,
@@ -361,8 +364,9 @@
    "ifrs-full:ProfitLossBeforeTax": 1792
   },
   "epsb": {
-   "ifrs-full:BasicEarningsLossPerShare": 1691,
-   "ifrs-full:BasicAndDilutedEarningsLossPerShare": 76,
+   "ifrs-full:BasicEarningsLossPerShare": 1681,
+   "ifrs-full:BasicAndDilutedEarningsLossPerShare": 11,
+   "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations": 118,
    "cem:BasicAndDilutedEarningsLossPerShare": 1,
    "gjensidigeforsikring:BasicAndDilutedEarningsLossPerShare": 1,
    "czn:BasicAndDilutedEarningsLossPerShare": 1,
@@ -631,6 +635,34 @@
     "rn": "ifrs-full:ProfitLossAttributableToOwnersOfParent",
     "ebit": "ifrs-full:ProfitLossFromOperatingActivities"
    }
+  },
+  "SHEL.L": {
+   "exercices": [
+    2023,
+    2024,
+    2025
+   ],
+   "ca": [
+    316620.0,
+    284312.0,
+    266886.0
+   ],
+   "rn": [
+    19359.0,
+    16094.0,
+    17837.0
+   ],
+   "actd": [
+    6792.6,
+    6361.3,
+    5945.7
+   ],
+   "actions_mc": 5945.67,
+   "cur": "USD",
+   "balises": {
+    "ca": "ifrs-full:Revenue",
+    "rn": "ifrs-full:ProfitLossAttributableToOwnersOfParent"
+   }
   }
  },
  "diagnostic": {
@@ -638,15 +670,6 @@
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=1044",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=6216"
-   ]
-  },
-  "AAL.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=-1.05",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-3.3",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=-1.05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-3.3",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:USD/xbrli:shares]=0.16"
    ]
   },
   "ABDN.L": {
@@ -959,12 +982,6 @@
     "ifrs-full:LoansReceived=33"
    ]
   },
-  "AMG.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.58",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.58"
-   ]
-  },
   "AMS.MC": {
    "dette": [
     "ifrs-full:CurrentDebtInstrumentsIssued=684",
@@ -1258,14 +1275,6 @@
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=7",
     "ifrs-full:RevenueFromDividends=11",
     "ifrs-full:RevenueFromInterest=3188"
-   ]
-  },
-  "BIM.PA": {
-   "actions": [
-    "BIM:NumberOfTreasuryShares[xbrli:shares]=3.731e+05",
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=3.37",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=3.34",
-    "ifrs-full:DividendsPaidOrdinarySharesPerShare[iso4217:EUR/xbrli:shares]=0.9"
    ]
   },
   "BKT.MC": {
@@ -1594,14 +1603,6 @@
    ]
   },
   "CBG.L": {
-   "actions": [
-    "closebrothers:InterimDividendPerSharePaid[iso4217:GBP/xbrli:shares]=0",
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.998",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.669",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.998",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.669",
-    "ifrs-full:DividendsPaidOrdinarySharesPerShare[iso4217:GBP/xbrli:shares]=0"
-   ],
    "dette": [
     "closebrothers:LoansFromMoneyBrokersAgainstStockAdvanced=0",
     "closebrothers:LoansToMoneyBrokersAgainstStockAdvanced=0",
@@ -1630,15 +1631,6 @@
     "ifrs-full:OtherNoncurrentFinancialLiabilities=19"
    ]
   },
-  "CIE.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.81",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0.01",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.81",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0.01",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:AED/xbrli:shares]=0.46"
-   ]
-  },
   "CKI.L": {
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=2213",
@@ -1657,10 +1649,6 @@
    "dette": []
   },
   "CLNX.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.53",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.35"
-   ],
    "dette": [
     "cellnex:CurrentBankBorrowingsAndBondIssues=2006",
     "cellnex:NonCurrentBankBorrowingsAndBondIssues=16914",
@@ -1669,12 +1657,6 @@
    ]
   },
   "CNA.L": {
-   "actions": [
-    "cna:InterimDividendPaidPerOrdinaryShare[iso4217:GBP/xbrli:shares]=0.0183",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.015",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.015",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.0367"
-   ],
    "ca": [
     "cna:CostOfSalesOnerousEnergySupplyContractProvision=-42",
     "ifrs-full:OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities=57",
@@ -1729,13 +1711,6 @@
     "axa:FinancingDebtInstrumentsIssuedAtAmortisedCost=3209",
     "axa:OtherDebtInstrumentsIssuedNotesAndBankOverdrafts=10984",
     "ifrs-full:DerivativeFinancialLiabilities=9631"
-   ]
-  },
-  "CTPNV.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.37",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.37",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.29"
    ]
   },
   "DANSKE.CO": {
@@ -1871,15 +1846,6 @@
     "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=-96"
    ]
   },
-  "EDV.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=-1.2",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-1.23",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=-1.2",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-1.23",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:USD/xbrli:shares]=0.82"
-   ]
-  },
   "EGL.LS": {
    "dette": [
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=0",
@@ -1923,27 +1889,10 @@
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=485"
    ]
   },
-  "EN.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.8",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.8"
-   ]
-  },
   "ENG.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1.293",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1.293"
-   ],
    "dette": [
     "ena:CurrentFinancialLiabilitiesAndCurrentDerivativeFinancialAssets=663",
     "ena:NonCurrentFinancialLiabilitiesAndNonCurrentDerivativeFinancialAssets=2760"
-   ]
-  },
-  "ENT.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.043",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.043",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.098"
    ]
   },
   "ENTRA.OL": {
@@ -1952,22 +1901,7 @@
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=852"
    ]
   },
-  "ERA.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-16.67",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-16.67",
-    "ifrs-full:NumberOfSharesIssued[xbrli:shares]=2.876e+07"
-   ]
-  },
   "ERG.MI": {
-   "actions": [
-    "ERG:BasicEarningsLossPerShareAttributableToOwnersOfParent[iso4217:EUR/xbrli:shares]=1.28",
-    "ERG:DilutedEarningsLossPerShareAttributableToOwnersOfParent[iso4217:EUR/xbrli:shares]=1.28",
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1.298",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1.298",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=1"
-   ],
    "dette": [
     "ifrs-full:CurrentFinancialLiabilitiesAtFairValueThroughProfitOrLoss=10",
     "ifrs-full:NoncurrentFinancialLiabilitiesAtFairValueThroughProfitOrLoss=99",
@@ -1979,14 +1913,6 @@
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=7246",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=31386"
-   ]
-  },
-  "ETL.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.524",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.523",
-    "ifrs-full:IncreaseDecreaseInNumberOfSharesOutstanding[xbrli:shares]=7.031e+08",
-    "ifrs-full:NumberOfSharesIssued[xbrli:shares]=1.178e+09"
    ]
   },
   "EUROB.AT": {
@@ -2018,11 +1944,6 @@
    ]
   },
   "EXO.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-18.48",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-18.48",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.49"
-   ],
    "ebit": [
     "exor:ProceedsFromSalesOrMaturityOfFinancialAssetsMeasuredAtFairValueThroughOtherComprehensiveIncomeClassifiedAsOperatingActivities=84",
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=2863",
@@ -2083,10 +2004,6 @@
    ]
   },
   "FORTUM.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.85",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.74"
-   ],
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=257",
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=174",
@@ -2111,11 +2028,6 @@
    ]
   },
   "FRES.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=1.878",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=1.878",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:USD/xbrli:shares]=1.081"
-   ],
    "ebit": [
     "fresnilloplc:ProfitFromContinuingOperationsBeforeNetFinanceCostsAndIncomeTax=2292",
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=2290",
@@ -2137,15 +2049,6 @@
     "ifrs-full:CashFlowsFromUsedInInvestingActivitiesDiscontinuedOperations=256",
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=2614",
     "ifrs-full:CashFlowsFromUsedInOperatingActivitiesDiscontinuedOperations=-149"
-   ]
-  },
-  "FUR.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.18",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.18",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.18",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.18",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.15"
    ]
   },
   "G.MI": {
@@ -2245,19 +2148,7 @@
   "GMAB.CO": {
    "dette": []
   },
-  "GRF.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.59",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.59"
-   ]
-  },
   "GSF.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-21.9",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-21.9",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:NOK/xbrli:shares]=0",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:NOK/xbrli:shares]=1.75"
-   ],
    "ebit": [
     "gsf:EBITEarningsBeforeInterestsAndTaxes=-2380",
     "gsf:EBITEarningsBeforeInterestsAndTaxesCashFlow=-2380",
@@ -2280,13 +2171,6 @@
     "ifrs-full:RevenueFromInterest=13"
    ]
   },
-  "HAS.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0364",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0364",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.0029"
-   ]
-  },
   "HBR.L": {
    "actions": [
     "hbr:BasicOrdinarySharesNonvoting[iso4217:USD/xbrli:shares]=-0.17",
@@ -2294,21 +2178,6 @@
     "hbr:DilutedOrdinarySharesNonvoting[iso4217:USD/xbrli:shares]=-0.17",
     "hbr:DilutedOrdinarySharesVoting[iso4217:USD/xbrli:shares]=-0.16",
     "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:USD/xbrli:shares]=8.05"
-   ]
-  },
-  "HER.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.317",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.317"
-   ]
-  },
-  "HLMA.L": {
-   "actions": [
-    "halma:PaidAndProposedPerShare[iso4217:GBP]=0.2474",
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=0.9857",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=0.9817",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.2474",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.2375"
    ]
   },
   "HMS.ST": {
@@ -2374,25 +2243,7 @@
    ],
    "dette": []
   },
-  "IBE.MC": {
-   "actions": [
-    "ibe:GananciasPerdidasPorAccionBasicasYDiluidasProvenientesDeActividadesDiscontinuadas[iso4217:EUR/xbrli:shares]=0.054",
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.845",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.843",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.427",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.253"
-   ]
-  },
   "ICAD.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-1.62",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.62",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-1.62",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.62",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=4.31"
-   ],
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=0",
     "ifrs-full:CurrentFinancialLiabilitiesAtAmortisedCost=1028",
@@ -2427,12 +2278,6 @@
    ]
   },
   "III.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=539.4",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=538.6",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.48",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.79"
-   ],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=998",
     "ifrs-full:IncomeTaxExpenseContinuingOperations=-1",
@@ -2532,10 +2377,6 @@
    "dette": []
   },
   "IPS.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=4.33",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=4.27"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=29",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=508"
@@ -2835,10 +2676,6 @@
    ]
   },
   "MBK.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-16.57",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-16.55"
-   ],
    "dette": [
     "ifrs-full:DebtSecurities=9465",
     "ifrs-full:FinancialLiabilitiesAtAmortisedCost=190568",
@@ -2914,9 +2751,6 @@
    ]
   },
   "MING.OL": {
-   "actions": [
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:AED/xbrli:shares]=20.1"
-   ],
    "dette": [
     "ifrs-full:BankDebtInstrumentsHeld=36650",
     "ifrs-full:DebtSecurities=36570",
@@ -2988,12 +2822,6 @@
     "mowi:OtherNonOperatingIncomeExpense=-29"
    ]
   },
-  "MRL.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1.4",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1.4"
-   ]
-  },
   "MTO.L": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=62",
@@ -3001,12 +2829,6 @@
    ]
   },
   "MYCR.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=7.99",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=7.99",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=3.25",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:SEK/xbrli:shares]=2.75"
-   ],
    "dette": [
     "ifrs-full:NoncurrentFinancialLiabilitiesAtAmortisedCost=252"
    ]
@@ -3060,12 +2882,6 @@
    ]
   },
   "NK.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-4.83",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-4.83",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.75",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=1.45"
-   ],
    "ebit": [
     "NK:DividendsReceivedFromJointVenturesAndAssociatesClassifiedAsOperatingActivities=7",
     "NK:ProfitLossFromOperatingActivitiesAfterShareOfProfitLossOfAssociatesAndJointVenturesInOperatingActivity=-319",
@@ -3159,12 +2975,6 @@
     "ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities=46754"
    ]
   },
-  "NXI.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-3.4",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-3.4"
-   ]
-  },
   "ORA.PA": {
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInFinancingActivitiesDiscontinuedOperations=26",
@@ -3187,12 +2997,6 @@
     "ORK:ShortTermBorrowingsAndCurrentLeaseLiabilities=1777"
    ]
   },
-  "ORSTED.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-2.2",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-2.2"
-   ]
-  },
   "OSB.L": {
    "dette": [
     "ifrs-full:DebtInstrumentsIssuedAtAmortisedCost=1010",
@@ -3206,14 +3010,6 @@
     "ifrs-full:IncomeTaxExpenseContinuingOperations=97",
     "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=73",
     "ifrs-full:RevenueAndOperatingIncome=668"
-   ]
-  },
-  "OUT1V.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.31",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.31",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.13",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.26"
    ]
   },
   "PAG.L": {
@@ -3234,18 +3030,6 @@
   "PAGE.L": {
    "dette": []
   },
-  "PCO.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=29.8",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-60.4",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-30.6",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=28.9",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-58.6",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-29.7",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.096",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.062"
-   ]
-  },
   "PEAB-B.ST": {
    "dette": []
   },
@@ -3253,12 +3037,6 @@
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=1629",
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=305"
-   ]
-  },
-  "PHNX.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.07",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.07"
    ]
   },
   "PHP.L": {
@@ -3325,13 +3103,6 @@
    "dette": [
     "persimmonplc:CurrentSharedEquityLoanReceivables=2",
     "persimmonplc:NonCurrentSharedEquityLoanReceivables=24"
-   ]
-  },
-  "PSON.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=0.514",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=0.507",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0"
    ]
   },
   "PST.MI": {
@@ -3439,13 +3210,6 @@
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=13",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=32"
-   ]
-  },
-  "RF.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-5.86",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-5.86",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=2.65"
    ]
   },
   "RMV.L": {
@@ -3667,13 +3431,6 @@
   "SECT-B.ST": {
    "dette": []
   },
-  "SFER.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.411",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.411",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.1"
-   ]
-  },
   "SGO.PA": {
    "ebit": [
     "com:QuotePartDansLesResultatsDesSocietesMisesEnEquivalenceNonOperationnelles=4",
@@ -3739,12 +3496,6 @@
    ]
   },
   "SHEL.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=3.03",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=3",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:USD/xbrli:shares]=0.372",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:USD/xbrli:shares]=1.432"
-   ],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=42863",
     "ifrs-full:DividendsReceivedClassifiedAsOperatingActivities=4572",
@@ -3785,11 +3536,6 @@
   "SKF-B.ST": {
    "actions": [
     "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=7.75"
-   ]
-  },
-  "SLR.MC": {
-   "actions": [
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1.1"
    ]
   },
   "SN.L": {
@@ -3883,15 +3629,6 @@
     "ifrs-full:RevenueFromInterest=12539"
    ]
   },
-  "SPM.MI": {
-   "actions": [
-    "ifrs-full:AdjustmentsToReconcileProfitLossAttributableToOwnersOfParentToNumeratorUsedInCalculatingBasicEarningsPerShare[iso4217:EUR]=0",
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.33",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.22",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.33",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.22"
-   ]
-  },
   "SRBNK.OL": {
    "dette": [
     "ifrs-full:DebtSecurities=180850",
@@ -3907,13 +3644,6 @@
     "ifrs-full:OperatingExpense=3936",
     "ifrs-full:OtherCashPaymentsFromOperatingActivities=-3496",
     "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=2052"
-   ]
-  },
-  "SSPG.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.093",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.093",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.028"
    ]
   },
   "STAN.L": {
@@ -3937,13 +3667,6 @@
     "ifrs-full:InterestPaidClassifiedAsOperatingActivities=29",
     "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=224",
     "stjamessplaceplc:ContingentConsiderationPaidFromOperatingActivitiesToInvestingActivities=-1"
-   ]
-  },
-  "STLAP.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-7.75",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-7.75",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.68"
    ]
   },
   "STR.VI": {
@@ -4024,23 +3747,6 @@
     "ifrs-full:RevenueFromInterest=6891"
    ]
   },
-  "SYENS.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=1.62"
-   ]
-  },
-  "TEF.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.41",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.4",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.81",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.41",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.4",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.81"
-   ]
-  },
   "TEL2-B.ST": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=399",
@@ -4093,10 +3799,6 @@
    ]
   },
   "TOM2.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.14",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.14"
-   ],
    "dette": []
   },
   "TPE.WA": {
@@ -4114,16 +3816,6 @@
     "ifrs-full:OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities=0",
     "tauronpe:ProceedsFromSalesOfPropertyPlantAndEquipmentAndIntangibleAssetsClassifiedAsInvestingActivities=63",
     "tauronpe:RevenueFromContractsWithCustomersAndOtherRevenue=42657"
-   ]
-  },
-  "TPK.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.833",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.833",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.833",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.833",
-    "trav:AdjustedBasicEarningsPerShare[iso4217:GBP]=0.308",
-    "trav:TotalDividendDeclaredPerShareNote21[iso4217:GBP]=0.12"
    ]
   },
   "TREL-B.ST": {
@@ -4148,10 +3840,6 @@
    ]
   },
   "UBI.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-11.16",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-11.16"
-   ],
    "dette": [
     "ifrs-full:OtherNoncurrentFinancialLiabilities=3"
    ]
@@ -4180,11 +3868,6 @@
    ]
   },
   "UMI.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-6.15",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-6.15",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.8"
-   ],
    "dette": [
     "UMI:LongTermBorrowingsAndNonCurrentLeaseLiabilities=2317",
     "UMI:ShortTermBorrowingsAndCurrentLeaseLiabilities=1120",
@@ -4304,19 +3987,6 @@
     "ifrs-full:CurrentDerivativeFinancialLiabilities=0"
    ]
   },
-  "VITR.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-37.01",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-37.01",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=1.1"
-   ]
-  },
-  "VLA.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.68",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.68"
-   ]
-  },
   "VLK.AS": {
    "dette": [
     "ifrs-full:DebtSecurities=1494",
@@ -4337,15 +4007,6 @@
     "ifrs-full:OperatingExpense=547",
     "ifrs-full:OtherOperatingIncomeExpense=-1",
     "ifrs-full:RevenueAndOperatingIncome=759"
-   ]
-  },
-  "VOD.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.012",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.0165",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.012",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.0165",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.02363"
    ]
   },
   "VOE.VI": {
@@ -4395,23 +4056,6 @@
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=156"
    ]
   },
-  "WKL.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AED/xbrli:shares]=5.66",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:AED/xbrli:shares]=5.64",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=1.59",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=2.43"
-   ]
-  },
-  "WPP.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.2",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.2",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.075",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.244",
-    "wppplc:CancellationOfTreasuryShares[xbrli:shares]=5.037e+07"
-   ]
-  },
   "WRT1V.HE": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=99",
@@ -4427,30 +4071,6 @@
   "YUBICO.ST": {
    "dette": []
   },
-  "ZEAL.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-16.24",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-16.24"
-   ]
-  },
-  "0A5H.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.4",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.4",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.4",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.4"
-   ]
-  },
-  "0ACA.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-1.39",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.78",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-2.17",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-1.39",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.78",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-2.17"
-   ]
-  },
   "0MAU.L": {
    "actions": [],
    "ebit": [
@@ -4461,17 +4081,7 @@
     "ifrs-full:InterestPaidClassifiedAsOperatingActivities=1"
    ]
   },
-  "0NWQ.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.03",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.03"
-   ]
-  },
   "1SN.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0029",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0029"
-   ],
    "dette": [],
    "ca": []
   },
@@ -4487,10 +4097,6 @@
    ]
   },
   "AC8.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.22",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.22"
-   ],
    "dette": [
     "acceler8venturesplc:ConvertibleLoanNotes=0"
    ],
@@ -4510,29 +4116,7 @@
     "ifrs-full:SalesAndMarketingExpense=511"
    ]
   },
-  "ACE.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.67",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.67"
-   ]
-  },
-  "ACG.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-2.04",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-2.04"
-   ]
-  },
-  "ACG1V.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.51",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.51"
-   ]
-  },
   "ACTI.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.03",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.03"
-   ],
    "dette": []
   },
   "ADKO.VI": {
@@ -4571,37 +4155,14 @@
    ]
   },
   "AEX.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.0012",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.0012"
-   ],
    "dette": [
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=2"
    ]
   },
   "AFAGR.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.03",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.03"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=0",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=0"
-   ]
-  },
-  "AFK.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=-2.08",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-2.08",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=-2.08",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-2.08",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:NOK/xbrli:shares]=3",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:NOK/xbrli:shares]=2"
-   ]
-  },
-  "AFP.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AED/xbrli:shares]=-0.23"
    ]
   },
   "AGAT.CO": {
@@ -4614,13 +4175,6 @@
    ]
   },
   "AGFB.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.59",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.01",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.59",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.59",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.01"
-   ],
    "ebit": [
     "AGF:AdjustmentsForCostsRelatingToSaleOfDiscontinuedOperations=-1",
     "AGF:CashOutForEmployeeBenefitsClassifiedAsOperatingActivities=123",
@@ -4634,17 +4188,6 @@
     "ifrs-full:CashFlowsFromUsedInFinancingActivitiesDiscontinuedOperations=0",
     "ifrs-full:CashFlowsFromUsedInInvestingActivitiesDiscontinuedOperations=2",
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-4"
-   ]
-  },
-  "AGILC.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.64",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.64"
-   ]
-  },
-  "AGLX.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-1.31"
    ]
   },
   "AGP.MI": {
@@ -4664,21 +4207,6 @@
     "ifrs-full:OperatingExpense=-14"
    ]
   },
-  "AGR.VI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.64",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.64",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.35"
-   ]
-  },
-  "AI.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.0002",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.0002",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.0002",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.0002"
-   ]
-  },
   "AIRE.L": {
    "actions": [
     "aire:AdjustedBasicEarningPerShare[iso4217:GBP/xbrli:shares]=0.0559",
@@ -4695,20 +4223,7 @@
    ]
   },
   "AJAX.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-2.04"
-   ],
    "dette": []
-  },
-  "AKASTO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=-0.58",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:NOK/xbrli:shares]=0.03",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.54",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=-0.58",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:NOK/xbrli:shares]=0.03",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.54"
-   ]
   },
   "ALCGM.PA": {
    "ebit": [
@@ -4724,12 +4239,6 @@
    ]
   },
   "ALDV.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.013",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.013",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.013",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.013"
-   ],
    "ca": [
     "ifrs-full:OtherRevenue=0"
    ]
@@ -4743,24 +4252,7 @@
     "sergeferrari:BorrowingsAndFinancialDebts=117"
    ]
   },
-  "ALGAE.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.32",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.32"
-   ]
-  },
-  "ALHOP.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1.6",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.07",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1.56",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.07"
-   ]
-  },
   "ALHYF.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.61"
-   ],
    "dette": [
     "Lhyfe:CurrentBorrowingsAndFinancialDebts=9",
     "Lhyfe:NonCurrentBorrowingsAndFinancialDebts=71",
@@ -4769,10 +4261,6 @@
    ]
   },
   "ALISA.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.01",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.01"
-   ],
    "dette": [
     "ifrs-full:DebtInstrumentsHeldMeasuredAtFairValueThroughOtherComprehensiveIncome=15",
     "ifrs-full:LoansAndAdvancesToBanks=8",
@@ -4791,9 +4279,6 @@
    ]
   },
   "ALK.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.2527"
-   ],
    "ebit": [
     "alk:EquitySettledTransactionsClassifiedAsOperatingActivities=1",
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-1",
@@ -4840,17 +4325,6 @@
     "ifrs-full:CurrentPortionOfLongtermBorrowings=3"
    ]
   },
-  "ALTN.L": {
-   "actions": [
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:AED/xbrli:shares]=226.9"
-   ]
-  },
-  "ALX.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05"
-   ]
-  },
   "AMAG.VI": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=50",
@@ -4865,9 +4339,6 @@
    ]
   },
   "AMGO.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.03"
-   ],
    "dette": [],
    "ebit": [
     "amgo:AdministrativeAndOtherOperatingExpenses=3",
@@ -4880,12 +4351,6 @@
   "AMIF.L": {
    "dette": []
   },
-  "AML.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.502",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.502"
-   ]
-  },
   "AMOI.L": {
    "actions": [
     "amoi:EarningsPerShareBasicAndDiluted[iso4217:GBP/xbrli:shares]=-0.0001"
@@ -4893,26 +4358,10 @@
    "dette": []
   },
   "AMP.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AED/xbrli:shares]=0.001",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:AED/xbrli:shares]=0.001"
-   ],
    "dette": [
     "ifrs-full:NoncurrentFinancialLiabilitiesAtFairValueThroughProfitOrLossClassifiedAsHeldForTrading=105",
     "ifrs-full:OtherCurrentFinancialLiabilities=9",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=10"
-   ]
-  },
-  "AMUND.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.03",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.03"
-   ]
-  },
-  "ANDF.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-1.19",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-1.19"
    ]
   },
   "ANNE-B.ST": {
@@ -4928,12 +4377,6 @@
    ]
   },
   "API.L": {
-   "actions": [
-    "abrdnpropertyincome:NAVPerShare[iso4217:GBP/xbrli:shares]=0.08",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.1125",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.1125",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.03"
-   ],
    "ca": [
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=43"
    ]
@@ -4981,31 +4424,9 @@
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=70"
    ]
   },
-  "ART.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:AED/xbrli:shares]=0.8",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:AED/xbrli:shares]=0.8",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:AED/xbrli:shares]=-0.01"
-   ]
-  },
   "ART.WA": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=1"
-   ]
-  },
-  "ARVEN.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.51",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.51",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0"
-   ]
-  },
-  "ASB.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=1.371",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=1.371",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:USD/xbrli:shares]=0.25"
    ]
   },
   "ASBE.L": {
@@ -5021,11 +4442,6 @@
    ]
   },
   "ASLI.L": {
-   "actions": [
-    "aberdeeneuropean:NetAssetValuePerShare[iso4217:EUR/xbrli:shares]=0.335",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.081",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.081"
-   ],
    "ebit": [
     "aberdeeneuropean:NetOperatingReturnBeforeFinanceCosts=-29",
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=10",
@@ -5073,40 +4489,14 @@
     "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=-4"
    ]
   },
-  "ATEK.AT": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-1386",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1386"
-   ]
-  },
   "ATLD.PA": {
    "dette": [
     "ATLD:CurrentBorrowingsAndCurrentPortionOfNonCurrentBorrowingsAndOtherCurrentFinancialLiabilities=35",
     "ATLD:LongTermBorrowingsAndOtherNonCurrentFinancialLiabilities=62"
    ]
   },
-  "ATN.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0011",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0011"
-   ]
-  },
   "ATORX.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.87",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.87"
-   ],
    "dette": []
-  },
-  "ATRY.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.73",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.592",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.321",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.592",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.73"
-   ]
   },
   "AURG.OL": {
    "dette": [
@@ -5145,20 +4535,8 @@
     "ifrs-full:MiscellaneousOtherOperatingExpense=6127"
    ]
   },
-  "AVAP.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.1122",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.1084"
-   ]
-  },
   "AVT.PA": {
    "dette": []
-  },
-  "AVTX.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-1.7",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-1.7"
-   ]
   },
   "AZK.MC": {
    "actions": [],
@@ -5171,11 +4549,6 @@
    "actions": [
     "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.137",
     "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.137"
-   ]
-  },
-  "BACTI-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.22"
    ]
   },
   "BBVA.MC": {
@@ -5204,10 +4577,6 @@
    ]
   },
   "BDB.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AED/xbrli:shares]=0.97",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:AED/xbrli:shares]=0.97"
-   ],
    "dette": [
     "ifrs-full:DebtInstrumentsIssuedAtAmortisedCost=3265",
     "ifrs-full:DerivativeFinancialLiabilitiesHeldForHedging=9",
@@ -5252,12 +4621,6 @@
     "bnpparibasfortissanv:FinancialLiabilitiesAtAmortisedCostSubordinateDebtNonInsuranceActivities=6946",
     "bnpparibasfortissanv:FinancialLiabilitiesAtFairValueThroughProfitOrLossDepositsAndRepurchaseAgreementsNonInsuranceActivities=7844",
     "bnpparibasfortissanv:FinancialLiabilitiesAtFairValueThroughProfitOrLossDerivativeFinancialInstrumentsNonInsuranceActivities=6066"
-   ]
-  },
-  "BEIA-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=9.43",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=4"
    ]
   },
   "BETCO-DKK.CO": {
@@ -5320,21 +4683,7 @@
     "lionfinancegroupplc:FeesAndCommissionsPaidClassifiedAsOperatingActivities=548"
    ]
   },
-  "BICO.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=-22.38",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:SEK/xbrli:shares]=6.95",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-15.43",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=-22.38",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:SEK/xbrli:shares]=6.95",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-15.43"
-   ]
-  },
   "BINV.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-5.06",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-5.06"
-   ],
    "dette": []
   },
   "BIO.WA": {
@@ -5343,10 +4692,6 @@
    ]
   },
   "BIOA-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=1.155e+06",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=1.152e+06"
-   ],
    "dette": []
   },
   "BIOBV.HE": {
@@ -5356,9 +4701,6 @@
    "dette": []
   },
   "BIOPOR.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.18"
-   ],
    "dette": []
   },
   "BITCOIN-XBTE.ST": {
@@ -5393,9 +4735,6 @@
    ]
   },
   "BKY.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AUD/xbrli:shares]=-0.0195"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=1"
    ],
@@ -5408,18 +4747,7 @@
     "ifrs-full:RevenueFromInterest=2"
    ]
   },
-  "BMA.OL": {
-   "actions": [
-    "BYG:ComprehensiveIncomePerShareBasic[iso4217:NOK/xbrli:shares]=-3.1",
-    "BYG:ComprehensiveIncomePerShareDiluted[iso4217:NOK/xbrli:shares]=-3.1",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-3.7",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-3.7"
-   ]
-  },
   "BMV.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.0016"
-   ],
    "dette": [
     "ifrs-full:DerivativeFinancialLiabilities=0",
     "ifrs-full:OtherCurrentFinancialLiabilities=0"
@@ -5437,10 +4765,6 @@
    ]
   },
   "BO.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.7",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.7"
-   ],
    "dette": [
     "BAN:LongTermBorrowingsFromMortgageCreditInstitutions=42",
     "BAN:ShortTermBorrowingsFromCreditInstitutions=280",
@@ -5464,13 +4788,6 @@
     "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.25",
     "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.25",
     "ifrs-full:NumberOfSharesIssued[xbrli:shares]=3.263e+07"
-   ]
-  },
-  "BONG.ST": {
-   "actions": [
-    "bong:EarningsPerShareBeforeAndAfterDilutionAttributableToParentCompanysShareholdersExcludingNonRecurringItems[iso4217:SEK/xbrli:shares]=-0.14",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.14",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.14"
    ]
   },
   "BOREO.HE": {
@@ -5516,10 +4833,6 @@
    ]
   },
   "BOUL.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.1",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.1"
-   ],
    "dette": [
     "BOU:CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowingsEKNGuaranteedReceivables=57",
     "BOU:CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowingsOtherThanCurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowingsEKNGuaranteedReceivables=72",
@@ -5533,10 +4846,6 @@
    ]
   },
   "BOW.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=5.61",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=5.61"
-   ],
    "dette": [
     "ifrs-full:CurrentFinancialLiabilitiesAtAmortisedCost=4",
     "ifrs-full:NoncurrentFinancialLiabilitiesAtAmortisedCost=70",
@@ -5572,13 +4881,6 @@
    ]
   },
   "BRK.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=0.72",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:GBP/xbrli:shares]=0.579",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=0.714",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:GBP/xbrli:shares]=0.574",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.51"
-   ],
    "dette": []
   },
   "BSD.PA": {
@@ -5608,20 +4910,12 @@
    "ca": []
   },
   "BTLS.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-65"
-   ],
    "ca": [
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=0",
     "ifrs-full:SalesAndMarketingExpense=1"
    ]
   },
   "BULTEN.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.55",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.55",
-    "ifrs-full:DividendsPaidOrdinarySharesPerShare[iso4217:SEK/xbrli:shares]=2.75"
-   ],
    "dette": [
     "ifrs-full:NoncurrentFinancialLiabilitiesAtAmortisedCost=995",
     "ifrs-full:OtherCurrentFinancialLiabilities=1"
@@ -5631,11 +4925,6 @@
    "actions": []
   },
   "CABKA.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.0003",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.0003",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0"
-   ],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=19",
     "ifrs-full:CashFlowsFromUsedInOperations=20",
@@ -5667,16 +4956,7 @@
     "ifrs-full:ProfitLossFromDiscontinuedOperations=0"
    ]
   },
-  "CAD.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.005"
-   ]
-  },
   "CAPSL.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.41",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.41"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=24",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=34"
@@ -5685,24 +4965,7 @@
   "CARA.ST": {
    "dette": []
   },
-  "CASH.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.06",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.06"
-   ]
-  },
-  "CAVENO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.79",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.79"
-   ]
-  },
   "CBAV.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:AED/xbrli:shares]=2.58",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:AED/xbrli:shares]=1.57",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:AED/xbrli:shares]=1.57"
-   ],
    "dette": [
     "ifrs-full:CurrentUnsecuredBankLoansReceivedAndCurrentPortionOfNoncurrentUnsecuredBankLoansReceived=2",
     "ifrs-full:NoncurrentPortionOfNoncurrentUnsecuredBankLoansReceived=6",
@@ -5730,23 +4993,9 @@
    ],
    "ca": []
   },
-  "CELL.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.74",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.74"
-   ]
-  },
   "CEMAT.CO": {
    "dette": [
     "ifrs-full:CurrentFinancialLiabilitiesAtAmortisedCost=0"
-   ]
-  },
-  "CFYN.L": {
-   "actions": [
-    "CAF:UnderlyingBasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.472",
-    "CAF:UnderlyingDilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.472",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.407",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.407"
    ]
   },
   "CGL.L": {
@@ -5774,27 +5023,7 @@
     "chll:BasicAndDilutedEarningsPerShareAttributedToTheEquityHolders[iso4217:GBP/xbrli:shares]=-0.97"
    ]
   },
-  "CHSS.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.003",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.002",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.005",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.003",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.002",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.005"
-   ]
-  },
-  "CINH.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:AED/xbrli:shares]=-0.026",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:AED/xbrli:shares]=-0.026"
-   ]
-  },
   "CINPHA.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-3.95",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-3.95"
-   ],
    "dette": [],
    "ca": [
     "ifrs-full:RevenueFromRoyalties=57"
@@ -5804,10 +5033,6 @@
    "actions": []
   },
   "CLD.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=2.55",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=2.55"
-   ],
    "ca": [
     "cld:ProfitLossFromSales=11",
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=0",
@@ -5829,28 +5054,12 @@
     "ifrs-full:OtherCashReceiptsFromOperatingActivities=2"
    ]
   },
-  "CLE.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.01",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0"
-   ]
-  },
   "CMRS.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.014",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.014"
-   ],
    "ca": [
     "ifrs-full:RevenueFromInterest=0"
    ]
   },
   "CO.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=7.18",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.98",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=6.54",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.89"
-   ],
    "dette": [
     "casino:CurrentBorrowingsAndDebtGross=215",
     "casino:NonCurrentBorrowingsAndDebtGross=1825"
@@ -5933,11 +5142,6 @@
    ]
   },
   "CSN.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-5.05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-5.05",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=22.5"
-   ],
    "ebit": [
     "chesnaraplc:CashUtilisedfromOperations=-219",
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-220",
@@ -5950,12 +5154,6 @@
   },
   "CTAC.AS": {
    "dette": []
-  },
-  "CTEK.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=0.38",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=0.38"
-   ]
   },
   "CTM.ST": {
    "ebit": [
@@ -6012,19 +5210,7 @@
     "ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities=21"
    ]
   },
-  "CVSG.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=2.44",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:GBP/xbrli:shares]=2.44",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=2.43",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:GBP/xbrli:shares]=2.43"
-   ]
-  },
   "CWR.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.2452",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.2452"
-   ],
    "dette": []
   },
   "CY4.MI": {
@@ -6034,10 +5220,6 @@
    ]
   },
   "CYAD.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.14",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.14"
-   ],
    "dette": []
   },
   "DAR.L": {
@@ -6066,18 +5248,7 @@
     "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0.67"
    ]
   },
-  "DFENSO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-3.04",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-3.04"
-   ]
-  },
   "DGI9.L": {
-   "actions": [
-    "dgip:NetAssetValuePerOrdinaryShare[iso4217:GBP/xbrli:shares]=0.093",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.251",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.251"
-   ],
    "dette": [],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-4",
@@ -6088,10 +5259,6 @@
    ]
   },
   "DIB.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.46",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.46"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=8",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=1"
@@ -6114,16 +5281,9 @@
    ]
   },
   "DISH.L": {
-   "actions": [
-    "amala:BasicAndDilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0004"
-   ],
    "ca": []
   },
   "DIST.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.4",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.4"
-   ],
    "dette": [
     "ifrs-full:BondsIssued=0",
     "ifrs-full:OtherBorrowings=27"
@@ -6154,93 +5314,23 @@
     "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=11"
    ]
   },
-  "DOM.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.1098",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.0417"
-   ]
-  },
-  "DOV.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-230",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-230"
-   ]
-  },
   "DPA.L": {
    "ca": [
     "ifrs-full:RevenueFromDividends=0"
    ]
   },
-  "DSNO.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.13",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.13",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=0"
-   ]
-  },
-  "DURC-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-2.59",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-2.59",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=0.4"
-   ]
-  },
-  "DUST.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.59",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.59"
-   ]
-  },
   "EAM.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.18",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.18"
-   ],
    "dette": []
   },
   "EAS2P.AS": {
    "dette": []
   },
   "EAST.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.43",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.43",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=1.28"
-   ],
    "ca": [
     "ifrs-full:RevenueFromInterest=0"
    ]
   },
-  "EBUS.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.61",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.61"
-   ]
-  },
-  "ECEL.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=0.095",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=0.094",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.041"
-   ]
-  },
-  "ECNL.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05"
-   ]
-  },
-  "EEZY.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.09",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.09",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0"
-   ]
-  },
   "EGLA.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-10"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=208",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=196"
@@ -6249,40 +5339,10 @@
   "EIS.AT": {
    "dette": []
   },
-  "EKOP.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.21",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.21"
-   ]
-  },
-  "EKTA-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.36",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.36",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=2.4",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:SEK/xbrli:shares]=2.4"
-   ]
-  },
-  "ELAN-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.52",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.52",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=2.1"
-   ]
-  },
   "ELEAV.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-24"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=5",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=5"
-   ]
-  },
-  "ELIN.AT": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.0038",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.0038"
    ]
   },
   "ELLA.L": {
@@ -6303,24 +5363,6 @@
   "ELLOS.ST": {
    "actions": []
   },
-  "ELM.L": {
-   "actions": [
-    "elm:AdjustedBasicEarnings[iso4217:USD/xbrli:shares]=0.14",
-    "elm:AdjustedDilutedEarnings[iso4217:USD/xbrli:shares]=0.137",
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=0.107",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.078",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=0.105",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.078",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:USD/xbrli:shares]=0.03"
-   ]
-  },
-  "ELON.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-6.69",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-6.69",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:SEK/xbrli:shares]=1.25"
-   ]
-  },
   "ELTEL.ST": {
    "actions": [
     "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0",
@@ -6334,13 +5376,6 @@
     "ifrs-full:DirectOperatingExpenseFromInvestmentPropertyGeneratingRentalIncome=184",
     "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=43",
     "ifrs-full:RentalIncomeFromInvestmentPropertyNetOfDirectOperatingExpense=713"
-   ]
-  },
-  "ENC.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.22",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.22",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=140"
    ]
   },
   "ENITY.ST": {
@@ -6368,32 +5403,8 @@
     "ifrs-full:InterestRevenueExpense=1218"
    ]
   },
-  "ENOG.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-1.4",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-1.4"
-   ]
-  },
   "ENRO.ST": {
    "dette": []
-  },
-  "ENSUO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.01",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.01"
-   ]
-  },
-  "EOLU-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-13.92",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-13.92"
-   ]
-  },
-  "EOS.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.22",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.2"
-   ]
   },
   "EPIS-B.ST": {
    "dette": []
@@ -6428,10 +5439,6 @@
    ]
   },
   "ESG.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.44",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.44"
-   ],
    "dette": []
   },
   "ESO.L": {
@@ -6450,15 +5457,9 @@
    "ca": []
   },
   "ESON.LS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-2.12"
-   ],
    "dette": []
   },
   "EST.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AED/xbrli:shares]=-0.54"
-   ],
    "dette": [
     "ifrs-full:OtherNoncurrentFinancialLiabilities=2"
    ],
@@ -6468,26 +5469,10 @@
     "ifrs-full:ProfitLossFromContinuingOperations=-2"
    ]
   },
-  "ETH.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-251",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-251"
-   ]
-  },
   "EUK.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.0329",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.0329"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=15",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=55"
-   ]
-  },
-  "EVOK.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.218",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.218"
    ]
   },
   "EXAE.AT": {
@@ -6508,22 +5493,6 @@
     "exelindustries:LongTermFinancialDebt=63"
    ]
   },
-  "EXEL.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05"
-   ]
-  },
-  "EZE.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.005",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.005",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.005",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.005"
-   ]
-  },
   "FAE.MC": {
    "dette": [
     "ifrs-full:CurrentUnsecuredBankLoansReceivedAndCurrentPortionOfNoncurrentUnsecuredBankLoansReceived=27",
@@ -6540,18 +5509,6 @@
     "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=2",
     "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=-4",
     "ifrs-full:ProfitLossFromContinuingOperations=80"
-   ]
-  },
-  "FAR.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.017",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.017"
-   ]
-  },
-  "FAST.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.55",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.55"
    ]
   },
   "FCH.L": {
@@ -6571,18 +5528,6 @@
     "ifrs-full:SalesAndMarketingExpense=62"
    ]
   },
-  "FCP.LS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.17",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.17"
-   ]
-  },
-  "FDA.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-189",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-189"
-   ]
-  },
   "FED.CO": {
    "dette": [
     "FAS:LongTermBorrowingsFromMortgageCreditInstitutions=709",
@@ -6592,31 +5537,10 @@
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=0"
    ]
   },
-  "FFARMS.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-1.76",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-1.76"
-   ]
-  },
-  "FKA.VI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.26",
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.68",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-5.32",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-4.65",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.68",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-5.32",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.63",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-4.65"
-   ]
-  },
   "FLERIE.ST": {
    "dette": []
   },
   "FLU.VI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.21"
-   ],
    "dette": []
   },
   "FLUX.BR": {
@@ -6644,15 +5568,6 @@
   "FMM-B.ST": {
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=2"
-   ]
-  },
-  "FNM.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=-7.39",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-7.39",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=-7.39",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-7.39",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:SEK/xbrli:shares]=7.5"
    ]
   },
   "FNOVA-B.ST": {
@@ -6696,10 +5611,6 @@
    ]
   },
   "FPP.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.29",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.29"
-   ],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-0",
     "ifrs-full:CashFlowsFromUsedInOperationsBeforeChangesInWorkingCapital=-0",
@@ -6724,21 +5635,7 @@
     "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.1335"
    ]
   },
-  "FTE.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=-2.54",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-2.54",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=-2.54",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-2.54",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:PLN/xbrli:shares]=0",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:PLN/xbrli:shares]=0"
-   ]
-  },
   "FXPO.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.3806",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.3806"
-   ],
    "dette": []
   },
   "FYNBK.CO": {
@@ -6762,12 +5659,6 @@
     "ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod=389",
     "ifrs-full:InterestRevenueExpense=304",
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=0"
-   ]
-  },
-  "G2M.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.02",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.02"
    ]
   },
   "G5EN.ST": {
@@ -6795,12 +5686,6 @@
     "ifrs-full:OtherNoncurrentFinancialLiabilities=46"
    ]
   },
-  "GBT.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-8.91",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-8.91"
-   ]
-  },
   "GCOM.MI": {
    "actions": [
     "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0",
@@ -6809,45 +5694,17 @@
    "dette": []
   },
   "GEMD.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=-37.9",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=-37.9",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-74.4"
-   ],
    "ca": [
     "ifrs-full:CostOfSales=95",
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=1"
    ]
   },
   "GENF.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.332"
-   ],
    "dette": [],
    "ca": []
   },
-  "GENL.L": {
-   "actions": [
-    "genelenergyplc:AdjustedBasicLPS[iso4217:USD/xbrli:shares]=-0.032",
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=-0.046",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.032",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=-0.046",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.032"
-   ]
-  },
   "GENTO.OL": {
    "dette": []
-  },
-  "GEO.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05"
-   ]
-  },
-  "GERHSP.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-1.62"
-   ]
   },
   "GFRD.L": {
    "dette": []
@@ -6886,12 +5743,6 @@
     "ifrs-full:RevenueFromSaleOfCrudeOil=165"
    ]
   },
-  "GMS.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AED/xbrli:shares]=1.67",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:AED/xbrli:shares]=1.64"
-   ]
-  },
   "GNFT.PA": {
    "dette": [
     "ifrs-full:CurrentDebtInstrumentsIssued=55",
@@ -6911,9 +5762,6 @@
    ]
   },
   "GRE.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=3.11"
-   ],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=38",
     "ifrs-full:IncomeTaxExpenseContinuingOperations=15",
@@ -6931,17 +5779,7 @@
    "ebit": [],
    "ca": []
   },
-  "GRI.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.049",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.049",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.0562"
-   ]
-  },
   "GRX.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AUD/xbrli:shares]=-0.041"
-   ],
    "dette": [],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-6",
@@ -6959,23 +5797,7 @@
   "GSJ.MC": {
    "actions": []
   },
-  "GST.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=-0.00197",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:USD/xbrli:shares]=-0.0004",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=-0.00197",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:USD/xbrli:shares]=-0.0004"
-   ]
-  },
   "GTN.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=-1.17",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:PLN/xbrli:shares]=0.02",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-1.15",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=0.02",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:PLN/xbrli:shares]=-1.17",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-1.15"
-   ],
    "dette": [
     "ifrs-full:FinancialLiabilitiesAtAmortisedCost=4",
     "ifrs-full:LoansAndAdvancesToBanks=203",
@@ -6990,24 +5812,7 @@
    ]
   },
   "GUBRA.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-2.2",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-2.2",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:DKK/xbrli:shares]=0"
-   ],
    "dette": []
-  },
-  "GUI.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.17",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.16"
-   ]
-  },
-  "GVMH.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:HKD/xbrli:shares]=-0.05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:HKD/xbrli:shares]=-0.05"
-   ]
   },
   "GVS.MI": {
    "dette": [
@@ -7037,9 +5842,6 @@
    ]
   },
   "HARB-B.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:DKK/xbrli:shares]=6.4"
-   ],
    "dette": [
     "HAR:CurrentBorrowingsAndCurrentPortionOfNonCurrentBorrowingsFromMortgageCreditInstitutions=4",
     "HAR:CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowingsOtherThanCurrentBorrowingsAndCurrentPortionOfNonCurrentBorrowingsFromMortgageCreditInstitutions=112",
@@ -7052,17 +5854,6 @@
    "ca": [
     "ifrs-full:InterestRevenueExpense=1",
     "ifrs-full:RevenueFromInterest=1"
-   ]
-  },
-  "HBCO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.33",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.33"
-   ]
-  },
-  "HBX.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.31"
    ]
   },
   "HEALTH.HE": {
@@ -7109,65 +5900,20 @@
    ]
   },
   "HEMO.L": {
-   "actions": [
-    "hemo:BasicAndDilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.811"
-   ],
    "dette": []
   },
   "HERMA.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.99",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.99"
-   ],
    "dette": []
-  },
-  "HEXO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=-5.03",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-5.03",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=-5.03",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-5.03"
-   ]
   },
   "HGT.L": {
    "ca": [
     "ifrs-full:RevenueFromInterest=27"
    ]
   },
-  "HIAB.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.34",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0.21",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.34",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0.21"
-   ]
-  },
   "HKFOODS.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.08",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.13",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.08",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.13",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.08"
-   ],
    "dette": [
     "HKF:LongTermBorrowingsAndNonCurrentLeaseLiabilities=168",
     "HKF:ShortTermBorrowingsAndCurrentLeaseLiabilities=26"
-   ]
-  },
-  "HKLD.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=0.5785",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=0.5769"
-   ]
-  },
-  "HOC.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=0.39",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=0.39",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:USD/xbrli:shares]=5"
    ]
   },
   "HOIN04-PRO.OL": {
@@ -7184,18 +5930,6 @@
   "HOMI.BR": {
    "ca": [
     "HOM:ProfitLossBeforeTaxAndInterestRevenueExpenseClassifiedAsOperatingActivities=66"
-   ]
-  },
-  "HONBS.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.04",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.04"
-   ]
-  },
-  "HPUR.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-3.51",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-3.51"
    ]
   },
   "HSD.L": {
@@ -7216,23 +5950,7 @@
    "dette": []
   },
   "HUNT.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=0.1",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=0.1"
-   ],
    "dette": []
-  },
-  "HUSCO.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-1.2",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-1.2"
-   ]
-  },
-  "HYL.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.23",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.23"
-   ]
   },
   "HYPROO.OL": {
    "actions": [
@@ -7241,29 +5959,9 @@
    ],
    "dette": []
   },
-  "HYSG.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.09",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.09"
-   ]
-  },
   "IBG.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.556",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.556",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.5"
-   ],
    "dette": [
     "ifrs-full:OtherNoncurrentFinancialLiabilities=3"
-   ]
-  },
-  "IBS.LS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.37",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.37",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.7"
    ]
   },
   "ICFG.L": {
@@ -7293,11 +5991,6 @@
    ]
   },
   "ICG.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=1.668",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=1.639",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.593"
-   ],
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=16",
     "ifrs-full:CurrentFinancialLiabilitiesAtAmortisedCost=506",
@@ -7319,18 +6012,6 @@
     "icg:RedemptionOfCLONotesClassifiedAsOperatingActivities=1244",
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=846",
     "ifrs-full:CashFlowsFromUsedInOperations=941"
-   ]
-  },
-  "ICON.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.04",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.04"
-   ]
-  },
-  "ICOS.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AED/xbrli:shares]=0.52",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:AED/xbrli:shares]=0.51"
    ]
   },
   "IEG.MI": {
@@ -7367,10 +6048,6 @@
    ]
   },
   "IFRX.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-1.997e+04",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-1.997e+04"
-   ],
    "dette": []
   },
   "IMDA.PA": {
@@ -7383,34 +6060,16 @@
   "IMMNOV.ST": {
    "dette": []
   },
-  "IMMO.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-3.85",
-    "ifrs-full:NumberOfSharesIssued[xbrli:shares]=9.997e+06",
-    "immo:NumberOfTreasuryShares[xbrli:shares]=2.543e+04"
-   ]
-  },
   "IMMOU.BR": {
    "ca": [
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=0",
     "ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities=0"
    ]
   },
-  "IMMU.ST": {
-   "actions": [
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.7"
-   ]
-  },
   "IMS.MI": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=426",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=725"
-   ]
-  },
-  "INAC.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0931",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0931"
    ]
   },
   "INEA.PA": {
@@ -7450,32 +6109,11 @@
     "ifrs-full:FinancialLiabilitiesAtFairValueThroughProfitOrLoss=0"
    ]
   },
-  "IS.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.16",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.16"
-   ]
-  },
   "ISOFOL.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.99",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.99"
-   ],
    "dette": []
   },
   "ISUR.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.15",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=2.15",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:AED/xbrli:shares]=0.74"
-   ],
    "dette": []
-  },
-  "ITH.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.051",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.051"
-   ]
   },
   "IVA.PA": {
    "dette": [
@@ -7495,22 +6133,6 @@
     "JEU:ShortTermBorrowingsFromMortgageCreditInstitutions=109"
    ]
   },
-  "JDW.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=6e+04",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=5.68e+04",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=12"
-   ]
-  },
-  "JMAT.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.541",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.572",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.539",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.569",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.55"
-   ]
-  },
   "K2A-PREF.ST": {
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=1",
@@ -7523,28 +6145,7 @@
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=1"
    ]
   },
-  "KAV.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.0048",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.0048"
-   ]
-  },
-  "KELAS.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.32",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.32"
-   ]
-  },
-  "KEMPOWR.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.22",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.22"
-   ]
-  },
   "KEN.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AED/xbrli:shares]=-0.91"
-   ],
    "dette": [
     "ifrs-full:OtherBorrowings=0",
     "ken:BorrowingsDerivativeFinancialLiabilitiesFVTPL=0",
@@ -7577,18 +6178,7 @@
     "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0.2284"
    ]
   },
-  "KMR.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-3.64",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-3.64"
-   ]
-  },
   "KNOW.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-10.43",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-10.43",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=2.5"
-   ],
    "dette": [
     "ifrs-full:DebtInstrumentsHeldAtFairValueThroughProfitOrLossMandatorilyMeasuredAtFairValueOtherThanThoseClassifiedAsHeldForTrading=55",
     "ifrs-full:OtherCurrentFinancialLiabilities=151",
@@ -7599,18 +6189,6 @@
    "actions": [
     "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0",
     "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0"
-   ]
-  },
-  "KOMPL.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=-3.76",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=-3.76"
-   ]
-  },
-  "KONSOL.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.24",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.24"
    ]
   },
   "KOSKI.HE": {
@@ -7627,19 +6205,9 @@
    ]
   },
   "KTCG.VI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.31",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.31"
-   ],
    "dette": [
     "ifrs-full:CurrentFinancialLiabilitiesAtAmortisedCost=110",
     "ifrs-full:NoncurrentFinancialLiabilitiesAtAmortisedCost=0"
-   ]
-  },
-  "LAMM-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.53",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.53"
    ]
   },
   "LAMOR.HE": {
@@ -7649,27 +6217,11 @@
    ]
   },
   "LAT.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.003",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.003",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.003",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.003"
-   ],
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=0",
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=1",
     "ifrs-full:OtherCurrentFinancialLiabilities=28",
     "lat:LongTermBorrowingExcludingFinancialAdvancesAndLeaseLiability=187"
-   ]
-  },
-  "LAVI.AT": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.03",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.0056",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.0292",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.0054"
    ]
   },
   "LBIRD.PA": {
@@ -7693,10 +6245,6 @@
    ]
   },
   "LEND.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0156",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0156"
-   ],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-14",
     "ifrs-full:CashFlowsFromUsedInOperations=-11",
@@ -7710,9 +6258,6 @@
    ]
   },
   "LGT.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.024"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=13",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=24"
@@ -7761,11 +6306,6 @@
     "ifrs-full:Revenue=306"
    ]
   },
-  "LNZ.VI": {
-   "actions": [
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-5.45"
-   ]
-  },
   "LOGI-B.ST": {
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=451",
@@ -7802,18 +6342,6 @@
     "ifrs-full:OperatingExpense=79"
    ]
   },
-  "LVIDE.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.25"
-   ]
-  },
-  "MACF.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=0.0976",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=0.0974",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.027"
-   ]
-  },
   "MANG.ST": {
    "dette": [
     "ifrs-full:GovernmentDebtInstrumentsHeld=538",
@@ -7842,68 +6370,19 @@
     "ifrs-full:InterestPaidClassifiedAsOperatingActivities=28"
    ]
   },
-  "MARAS.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.75",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.75"
-   ]
-  },
-  "MCG.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.348",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.348"
-   ]
-  },
   "MCOV-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.514",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.513",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.2",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.15"
-   ],
    "ca": [
     "ifrs-full:CostOfSales=1827",
     "ifrs-full:RevenueFromInterest=4"
    ]
   },
-  "MDF.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.33",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.27"
-   ]
-  },
-  "MDM.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-10.53",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-10.53",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0"
-   ]
-  },
   "MEAB-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.93",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.93",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=1"
-   ],
    "dette": []
-  },
-  "MEDCL.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.94",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.94",
-    "ifrs-full:IncreaseDecreaseInNumberOfOrdinarySharesIssued[xbrli:shares]=2.37e+06",
-    "ifrs-full:NumberOfSharesIssued[xbrli:shares]=3.591e+07",
-    "medincell:SubscriptionOfBSAAndBSPCE[xbrli:shares]=4.648e+05"
-   ]
   },
   "MEDI.OL": {
    "dette": []
   },
   "MEDIC.AT": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.392",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0"
-   ],
    "dette": [
     "ΑΥΤ:LongTermBorrowingsAndNonCurrentLeaseLiabilities=8",
     "ΑΥΤ:ShortTermBorrowingsAndCurrentLeaseLiabilities=1"
@@ -7920,16 +6399,6 @@
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=69",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=265"
-   ]
-  },
-  "MIKO.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-12.48",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-9.23",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-12.8",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-9.46",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=1.87",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=1.87"
    ]
   },
   "MLHL.L": {
@@ -7954,20 +6423,6 @@
     "ifrs-full:OtherBorrowings=1"
    ]
   },
-  "MORE.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.067",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.053"
-   ]
-  },
-  "MPO.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.1942",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.1942",
-    "macaupropertyopportunitiesfundlimited:AdjustedNetAssetValuePerShare[iso4217:USD/xbrli:shares]=1.46",
-    "macaupropertyopportunitiesfundlimited:NetAssetValuePerShare[iso4217:USD/xbrli:shares]=1.06"
-   ]
-  },
   "MRB.WA": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=91",
@@ -7977,17 +6432,7 @@
   "MSAB-B.ST": {
    "dette": []
   },
-  "MTRK.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.25",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.25"
-   ]
-  },
   "MTRO.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.422",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.422"
-   ],
    "dette": [
     "ifrs-full:DebtSecurities=571",
     "ifrs-full:DerivativeFinancialLiabilities=26",
@@ -8012,10 +6457,6 @@
    ]
   },
   "MUSTI.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.11",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.11"
-   ],
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=1",
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=0",
@@ -8033,35 +6474,12 @@
   "NAI.AS": {
    "ca": []
   },
-  "NANO.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0043",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0043"
-   ]
-  },
   "NANO.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.5",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.5",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0"
-   ],
    "dette": [
     "nbx:CurrentPortionOfNonCurrentBorrowingsAndCurrentLeaseLiabilities=4"
    ]
   },
-  "NAVA.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-1.236",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-1.236"
-   ]
-  },
   "NAXS.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-2.34",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-2.34",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=2.206e+07"
-   ],
    "dette": [],
    "ca": [
     "NAX:FinanceIncomeAndInterestRevenueCalculatedUsingEffectiveInterestMethod=3",
@@ -8124,10 +6542,6 @@
    ]
   },
   "NEL.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.7",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.7"
-   ],
    "dette": []
   },
   "NELLY.ST": {
@@ -8154,10 +6568,6 @@
    ]
   },
   "NETI-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.02",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.02"
-   ],
    "dette": []
   },
   "NEXTA.BR": {
@@ -8183,24 +6593,8 @@
    ]
   },
   "NKRO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.34",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.34"
-   ],
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=0"
-   ]
-  },
-  "NNIT.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.97",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.97"
-   ]
-  },
-  "NOBI.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-4.83",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-4.83"
    ]
   },
   "NOG.L": {
@@ -8213,21 +6607,9 @@
    ]
   },
   "NOLA-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=2.88",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=2.88",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:SEK/xbrli:shares]=1.7",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:SEK/xbrli:shares]=1.5"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=390",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=1069"
-   ]
-  },
-  "NOMO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-4.04",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-4.04"
    ]
   },
   "NONG.OL": {
@@ -8251,25 +6633,6 @@
   "NORB-B.ST": {
    "dette": []
   },
-  "NORSEO.OL": {
-   "actions": [
-    "NOR:IncreaseDecreaseInNumberOfSharesIssuedThroughIssueOfConvertibleBonds20250821[xbrli:shares]=0",
-    "NOR:IncreaseDecreaseInNumberOfSharesIssuedThroughIssueOfEquity20251027[xbrli:shares]=1.478e+07",
-    "NOR:IncreaseDecreaseInNumberOfSharesIssuedThroughOtherComprehensiveIncome[xbrli:shares]=0",
-    "NOR:IncreaseDecreaseInNumberOfSharesIssuedThroughProfitLoss[xbrli:shares]=0",
-    "NOR:IncreaseDecreaseInNumberOfSharesIssuedThroughReductionOfIssuedCapital20250815[xbrli:shares]=0",
-    "NOR:IncreaseDecreaseInNumberOfSharesIssuedThroughShareBasedPaymentTransactions[xbrli:shares]=0",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.41",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.41",
-    "ifrs-full:NumberOfSharesIssued[xbrli:shares]=1.626e+08"
-   ]
-  },
-  "NORTH.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.34",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.34"
-   ]
-  },
   "NOTP.L": {
    "actions": [],
    "dette": [
@@ -8279,20 +6642,6 @@
     "ifrs-full:LoansAndAdvancesToBanks=69",
     "ifrs-full:LoansAndAdvancesToCustomers=4305",
     "nottbuildingsociety:ConvertibleLoanNotes=0"
-   ]
-  },
-  "NRG.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.58",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.58",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.34",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.26"
-   ]
-  },
-  "NSE.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.008",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.008"
    ]
   },
   "NSI.AS": {
@@ -8323,13 +6672,6 @@
    ]
   },
   "NTN.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.006",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.006",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.25",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.2",
-    "ntn:NetAssetValuePerShare[iso4217:GBP/xbrli:shares]=0.851"
-   ],
    "dette": [],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-1",
@@ -8340,13 +6682,6 @@
    ]
   },
   "NTV.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.006",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.006",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.013",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.017",
-    "ntv:NetAssetValuePerShare[iso4217:GBP/xbrli:shares]=0.546"
-   ],
    "dette": [],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-1",
@@ -8357,13 +6692,6 @@
    ]
   },
   "NVT.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.006",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.006",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.015",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.016",
-    "nvt:NetAssetValuePerShare[iso4217:GBP/xbrli:shares]=0.578"
-   ],
    "dette": [],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-2",
@@ -8397,12 +6725,6 @@
     "ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities=32655"
    ]
   },
-  "NXFIL.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.41",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.41"
-   ]
-  },
   "NYE.MC": {
    "actions": [
     "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0",
@@ -8410,17 +6732,9 @@
    ]
   },
   "NYKDO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.12",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.12"
-   ],
    "dette": []
   },
   "NYXH.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.545",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.545"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=0",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=8"
@@ -8457,23 +6771,9 @@
     "ifrs-full:RevenueFromInterest=1064"
    ]
   },
-  "OBSRV.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.73",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.73"
-   ]
-  },
   "OHLA.MC": {
    "actions": [
     "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0"
-   ]
-  },
-  "OLE.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.019",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.019",
     "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0"
    ]
   },
@@ -8484,42 +6784,13 @@
    ]
   },
   "ONCIN.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-1.25",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-1.25"
-   ],
    "dette": []
-  },
-  "ONCO.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.1",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.1"
-   ]
   },
   "ONT.L": {
    "actions": [
     "ext:TotalBasicAndDilutedEarningsPerShare[iso4217:GBP/xbrli:shares]=-0.151"
    ],
    "dette": []
-  },
-  "ONWD.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.9",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.9"
-   ]
-  },
-  "OPTOMED.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.34"
-   ]
-  },
-  "ORIOLA.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.15",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.15",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.03",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.07"
-   ]
   },
   "ORNT.L": {
    "actions": [
@@ -8563,35 +6834,10 @@
     "odf:ProfitLossFromOperatingActivitiesIncludingShareOfProfitFromAssociatesAndJointVentures=225"
    ]
   },
-  "OTOVO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-1.31",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-1.31",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:NOK/xbrli:shares]=0.697"
-   ]
-  },
-  "OTS.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=10.78",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=10.78"
-   ]
-  },
   "OVZON.ST": {
    "ca": [
     "ifrs-full:OtherRevenue=12",
     "ifrs-full:RevenueFromRenderingOfInternetAndDataServices=735"
-   ]
-  },
-  "OXB.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.2692",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.2692"
-   ]
-  },
-  "OXUR.BR": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AED/xbrli:shares]=-0.01",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:AED/xbrli:shares]=-0.01"
    ]
   },
   "PAL.VI": {
@@ -8601,23 +6847,7 @@
     "ifrs-full:OtherNoncurrentFinancialLiabilities=514"
    ]
   },
-  "PALM.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.2485",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.2485"
-   ]
-  },
-  "PAMPALO.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-2.7",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-2.7"
-   ]
-  },
   "PBEE.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.012",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.012"
-   ],
    "dette": []
   },
   "PCA.L": {
@@ -8629,28 +6859,14 @@
    ]
   },
   "PCELL.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.51",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.51"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=0"
    ]
   },
   "PEG.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.02",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-0.02"
-   ],
    "dette": [
     "ifrs-full:CurrentUnsecuredBankLoansReceivedAndCurrentPortionOfNoncurrentUnsecuredBankLoansReceived=0",
     "ifrs-full:LoansReceived=3"
-   ]
-  },
-  "PENO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.12",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.12"
    ]
   },
   "PEO.WA": {
@@ -8709,11 +6925,6 @@
    ]
   },
   "PHAR.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.016",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.016",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:USD/xbrli:shares]=0.009317"
-   ],
    "dette": [
     "ifrs-full:NoncurrentLoansAndReceivables=0"
    ]
@@ -8725,10 +6936,6 @@
    ]
   },
   "PHO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.06",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.06"
-   ],
    "dette": [
     "ifrs-full:CurrentPortionOfLongtermBorrowings=15"
    ]
@@ -8739,19 +6946,9 @@
    ]
   },
   "PINF.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=14",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=0"
-   ]
-  },
-  "PJP.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=4.77",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=4.77"
    ]
   },
   "PKO.WA": {
@@ -8784,34 +6981,10 @@
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=894"
    ]
   },
-  "PLT.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.67",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.67"
-   ]
-  },
   "PNA1V.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-86",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=11",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-75",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-86",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=11",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-75"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=3",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=15"
-   ]
-  },
-  "PNL.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-3.5e+06",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=3e+05",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-3.2e+06",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-3.5e+06",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=3e+05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-3.2e+06"
    ]
   },
   "PNPL.L": {
@@ -8841,36 +7014,18 @@
    ]
   },
   "PRD.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.00447",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.00447"
-   ],
    "dette": []
   },
   "PRE.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.0169",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.0169"
-   ],
    "dette": [],
    "ca": []
   },
   "PREC.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.26",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.26"
-   ],
    "dette": []
   },
   "PREV-B.ST": {
    "dette": [
     "ifrs-full:OtherNoncurrentFinancialLiabilities=3"
-   ]
-  },
-  "PRFO.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.57",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.57"
    ]
   },
   "PRIMOF.CO": {
@@ -8897,25 +7052,9 @@
    "ca": []
   },
   "PRTC.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.46",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.46"
-   ],
    "dette": []
   },
-  "PSE.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=0.09",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=0.09"
-   ]
-  },
   "PTEC.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.446",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.078",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.446",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.078"
-   ],
    "ebit": [
     "ifrs-full:AdjustmentsForDecreaseIncreaseInOtherOperatingReceivables=-24",
     "ifrs-full:AdjustmentsForIncreaseDecreaseInOtherOperatingPayables=93",
@@ -8952,36 +7091,7 @@
     "ifrs-full:RevenueAndOperatingIncome=655"
    ]
   },
-  "PXM.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=-0.511",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=-0.41",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:PLN/xbrli:shares]=0.511"
-   ]
-  },
-  "QDE.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.07",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.07"
-   ]
-  },
-  "QDT.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-1.98",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.98",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-1.98",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.98",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.75",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.7",
-    "ifrs-full:NumberOfSharesIssued[xbrli:shares]=3.447e+07",
-    "ifrs-full:ParValuePerShare[iso4217:EUR/xbrli:shares]=1"
-   ]
-  },
   "QGAS.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:CAD/xbrli:shares]=-0.18",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:CAD/xbrli:shares]=-0.18"
-   ],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=13",
     "ifrs-full:CashFlowsFromUsedInOperationsBeforeChangesInWorkingCapital=12",
@@ -9002,26 +7112,12 @@
    ]
   },
   "QLINEA.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-27.4",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-27.4"
-   ],
    "dette": []
   },
   "QLIRO.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=-3.77",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-3.77"
-   ],
    "dette": [
     "ifrs-full:DerivativeFinancialLiabilitiesHeldForHedging=0",
     "ifrs-full:LoansAndAdvancesToCustomers=2023"
-   ]
-  },
-  "QPR1V.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.005",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.005"
    ]
   },
   "QRF.BR": {
@@ -9031,10 +7127,6 @@
    ]
   },
   "R4.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1050",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=1050"
-   ],
    "dette": [
     "ifrs-full:CurrentDebtInstrumentsIssued=0",
     "ifrs-full:DerivativeFinancialLiabilitiesHeldForTrading=0",
@@ -9051,20 +7143,7 @@
     "ifrs-full:RevenueFromInterest=50"
    ]
   },
-  "RAF.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-1.97",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-1.97"
-   ]
-  },
   "RAM.LS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.25",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0.1",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.25",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0.1",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.24"
-   ],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=8",
     "ifrs-full:ComprehensiveIncomeFromContinuingOperationsAttributableToNoncontrollingInterests=0",
@@ -9107,13 +7186,6 @@
     "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:HKD/xbrli:shares]=0.0856"
    ]
   },
-  "RCH.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.419",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.414",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.0734"
-   ]
-  },
   "RCP.L": {
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=207",
@@ -9121,16 +7193,6 @@
     "ifrs-full:IncomeTaxExpenseContinuingOperations=0",
     "ifrs-full:InterestPaidClassifiedAsOperatingActivities=34",
     "ifrs-full:OperatingExpense=41"
-   ]
-  },
-  "REBL.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.22",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.22",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.22",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.22"
    ]
   },
   "REC.L": {
@@ -9142,34 +7204,6 @@
    "ca": [
     "ifrs-full:RevenueFromInterest=33",
     "reci:AdjustmentsForRepaymentsSalesProceedsOnInvestmentPortfolio=-148"
-   ]
-  },
-  "RELAIS.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.81",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.78",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.3"
-   ]
-  },
-  "REMEDY.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.96",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.96",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0"
-   ]
-  },
-  "REN.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.08",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.08"
-   ]
-  },
-  "RESI.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.049",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.049",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.0412",
-    "resi:NetAssetValuePerShareBasicAndDiluted[iso4217:GBP/xbrli:shares]=0.725"
    ]
   },
   "RET.BR": {
@@ -9198,23 +7232,7 @@
     "ring:SumOperatingExpenses=-545"
    ]
   },
-  "RIO.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.79",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.79"
-   ]
-  },
-  "RN.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.0255",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-0.0008",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.0264"
-   ]
-  },
   "ROBIT.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.01"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=5",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=16"
@@ -9251,9 +7269,6 @@
    ]
   },
   "ROM.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.0394"
-   ],
    "dette": []
   },
   "ROS.VI": {
@@ -9280,10 +7295,6 @@
    ]
   },
   "ROV.CO": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-11.5",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:DKK/xbrli:shares]=-11.5"
-   ],
    "dette": [
     "rovsing:DebtToCreditInstitutionsCurrent=1",
     "rovsing:DebtToCreditInstitutionsNonCurrent=2"
@@ -9293,10 +7304,6 @@
    "dette": []
   },
   "RSG.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=3.08",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:USD/xbrli:shares]=3.08"
-   ],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=107",
     "ifrs-full:IncomeTaxExpenseContinuingOperations=5",
@@ -9331,29 +7338,10 @@
     "ifrs-full:OtherCurrentFinancialLiabilities=47"
    ]
   },
-  "RWA.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.407",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.407",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0"
-   ]
-  },
-  "S30DS.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.147",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.147"
-   ]
-  },
   "SAGCV.HE": {
    "dette": [
     "ifrs-full:LoansAndAdvancesToCustomers=2",
     "ifrs-full:OtherCurrentFinancialLiabilities=14"
-   ]
-  },
-  "SALMEO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.37",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.37"
    ]
   },
   "SANB.L": {
@@ -9420,34 +7408,13 @@
     "skiptonbuilding:LoansAndAdvancesToCustomersHeldAtFVTPL=1"
    ]
   },
-  "SCANAO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.08",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.08"
-   ]
-  },
   "SCGL.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.18"
-   ],
    "dette": []
   },
   "SCP.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=-6.89",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:PLN/xbrli:shares]=0",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-6.89",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=-6.89",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:PLN/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-6.89"
-   ],
    "dette": []
   },
   "SDLF.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.471",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.471"
-   ],
    "dette": [
     "ifrs-full:FinancialLiabilities=205437"
    ]
@@ -9461,24 +7428,8 @@
     "chelvertonukdividend:SalesOfInvestmentsClassifiedAsOperatingActivities=8"
    ]
   },
-  "SDY.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0577",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0576",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.007",
-    "speedyhireplc:AdjustedLossEarningsPerShare[iso4217:GBP]=-0.0171"
-   ]
-  },
   "SEA1.OL": {
    "actions": []
-  },
-  "SEAF.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=-0.09",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.09",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=-0.09",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.09"
-   ]
   },
   "SEB-A.ST": {
    "dette": [
@@ -9503,10 +7454,6 @@
    ]
   },
   "SEDANA.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.6",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.6"
-   ],
    "dette": [
     "ifrs-full:OtherNoncurrentFinancialLiabilities=0"
    ]
@@ -9532,26 +7479,7 @@
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=-0"
    ]
   },
-  "SFOR.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.037",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.037",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.011"
-   ]
-  },
-  "SFR.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.1203",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.1203",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=2.3"
-   ]
-  },
   "SIFG.AS": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.32",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.32",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0"
-   ],
    "dette": [
     "ifrs-full:OtherNoncurrentFinancialLiabilities=0",
     "sif:CurrentLoansAndBorrowingsExclSaleAndLeasebackLiability=20",
@@ -9570,27 +7498,12 @@
     "ifrs-full:OtherNoncurrentFinancialLiabilities=0"
    ]
   },
-  "SITOWS.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.18",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.14"
-   ]
-  },
   "SLEEP.ST": {
    "dette": []
   },
   "SLP-B.ST": {
    "ca": [
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=0"
-   ]
-  },
-  "SMWH.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.244",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.134",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.244",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.134",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.06"
    ]
   },
   "SNWS.L": {
@@ -9604,20 +7517,6 @@
     "ifrs-full:OtherNoncurrentFinancialLiabilities=5"
    ]
   },
-  "SOFF.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=3.64",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:NOK/xbrli:shares]=1.47",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=3.64",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:NOK/xbrli:shares]=1.47"
-   ]
-  },
-  "SOLTEQ.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.07",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.07"
-   ]
-  },
   "SOLV.BR": {
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=125",
@@ -9626,11 +7525,6 @@
    ],
    "ca": [
     "ifrs-full:ProceedsFromSalesOfInvestmentsAccountedForUsingEquityMethod=0"
-   ]
-  },
-  "SQRL.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.06"
    ]
   },
   "SREI.L": {
@@ -9645,28 +7539,15 @@
    ]
   },
   "SSH1V.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.08",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.08"
-   ],
    "dette": []
   },
   "SSL.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.15",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.15",
-    "ifrs-full:NumberOfSharesIssued[xbrli:shares]=6.774e+07"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=91",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=37"
    ]
   },
   "STAR-B.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.25",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.25"
-   ],
    "dette": [
     "ifrs-full:NoncurrentFinancialLiabilitiesAtAmortisedCost=34"
    ]
@@ -9721,12 +7602,6 @@
     "ifrs-full:RevenueFromInterest=2"
    ]
   },
-  "STRO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.11",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.1"
-   ]
-  },
   "STVG.L": {
    "actions": [
     "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=0.108",
@@ -9734,29 +7609,12 @@
     "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.074"
    ]
   },
-  "SUY1V.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.21",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.21",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0"
-   ]
-  },
   "SVEAF-B.ST": {
    "ca": [
     "ifrs-full:RevenueFromInterest=8"
    ]
   },
-  "SVNS.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0012"
-   ]
-  },
   "SVRS.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.07",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.06"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=1",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=1"
@@ -9788,22 +7646,11 @@
    ]
   },
   "SYNACT.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-2.17",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-2.17"
-   ],
    "dette": [
     "ifrs-full:NoncurrentFinancialLiabilitiesAtFairValueThroughProfitOrLoss=8"
    ]
   },
   "SYNC.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0145",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0145",
-    "sync:DilutedNetAssetValuePerShare[iso4217:GBP/xbrli:shares]=1.71",
-    "sync:NetAssetsAttributableToHoldersOfOrdinarySharesPerShare[iso4217:GBP/xbrli:shares]=1.71",
-    "sync:NumberOfOrdinarySharesInIssue[xbrli:shares]=6.082e+08"
-   ],
    "dette": [],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=23",
@@ -9811,21 +7658,8 @@
    ],
    "ca": []
   },
-  "SYNT.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.919",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.96",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.919",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.96"
-   ]
-  },
   "TAALA.HE": {
    "dette": []
-  },
-  "TB.MI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.15"
-   ]
   },
   "TBCG.L": {
    "dette": [
@@ -9848,18 +7682,6 @@
     "ifrs-full:OtherCashReceiptsFromOperatingActivities=21"
    ]
   },
-  "TECH.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-3010",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-3010"
-   ]
-  },
-  "TEKNA.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:CAD/xbrli:shares]=-0.08",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:CAD/xbrli:shares]=-0.08"
-   ]
-  },
   "TERA.L": {
    "actions": [
     "tera:TotalBasicAndDilutedEarningsPerShare[iso4217:GBP/xbrli:shares]=-0.003"
@@ -9874,12 +7696,6 @@
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=153"
    ]
   },
-  "TGR.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.04",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.04"
-   ]
-  },
   "THAL.L": {
    "actions": [
     "thal:EarningsPerShareBasicAndDilutedContinuingOperations[iso4217:GBP/xbrli:shares]=-0.0011",
@@ -9887,16 +7703,6 @@
    ],
    "dette": [
     "ifrs-full:LoansAndReceivables=5"
-   ]
-  },
-  "THG.WA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=-4.93",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:PLN/xbrli:shares]=0",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-4.93",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:PLN/xbrli:shares]=-4.93",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:PLN/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:PLN/xbrli:shares]=-4.93"
    ]
   },
   "THRL.L": {
@@ -9909,50 +7715,16 @@
     "targethealthcare:TotalAdjustmentsRelatingToOperatingActivities=51"
    ]
   },
-  "TIETO.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.22",
-    "ifrs-full:BasicEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-1.4",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.19",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.22",
-    "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=-1.4",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.18",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.88"
-   ]
-  },
   "TLGO.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.79",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.76"
-   ],
    "dette": []
   },
-  "TMIP.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.1513",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.1513",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:USD/xbrli:shares]=0.02",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:USD/xbrli:shares]=0.08"
-   ]
-  },
   "TOKMAN.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.62",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=0.62"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=143",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=813"
    ]
   },
   "TOWN.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.032",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.032",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.025",
-    "tcsplc:EPRANonGAAPMeasure[iso4217:GBP/xbrli:shares]=0.069",
-    "tcsplc:NetAssetValuePerShare[iso4217:GBP/xbrli:shares]=2.58"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=29",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=123"
@@ -9973,14 +7745,6 @@
     "ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities=0"
    ]
   },
-  "TRANS.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=-2.86",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-2.94",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:SEK/xbrli:shares]=-2.86",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-2.94"
-   ]
-  },
   "TRD.L": {
    "dette": []
   },
@@ -9988,13 +7752,6 @@
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=0",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=0"
-   ]
-  },
-  "TRI.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0073",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0073",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.013"
    ]
   },
   "TRI.WA": {
@@ -10028,10 +7785,6 @@
    ]
   },
   "TRMEDO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.17",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.17"
-   ],
    "dette": []
   },
   "TRST.L": {
@@ -10053,41 +7806,6 @@
     "trpropinvetrplc:NetAssetValuePerOrdinaryShare[iso4217:GBP/xbrli:shares]=3.335"
    ],
    "dette": []
-  },
-  "TTG.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.285",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.285"
-   ]
-  },
-  "TUB.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.25",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.25"
-   ]
-  },
-  "TULAV.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.02",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.02"
-   ]
-  },
-  "TYRES.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.11",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.11",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.25",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.25"
-   ]
-  },
-  "UKW.L": {
-   "actions": [
-    "greencoatukwindplc:NetAssetsPerShare[iso4217:GBP/xbrli:shares]=1.335",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0871",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0871",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.0259",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.1027"
-   ]
   },
   "UNITED.HE": {
    "dette": [
@@ -10136,10 +7854,6 @@
    ]
   },
   "VEFAB.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.09",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.09"
-   ],
    "ca": [
     "ifrs-full:RevenueFromInterest=0"
    ]
@@ -10158,43 +7872,13 @@
     "ifrs-full:OperatingExpense=38"
    ]
   },
-  "VENDO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=-3.14",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.85",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:NOK/xbrli:shares]=-3.14",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-0.85"
-   ]
-  },
   "VICO.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.99",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-1.99"
-   ],
    "dette": []
   },
-  "VID.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-1.423",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.361",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-1.423",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-1.361"
-   ]
-  },
   "VID.MC": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=5.95",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=5.95"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=67",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=196"
-   ]
-  },
-  "VIMIAN.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:AED/xbrli:shares]=0.06",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:AED/xbrli:shares]=0.06"
    ]
   },
   "VISC.ST": {
@@ -10210,17 +7894,9 @@
    "dette": []
   },
   "VIVE.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.72",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-0.72"
-   ],
    "dette": []
   },
   "VLTSA.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.85",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.85"
-   ],
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=3",
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=27",
@@ -10236,10 +7912,6 @@
    ]
   },
   "VNV.ST": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.22",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:USD/xbrli:shares]=-0.22"
-   ],
    "ca": [
     "ifrs-full:RevenueFromInterest=1",
     "vnvglobal:SalesOfFinancialAssetsInOperatingCashflow=98"
@@ -10261,12 +7933,6 @@
    ]
   },
   "VSL.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.1187",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.1187",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:GBP/xbrli:shares]=0.017",
-    "vsl:NetAssetValuePerOrdinaryShare[iso4217:GBP/xbrli:shares]=0.2234"
-   ],
    "dette": [
     "ifrs-full:CashCollateralPledgedSubjectToEnforceableMasterNettingArrangementOrSimilarAgreementNotSetOffAgainstFinancialLiabilities=0"
    ],
@@ -10281,16 +7947,9 @@
    ]
   },
   "VSSAB-B.ST": {
-   "actions": [
-    "ifrs-full:BasicAndDilutedEarningsLossPerShare[iso4217:SEK/xbrli:shares]=-11.91"
-   ],
    "dette": []
   },
   "VTR.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.22",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.22"
-   ],
    "ca": []
   },
   "WEHB.BR": {
@@ -10303,11 +7962,6 @@
    "dette": []
   },
   "WINV.L": {
-   "actions": [
-    "ifrs-full:NumberOfSharesIssued[xbrli:shares]=3.374e+05",
-    "ifrs-full:ParValuePerShare[iso4217:GBP/xbrli:shares]=34.62",
-    "winv:BasicAndDilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0833"
-   ],
    "dette": [],
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=-0",
@@ -10321,18 +7975,6 @@
   "WIX.L": {
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=1"
-   ]
-  },
-  "WKP.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.626",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.626"
-   ]
-  },
-  "WOL.VI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-4.59",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-4.59"
    ]
   },
   "WPB.VI": {
@@ -10370,27 +8012,9 @@
     "ifrs-full:RevenueFromRenderingOfServices=820"
    ]
   },
-  "WXF.VI": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.05"
-   ]
-  },
   "XAR.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.038",
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.043",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:GBP/xbrli:shares]=-0.038",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.043"
-   ],
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=0"
-   ]
-  },
-  "XPP.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-42",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-42"
    ]
   },
   "XVIVO.ST": {
@@ -10407,25 +8031,7 @@
     "ifrs-full:OtherComprehensiveIncomeNetOfTaxExchangeDifferencesOnTranslationOtherThanTranslationOfForeignOperations=3"
    ]
   },
-  "YIT.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.14",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.14",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0"
-   ]
-  },
-  "YKNOT.AT": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.67",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.67"
-   ]
-  },
   "YOUNI.PA": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-3.34",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-3.34"
-   ],
    "dette": [
     "ifrs-full:FinancialLiabilitiesAtFairValueThroughProfitOrLoss=12",
     "ifrs-full:LoansAndAdvancesToBanks=83",
@@ -10445,18 +8051,10 @@
    ]
   },
   "ZEG.L": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.15",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-0.15"
-   ],
    "dette": [],
    "ca": []
   },
   "ZLNAO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-7.1",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=-7.1"
-   ],
    "dette": []
   }
  },
@@ -11283,11 +8881,67 @@
    116484.0
   ],
   [
+   "CABKA.AS",
+   "Cabka N.V.",
+   "Pays-Bas",
+   "",
+   54716.0
+  ],
+  [
+   "JAR.L",
+   "JARDINE MATHESON HOLDINGS LIMITED",
+   "Royaume-Uni",
+   "",
+   16992.0
+  ],
+  [
+   "HKLD.L",
+   "HONGKONG LAND HOLDINGS LIMITED",
+   "Royaume-Uni",
+   "",
+   14998.0
+  ],
+  [
    "HLUN-B.CO",
    "H. LUNDBECK A/S",
    "Danemark",
    "",
    9882.0
+  ],
+  [
+   "SDLF.L",
+   "STANDARD LIFE PLC",
+   "Royaume-Uni",
+   "",
+   9473.0
+  ],
+  [
+   "AI.MC",
+   "AIRTIFICIAL INTELLIGENCE STRUCTURES SA",
+   "Espagne",
+   "",
+   8752.0
+  ],
+  [
+   "AMP.MC",
+   "AMPER, S.A.",
+   "Espagne",
+   "",
+   6564.0
+  ],
+  [
+   "0NWQ.L",
+   "CPI PROPERTY GROUP",
+   "Luxembourg",
+   "",
+   6195.0
+  ],
+  [
+   "JMAT.L",
+   "JOHNSON MATTHEY PLC",
+   "Royaume-Uni",
+   "",
+   5229.0
   ],
   [
    "GLB.L",
@@ -11297,18 +8951,130 @@
    4732.0
   ],
   [
+   "VENDO.OL",
+   "VEND MARKETPLACES ASA",
+   "Norvège",
+   "",
+   4710.0
+  ],
+  [
+   "ITH.L",
+   "ITHACA ENERGY PLC",
+   "Royaume-Uni",
+   "",
+   4487.0
+  ],
+  [
+   "FLU.VI",
+   "Flughafen Wien Aktiengesellschaft",
+   "Autriche",
+   "",
+   4170.0
+  ],
+  [
+   "MCOV-B.ST",
+   "Medicover AB",
+   "Suède",
+   "",
+   3590.0
+  ],
+  [
+   "HIAB.HE",
+   "Hiab Oyj",
+   "Finlande",
+   "",
+   3394.0
+  ],
+  [
+   "VID.MC",
+   "VIDRALA SA",
+   "Espagne",
+   "",
+   3290.0
+  ],
+  [
+   "UKW.L",
+   "GREENCOAT UK WIND PLC",
+   "Royaume-Uni",
+   "",
+   3053.0
+  ],
+  [
+   "HOC.L",
+   "HOCHSCHILD MINING PLC",
+   "Royaume-Uni",
+   "",
+   2678.0
+  ],
+  [
    "VOLCAR-B.ST",
    "Volvo Car AB",
    "Suède",
    "",
-   2288.0
+   2353.0
   ],
   [
    "ENRO.ST",
    "Eniro Group AB",
    "Suède",
    "",
-   2250.0
+   2209.0
+  ],
+  [
+   "BDB.MI",
+   "BANCO DI DESIO E DELLA BRIANZA SOCIETA' PER AZIONI",
+   "Italie",
+   "",
+   2061.0
+  ],
+  [
+   "VIMIAN.ST",
+   "Vimian Group AB",
+   "Suède",
+   "",
+   2042.0
+  ],
+  [
+   "EKTA-B.ST",
+   "Elekta AB (publ)",
+   "Suède",
+   "",
+   2001.0
+  ],
+  [
+   "BEIA-B.ST",
+   "Beijer Alma AB",
+   "Suède",
+   "",
+   1757.0
+  ],
+  [
+   "GRI.L",
+   "GRAINGER PLC",
+   "Royaume-Uni",
+   "",
+   1558.0
+  ],
+  [
+   "ART.MC",
+   "ARTECHE LANTEGI ELKARTEA SA",
+   "Espagne",
+   "",
+   1528.0
+  ],
+  [
+   "HBX.MC",
+   "HBX GROUP INTERNATIONAL PLC",
+   "Espagne",
+   "",
+   1506.0
+  ],
+  [
+   "GRE.MC",
+   "GRENERGY RENOVABLES SA",
+   "Espagne",
+   "",
+   1496.0
   ],
   [
    "GIMB.BR",
@@ -11318,6 +9084,41 @@
    1481.0
   ],
   [
+   "ICOS.MI",
+   "INTERCOS S.P.A.",
+   "Italie",
+   "",
+   1436.0
+  ],
+  [
+   "ENOG.L",
+   "ENERGEAN PLC",
+   "Royaume-Uni",
+   "",
+   1413.0
+  ],
+  [
+   "PTEC.L",
+   "PLAYTECH PLC",
+   "Royaume-Uni",
+   "",
+   1361.0
+  ],
+  [
+   "ELM.L",
+   "ELEMENTIS PLC",
+   "Royaume-Uni",
+   "",
+   1341.0
+  ],
+  [
+   "NANO.PA",
+   "NANOBIOTIX",
+   "France",
+   "",
+   1313.0
+  ],
+  [
    "GAMA.L",
    "GAMMA COMMUNICATIONS PLC",
    "Royaume-Uni",
@@ -11325,11 +9126,18 @@
    1246.0
   ],
   [
-   "ACAD.ST",
-   "AcadeMedia AB",
+   "BETS-B.ST",
+   "Betsson AB",
    "Suède",
    "",
-   1228.0
+   1237.0
+  ],
+  [
+   "NOLA-B.ST",
+   "Nolato Aktiebolag",
+   "Suède",
+   "",
+   1232.0
   ],
   [
    "SPI.L",
@@ -11339,18 +9147,18 @@
    1227.0
   ],
   [
-   "BETS-B.ST",
-   "Betsson AB",
+   "ACAD.ST",
+   "AcadeMedia AB",
    "Suède",
    "",
-   1224.0
+   1225.0
   ],
   [
    "ALIG.ST",
    "Alimak Group AB (publ)",
    "Suède",
    "",
-   1194.0
+   1204.0
   ],
   [
    "BWE.OL",
@@ -11364,21 +9172,28 @@
    "NCAB Group AB (publ)",
    "Suède",
    "",
-   1180.0
+   1183.0
   ],
   [
    "MILDEF.ST",
    "MilDef Group AB",
    "Suède",
    "",
-   1172.0
+   1163.0
   ],
   [
    "RUSTA.ST",
    "Rusta AB (publ)",
    "Suède",
    "",
-   1161.0
+   1162.0
+  ],
+  [
+   "NEWA-B.ST",
+   "New Wave Group AB",
+   "Suède",
+   "",
+   1154.0
   ],
   [
    "RPI.L",
@@ -11388,18 +9203,11 @@
    1153.0
   ],
   [
-   "NEWA-B.ST",
-   "New Wave Group AB",
-   "Suède",
-   "",
-   1150.0
-  ],
-  [
    "MIPS.ST",
    "Mips AB",
    "Suède",
    "",
-   1102.0
+   1100.0
   ],
   [
    "NORBT.OL",
@@ -11430,11 +9238,11 @@
    1061.0
   ],
   [
-   "SCST.ST",
-   "Scandi Standard AB (publ)",
+   "BOOZT.ST",
+   "Boozt AB",
    "Suède",
    "",
-   1051.0
+   1049.0
   ],
   [
    "VCT.L",
@@ -11444,32 +9252,32 @@
    1049.0
   ],
   [
-   "BOOZT.ST",
-   "Boozt AB",
+   "SCST.ST",
+   "Scandi Standard AB (publ)",
    "Suède",
    "",
-   1047.0
+   1048.0
   ],
   [
    "VIT-B.ST",
    "Vitec Software Group AB (publ)",
    "Suède",
    "",
-   1021.0
+   1025.0
   ],
   [
    "APOTEA.ST",
    "Apotea AB (publ)",
    "Suède",
    "",
-   1019.0
+   1017.0
   ],
   [
    "STG.CO",
    "SCANDINAVIAN TOBACCO GROUP A/S",
    "Danemark",
    "",
-   1002.0
+   998.0
   ],
   [
    "INSTAL.ST",
@@ -11507,11 +9315,32 @@
    946.0
   ],
   [
+   "SYNC.L",
+   "SYNCONA LIMITED",
+   "Royaume-Uni",
+   "",
+   945.0
+  ],
+  [
    "MRN.PA",
    "MERSEN",
    "France",
    "",
    942.0
+  ],
+  [
+   "INWI.ST",
+   "Inwido AB (publ)",
+   "Suède",
+   "",
+   941.0
+  ],
+  [
+   "MEDCL.PA",
+   "MEDINCELL S.A.",
+   "France",
+   "",
+   939.0
   ],
   [
    "APN.L",
@@ -11526,13 +9355,6 @@
    "Grèce",
    "",
    935.0
-  ],
-  [
-   "INWI.ST",
-   "Inwido AB (publ)",
-   "Suède",
-   "",
-   934.0
   ],
   [
    "MPCC.OL",
@@ -11560,7 +9382,7 @@
    "Arjo AB (publ)",
    "Suède",
    "",
-   904.0
+   903.0
   ],
   [
    "XPS.L",
@@ -11570,18 +9392,11 @@
    900.0
   ],
   [
-   "TGA.L",
-   "THUNGELA RESOURCES",
-   "Royaume-Uni",
-   "",
-   897.0
-  ],
-  [
    "SLP-B.ST",
    "Swedish Logistic Property AB",
    "Suède",
    "",
-   894.0
+   888.0
   ],
   [
    "LAMDA.AT",
@@ -11623,21 +9438,21 @@
    "Sdiptech AB (publ)",
    "Suède",
    "",
-   846.0
+   848.0
   ],
   [
    "IVSO.ST",
    "INVISIO AB",
    "Suède",
    "",
-   837.0
+   845.0
   ],
   [
    "LIAB.ST",
    "Lindab International AB",
    "Suède",
    "",
-   831.0
+   841.0
   ],
   [
    "SYNSAM.ST",
@@ -11651,7 +9466,7 @@
    "GRK Infra Oyj",
    "Finlande",
    "",
-   794.0
+   801.0
   ],
   [
    "PIA.MI",
@@ -11686,7 +9501,7 @@
    "Logistea AB",
    "Suède",
    "",
-   742.0
+   747.0
   ],
   [
    "MCAP.ST",
@@ -11700,21 +9515,21 @@
    "Terveystalo Oyj",
    "Finlande",
    "",
-   718.0
+   723.0
   ],
   [
    "HTRO.ST",
    "HEXATRONIC GROUP AB",
    "Suède",
    "",
-   710.0
+   717.0
   ],
   [
    "PLAZ-B.ST",
    "Platzer Fastigheter Holding AB (publ)",
    "Suède",
    "",
-   700.0
+   703.0
   ],
   [
    "HARVIA.HE",
@@ -11742,21 +9557,35 @@
    "HANZA AB",
    "Suède",
    "",
-   676.0
+   678.0
+  ],
+  [
+   "OXB.L",
+   "OXFORD BIOMEDICA PLC",
+   "Royaume-Uni",
+   "",
+   674.0
+  ],
+  [
+   "GUBRA.CO",
+   "Gubra A/S",
+   "Danemark",
+   "",
+   669.0
   ],
   [
    "ENGCON-B.ST",
    "engcon AB",
    "Suède",
    "",
-   661.0
+   666.0
   ],
   [
    "ANOD-B.ST",
    "Addnode Group Aktiebolag (publ)",
    "Suède",
    "",
-   656.0
+   654.0
   ],
   [
    "SVEAF-B.ST",
@@ -11780,11 +9609,25 @@
    627.0
   ],
   [
+   "FAST.AS",
+   "Fastned B.V.",
+   "Pays-Bas",
+   "",
+   623.0
+  ],
+  [
    "BMY.L",
    "BLOOMSBURY PUBLISHING PLC",
    "Royaume-Uni",
    "",
    622.0
+  ],
+  [
+   "WKP.L",
+   "WORKSPACE GROUP PLC",
+   "Royaume-Uni",
+   "",
+   609.0
   ],
   [
    "WIX.L",
@@ -11797,6 +9640,13 @@
    "SVOL-B.ST",
    "Svolder Aktiebolag",
    "Suède",
+   "",
+   602.0
+  ],
+  [
+   "YIT.HE",
+   "YIT Oyj",
+   "Finlande",
    "",
    600.0
   ],
@@ -11861,14 +9711,14 @@
    "Xvivo Perfusion Aktiebolag",
    "Suède",
    "",
-   552.0
+   555.0
   ],
   [
    "RVRC.ST",
    "RVRC Holding AB",
    "Suède",
    "",
-   551.0
+   554.0
   ],
   [
    "ZAP.OL",
@@ -11885,11 +9735,32 @@
    542.0
   ],
   [
+   "SMWH.L",
+   "WH SMITH PLC",
+   "Royaume-Uni",
+   "",
+   532.0
+  ],
+  [
    "BOWL.L",
    "HOLLYWOOD BOWL GROUP PLC",
    "Royaume-Uni",
    "",
    519.0
+  ],
+  [
+   "TTG.L",
+   "TT ELECTRONICS PLC",
+   "Royaume-Uni",
+   "",
+   516.0
+  ],
+  [
+   "QDT.PA",
+   "QUADIENT S.A.",
+   "France",
+   "",
+   514.0
   ],
   [
    "GKP.L",
@@ -11913,18 +9784,25 @@
    506.0
   ],
   [
-   "STEM.L",
-   "STHREE PLC",
-   "Royaume-Uni",
+   "ENC.MC",
+   "ENCE ENERGIA Y CELULOSA S.A.",
+   "Espagne",
    "",
-   500.0
+   503.0
   ],
   [
    "RAY-B.ST",
    "RaySearch Laboratories AB (publ)",
    "Suède",
    "",
-   499.0
+   500.0
+  ],
+  [
+   "STEM.L",
+   "STHREE PLC",
+   "Royaume-Uni",
+   "",
+   500.0
   ],
   [
    "MSLH.L",
@@ -11938,7 +9816,7 @@
    "Acast AB (publ)",
    "Suède",
    "",
-   484.0
+   478.0
   ],
   [
    "ENQ.L",
@@ -11952,7 +9830,7 @@
    "Bufab AB (publ)",
    "Suède",
    "",
-   453.0
+   455.0
   ],
   [
    "PAY.L",
@@ -11987,14 +9865,14 @@
    "Hemnet Group AB (publ)",
    "Suède",
    "",
-   400.0
+   406.0
   ],
   [
    "OVZON.ST",
    "Ovzon AB (publ)",
    "Suède",
    "",
-   391.0
+   392.0
   ],
   [
    "EGTX.ST",
@@ -12008,7 +9886,7 @@
    "Enity Holding AB (publ)",
    "Suède",
    "",
-   385.0
+   384.0
   ],
   [
    "MARS.L",
@@ -12023,6 +9901,13 @@
    "Royaume-Uni",
    "",
    372.0
+  ],
+  [
+   "PRTC.L",
+   "PURETECH HEALTH PLC",
+   "Royaume-Uni",
+   "",
+   356.0
   ],
   [
    "BMAX.ST",
@@ -12053,6 +9938,13 @@
    326.0
   ],
   [
+   "MCG.L",
+   "MOBICO GROUP PLC",
+   "Royaume-Uni",
+   "",
+   321.0
+  ],
+  [
    "SIVE.ST",
    "Sivers Semiconductors AB",
    "Suède",
@@ -12065,6 +9957,20 @@
    "Royaume-Uni",
    "",
    309.0
+  ],
+  [
+   "HUNT.OL",
+   "HUNTER GROUP ASA",
+   "Norvège",
+   "",
+   308.0
+  ],
+  [
+   "SFOR.L",
+   "S4 CAPITAL PLC",
+   "Royaume-Uni",
+   "",
+   306.0
   ],
   [
    "PRT.MI",
@@ -12158,6 +10064,12 @@
    "ALLEI.ST",
    [
     "dette lue par composantes : à vérifier"
+   ]
+  ],
+  [
+   "ALM.MC",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -12257,6 +10169,12 @@
    ]
   ],
   [
+   "BIM.PA",
+   [
+    "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
    "BLND.L",
    [
     "marge opérationnelle > 80 %"
@@ -12331,6 +10249,12 @@
    ]
   ],
   [
+   "CLNX.MC",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "CMBT.BR",
    [
     "marge opérationnelle > 80 %",
@@ -12341,6 +10265,12 @@
    "CMO.MC",
    [
     "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
+   "CNA.L",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -12365,6 +10295,13 @@
    "CRL.MI",
    [
     "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
+   "CTPNV.AS",
+   [
+    "marge opérationnelle > 80 %",
+    "dette lue par composantes : à vérifier"
    ]
   ],
   [
@@ -12440,6 +10377,12 @@
    ]
   ],
   [
+   "ENG.MC",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "ENO.MC",
    [
     "dette lue par composantes : à vérifier"
@@ -12449,6 +10392,12 @@
    "EPRO-B.ST",
    [
     "dette lue par composantes : à vérifier"
+   ]
+  ],
+  [
+   "ERG.MI",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -12482,6 +10431,12 @@
    ]
   ],
   [
+   "FORTUM.HE",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "FOUR.L",
    [
     "dette introuvable : balise à vérifier",
@@ -12507,6 +10462,12 @@
    ]
   ],
   [
+   "GRF.MC",
+   [
+    "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
    "HACK.ST",
    [
     "dette introuvable : balise à vérifier",
@@ -12515,6 +10476,12 @@
   ],
   [
    "HEIJM.AS",
+   [
+    "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
+   "HER.MI",
    [
     "dette lue par passifs financiers : à vérifier"
    ]
@@ -12556,6 +10523,18 @@
    ]
   ],
   [
+   "IBE.MC",
+   [
+    "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
+   "ICAD.PA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "IDR.MC",
    [
     "dette introuvable : balise à vérifier"
@@ -12574,6 +10553,12 @@
    ]
   ],
   [
+   "III.L",
+   [
+    "PER < 2"
+   ]
+  ],
+  [
    "INDT.ST",
    [
     "dette lue par passifs financiers : à vérifier"
@@ -12587,6 +10572,12 @@
   ],
   [
    "IPN.PA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "IPS.PA",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -12727,6 +10718,13 @@
    ]
   ],
   [
+   "MRL.MC",
+   [
+    "marge opérationnelle > 80 %",
+    "dette lue par composantes : à vérifier"
+   ]
+  ],
+  [
    "MTO.L",
    [
     "dette introuvable : balise à vérifier"
@@ -12736,6 +10734,12 @@
    "MVC.MC",
    [
     "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
+   "MYCR.ST",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -12766,6 +10770,12 @@
    "NRP.AS",
    [
     "dette lue par composantes : à vérifier"
+   ]
+  ],
+  [
+   "NXI.PA",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -12989,6 +10999,12 @@
    ]
   ],
   [
+   "SHEL.L",
+   [
+    "résultat d'exploitation introuvable"
+   ]
+  ],
+  [
    "SHOT.ST",
    [
     "dette lue par composantes : à vérifier"
@@ -13010,6 +11026,13 @@
    "SKA-B.ST",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "SLR.MC",
+   [
+    "marge opérationnelle > 80 %",
+    "dette lue par composantes : à vérifier"
    ]
   ],
   [
@@ -13067,6 +11090,18 @@
    ]
   ],
   [
+   "SYENS.BR",
+   [
+    "dette lue par composantes : à vérifier"
+   ]
+  ],
+  [
+   "TEF.MC",
+   [
+    "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
    "TEL2-B.ST",
    [
     "dette introuvable : balise à vérifier"
@@ -13091,6 +11126,12 @@
    ]
   ],
   [
+   "TOM2.AS",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "TREL-B.ST",
    [
     "dette introuvable : balise à vérifier"
@@ -13109,9 +11150,21 @@
    ]
   ],
   [
+   "UBI.PA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "ULVR.L",
    [
     "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
+   "UMI.BR",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -13194,6 +11247,12 @@
    ]
   ],
   [
+   "0NWQ.L",
+   [
+    "dette lue par composantes : à vérifier"
+   ]
+  ],
+  [
    "ACAD.ST",
    [
     "marge brute > 90 % hors logiciel"
@@ -13206,7 +11265,19 @@
    ]
   ],
   [
+   "AI.MC",
+   [
+    "dette lue par composantes : à vérifier"
+   ]
+  ],
+  [
    "ALFA.L",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "AMP.MC",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -13242,6 +11313,12 @@
    ]
   ],
   [
+   "CABKA.AS",
+   [
+    "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
    "COL.MC",
    [
     "dette lue par composantes : à vérifier"
@@ -13249,6 +11326,12 @@
   ],
   [
    "COST.L",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "CWR.L",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -13273,7 +11356,19 @@
    ]
   ],
   [
+   "ENC.MC",
+   [
+    "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
    "ENRO.ST",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "FLU.VI",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -13321,9 +11416,28 @@
    ]
   ],
   [
+   "GUBRA.CO",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "GVS.MI",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "HBX.MC",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "HUNT.OL",
+   [
+    "dette introuvable : balise à vérifier",
+    "marge opérationnelle > 80 %"
    ]
   ],
   [
@@ -13351,6 +11465,13 @@
    ]
   ],
   [
+   "MEDCL.PA",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier",
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
    "MIPS.ST",
    [
     "dette lue par composantes : à vérifier"
@@ -13363,9 +11484,21 @@
    ]
   ],
   [
+   "NANO.PA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "NCAB.ST",
    [
     "dette lue par composantes : à vérifier"
+   ]
+  ],
+  [
+   "NOLA-B.ST",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -13390,6 +11523,18 @@
    "PRT.MI",
    [
     "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
+   "PRTC.L",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "PTEC.L",
+   [
+    "dette lue par composantes : à vérifier"
    ]
   ],
   [
@@ -13424,6 +11569,12 @@
    ]
   ],
   [
+   "SDLF.L",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "SVEAF-B.ST",
    [
     "dette lue par composantes : à vérifier"
@@ -13437,15 +11588,34 @@
    ]
   ],
   [
-   "TGA.L",
+   "SYNC.L",
    [
-    "dette introuvable : balise à vérifier"
+    "dette introuvable : balise à vérifier",
+    "résultat d'exploitation introuvable"
    ]
   ],
   [
    "THRL.L",
    [
     "marge opérationnelle > 80 %"
+   ]
+  ],
+  [
+   "TYRES.HE",
+   [
+    "dette lue par passifs financiers : à vérifier"
+   ]
+  ],
+  [
+   "VENDO.OL",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "VID.MC",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -13480,11 +11650,11 @@
   "Recherche Yahoo : 0 sociétés cherchées, 0 trouvées (0 s) ; 0 reportées au prochain passage",
   "Rapports à lire : 4782 (4782 déjà en cache, 0 à télécharger)",
   "Rapports illisibles ou non téléchargés : 32",
-  "Téléchargés : 0 ; reportés au prochain passage (temps écoulé) : 0 (498 s)",
+  "Téléchargés : 0 ; reportés au prochain passage (temps écoulé) : 0 (417 s)",
   "Sociétés avec au moins 2 exercices lisibles : 1899",
-  "Cours trouvés : 1889 sur 1899",
+  "Cours trouvés : 1890 sur 1899",
   "Fiches Yahoo lues : 800",
-  "Univers (capitalisation ≥ 300 M$) : 708 sociétés",
+  "Univers (capitalisation ≥ 300 M$) : 811 sociétés",
   "BGEO.L : pas de taux BCE pour GBP -> GEL",
   "SEPL.L : pas de taux BCE pour GBP -> NGN"
  ]
