@@ -118,8 +118,8 @@ DUR = {
     "sbc": [(I, "AdjustmentsForSharebasedPayments"), (I, "ExpenseFromSharebasedPaymentTransactionsWithEmployees")],
     "actd": [(I, "AdjustedWeightedAverageShares")],
     "actb": [(I, "WeightedAverageShares")],
-    "epsb": [(I, "BasicEarningsLossPerShare")],
-    "epsd": [(I, "DilutedEarningsLossPerShare")],
+    "epsb": [(I, "BasicEarningsLossPerShare"), (I, "BasicAndDilutedEarningsLossPerShare")],
+    "epsd": [(I, "DilutedEarningsLossPerShare"), (I, "BasicAndDilutedEarningsLossPerShare")],
 }
 INST = {
     "cash": [(I, "CashAndCashEquivalents")],
@@ -153,6 +153,9 @@ for _k, (_a, _b) in enumerate(DEBT_PARTS):
 # extensions (nom local, sans préfixe) : utilisées seulement quand aucune balise ifrs-full ne donne l'exercice
 EXT = {
     "ca": r"^(Total)?(Net)?(Revenues?|Sales|NetSales|Turnover|NetBankingIncome|NetRevenues?|TotalRevenues?)$",
+    "actb": r"^WeightedAverage(Number)?(Of)?(Ordinary)?Shares(Outstanding)?(Basic)?$",
+    "actd": r"^(Diluted|Adjusted)WeightedAverage(Number)?(Of)?(Ordinary)?Shares(Outstanding)?(Diluted)?$",
+    "epsb": r"^(Basic|BasicAndDiluted)EarningsLossPerShare(Total)?$",
     "ebit": (r"^(Operating(Profit|Income|Result)(Loss)?|ProfitLossFromOperations|OperatingProfitLoss|ProfitFromOperations|"
              r"IncomeFromOperations|ResultFromOperatingActivities|EBIT)$"),
 }
@@ -554,7 +557,7 @@ class Facts:
 
     def concepts(self, key, table):
         out = [f"{t}:{n}" for t, n in table.get(key, [])]
-        if key in EXT:
+        if key in EXT and (table is DUR or key not in DUR):
             rx = re.compile(EXT[key])
             out += sorted(c for loc, cs in self.ext.items() if rx.match(loc) for c in cs)
         return out
@@ -749,6 +752,13 @@ def company(lei, exs):
         so = None  # page de garde absente en ESEF : un nombre d'actions incohérent avec le BPA est écarté
     fin_tags = any(f"{I}:{t}" in F.rows for t in FIN_TAGS) and not A["ca"]
     diag = {}
+    if not sd and not so:
+        cands = []
+        for c, dct in F.rows.items():
+            for (s_, e_, u_), (v_, _) in dct.items():
+                if e_ == en.isoformat() and ("shares" in u_ or "PerShare" in c):
+                    cands.append(f"{c}[{u_}]={v_:.4g}")
+        diag["actions"] = sorted(set(cands))[:15]
     for key, rx, inst_ in (("dette", r"(Borrowing|Debt|Loan|Bond|FinancialLiabilit)", True),
                            ("ebit", r"(Operat|EBIT)", False), ("ca", r"(Revenue|Sales|Turnover)", False)):
         if (key == "dette" and last["dette"] is None) or (key == "ebit" and A["ebit"].get(en) is None) or \
