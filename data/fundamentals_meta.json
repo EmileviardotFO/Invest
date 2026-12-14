@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "parametres": {
   "MIN_MCAP": 300000000.0,
   "REF_MCAP": 2000000000.0,
@@ -3129,7 +3129,8 @@
   [
    "EOSE",
    [
-    "marge brute impossible"
+    "marge brute impossible",
+    "PER < 2"
    ]
   ],
   [
@@ -3472,12 +3473,6 @@
    ]
   ],
   [
-   "OCGN",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "SLDP",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
@@ -3520,13 +3515,13 @@
    ]
   ],
   [
-   "RCAT",
+   "PRLD",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "UAMY",
+   "LRMR",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -3563,12 +3558,6 @@
   ],
   [
    "VNDA",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "FISN",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -3612,18 +3601,18 @@
  ],
  "par_secteur": {
   "tech": 172,
-  "logiciels": 197,
-  "luxe": 269,
-  "sante": 405,
-  "finance": 427,
+  "logiciels": 196,
+  "luxe": 268,
+  "sante": 406,
+  "finance": 425,
   "alimentation": 64,
   "energie": 126,
   "defense": 44,
-  "telecoms-medias": 66,
   "electrification": 347,
-  "mines": 167,
+  "telecoms-medias": 65,
+  "mines": 166,
   "immobilier": 155,
-  "services-publics": 75,
+  "services-publics": 74,
   "null": 30
  },
  "journal": [
@@ -3632,8 +3621,8 @@
   "Téléchargé submissions.zip (1585 Mo)",
   "5232 déposants avec 10-K, 10-Q ou 20-F",
   "Téléchargé companyfacts.zip (1432 Mo)",
-  "4826 sociétés avec au moins 3 exercices (341 s)",
+  "4826 sociétés avec au moins 3 exercices (435 s)",
   "Cours trouvés : 4826 sur 4826",
-  "Univers (capitalisation ≥ 300 M$) : 2544 sociétés"
+  "Univers (capitalisation ≥ 300 M$) : 2538 sociétés"
  ]
 }
