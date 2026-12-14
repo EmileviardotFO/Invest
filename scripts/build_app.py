@@ -163,6 +163,7 @@ def main():
 
     names = {s[0]: s for s in search}
     us = {r["tk"]: r for r in (load(DATA / "fundamentals" / "us.json", {"rows": []}) or {}).get("rows", [])}
+    us.update({r["tk"]: r for r in (load(DATA / "fundamentals" / "eu.json", {"rows": []}) or {}).get("rows", [])})  # Europe (ESEF)
     radar = {r["tk"]: r for r in (load(DATA / "radar.json", {"rows": []}) or {}).get("rows", [])}
     rows = {}
     for tk, arr in analyses.items():
@@ -177,7 +178,7 @@ def main():
     for tk, r in radar.items():
         u = us.get(tk, {})
         row = rows.get(tk) or {"tk": tk, "name": (names[tk][1] if tk in names else r["name"].title()), "sect": r["secteur"],
-                                "pays": "États-Unis", "cap": round(r["mc"] / 1000 / fx, 1) if r.get("mc") else None, "src": "radar",
+                                "pays": r.get("pays") or "États-Unis", "cap": round(r["mc"] / 1000 / fx, 1) if r.get("mc") else None, "src": "radar",
                                 "per": u.get("pe")}
         row.update({"rq": r.get("qualite"), "rd": r.get("decote"), "rs": r.get("score"), "piege": bool(r.get("piege")),
                     "why": r.get("why"), "maillon": r.get("maillon"),

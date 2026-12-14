@@ -1,6 +1,6 @@
 """Radar à pépites : une note de priorité par société, pour choisir qui mérite une analyse profonde (étage 2).
 
-Lit : data/fundamentals/us.json, data/fundamentals/us_series.json, data/sectors.json
+Lit : data/fundamentals/us.json, us_series.json et, s'ils existent, eu.json, eu_series.json (Europe, rapports ESEF)
 Écrit : data/radar.json — une ligne par société : note, qualité, décote, signaux, drapeau « piège possible », raison.
 
 Ce n'est pas une recommandation : la note dit seulement où regarder en premier.
@@ -19,6 +19,8 @@ Ce n'est pas une recommandation : la note dit seulement où regarder en premier.
       types et > PIEGE_RATIO × cette moyenne : haut de cycle ; ou résultat douze mois < PIEGE_CHUTE × résultat du
       dernier exercice, ou chiffre d'affaires en baisse de plus de 10 % sur un an : bénéfices en chute).
   Maillons de moins de MIN_PAIRS sociétés : rangs calculés dans le secteur.
+  ZONES : une société américaine est classée contre les sociétés américaines de son maillon, une société européenne
+      contre les européennes (niveaux de valorisation différents d'une zone à l'autre) ; champ zone = us | eu.
   PETITES CAPITALISATIONS (champ petite de us.json, sous 2 Md$) : classées contre les sociétés de référence de leur
       maillon (les petites ne servent jamais de comparaison), et écartées du choix (champ exclu) sauf si : bénéfice net
       positif au moins 2 des 3 derniers exercices, cash-flow libre positif au moins 2 des 3 derniers exercices,
@@ -61,20 +63,30 @@ def mean(xs):
 
 
 def main():
-    us = json.loads((DATA / "fundamentals" / "us.json").read_text(encoding="utf-8"))
-    ser = json.loads((DATA / "fundamentals" / "us_series.json").read_text(encoding="utf-8"))["t"]
-    rows = [r for r in us["rows"] if r.get("maillon")]
+    rows, ser = [], {}
+    for zone in ("us", "eu"):
+        f = DATA / "fundamentals" / f"{zone}.json"
+        if not f.exists():
+            continue
+        z = json.loads(f.read_text(encoding="utf-8"))
+        try:
+            ser.update(json.loads((DATA / "fundamentals" / f"{zone}_series.json").read_text(encoding="utf-8"))["t"])
+        except (OSError, ValueError, KeyError):
+            pass
+        for r in z["rows"]:
+            if r.get("maillon"):
+                rows.append(dict(r, zone=zone))
     groups = {}
     by_sector = {}
     for r in rows:
         if r.get("petite"):
             continue  # les petites capitalisations ne servent pas de comparaison
-        groups.setdefault(r["maillon"], []).append(r)
-        by_sector.setdefault(r["secteur"], []).append(r)
+        groups.setdefault((r["zone"], r["maillon"]), []).append(r)
+        by_sector.setdefault((r["zone"], r["secteur"]), []).append(r)
     out = []
     for r in rows:
-        g = groups.get(r["maillon"], [])
-        peers = g if len(g) >= MIN_PAIRS else by_sector.get(r["secteur"], [])
+        g = groups.get((r["zone"], r["maillon"]), [])
+        peers = g if len(g) >= MIN_PAIRS else by_sector.get((r["zone"], r["secteur"]), [])
         peers = [p for p in peers if p["fin"] == r["fin"]]
         if r.get("petite"):
             peers = peers + [r]  # la société elle-même rejoint ses comparables pour le calcul de son rang
@@ -138,7 +150,8 @@ def main():
         if r.get("pe") and r.get("pe_med10"):
             head.append(f"PER {r['pe']:.0f} contre {r['pe_med10']:.0f} en médiane sur 10 ans")
         out.append({"tk": r["tk"], "name": r["name"], "exch": r.get("exch"), "secteur": r["secteur"], "maillon": r["maillon"],
-                    "mc": r.get("mc"), "score": round(note, 1), "qualite": round(qual * 100), "decote": round(dec * 100),
+                    "zone": r["zone"], "pays": r.get("pays") if r["zone"] == "eu" else None,
+                    "mc": r.get("mc_usd") if r["zone"] == "eu" else r.get("mc"), "score": round(note, 1), "qualite": round(qual * 100), "decote": round(dec * 100),
                     "signaux": round(sig), "piege": piege or None, "petite": True if r.get("petite") else None,
                     "exclu": exclu or None, "why": " ; ".join((["petite capitalisation"] if r.get("petite") else []) + head + why)})
     out.sort(key=lambda x: -x["score"])
@@ -146,7 +159,7 @@ def main():
         x["rang"] = i
     head = {"updated": date.today().isoformat(),
             "note": ("Radar : note = 100 × qualité × décote + signaux ; paramètres et définitions en tête de scripts/radar.py. "
-                     "Rangs à l'intérieur du maillon, contre les sociétés de référence (≥ 2 Md$). petite = petite capitalisation ; exclu = raisons qui l'écartent du choix. piege = raisons de se méfier d'un PER bas. Analyses, pas des "
+                     "Rangs à l'intérieur du maillon et de la zone (us, eu), contre les sociétés de référence (≥ 2 Md$) ; mc en M$. petite = petite capitalisation ; exclu = raisons qui l'écartent du choix. piege = raisons de se méfier d'un PER bas. Analyses, pas des "
                      "recommandations."),
             "params": {"MIN_PAIRS": MIN_PAIRS, "DD_SEUIL": DD_SEUIL, "SIG_DD": SIG_DD, "ACC_PTS": ACC_PTS, "SIG_ACC": SIG_ACC,
                        "MARGE_PTS": MARGE_PTS, "SIG_MARGE": SIG_MARGE, "PIEGE_SD": PIEGE_SD, "PIEGE_RATIO": PIEGE_RATIO,
@@ -155,7 +168,7 @@ def main():
                       for x in out)
     (DATA / "radar.json").write_text("{" + json.dumps(head, ensure_ascii=False)[1:-1] + ',"rows":[\n' + body + "\n]}\n",
                                      encoding="utf-8")
-    print(f"Radar : {len(out)} sociétés notées, {sum(1 for x in out if x.get('piege'))} pièges possibles")
+    print(f"Radar : {len(out)} sociétés notées ({sum(1 for x in out if x['zone'] == 'eu')} européennes), {sum(1 for x in out if x.get('piege'))} pièges possibles")
 
 
 if __name__ == "__main__":

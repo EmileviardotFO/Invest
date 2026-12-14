@@ -1,11 +1,24 @@
-name: Étage 1 — ratios SEC, radar, file d'attente
+name: Étage 1 — ratios SEC et ESEF, radar, file d'attente
 
 # Chaque nuit vers 02:00 UTC (après la mise à jour des comptes en masse de la SEC), et à la demande.
-# Comptes XBRL de la SEC -> data/fundamentals/, data/sectors.json, data/radar.json ; puis complément de data/queue.json.
+# Job 1 : comptes XBRL de la SEC -> data/fundamentals/us*.json, data/sectors.json, data/radar.json ; complément de la file.
+# Job 2 : rapports ESEF européens (filings.xbrl.org) -> data/fundamentals/eu*.json, clés eu / ensemble de sectors.json,
+#         radar commun, file (leaders et radar européens). Téléchargements bornés dans le temps, repris chaque nuit (cache).
 on:
   schedule:
     - cron: "3 2 * * *"
   workflow_dispatch:
+    inputs:
+      europe_seule:
+        description: "Sauter les États-Unis (essai de la partie européenne)"
+        type: boolean
+        default: false
+      limite:
+        description: "Europe : nombre maximal de sociétés (0 = toutes)"
+        default: "0"
+      budget:
+        description: "Europe : minutes de téléchargement"
+        default: "75"
 
 concurrency:
   group: fundamentals
@@ -16,6 +29,7 @@ permissions:
 
 jobs:
   fundamentals:
+    if: ${{ !inputs.europe_seule }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -58,6 +72,57 @@ jobs:
             git add data/queue.json
             git diff --cached --quiet && break
             git commit -q -m "File d'attente des analyses : complément du $(date +%F)"
+            git push -q && break
+            sleep 20
+          done
+
+  europe:
+    needs: fundamentals
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas
+      - name: Cache des rapports ESEF déjà lus
+        uses: actions/cache@v4
+        with:
+          path: .eu-cache
+          key: eu-facts-${{ github.run_id }}
+          restore-keys: eu-facts-
+      - name: Rapports ESEF et ratios européens
+        env:
+          EU_CACHE: .eu-cache
+          EU_LIMIT: ${{ inputs.limite || '0' }}
+          EU_BUDGET_MIN: ${{ inputs.budget || '75' }}
+        run: |
+          git pull -q origin main || true
+          python scripts/fundamentals_eu.py
+      - name: Radar (États-Unis et Europe)
+        run: python scripts/radar.py
+      - name: Publier les ratios européens
+        run: |
+          git config user.name "invest-bot"
+          git config user.email "invest-bot@users.noreply.github.com"
+          git add data/fundamentals data/sectors.json data/radar.json data/fundamentals_eu_meta.json data/hors_esef.json
+          git diff --cached --quiet || git commit -q -m "Étage 1 Europe : ratios ESEF du $(date +%F)"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push -q && break
+            sleep 15
+          done
+      - name: Compléter la file d'attente (Europe)
+        run: |
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python scripts/build_queue.py
+            git add data/queue.json
+            git diff --cached --quiet && break
+            git commit -q -m "File d'attente des analyses : complément européen du $(date +%F)"
             git push -q && break
             sleep 20
           done

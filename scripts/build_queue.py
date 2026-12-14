@@ -93,6 +93,27 @@ def candidates_sec(classify):
     return out
 
 
+PLACES = {"PA": "Euronext Paris", "AS": "Euronext Amsterdam", "BR": "Euronext Bruxelles", "MI": "Euronext Milan",
+          "LS": "Euronext Lisbonne", "IR": "Euronext Dublin", "MC": "Bourse de Madrid", "HE": "Nasdaq Helsinki",
+          "ST": "Nasdaq Stockholm", "CO": "Nasdaq Copenhague", "OL": "Euronext Oslo", "VI": "Bourse de Vienne",
+          "L": "Bourse de Londres", "WA": "Bourse de Varsovie", "AT": "Bourse d'Athènes"}
+
+
+def candidates_eu(classify):
+    """Étage 1 Europe : data/fundamentals/eu.json (rapports ESEF), capitalisation calculée par nous, en M$."""
+    eu = load(DATA / "fundamentals" / "eu.json")
+    if not eu:
+        return []
+    out = []
+    for r in eu["rows"]:
+        if r.get("mc_usd") is None or not r.get("maillon") or r.get("petite"):
+            continue
+        out.append({"symbol": r["tk"], "name": r["name"], "place": PLACES.get(r.get("exch"), r.get("exch")),
+                    "pays": r.get("pays") or "Europe", "secteur": r["secteur"], "maillon": r["maillon"],
+                    "mc": r["mc_usd"], "zone": "eu"})
+    return out
+
+
 def candidates_catalogue(classify):
     """Secours : valeurs américaines du catalogue de la page Marchés, classées par capitalisation Yahoo (en dollars)."""
     prof = load(DATA / "profiles.json", {})
@@ -149,11 +170,16 @@ def rank_within_sector(items):
 
 
 def radar_item(r):
-    it = {"symbol": r["tk"], "name": r["name"], "place": r.get("exch") or "NYSE ou Nasdaq", "pays": "États-Unis",
+    eu = r.get("zone") == "eu"
+    it = {"symbol": r["tk"], "name": r["name"],
+          "place": PLACES.get(r.get("exch"), r.get("exch")) if eu else (r.get("exch") or "NYSE ou Nasdaq"),
+          "pays": (r.get("pays") or "Europe") if eu else "États-Unis",
           "secteur": r["secteur"], "maillon": r["maillon"], "type": "rapide", "source": "radar",
           "reason": "Radar : " + (r.get("why") or f"note {r.get('score')}")}
     if r.get("petite"):
         it["petite"] = True
+    if eu:
+        it["zone"] = "eu"
     return it
 
 
@@ -205,6 +231,82 @@ def write_queue(kept, source_note, today):
                    + '"items": [\n' + ",\n".join(json.dumps(i, ensure_ascii=False) for i in kept) + "\n]\n}\n", encoding="utf-8")
 
 
+def add_europe(items, radar, excluded, maillons, today):
+    """Première arrivée de l'Europe (ou --europe) : leaders européens par maillon (3 premiers en « complete », 4e à 10e en
+    « rapide ») et meilleures lignes européennes du radar en « rapide », entrelacés au rythme d'une passe (1 complète,
+    6 rapides : 3 leaders, 3 radar), puis alternés bloc à bloc avec les « todo » existants. Les éléments emile et
+    promotion gardent leur priorité ; les autres « todo » reprennent les mêmes places, dans le même ordre."""
+    present = {i["symbol"] for i in items}
+    cands = [c for c in candidates_eu(None) if c["symbol"] not in present and not excluded(c["symbol"])]
+    if not cands:
+        return 0
+    by_m = {}
+    for c in candidates_eu(None):
+        by_m.setdefault(c["maillon"], []).append(c)
+    rank = {}
+    for v in by_m.values():
+        v.sort(key=lambda x: -x["mc"])
+        for k, c in enumerate(v, 1):
+            rank[c["symbol"]] = k
+    comp, rap = {}, {}
+    for c in cands:
+        c["_rank"] = rank[c["symbol"]]
+        if c["_rank"] > TOP_LEADER:
+            continue
+        nm = maillons[c["maillon"]]["nom"]
+        if c["_rank"] <= TOP_COMPLETE:
+            c.update(type="complete", reason=f"Leader européen du maillon {nm} (n° {c['_rank']} par capitalisation)")
+            comp.setdefault(c["secteur"], []).append(c)
+        else:
+            c.update(type="rapide", reason=f"N° {c['_rank']} européen du maillon {nm} par capitalisation")
+            rap.setdefault(c["secteur"], []).append(c)
+        c["source"] = "leader"
+    comp_l = interleave({s: rank_within_sector(v) for s, v in comp.items()})
+    rap_l = interleave({s: rank_within_sector(v) for s, v in rap.items()})
+    taken = present | {c["symbol"] for c in comp_l + rap_l}
+    per_sector = {}
+    for r in sorted((radar or {}).get("rows", []), key=lambda r: -(r.get("score") or 0)):
+        if r.get("zone") != "eu" or r["tk"] in taken or excluded(r["tk"]) or r.get("piege") or r.get("exclu"):
+            continue
+        per_sector.setdefault(r["secteur"], []).append(radar_item(r))
+    radar_l = interleave(per_sector)
+    blocks = []
+    while comp_l or rap_l or radar_l:
+        b = comp_l[:1]
+        comp_l = comp_l[1:]
+        for _ in range(3):
+            if rap_l:
+                b.append(rap_l.pop(0))
+            if radar_l:
+                b.append(radar_l.pop(0))
+        blocks.append(b)
+    new = []
+    for b in blocks:
+        for it in b:
+            row = {"symbol": it["symbol"], "name": it["name"], "place": it["place"], "pays": it["pays"],
+                   "secteur": it["secteur"], "maillon": it["maillon"], "type": it["type"], "source": it["source"],
+                   "priority": None, "reason": it["reason"], "added": today, "status": "todo", "started": None,
+                   "done": None, "zone": "eu"}
+            if it.get("petite"):
+                row["petite"] = True
+            new.append(row)
+    protected = lambda i: i.get("source") in ("emile", "promotion")
+    todo = sorted([i for i in items if i.get("status") == "todo" and not protected(i)], key=lambda i: i.get("priority", 0))
+    slots = [i.get("priority", 0) for i in todo]
+    merged, a, b = [], list(todo), list(new)
+    while a or b:
+        merged += a[:7]
+        a = a[7:]
+        merged += b[:7]
+        b = b[7:]
+    top = max([i.get("priority", 0) for i in items] + [0])
+    extra = iter(range(top + 1, top + 1 + len(merged)))
+    for k, i in enumerate(merged):
+        i["priority"] = slots[k] if k < len(slots) else next(extra)
+    items[:] = [i for i in items if not (i.get("status") == "todo" and not protected(i))] + merged
+    return len(new)
+
+
 def main():
     today = date.today().isoformat()
     rebuild = "--rebuild" in sys.argv
@@ -224,6 +326,12 @@ def main():
     old_todo = {i["symbol"]: i for i in items if i.get("status") == "todo"} if rebuild else {}
     present = {i["symbol"] for i in kept}
     todo_n = sum(1 for i in kept if i.get("status") == "todo")
+    if not rebuild and ("--europe" in sys.argv or not any(i.get("zone") == "eu" for i in items)):
+        n = add_europe(items, radar, excluded, maillons, today)
+        if n:
+            write_queue(items, "ajout des leaders et du radar européens (rapports ESEF)", today)
+            print(f"File : {n} éléments européens ajoutés")
+            return
     if todo_n >= MIN_TODO and not rebuild:
         n = ensure_small(items, radar, excluded, today)
         if n:
@@ -235,13 +343,18 @@ def main():
 
     cands = candidates_sec(classify)
     source_note = "étage 1 (SEC)"
+    if cands:
+        eu_c = candidates_eu(classify)
+        if eu_c:
+            cands += eu_c
+            source_note = "étage 1 (SEC et rapports ESEF européens)"
     if not cands:
         cands = candidates_catalogue(classify)
         source_note = "secours : catalogue de la page Marchés (capitalisation Yahoo pour le classement)"
     # rang par maillon
     by_m = {}
-    for c in cands:
-        by_m.setdefault(c["maillon"], []).append(c)
+    for c in cands:  # rang dans le maillon, à l'intérieur de sa zone (États-Unis, Europe)
+        by_m.setdefault((c.get("zone", "us"), c["maillon"]), []).append(c)
     for v in by_m.values():
         v.sort(key=lambda x: -x["mc"])
         for k, c in enumerate(v, 1):
