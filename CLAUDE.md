@@ -370,7 +370,7 @@ qui prennent la suite de `data/queue.json`. Revue le dimanche 21 h 19 ; extensio
   nuit `DL_BUDGET_MIN` minutes au plus (8 en parallèle), dernier rapport de chaque société d'abord, puis les plus anciens ;
   `reste_a_telecharger` dans `data/fundamentals_eu_meta.json`. Les rapports pèsent souvent des dizaines de Mo : la couverture
   complète de l'historique prend plusieurs nuits.
-- Classement : environ 700 grandes valeurs européennes classées à la main le 2026-12-14 dans
+- Classement : environ 850 valeurs européennes classées à la main le 2026-12-14 dans
   `data/classification_overrides.json` (champs `nom`, `pays`, `main`) ; les autres par l'industrie Yahoo ; le reste
   « à classer », listé dans `a_classer` de `fundamentals_eu_meta.json`.
 - Sorties : `data/fundamentals/eu.json`, `eu_series.json`, `data/fundamentals_eu_meta.json` (balises retenues, `diagnostic` =
@@ -382,6 +382,21 @@ qui prennent la suite de `data/queue.json`. Revue le dimanche 21 h 19 ; extensio
   maillon européen en « complete », 4e à 10e en « rapide ») et le radar européen (60 lignes « todo » au plus), entrelacés au
   rythme d'une passe puis alternés par blocs de 7 avec les « todo » existants ; emile et promotion gardent leur place.
   Champs `zone: "eu"`, `pays`, `place` (Euronext Paris…).
+- Actions : en plus du BPA, si ni BPA ni fonds propres, un cours / chiffre d'affaires au-delà de 100 déclenche la même
+  correction d'échelle ; PER > 500 signalé. Société dont le dernier exercice lu a plus de 25 mois (`MAX_AGE_DAYS`) : écartée
+  (`perimes` de la méta, raison dans `hors_esef.json`).
+- **État au 2026-12-14** (premiers passages) : 809 sociétés (GB 238, SE 147, FR 104, NL 66, NO 47, ES 47, IT 36, FI 32,
+  DK 28, BE 24, AT 16, PT 10, LU 7, GR 7, **PL 0** : les dépôts polonais de filings.xbrl.org s'arrêtent à 2022-2023) ;
+  158 à classer ; 203 sociétés écartées pour rapport trop ancien (Kering, Prosus, UCB, Intesa… : rapports 2024-2025 absents
+  de filings.xbrl.org ou illisibles) ; LVMH et Novo Nordisk encore sur l'exercice 2024 (rapport 2025 absent). Contrôle
+  à la source (rapports et communiqués) : Schneider (CA 40 152 / RN 4 163 M€ 2025), LVMH (84 683 / 12 550 M€ 2024),
+  Novo Nordisk (290 403 / 100 988 M DKK 2024) exacts ; ASML : CA exact (32 667 M€), résultat ESEF 10 213 M€ contre 9 609
+  publié dans le communiqué, **écart normal : le rapport ESEF est en IFRS, le communiqué en US GAAP** ; Siemens hors ESEF.
+  Actions retenues : Schneider 577 M (en circulation, BPA ≈ 568 M dilué), LVMH 499,7 M, Novo 4 463 M, ASML 385 M.
+- Limites : yfinance `info` (industrie) refusé depuis GitHub Actions (« Invalid Crumb ») : classement automatique par
+  industrie désactivé (`EU_INDUSTRY=1` pour réessayer) ; dette introuvable pour ~140 sociétés (balises propres à la
+  société), lue par composantes ou par passifs financiers pour ~95 (signalé dans `alerte`) ; historique 5 à 7 exercices
+  (le texte du radar dit « médiane sur 10 ans » : en Europe, c'est sur les exercices disponibles).
 
 ## Charte (reprise de Salmon Outlook)
 

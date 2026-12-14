@@ -999,6 +999,14 @@ def main():
                 if 0.3 <= pb / k_ <= 15:
                     scale = k_
                     break
+        ca_l = c["rows"][-1]["ca"]
+        if scale == 1 and sh and not c.get("si") and not (c["fp"] and c["fp"] > 0) and px_rep0 and ca_l and ca_l > 0 \
+                and px_rep0 * sh / ca_l > 100:
+            # ni BPA ni fonds propres : cours / chiffre d'affaires au-delà de 100 = erreur d'échelle probable (GVS)
+            for k_ in (10, 100, 1000, 10000):
+                if 0.2 <= px_rep0 * sh / ca_l / k_ <= 15:
+                    scale = k_
+                    break
         if scale > 1:
             for row in c["rows"]:
                 if row["actd"] and 0.3 <= row["actd"] / sh <= 3:
@@ -1091,6 +1099,8 @@ def main():
         if r.get("hi52") is not None:
             r["hi52"] = US.r1(r["hi52"], 2)
         f = US.sanity(r)
+        if r.get("pe") and r["pe"] > 500:
+            f.append("PER > 500 : résultat quasi nul ou nombre d'actions à vérifier")
         if k.get("scale", 1) > 1:
             f.append(f"nombre d'actions publié à corriger (÷ {k['scale']}) : vérifier le rapport")
         if not fin and c.get("dette_src") in ("composantes", "passifs financiers"):
