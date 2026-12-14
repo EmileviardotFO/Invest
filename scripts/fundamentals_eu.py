@@ -50,7 +50,7 @@ YEARS = US.YEARS
 DL_BUDGET_MIN = float(os.environ.get("EU_BUDGET_MIN", "75"))   # minutes de téléchargement par passage
 SEARCH_BUDGET = int(os.environ.get("EU_SEARCH_BUDGET", "2500"))  # recherches Yahoo par passage
 INFO_BUDGET = int(os.environ.get("EU_INFO_BUDGET", "800"))       # fiches Yahoo (devise, industrie) par passage
-WORKERS = 4                      # téléchargements simultanés (rester courtois envers filings.xbrl.org)
+WORKERS = 8                      # téléchargements simultanés (rester courtois envers filings.xbrl.org)
 RETRY_DAYS = 60                  # une société introuvable chez Yahoo est recherchée de nouveau après ce délai
 STEP_YEARS = 2                   # un rapport annuel donne deux exercices : on lit un rapport sur deux
 MAX_FILINGS = 4                  # rapports lus par société (8 exercices au plus)
@@ -636,18 +636,26 @@ def company(lei, exs):
                 return g("pretax", en) + abs(fc or 0) - abs(fi or 0)
         return e
 
+    def implied(en, keys=("epsd", "epsb")):
+        """Actions déduites du résultat par action publié : résultat part du groupe / BPA (contrôle d'échelle)."""
+        rn = g("rn", en)
+        for k in keys:
+            eps = g(k, en)
+            if rn and eps and eps > 0 and rn > 0:
+                return rn / eps
+        return None
+
     def shares_of(en, first=False):
         src_d = act_first if first else A["actd"]
         src_b = actb_first if first else A["actb"]
         v = src_d.get(en) or src_b.get(en)
+        imp = implied(en)
         if v:
+            # nombre d'actions publié à la mauvaise échelle (vu sur Alm. Brand : × 100) : le résultat par action fait foi
+            if imp and not 0.5 <= v[0] / imp <= 2:
+                return imp, None
             return v[0], v[2].get("processed") or v[2].get("period_end")
-        rn = g("rn", en)
-        for k in ("epsd", "epsb"):
-            eps = g(k, en)
-            if rn and eps and eps > 0 and rn > 0:
-                return rn / eps, None
-        return None, None
+        return imp, None
 
     rows = []
     for en in ends:
@@ -684,9 +692,25 @@ def company(lei, exs):
     if so_d and so_d < en:
         so = None
     sd, _ = shares_of(en)
+    si = implied(en, ("epsb", "epsd"))  # actions de base déduites du résultat par action
+    if so and si and not 0.5 <= so / si <= 2:
+        so = None  # page de garde absente en ESEF : un nombre d'actions incohérent avec le BPA est écarté
     fin_tags = any(f"{I}:{t}" in F.rows for t in FIN_TAGS) and not A["ca"]
+    diag = {}
+    for key, rx, inst_ in (("dette", r"(Borrowing|Debt|Loan|Bond|FinancialLiabilit)", True),
+                           ("ebit", r"(Operat|EBIT)", False), ("ca", r"(Revenue|Sales|Turnover)", False)):
+        if (key == "dette" and last["dette"] is None) or (key == "ebit" and A["ebit"].get(en) is None) or \
+                (key == "ca" and last["ca"] is None):
+            cands = []
+            for c, dct in F.rows.items():
+                if not re.search(rx, c.split(":", 1)[-1]):
+                    continue
+                for (s_, e_, u_), (v_, _) in dct.items():
+                    if e_ == en.isoformat() and u_ == f"iso4217:{cur}" and (s_ is None) == inst_:
+                        cands.append(f"{c}={v_ / 1e6:.0f}")
+            diag[key] = sorted(set(cands))[:12]
     return {"lei": lei, "cur": cur, "rows": rows, "T": T, "dette": last["dette"], "tres": last["tres"], "fp": last["fp"],
-            "fp_d": en, "loyers": loy, "so": so, "so_d": so_d, "sd": sd, "tags": tags, "fin_tags": fin_tags,
+            "fp_d": en, "loyers": loy, "so": so, "so_d": so_d, "sd": sd, "tags": tags, "fin_tags": fin_tags, "diag": diag,
             "name_xbrl": F.txt.get(f"{I}:NameOfReportingEntityOrOtherMeansOfIdentification"),
             "n_rapports": len(exs)}
 
@@ -808,7 +832,9 @@ def main():
     leis.sort(key=lambda l: (0 if mp[l]["how"] in ("main", "manuel") else 1, mp[l]["tk"]))
     if LIMIT:
         leis = leis[:LIMIT]
-    jobs = [(lei, a) for lei in leis for a in pick_filings(E[lei]["f"])]
+    picks = {lei: pick_filings(E[lei]["f"]) for lei in leis}
+    # d'abord le dernier rapport de chaque société (deux exercices : assez pour entrer), puis les plus anciens
+    jobs = [(lei, picks[lei][k]) for k in range(MAX_FILINGS) for lei in leis if k < len(picks[lei])]
     exs, n_dl, n_cached = {}, 0, 0
     deadline = time.time() + DL_BUDGET_MIN * 60
     pending = []
@@ -1049,6 +1075,7 @@ def main():
              "balises_duree": {k: [f"{a}:{b}" for a, b in v] for k, v in DUR.items()},
              "balises_bilan": {k: [f"{a}:{b}" for a, b in v] for k, v in INST.items()},
              "extensions": EXT, "balises_retenues": tag_use, "formules": FORMULES, "controle": checks,
+             "diagnostic": {mp[l]["tk"]: c["diag"] for l, c in list(comps.items()) if c.get("diag")},
              "a_classer": sorted(a_classer, key=lambda x: -(x[4] or 0)), "alertes": flagged, "journal": LOG}
     (DATA / "fundamentals_eu_meta.json").write_text(json.dumps(metaj, ensure_ascii=False, indent=1, default=str),
                                                     encoding="utf-8")

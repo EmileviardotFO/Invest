@@ -40,6 +40,7 @@ EMILE = [  # demandes d'Emile, en tête de file si la fiche n'est pas déjà com
     {"symbol": "PRY.MI", "name": "Prysmian S.p.A.", "place": "Euronext Milan", "pays": "Italie", "secteur": "electrification",
      "maillon": "equipement-electrique", "type": "complete", "reason": "Demande d'Emile : fiche complète"},
 ]
+RADAR_EU_TODO = 60      # lignes radar européennes « todo » au plus (les leaders européens n'ont pas de plafond)
 SMALL_SHARE = 1 / 3      # part des lignes radar « todo » réservée aux petites capitalisations
 SECTOR_ORDER = ["tech", "electrification", "sante", "finance", "logiciels", "energie", "defense", "luxe", "alimentation",
                 "mines", "services-publics", "telecoms-medias", "immobilier"]
@@ -238,8 +239,6 @@ def add_europe(items, radar, excluded, maillons, today):
     promotion gardent leur priorité ; les autres « todo » reprennent les mêmes places, dans le même ordre."""
     present = {i["symbol"] for i in items}
     cands = [c for c in candidates_eu(None) if c["symbol"] not in present and not excluded(c["symbol"])]
-    if not cands:
-        return 0
     by_m = {}
     for c in candidates_eu(None):
         by_m.setdefault(c["maillon"], []).append(c)
@@ -269,7 +268,10 @@ def add_europe(items, radar, excluded, maillons, today):
         if r.get("zone") != "eu" or r["tk"] in taken or excluded(r["tk"]) or r.get("piege") or r.get("exclu"):
             continue
         per_sector.setdefault(r["secteur"], []).append(radar_item(r))
-    radar_l = interleave(per_sector)
+    eu_radar_todo = sum(1 for i in items if i.get("zone") == "eu" and i.get("source") == "radar" and i.get("status") == "todo")
+    radar_l = interleave(per_sector)[:max(0, RADAR_EU_TODO - eu_radar_todo)]
+    if not comp_l and not rap_l and not radar_l:
+        return 0
     blocks = []
     while comp_l or rap_l or radar_l:
         b = comp_l[:1]
@@ -326,7 +328,7 @@ def main():
     old_todo = {i["symbol"]: i for i in items if i.get("status") == "todo"} if rebuild else {}
     present = {i["symbol"] for i in kept}
     todo_n = sum(1 for i in kept if i.get("status") == "todo")
-    if not rebuild and ("--europe" in sys.argv or not any(i.get("zone") == "eu" for i in items)):
+    if not rebuild:  # chaque passage : leaders européens manquants, radar européen jusqu'à RADAR_EU_TODO lignes « todo »
         n = add_europe(items, radar, excluded, maillons, today)
         if n:
             write_queue(items, "ajout des leaders et du radar européens (rapports ESEF)", today)
