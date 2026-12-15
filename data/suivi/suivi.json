@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-15 00:52 UTC",
+ "genere": "2026-12-15 01:28 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1061,
-  "todo": 980,
-  "en_cours": 0,
-  "fait": 81,
+  "todo": 973,
+  "en_cours": 6,
+  "fait": 82,
   "maj_file": "2026-12-14"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-15 01:13",
-   "utc": "2026-12-15 01:13",
-   "complete": [
-    {
-     "symbol": "MFC",
-     "name": "MANULIFE FINANCIAL CORP",
-     "maillon": "assurance",
-     "pays": "États-Unis",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-13 : qualité 72 et valorisation 60, seuils de repli (70 / 60) atteints tout juste ; seul pair du maillon Assurance, F&G (48 / 77), noté en analyse complète sur un autre métier (rentes) ; PER core 12,6, LICAT 136 %, ROE core 16,9 % ; écart persistant entre résultat net et core (78 %) à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "SPG",
-     "name": "SIMON PROPERTY GROUP INC.",
-     "maillon": "foncieres",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 288
-    },
-    {
-     "symbol": "MZTI",
-     "name": "MARZETTI CO",
-     "maillon": "agroalimentaire",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 289
-    },
-    {
-     "symbol": "BIIB",
-     "name": "BIOGEN INC.",
-     "maillon": "biotech",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 290
-    },
-    {
-     "symbol": "ODC",
-     "name": "Oil-Dri Corp of America",
-     "maillon": "maison-equipement",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 291
-    },
-    {
-     "symbol": "EMEIS.PA",
-     "name": "Emeis",
-     "maillon": "soins-distribution",
-     "pays": "France",
-     "source": "leader",
-     "priority": 299
-    },
-    {
-     "symbol": "ALLFG.AS",
-     "name": "Allfunds",
-     "maillon": "marches-capitaux",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 300
-    }
-   ]
+   "symbol": "MFC",
+   "name": "MANULIFE FINANCIAL CORP",
+   "type": "complete",
+   "started": "2026-12-15T01:14Z"
   },
+  {
+   "symbol": "MZTI",
+   "name": "MARZETTI CO",
+   "type": "rapide",
+   "started": "2026-12-15T01:14Z"
+  },
+  {
+   "symbol": "BIIB",
+   "name": "BIOGEN INC.",
+   "type": "rapide",
+   "started": "2026-12-15T01:14Z"
+  },
+  {
+   "symbol": "ODC",
+   "name": "Oil-Dri Corp of America",
+   "type": "rapide",
+   "started": "2026-12-15T01:14Z"
+  },
+  {
+   "symbol": "EMEIS.PA",
+   "name": "Emeis",
+   "type": "rapide",
+   "started": "2026-12-15T01:14Z"
+  },
+  {
+   "symbol": "BITTI.HE",
+   "name": "Bittium Oyj",
+   "type": "rapide",
+   "started": "2026-12-15T01:14Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-15 04:47",
    "utc": "2026-12-15 04:47",
@@ -90,6 +62,14 @@
     }
    ],
    "rapide": [
+    {
+     "symbol": "ALLFG.AS",
+     "name": "Allfunds",
+     "maillon": "marches-capitaux",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 300
+    },
     {
      "symbol": "MYCR.ST",
      "name": "Mycronic",
@@ -129,14 +109,6 @@
      "pays": "Royaume-Uni",
      "source": "leader",
      "priority": 314
-    },
-    {
-     "symbol": "VAIAS.HE",
-     "name": "Vaisala Oyj",
-     "maillon": "composants-instruments",
-     "pays": "Finlande",
-     "source": "leader",
-     "priority": 317
     }
    ]
   },
@@ -156,12 +128,12 @@
    ],
    "rapide": [
     {
-     "symbol": "BITTI.HE",
-     "name": "Bittium Oyj",
-     "maillon": "equipement-telecom",
+     "symbol": "VAIAS.HE",
+     "name": "Vaisala Oyj",
+     "maillon": "composants-instruments",
      "pays": "Finlande",
-     "source": "radar",
-     "priority": 318
+     "source": "leader",
+     "priority": 317
     },
     {
      "symbol": "EPI-A.ST",
@@ -919,6 +891,71 @@
      "priority": 510
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-22 01:13",
+   "utc": "2026-12-22 01:13",
+   "complete": [
+    {
+     "symbol": "WKL.AS",
+     "name": "Wolters Kluwer",
+     "maillon": "logiciels",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 341,
+     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "BELFA",
+     "name": "BEL FUSE INC /NJ",
+     "maillon": "composants-instruments",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 511
+    },
+    {
+     "symbol": "DEMANT.CO",
+     "name": "DEMANT A/S",
+     "maillon": "materiel-medical",
+     "pays": "Danemark",
+     "source": "leader",
+     "priority": 513
+    },
+    {
+     "symbol": "DYVOX.ST",
+     "name": "Dynavox Group AB",
+     "maillon": "materiel-medical",
+     "pays": "Suède",
+     "source": "radar",
+     "priority": 514
+    },
+    {
+     "symbol": "SAMPO.HE",
+     "name": "Sampo Oyj",
+     "maillon": "assurance",
+     "pays": "Finlande",
+     "source": "leader",
+     "priority": 515
+    },
+    {
+     "symbol": "LRE.L",
+     "name": "LANCASHIRE HOLDINGS LIMITED",
+     "maillon": "assurance",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 523
+    },
+    {
+     "symbol": "SECT-B.ST",
+     "name": "SECTRA Aktiebolag",
+     "maillon": "logiciels",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 524
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 15,
-  "rapide": 66
+  "rapide": 67
  },
  "rythme_7_jours": {
-  "complete": 2.5,
-  "rapide": 11.0
+  "complete": 2.1,
+  "rapide": 9.6
  },
  "projection_objectif": {
-  "complete": "2026-12-29",
-  "rapide": "2027-01-06"
+  "complete": "2027-01-01",
+  "rapide": "2027-01-09"
  },
  "historique": [
   {
@@ -980,12 +1017,19 @@
    "rapide": 12,
    "cumul_complete": 15,
    "cumul_rapide": 66
+  },
+  {
+   "date": "2026-12-15",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 15,
+   "cumul_rapide": 67
   }
  ],
  "secteurs": {
   "alimentation": {
    "fait": 4,
-   "todo": 68,
+   "todo": 67,
    "complete_fait": 0
   },
   "defense": {
@@ -1005,12 +1049,12 @@
   },
   "finance": {
    "fait": 8,
-   "todo": 95,
+   "todo": 94,
    "complete_fait": 3
   },
   "immobilier": {
-   "fait": 3,
-   "todo": 39,
+   "fait": 4,
+   "todo": 38,
    "complete_fait": 1
   },
   "logiciels": {
@@ -1020,7 +1064,7 @@
   },
   "luxe": {
    "fait": 7,
-   "todo": 120,
+   "todo": 119,
    "complete_fait": 1
   },
   "mines": {
@@ -1030,7 +1074,7 @@
   },
   "sante": {
    "fait": 7,
-   "todo": 82,
+   "todo": 80,
    "complete_fait": 1
   },
   "services-publics": {
@@ -1040,7 +1084,7 @@
   },
   "tech": {
    "fait": 7,
-   "todo": 63,
+   "todo": 62,
    "complete_fait": 1
   },
   "telecoms-medias": {
@@ -1457,7 +1501,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 76,
+  "pas encore contrôlée": 77,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -1841,6 +1885,11 @@
   {
    "symbole": "TECK",
    "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SPG",
+   "date": "2026-12-15",
    "type": "rapide"
   }
  ],

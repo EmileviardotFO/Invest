@@ -8,37 +8,37 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-15 00:52 UTC.
+Généré le 2026-12-15 01:28 UTC.
 
-**File** : 980 à faire · 0 en cours · 81 faites (file mise à jour le 2026-12-14).
+**File** : 973 à faire · 6 en cours · 82 faites (file mise à jour le 2026-12-14).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 15/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : MANULIFE FINANCIAL CORP (MFC) — assurance · États-Unis · source promotion
-- Rapide : SIMON PROPERTY GROUP INC. (SPG) — foncieres · États-Unis · source leader
-- Rapide : MARZETTI CO (MZTI) — agroalimentaire · États-Unis · source radar
-- Rapide : BIOGEN INC. (BIIB) — biotech · États-Unis · source leader
-- Rapide : Oil-Dri Corp of America (ODC) — maison-equipement · États-Unis · source radar · petite capitalisation
-- Rapide : Emeis (EMEIS.PA) — soins-distribution · France · source leader
-- Rapide : Allfunds (ALLFG.AS) — marches-capitaux · Pays-Bas · source leader
+- MANULIFE FINANCIAL CORP (MFC) — complète, commencée 2026-12-15T01:14Z
+- MARZETTI CO (MZTI) — rapide, commencée 2026-12-15T01:14Z
+- BIOGEN INC. (BIIB) — rapide, commencée 2026-12-15T01:14Z
+- Oil-Dri Corp of America (ODC) — rapide, commencée 2026-12-15T01:14Z
+- Emeis (EMEIS.PA) — rapide, commencée 2026-12-15T01:14Z
+- Bittium Oyj (BITTI.HE) — rapide, commencée 2026-12-15T01:14Z
+
+## Nuit du 15/12/2026
 
 ### Passe de 04:47
 - **Complète** : GARTNER INC (IT) — services-entreprises · États-Unis · source promotion
+- Rapide : Allfunds (ALLFG.AS) — marches-capitaux · Pays-Bas · source leader
 - Rapide : Mycronic (MYCR.ST) — semi-equipement · Suède · source leader
 - Rapide : Zealand Pharma (ZEAL.CO) — biotech · Danemark · source leader
 - Rapide : Intermediate Capital Group (ICG.L) — gestion-actifs · Royaume-Uni · source leader
 - Rapide : Yubico (YUBICO.ST) — logiciels · Suède · source leader
 - Rapide : Entain (ENT.L) — loisirs-voyage · Royaume-Uni · source leader
-- Rapide : Vaisala Oyj (VAIAS.HE) — composants-instruments · Finlande · source leader
 
 ## Nuit du 16/12/2026
 
 ### Passe de 01:13
 - **Complète** : ALNYLAM PHARMACEUTICALS, INC. (ALNY) — pharma · États-Unis · source promotion
-- Rapide : Bittium Oyj (BITTI.HE) — equipement-telecom · Finlande · source radar · petite capitalisation
+- Rapide : Vaisala Oyj (VAIAS.HE) — composants-instruments · Finlande · source leader
 - Rapide : Epiroc Aktiebolag (EPI-A.ST) — machines · Suède · source leader
 - Rapide : Kalmar Oyj (KALMAR.HE) — machines · Finlande · source radar
 - Rapide : GSK PLC (GSK.L) — pharma · Royaume-Uni · source leader
@@ -153,4 +153,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Enphase Energy, Inc. (ENPH) — renouvelables · États-Unis · source leader
 - Rapide : South Bow Corp (SOBO) — transport-hydrocarbures · États-Unis · source radar
 - Rapide : COPART INC (CPRT) — services-entreprises · États-Unis · source leader
+
+## Nuit du 22/12/2026
+
+### Passe de 01:13
+- **Complète** : Wolters Kluwer (WKL.AS) — logiciels · Pays-Bas · source leader
+- Rapide : BEL FUSE INC /NJ (BELFA) — composants-instruments · États-Unis · source radar · petite capitalisation
+- Rapide : DEMANT A/S (DEMANT.CO) — materiel-medical · Danemark · source leader
+- Rapide : Dynavox Group AB (DYVOX.ST) — materiel-medical · Suède · source radar · petite capitalisation
+- Rapide : Sampo Oyj (SAMPO.HE) — assurance · Finlande · source leader
+- Rapide : LANCASHIRE HOLDINGS LIMITED (LRE.L) — assurance · Royaume-Uni · source radar
+- Rapide : SECTRA Aktiebolag (SECT-B.ST) — logiciels · Suède · source leader
 
