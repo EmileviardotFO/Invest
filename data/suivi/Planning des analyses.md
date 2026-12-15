@@ -8,22 +8,20 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-15 01:41 UTC.
+Généré le 2026-12-15 05:02 UTC.
 
-**File** : 973 à faire · 0 en cours · 88 faites (file mise à jour le 2026-12-14).
+**File** : 966 à faire · 6 en cours · 89 faites (file mise à jour le 2026-12-15).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 15/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : GARTNER INC (IT) — services-entreprises · États-Unis · source promotion
-- Rapide : Allfunds (ALLFG.AS) — marches-capitaux · Pays-Bas · source leader
-- Rapide : Mycronic (MYCR.ST) — semi-equipement · Suède · source leader
-- Rapide : Zealand Pharma (ZEAL.CO) — biotech · Danemark · source leader
-- Rapide : Intermediate Capital Group (ICG.L) — gestion-actifs · Royaume-Uni · source leader
-- Rapide : Yubico (YUBICO.ST) — logiciels · Suède · source leader
-- Rapide : Entain (ENT.L) — loisirs-voyage · Royaume-Uni · source leader
+- GARTNER INC (IT) — complète, commencée 2026-12-15
+- Mycronic (MYCR.ST) — rapide, commencée 2026-12-15
+- Zealand Pharma (ZEAL.CO) — rapide, commencée 2026-12-15
+- Intermediate Capital Group (ICG.L) — rapide, commencée 2026-12-15
+- Yubico (YUBICO.ST) — rapide, commencée 2026-12-15
+- Entain (ENT.L) — rapide, commencée 2026-12-15
 
 ## Nuit du 16/12/2026
 
@@ -155,4 +153,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Sampo Oyj (SAMPO.HE) — assurance · Finlande · source leader
 - Rapide : LANCASHIRE HOLDINGS LIMITED (LRE.L) — assurance · Royaume-Uni · source radar
 - Rapide : SECTRA Aktiebolag (SECT-B.ST) — logiciels · Suède · source leader
+
+### Passe de 04:47
+- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- Rapide : MONY GROUP PLC (MONY.L) — internet · Royaume-Uni · source radar · petite capitalisation
+- Rapide : TERADYNE, INC (TER) — semi-equipement · États-Unis · source leader
+- Rapide : Leonardo DRS, Inc. (DRS) — aeronautique-defense · États-Unis · source radar
+- Rapide : Block, Inc. (XYZ) — paiements · États-Unis · source leader
+- Rapide : BUCKLE INC (BKE) — luxe-mode · États-Unis · source radar
+- Rapide : VERISIGN INC/CA (VRSN) — services-info · États-Unis · source leader
 

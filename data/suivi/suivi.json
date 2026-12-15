@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-15 01:41 UTC",
+ "genere": "2026-12-15 05:02 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1061,
-  "todo": 973,
-  "en_cours": 0,
-  "fait": 88,
-  "maj_file": "2026-12-14"
+  "todo": 966,
+  "en_cours": 6,
+  "fait": 89,
+  "maj_file": "2026-12-15"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-15 04:47",
-   "utc": "2026-12-15 04:47",
-   "complete": [
-    {
-     "symbol": "IT",
-     "name": "GARTNER INC",
-     "maillon": "services-entreprises",
-     "pays": "États-Unis",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-13 : qualité 75 et valorisation 80, un seul pair noté dans le maillon (LOPE 67 / 80), règle de repli (70 / 60) atteinte ; PER comptable 12,8, VE/EBIT 9,8, cash-flow libre 11,5 %, rachats de 15 % du capital en douze mois ; valeur des contrats +2,5 % seulement et menace de l'IA générative sur la recherche payante à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "ALLFG.AS",
-     "name": "Allfunds",
-     "maillon": "marches-capitaux",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 300
-    },
-    {
-     "symbol": "MYCR.ST",
-     "name": "Mycronic",
-     "maillon": "semi-equipement",
-     "pays": "Suède",
-     "source": "leader",
-     "priority": 302
-    },
-    {
-     "symbol": "ZEAL.CO",
-     "name": "Zealand Pharma",
-     "maillon": "biotech",
-     "pays": "Danemark",
-     "source": "leader",
-     "priority": 303
-    },
-    {
-     "symbol": "ICG.L",
-     "name": "Intermediate Capital Group",
-     "maillon": "gestion-actifs",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 304
-    },
-    {
-     "symbol": "YUBICO.ST",
-     "name": "Yubico",
-     "maillon": "logiciels",
-     "pays": "Suède",
-     "source": "leader",
-     "priority": 313
-    },
-    {
-     "symbol": "ENT.L",
-     "name": "Entain",
-     "maillon": "loisirs-voyage",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 314
-    }
-   ]
+   "symbol": "IT",
+   "name": "GARTNER INC",
+   "type": "complete",
+   "started": "2026-12-15"
   },
+  {
+   "symbol": "MYCR.ST",
+   "name": "Mycronic",
+   "type": "rapide",
+   "started": "2026-12-15"
+  },
+  {
+   "symbol": "ZEAL.CO",
+   "name": "Zealand Pharma",
+   "type": "rapide",
+   "started": "2026-12-15"
+  },
+  {
+   "symbol": "ICG.L",
+   "name": "Intermediate Capital Group",
+   "type": "rapide",
+   "started": "2026-12-15"
+  },
+  {
+   "symbol": "YUBICO.ST",
+   "name": "Yubico",
+   "type": "rapide",
+   "started": "2026-12-15"
+  },
+  {
+   "symbol": "ENT.L",
+   "name": "Entain",
+   "type": "rapide",
+   "started": "2026-12-15"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-16 01:13",
    "utc": "2026-12-16 01:13",
@@ -919,6 +891,71 @@
      "priority": 524
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-22 04:47",
+   "utc": "2026-12-22 04:47",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 346,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "MONY.L",
+     "name": "MONY GROUP PLC",
+     "maillon": "internet",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 525
+    },
+    {
+     "symbol": "TER",
+     "name": "TERADYNE, INC",
+     "maillon": "semi-equipement",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 526
+    },
+    {
+     "symbol": "DRS",
+     "name": "Leonardo DRS, Inc.",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 527
+    },
+    {
+     "symbol": "XYZ",
+     "name": "Block, Inc.",
+     "maillon": "paiements",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 529
+    },
+    {
+     "symbol": "BKE",
+     "name": "BUCKLE INC",
+     "maillon": "luxe-mode",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 537
+    },
+    {
+     "symbol": "VRSN",
+     "name": "VERISIGN INC/CA",
+     "maillon": "services-info",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 538
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 16,
-  "rapide": 72
+  "rapide": 73
  },
  "rythme_7_jours": {
   "complete": 2.3,
-  "rapide": 10.3
+  "rapide": 10.4
  },
  "projection_objectif": {
   "complete": "2026-12-30",
-  "rapide": "2027-01-07"
+  "rapide": "2027-01-06"
  },
  "historique": [
   {
@@ -984,9 +1021,9 @@
   {
    "date": "2026-12-15",
    "complete": 1,
-   "rapide": 6,
+   "rapide": 7,
    "cumul_complete": 16,
-   "cumul_rapide": 72
+   "cumul_rapide": 73
   }
  ],
  "secteurs": {
@@ -1002,7 +1039,7 @@
   },
   "electrification": {
    "fait": 8,
-   "todo": 124,
+   "todo": 123,
    "complete_fait": 2
   },
   "energie": {
@@ -1011,8 +1048,8 @@
    "complete_fait": 0
   },
   "finance": {
-   "fait": 9,
-   "todo": 94,
+   "fait": 10,
+   "todo": 92,
    "complete_fait": 4
   },
   "immobilier": {
@@ -1022,12 +1059,12 @@
   },
   "logiciels": {
    "fait": 10,
-   "todo": 64,
+   "todo": 63,
    "complete_fait": 4
   },
   "luxe": {
    "fait": 8,
-   "todo": 119,
+   "todo": 118,
    "complete_fait": 1
   },
   "mines": {
@@ -1037,7 +1074,7 @@
   },
   "sante": {
    "fait": 9,
-   "todo": 80,
+   "todo": 79,
    "complete_fait": 1
   },
   "services-publics": {
@@ -1047,7 +1084,7 @@
   },
   "tech": {
    "fait": 8,
-   "todo": 62,
+   "todo": 61,
    "complete_fait": 1
   },
   "telecoms-medias": {
@@ -1464,7 +1501,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 82,
+  "pas encore contrôlée": 83,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -1843,6 +1880,11 @@
   {
    "symbole": "TECK",
    "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ALLFG.AS",
+   "date": "2026-12-15",
    "type": "rapide"
   },
   {

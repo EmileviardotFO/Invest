@@ -1,0 +1,314 @@
+{
+ "tk": "ALLFG.AS",
+ "name": "Allfunds Group plc",
+ "place": "Euronext Amsterdam",
+ "cur": "EUR",
+ "date": "2026-12-15",
+ "type": "rapide",
+ "cours": 9.87,
+ "verdict": "attendre — Allfunds n'est plus un pari sur la distribution de fonds mais sur la clôture de l'offre de Deutsche Börse (6,00 € en numéraire + 0,0122 action Deutsche Börse + dividendes autorisés). Au cours du 2026-12-14, l'offre vaut environ 9,75 à 9,95 € : le gain restant est inférieur à 1 %, la perte possible en cas d'échec est de l'ordre de 30 %",
+ "notes": {
+  "q": 75,
+  "p": 30,
+  "v": 40,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère éliminatoire déclenché. Dette financière nette de 67,2 M€ au 2026-06-30, soit 0,15 fois l'EBITDA ajusté de douze mois. Point comptable à connaître : le résultat IFRS 2025 n'est que de 2,3 M€ à cause de 135,2 M€ de dépréciations (WebFG, ManCo Luxembourg), après 259,9 M€ en 2024 ; deux années de dépréciations de suite signalent des acquisitions payées trop cher.",
+ "structurel": "Sans objet au sens habituel : le cours suit l'offre. Elle a été recommandée par le conseil (janvier 2026), votée par les actionnaires le 2026-03-12 (plus de 99,9 % des voix selon la presse) et autorisée sans condition par la Commission européenne fin novembre 2026. Restent d'autres autorités de contrôle et l'homologation par le tribunal anglais. Les fondamentaux progressent de leur côté (revenus nets +9,9 % au 1er semestre 2026), ce qui limite sans l'annuler la baisse possible en cas d'échec.",
+ "these": "Plateforme de distribution de fonds entre gérants et distributeurs : 1 943 Md€ d'actifs administrés au 2026-06-30. Bonne affaire, rentable (marge d'EBITDA ajusté de 67,8 %) et légère en capital. Mais le cours de 9,87 € est calé sur l'offre : 6,00 € + 0,0122 × 307,00 € (Deutsche Börse, gettex, 2026-12-11) = 9,75 €, plus un dividende 2026 d'au plus 0,20 €. Le détenteur porte surtout le risque du cours de Deutsche Börse (environ 38 % de la valeur) et le risque de clôture, pour un gain résiduel inférieur à 1 %.",
+ "histoire": "Allfunds Group plc, société de droit anglais (LEI 9598005U8TZQ8Q64SC71), cotée à Amsterdam depuis 2021 (date d'introduction à vérifier). Actionnaires de référence engagés à apporter : LHC3 Limited (36,1 %) et BNP Paribas (12,8 %), soit 48,9 % avec les administrateurs (annonce du 2026-01-22). Offre recommandée de Deutsche Börse annoncée en janvier 2026, 8,80 € par action et environ 5,3 Md€ au moment de l'annonce.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "1 943 Md€ d'actifs administrés au 2026-06-30 (+21,3 % sur un an) : intermédiaire central entre gérants et distributeurs (rapport semestriel 2026)",
+    "90 maisons de fonds et 64 distributeurs ajoutés en 2025 (communiqué des résultats 2025)",
+    "Adossement prévu à Deutsche Börse (Clearstream Fund Services) : synergies annoncées d'environ 60 M€ de coûts et 30 M€ d'investissements par an"
+   ],
+   "contre": [
+    "Revenus liés au niveau des marchés et au mélange d'actifs",
+    "Perte d'indépendance programmée : la valeur future ira aux actionnaires de Deutsche Börse"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Effet de réseau à deux faces (gérants et distributeurs) et coûts de changement opérationnels",
+    "Marge d'EBITDA ajusté de 67,8 % au 1er semestre 2026 (65,2 % en 2025)",
+    "Flux nets de 51,1 Md€ au 1er semestre 2026, objectif annuel de 100 à 120 Md€"
+   ],
+   "contre": [
+    "Concurrence de Clearstream, Euroclear et MFEX, et pression sur les commissions",
+    "Abonnements (logiciels, données) seulement 11 % des revenus 2025, +1 % : la diversification ne prend pas, WebFG déprécié"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Commissions récurrentes sur encours ; revenus nets hors trésorerie 296,6 M€ au 1er semestre 2026 (+10,8 %)",
+    "Cash-flow libre normalisé de 142,5 M€ au 1er semestre (+10,5 %)"
+   ],
+   "contre": [
+    "Produit de trésorerie (41,1 M€ au semestre, 12 % des revenus nets) sensible aux taux : −23,7 % en 2025",
+    "Récurrence dépendante des marchés, pas de contrats fermes"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Dette financière nette de 67,2 M€, 0,15 fois l'EBITDA ajusté de douze mois",
+    "Fonds propres de 1 863,7 M€ au 2026-06-30"
+   ],
+   "contre": [
+    "Dépréciations de 135,2 M€ (2025) et 259,9 M€ (2024)",
+    "Écart durable entre résultat ajusté (254,6 M€) et IFRS (2,3 M€) en 2025 ; encore 141,5 contre 81,7 M€ au 1er semestre 2026",
+    "412 M€ tirés sur la ligne de crédit"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "PER ajusté 22,2, proche de la médiane européenne du maillon (23,5)",
+    "Plancher relatif donné par l'offre tant qu'elle tient"
+   ],
+   "contre": [
+    "Gain restant de −1,3 % à +0,8 % par rapport à l'offre calculée",
+    "VE / EBITDA ajusté 13,6 et rendement du cash-flow libre normalisé 4,3 % : pas de décote hors offre",
+    "PER IFRS de douze mois d'environ 142, encore écrasé par les dépréciations de fin 2025"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Probabilité de clôture élevée : vote acquis, accord européen sans condition, clôture visée au 1er trimestre 2027"
+   ],
+   "contre": [
+    "Asymétrie très défavorable : +1 % contre environ −33 % jusqu'au cours d'avant l'offre (6,64 € le 2025-11-26)",
+    "La partie en actions fait porter le risque de marché de Deutsche Börse"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "9,87 €",
+   "Clôture d'Euronext Amsterdam du 2026-12-14 (étage 1)."
+  ],
+  [
+   "Actions",
+   "599 112 676",
+   "601 548 734 émises − 2 436 058 actions propres (rapport semestriel 2026)."
+  ],
+  [
+   "Capitalisation",
+   "5 913 M€",
+   "9,87 × 599,11 M."
+  ],
+  [
+   "Valeur de l'offre",
+   "9,75 € hors dividende ; au plus 9,95 € avec le dividende 2026",
+   "6,00 + 0,0122 × 307,00 (Deutsche Börse, gettex, 2026-12-11 ; la clôture du 14 n'a pas été trouvée) = 9,745 ; + 0,20 € au plus au titre de 2026. Le dividende 2025 (0,20 €) a déjà été versé en mai 2026. Versements trimestriels 2027 (0,10 € au plus) non comptés."
+  ],
+  [
+   "Gain restant",
+   "−1,3 % à +0,8 %",
+   "9,745 / 9,87 − 1 ; 9,945 / 9,87 − 1."
+  ],
+  [
+   "Cours de Deutsche Börse implicite",
+   "300,8 à 317,2 €",
+   "(9,87 − 6,20) / 0,0122 ; (9,87 − 6,00) / 0,0122."
+  ],
+  [
+   "BPA ajusté douze mois",
+   "0,445 €",
+   "0,42 (2025) − 0,211 (S1 2025) + 0,236 (S1 2026)."
+  ],
+  [
+   "PER ajusté (retenu)",
+   "22,2",
+   "9,87 / 0,445."
+  ],
+  [
+   "PER IFRS",
+   "≈ 142",
+   "BPA 0,0693 € = 0,0038 (2,3 M€ / 600 M) − 0,0712 + 0,1367."
+  ],
+  [
+   "EBITDA ajusté douze mois",
+   "438,5 M€",
+   "417,3 − 207,8 (229,0 / 1,102) + 229,0."
+  ],
+  [
+   "VE / EBITDA ajusté",
+   "13,6",
+   "(5 913 + 67,2) / 438,5. C'est un EBITDA, pas un EBIT."
+  ],
+  [
+   "Cash-flow libre normalisé douze mois",
+   "252,6 M€ ; rendement 4,3 %",
+   "239,1 − 129,0 (142,5 / 1,105) + 142,5 ; définition « normalisée » de la société."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "0,15",
+   "67,2 / 438,5."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 3,7 %/an",
+   "8 % − 4,3 % (sans portée pratique : le cours suit l'offre)."
+  ],
+  [
+   "Espérance 12 mois",
+   "≈ −1,5 %",
+   "93 % × +0,8 % ; 7 % × −32,7 %. Probabilités à nous."
+  ],
+  [
+   "Asymétrie",
+   "≈ 0,02",
+   "+0,8 % contre −32,7 %."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 23,5 ; marge 41,5 %",
+   "data/sectors.json, zone Europe, marches-capitaux, 9 sociétés. Pair noté : SPGI (PER 28,3)."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 60,
+   "t": "Clôture au 1er trimestre 2027 avec dividende 2026 : environ 9,95 € (+0,8 %), selon le cours de Deutsche Börse."
+  },
+  {
+   "n": "central",
+   "p": 33,
+   "t": "Clôture retardée au 2e trimestre 2027, même valeur : le rendement annualisé baisse."
+  },
+  {
+   "n": "défavorable",
+   "p": 7,
+   "t": "Offre bloquée (autorité, tribunal) : retour vers 6,64 €, cours d'avant les discussions (−33 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 60,
+   "t": "Sans objet après la clôture : titre retiré de la cote, l'exposition se poursuit par 0,0122 action Deutsche Börse par titre."
+  },
+  {
+   "n": "central",
+   "p": 33,
+   "t": "Identique, clôture plus tardive (date limite 2027-07-21, prolongeable)."
+  },
+  {
+   "n": "défavorable",
+   "p": 7,
+   "t": "Société restée indépendante : croissance du BPA ajusté de 8 à 10 % par an depuis 0,445 €, à réévaluer."
+  }
+ ],
+ "risques": [
+  "Blocage ou retard d'une autorité de contrôle ou du tribunal anglais.",
+  "Baisse du cours de Deutsche Börse : 0,0122 action par titre, sans protection relevée.",
+  "Dividende 2026 plafonné, au prorata, et non garanti.",
+  "En cas d'échec : produit de trésorerie sensible aux taux et dépréciations passées."
+ ],
+ "changer": "Plus positif : écart de plus de 5 % entre le cours et l'offre sans mauvaise nouvelle réglementaire. Plus négatif : réserve d'une autorité, report de l'audience d'homologation au-delà de la date limite du 2027-07-21, chute de Deutsche Börse sous 280 €.",
+ "faits": [
+  {
+   "d": "2025-11-26",
+   "t": "Cours de référence avant les discussions : 6,64 €."
+  },
+  {
+   "d": "2026-01-22",
+   "t": "Offre recommandée de Deutsche Börse : 6,00 € + 0,0122 action + dividendes autorisés."
+  },
+  {
+   "d": "2026-03-03",
+   "t": "Résultats 2025 : revenus nets 639,9 M€ à périmètre constant (+4,8 %), EBITDA ajusté 417,3 M€, dépréciations 135,2 M€, résultat IFRS 2,3 M€."
+  },
+  {
+   "d": "2026-03-12",
+   "t": "Vote favorable des actionnaires."
+  },
+  {
+   "d": "2026-06-30",
+   "t": "Clôture du 1er semestre 2026 : revenus nets 337,6 M€ (+9,9 %), BPA ajusté 0,236 €."
+  },
+  {
+   "d": "2026-11-27",
+   "t": "Autorisation sans condition de la Commission européenne ; clôture attendue au 1er trimestre 2027."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01/03",
+   "t": "Dernières autorisations, audience d'homologation du tribunal anglais, clôture"
+  },
+  {
+   "d": "2027-07-21",
+   "t": "Date limite de l'accord, prolongeable"
+  }
+ ],
+ "niveaux": "9,87 € au 2026-12-14 ; plus haut de 52 semaines 10,07 € ; offre calculée 9,75 à 9,95 € ; cours d'avant l'offre 6,64 €.",
+ "dividende": "0,20 € au titre de 2025 (versé en mai 2026) ; au plus 0,20 € au titre de 2026, puis 0,10 € par trimestre en 2027, selon le document d'offre.",
+ "acces": "Euronext Amsterdam, en euros. Société de droit anglais (hors Union européenne) : éligibilité au PEA a priori exclue, à vérifier. Les actions Deutsche Börse reçues seraient allemandes, donc a priori éligibles. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "clôture de l'offre": 2,
+  "cours de Deutsche Börse": 2,
+  "marchés actions (encours)": 1,
+  "taux courts (produit de trésorerie)": 1,
+  "réglementation": -1
+ },
+ "liens": [
+  [
+   "DB1.DE",
+   "acquéreur (Deutsche Börse)"
+  ],
+  [
+   "BNP.PA",
+   "actionnaire engagé (12,8 %)"
+  ],
+  [
+   "SPGI",
+   "autre fiche du maillon"
+  ]
+ ],
+ "averifier": [
+  "Clôture de Deutsche Börse du 2026-12-14 (dernier cours trouvé : 307,00 € le 2026-12-11 sur gettex)",
+  "Liste exacte des autorisations encore attendues",
+  "Date et montant du dividende 2026",
+  "Traitement fiscal français de l'échange",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "Allfunds, rapport semestriel 2026 (cms-assets.allfunds.dev)",
+  "Allfunds, communiqué des résultats 2025 (app.allfunds.com, 2026-03-03)",
+  "Document d'offre Allfunds / Deutsche Börse (eurexchange.com)",
+  "Markets Media, 2026-01-22 ; Disruption Banking, 2026-11-27 ; Crowdfund Insider, 2026-11",
+  "finanzen.net, cours historiques de Deutsche Börse (gettex)",
+  "Étage 1 Europe (cours du 2026-12-14)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : piliers 02, 04, 05, 09, 14 et 15 seulement. Notes renormalisées sur les pondérations disponibles ; elles ne se comparent pas à celles d'une analyse complète. Valeur sous offre publique : la note de valorisation mesure ce qui reste à gagner, pas la qualité du prix d'origine. VE / EBITDA ajusté retenu (la société ne publie pas d'EBIT ajusté relu ici). Analyse, pas une recommandation."
+}
