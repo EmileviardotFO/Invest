@@ -1,11 +1,11 @@
 {
- "genere": "2026-12-15 05:02 UTC",
+ "genere": "2026-12-15 05:03 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
-  "total": 1061,
-  "todo": 966,
-  "en_cours": 4,
-  "fait": 91,
+  "total": 1062,
+  "todo": 967,
+  "en_cours": 3,
+  "fait": 92,
   "maj_file": "2026-12-15"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "IT",
    "name": "GARTNER INC",
    "type": "complete",
-   "started": "2026-12-15"
-  },
-  {
-   "symbol": "ICG.L",
-   "name": "Intermediate Capital Group",
-   "type": "rapide",
    "started": "2026-12-15"
   },
   {
@@ -300,13 +294,13 @@
    "utc": "2026-12-18 01:13",
    "complete": [
     {
-     "symbol": "NFLX",
-     "name": "NETFLIX INC",
-     "maillon": "medias",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 273,
-     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
+     "symbol": "ICG.L",
+     "name": "Intermediate Capital Group",
+     "maillon": "gestion-actifs",
+     "pays": "Royaume-Uni",
+     "source": "promotion",
+     "priority": 31,
+     "reason": "Promue par la passe rapide du 2026-12-15 : qualité 78 et valorisation 80, règle de repli (70 / 60) faute de pair noté dans le maillon Gestion d'actifs ; PER 12,1 contre 17,5 pour le maillon européen, gestion hors actif net ≈ 7,2 fois le FRE après impôt, dividende 5,1 % ; portefeuille propre égal à 94 % des fonds propres, crédit privé et levées après 2028 à juger"
     }
    ],
    "rapide": [
@@ -365,13 +359,13 @@
    "utc": "2026-12-18 04:47",
    "complete": [
     {
-     "symbol": "CVX",
-     "name": "CHEVRON CORP",
-     "maillon": "integre-raffinage",
+     "symbol": "NFLX",
+     "name": "NETFLIX INC",
+     "maillon": "medias",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 280,
-     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+     "priority": 273,
+     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -430,13 +424,13 @@
    "utc": "2026-12-19 01:13",
    "complete": [
     {
-     "symbol": "GE",
-     "name": "GENERAL ELECTRIC CO",
-     "maillon": "aeronautique-defense",
+     "symbol": "CVX",
+     "name": "CHEVRON CORP",
+     "maillon": "integre-raffinage",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 287,
-     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
+     "priority": 280,
+     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -495,13 +489,13 @@
    "utc": "2026-12-19 04:47",
    "complete": [
     {
-     "symbol": "HLMA.L",
-     "name": "Halma",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
+     "symbol": "GE",
+     "name": "GENERAL ELECTRIC CO",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
      "source": "leader",
-     "priority": 301,
-     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
+     "priority": 287,
+     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -560,13 +554,13 @@
    "utc": "2026-12-20 01:13",
    "complete": [
     {
-     "symbol": "EXO.AS",
-     "name": "Exor",
-     "maillon": "conglomerats",
-     "pays": "Pays-Bas",
+     "symbol": "HLMA.L",
+     "name": "Halma",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 305,
-     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
+     "priority": 301,
+     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -625,13 +619,13 @@
    "utc": "2026-12-20 04:47",
    "complete": [
     {
-     "symbol": "DIE.BR",
-     "name": "D'IETEREN GROUP",
-     "maillon": "distribution-specialisee",
-     "pays": "Belgique",
+     "symbol": "EXO.AS",
+     "name": "Exor",
+     "maillon": "conglomerats",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 315,
-     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
+     "priority": 305,
+     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -690,13 +684,13 @@
    "utc": "2026-12-21 01:13",
    "complete": [
     {
-     "symbol": "NOKIA.HE",
-     "name": "Nokia Oyj",
-     "maillon": "equipement-telecom",
-     "pays": "Finlande",
+     "symbol": "DIE.BR",
+     "name": "D'IETEREN GROUP",
+     "maillon": "distribution-specialisee",
+     "pays": "Belgique",
      "source": "leader",
-     "priority": 316,
-     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
+     "priority": 315,
+     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -755,13 +749,13 @@
    "utc": "2026-12-21 04:47",
    "complete": [
     {
-     "symbol": "BIM.PA",
-     "name": "bioMérieux",
-     "maillon": "outils-diagnostic",
-     "pays": "France",
+     "symbol": "NOKIA.HE",
+     "name": "Nokia Oyj",
+     "maillon": "equipement-telecom",
+     "pays": "Finlande",
      "source": "leader",
-     "priority": 330,
-     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
+     "priority": 316,
+     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -820,13 +814,13 @@
    "utc": "2026-12-22 01:13",
    "complete": [
     {
-     "symbol": "WKL.AS",
-     "name": "Wolters Kluwer",
-     "maillon": "logiciels",
-     "pays": "Pays-Bas",
+     "symbol": "BIM.PA",
+     "name": "bioMérieux",
+     "maillon": "outils-diagnostic",
+     "pays": "France",
      "source": "leader",
-     "priority": 341,
-     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
+     "priority": 330,
+     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -885,13 +879,13 @@
    "utc": "2026-12-22 04:47",
    "complete": [
     {
-     "symbol": "WMT",
-     "name": "Walmart Inc.",
-     "maillon": "grande-distribution",
-     "pays": "États-Unis",
+     "symbol": "WKL.AS",
+     "name": "Wolters Kluwer",
+     "maillon": "logiciels",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 346,
-     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+     "priority": 341,
+     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -953,15 +947,15 @@
  },
  "realise": {
   "complete": 16,
-  "rapide": 75
+  "rapide": 76
  },
  "rythme_7_jours": {
   "complete": 2.3,
-  "rapide": 10.7
+  "rapide": 10.9
  },
  "projection_objectif": {
   "complete": "2026-12-30",
-  "rapide": "2027-01-06"
+  "rapide": "2027-01-05"
  },
  "historique": [
   {
@@ -1009,9 +1003,9 @@
   {
    "date": "2026-12-15",
    "complete": 1,
-   "rapide": 9,
+   "rapide": 10,
    "cumul_complete": 16,
-   "cumul_rapide": 75
+   "cumul_rapide": 76
   }
  ],
  "secteurs": {
@@ -1036,8 +1030,8 @@
    "complete_fait": 0
   },
   "finance": {
-   "fait": 10,
-   "todo": 92,
+   "fait": 11,
+   "todo": 93,
    "complete_fait": 4
   },
   "immobilier": {
@@ -1489,7 +1483,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 85,
+  "pas encore contrôlée": 86,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -1887,6 +1881,11 @@
   },
   {
    "symbole": "EMEIS.PA",
+   "date": "2026-12-15",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ICG.L",
    "date": "2026-12-15",
    "type": "rapide"
   },
