@@ -4,18 +4,11 @@
  "file": {
   "total": 1062,
   "todo": 967,
-  "en_cours": 1,
-  "fait": 94,
+  "en_cours": 0,
+  "fait": 95,
   "maj_file": "2026-12-15"
  },
- "en_cours": [
-  {
-   "symbol": "IT",
-   "name": "GARTNER INC",
-   "type": "complete",
-   "started": "2026-12-15"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-16 01:13",
@@ -934,15 +927,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 16,
+  "complete": 17,
   "rapide": 78
  },
  "rythme_7_jours": {
-  "complete": 2.3,
+  "complete": 2.4,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2026-12-30",
+  "complete": "2026-12-29",
   "rapide": "2027-01-05"
  },
  "historique": [
@@ -990,9 +983,9 @@
   },
   {
    "date": "2026-12-15",
-   "complete": 1,
+   "complete": 2,
    "rapide": 12,
-   "cumul_complete": 16,
+   "cumul_complete": 17,
    "cumul_rapide": 78
   }
  ],
@@ -1008,9 +1001,9 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 8,
+   "fait": 9,
    "todo": 123,
-   "complete_fait": 2
+   "complete_fait": 3
   },
   "energie": {
    "fait": 7,
@@ -1738,11 +1731,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "IT",
-   "date": "2026-12-13",
-   "type": "rapide"
-  },
-  {
    "symbole": "MSTR",
    "date": "2026-12-13",
    "type": "complète"
@@ -1881,6 +1869,11 @@
    "symbole": "ICG.L",
    "date": "2026-12-15",
    "type": "rapide"
+  },
+  {
+   "symbole": "IT",
+   "date": "2026-12-15",
+   "type": "complète"
   },
   {
    "symbole": "MFC",

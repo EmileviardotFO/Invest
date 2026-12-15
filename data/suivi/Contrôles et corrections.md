@@ -162,7 +162,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - CRUS — rapide, analyse du 2026-12-13
 - ETH-EUR — complète, analyse du 2026-12-13
 - HWM — rapide, analyse du 2026-12-13
-- IT — rapide, analyse du 2026-12-13
 - MSTR — complète, analyse du 2026-12-13
 - NPB — rapide, analyse du 2026-12-13
 - OXY — rapide, analyse du 2026-12-13
@@ -191,6 +190,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - EMEIS.PA — rapide, analyse du 2026-12-15
 - ENT.L — rapide, analyse du 2026-12-15
 - ICG.L — rapide, analyse du 2026-12-15
+- IT — complète, analyse du 2026-12-15
 - MFC — complète, analyse du 2026-12-15
 - MYCR.ST — rapide, analyse du 2026-12-15
 - MZTI — rapide, analyse du 2026-12-15
