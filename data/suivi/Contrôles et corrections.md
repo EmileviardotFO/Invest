@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 83
+- pas encore contrôlée : 84
 - corrigé : 27
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **83** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **84** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -190,6 +190,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - BITTI.HE — rapide, analyse du 2026-12-15
 - EMEIS.PA — rapide, analyse du 2026-12-15
 - MFC — complète, analyse du 2026-12-15
+- MYCR.ST — rapide, analyse du 2026-12-15
 - MZTI — rapide, analyse du 2026-12-15
 - ODC — rapide, analyse du 2026-12-15
 - SPG — rapide, analyse du 2026-12-15
