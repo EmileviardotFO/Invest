@@ -1,0 +1,306 @@
+{
+ "tk": "YUBICO.ST",
+ "name": "Yubico AB (publ)",
+ "place": "Nasdaq Stockholm",
+ "cur": "SEK",
+ "date": "2026-12-15",
+ "type": "rapide",
+ "cours": 240.6,
+ "verdict": "éviter à ce prix — bonne société de clés de sécurité, en net redressement (commandes +88 % au 3e trimestre 2026), mais le cours, au plus haut de 52 semaines, paie 89 fois le bénéfice et 70 fois le résultat d'exploitation de douze mois. Même si la société atteint ses propres objectifs 2031, notre calcul donne un rendement proche de 1 % par an",
+ "notes": {
+  "q": 64,
+  "p": 30,
+  "v": 20,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère éliminatoire déclenché. Trésorerie d'environ 1,2 Md SEK au 2026-09-30, seulement 31 M SEK de dettes de loyers (2026-06-30). Pas d'anomalie comptable relevée. Le critère en cause est le prix, pas la solidité.",
+ "structurel": "La reprise est réelle mais irrégulière. Hors très gros contrats, les commandes du 3e trimestre progressent de 40 % ; la direction qualifie ces gros contrats d'irréguliers et volatils. Neuf mois 2026 : ventes +3,7 % seulement, après −4,7 % en 2025. La demande d'authentification résistante à l'hameçonnage est structurelle ; le multiple actuel ne l'est pas.",
+ "these": "Yubico fabrique la YubiKey, clé physique d'authentification : environ 30 % des 2 000 plus grands groupes mondiaux et 19 des 20 plus grandes sociétés technologiques américaines sont clients. Marge brute de 81,3 % au 3e trimestre. Les nouveaux objectifs (2027-2031) visent 15 à 20 % de croissance annuelle et une marge d'exploitation vers 20 %. À 240,60 SEK, la valeur d'entreprise représente 8,6 fois les ventes : le cours exige de dépasser ces objectifs, pas seulement de les tenir.",
+ "histoire": "Yubico AB, Stockholm, LEI 549300I9RBIU9DW59H39 ; entrée en Bourse en 2023 par fusion avec la société d'acquisition ACQ Bure (année à vérifier). Directeur général : Jerrod Chong, nommé à titre intérimaire le 2025-12-17 (statut définitif à vérifier). Fabrication en Suède par sous-traitance, programmation à Stockholm et en Californie.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Référence des clés matérielles : 19 des 20 plus grandes sociétés technologiques américaines et environ 30 % du G2000 (rapport annuel 2025)",
+    "Réponse directe aux attaques aidées par l'IA et au chiffrement post-quantique (nouvelle fonction annoncée en 2026)"
+   ],
+   "contre": [
+    "Environ 4 % seulement du marché de l'authentification avancée (5,8 Md$ en 2025)",
+    "Produit complémentaire, pas une plateforme : Microsoft, Google, Apple et Okta tiennent la relation"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Marge brute de 81,3 % au 3e trimestre 2026 : pouvoir de prix réel sur un objet matériel",
+    "Rétention brute de 98 %, nette de 107 % sur les abonnements (2e trimestre 2026)"
+   ],
+   "contre": [
+    "Les clés d'accès intégrées aux téléphones et ordinateurs, gratuites, couvrent une partie du besoin",
+    "Standards ouverts : d'autres fabricants vendent des clés compatibles"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Abonnements : 301 M SEK sur neuf mois 2026 (+22,6 %), revenu récurrent annualisé de 436,9 M SEK (+13,1 %)"
+   ],
+   "contre": [
+    "Récurrent limité à 17 % des ventes de neuf mois ; le reste est de la vente de matériel",
+    "Commandes très irrégulières : 949 M SEK au 3e trimestre contre 504 M un an plus tôt",
+    "Dollar : −10,7 points de change sur les ventes du 4e trimestre 2025"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie d'environ 1,2 Md SEK, aucun emprunt bancaire relevé",
+    "Flux d'exploitation d'environ 366 M SEK sur neuf mois 2026"
+   ],
+   "contre": [
+    "Stocks de 670,5 M SEK, environ 30 % des ventes annuelles",
+    "Cash-flow libre 2025 de 206 M SEK seulement"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 1,
+   "conf": "élevée",
+   "pour": [
+    "Trésorerie = 6 % de la capitalisation"
+   ],
+   "contre": [
+    "PER 89,1 contre 30,9 pour la médiane européenne du maillon",
+    "VE / EBIT 70,3 contre 23,8 ; VE / ventes 8,6",
+    "Cash-flow libre 2025 : 1,0 % de la capitalisation",
+    "Cours au plus haut de 52 semaines"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Scénario favorable ≈ +14 %/an si la croissance dépasse 20 % avec une marge de 25 %"
+   ],
+   "contre": [
+    "Objectifs de la société tenus : environ +1 %/an",
+    "Asymétrie à 12 mois de 0,45 ; espérance négative"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "240,60 SEK",
+   "Clôture du 2026-12-14 (étage 1), égale au plus haut de 52 semaines."
+  ],
+  [
+   "Actions",
+   "86,43 M",
+   "86 426 882 actions ordinaires au 2026-06-30 ; 2 295 000 actions C exclues (plans d'intéressement) ; 654 728 actions propres non retranchées (effet < 1 %)."
+  ],
+  [
+   "Capitalisation",
+   "20 794 M SEK (≈ 1,84 Md€ ; ≈ 1,99 Md$)",
+   "240,60 × 86,43 M ; change implicite de l'étage 1 : 11,29 SEK par euro."
+  ],
+  [
+   "Valeur d'entreprise",
+   "19 625 M SEK",
+   "20 794 − 1 200 (trésorerie, conférence du 3e trimestre) + 31 (loyers)."
+  ],
+  [
+   "Ventes douze mois",
+   "2 279,6 M SEK",
+   "2 218,0 − 1 669,6 + 1 731,2."
+  ],
+  [
+   "EBIT douze mois",
+   "279,2 M SEK (12,2 %)",
+   "199,9 − 193,4 + 272,7."
+  ],
+  [
+   "BPA douze mois",
+   "2,70 SEK",
+   "1,46 − 1,41 + 2,65."
+  ],
+  [
+   "PER",
+   "89,1",
+   "240,60 / 2,70."
+  ],
+  [
+   "VE / EBIT",
+   "70,3",
+   "19 625 / 279,2."
+  ],
+  [
+   "VE / ventes",
+   "8,6",
+   "19 625 / 2 279,6."
+  ],
+  [
+   "Cash-flow libre 2025",
+   "205,9 M SEK ; 1,0 %",
+   "254,3 − 48,4. Sur neuf mois 2026, flux d'exploitation ≈ 366 M SEK (139,1 + 227), avant investissements."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 7 %/an à perpétuité",
+   "8 % − 1,0 %."
+  ],
+  [
+   "Valeur si les objectifs 2031 sont tenus",
+   "≈ 258 SEK",
+   "Ventes 2026 estimées à 2 485 M × 1,175^5 = 5 566 M ; marge 20 % ; impôt 20 % ; BPA 10,3 ; PER 25."
+  ],
+  [
+   "Rendement attendu 12 mois",
+   "≈ −12 %",
+   "Favorable 30 % : 4,2 × 72 = 302 ; central 45 % : 3,5 × 60 = 210 ; défavorable 25 % : 2,7 × 38 = 103 SEK."
+  ],
+  [
+   "Rendement attendu 5 ans",
+   "≈ −0,5 %/an (moyenne des taux), +2,1 %/an (sur le prix espéré)",
+   "466 SEK à 25 %, 258 à 50 %, 85 à 25 %."
+  ],
+  [
+   "Asymétrie",
+   "0,45",
+   "+25,7 % contre −57,4 %."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 30,9 ; VE / EBIT 23,8 ; marge 21,1 %",
+   "data/sectors.json, zone Europe, logiciels, 7 sociétés. Pairs notés (valorisation) : ADBE 77, INTU 80, XZO 80, ORCL 50."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Nouveaux très gros contrats, BPA 2027 de 4,2 SEK, multiple de 72 : environ 302 SEK (+26 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance de 15 à 18 %, marge freinée par les embauches annoncées : BPA 3,5, multiple 60, environ 210 SEK (−13 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Commandes qui retombent comme en 2025 : BPA 2,7, multiple 38, environ 103 SEK (−57 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Ventes +22 %/an, marge 25 %, PER 30 : environ 466 SEK (+14 %/an)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Objectifs tenus (17,5 %/an, marge 20 %), PER 25 : environ 258 SEK (+1 %/an)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Ventes +8 %/an, marge 14 %, PER 18 : environ 85 SEK (−19 %/an)."
+  }
+ ],
+ "risques": [
+  "Contraction du multiple : le principal risque.",
+  "Commandes irrégulières et dépendance à quelques très gros contrats (part non publiée).",
+  "Clés d'accès intégrées aux appareils, gratuites.",
+  "Dollar faible : Amériques 65 % des ventes du 1er semestre 2026.",
+  "Changement de direction générale fin 2025."
+ ],
+ "changer": "Plus positif : cours sous 35 fois un BPA de 3,5 SEK (≈ 122 SEK) ; abonnements au-dessus de 30 % des ventes ; marge d'exploitation au-dessus de 20 % sur douze mois. Plus négatif : commandes hors gros contrats sous +10 % ; marge brute sous 75 %.",
+ "faits": [
+  {
+   "d": "2025-12-17",
+   "t": "Jerrod Chong nommé directeur général par intérim."
+  },
+  {
+   "d": "2026-02",
+   "t": "Exercice 2025 : ventes 2 218 M SEK (−4,7 %), marge d'exploitation de 9,0 % (18,8 % en 2024), pas de dividende."
+  },
+  {
+   "d": "2026-11-05",
+   "t": "3e trimestre 2026 : commandes 949 M SEK (+88 %), ventes 708 M (+29 %), marge d'exploitation 25,3 % ; objectifs 2027-2031 : +15 à 20 %/an, marge vers 20 % (l'objectif précédent de croissance était de 25 %)."
+  },
+  {
+   "d": "2026-11-19",
+   "t": "Journée investisseurs."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats de l'exercice 2026 (date à vérifier) : commandes hors gros contrats, niveau d'embauches"
+  }
+ ],
+ "niveaux": "240,60 SEK au 2026-12-14, plus haut de 52 semaines. Repères : 35 fois un BPA de 3,5 = 122 SEK ; valeur de 2031 si les objectifs sont tenus ≈ 258 SEK.",
+ "dividende": "Aucun dividende au titre de 2025 ; le conseil « envisagera » des dividendes, sans engagement (conférence du 3e trimestre 2026).",
+ "acces": "Nasdaq Stockholm, en couronnes suédoises. Société suédoise (Union européenne) : a priori éligible au PEA, à confirmer. Capitalisation à la limite du seuil de petite capitalisation de la plateforme (2 Md$). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "cyberattaques et hameçonnage aidés par l'IA": 2,
+  "transition post-quantique": 1,
+  "dollar": 2,
+  "budgets publics américains": 1,
+  "clés d'accès intégrées aux appareils": -2,
+  "droits de douane": -1,
+  "taux d'intérêt": -1
+ },
+ "liens": [
+  [
+   "MSFT",
+   "partenaire et concurrent (clés d'accès)"
+  ],
+  [
+   "OKTA",
+   "partenaire (identité)"
+  ],
+  [
+   "GOOGL",
+   "client et concurrent (clé Titan)"
+  ],
+  [
+   "ADBE",
+   "autre fiche du maillon"
+  ]
+ ],
+ "averifier": [
+  "Bilan et flux du 3e trimestre 2026 dans le rapport complet (trésorerie et flux tirés de la transcription de la conférence)",
+  "Part des premiers clients et des très gros contrats",
+  "Actionnaires de référence",
+  "Cause de la hausse du cours depuis novembre 2026",
+  "Statut du directeur général",
+  "Auditeur et disponibilité Trade Republic"
+ ],
+ "sources": [
+  "Yubico, rapport intermédiaire du 3e trimestre 2026 (Nasdaq, 2026-11-05)",
+  "Yubico, rapport du 2e trimestre 2026 et rapport annuel 2025",
+  "Yubico, communiqué des résultats 2025 (mfn.se)",
+  "Transcriptions des 2e et 3e trimestres 2026 (Inderes)",
+  "Étage 1 Europe (cours du 2026-12-14), data/sectors.json"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : piliers 02, 04, 05, 09, 14 et 15 seulement. Notes renormalisées sur les pondérations disponibles ; elles ne se comparent pas à celles d'une analyse complète. Couche logiciels et IA appliquée, mais Yubico vend d'abord du matériel : la comparaison avec des éditeurs par abonnement la flatte. Rendement du cash-flow libre calculé sur 2025, dernier exercice complet. Analyse, pas une recommandation."
+}
