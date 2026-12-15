@@ -1,0 +1,399 @@
+{
+ "tk": "EMEIS.PA",
+ "name": "emeis (ORPEA S.A., ex-Orpea)",
+ "place": "Euronext Paris",
+ "cur": "EUR",
+ "date": "2026-12-15",
+ "type": "rapide",
+ "cours": 11.56,
+ "verdict": "à surveiller — exploitant de maisons de retraite et de cliniques en plein redressement (occupation 90,2 % sur neuf mois 2026, EBITDA avant IFRS 16 +44 % au 1er semestre), refinancé jusqu'en 2028, mais encore très endetté (8,7 fois l'EBITDA avant IFRS 16, covenant à 6,5 fois à partir de 2029), en perte et sans cash-flow libre récurrent : l'action ne pèse qu'un tiers de la valeur d'entreprise, chaque point de multiple compte pour un tiers du cours",
+ "notes": {
+  "q": 46,
+  "p": 50,
+  "v": 40,
+  "conf": "faible"
+ },
+ "eliminatoires": "Refinancement à 24 mois : NON déclenché. La dette a été refinancée en décembre 2025 (3,15 Md€, maturité moyenne 5,5 ans) ; première échéance du prêt principal : 50 M€ en décembre 2028 ; liquidité de 800 M€ couvrant les échéances jusqu'à fin 2029 (communiqué du 2026-10-29). Point de vigilance fort : covenant dette nette / EBITDA < 6,5 fois à partir de 2029, contre 8,7 fois au 30 juin 2026 et 8,1-8,5 fois visé fin 2026. Anomalies comptables : le scandale de 2022 portait sur la qualité des soins et l'usage des fonds publics ; pas d'anomalie comptable relevée sur les comptes 2025-2026, mais comptes 2025 publiés le 2026-04-08 avec certification « en cours » (à vérifier dans le DEU). Gouvernance : actionnaires de contrôle publics et mutualistes (Caisse des Dépôts, CNP Assurances, MAIF, MACSF : 50,3 %), anciens actionnaires réduits à environ 0,04 % sans réinvestissement : pas défaillante mais la minorité a été effacée une fois. Menace existentielle : non au cours actuel, mais un écart sur le covenant rouvrirait une renégociation.",
+ "structurel": "Mixte. Le redressement opérationnel est réel et publié : occupation 87,0 % → 89,8 % au 1er semestre 2026, 91,0 % au 3e trimestre, EBITDA avant IFRS 16 +44 %, objectifs relevés. Le repli de 25 % depuis le plus haut de 52 semaines (15,49 € → 11,56 €, étage 1) n'a pas de cause identifiée dans les sources lues (à vérifier) ; il n'est pas expliqué par les chiffres publiés, qui progressent. Le structurel est ailleurs : un bilan encore lourd (8,7 fois), des loyers qui augmentent avec les cessions-bails, un résultat net négatif et une dépendance aux tarifs publics.",
+ "these": "Ex-Orpea, sauvé en 2023-2024 par une sauvegarde accélérée : 3,88 Md€ de dette non sécurisée convertie en capital, 1,16 Md€ apportés par la Caisse des Dépôts, CNP, MAIF et MACSF, 390 M€ d'augmentation avec DPS, anciens actionnaires dilués à ≈ 0,04 %. Rebaptisé emeis en mars 2024. Le pari est un redressement à fort levier : l'EBITDAR doit croître de 12 à 16 %/an jusqu'en 2028 et la dette nette repasser sous 6,5 fois l'EBITDA avant 2029. À 11,56 €, capitalisation 1,87 Md€, VE hors loyers 5,78 Md€ (12,9 fois l'EBITDA avant IFRS 16 de douze mois, ≈ 10 fois celui de 2027 si les objectifs tiennent). Si la trajectoire tient, l'action peut monter fortement ; si l'occupation plafonne ou si les tarifs publics se resserrent, le levier fait l'inverse. Pas de cash-flow libre récurrent ni de dividende avant plusieurs années.",
+ "histoire": "ORPEA S.A. (nom commercial emeis depuis mars 2024), société anonyme française, siège à Puteaux (à vérifier), LEI 969500LHIH3NT7PK1V89, ISIN FR001400NLM4 depuis le regroupement d'actions (ancien FR0000184798). Fondée en 1989 (à vérifier). Janvier 2022 : scandale sur la prise en charge des résidents (livre-enquête). Mars 2023 : procédure de sauvegarde accélérée ; 24 juillet 2023 : plan approuvé par le tribunal de commerce spécialisé de Nanterre par application forcée interclasses. Fin 2023 - début 2024 : équitisation 3,88 Md€, augmentation réservée de 1,16 Md€ au groupement Caisse des Dépôts, augmentation avec DPS de 390 M€ (janvier 2024). 20 mars 2024 : annonce du nom emeis. 21 mars 2024 : regroupement 1 000 pour 1, 159 191 703 actions. Décembre 2025 : refinancement de 3,15 Md€ ; février 2026 : sortie anticipée de la sauvegarde. Ne pas confondre avec d'autres sociétés nommées Emeis (ex. distribution, vins).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Métier porté par le vieillissement : maisons de retraite 66 % du CA, cliniques (psychiatrie, soins de suite) 30 % à fin septembre 2026 ; occupation moyenne 90,2 % sur neuf mois, +2,9 points, 91,0 % au 3e trimestre (communiqué du 2026-10-29)",
+    "Diversification géographique : environ 60 % du CA hors de France (Allemagne, Europe centrale, Europe du Sud…), croissance organique internationale +7,8 % sur neuf mois 2026",
+    "Payeurs : en France, dotations publiques soins et dépendance (assurance maladie, départements) plus hébergement payé par le résident ; effet prix +3,5 % sur neuf mois 2026 (communiqué du 2026-10-29)"
+   ],
+   "contre": [
+    "Le payeur public fixe une grande part des tarifs (dotations soins et dépendance, tarifs des cliniques) : pas de maîtrise du prix sur cette part, exposée aux budgets sociaux",
+    "Marque et réputation abîmées par le scandale de 2022 (accusations de maltraitance et de mauvais usage de fonds publics, Reuters 2024-03-20) ; contrôles renforcés",
+    "Recentrage subi : sorties de la République tchèque (2025), des résidences seniors françaises (2025), de l'Amérique latine et de l'Asie (IFRS 5, 2026) : périmètre qui rétrécit (croissance publiée +3,5 % contre +6,0 % organique)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Barrière réglementaire : un EHPAD ou une clinique exige une autorisation administrative, rarement accordée (habitude qui dure, pas un brevet qui expire) — principe général, nombre de lits autorisés non relu",
+    "Taille européenne (n° 1-2 du secteur avec Clariane, à vérifier) et patrimoine immobilier expertisé 5,6 Md€ fin 2025 (communiqué du 2026-04-08)",
+    "Occupation au-dessus du niveau d'avant-crise selon la société, pouvoir de remplissage retrouvé (91,1 % en cliniques au 1er semestre 2026)"
+   ],
+   "contre": [
+    "Pas de pouvoir de prix propre sur la part publique ; concurrence de Clariane, DomusVi, acteurs associatifs et publics",
+    "Masse salariale et recrutement de soignants : principal coût, en tension partout en Europe (part de la masse salariale dans le CA non relue)",
+    "Marge EBITDA avant IFRS 16 de 7,6 % au 1er semestre 2026 seulement : l'avantage ne se voit pas encore dans la rentabilité"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Revenus très récurrents (résidents de longue durée, dotations publiques) et levier opérationnel fort : EBITDAR +17,5 % pour un CA +3,5 % au 1er semestre 2026",
+    "Objectifs relevés le 2026-07-29 : EBITDAR 2026 +12 à +14 % à périmètre constant ; moyen terme 2024-2028 : CA +4 à +5 %/an, EBITDAR +12 à +16 %/an",
+    "Cessions à prix d'expertise : Isemia 761 M€ encaissés en janvier 2026 ; 2,45 Md€ réalisés ou sécurisés depuis mi-2022 contre 1,5 Md€ visés"
+   ],
+   "contre": [
+    "Loyers d'environ 492 M€ sur douze mois (EBITDAR − EBITDA avant IFRS 16, notre calcul) : la moitié de l'EBITDAR part en loyers, et les cessions avec reprise à bail (64 % des cessions immobilières du 1er semestre 2026, rendement 4,9 %) les alourdissent",
+    "Cash-flow libre récurrent négatif : −46 M€ en 2025, −40 M€ au 1er semestre 2026 (définition société) ; le cash-flow libre total n'est positif que grâce aux cessions",
+    "Charges non courantes élevées : −164 M€ au 1er semestre 2026 (dettes fiscales et sociales gelées pendant la sauvegarde, frais d'Isemia)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 1,
+   "conf": "moyenne",
+   "pour": [
+    "Refinancement bouclé en décembre 2025 : 3,15 Md€, maturité moyenne 5,5 ans (prêt de 2,2 Md€ amorti à partir de décembre 2028, obligations 400 M€, tranche 3A 350 M€ à juin 2030, RCF 200 M€ à fin 2029) ; sortie anticipée du plan de sauvegarde (communiqués des 2026-02-17 et 2026-04-08)",
+    "Liquidité de 800 M€ (trésorerie et lignes non tirées) qui couvre toutes les échéances jusqu'à fin 2029 (communiqué du 2026-10-29) ; trésorerie 601 M€ au 30 juin 2026",
+    "Levier en baisse rapide : 19,5 fois fin 2024, 11,8 fois fin 2025, 8,7 fois au 30 juin 2026 ; objectif 8,1 à 8,5 fois fin 2026"
+   ],
+   "contre": [
+    "Dette nette hors IFRS 16 de 3 918 M€ au 30 juin 2026 = 8,7 fois l'EBITDA avant IFRS 16 de douze mois (450 M€) ; plus 3 569 M€ de dettes locatives : 7,9 fois l'EBITDAR avec loyers (notre calcul)",
+    "Covenant : dette nette / EBITDA sous 6,5 fois à partir de 2029 ; il faut environ 620 M€ d'EBITDA avant IFRS 16 avec 4,0 Md€ de dette, soit +13 %/an de 2026 à 2028 (notre calcul)",
+    "Résultat net encore négatif (−201 M€ sur douze mois) ; coût de la dette 5,3 % dont intérêts capitalisés (PIK) ; passif de la période Orpea (contentieux, provisions de 254 M€ fin 2025) non détaillé"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Sur l'EBITDA avant IFRS 16 attendu en 2027 (≈ 560 à 600 M€, nos hypothèses tirées des objectifs), VE ≈ 9,6 à 10,3 fois : le cours intègre déjà une part du redressement mais pas tout",
+    "VE avec dettes locatives / EBITDAR de douze mois : 9,9 fois ; patrimoine expertisé 5,6 Md€ fin 2025 (avant la cession d'Isemia) comme plancher partiel",
+    "Capitalisation de 1,87 Md€ : chaque hausse d'un point du multiple d'EBITDA avant IFRS 16 vaut environ +24 % de cours (450 / 1 866)"
+   ],
+   "contre": [
+    "VE / EBITDA avant IFRS 16 de douze mois de 12,9 fois, contre une médiane du maillon européen de 7,1 (étage 1, bases non homogènes) ; PER sans objet (perte)",
+    "Rendement du cash-flow libre récurrent négatif (−2,2 %) ; aucun dividende",
+    "Effet de levier symétrique : un point de multiple en moins = −24 % de cours ; l'action ne pèse que 32 % de la VE hors loyers"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Espérance à 5 ans ≈ 6 %/an pondérée (hypothèses à nous), portée par l'objectif d'EBITDAR +12 à +16 %/an jusqu'en 2028 et le désendettement",
+    "Hausse plausible à 12 mois +61 % si l'EBITDA 2027 dépasse 600 M€ et le levier passe sous 7 fois"
+   ],
+   "contre": [
+    "Baisse plausible −57 % en cas de plateau de l'occupation ou de coup de rabot tarifaire : asymétrie 1,06 seulement, espérance à 12 mois ≈ +1 %",
+    "Covenant de 2029 à tenir : pas de marge d'erreur sur la trajectoire d'EBITDA"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours et actions",
+   "11,56 € ; 161,44 M d'actions",
+   "Clôture du 2026-12-14 (étage 1). Actions : 161 440 050 émises en moyenne au 1er semestre 2026 (tableau du BPA, communiqué du 2026-07-29), dont 1 175 220 autodétenues ; l'ESEF donne 161,44 M. Capital après regroupement de 2024 : 159 191 703."
+  ],
+  [
+   "Capitalisation",
+   "1 866 M€ (≈ 2 019 M$)",
+   "11,56 × 161,44 M ; en dollars × 1,082 (BCE 2026-12-11)."
+  ],
+  [
+   "Agrégats de douze mois (S2 2025 + S1 2026)",
+   "CA ≈ 5 998 M€ ; EBITDAR 942 ; EBITDA avant IFRS 16 450 ; après IFRS 16 914 ; EBIT 258 ; RN −201 M€",
+   "Exercice 2025 − 1er semestre 2025 + 1er semestre 2026 : EBITDAR 872 − 401 + 471 ; EBITDA avant 380 − 158 + 228 ; après 833 − 380 + 461 ; EBIT (résultat opérationnel courant) 173 − 102 + 187 ; RN part du groupe −298 + 137 − 40. CA 5 895 − 2 908 + 3 011. Communiqués des 2026-04-08 et 2026-07-29. Exercice civil."
+  ],
+  [
+   "PER",
+   "sans objet",
+   "Résultat net de douze mois négatif (−201 M€) ; BPA de douze mois −1,25 € (−1,85 + 0,85 − 0,25)."
+  ],
+  [
+   "VE hors loyers / EBITDA avant IFRS 16 (retenu)",
+   "12,9 fois",
+   "(1 866 + 3 918) / 450 = 5 784 / 450. Dette nette hors IFRS 16, 5 et 9 au 30 juin 2026 : 3 918 M€ (dette brute 4 452 − trésorerie). Pas de mélange : dette sans obligations locatives, EBITDA après loyers. Intérêts minoritaires non relus (non ajoutés)."
+  ],
+  [
+   "VE avec loyers / EBITDA après IFRS 16",
+   "10,2 fois",
+   "(5 784 + 3 569 de dettes locatives) / 914 = 9 353 / 914 ; VE avec loyers / EBITDAR : 9 353 / 942 = 9,9 fois."
+  ],
+  [
+   "VE avec loyers / EBIT",
+   "36 fois",
+   "9 353 / 258 (EBIT après IFRS 16). Médiane VE/EBIT du maillon européen : 25,2 (étage 1)."
+  ],
+  [
+   "Loyers de douze mois",
+   "≈ 492 M€",
+   "EBITDAR − EBITDA avant IFRS 16 = 942 − 450 (496 M€ en 2025, communiqué du 2026-02-17)."
+  ],
+  [
+   "Dette nette / EBITDA avant IFRS 16",
+   "8,7 fois (définition société, publiée)",
+   "3 918 / 450 = 8,71 ; 11,8 fois fin 2025, 19,5 fois fin 2024 ; objectif 8,1-8,5 fois fin 2026. Covenant : < 6,5 fois à partir de 2029 (définition contractuelle non relue)."
+  ],
+  [
+   "Dette avec loyers / EBITDAR",
+   "7,9 fois",
+   "(3 918 + 3 569) / 942."
+  ],
+  [
+   "Cash-flow libre récurrent (définition société, après loyers)",
+   "−41 M€ sur douze mois ; rendement −2,2 %",
+   "−46 (2025) + 45 (S1 2025) − 40 (S1 2026). / 1 866. Composition exacte de l'agrégat à vérifier (inclut la charge de la dette)."
+  ],
+  [
+   "Cash-flow libre total publié",
+   "+168 M€ sur douze mois (9,0 % de la capitalisation)",
+   "347 − 26 − 153 : gonflé par les cessions (Isemia 761 M€ en janvier 2026) ; non récurrent, non retenu."
+  ],
+  [
+   "Notre cash-flow libre simplifié",
+   "−77 M€ (−4,1 %)",
+   "Cash-flow opérationnel courant net 185 (190 − 62 + 57) − investissements de maintenance et informatique 180 (166 − 60 + 74) − développement 82 (92 − 43 + 33). Après loyers ; avant ou après charge de la dette à vérifier."
+  ],
+  [
+   "Conversion FCF / résultat net",
+   "sans objet",
+   "Résultat net et FCF récurrent tous deux négatifs."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 10 %/an",
+   "8 % − (−2,2 %) : le cours suppose une forte croissance des flux, cohérente avec l'objectif d'EBITDAR +12 à +16 %/an mais sans marge."
+  ],
+  [
+   "Trajectoire du covenant",
+   "≈ 620 M€ d'EBITDA avant IFRS 16 requis",
+   "6,5 × 620 ≈ 4 030 M€ de dette nette. EBITDA 2026 estimé ≈ 490 M€ (EBITDAR 872 × 1,13 ≈ 985 − loyers ≈ 495) : il faut ≈ +13 %/an en 2027 et 2028, ou des cessions."
+  ],
+  [
+   "Sensibilité du cours au multiple",
+   "≈ ±24 % par point",
+   "450 M€ d'EBITDA × 1 point / 1 866 M€ de capitalisation. L'action = 32 % de la VE hors loyers (1 866 / 5 784)."
+  ],
+  [
+   "Rendement attendu 12 mois",
+   "≈ +1 % pondéré",
+   "Valeur fin 2027 = (EBITDA avant IFRS 16 2027 × multiple − dette nette) / 161,44. Favorable 25 % : 600 × 11,5 − 3 900 → 18,6 € (+61 %) ; central 50 % : 560 × 10,5 − 4 000 → 11,6 € (+1 %) ; défavorable 25 % : 500 × 10 − 4 200 → 5,0 € (−57 %). Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu 5 ans",
+   "≈ 6 %/an pondéré",
+   "Valeur fin 2031. Favorable 25 % : 850 × 11 − 3 000 → 39,3 € (+27,8 %/an) ; central 45 % : 750 × 10 − 3 500 → 24,8 € (+16,5 %/an) ; défavorable 30 % : 520 × 9 − 4 300 → 2,4 € (−27,3 %/an). Pas de dividende. Hypothèses à nous."
+  ],
+  [
+   "Asymétrie 12 mois",
+   "1,06",
+   "+60,8 % contre −57,1 %."
+  ],
+  [
+   "Comparaison au maillon européen",
+   "VE/EBITDA 7,1 ; dette nette/EBITDA 1,3 ; FCF 8,8 % ; marge d'exploitation 8,2 %",
+   "data/sectors.json, eu.maillons.soins-distribution (5 sociétés, définitions d'EBITDA étage 1 non homogènes avec l'avant-IFRS 16). Pair noté : COR (Cencora, distribution, autre modèle) 73/59/63."
+  ],
+  [
+   "Repli depuis le plus haut",
+   "−25,4 %",
+   "11,56 / 15,49 (plus haut de 52 semaines, étage 1)."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Occupation au-dessus de 91 %, EBITDAR 2026 en haut de fourchette, EBITDA avant IFRS 16 2027 ≈ 600 M€, levier sous 7 fois : 11,5 fois → environ 18,6 € (+61 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Objectifs tenus sans surprise, EBITDA 2027 ≈ 560 M€, multiple qui se normalise à 10,5 fois, dette 4,0 Md€ : environ 11,6 € (+1 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Occupation qui plafonne, rabot tarifaire ou masse salariale, coûts non courants : EBITDA 500 M€, 10 fois, dette 4,2 Md€ : environ 5,0 € (−57 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "EBITDAR à +16 %/an jusqu'en 2028 puis +6 %, EBITDA avant IFRS 16 850 M€ en 2031, dette 3,0 Md€, 11 fois : environ 39 € (+28 %/an)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Objectifs moyen terme tenus en bas de fourchette, EBITDA 750 M€, dette 3,5 Md€, 10 fois : environ 25 € (+16 %/an)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Covenant manqué, renégociation, cessions forcées : EBITDA 520 M€, dette 4,3 Md€, 9 fois : environ 2,4 € (−27 %/an)."
+  }
+ ],
+ "risques": [
+  "Levier : 8,7 fois l'EBITDA avant IFRS 16 ; covenant à 6,5 fois à partir de 2029 ; coût de la dette 5,3 % dont PIK, 45 % de la dette à taux variable non couverte (55 % fixe ou couverte au 30 juin 2026 ; 77 % protégée selon le communiqué du 2026-10-29).",
+  "Tarifs publics : dotations soins et dépendance (France), budgets de l'assurance maladie et des Länder ; effet prix +3,5 % aujourd'hui, non garanti.",
+  "Masse salariale et pénurie de soignants.",
+  "Loyers croissants avec les cessions-bails (rendement 4,9 %) : l'EBITDA avant IFRS 16 progresse moins que l'EBITDAR.",
+  "Passif de la période Orpea : contentieux, remboursements de fonds publics, contrôles (non chiffrés dans les sources lues).",
+  "Réputation et réglementation des EHPAD en France.",
+  "Actionnaires de contrôle (50,3 %) : décisions possibles contraires aux minoritaires (nouvelle augmentation de capital en cas de difficulté)."
+ ],
+ "changer": "Plus positif : levier sous 7,5 fois fin 2027 ; cash-flow libre récurrent positif deux semestres de suite ; résultat net positif ; occupation au-dessus de 92 % ; cours sous 10 fois l'EBITDA avant IFRS 16 de douze mois sans dégradation. Plus négatif : levier fin 2026 au-dessus de 8,5 fois ; objectif d'EBITDAR abaissé ; occupation en recul ; nouvelle procédure ou sanction liée à la période Orpea ; discussion avec les prêteurs sur le covenant ; augmentation de capital.",
+ "faits": [
+  {
+   "d": "2023-07-24",
+   "t": "Le tribunal de commerce spécialisé de Nanterre approuve le plan de sauvegarde accélérée (application forcée interclasses) : équitisation de la dette non sécurisée (3,88 Md€), apport de 1,16 Md€ du groupement Caisse des Dépôts, augmentation avec DPS de 390 M€ ; actionnaires existants ramenés à ≈ 0,04 % sans réinvestissement."
+  },
+  {
+   "d": "2024-01-18",
+   "t": "Lancement de l'augmentation de capital avec DPS de 390 M€ ; après opérations : groupement Caisse des Dépôts 50,1 %, anciens créanciers non sécurisés 48,8 %, flottant ≈ 1 %."
+  },
+  {
+   "d": "2024-03-20",
+   "t": "Orpea annonce son nouveau nom, emeis."
+  },
+  {
+   "d": "2024-03-21",
+   "t": "Regroupement de 1 000 actions en 1 ; 159 191 703 actions de 10 € ; nouvel ISIN FR001400NLM4."
+  },
+  {
+   "d": "2025-12-18",
+   "t": "Refinancement de 3,15 Md€ (maturité moyenne 5,5 ans, Euribor + 247 pb, 363 pb tout compris), covenant < 6,5 fois à partir de 2029 ; anciens crédits remboursés."
+  },
+  {
+   "d": "2026-01-14",
+   "t": "Cession d'Isemia finalisée : 761 M€, 62 % de la valeur expertisée de 68 actifs."
+  },
+  {
+   "d": "2026-02-17",
+   "t": "CA 2025 : 5 895 M€ (+6,1 % organique), EBITDAR 872 M€, levier 11,8 fois ; sortie anticipée de la sauvegarde demandée."
+  },
+  {
+   "d": "2026-04-08",
+   "t": "Résultats 2025 : EBITDA avant IFRS 16 380 M€, EBIT 173 M€, RN −298 M€, patrimoine expertisé 5,6 Md€."
+  },
+  {
+   "d": "2026-07-29",
+   "t": "1er semestre 2026 : CA 3 011 M€ (+6,0 % organique), occupation 89,8 %, EBITDA avant IFRS 16 228 M€ (+44 %), RN −40 M€, levier 8,7 fois ; objectif d'EBITDAR 2026 relevé à +12/+14 %."
+  },
+  {
+   "d": "2026-10-29",
+   "t": "Neuf mois 2026 : CA 4 543 M€ (+6,0 % organique), occupation 90,2 % (91,0 % au 3e trimestre) ; objectifs confirmés, levier visé 8,1-8,5 fois fin 2026, liquidité 800 M€."
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Clôture 11,56 €, −25 % depuis le plus haut de 52 semaines (15,49 €)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Chiffre d'affaires et activité 2026 (mi-février les années précédentes, à confirmer)"
+  },
+  {
+   "d": "2027-04",
+   "t": "Résultats annuels 2026 et document d'enregistrement universel (début avril en 2026, à confirmer)"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "Le RCF de 200 M€ devient tirable"
+  },
+  {
+   "d": "2028-12",
+   "t": "Premier amortissement du prêt principal (50 M€)"
+  },
+  {
+   "d": "2029",
+   "t": "Covenant dette nette / EBITDA < 6,5 fois applicable"
+  }
+ ],
+ "niveaux": "11,56 € au 14 décembre 2026 ; plus haut de 52 semaines 15,49 €. Repères calculés (EBITDA avant IFRS 16 de douze mois 450 M€, dette nette 3 918 M€) : 10 fois → 3,6 € ; 12 fois → 9,2 € ; 14 fois → 14,8 €. Sur l'EBITDA 2027 estimé de 560 M€ et 4,0 Md€ de dette : 10 fois → 9,9 € ; 11 fois → 13,4 €.",
+ "dividende": "Aucun dividende ; aucun versement attendu tant que le levier dépasse le covenant (politique de distribution non relue).",
+ "acces": "Euronext Paris, en euros, symbole EMEIS, ISIN FR001400NLM4 (communiqué de regroupement du 2024-03-21). Société anonyme française : éligible au PEA a priori (action ordinaire d'une société de l'Union européenne soumise à l'impôt sur les sociétés), à confirmer auprès du courtier. Pas de retenue à la source étrangère (pas de dividende). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "tarifs publics et budgets de l'assurance maladie": -2,
+  "taux d'intérêt": -2,
+  "occupation des établissements": 2,
+  "volumes d'actes hospitaliers (cliniques)": 1,
+  "masse salariale et pénurie de soignants": -2,
+  "contentieux": -1,
+  "réglementation des EHPAD": -1,
+  "vieillissement de la population": 2,
+  "marché immobilier (prix des cessions)": 1
+ },
+ "liens": [
+  [
+   "CLARI.PA",
+   "concurrent direct (Clariane, ex-Korian)"
+  ],
+  [
+   "FRE.DE",
+   "pair européen (Fresenius, soins)"
+  ],
+  [
+   "COR",
+   "pair noté du métier, autre modèle (distribution)"
+  ],
+  [
+   "CDC",
+   "actionnaire de contrôle (Caisse des Dépôts, avec CNP, MAIF, MACSF)"
+  ]
+ ],
+ "averifier": [
+  "Échéancier de la dette année par année (graphique non lisible) et définition contractuelle du covenant de 2029.",
+  "Composition exacte du cash-flow libre récurrent (charge de la dette incluse ou non).",
+  "Valeur du patrimoine après Isemia et au 30 juin 2026 ; LTV.",
+  "Intérêts minoritaires et capitaux propres (non relus) ; certification des comptes 2025 (« en cours » le 2026-04-08).",
+  "Contentieux et remboursements de fonds publics de la période Orpea : montants provisionnés.",
+  "Cause du repli de 25 % depuis le plus haut de 52 semaines.",
+  "Part de chaque actionnaire du groupement (50,3 % au total).",
+  "Taux de 77 % de dette protégée (octobre) contre 55 % fixe ou couverte (juin) : écart de définition.",
+  "Rang européen (n° 1 ou 2 face à Clariane) et nombre de lits.",
+  "Siège et date de fondation (1989 ?) dans le DEU.",
+  "Éligibilité PEA et disponibilité Trade Republic."
+ ],
+ "sources": [
+  "Comptes semestriels 2026 (communiqué du 2026-07-29, AMF / DILA) : https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/07/FCBWR168918_20260729.pdf",
+  "Communiqué résultats 2026 S1 en anglais (Business Wire, 2026-07-29) : https://www.businesswire.com/news/home/20260729930934/en/",
+  "Résultats 2025 (communiqué du 2026-04-08, emeis.com) : https://www.emeis.com/system/files/medias/documents/cpemeisfyr-2025.pdf",
+  "Activité et chiffre d'affaires 2025 non audités, refinancement (communiqué du 2026-02-17, AMF / DILA) : https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2026/02/FCBWR166594_20260217.pdf",
+  "Chiffre d'affaires à fin septembre 2026 (communiqué du 2026-10-29, repris par ABC Bourse) : https://www.abcbourse.com/marches/emeis-affiche-un-chiffre-daffaires-de-4-543-milliards-deuros-a-fin-septembre-2_705238",
+  "Regroupement d'actions 1 pour 1 000 et nouvel ISIN (communiqué du 2024-03-21, AMF / DILA) : https://echanges.dila.gouv.fr/OPENDATA/AMF/BWR/2024/03/FCBWR155839_20240321.pdf",
+  "Approbation du plan de sauvegarde accélérée par le tribunal de commerce spécialisé de Nanterre (communiqué du 2023-07-24, Business Wire)",
+  "Augmentation de capital avec DPS de 390 M€ et répartition du capital (BFM Bourse / Tradingsat, 2024-01-18)",
+  "Changement de nom en emeis (Reuters repris par MarketScreener, 2024-03-20)",
+  "Étage 1 : data/fundamentals/eu.json (ligne EMEIS.PA, cours du 2026-12-14) et data/sectors.json (eu.maillons.soins-distribution) ; change BCE data/fx.json (1,082 au 2026-12-11)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 2,5×16 + 2,5×16 + 1×12) / 56 = 45,7 → 46 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 2 = 40. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Couche santé appliquée, métier « payeurs, soins et distribution » : marge brute écartée ; taux d'occupation, prix (effet prix), payeur public, EBITDAR et EBITDA avant et après IFRS 16, loyers, cessions immobilières. PER sans objet (perte) : ratio retenu VE hors loyers / EBITDA avant IFRS 16 de douze mois (S2 2025 + S1 2026), jamais mélangé avec les dettes locatives (ratio avec loyers donné à part). Exercice civil. Étage 1 : actions (161,44 M) confirmées par le communiqué semestriel ; dette étage 1 (4 769 M€ brute fin 2025) remplacée par la dette nette du 30 juin 2026."
+}
