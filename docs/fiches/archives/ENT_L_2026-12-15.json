@@ -1,0 +1,338 @@
+{
+ "tk": "ENT.L",
+ "name": "Entain plc",
+ "place": "Bourse de Londres",
+ "cur": "GBP",
+ "date": "2026-12-15",
+ "type": "rapide",
+ "cours": 4.85,
+ "verdict": "piège possible, à surveiller — 8,3 fois le bénéfice ajusté et 8,6 fois le résultat d'exploitation : le prix semble bas, mais le bénéfice ajusté ignore des charges qui reviennent chaque année (perte nette de 681 M£ en 2025, troisième de suite), la dette pèse 3,1 fois l'EBITDA et le cash-flow libre réel n'est que de 4,5 %. Trois chocs en un an : impôt britannique, interdiction au Brésil, hausse sur les machines",
+ "notes": {
+  "q": 54,
+  "p": 60,
+  "v": 70,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère éliminatoire formellement déclenché, mais proche. Dette nette ajustée de 3 598,9 M£ au 2026-06-30, soit 3,1 fois l'EBITDA ; échéances jusqu'en 2032, aucune importante dans les douze mois, 938,6 M£ de liquidité : refinancement à 24 mois jugé tenable, calendrier 2027-2028 à vérifier. Comptes : écart chronique entre ajusté et publié, 187 M£ d'éléments « séparés » au seul 1er semestre 2026. Contentieux : impôt grec jusqu'à 324 M€ non provisionné, plainte d'actionnaires (procès pas avant 2029), demande du Kentucky de 114 M$.",
+ "structurel": "Surtout structurel. Taxe britannique sur les jeux en ligne relevée de 21 % à 40 % au 2026-04-01, taxe de 25 % sur les paris à distance au 2027-04-01, machines de 20 % à 25 % à la même date (environ 25 M£ par an avant mesures). Ces prélèvements ne reviendront pas en arrière. Passager ou incertain : l'interdiction provisoire au Brésil (environ 5 % du produit en ligne attendu pour 2026), qui expire vers le 2027-03-04 si le Congrès ne la vote pas. L'activité sous-jacente tient : produit des jeux en ligne au Royaume-Uni +14 % au 3e trimestre.",
+ "these": "Opérateur de paris et jeux (Ladbrokes, Coral, bwin, Sportingbet) et propriétaire de 50 % de BetMGM aux États-Unis. Exploitation solide, bilan faible. À 4,85 £, la société vaut 3,1 Md£ en Bourse pour 3,6 Md£ de dette : chaque variation de 10 % de la valeur d'entreprise déplace l'action d'environ 23 %. Le cas favorable repose sur la vente de l'Europe centrale (discussions avec CVC rapportées le 2026-11-21) et sur l'objectif de 500 M£ de flux ajusté en 2028, soit 16 % de la capitalisation. Le cas défavorable : une nouvelle taxe suffit à effacer ce flux.",
+ "histoire": "Entain plc, société de l'île de Man, LEI 213800GNI3K45LQR8L28 ; s'appelait GVC Holdings jusqu'en 2020 (année à vérifier), propriétaire de Ladbrokes Coral. Accord de poursuite différée avec la justice britannique sur l'ancienne activité turque (2023, solde à vérifier). Directrice générale : Stella David. Coentreprise BetMGM avec MGM Resorts (50/50). Vente de 20 % d'Entain CEE à EMMA Capital signée en juin 2026 pour 425 M€.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Marques fortes au Royaume-Uni, position en ligne et en boutiques",
+    "50 % de BetMGM : produit net de 2,9 à 3,1 Md$ et EBITDA de 300 à 350 M$ attendus en 2026 (bas des fourchettes)"
+   ],
+   "contre": [
+    "Métier dont la rentabilité est fixée par les États : impôts, licences, interdictions",
+    "Sortie d'Europe centrale : moins de dette, mais aussi moins de croissance"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Gains de parts au Royaume-Uni : en ligne +14 % au 3e trimestre 2026",
+    "Marge d'EBITDA en ligne de 25,7 % en 2025"
+   ],
+   "contre": [
+    "Marge en ligne attendue dans le bas de 21 à 22 % en 2026 après l'impôt",
+    "Flutter plus grand et plus rentable ; BetMGM loin derrière FanDuel et DraftKings"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Jeux en ligne réguliers (+8 % au 3e trimestre), clientèle large",
+    "Produit des jeux de 5 325 M£ en 2025"
+   ],
+   "contre": [
+    "Résultats sportifs : −4 points de croissance en ligne au 3e trimestre",
+    "Peu de pouvoir de prix face à l'impôt ; boutiques à coûts fixes"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Liquidité de 938,6 M£, pas d'échéance importante à douze mois"
+   ],
+   "contre": [
+    "Dette nette ajustée de 3,1 fois l'EBITDA (3,6 en transparence fin 2025)",
+    "Cash-flow libre 2025 de 139 M£ après loyers, pour 5 259 M£ de ventes",
+    "586,8 M£ de dépréciations en 2025 ; fonds propres des actionnaires réduits à 800 M£, pour 2 878 M£ d'écarts d'acquisition",
+    "Risques non provisionnés : impôt grec jusqu'à 324 M€"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "PER ajusté 8,3, VE / EBIT sous-jacent 8,6 contre 12,0 (médiane européenne du maillon)",
+    "Cours 38 % sous le plus haut de 52 semaines",
+    "Objectif 2028 de 500 M£ de flux ajusté = 16 % de la capitalisation"
+   ],
+   "contre": [
+    "Rendement du cash-flow libre 2025 de 4,5 % contre 10,5 % pour le maillon",
+    "PER publié sans objet : perte",
+    "Les douze mois ne contiennent qu'un trimestre de la nouvelle taxe : le bénéfice de référence va encore baisser"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Vente de l'Europe centrale : catalyseur proche",
+    "Levier : +36 % à +86 % en cas favorable"
+   ],
+   "contre": [
+    "Levier dans l'autre sens : −39 % à 12 mois, −57 % à 5 ans",
+    "Espérance d'environ 4 à 6 %/an seulement (hypothèses à nous)"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "4,85 £",
+   "Clôture de Londres du 2026-12-14 (étage 1)."
+  ],
+  [
+   "Capitalisation",
+   "3 103 M£ (≈ 3,71 Md€)",
+   "4,85 × 639,8 M d'actions (moyenne du 1er semestre 2026) ; change implicite de l'étage 1 : 0,835 £ par euro."
+  ],
+  [
+   "Valeur d'entreprise",
+   "7 111 M£",
+   "3 103 + 3 598,9 de dette nette ajustée + 408,8 d'intérêts minoritaires (valeur comptable)."
+  ],
+  [
+   "BPA ajusté douze mois",
+   "0,582 £",
+   "61,8 − 31,3 + 27,7 pence, Europe centrale comprise (S1 2025 retraité)."
+  ],
+  [
+   "PER ajusté (retenu)",
+   "8,3",
+   "4,85 / 0,582. PER publié sans objet : perte de 666,7 M£ part du groupe en 2025."
+  ],
+  [
+   "EBIT sous-jacent douze mois",
+   "826,6 M£",
+   "861,2 − (352,4 + 85,2) + (318,9 + 84,1), Europe centrale comprise."
+  ],
+  [
+   "VE / EBIT",
+   "8,6",
+   "7 111 / 826,6. VE / EBITDA : 6,1 (EBITDA ≈ 1 161 = 3 598,9 / 3,1)."
+  ],
+  [
+   "Cash-flow libre 2025",
+   "139 M£ ; 4,5 %",
+   "554,2 − 338,4 d'investissements nets − 76,8 de loyers ; intérêts déjà déduits, avant dividendes aux minoritaires. Flux ajusté publié : 150,7 M£ (4,9 %)."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "3,1",
+   "Publié au 2026-06-30."
+  ],
+  [
+   "Dividende",
+   "20,1 pence sur douze mois ; 4,1 %",
+   "19,6 − 9,8 + 10,3 ; soit environ 93 % du cash-flow libre 2025."
+  ],
+  [
+   "Objectif 2028",
+   "16 % de la capitalisation",
+   "500 / 3 103 ; définition de la société, avant besoin en fonds de roulement et dividendes."
+  ],
+  [
+   "Vente de l'Europe centrale",
+   "≈ 713 à 831 M£ pour 47,5 %",
+   "Valorisation de 1,50 à 1,75 Md£ rapportée par Sky News, sous la valeur implicite de l'accord EMMA (2,1 Md€)."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 3,5 %/an",
+   "8 % − 4,5 %."
+  ],
+  [
+   "Rendement attendu 12 mois",
+   "≈ +4 %",
+   "Favorable 30 % : 0,60 × 11 = 6,60 ; central 40 % : 0,52 × 9,5 = 4,94 ; défavorable 30 % : 0,42 × 7 = 2,94 £ ; dividende compris."
+  ],
+  [
+   "Rendement attendu 5 ans",
+   "≈ +3,8 %/an (moyenne des taux), +6,0 %/an (sur le prix espéré)",
+   "9,00 £ à 25 %, 5,40 à 45 %, 2,10 à 30 % ; dividende 4,2 %."
+  ],
+  [
+   "Asymétrie",
+   "0,92",
+   "+36,1 % contre −39,4 %."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 26,8 ; VE / EBIT 12,0 ; cash-flow libre 10,5 % ; dette nette / EBITDA 1,7",
+   "data/sectors.json, zone Europe, loisirs-voyage, 10 sociétés. Pair noté : RCL 70/50."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Vente de l'Europe centrale, levier sous 3 fois, Brésil rouvert : BPA 0,60, PER 11, environ 6,60 £ (+36 %)."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "Impôt absorbé en partie, Brésil fermé : BPA 0,52, PER 9,5, environ 4,94 £ (+2 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Nouvelle hausse d'impôt ou perte du litige grec : BPA 0,42, PER 7, environ 2,94 £ (−39 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "500 M£ de flux ajusté dès 2028, dette ramenée sous 2,5 fois : BPA 0,75, PER 12, environ 9,00 £ (≈ +17 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance qui compense les impôts : BPA 0,60, PER 9, environ 5,40 £ (≈ +6 %/an)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Pression fiscale et réglementaire continue, augmentation de capital possible : BPA 0,35, PER 6, environ 2,10 £ (≈ −11 %/an)."
+  }
+ ],
+ "risques": [
+  "Impôts et réglementation : Royaume-Uni, Brésil, Australie, Italie.",
+  "Dette de 3,1 fois l'EBITDA, sur un EBITDA 2026 attendu en baisse.",
+  "Litiges et passifs non provisionnés (Grèce, actionnaires, Kentucky, Allemagne).",
+  "Charges « séparées » récurrentes : le bénéfice ajusté surestime la réalité.",
+  "BetMGM en bas de ses fourchettes ; objectif de 500 M$ d'EBITDA repoussé après 2027."
+ ],
+ "changer": "Plus positif : vente des 47,5 % restants d'Europe centrale signée et dette sous 3 fois l'EBITDA ; cash-flow libre annuel au-dessus de 300 M£ ; deux semestres sans élément séparé important. Plus négatif : flux ajusté 2028 abaissé ; dividende coupé ; défaite dans le dossier grec ; nouvelle hausse d'impôt britannique.",
+ "faits": [
+  {
+   "d": "2026-03-05",
+   "t": "Exercice 2025 : EBITDA sous-jacent 1 160 M£, perte nette 680,5 M£ après 586,8 M£ de dépréciations, dont 487,7 M£ liés à l'impôt britannique."
+  },
+  {
+   "d": "2026-04-01",
+   "t": "Taxe britannique sur les jeux en ligne portée de 21 % à 40 %."
+  },
+  {
+   "d": "2026-06-25",
+   "t": "Vente de 20 % d'Entain CEE à EMMA Capital pour 425 M€."
+  },
+  {
+   "d": "2026-08-13",
+   "t": "1er semestre 2026 : produit des jeux 2 545 M£ (+7 %), EBITDA 479 M£ (−2 %), perte de 5,6 M£."
+  },
+  {
+   "d": "2026-09-25",
+   "t": "Brésil : mesure provisoire interdisant les paris en ligne."
+  },
+  {
+   "d": "2026-10-15",
+   "t": "3e trimestre : produit des jeux +2 %, EBITDA 2026 attendu dans le bas de 910 à 960 M£."
+  },
+  {
+   "d": "2026-10-28",
+   "t": "Budget britannique : taxe sur les machines de 20 % à 25 % au 2027-04-01, environ 25 M£ par an."
+  },
+  {
+   "d": "2026-11-21",
+   "t": "Sky News : discussions avancées avec CVC pour les 47,5 % restants d'Entain CEE (non confirmé)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-03",
+   "t": "Résultats de l'exercice 2026 (date à vérifier)"
+  },
+  {
+   "d": "2027-03-04",
+   "t": "Expiration de la mesure provisoire brésilienne sans vote du Congrès (calcul de BNLData)"
+  },
+  {
+   "d": "2027-04-01",
+   "t": "Taxes britanniques sur les paris à distance (25 %) et les machines (25 %)"
+  }
+ ],
+ "niveaux": "4,85 £ au 2026-12-14 ; plus haut de 52 semaines 7,78 £ (−38 %) ; 4,34 £ le 2026-11-20 avant l'annonce CVC. Repères : 7 fois le BPA ajusté = 4,07 £ ; 10 fois = 5,82 £.",
+ "dividende": "20,1 pence sur douze mois (9,8 + 10,3) : 4,1 % ; environ 93 % du cash-flow libre 2025, donc peu couvert. Intérimaire relevé de 5 % en 2026.",
+ "acces": "Bourse de Londres, en livres (cotation en pence). Société de l'île de Man : non éligible au PEA. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "impôts sur les jeux (Royaume-Uni)": -2,
+  "réglementation (Brésil, Australie)": -2,
+  "vente d'Entain CEE": 2,
+  "rentabilité de BetMGM": 1,
+  "résultats sportifs": 1,
+  "taux d'intérêt": -1,
+  "consommation des ménages": 1
+ },
+ "liens": [
+  [
+   "MGM",
+   "associé (BetMGM)"
+  ],
+  [
+   "FLUT",
+   "concurrent"
+  ],
+  [
+   "DKNG",
+   "concurrent de BetMGM"
+  ],
+  [
+   "EVOK.L",
+   "concurrent britannique"
+  ],
+  [
+   "RCL",
+   "autre fiche du maillon"
+  ]
+ ],
+ "averifier": [
+  "Issue des discussions avec CVC et clôture de la vente à EMMA Capital",
+  "Décision grecque (audiences d'octobre et novembre 2026)",
+  "Échéancier de la dette 2027-2028",
+  "Solde dû au titre de l'accord de poursuite différée",
+  "Nombre d'actions en circulation exact",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "Entain, résultats semestriels 2026 (entaingroup.com, 2026-08-13)",
+  "Entain, communiqué des résultats 2025 (2026-03-05)",
+  "Entain, déclaration sur les impôts britanniques (2026-10-28)",
+  "European Gaming, 2026-08-13, 2026-10-15 et 2026-11-23 (Sky News cité)",
+  "Yogonet, 2026-12-10 (Brésil)",
+  "Étage 1 Europe (cours du 2026-12-14), data/sectors.json"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : piliers 02, 04, 05, 09, 14 et 15 seulement. Notes renormalisées sur les pondérations disponibles ; elles ne se comparent pas à celles d'une analyse complète. Pas de couche « jeux et loisirs » dans le projet : méthode générale. PER et VE / EBIT calculés sur les chiffres ajustés de la société, faute de bénéfice publié ; le cash-flow libre, lui, est le nôtre et dit autre chose. Analyse, pas une recommandation."
+}
