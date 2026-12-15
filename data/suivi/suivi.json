@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-15 01:28 UTC",
+ "genere": "2026-12-15 01:41 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1061,
   "todo": 973,
-  "en_cours": 1,
-  "fait": 87,
+  "en_cours": 0,
+  "fait": 88,
   "maj_file": "2026-12-14"
  },
- "en_cours": [
-  {
-   "symbol": "MFC",
-   "name": "MANULIFE FINANCIAL CORP",
-   "type": "complete",
-   "started": "2026-12-15T01:14Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-15 04:47",
@@ -934,15 +927,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 15,
+  "complete": 16,
   "rapide": 72
  },
  "rythme_7_jours": {
-  "complete": 2.1,
+  "complete": 2.3,
   "rapide": 10.3
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
+  "complete": "2026-12-30",
   "rapide": "2027-01-07"
  },
  "historique": [
@@ -990,9 +983,9 @@
   },
   {
    "date": "2026-12-15",
-   "complete": 0,
+   "complete": 1,
    "rapide": 6,
-   "cumul_complete": 15,
+   "cumul_complete": 16,
    "cumul_rapide": 72
   }
  ],
@@ -1018,9 +1011,9 @@
    "complete_fait": 0
   },
   "finance": {
-   "fait": 8,
+   "fait": 9,
    "todo": 94,
-   "complete_fait": 3
+   "complete_fait": 4
   },
   "immobilier": {
    "fait": 4,
@@ -1743,11 +1736,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "MFC",
-   "date": "2026-12-13",
-   "type": "rapide"
-  },
-  {
    "symbole": "MSTR",
    "date": "2026-12-13",
    "type": "complète"
@@ -1871,6 +1859,11 @@
    "symbole": "EMEIS.PA",
    "date": "2026-12-15",
    "type": "rapide"
+  },
+  {
+   "symbole": "MFC",
+   "date": "2026-12-15",
+   "type": "complète"
   },
   {
    "symbole": "MZTI",
