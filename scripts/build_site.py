@@ -20,6 +20,8 @@ def load(name):
 def main():
     import historique  # complète data/analyses.json (type, cours, piliers, ce qui a changé) et archive les fiches
     historique.main()
+    import suivi  # planning des passes, avancement, contrôles (data/suivi/), recopié dans le coffre Cerveau
+    suivi.main()
     seed = {
         "universe": load("universe.json"),
         "prices": load("prices.json"),

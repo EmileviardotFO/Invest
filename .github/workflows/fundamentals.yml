@@ -69,7 +69,8 @@ jobs:
           for i in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             python scripts/build_queue.py
-            git add data/queue.json
+            python scripts/suivi.py
+            git add data/queue.json data/suivi
             git diff --cached --quiet && break
             git commit -q -m "File d'attente des analyses : complément du $(date +%F)"
             git push -q && break
@@ -120,7 +121,8 @@ jobs:
           for i in 1 2 3; do
             git fetch -q origin main && git reset -q --hard origin/main
             python scripts/build_queue.py
-            git add data/queue.json
+            python scripts/suivi.py
+            git add data/queue.json data/suivi
             git diff --cached --quiet && break
             git commit -q -m "File d'attente des analyses : complément européen du $(date +%F)"
             git push -q && break

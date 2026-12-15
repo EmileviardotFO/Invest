@@ -1,0 +1,1853 @@
+{
+ "genere": "2026-12-15 00:52 UTC",
+ "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
+ "file": {
+  "total": 1061,
+  "todo": 980,
+  "en_cours": 0,
+  "fait": 81,
+  "maj_file": "2026-12-14"
+ },
+ "en_cours": [],
+ "planning": [
+  {
+   "heure_locale": "2026-12-15 01:13",
+   "utc": "2026-12-15 01:13",
+   "complete": [
+    {
+     "symbol": "MFC",
+     "name": "MANULIFE FINANCIAL CORP",
+     "maillon": "assurance",
+     "pays": "États-Unis",
+     "source": "promotion",
+     "priority": 31,
+     "reason": "Promue par la passe rapide du 2026-12-13 : qualité 72 et valorisation 60, seuils de repli (70 / 60) atteints tout juste ; seul pair du maillon Assurance, F&G (48 / 77), noté en analyse complète sur un autre métier (rentes) ; PER core 12,6, LICAT 136 %, ROE core 16,9 % ; écart persistant entre résultat net et core (78 %) à juger"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "SPG",
+     "name": "SIMON PROPERTY GROUP INC.",
+     "maillon": "foncieres",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 288
+    },
+    {
+     "symbol": "MZTI",
+     "name": "MARZETTI CO",
+     "maillon": "agroalimentaire",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 289
+    },
+    {
+     "symbol": "BIIB",
+     "name": "BIOGEN INC.",
+     "maillon": "biotech",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 290
+    },
+    {
+     "symbol": "ODC",
+     "name": "Oil-Dri Corp of America",
+     "maillon": "maison-equipement",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 291
+    },
+    {
+     "symbol": "EMEIS.PA",
+     "name": "Emeis",
+     "maillon": "soins-distribution",
+     "pays": "France",
+     "source": "leader",
+     "priority": 299
+    },
+    {
+     "symbol": "ALLFG.AS",
+     "name": "Allfunds",
+     "maillon": "marches-capitaux",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 300
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-15 04:47",
+   "utc": "2026-12-15 04:47",
+   "complete": [
+    {
+     "symbol": "IT",
+     "name": "GARTNER INC",
+     "maillon": "services-entreprises",
+     "pays": "États-Unis",
+     "source": "promotion",
+     "priority": 31,
+     "reason": "Promue par la passe rapide du 2026-12-13 : qualité 75 et valorisation 80, un seul pair noté dans le maillon (LOPE 67 / 80), règle de repli (70 / 60) atteinte ; PER comptable 12,8, VE/EBIT 9,8, cash-flow libre 11,5 %, rachats de 15 % du capital en douze mois ; valeur des contrats +2,5 % seulement et menace de l'IA générative sur la recherche payante à juger"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "MYCR.ST",
+     "name": "Mycronic",
+     "maillon": "semi-equipement",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 302
+    },
+    {
+     "symbol": "ZEAL.CO",
+     "name": "Zealand Pharma",
+     "maillon": "biotech",
+     "pays": "Danemark",
+     "source": "leader",
+     "priority": 303
+    },
+    {
+     "symbol": "ICG.L",
+     "name": "Intermediate Capital Group",
+     "maillon": "gestion-actifs",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 304
+    },
+    {
+     "symbol": "YUBICO.ST",
+     "name": "Yubico",
+     "maillon": "logiciels",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 313
+    },
+    {
+     "symbol": "ENT.L",
+     "name": "Entain",
+     "maillon": "loisirs-voyage",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 314
+    },
+    {
+     "symbol": "VAIAS.HE",
+     "name": "Vaisala Oyj",
+     "maillon": "composants-instruments",
+     "pays": "Finlande",
+     "source": "leader",
+     "priority": 317
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-16 01:13",
+   "utc": "2026-12-16 01:13",
+   "complete": [
+    {
+     "symbol": "ALNY",
+     "name": "ALNYLAM PHARMACEUTICALS, INC.",
+     "maillon": "pharma",
+     "pays": "États-Unis",
+     "source": "promotion",
+     "priority": 31,
+     "reason": "Promue par la passe rapide du 2026-12-13 : qualité 74 et valorisation 70, les plus hautes des trois du maillon Pharmacie notés (MRK 66 / 60, REGN 73 / 63) ; PER 38 à impôt normalisé (8,9 comptable gonflé par 1,9 Md$ d'impôts différés libérés), VE/EBIT 20,8 ; Amvuttra 77 % du CA, prévision abaissée et règle 340B (prix net −28 % en 2027) à juger"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "BITTI.HE",
+     "name": "Bittium Oyj",
+     "maillon": "equipement-telecom",
+     "pays": "Finlande",
+     "source": "radar",
+     "priority": 318
+    },
+    {
+     "symbol": "EPI-A.ST",
+     "name": "Epiroc Aktiebolag",
+     "maillon": "machines",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 319
+    },
+    {
+     "symbol": "KALMAR.HE",
+     "name": "Kalmar Oyj",
+     "maillon": "machines",
+     "pays": "Finlande",
+     "source": "radar",
+     "priority": 327
+    },
+    {
+     "symbol": "GSK.L",
+     "name": "GSK PLC",
+     "maillon": "pharma",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 328
+    },
+    {
+     "symbol": "AAL.L",
+     "name": "Anglo American",
+     "maillon": "metaux-mines",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 329
+    },
+    {
+     "symbol": "CNA.L",
+     "name": "Centrica",
+     "maillon": "gaz-eau",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 331
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-16 04:47",
+   "utc": "2026-12-16 04:47",
+   "complete": [
+    {
+     "symbol": "INTU",
+     "name": "INTUIT INC.",
+     "maillon": "logiciels",
+     "pays": "États-Unis",
+     "source": "promotion",
+     "priority": 31,
+     "reason": "Promue par la passe rapide du 2026-12-14 : qualité 72 et valorisation 80, les plus hautes des pairs notés du maillon Logiciels (ADBE 70 / 77, XZO 64 / 80, ORCL 46 / 50) ; PER 15,9, VE/EBIT 12,0, cash-flow libre 12,3 % (9,6 % après rémunération en actions), cours −59 % depuis le 2025-12-26 ; vitesse de substitution de TurboTax et Credit Karma par les assistants d'IA à juger sur la saison fiscale 2027"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "PSON.L",
+     "name": "Pearson",
+     "maillon": "medias",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 332
+    },
+    {
+     "symbol": "MRL.MC",
+     "name": "Merlin Properties",
+     "maillon": "foncieres",
+     "pays": "Espagne",
+     "source": "leader",
+     "priority": 333
+    },
+    {
+     "symbol": "TYRES.HE",
+     "name": "Nokian Tyres",
+     "maillon": "equipementiers-auto",
+     "pays": "Finlande",
+     "source": "leader",
+     "priority": 342
+    },
+    {
+     "symbol": "AMBEA.ST",
+     "name": "Ambea AB ( publ )",
+     "maillon": "soins-distribution",
+     "pays": "Suède",
+     "source": "radar",
+     "priority": 343
+    },
+    {
+     "symbol": "WTRG",
+     "name": "Essential Utilities, Inc.",
+     "maillon": "gaz-eau",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 344
+    },
+    {
+     "symbol": "ERO",
+     "name": "Ero Copper Corp.",
+     "maillon": "metaux-mines",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 345
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-17 01:13",
+   "utc": "2026-12-17 01:13",
+   "complete": [
+    {
+     "symbol": "FTI",
+     "name": "TechnipFMC plc",
+     "maillon": "services-petroliers",
+     "pays": "États-Unis",
+     "source": "promotion",
+     "priority": 31,
+     "reason": "Promue par la passe rapide du 2026-12-14 : qualité 76 et valorisation 60, seuils de repli (70 / 60) faute de pair noté dans le maillon Services pétroliers ; PER ajusté 17,6, VE/EBIT 12,3, cash-flow libre 7,1 %, trésorerie nette ; marge au plus haut de dix ans et commandes Subsea en recul (commandes / facturation 0,8 au 3e trimestre) : durée du cycle offshore à juger"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "BE",
+     "name": "Bloom Energy Corp",
+     "maillon": "equipement-electrique",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 347
+    },
+    {
+     "symbol": "MGEE",
+     "name": "MGE ENERGY INC",
+     "maillon": "electricite",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 355
+    },
+    {
+     "symbol": "LITE",
+     "name": "Lumentum Holdings Inc.",
+     "maillon": "equipement-telecom",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 356
+    },
+    {
+     "symbol": "SYENS.BR",
+     "name": "Syensqo",
+     "maillon": "chimie",
+     "pays": "Belgique",
+     "source": "leader",
+     "priority": 357
+    },
+    {
+     "symbol": "HER.MI",
+     "name": "Hera",
+     "maillon": "gaz-eau",
+     "pays": "Italie",
+     "source": "leader",
+     "priority": 358
+    },
+    {
+     "symbol": "TEF.MC",
+     "name": "Telefónica",
+     "maillon": "telecoms",
+     "pays": "Espagne",
+     "source": "leader",
+     "priority": 360
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-17 04:47",
+   "utc": "2026-12-17 04:47",
+   "complete": [
+    {
+     "symbol": "FCFS",
+     "name": "FirstCash Holdings, Inc.",
+     "maillon": "distribution-specialisee",
+     "pays": "États-Unis",
+     "source": "promotion",
+     "priority": 31,
+     "reason": "Promue par la passe rapide du 2026-12-14 : qualité 73 et valorisation 60 (règle de repli qualité ≥ 70 et valorisation ≥ 60 : un seul autre noté dans le maillon, Carvana 67/30, maillon d’ailleurs mal adapté à un prêteur sur gage) — valorisation tout juste au seuil ; AFF en recul et levier 2,7 fois à creuser"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "CTPNV.AS",
+     "name": "CTP",
+     "maillon": "foncieres",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 361
+    },
+    {
+     "symbol": "UMI.BR",
+     "name": "Umicore",
+     "maillon": "chimie",
+     "pays": "Belgique",
+     "source": "leader",
+     "priority": 369
+    },
+    {
+     "symbol": "JBSS",
+     "name": "SANFILIPPO JOHN B & SON INC",
+     "maillon": "agroalimentaire",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 371
+    },
+    {
+     "symbol": "BBVA.MC",
+     "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA",
+     "maillon": "banques",
+     "pays": "Espagne",
+     "source": "leader",
+     "priority": 373
+    },
+    {
+     "symbol": "PLX.PA",
+     "name": "PLUXEE N.V.",
+     "maillon": "paiements",
+     "pays": "Pays-Bas",
+     "source": "radar",
+     "priority": 374
+    },
+    {
+     "symbol": "CCC.L",
+     "name": "COMPUTACENTER PLC",
+     "maillon": "services-info",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 375
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-18 01:13",
+   "utc": "2026-12-18 01:13",
+   "complete": [
+    {
+     "symbol": "NFLX",
+     "name": "NETFLIX INC",
+     "maillon": "medias",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 273,
+     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "RMV.L",
+     "name": "RIGHTMOVE PLC",
+     "maillon": "internet",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 383
+    },
+    {
+     "symbol": "ENI.MI",
+     "name": "ENI S.P.A.",
+     "maillon": "integre-raffinage",
+     "pays": "Italie",
+     "source": "leader",
+     "priority": 384
+    },
+    {
+     "symbol": "ENG.MC",
+     "name": "Enagás",
+     "maillon": "gaz-eau",
+     "pays": "Espagne",
+     "source": "leader",
+     "priority": 385
+    },
+    {
+     "symbol": "WPP.L",
+     "name": "WPP",
+     "maillon": "medias",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 386
+    },
+    {
+     "symbol": "NK.PA",
+     "name": "Imerys",
+     "maillon": "metaux-mines",
+     "pays": "France",
+     "source": "leader",
+     "priority": 387
+    },
+    {
+     "symbol": "FORTUM.HE",
+     "name": "Fortum",
+     "maillon": "electricite",
+     "pays": "Finlande",
+     "source": "leader",
+     "priority": 389
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-18 04:47",
+   "utc": "2026-12-18 04:47",
+   "complete": [
+    {
+     "symbol": "CVX",
+     "name": "CHEVRON CORP",
+     "maillon": "integre-raffinage",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 280,
+     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "MAU.PA",
+     "name": "ETABLISSEMENTS MAUREL ET PROM",
+     "maillon": "exploration-production",
+     "pays": "France",
+     "source": "radar",
+     "priority": 399
+    },
+    {
+     "symbol": "KKR",
+     "name": "KKR & Co. Inc.",
+     "maillon": "gestion-actifs",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 400
+    },
+    {
+     "symbol": "WLY",
+     "name": "JOHN WILEY & SONS, INC.",
+     "maillon": "medias",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 401
+    },
+    {
+     "symbol": "CRWD",
+     "name": "CrowdStrike Holdings, Inc.",
+     "maillon": "logiciels",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 403
+    },
+    {
+     "symbol": "MRP",
+     "name": "Millrose Properties, Inc.",
+     "maillon": "foncieres",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 411
+    },
+    {
+     "symbol": "CHTR",
+     "name": "CHARTER COMMUNICATIONS, INC. /MO/",
+     "maillon": "telecoms",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 412
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-19 01:13",
+   "utc": "2026-12-19 01:13",
+   "complete": [
+    {
+     "symbol": "GE",
+     "name": "GENERAL ELECTRIC CO",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 287,
+     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "IIIN",
+     "name": "INSTEEL INDUSTRIES INC",
+     "maillon": "acier-aluminium",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 427
+    },
+    {
+     "symbol": "SAAB-B.ST",
+     "name": "SAAB Aktiebolag",
+     "maillon": "aeronautique-defense",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 429
+    },
+    {
+     "symbol": "QQ.L",
+     "name": "QINETIQ GROUP PLC",
+     "maillon": "aeronautique-defense",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 430
+    },
+    {
+     "symbol": "HLN.L",
+     "name": "HALEON PLC",
+     "maillon": "hygiene-beaute",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 431
+    },
+    {
+     "symbol": "HACK.ST",
+     "name": "Hacksaw AB",
+     "maillon": "loisirs-voyage",
+     "pays": "Suède",
+     "source": "radar",
+     "priority": 439
+    },
+    {
+     "symbol": "HEIA.AS",
+     "name": "Heineken N.V.",
+     "maillon": "boissons",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 440
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-19 04:47",
+   "utc": "2026-12-19 04:47",
+   "complete": [
+    {
+     "symbol": "HLMA.L",
+     "name": "Halma",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 301,
+     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "BIOMAR.CO",
+     "name": "BIOMAR GROUP A/S",
+     "maillon": "agriculture",
+     "pays": "Danemark",
+     "source": "radar",
+     "priority": 441
+    },
+    {
+     "symbol": "TRP",
+     "name": "TC ENERGY CORP",
+     "maillon": "transport-hydrocarbures",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 442
+    },
+    {
+     "symbol": "OLED",
+     "name": "UNIVERSAL DISPLAY CORP \\PA\\",
+     "maillon": "composants-instruments",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 443
+    },
+    {
+     "symbol": "TDG",
+     "name": "TransDigm Group INC",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 445
+    },
+    {
+     "symbol": "ECG",
+     "name": "Everus Construction Group, Inc.",
+     "maillon": "construction-ingenierie",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 453
+    },
+    {
+     "symbol": "EL",
+     "name": "ESTEE LAUDER COMPANIES INC",
+     "maillon": "hygiene-beaute",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 454
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-20 01:13",
+   "utc": "2026-12-20 01:13",
+   "complete": [
+    {
+     "symbol": "EXO.AS",
+     "name": "Exor",
+     "maillon": "conglomerats",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 305,
+     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "CWCO",
+     "name": "Consolidated Water Co. Ltd.",
+     "maillon": "gaz-eau",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 455
+    },
+    {
+     "symbol": "ANTO.L",
+     "name": "ANTOFAGASTA PLC",
+     "maillon": "metaux-mines",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 457
+    },
+    {
+     "symbol": "BRG.OL",
+     "name": "BORREGAARD ASA",
+     "maillon": "chimie",
+     "pays": "Norvège",
+     "source": "radar",
+     "priority": 458
+    },
+    {
+     "symbol": "ELE.MC",
+     "name": "ENDESA SA",
+     "maillon": "electricite",
+     "pays": "Espagne",
+     "source": "leader",
+     "priority": 459
+    },
+    {
+     "symbol": "A2A.MI",
+     "name": "A2A ENERGIA S.P.A.",
+     "maillon": "electricite",
+     "pays": "Italie",
+     "source": "radar",
+     "priority": 467
+    },
+    {
+     "symbol": "TELIA.ST",
+     "name": "TELIA COMPANY AB",
+     "maillon": "telecoms",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 468
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-20 04:47",
+   "utc": "2026-12-20 04:47",
+   "complete": [
+    {
+     "symbol": "DIE.BR",
+     "name": "D'IETEREN GROUP",
+     "maillon": "distribution-specialisee",
+     "pays": "Belgique",
+     "source": "leader",
+     "priority": 315,
+     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "HTWS.L",
+     "name": "HELIOS TOWERS PLC",
+     "maillon": "telecoms",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 469
+    },
+    {
+     "symbol": "CHEF",
+     "name": "Chefs' Warehouse, Inc.",
+     "maillon": "distribution-alimentaire",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 470
+    },
+    {
+     "symbol": "GMED",
+     "name": "GLOBUS MEDICAL INC",
+     "maillon": "materiel-medical",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 471
+    },
+    {
+     "symbol": "BALL",
+     "name": "BALL Corp",
+     "maillon": "emballage",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 473
+    },
+    {
+     "symbol": "HG",
+     "name": "Hamilton Insurance Group, Ltd.",
+     "maillon": "assurance",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 481
+    },
+    {
+     "symbol": "PSA",
+     "name": "Public Storage",
+     "maillon": "foncieres",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 482
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-21 01:13",
+   "utc": "2026-12-21 01:13",
+   "complete": [
+    {
+     "symbol": "NOKIA.HE",
+     "name": "Nokia Oyj",
+     "maillon": "equipement-telecom",
+     "pays": "Finlande",
+     "source": "leader",
+     "priority": 316,
+     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "ADEA",
+     "name": "Adeia Inc.",
+     "maillon": "telecoms",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 483
+    },
+    {
+     "symbol": "BALD-B.ST",
+     "name": "Fastighets AB Balder",
+     "maillon": "foncieres",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 485
+    },
+    {
+     "symbol": "CARM.PA",
+     "name": "Carmila",
+     "maillon": "foncieres",
+     "pays": "France",
+     "source": "radar",
+     "priority": 486
+    },
+    {
+     "symbol": "SOI.PA",
+     "name": "SOITEC",
+     "maillon": "semi-equipement",
+     "pays": "France",
+     "source": "leader",
+     "priority": 487
+    },
+    {
+     "symbol": "DSCV.L",
+     "name": "DISCOVERIE GROUP PLC",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 495
+    },
+    {
+     "symbol": "SKA-B.ST",
+     "name": "Skanska AB",
+     "maillon": "construction-ingenierie",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 496
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-21 04:47",
+   "utc": "2026-12-21 04:47",
+   "complete": [
+    {
+     "symbol": "BIM.PA",
+     "name": "bioMérieux",
+     "maillon": "outils-diagnostic",
+     "pays": "France",
+     "source": "leader",
+     "priority": 330,
+     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "WBD.MI",
+     "name": "WEBUILD S.P.A.",
+     "maillon": "construction-ingenierie",
+     "pays": "Italie",
+     "source": "radar",
+     "priority": 497
+    },
+    {
+     "symbol": "HUM",
+     "name": "HUMANA INC",
+     "maillon": "assurance-sante",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 498
+    },
+    {
+     "symbol": "FICO",
+     "name": "FAIR ISAAC CORP",
+     "maillon": "logiciels",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 499
+    },
+    {
+     "symbol": "ENPH",
+     "name": "Enphase Energy, Inc.",
+     "maillon": "renouvelables",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 501
+    },
+    {
+     "symbol": "SOBO",
+     "name": "South Bow Corp",
+     "maillon": "transport-hydrocarbures",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 509
+    },
+    {
+     "symbol": "CPRT",
+     "name": "COPART INC",
+     "maillon": "services-entreprises",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 510
+    }
+   ]
+  }
+ ],
+ "objectif": {
+  "date": "2027-01-07",
+  "complete": 50,
+  "rapide": 300
+ },
+ "realise": {
+  "complete": 15,
+  "rapide": 66
+ },
+ "rythme_7_jours": {
+  "complete": 2.5,
+  "rapide": 11.0
+ },
+ "projection_objectif": {
+  "complete": "2026-12-29",
+  "rapide": "2027-01-06"
+ },
+ "historique": [
+  {
+   "date": "2026-12-09",
+   "complete": 2,
+   "rapide": 12,
+   "cumul_complete": 2,
+   "cumul_rapide": 12
+  },
+  {
+   "date": "2026-12-10",
+   "complete": 2,
+   "rapide": 12,
+   "cumul_complete": 4,
+   "cumul_rapide": 24
+  },
+  {
+   "date": "2026-12-11",
+   "complete": 2,
+   "rapide": 12,
+   "cumul_complete": 6,
+   "cumul_rapide": 36
+  },
+  {
+   "date": "2026-12-12",
+   "complete": 5,
+   "rapide": 6,
+   "cumul_complete": 11,
+   "cumul_rapide": 42
+  },
+  {
+   "date": "2026-12-13",
+   "complete": 2,
+   "rapide": 12,
+   "cumul_complete": 13,
+   "cumul_rapide": 54
+  },
+  {
+   "date": "2026-12-14",
+   "complete": 2,
+   "rapide": 12,
+   "cumul_complete": 15,
+   "cumul_rapide": 66
+  }
+ ],
+ "secteurs": {
+  "alimentation": {
+   "fait": 4,
+   "todo": 68,
+   "complete_fait": 0
+  },
+  "defense": {
+   "fait": 7,
+   "todo": 36,
+   "complete_fait": 0
+  },
+  "electrification": {
+   "fait": 8,
+   "todo": 124,
+   "complete_fait": 2
+  },
+  "energie": {
+   "fait": 7,
+   "todo": 71,
+   "complete_fait": 0
+  },
+  "finance": {
+   "fait": 8,
+   "todo": 95,
+   "complete_fait": 3
+  },
+  "immobilier": {
+   "fait": 3,
+   "todo": 39,
+   "complete_fait": 1
+  },
+  "logiciels": {
+   "fait": 10,
+   "todo": 64,
+   "complete_fait": 4
+  },
+  "luxe": {
+   "fait": 7,
+   "todo": 120,
+   "complete_fait": 1
+  },
+  "mines": {
+   "fait": 4,
+   "todo": 90,
+   "complete_fait": 0
+  },
+  "sante": {
+   "fait": 7,
+   "todo": 82,
+   "complete_fait": 1
+  },
+  "services-publics": {
+   "fait": 5,
+   "todo": 61,
+   "complete_fait": 2
+  },
+  "tech": {
+   "fait": 7,
+   "todo": 63,
+   "complete_fait": 1
+  },
+  "telecoms-medias": {
+   "fait": 4,
+   "todo": 67,
+   "complete_fait": 0
+  }
+ },
+ "controles": [
+  {
+   "date": "2026-12-10",
+   "fichier": "data/controles/2026-12-10.json",
+   "heure": "07:23 UTC (début) – 09:40 UTC environ",
+   "perimetre": "Premier double contrôle (aucun fichier antérieur dans data/controles/) : fiches écrites les 2026-12-09 et 2026-12-10, soit 4 analyses complètes et 21 passes rapides. Chiffres clés relus à la source primaire (10-K, 10-Q, 8-K pièce 99.1 sur sec.gov, sites des sociétés), calculs refaits par script, notes recalculées à partir des pondérations, cohérence avec data/analyses.json, data/queue.json et l'étage 1.",
+   "bilan": {
+    "corrigé": 18,
+    "ok": 6,
+    "à revoir": 1
+   },
+   "taux_erreur": 72.0,
+   "fiches": [
+    {
+     "symbole": "AEP",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 5,
+     "note": "Chiffres clés des comptes tous exacts à la source (10-Q du 30 septembre 2026, annexe 2025, 8-K du 2026-10-28). Deux retouches de texte, aucune note ne change. Étage 1 faux pour AEP : cash-flow libre +3,7 % (le script prend les rachats de centrales au lieu des investissements de construction ; réel −5,7 %) et douze mois arrêtés au 2026-03-31 comme presque tout le maillon électricité."
+    },
+    {
+     "symbole": "LOPE",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 7,
+     "note": "Chiffres clés, calculs, notes et série sur dix ans (2017, 2018, 2021, 2022, 2025 relus) exacts. Part de GCU sur l'exercice 2025 : 89,5 % (10-K 2025), la fiche appliquait le 89,1 % des neuf mois 2026. Deux formulations contraires aux chiffres corrigées. Aucune note ne change. Aucun maillon existant ne convient à une société d'éducation (« services-entreprises » rattaché à « electrification ») : créer un maillon éducation (SIC 8200-8299) serait la vraie correction."
+    },
+    {
+     "symbole": "SPGI",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 4,
+     "note": "Tous les chiffres clés exacts (10-Q du 30 septembre 2026, 8-K du 2026-10-27 et du 2026-02-10, rapport annuel 2025). Une erreur factuelle sur les minoritaires (CME), contredite par la fiche elle-même. Aucune note ne change. Écart avec l'étage 1 (VE/EBIT 19,4 contre 22,6) : l'étage 1 a tort, il mélange l'exercice 2025 avec Mobility et un cumul 2025 retraité sans Mobility, et garde 656 M$ de plus-values."
+    },
+    {
+     "symbole": "AAPL",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 4,
+     "note": "Tous les chiffres clés exacts (10-K de l'exercice clos le 26 septembre 2026). Seule erreur : la date du communiqué de résultats (2 novembre, pas 30 octobre). Aucune note ne change. Étage 1 : la trésorerie ignore 80 Md$ de titres non courants (VE surévaluée de 1,6 %)."
+    },
+    {
+     "symbole": "ADBE",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Chiffres de l'exercice clos le 27 novembre 2026 exacts (8-K du 2026-12-09). Une erreur : la part des abonnements (somme de lignes arrondies). Raison de la promotion reformulée dans la file : Creativity est attendu à plat en 2027, c'est l'ARR total qui est visé à +3 %. Étage 1 : dette d'Adobe sous-évaluée (3 497 contre 6 363 M$ au 28 août)."
+    },
+    {
+     "symbole": "PAYX",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Tous les chiffres clés exacts (10-K 2026, 8-K du 2026-09-23, 10-Q au 31 août 2026) ; dette Paycor à 1,2 fois l'EBITDA confirmée ; 355 980 473 actions au 31 août 2026. Aucun écart avec l'étage 1 au-delà de 10 %."
+    },
+    {
+     "symbole": "WFC",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Tous les chiffres clés exacts (8-K du 2026-10-13, 10-Q du 3e trimestre 2026). Le BPA de JPMorgan au 3e trimestre 2026 (5,57 $), lu via une copie, est confirmé sur sec.gov. Explication de l'écart de PER avec l'étage 1 précisée. Aucune note ne change. Étage 1 : cours / fonds propres et rentabilité des banques calculés actions de préférence comprises."
+    },
+    {
+     "symbole": "A",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 1,
+     "note": "Tous les chiffres de l'exercice clos le 31 octobre 2026 exacts (8-K du 2026-11-23) ; le 4e trimestre est bien pris en compte. Étage 1 : dette sous-estimée de 915 M$ (3 034 contre 3 949 M$ au 31 juillet)."
+    },
+    {
+     "symbole": "ADMA",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Tous les chiffres clés exacts (8-K du 2026-11-04, 10-Q, communiqué 2025). Pas d'effet fiscal exceptionnel dans les douze mois (la reprise de 84,3 M$ est de 2024). PER 16,8 (BPA dilué moyen) contre 15,7 à l'étage 1 (actions actuelles après rachats) : les deux sont justes."
+    },
+    {
+     "symbole": "AROC",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 5,
+     "note": "Chiffres clés exacts. L'EBITDA ajusté de la société (931,5 M$) contient 67,1 M$ d'éléments ponctuels (plus-values de cessions et règlement de taxe) que la fiche retirait du PER mais pas de l'EBITDA : 8,5 fois hors ponctuels au lieu de 7,9, et la décote sur Kodiak (8,7) tombe à environ 3 %. Notes inchangées."
+    },
+    {
+     "symbole": "CP",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Chiffres clés exacts (8-K du 2026-10-28, 10-Q, communiqué 2025). Conversion correcte : cours NYSE en dollars US, taux Banque du Canada du 2026-12-09 (1,4288), PER calculé en dollars canadiens. Retouches de texte seulement. File : pays corrigé en Canada."
+    },
+    {
+     "symbole": "KLIC",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Tous les chiffres de l'exercice clos le 3 octobre 2026 exacts (10-K, 8-K du 2026-11-18). Retouches : nom du directeur général, provision pour créances douteuses confirmée à 0 $. Classement corrigé : équipementier d'assemblage, maillon « semi-equipement » et non « semi-conducteurs » (override ajouté, file corrigée)."
+    },
+    {
+     "symbole": "KMI",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Tous les chiffres clés exacts (8-K du 3e trimestre 2026, communiqué 2025, budget 2027). VE/EBITDA 11,6 (EBITDA ajusté de la société) contre 13,5 à l'étage 1 (EBITDA comptable sans les coentreprises) : expliqué et écrit dans la fiche."
+    },
+    {
+     "symbole": "WAL",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 1,
+     "note": "Chiffres clés exacts (8-K du 2026-10-19 et du 2026-01-26, page de garde du 10-Q, 10-K 2025) : fonds propres tangibles 62,22 $, CET1 10,9 %, dépôts non assurés 29,7 % fin 2025. Précision : le résultat de douze mois de 1 028,4 M$ inclut environ 28 M$ revenant aux minoritaires. Étage 1 : chiffre d'affaires sans signification pour une banque (croissance de 100 % qui alimente le radar à tort)."
+    },
+    {
+     "symbole": "WDC",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 4,
+     "note": "Chiffres clés exacts (8-K du 2026-08-05 et du 2026-10-22, 10-Q au 2 octobre 2026, 10-K 2026). Points « à vérifier » levés : 374 323 269 actions au 15 octobre 2026, amortissements, tirage de la ligne de crédit. PER 24,0 (hors plus-value Sandisk de 5 887 M$) contre 11,8 à l'étage 1 (comptable) : la fiche l'écrit ; le chiffre de l'étage 1 est exact mais trompeur et classe WDC en décote dans le radar à tort."
+    },
+    {
+     "symbole": "AMD",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 1,
+     "note": "Tous les chiffres clés exacts (8-K du 2026-11-03, 10-Q, S-3 du 2026-11-23). La fiche donne les deux PER (93,2 comptable, 64,5 ajusté) en nommant la base. Étage 1 : EBITDA sous-estimé (amortissement des incorporels acquis non capté)."
+    },
+    {
+     "symbole": "BA",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Chiffres clés exacts (8-K du 2026-10-27, 10-Q, communiqué 2025). Retraitement des plus-values refait sur la bonne fenêtre de douze mois ; baisse du titre du 27 octobre chiffrée. Aucune note ne change. PER null justifié : le résultat de douze mois contient 9,6 Md$ de plus-value (Digital Aviation Solutions) ; l'étage 1 affiche 16,8 à tort."
+    },
+    {
+     "symbole": "KDP",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 12,
+     "note": "Chiffres au 30 septembre 2026 exacts, mais ÉVÉNEMENT MANQUÉ : augmentation de capital du 12-16 novembre 2026 (66,7 millions d'actions à 34,50 $, environ 2,25 Md$ nets pour rembourser de la dette). Capitalisation 47,1 → 49,4 Md$, rendement du cash-flow libre 4,9 → 4,7 %, levier pro forma environ 3,8 fois (prospectus) au lieu de 4,1. La valeur d'entreprise et le multiple de 12,4 ne changent pas (la dette devient des fonds propres). Notes non modifiées."
+    },
+    {
+     "symbole": "LYV",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Tous les chiffres clés exacts (8-K du 2026-11-05, 10-Q). Une estimation remplacée par le chiffre publié. VE/EBIT 57,0 contre 52,3 à l'étage 1 : la fiche rajoute les fonds des clients et les minoritaires, elle est la plus juste et l'écrit."
+    },
+    {
+     "symbole": "MRK",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 4,
+     "note": "Tous les chiffres clés exacts (10-K 2025, 10-Q du 3e trimestre 2026). Une incohérence de texte : les trois acquisitions citées font 26,4 Md$ en huit mois, pas 25,3 en treize. PER 15,6 = base retraitée par nous (hors 15,1 Md$ de recherche acquise), écrite dans la fiche ; le 142,6 de l'étage 1 est le PER comptable, juste."
+    },
+    {
+     "symbole": "NSC",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 1,
+     "note": "Tous les chiffres clés et calculs exacts (10-K 2025, 8-K du 2026-10-22). État de la fusion avec Union Pacific conforme (avis du ministère de la Justice attendu le 15 janvier 2027)."
+    },
+    {
+     "symbole": "ORCL",
+     "type": "rapide",
+     "statut": "à revoir",
+     "ecarts": 3,
+     "note": "Chiffres clés exacts (communiqués du 2026-06-10 et du 1er trimestre de l'exercice 2027), mais trois bases de calcul à homogénéiser, non réécrites : dette du 31 août rapportée à l'EBITDA de l'exercice clos en mai (4,4 fois ; environ 3,9 en douze mois glissants, loyers compris) ; capitalisation après l'émission de novembre contre dette nette d'avant (VE/EBIT 16,1 en base homogène au lieu de 16,6) ; PER sur le nombre moyen d'actions (14,9 comptable ; 15,7 sur les 3,11 Md actuelles). Corrigé : date des résultats du 2e trimestre (14 décembre 2026) et dilution sur un an. Étage 1 faux : dette de 7 199 M$ (part courante seule) contre 125 337 M$. Fiche à mettre à jour après le 14 décembre."
+    },
+    {
+     "symbole": "PPG",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Tous les chiffres clés exacts (communiqués, 10-Q du 3e trimestre 2026). Une incohérence de texte. VE/EBIT 14,6 contre 12,0 à l'étage 1 : l'étage 1 a tort (il prend le total des résultats de segment, avant frais du siège)."
+    },
+    {
+     "symbole": "RCL",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 5,
+     "note": "Chiffres clés exacts (8-K et 10-Q du 3e trimestre 2026). Nombre d'actions de la page de garde désormais lu (267,47 millions) : capitalisation 88,4 → 88,2 Md$, aucun multiple ne bouge à l'arrondi. Libellé du taux de remplissage corrigé. VE/EBIT 20,8 contre 18,8 à l'étage 1 : l'étage 1 a tort (dette de 10 138 M$ contre 22 355 M$ au bilan)."
+    },
+    {
+     "symbole": "VLO",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Chiffres clés exacts (8-K et 10-Q du 3e trimestre 2026). Intérêts minoritaires désormais relus : 3 110 M$, non comptés dans la valeur d'entreprise (5,8 fois l'EBIT avec, 5,6 sans). Le haut de cycle est écrit partout dans la fiche. Étage 1 : VE/EBITDA identique au VE/EBIT (amortissements du siège seuls)."
+    }
+   ],
+   "recurrents": [
+    {
+     "erreur": "Champ n.cap de data/analyses.json rempli en Md$ au lieu de Md€ (16 fiches sur 25 : AEP, SPGI, AAPL, A, CP, WDC, AMD, BA, KDP, LYV, MRK, NSC, ORCL, PPG, RCL, VLO)",
+     "occurrences": 1,
+     "consigne": "Dans les passes de nuit : « n.cap = capitalisation en M$ / 1 000 / taux EUR/USD de data/fx.json, arrondi ; écrire le taux dans le calcul “Capitalisation” »."
+    },
+    {
+     "erreur": "Base du PER repris dans n.per non homogène : ajusté ou retraité (AMD 64,5 ; ORCL 11,7 ; MRK 15,6) contre comptable ailleurs (KDP, LYV, WDC retraité de la plus-value)",
+     "occurrences": 1,
+     "consigne": "« n.per = PER comptable sur douze mois (cours / BPA dilué) ; si un élément exceptionnel le rend non représentatif, mettre le PER retraité et ajouter n.per_base = “ajusté” ou “retraité” »."
+    },
+    {
+     "erreur": "Événements postérieurs au dernier 10-Q non recherchés (KDP : augmentation de capital du 16 novembre ; ORCL : émission d'actions comptée dans la capitalisation mais pas dans la dette nette)",
+     "occurrences": 1,
+     "consigne": "« Avant de calculer la capitalisation, lister les 8-K, 424B et S-3 déposés depuis le dernier 10-Q ; capitalisation et dette nette à la même date »."
+    },
+    {
+     "erreur": "Mélange de périodes ou de fenêtres : bilan du dernier trimestre rapporté à l'EBITDA du dernier exercice (ORCL), plus-values de l'exercice entier retirées d'un résultat de douze mois glissants (BA), part de l'exercice calculée avec le taux des neuf mois (LOPE)",
+     "occurrences": 1,
+     "consigne": "« Numérateur et dénominateur d'un ratio sur la même fenêtre de douze mois ; tout retraitement est recalculé sur cette fenêtre »."
+    },
+    {
+     "erreur": "EBITDA ou résultat « ajusté » de la société repris sans lire le rapprochement (AROC : plus-values de cessions dans l'EBITDA ajusté)",
+     "occurrences": 1,
+     "consigne": "« Lire le rapprochement résultat net → EBITDA ajusté ; donner aussi le multiple hors éléments ponctuels »."
+    },
+    {
+     "erreur": "Multiples des scénarios à douze mois qui ne redonnent pas les fourchettes de cours écrites (AEP, SPGI, AAPL)",
+     "occurrences": 1,
+     "consigne": "« Vérifier par script que multiple × bénéfice = cours annoncé dans chaque scénario »."
+    },
+    {
+     "erreur": "Mentions périmées « étage 1 absent / pas de médiane de maillon » (AAPL, SPGI, AMD, PPG, RCL) et points « à vérifier » que la source primaire permettait de lever (pages de garde, amortissements)",
+     "occurrences": 1,
+     "consigne": "« L'étage 1 existe : citer la médiane du maillon de data/sectors.json ; trouver l'adresse du dépôt par recherche web plutôt que la construire (les adresses construites sont refusées) »."
+    },
+    {
+     "erreur": "Rendement à cinq ans pondéré calculé de deux façons (valeur pondérée chez WDC, moyenne pondérée des rendements ailleurs)",
+     "occurrences": 1,
+     "consigne": "« Rendement pondéré = moyenne des rendements annualisés des trois scénarios, pondérée par les probabilités » (à écrire dans methode/04)."
+    },
+    {
+     "erreur": "Pilier 13 ou 15 noté sans donnée de consensus, ou pilier 15 noté 3 malgré une espérance très inférieure à 10 % par an (AMD, MRK, LOPE, AEP)",
+     "occurrences": 1,
+     "consigne": "Jugement : non réécrit. Proposition : barème chiffré du pilier 15 dans le référentiel (par exemple moins de 3 % par an = 2 au plus)."
+    }
+   ],
+   "reste": [],
+   "notes_sur_100": "Les 25 fiches : les trois notes égalent le calcul des pondérations (fiches rapides : six piliers renormalisés, note_methode présent).",
+   "limites": "L'API XBRL data.sec.gov et les adresses construites à la main ont été refusées à WebFetch : relecture faite dans les documents eux-mêmes. Les blocs FICHE du projet claude.ai n'ont été alignés que là où ils reprenaient un passage corrigé. Passe santé du 2026-12-08 (ABT, BDX, MDT, SYK, EL.PA, SHL.DE atteignent qualité ≥ 70 et valorisation ≥ 60 en notes rapides) : antérieure à la fenêtre, non contrôlée ni promue ; à décider par Emile."
+  },
+  {
+   "date": "2026-12-11",
+   "fichier": "data/controles/2026-12-11.json",
+   "heure": "07:23 UTC (début) – 08:20 UTC environ",
+   "perimetre": "Fiches écrites par les passes du 2026-12-11 (01 h 13 et 04 h 47) : 2 analyses complètes (ADBE, PAYX) et 12 passes rapides (GD, AIR, ABNB, YETI, KHC, PLAB, SFD, KGC, FSM, BLBD, CMCSA, CEG). Chiffres clés relus à la source primaire (10-K, 10-Q, 8-K pièce 99.1, 6-K, communiqués et présentations des sociétés) par huit relecteurs indépendants, calculs refaits par script, notes recalculées à partir des pondérations, cohérence avec data/analyses.json, data/queue.json, l'étage 1 et les blocs FICHE du projet claude.ai.",
+   "bilan": {
+    "corrigé": 12,
+    "ok": 2
+   },
+   "taux_erreur": 85.7,
+   "fiches": [
+    {
+     "symbole": "ADBE",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 7,
+     "note": "Relu au communiqué du 2026-12-09 (exercice clos le 27 novembre 2026, donc exercice entier et non douze mois glissants) : compte de résultat, bilan, flux du 4e trimestre, réconciliation, objectifs 2027 (ARR ≈ +3 %) ; au 10-Q au 28 août 2026 : actions (389,2 millions au 18 septembre), flux de neuf mois, géographie, loyers, dette, rachats, Semrush, litiges ; au 10-K de l'exercice 2025 : comptes 2023 à 2025 (trois lignes de la série sur dix ans confirmées), rachats, géographie ; au communiqué de décembre 2025 : objectifs 2026. Tous les calculs sont refaits et tiennent (capitalisation 79 401 M$ soit 73,0 Md€, PER 11,2, VE / EBIT 8,4, rendement du cash-flow libre 12,9 %, ROIC 57,6 %, rendement pondéré à cinq ans +3,6 %, scénarios cohérents avec leurs multiples) ; les notes ne changent pas. Corrections de détail : variation depuis janvier, médiane du maillon, prix des rachats par exercice, et deux événements postérieurs au 10-Q qui manquaient (départ du patron de l'activité créative, rachat de Topaz Labs, déjà dans le bilan de clôture). Non relus : conférence du 2026-12-09 hors chiffres repris dans la transcription de la société, ARR « AI-first » du 3e trimestre, séries 2017 à 2022, objectifs 2024 et 2025, cours du 10 décembre hors étage 1, objectifs de Salesforce et d'Autodesk."
+    },
+    {
+     "symbole": "PAYX",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 8,
+     "note": "Relus à la source : communiqué du 1er trimestre 2027 (8-K pièce 99.1) et 10-Q au 31 août 2026 (page de garde 355 980 473 actions, revenus par métier, résultat, flux, dette, événements postérieurs : rien qui change la capitalisation ou la dette nette), 10-K 2026 (comptes 2024-2026, Paycor, rétention, fonds des clients, impôt, Europe), 10-K 2025, 2023, 2022 et 2020 pour la série longue, DEF 14A 2026, communiqué du 2026-12-08 (2e trimestre le 22 décembre), indice de l'emploi de novembre, communiqué ADP du 2026-10-28. Tous les ratios refaits par script : capitalisation, VE, PER, VE/EBIT, cash-flow libre, dette nette/EBITDA, ROIC, scénarios et rendement pondéré à cinq ans (8,3 %) retombent sur la fiche. Les corrections ne touchent aucune note de pilier : 75 / 62 / 63 et le verdict sont inchangés. Non relus : cours du 2026-12-10 (112,68 $, étage 1 seul ; le pipeline s'arrête au 9 décembre à 115,41 $), covenants (3,5 et 2,0), point clé d'audit, communiqués de dividende du 2026-05-01 et du 2026-10-15, propos de l'appel de juin (synergies de plus de 100 M$), consensus Barchart et Yahoo, flux et bilan complets d'ADP. La valorisation de 63 ne dépasse 60 que par le pilier 13 (3,5), noté sur un consensus de presse ancien (mars et mai 2026) et un objectif Yahoo : confiance plutôt faible que moyenne ; avec un pilier 13 à 3 ou non noté, la note serait de 60."
+    },
+    {
+     "symbole": "GD",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Relus à la source : communiqué du 3e trimestre 2026 (compte de résultat, segments, flux, bilan, carnet de 220 339 M$ dont 111 796 M$ financés), communiqué de l'exercice 2025, 10-Q (270 223 709 actions, enquête, objectif 17,20-17,30 $, échéances, taux d'impôt) et USNI News pour les 76,6 Md$ du 29 juillet 2026 ; tous les chiffres clés et tous les calculs (capitalisation, VE, PER 22,2, VE / EBIT 17,8, cash-flow libre 5 779 M$, 3,9 années de carnet, scénarios) sont confirmés. L'enquête existe bien : elle est décrite dans le 10-Q, qui en donne un périmètre plus large que la fiche (facturation des coûts comprise) ; texte corrigé, sans effet sur les notes. Précision : le PER de 22,2 est sur le BPA dilué, la médiane de dix ans (18,7, exercices 2015 à 2024, capitalisation / résultat net) sur la base de l'étage 1, où GD ressort à 21,9, soit une prime de 17 % plutôt que 19 %. Non relus : 10-K 2025 (part du gouvernement américain en 2025, types de contrat, programmes), chiffres de fin juin 2026, propos de la conférence (Zacks), PER des pairs, communiqué du dividende (1,59 $ d'après des titres de presse)."
+    },
+    {
+     "symbole": "AIR",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 6,
+     "note": "Relus à la source : communiqués de l'exercice 2026 et du 1er trimestre 2027, 10-Q au 31 août 2026 (40 194 211 actions, dette 885,0 M$, trésorerie 104,5 M$, segments, clients, ligne de crédit, MRO Holdings), communiqué d'annonce et présentations de septembre et d'octobre 2026, communiqué des obligations du 2 novembre 2026. Le rachat de 65 % de MRO Holdings est confirmé (valeur d'entreprise 4,0 Md$, 780,8 M$ d'actions à 135 $, placement privé d'environ 230 M$, 1 915 M$ d'obligations, clôture attendue au trimestre finissant en février 2027, levier pro forma d'environ 3,8 fois avec 64 M$ de synergies) ; chiffres des douze mois, PER 21,7 comptable et 19,5 ajusté, VE / EBIT 17,8 confirmés. Corrigé : le nombre d'actions du placement privé était publié (dilution de 19,9 % et non 18,6 %) et la ligne d'extension des hangars aussi. Aucune note de pilier ne change. Non relus : cours quotidiens hors étage 1 (pas de fichier de graphique), opérations de 2024-2025 (Triumph, trains d'atterrissage, augmentation de capital, accord FCPA dont seule l'existence a été vérifiée), intérêts de l'exercice 2026, chiffres des pairs ; rien trouvé sur une clôture anticipée ni sur le 2e trimestre, non publié."
+    },
+    {
+     "symbole": "ABNB",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Relu au 10-Q du 30 septembre 2026, à la lettre aux actionnaires du 3e trimestre 2026 (8-K, pièce 99.1) et à celle du 4e trimestre 2025 : actions de la page de garde, chiffre d'affaires, résultat d'exploitation, résultat net, BPA dilué, flux d'exploitation, investissements, cash-flow libre douze mois (4 904 M$, égal au chiffre publié), rémunération en actions, rachats, trésorerie, placements, dette, fonds des clients (7 420 M$, bien exclus des 10 219 M$ de trésorerie nette ; placements à long terme négligeables), nuitées et places 155,0 millions (+16 %), valeur des réservations 27,7 Md$ (+21 %) : tout concorde, PER 34,5 et scénarios refaits sans écart. Corrections mineures : le verdict cite désormais le rendement du cash-flow libre sur la base commune (4,5 %) avant le chiffre après rémunération en actions (2,9 %) ; un détail de passif (taxes à reverser) ; classement des fonds des clients en financement confirmé. Aucune note ne change. Événements postérieurs au 10-Q : ligne de crédit de 1 Md$ (30 octobre) et autorisation de rachat de 12 Md$ (3 novembre, annoncée le 5), déjà dans la fiche ; rien d'autre trouvé. Non relu : cours du 2026-12-10 (Yahoo inaccessible ; le graphique du dépôt donne 189,58 $ au 2026-12-09), chiffres de Booking et d'Expedia (étage 1), dossiers réglementaires espagnols."
+    },
+    {
+     "symbole": "YETI",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Relu au communiqué du 3e trimestre 2026 (8-K, pièce 99.1), au 10-Q du 3 octobre 2026 et au communiqué de l'exercice 2025 : 72,73 millions d'actions au 5 novembre 2026, ventes, résultat d'exploitation, résultat net, BPA comptable et ajusté, flux, investissements, dette (69,9 M$), trésorerie (73,8 M$), stock, répartition par canal, catégorie et région (États-Unis 78,9 % en 2025), remboursements IEEPA, provision de rappel, objectif 2026 abaissé, exercice de 53 semaines : tout concorde ; PER 14,5, VE/EBIT 10,4, rendement 9,2 % et scénarios refaits sans écart. Corrigé : « rachète 11 % de son capital par an » confondait le montant des rachats rapporté à la capitalisation d'aujourd'hui (10,9 %) et la part des actions réellement retirée (environ 8 %) ; rémunération en actions et amortissements mis sur douze mois ; achats d'incorporels de 2025 relevés. Aucune note ne change. Capitalisation de 2 530 M$ : au-dessus de 2 Md$, pas une petite capitalisation ; maillon « équipement de la maison, loisirs » cohérent (code SIC 3949, articles de sport). Aucun événement postérieur au 10-Q trouvé (ni émission, ni acquisition, ni dette). Non relu : cours du 2026-12-10 (Yahoo inaccessible), 10-K 2025 complet, circulaire, consensus cités."
+    },
+    {
+     "symbole": "KHC",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 3,
+     "note": "Relu à la source : 10-Q du 3e trimestre 2026 sur sec.gov (page de garde 1 183 828 946 actions au 31 octobre 2026, compte de résultat, bilan, flux, dépréciations par marque, 12,8 Md$ de marques à 20 % ou moins de marge et 18,2 Md$ d'écart d'acquisition à moins de 5 %, IRS, dette, pause de la scission), communiqué du 3e trimestre (BPA ajusté 0,53 $ et 1,67 $, objectif 2,07-2,13 $ relevé depuis 2,03-2,09 $, rapprochement du BPA ajusté) et communiqué de l'exercice 2025 sur le site de la société (BPA ajusté 2,60 $, flux 4 462 − 801 = 3 661 M$, EBITDA ajusté 5 755 M$, levier 3,0). Tous les calculs refaits tombent à moins de 1 % de la fiche (capitalisation 29 596 M$ soit 27,2 Md€, VE 45 695 M$, PER ajusté 10,6, VE / EBIT ajusté 10,9, cash-flow libre 11,9 %, dividende 6,4 %, levier 3,1) ; les scénarios redonnent les cours annoncés. Aucun événement postérieur au 10-Q ne change la capitalisation ni la dette (dividende de 0,40 $ payable le 23 décembre 2026 ; cession du café signée le 3 novembre, clôture mi-2027). Non relu à la source primaire : l'inflation « un peu au-dessus de 5 % » pour 2027 (presse seulement, le 10-Q ne donne que la hausse attendue au 4e trimestre 2026), la participation de Berkshire au 30 septembre 2026, la part de Walmart, le rang « deuxième groupe agroalimentaire de marque » (non sourcé, discutable face à PepsiCo et Mondelez), les intérêts minoritaires de 115 M$ (102 M$ lus au bilan hors part rachetable). Attention de lecture : le PER de 10,6 est ajusté, le PER comptable n'existe pas."
+    },
+    {
+     "symbole": "PLAB",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 5,
+     "note": "Relus à la source : communiqué de l'exercice 2026 (8-K pièce 99.1 du 2026-12-09 : compte de résultat, bilan, flux, réconciliation, prévision du 1er trimestre 2027) et 10-Q du 3e trimestre 2026 ; tous les chiffres clés et tous les calculs de la fiche sont confirmés (PER 9,35, VE/EBIT 5,31 avec les minoritaires à leur valeur comptable, 0,86 fois l'actif net, 82,6 % de la trésorerie dans les coentreprises, scénarios cohérents avec le cours). La passe de nuit s'était arrêtée au 10-Q du 2e trimestre et au communiqué : elle ignorait l'action collective du 6 juillet 2026 et les 300-350 M$ d'investissements annoncés pour 2027, ajoutés ici ; les notes des piliers n'ont pas été modifiées, mais le pilier 15 et le texte « changer » supposaient des investissements en baisse. Non relus : 10-K 2025 (clients, pays, immobilisations), proxy, dettes locatives, historique de cours (Yahoo inaccessible ; mouvements du 28 mai et du 9 décembre recoupés par la presse seulement), 10-K 2026 pas encore déposé. Classement : à passer au maillon semi-equipement."
+    },
+    {
+     "symbole": "SFD",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 8,
+     "note": "Relu à la source : communiqué du 3e trimestre 2026 (8-K sur sec.gov : segments, objectif, bilan, flux), communiqué de l'exercice 2025 (site de la société), communiqués du 2e trimestre et du 8 septembre 2026, 10-Q du 3e trimestre 2026 (page de garde, bilan, Nathan's, prêt à terme, Sioux Falls, dividende), début du proxy 2026. L'objectif de 900-1 000 M$ est bien le résultat d'exploitation ajusté de TOUTE la société, abaissé deux fois (1 325-1 475 en mars, 1 225-1 375 en août) : pas de confusion de segments ; 1 336 M$ en 2025, 4,2 % de marge ajustée au 3e trimestre, amont +385 M$ → −25 M$ au milieu, dividende 6,8 %, PER comptable 8,1 et WH Group ≈ 87 % sont confirmés et tous les calculs refaits tombent à moins de 1 % de la fiche. Corrigé : trois événements postérieurs à la clôture du trimestre ou mal lus (refinancement des obligations de février 2027 par un prêt à terme, prix exact de Nathan's, nouveau permis de Sioux Falls), « dette quasi nulle » et une politique de dividende affirmée dans le verdict alors qu'aucune formule n'est publiée. Notes et multiples inchangés. Non relu : tableau de détention du proxy (342 036 069 actions), ventes à Vortex, part de Walmart, coupon des obligations, transcription de la conférence (cheptel, carcasse −35 %), cours du 10 décembre (étage 1 seulement). Étage 1 : trésorerie de 278 M$ au lieu de 1 178 M$ dans us.json, donc VE et dette nette / EBITDA faux."
+    },
+    {
+     "symbole": "KGC",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 4,
+     "note": "Relu dans les communiqués de la société (3e trimestre 2026, exercice 2025, mise à jour du 2026-09-23 sur sec.gov) : ventes, résultat opérationnel, résultat net et ajusté, BPA, flux, investissements, trésorerie 2 638,4 M$, dette 739,2 M$, 1 178 038 135 actions, AISC, objectifs ; tous les ratios refaits (PER 7,0, VE/EBIT 4,6, cash-flow libre 11,8 %) sans écart. Cours de l'or vérifié sur le pipeline (GC=F : plus haute clôture 5 318,4 $ le 2026-01-29, 3 804,7 $ le 2026-12-10) et dans Reuters (record en séance au comptant 5 594,82 $) : la fiche FSM cite la base au comptant, celle-ci les clôtures du contrat à terme, les deux bases sont maintenant écrites dans les deux fiches. La sensibilité « environ 11 fois au cours actuel de l'or » tient (11 à 12 selon qu'on part des neuf mois ou du 3e trimestre ; impôt constaté 30,8 %). Non relus : 40-F (actions fin 2025, auditeur), loyers de 15,0 M$, rattachement de la reprise de dépréciation à Lobo-Marte, coûts attribuables par once (1 086 → 1 396 $), AISC de Newmont et d'Agnico Eagle. Pays : Canada (data/queue.json écrit États-Unis)."
+    },
+    {
+     "symbole": "FSM",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu dans les états financiers du 3e trimestre 2026 (6-K sur sec.gov, pièce 99.1), le rapport de gestion et les communiqués des 2026-02-18, 2026-05-07 et 2026-11-05 : ventes, résultat d'exploitation, résultat part du groupe, BPA 0,36 → 0,25 → 0,16 $, flux d'exploitation, investissements (44,5 et 163,8 M$), trésorerie 443,3 M$, convertibles 172,5 M$ (151,722 actions pour 1 000 $, soit 6,591 $), 295 957 387 actions, AISC et prix réalisés ; tous les ratios refaits sans écart (PER 8,26, VE/EBIT 4,15, cash-flow libre 16,6 %, capitalisation 2 498 M$ soit 2,30 Md€, au-dessus du seuil de 2 Md$). Précisions ajoutées, sans correction de chiffre : place de Toronto, base du cours de l'or (au comptant ici, clôtures du contrat à terme dans la fiche KGC ; les deux sont maintenant écrites), record de l'argent. Deux réserves : les 750 M$ d'investissements de croissance, l'AISC « 8-10 % au-dessus » et la suspension des rachats ne viennent que d'un compte rendu de la conférence, non relus à la source primaire ; le « PER ≈ 11 à l'or actuel » repose sur un coût de 2 100 $ l'once, inférieur à celui du 3e trimestre (≈ 17 fois sur cette base). Non relus : 40-F 2025 (ventes par pays, auditeur), objectifs du 2026-01-15, réserves d'avril 2026, étude de Diamba Sud. Pays : Canada (data/queue.json écrit États-Unis)."
+    },
+    {
+     "symbole": "BLBD",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Relus à la source : communiqué de l'exercice 2026 (8-K pièce 99.1 du 2026-12-02 : compte de résultat, bilan, flux, réconciliations) et 10-K 2026 (page de garde, activité, carnet, Micro Bird, dette, retraite, rachats) ; l'objectif 2027 dans la transcription de la conférence. Tous les chiffres clés et les multiples sont confirmés : gain de 159,7 M$ = réévaluation à la juste valeur des 50 % de Micro Bird déjà détenus, non imposable ; 31 320 676 actions au 27 novembre 2026 plus 2 702 180 échangeables ; PER 4,6 comptable et 8,6 sous-jacent ; EBITDA ajusté 2027 visé à 120-140 M$ contre 252,2 M$ (−48 %) ; marge EBIT moyenne 2017-2026 de 5,0 %. Une seule erreur de calcul (marge nette hors gain), sans effet sur les notes ; le reste est de la précision. Non relus : Schedule 13D (tranches des actions échangeables), proxy, Item 9A (pourcentages d'exclusion de Micro Bird), contrepartie totale de 415,7 M$, historique de cours (Yahoo inaccessible : 58,21 $, 81,50 $ et 83,39 $ non vérifiés)."
+    },
+    {
+     "symbole": "CMCSA",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 7,
+     "note": "Relus à la source : communiqués du 2026-10-22 et du 2026-01-29, 10-Q du 3e trimestre 2026 (page de garde, bilan, flux, impôts payés), annonce du 2026-06-29. Tous les chiffres de douze mois (CA, EBIT, EBITDA ajusté, résultat, BPA, flux, dette, trésorerie, clients) sont exacts, les calculs et les scénarios se recalculent ; la scission de NBCUniversal et Sky « attendue mi-2027 » est bien celle annoncée le 29 juin 2026 (10-Q), distincte de Versant (faite le 2 janvier 2026). Corrigé : le −4,7 % est le revenu du haut débit et non le revenu par client ; le rendement de 18,3 % repose sur douze mois d'impôt payé presque nul (14,8 % avec un impôt normalisé) ; ajout de l'accord ITV et de la charge de restructuration du 4e trimestre. Aucune note ne change. Non relus : proxy 2026, liste des titres de dette, connectivité 19 663 M$, Peacock 48 M, gain Sky Deutschland (68 M$ dans la fiche, 75 M$ d'avantage fiscal dans le communiqué), sources de presse des mouvements de cours."
+    },
+    {
+     "symbole": "CEG",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 8,
+     "note": "Relus à la source : 10-Q du 3e trimestre 2026 (page de garde 351 608 504 actions au 31 octobre, bilan, flux, compte de résultat, note 2 sur Calpine), pièce 99.1 du 8-K du 2026-11-09, communiqués du 2026-02-24 et du 2026-05-11, présentation du 31 mars 2026, communiqué du 2026-11-25 (cession à LS Power). Tous les chiffres clés et les calculs sont exacts ; Calpine (finalisé le 7 janvier 2026) est bien compté à la même date dans les actions, la dette et, pour neuf mois seulement, dans l'EBITDA, ce que la fiche dit. Erreur de lecture corrigée : l'objectif 2029 de 11,40-11,90 $ est celui de la base seule, pas du bénéfice total — l'inquiétude « objectif 2029 sous le BPA 2026 » tombe. Retouches de cours (dates, −34 % depuis janvier, pas cinq ans de cotation). Aucune note modifiée. Non relus : 10-K 2025 (flux 4 237 et investissements 2 949 M$ recoupés avec l'étage 1 seulement ; trésorerie et emprunts fin 2025 lus dans le 10-Q), communiqué du 2e trimestre (2,55 $, vérifié par somme : 10,35 $ sur neuf mois), contrats Google / Amazon, prêt fédéral, parts de PJM, notes de crédit (lues dans la présentation du 1er trimestre)."
+    }
+   ],
+   "recurrents": [
+    {
+     "erreur": "Dernier dépôt trimestriel non lu en entier ou événements postérieurs non recherchés (SFD : refinancement et prix de Nathan's ; PLAB : action collective, 10-Q du 3e trimestre ignoré ; ADBE : départ d'un dirigeant, rachat de Topaz Labs ; CMCSA : accord ITV, restructuration ; AIR : placement privé déclaré « non publié »)",
+     "occurrences": 2,
+     "consigne": "« Ouvrir le DERNIER 10-Q déposé (vérifier sa date dans la liste des dépôts) et lire page de garde, note sur les litiges, événements postérieurs ; puis lister les 8-K déposés depuis. Écrire dans sources la date du dernier dépôt lu. »"
+    },
+    {
+     "erreur": "Base du PER de n.per non homogène : ajusté (KHC 10,6 ; CEG 18,4) ou retraité (BLBD 8,6) contre comptable ailleurs, sans marqueur lisible par le tableau",
+     "occurrences": 2,
+     "consigne": "« n.per = PER comptable sur douze mois ; s'il n'est pas représentatif, mettre le PER retraité et ajouter n.per_base = “ajusté” ou “retraité” » — et faire afficher ce marqueur par le tableau du site."
+    },
+    {
+     "erreur": "Mélange de périodes ou de dates dans un ratio (PAYX : couverture des intérêts ; YETI : rémunération en actions de l'exercice sur un cash-flow de douze mois ; GD : amortissements de l'exercice ; ADBE et CEG : variation depuis janvier ou plus bas au cours de la veille)",
+     "occurrences": 2,
+     "consigne": "« Numérateur et dénominateur sur la même fenêtre de douze mois ; toute variation de cours recalculée au cours de la fiche, pas reprise du pipeline de la veille. »"
+    },
+    {
+     "erreur": "Points laissés « à vérifier » ou « non publiés » alors que le document déjà ouvert les donnait (ABNB, YETI, BLBD, GD, ADBE, AIR)",
+     "occurrences": 2,
+     "consigne": "« Avant d'écrire “à vérifier”, chercher le mot dans les documents déjà cités en sources. »"
+    },
+    {
+     "erreur": "Rendement à cinq ans pondéré calculé par annualisation du cumul pondéré (KGC) au lieu de la moyenne pondérée des rendements annualisés",
+     "occurrences": 2,
+     "consigne": "« Rendement pondéré = moyenne des rendements annualisés des trois scénarios, pondérée par les probabilités » (à écrire dans methode/04)."
+    },
+    {
+     "erreur": "Pilier 13 noté sur des données minces ou anciennes (ADBE, PAYX), avec un effet sur le seuil de promotion (PAYX)",
+     "occurrences": 2,
+     "consigne": "Jugement, non réécrit. Proposition : pilier 13 « non noté » sans consensus daté de moins de trois mois."
+    },
+    {
+     "erreur": "n.cap arrondi à l'entier pour les capitalisations de moins de 10 Md€ (AIR 4, YETI 2, PLAB 1, SFD 7, KGC 21) ; l'unité est maintenant bien l'euro (erreur d'hier disparue)",
+     "occurrences": 1,
+     "consigne": "« n.cap en Md€ avec une décimale sous 25 Md€. »"
+    },
+    {
+     "erreur": "Affirmation du verdict plus forte que les chiffres de la fiche ou tirée d'une hypothèse (SFD : « dette quasi nulle », « le dividende suit le bénéfice » ; YETI : « rachète 11 % de son capital par an » ; ABNB : rendement sur une base propre ; CMCSA : « revenu par client » ; GD : périmètre de l'enquête resserré)",
+     "occurrences": 1,
+     "consigne": "« Chaque chiffre du verdict doit se retrouver tel quel dans calculs, sur la base commune ; aucune hypothèse (“vraisemblablement”) ne devient un fait dans le verdict. »"
+    },
+    {
+     "erreur": "Objectif ou indicateur lu sur la mauvaise base (CEG : objectif 2029 « base » pris pour le total ; PAYX : croissance publiée prise pour organique l'année de Paycor ; KGC : prix du trimestre pris pour la moyenne de douze mois)",
+     "occurrences": 1,
+     "consigne": "« Pour tout objectif de la direction, ouvrir la présentation d'origine et écrire la définition (périmètre, base, année). »"
+    },
+    {
+     "erreur": "Deux fiches du même maillon écrites la même nuit sur des bases différentes sans le dire (KGC et FSM : cours de l'or à terme ou au comptant ; KHC et SFD : ajusté ou comptable, minoritaires)",
+     "occurrences": 1,
+     "consigne": "« Cours d'une matière première = clôture du contrat du pipeline (GC=F…), le dire ; relire la fiche du pair avant de comparer. »"
+    }
+   ],
+   "reste": [],
+   "notes_sur_100": "Les 14 fiches : les trois notes égalent le calcul des pondérations (fiches rapides : six piliers renormalisés, note_methode présent). Aucune correction ne change une note sur 100 ni un verdict de fond.",
+   "limites": "Cours du 2026-12-10 non recoupés (Yahoo inaccessible depuis le shell, pipeline arrêté au 9 décembre) : plausibles, pris dans l'étage 1. Documents lus par WebFetch (extraits). Blocs FICHE du projet claude.ai corrigés pour ADBE, GD, AIR, ABNB, YETI, SFD, KGC, PLAB, CMCSA, CEG ; alignés sans modification pour PAYX, KHC, FSM, BLBD. Séries longues : ADBE 2017-2022 et PAYX 2017 non relues. Rappel d'hier, toujours ouvert : passe santé du 2026-12-08 non contrôlée ni promue ; ORCL « à revoir »."
+  }
+ ],
+ "statut_fiches": {
+  "pas encore contrôlée": 76,
+  "ok": 7,
+  "corrigé": 27,
+  "à revoir": 1
+ },
+ "a_controler": [
+  {
+   "symbole": "ABBN.SW",
+   "date": "2026-12-06",
+   "type": "complète"
+  },
+  {
+   "symbole": "ENR.DE",
+   "date": "2026-12-06",
+   "type": "complète"
+  },
+  {
+   "symbole": "ETN",
+   "date": "2026-12-06",
+   "type": "complète"
+  },
+  {
+   "symbole": "GEV",
+   "date": "2026-12-06",
+   "type": "complète"
+  },
+  {
+   "symbole": "LR.PA",
+   "date": "2026-12-06",
+   "type": "complète"
+  },
+  {
+   "symbole": "NEX.PA",
+   "date": "2026-12-06",
+   "type": "complète"
+  },
+  {
+   "symbole": "PRY.MI",
+   "date": "2026-12-06",
+   "type": "complète"
+  },
+  {
+   "symbole": "SIE.DE",
+   "date": "2026-12-06",
+   "type": "complète"
+  },
+  {
+   "symbole": "SU.PA",
+   "date": "2026-12-06",
+   "type": "complète"
+  },
+  {
+   "symbole": "VRT",
+   "date": "2026-12-06",
+   "type": "complète"
+  },
+  {
+   "symbole": "AMKR",
+   "date": "2026-12-07",
+   "type": "complète"
+  },
+  {
+   "symbole": "AVGO",
+   "date": "2026-12-07",
+   "type": "complète"
+  },
+  {
+   "symbole": "TSM",
+   "date": "2026-12-07",
+   "type": "complète"
+  },
+  {
+   "symbole": "ABT",
+   "date": "2026-12-08",
+   "type": "rapide"
+  },
+  {
+   "symbole": "BDX",
+   "date": "2026-12-08",
+   "type": "rapide"
+  },
+  {
+   "symbole": "BSX",
+   "date": "2026-12-08",
+   "type": "rapide"
+  },
+  {
+   "symbole": "EL.PA",
+   "date": "2026-12-08",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ISRG",
+   "date": "2026-12-08",
+   "type": "complète"
+  },
+  {
+   "symbole": "MDT",
+   "date": "2026-12-08",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SHL.DE",
+   "date": "2026-12-08",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SYK",
+   "date": "2026-12-08",
+   "type": "rapide"
+  },
+  {
+   "symbole": "6702.T",
+   "date": "2026-12-12",
+   "type": "rapide"
+  },
+  {
+   "symbole": "AMZN",
+   "date": "2026-12-12",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ASML.AS",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "AVA",
+   "date": "2026-12-12",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CENX",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "FG",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "GOOGL",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "GRMN",
+   "date": "2026-12-12",
+   "type": "rapide"
+  },
+  {
+   "symbole": "HO.PA",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "IBM",
+   "date": "2026-12-12",
+   "type": "rapide"
+  },
+  {
+   "symbole": "INFQ",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "IONQ",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "IREN",
+   "date": "2026-12-12",
+   "type": "mise à jour"
+  },
+  {
+   "symbole": "LMAT",
+   "date": "2026-12-12",
+   "type": "rapide"
+  },
+  {
+   "symbole": "QBTS",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "QNT",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "QUBT",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "REGN",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "RGTI",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "SBET",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "SNDK",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "VSNT",
+   "date": "2026-12-12",
+   "type": "rapide"
+  },
+  {
+   "symbole": "WFC",
+   "date": "2026-12-12",
+   "type": "complète"
+  },
+  {
+   "symbole": "ALNY",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "AMT",
+   "date": "2026-12-13",
+   "type": "complète"
+  },
+  {
+   "symbole": "BTC-EUR",
+   "date": "2026-12-13",
+   "type": "complète"
+  },
+  {
+   "symbole": "CEG",
+   "date": "2026-12-13",
+   "type": "complète"
+  },
+  {
+   "symbole": "CPT",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CRUS",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ETH-EUR",
+   "date": "2026-12-13",
+   "type": "complète"
+  },
+  {
+   "symbole": "HWM",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "IT",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "MFC",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "MSTR",
+   "date": "2026-12-13",
+   "type": "complète"
+  },
+  {
+   "symbole": "NPB",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "OXY",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "RDDT",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SECZ",
+   "date": "2026-12-13",
+   "type": "complète"
+  },
+  {
+   "symbole": "SOL-EUR",
+   "date": "2026-12-13",
+   "type": "complète"
+  },
+  {
+   "symbole": "TGT",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "XZO",
+   "date": "2026-12-13",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CMI",
+   "date": "2026-12-14",
+   "type": "complète"
+  },
+  {
+   "symbole": "COR",
+   "date": "2026-12-14",
+   "type": "complète"
+  },
+  {
+   "symbole": "CTVA",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CVNA",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "FCFS",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "FTAI",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "FTI",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "GLP",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "HESM",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "INTU",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "NOC",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "PKE",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "RBLX",
+   "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "TECK",
+   "date": "2026-12-14",
+   "type": "rapide"
+  }
+ ],
+ "revues": [
+  {
+   "date": "2026-12-13",
+   "fichier": "data/revues/2026-12-13.md"
+  }
+ ]
+}

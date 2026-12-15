@@ -160,6 +160,13 @@ sources publiques ──> scripts/fetch_*.py ──> data/*.json ──> scripts
   (plateformes en ligne, agences de notation, paiements, crypto…), maillon `crypto` créé, `exclu` et `actions_par_titre` (ADR).
   Nombre d'actions : page de garde, sinon nombre dilué si l'écart dépasse 0,6 à 3 fois ; si le dilué dépasse 50 fois la page de
   garde, c'est une erreur d'échelle du dépôt et la page de garde fait foi.
+- **Suivi des analyses (2026-12-15)** : `scripts/suivi.py` (appelé par `build_site.py`, donc à chaque passe et chaque soir, et par
+  `fundamentals.yml` après la file) écrit `data/suivi/` : `suivi.json` (machine), `Planning des analyses.md` (simulation de la
+  règle de réservation sur les 14 prochaines passes), `Avancement des analyses.md` (objectif, jour par jour, secteurs, revues),
+  `Contrôles et corrections.md` (brief du double contrôle : taux d'erreur par contrôle, fiches corrigées, erreurs récurrentes,
+  fiches pas encore contrôlées). Un fichier n'est réécrit que si son contenu change. Recopié tel quel dans le coffre Cerveau
+  (`20 Patrimoine/Bourse/Invest Outlook/Suivi/`) par le workflow `suivi_cerveau.yml` du dépôt marches-data (toutes les heures,
+  Mac éteint compris) et par la synchro du Mac. On corrige le script, jamais les fichiers.
 - File : `scripts/build_queue.py --rebuild` réordonne les « todo » ; les éléments `emile` et `promotion` ne sont jamais retirés.
 - Secteur santé, maillon MATÉRIEL MÉDICAL : passe du 2026-12-08. Une analyse complète (Intuitive Surgical, ISRG) et sept rapides
   (MDT, SYK, BSX, ABT, BDX, SHL.DE, EL.PA), couche sectorielle `methode/secteurs/sante.md` dans le projet claude.ai. Synthèse dans
