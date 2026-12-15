@@ -15,7 +15,7 @@ Généré le 2026-12-15 01:28 UTC.
 | | Objectif au 07/01/2027 | Réalisé | Reste | Rythme (moyenne 7 derniers jours actifs) | Atteint vers |
 |---|---|---|---|---|---|
 | Complètes | 50 | 15 | 35 | 2,1 / jour | 2027-01-01 |
-| Rapides | 300 | 67 | 233 | 9,6 / jour | 2027-01-09 |
+| Rapides | 300 | 68 | 232 | 9,7 / jour | 2027-01-08 |
 
 Décompte : éléments passés à « fait » dans `data/queue.json` (les analyses faites hors de la file, comme les passes sectorielles d'avant le 8/12, ne sont pas comptées ici).
 
@@ -29,7 +29,7 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | 2026-12-12 | 5 | 6 | 11 | 42 |
 | 2026-12-13 | 2 | 12 | 13 | 54 |
 | 2026-12-14 | 2 | 12 | 15 | 66 |
-| 2026-12-15 | 0 | 1 | 15 | 67 |
+| 2026-12-15 | 0 | 2 | 15 | 68 |
 
 ## Couverture par secteur
 
@@ -43,8 +43,8 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | luxe | 7 | 1 | 119 |
 | sante | 7 | 1 | 80 |
 | tech | 7 | 1 | 62 |
+| alimentation | 5 | 0 | 67 |
 | services-publics | 5 | 2 | 61 |
-| alimentation | 4 | 0 | 67 |
 | immobilier | 4 | 1 | 38 |
 | mines | 4 | 0 | 90 |
 | telecoms-medias | 4 | 0 | 67 |

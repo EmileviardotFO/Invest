@@ -4,8 +4,8 @@
  "file": {
   "total": 1061,
   "todo": 973,
-  "en_cours": 6,
-  "fait": 82,
+  "en_cours": 5,
+  "fait": 83,
   "maj_file": "2026-12-14"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "MFC",
    "name": "MANULIFE FINANCIAL CORP",
    "type": "complete",
-   "started": "2026-12-15T01:14Z"
-  },
-  {
-   "symbol": "MZTI",
-   "name": "MARZETTI CO",
-   "type": "rapide",
    "started": "2026-12-15T01:14Z"
   },
   {
@@ -965,15 +959,15 @@
  },
  "realise": {
   "complete": 15,
-  "rapide": 67
+  "rapide": 68
  },
  "rythme_7_jours": {
   "complete": 2.1,
-  "rapide": 9.6
+  "rapide": 9.7
  },
  "projection_objectif": {
   "complete": "2027-01-01",
-  "rapide": "2027-01-09"
+  "rapide": "2027-01-08"
  },
  "historique": [
   {
@@ -1021,14 +1015,14 @@
   {
    "date": "2026-12-15",
    "complete": 0,
-   "rapide": 1,
+   "rapide": 2,
    "cumul_complete": 15,
-   "cumul_rapide": 67
+   "cumul_rapide": 68
   }
  ],
  "secteurs": {
   "alimentation": {
-   "fait": 4,
+   "fait": 5,
    "todo": 67,
    "complete_fait": 0
   },
@@ -1501,7 +1495,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 77,
+  "pas encore contrôlée": 78,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -1885,6 +1879,11 @@
   {
    "symbole": "TECK",
    "date": "2026-12-14",
+   "type": "rapide"
+  },
+  {
+   "symbole": "MZTI",
+   "date": "2026-12-15",
    "type": "rapide"
   },
   {
