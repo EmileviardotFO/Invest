@@ -1,11 +1,11 @@
 {
- "genere": "2026-12-16 01:14 UTC",
+ "genere": "2026-12-16 01:31 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1063,
   "todo": 961,
-  "en_cours": 7,
-  "fait": 95,
+  "en_cours": 6,
+  "fait": 96,
   "maj_file": "2026-12-16"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "ALNY",
    "name": "ALNYLAM PHARMACEUTICALS, INC.",
    "type": "complete",
-   "started": "2026-12-16"
-  },
-  {
-   "symbol": "ALO.PA",
-   "name": "Alstom",
-   "type": "rapide",
    "started": "2026-12-16"
   },
   {
@@ -971,15 +965,15 @@
  },
  "realise": {
   "complete": 17,
-  "rapide": 78
+  "rapide": 79
  },
  "rythme_7_jours": {
-  "complete": 2.4,
-  "rapide": 11.1
+  "complete": 2.1,
+  "rapide": 9.6
  },
  "projection_objectif": {
-  "complete": "2026-12-30",
-  "rapide": "2027-01-06"
+  "complete": "2027-01-01",
+  "rapide": "2027-01-09"
  },
  "historique": [
   {
@@ -1030,6 +1024,13 @@
    "rapide": 12,
    "cumul_complete": 17,
    "cumul_rapide": 78
+  },
+  {
+   "date": "2026-12-16",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 17,
+   "cumul_rapide": 79
   }
  ],
  "secteurs": {
@@ -1044,7 +1045,7 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 9,
+   "fait": 10,
    "todo": 121,
    "complete_fait": 3
   },
@@ -1507,7 +1508,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 88,
+  "pas encore contrôlée": 89,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -1951,6 +1952,11 @@
   {
    "symbole": "ZEAL.CO",
    "date": "2026-12-15",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ALO.PA",
+   "date": "2026-12-16",
    "type": "rapide"
   }
  ],
