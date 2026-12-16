@@ -8,22 +8,23 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-15 21:46 UTC.
+Généré le 2026-12-16 01:14 UTC.
 
-**File** : 968 à faire · 0 en cours · 95 faites (file mise à jour le 2026-12-15).
+**File** : 961 à faire · 7 en cours · 95 faites (file mise à jour le 2026-12-16).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 16/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : ALNYLAM PHARMACEUTICALS, INC. (ALNY) — pharma · États-Unis · source promotion
-- Rapide : Alstom (ALO.PA) — machines · France · source radar
-- Rapide : Vaisala Oyj (VAIAS.HE) — composants-instruments · Finlande · source leader
-- Rapide : Epiroc Aktiebolag (EPI-A.ST) — machines · Suède · source leader
-- Rapide : Kalmar Oyj (KALMAR.HE) — machines · Finlande · source radar
-- Rapide : GSK PLC (GSK.L) — pharma · Royaume-Uni · source leader
-- Rapide : Anglo American (AAL.L) — metaux-mines · Royaume-Uni · source leader
+- ALNYLAM PHARMACEUTICALS, INC. (ALNY) — complète, commencée 2026-12-16
+- Alstom (ALO.PA) — rapide, commencée 2026-12-16
+- Vaisala Oyj (VAIAS.HE) — rapide, commencée 2026-12-16
+- Epiroc Aktiebolag (EPI-A.ST) — rapide, commencée 2026-12-16
+- Kalmar Oyj (KALMAR.HE) — rapide, commencée 2026-12-16
+- GSK PLC (GSK.L) — rapide, commencée 2026-12-16
+- Anglo American (AAL.L) — rapide, commencée 2026-12-16
+
+## Nuit du 16/12/2026
 
 ### Passe de 04:47
 - **Complète** : INTUIT INC. (INTU) — logiciels · États-Unis · source promotion
@@ -153,4 +154,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Leonardo DRS, Inc. (DRS) — aeronautique-defense · États-Unis · source radar
 - Rapide : Block, Inc. (XYZ) — paiements · États-Unis · source leader
 - Rapide : BUCKLE INC (BKE) — luxe-mode · États-Unis · source radar
+
+## Nuit du 23/12/2026
+
+### Passe de 01:13
+- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- Rapide : VERISIGN INC/CA (VRSN) — services-info · États-Unis · source leader
+- Rapide : CARRIAGE SERVICES INC (CSV) — services-entreprises · États-Unis · source radar · petite capitalisation
+- Rapide : SBM OFFSHORE N.V. (SBMO.AS) — services-petroliers · Pays-Bas · source leader
+- Rapide : AKER SOLUTIONS ASA (AKSO.OL) — services-petroliers · Norvège · source radar · petite capitalisation
+- Rapide : LEONARDO - SOCIETA' PER AZIONI (LDO.MI) — aeronautique-defense · Italie · source leader
+- Rapide : FINCANTIERI S.P.A. (FCT.MI) — aeronautique-defense · Italie · source radar
 

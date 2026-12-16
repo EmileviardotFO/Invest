@@ -1,80 +1,58 @@
 {
- "genere": "2026-12-15 21:46 UTC",
+ "genere": "2026-12-16 01:14 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1063,
-  "todo": 968,
-  "en_cours": 0,
+  "todo": 961,
+  "en_cours": 7,
   "fait": 95,
-  "maj_file": "2026-12-15"
+  "maj_file": "2026-12-16"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-16 01:13",
-   "utc": "2026-12-16 01:13",
-   "complete": [
-    {
-     "symbol": "ALNY",
-     "name": "ALNYLAM PHARMACEUTICALS, INC.",
-     "maillon": "pharma",
-     "pays": "États-Unis",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-13 : qualité 74 et valorisation 70, les plus hautes des trois du maillon Pharmacie notés (MRK 66 / 60, REGN 73 / 63) ; PER 38 à impôt normalisé (8,9 comptable gonflé par 1,9 Md$ d'impôts différés libérés), VE/EBIT 20,8 ; Amvuttra 77 % du CA, prévision abaissée et règle 340B (prix net −28 % en 2027) à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "ALO.PA",
-     "name": "Alstom",
-     "maillon": "machines",
-     "pays": "France",
-     "source": "radar",
-     "priority": 317
-    },
-    {
-     "symbol": "VAIAS.HE",
-     "name": "Vaisala Oyj",
-     "maillon": "composants-instruments",
-     "pays": "Finlande",
-     "source": "leader",
-     "priority": 319
-    },
-    {
-     "symbol": "EPI-A.ST",
-     "name": "Epiroc Aktiebolag",
-     "maillon": "machines",
-     "pays": "Suède",
-     "source": "leader",
-     "priority": 327
-    },
-    {
-     "symbol": "KALMAR.HE",
-     "name": "Kalmar Oyj",
-     "maillon": "machines",
-     "pays": "Finlande",
-     "source": "radar",
-     "priority": 328
-    },
-    {
-     "symbol": "GSK.L",
-     "name": "GSK PLC",
-     "maillon": "pharma",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 329
-    },
-    {
-     "symbol": "AAL.L",
-     "name": "Anglo American",
-     "maillon": "metaux-mines",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 330
-    }
-   ]
+   "symbol": "ALNY",
+   "name": "ALNYLAM PHARMACEUTICALS, INC.",
+   "type": "complete",
+   "started": "2026-12-16"
   },
+  {
+   "symbol": "ALO.PA",
+   "name": "Alstom",
+   "type": "rapide",
+   "started": "2026-12-16"
+  },
+  {
+   "symbol": "VAIAS.HE",
+   "name": "Vaisala Oyj",
+   "type": "rapide",
+   "started": "2026-12-16"
+  },
+  {
+   "symbol": "EPI-A.ST",
+   "name": "Epiroc Aktiebolag",
+   "type": "rapide",
+   "started": "2026-12-16"
+  },
+  {
+   "symbol": "KALMAR.HE",
+   "name": "Kalmar Oyj",
+   "type": "rapide",
+   "started": "2026-12-16"
+  },
+  {
+   "symbol": "GSK.L",
+   "name": "GSK PLC",
+   "type": "rapide",
+   "started": "2026-12-16"
+  },
+  {
+   "symbol": "AAL.L",
+   "name": "Anglo American",
+   "type": "rapide",
+   "started": "2026-12-16"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-16 04:47",
    "utc": "2026-12-16 04:47",
@@ -919,6 +897,71 @@
      "priority": 538
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-23 01:13",
+   "utc": "2026-12-23 01:13",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 347,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "VRSN",
+     "name": "VERISIGN INC/CA",
+     "maillon": "services-info",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 539
+    },
+    {
+     "symbol": "CSV",
+     "name": "CARRIAGE SERVICES INC",
+     "maillon": "services-entreprises",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 540
+    },
+    {
+     "symbol": "SBMO.AS",
+     "name": "SBM OFFSHORE N.V.",
+     "maillon": "services-petroliers",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 542
+    },
+    {
+     "symbol": "AKSO.OL",
+     "name": "AKER SOLUTIONS ASA",
+     "maillon": "services-petroliers",
+     "pays": "Norvège",
+     "source": "radar",
+     "priority": 543
+    },
+    {
+     "symbol": "LDO.MI",
+     "name": "LEONARDO - SOCIETA' PER AZIONI",
+     "maillon": "aeronautique-defense",
+     "pays": "Italie",
+     "source": "leader",
+     "priority": 551
+    },
+    {
+     "symbol": "FCT.MI",
+     "name": "FINCANTIERI S.P.A.",
+     "maillon": "aeronautique-defense",
+     "pays": "Italie",
+     "source": "radar",
+     "priority": 552
+    }
+   ]
   }
  ],
  "objectif": {
@@ -935,8 +978,8 @@
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2026-12-29",
-  "rapide": "2027-01-05"
+  "complete": "2026-12-30",
+  "rapide": "2027-01-06"
  },
  "historique": [
   {
@@ -1002,7 +1045,7 @@
   },
   "electrification": {
    "fait": 9,
-   "todo": 124,
+   "todo": 121,
    "complete_fait": 3
   },
   "energie": {
@@ -1032,12 +1075,12 @@
   },
   "mines": {
    "fait": 4,
-   "todo": 90,
+   "todo": 89,
    "complete_fait": 0
   },
   "sante": {
    "fait": 10,
-   "todo": 79,
+   "todo": 77,
    "complete_fait": 1
   },
   "services-publics": {
@@ -1047,7 +1090,7 @@
   },
   "tech": {
    "fait": 9,
-   "todo": 61,
+   "todo": 60,
    "complete_fait": 1
   },
   "telecoms-medias": {
