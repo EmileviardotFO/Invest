@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 93
+- pas encore contrôlée : 94
 - corrigé : 27
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **93** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **94** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -198,6 +198,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - SPG — rapide, analyse du 2026-12-15
 - YUBICO.ST — rapide, analyse du 2026-12-15
 - ZEAL.CO — rapide, analyse du 2026-12-15
+- AAL.L — rapide, analyse du 2026-12-16
 - ALO.PA — rapide, analyse du 2026-12-16
 - EPI-A.ST — rapide, analyse du 2026-12-16
 - GSK.L — rapide, analyse du 2026-12-16
