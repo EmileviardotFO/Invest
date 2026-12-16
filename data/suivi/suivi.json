@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-16 01:40 UTC",
+ "genere": "2026-12-16 05:12 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1065,
-  "todo": 963,
-  "en_cours": 0,
-  "fait": 102,
+  "todo": 956,
+  "en_cours": 6,
+  "fait": 103,
   "maj_file": "2026-12-16"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-16 04:47",
-   "utc": "2026-12-16 04:47",
-   "complete": [
-    {
-     "symbol": "INTU",
-     "name": "INTUIT INC.",
-     "maillon": "logiciels",
-     "pays": "États-Unis",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-14 : qualité 72 et valorisation 80, les plus hautes des pairs notés du maillon Logiciels (ADBE 70 / 77, XZO 64 / 80, ORCL 46 / 50) ; PER 15,9, VE/EBIT 12,0, cash-flow libre 12,3 % (9,6 % après rémunération en actions), cours −59 % depuis le 2025-12-26 ; vitesse de substitution de TurboTax et Credit Karma par les assistants d'IA à juger sur la saison fiscale 2027"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "CNA.L",
-     "name": "Centrica",
-     "maillon": "gaz-eau",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 332
-    },
-    {
-     "symbol": "PSON.L",
-     "name": "Pearson",
-     "maillon": "medias",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 333
-    },
-    {
-     "symbol": "MRL.MC",
-     "name": "Merlin Properties",
-     "maillon": "foncieres",
-     "pays": "Espagne",
-     "source": "leader",
-     "priority": 341
-    },
-    {
-     "symbol": "TYRES.HE",
-     "name": "Nokian Tyres",
-     "maillon": "equipementiers-auto",
-     "pays": "Finlande",
-     "source": "leader",
-     "priority": 343
-    },
-    {
-     "symbol": "AMBEA.ST",
-     "name": "Ambea AB ( publ )",
-     "maillon": "soins-distribution",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 344
-    },
-    {
-     "symbol": "WTRG",
-     "name": "Essential Utilities, Inc.",
-     "maillon": "gaz-eau",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 345
-    }
-   ]
+   "symbol": "INTU",
+   "name": "INTUIT INC.",
+   "type": "complete",
+   "started": "2026-12-16"
   },
+  {
+   "symbol": "PSON.L",
+   "name": "Pearson",
+   "type": "rapide",
+   "started": "2026-12-16"
+  },
+  {
+   "symbol": "MRL.MC",
+   "name": "Merlin Properties",
+   "type": "rapide",
+   "started": "2026-12-16"
+  },
+  {
+   "symbol": "TYRES.HE",
+   "name": "Nokian Tyres",
+   "type": "rapide",
+   "started": "2026-12-16"
+  },
+  {
+   "symbol": "AMBEA.ST",
+   "name": "Ambea AB ( publ )",
+   "type": "rapide",
+   "started": "2026-12-16"
+  },
+  {
+   "symbol": "WTRG",
+   "name": "Essential Utilities, Inc.",
+   "type": "rapide",
+   "started": "2026-12-16"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-17 01:13",
    "utc": "2026-12-17 01:13",
@@ -919,6 +891,71 @@
      "priority": 552
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-23 04:47",
+   "utc": "2026-12-23 04:47",
+   "complete": [
+    {
+     "symbol": "WKL.AS",
+     "name": "Wolters Kluwer",
+     "maillon": "logiciels",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 342,
+     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "MKS.L",
+     "name": "MARKS AND SPENCER GROUP P.L.C.",
+     "maillon": "grande-distribution",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 553
+    },
+    {
+     "symbol": "CRN.L",
+     "name": "Cairn Homes Public Limited Company",
+     "maillon": "construction-residentielle",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 554
+    },
+    {
+     "symbol": "TTWO",
+     "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
+     "maillon": "medias",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 555
+    },
+    {
+     "symbol": "POST",
+     "name": "Post Holdings, Inc.",
+     "maillon": "agroalimentaire",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 556
+    },
+    {
+     "symbol": "CVE",
+     "name": "CENOVUS ENERGY INC.",
+     "maillon": "exploration-production",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 565
+    },
+    {
+     "symbol": "BCPC",
+     "name": "BALCHEM CORP",
+     "maillon": "chimie",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 566
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,11 +965,11 @@
  },
  "realise": {
   "complete": 18,
-  "rapide": 84
+  "rapide": 85
  },
  "rythme_7_jours": {
   "complete": 2.3,
-  "rapide": 10.3
+  "rapide": 10.4
  },
  "projection_objectif": {
   "complete": "2026-12-30",
@@ -991,9 +1028,9 @@
   {
    "date": "2026-12-16",
    "complete": 1,
-   "rapide": 6,
+   "rapide": 7,
    "cumul_complete": 18,
-   "cumul_rapide": 84
+   "cumul_rapide": 85
   }
  ],
  "secteurs": {
@@ -1024,17 +1061,17 @@
   },
   "immobilier": {
    "fait": 4,
-   "todo": 38,
+   "todo": 37,
    "complete_fait": 1
   },
   "logiciels": {
    "fait": 11,
-   "todo": 63,
+   "todo": 62,
    "complete_fait": 4
   },
   "luxe": {
    "fait": 9,
-   "todo": 118,
+   "todo": 117,
    "complete_fait": 1
   },
   "mines": {
@@ -1044,12 +1081,12 @@
   },
   "sante": {
    "fait": 12,
-   "todo": 77,
+   "todo": 76,
    "complete_fait": 2
   },
   "services-publics": {
-   "fait": 5,
-   "todo": 61,
+   "fait": 6,
+   "todo": 59,
    "complete_fait": 2
   },
   "tech": {
@@ -1059,7 +1096,7 @@
   },
   "telecoms-medias": {
    "fait": 4,
-   "todo": 67,
+   "todo": 66,
    "complete_fait": 0
   }
  },
@@ -1471,7 +1508,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 94,
+  "pas encore contrôlée": 95,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -1924,6 +1961,11 @@
   },
   {
    "symbole": "ALO.PA",
+   "date": "2026-12-16",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CNA.L",
    "date": "2026-12-16",
    "type": "rapide"
   },
