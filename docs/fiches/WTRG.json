@@ -1,0 +1,310 @@
+{
+ "tk": "WTRG",
+ "name": "Essential Utilities, Inc.",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2026-12-16",
+ "type": "rapide",
+ "cours": 46.97,
+ "verdict": "attendre — ce n'est plus une valeur autonome : chaque action doit devenir 0,305 action American Water d'ici fin mars 2027. À 46,97 $, l'écart avec cette parité (47,34 $) n'est que de 0,8 %. Acheter Essential, c'est acheter American Water à 25,5 fois son bénéfice 2026, avec un dividende qui baisserait de 24 % à la fusion et un risque de refus réduit mais pas nul",
+ "notes": {
+  "q": 74,
+  "p": 50,
+  "v": 50,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère déclenché. Refinancement : 670 M$ à moins d'un an, 759 M$ de lignes disponibles au 2026-09-30, dette à taux fixe à 4,14 % ; accès au marché courant pour un service public régulé. Dette de 6,4 fois l'EBITDA : élevée, habituelle dans ce métier. Comptes : pas d'anomalie.",
+ "structurel": "Ni structurel ni passager : le cours suit American Water. Le titre est à 2 % de son plus haut (48,03 $) parce que l'écart de fusion se referme : accords en Pennsylvanie, au Texas et en Caroline du Nord, feu vert du Kentucky, de l'Ohio, de la Virginie et de l'Illinois, puis recommandation favorable des deux juges de Pennsylvanie le 2026-12-14. Côté métier, le bénéfice par action comptable de neuf mois recule (1,53 $ contre 1,73) : 22,5 M$ de frais de fusion, hausse des charges et des intérêts.",
+ "these": "Essential distribue l'eau (Aqua) et le gaz (Peoples, en Pennsylvanie) à des clients captifs, contre un rendement autorisé par les régulateurs. Elle investit bien plus qu'elle n'encaisse (1,7 Md$ en 2026) et finance l'écart par la dette et l'émission d'actions : la croissance de 5 à 7 % par an est achetée avec du capital neuf. La fusion par échange d'actions crée le plus grand distributeur d'eau coté des États-Unis. Pour l'actionnaire d'Essential, la question est simple : vouloir ou non American Water, qui vise +7 à 9 % de bénéfice et de dividende par an.",
+ "histoire": "Essential Utilities, Inc. (ancien nom : Aqua America), siège à Bryn Mawr (Pennsylvanie), CIK 78128, NYSE : WTRG. Achat du gazier Peoples en 2020. Fusion avec American Water Works (AWK) annoncée le 2025-10-27 (à vérifier), approuvée par les actionnaires le 2026-02-10 ; 31 % de l'ensemble pour les actionnaires d'Essential. Délai antitrust expiré le 2026-08-14.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Service indispensable, monopole local",
+    "Deuxième acteur privé de l'eau américaine, promis au premier"
+   ],
+   "contre": [
+    "Gaz de ville : activité moins recherchée, environ un quart des ventes du 3e trimestre",
+    "Tarifs et acquisitions soumis à chaque État"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Concessions exclusives, réseau impossible à dupliquer",
+    "Acquisitions régulières de petits réseaux municipaux"
+   ],
+   "contre": [
+    "Rendement plafonné : Pennsylvanie a fixé 9,95 % pour le gaz, contre 11,25 % demandés",
+    "Opposition locale : Chester Water Authority, comtés du Delaware et de Montgomery"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Revenus réguliers, presque sans lien avec la conjoncture",
+    "53,6 M$ (eau) et 16,9 M$ (gaz) de hausses annuelles obtenues en 2026, avant la décision de décembre"
+   ],
+   "contre": [
+    "Capital très lourd : investissement de 1 098 M$ en neuf mois pour 818 M$ encaissés",
+    "Retard entre l'investissement et la hausse de tarif"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Dette longue à taux fixe (4,14 % en moyenne)"
+   ],
+   "contre": [
+    "Dette nette de 8 691 M$, environ 6,4 fois l'EBITDA, contre 3,8 pour le maillon",
+    "Cash-flow libre de −280 M$ sur neuf mois",
+    "Dilution : environ 2 % par an"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "À la parité de fusion, prix cohérent avec American Water"
+   ],
+   "contre": [
+    "PER 23,5 et VE/EBIT 24,0 contre 19,6 et 18,6 pour le maillon américain",
+    "Écart de fusion de 0,8 % : presque aucune rémunération du risque de refus"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Fusion très probable d'ici fin mars 2027"
+   ],
+   "contre": [
+    "Asymétrie de 0,8 : peu à gagner, environ 20 % à perdre en cas de refus",
+    "Espérance d'environ 5 % par an à 5 ans"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "46,97 $",
+   "Clôture du 2026-12-15, étage 1. American Water : 155,22 $ le même jour."
+  ],
+  [
+   "Parité de fusion",
+   "47,34 $ ; écart +0,8 %",
+   "0,305 × 155,22."
+  ],
+  [
+   "Capitalisation",
+   "13 451 M$ (≈ 12,5 Md€)",
+   "46,97 × 286 376 038 actions au 2026-10-27 (page de garde du 10-Q) ; ÷ 1,0754."
+  ],
+  [
+   "Dette nette",
+   "8 691 M$",
+   "8 030,2 + 530,7 + 139,6 − 9,3 (bilan au 2026-09-30)."
+  ],
+  [
+   "Valeur d'entreprise",
+   "22 142 M$",
+   "13 451 + 8 691."
+  ],
+  [
+   "EBIT et BPA de douze mois",
+   "923,7 M$ ; 2,00 $",
+   "921,0 − 693,9 + 696,6 ; 2,20 − 1,73 + 1,53 (comptable, dilué). Hors frais de fusion, neuf mois à 1,58 $ : environ 2,05 $."
+  ],
+  [
+   "PER (retenu, comptable)",
+   "23,5",
+   "46,97 / 2,00."
+  ],
+  [
+   "VE / EBIT (retenu)",
+   "24,0",
+   "22 142 / 923,7."
+  ],
+  [
+   "Cash-flow libre",
+   "−280 M$ sur neuf mois ; ≈ −2,8 % par an",
+   "818,2 − 1 097,8 = −279,5 ; annualisé −373 / 13 451. L'étage 1 affiche +3,9 % : faux, l'investissement n'y est pas déduit."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "≈ 6,4",
+   "8 691 / 1 367 (EBITDA de douze mois déduit de l'étage 1)."
+  ],
+  [
+   "Dividende avant et après fusion",
+   "1,44 $ (3,1 %) puis 1,09 $",
+   "0,3606 × 4 ; 0,305 × (0,8950 × 4 = 3,58) = 1,09 $, soit −24 %."
+  ],
+  [
+   "PER d'American Water",
+   "25,5 sur 2026 ; 23,6 sur 2027",
+   "155,22 / 6,095 et / 6,58 (milieux des objectifs de la société)."
+  ],
+  [
+   "Rendement attendu à 12 mois",
+   "≈ +4 % dividende compris",
+   "25 % × +15,4 % ; 55 % × +2,6 % ; 20 % × −19,5 % = +1,4 %, + 2,7 %."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 5,3 % par an",
+   "Base American Water (25,3 fois) : +8 %/an et 26 fois → 11,0 % ; +7,5 % et 21 fois → 6,0 % ; +5 % et 16 fois → −1,8 %, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "0,79",
+   "15,4 / 19,5."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Fusion close, taux en baisse : American Water à 27 fois 6,58 $ = 178 $, soit 54,2 $ par action Essential (+15 %)."
+  },
+  {
+   "n": "central",
+   "p": 55,
+   "t": "Fusion close fin mars 2027 : 24 fois, 158 $, soit 48,2 $ (+3 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 20,
+   "t": "Refus d'un État ou conditions trop lourdes : Essential seule à 18 fois 2,10 $ = 37,8 $ (−20 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Ensemble à +8 % par an, 26 fois : ≈ +11 % par an dividende compris."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "+7,5 % par an, 21 fois : ≈ +6 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Régulateurs plus durs, taux plus hauts : +5 % par an, 16 fois : ≈ −2 % par an."
+  }
+ ],
+ "risques": [
+  "Taux d'intérêt longs : effet double, sur la dette et sur le multiple.",
+  "Refus ou conditions en Pennsylvanie, New Jersey, Texas, Caroline du Nord, Californie ou Indiana.",
+  "Dividende par action réduit de 24 % par le jeu de la parité.",
+  "Rendements autorisés en baisse (gaz : 9,95 %).",
+  "Traitement des polluants PFAS et procès liés."
+ ],
+ "changer": "Plus positif : American Water sous 20 fois son bénéfice 2027 (environ 132 $, soit 40 $ par action Essential) avec fusion close. Plus négatif : vote défavorable en Pennsylvanie ; échéance repoussée au-delà du 2027-04-26 ; écart de parité au-dessus de 5 %.",
+ "faits": [
+  {
+   "d": "2026-02-10",
+   "t": "Vote favorable des actionnaires des deux sociétés."
+  },
+  {
+   "d": "2026-02-25",
+   "t": "Exercice 2025 : BPA 2,20 $, résultat net 616,4 M$."
+  },
+  {
+   "d": "2026-08-14",
+   "t": "Fin du délai antitrust fédéral."
+  },
+  {
+   "d": "2026-11-03",
+   "t": "3e trimestre : CA 508,3 M$ (+6,6 %), BPA 0,36 $ (0,33) ; clôture de la fusion attendue d'ici fin mars 2027."
+  },
+  {
+   "d": "2026-12-03",
+   "t": "Pennsylvanie accorde à Peoples +7,17 % (environ 85 M$ par an) contre 164 M$ demandés."
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Deux juges administratifs de Pennsylvanie recommandent d'approuver la fusion, avec 82 M$ de crédits aux clients."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2026-12-28",
+   "t": "Fin des réponses aux objections en Pennsylvanie, avant le vote de la commission"
+  },
+  {
+   "d": "2027-03-31",
+   "t": "Clôture visée de la fusion"
+  },
+  {
+   "d": "2027-04-26",
+   "t": "Date limite du contrat, prolongeable deux fois de trois mois"
+  }
+ ],
+ "niveaux": "46,97 $ au 2026-12-15 ; plus haut de 52 semaines 48,03 $. Repères : parité 47,34 $ ; valeur seule, 18 fois 2,10 $ = 37,8 $.",
+ "dividende": "0,3606 $ par trimestre (+5,3 % en 2026), 3,1 %, environ 72 % du bénéfice, non couvert par le cash-flow libre. Après la fusion, environ 1,09 $ par action actuelle, avec une hausse visée de 7 à 9 % par an.",
+ "acces": "NYSE, en dollars. Société américaine : non éligible au PEA. Retenue à la source américaine de 15 % avec le formulaire W-8BEN. Traitement fiscal français de l'échange d'actions : à vérifier. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "taux longs américains": -2,
+  "décisions des régulateurs": 2,
+  "fusion avec American Water": 2,
+  "météo (gaz)": 1,
+  "inflation des coûts de construction": -1,
+  "normes PFAS": -1,
+  "dollar": 1
+ },
+ "liens": [
+  [
+   "AWK",
+   "acquéreur (American Water Works)"
+  ],
+  [
+   "AWR",
+   "comparable (American States Water)"
+  ],
+  [
+   "CWT",
+   "comparable (ex-California Water Service)"
+  ],
+  [
+   "SVT.L",
+   "comparable britannique (Severn Trent)"
+  ]
+ ],
+ "averifier": [
+  "Vote de la commission de Pennsylvanie et des États restants (New Jersey, Texas, Caroline du Nord, Californie, Indiana).",
+  "Flux d'exploitation de l'exercice 2025 complet, pour un cash-flow libre sur douze mois.",
+  "Amortissements de douze mois (EBITDA repris de l'étage 1).",
+  "Indemnités de rupture de la fusion.",
+  "Suite de l'achat de DELCORA (276,5 M$, en procès)."
+ ],
+ "sources": [
+  "Essential Utilities, 10-Q au 2026-09-30 (sec.gov, 000007812826000080) et communiqué du 2026-11-03",
+  "Essential Utilities, résultats 2025 (Business Wire, 2026-02-25) ; vote du 2026-02-10 (8-K)",
+  "American Water, résultats du 3e trimestre 2026 (fin octobre 2026)",
+  "Smart Water Magazine, novembre et 2026-12-15 (autorisations, parité) ; MLex",
+  "DM News, 2026-12-13, d'après la commission de Pennsylvanie (tarif du gaz)",
+  "Étage 1 : us.json, sectors.json (2026-12-15)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 4×16 + 2,5×12) / 56 = 74 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 2,5 = 50. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Aucune couche « services publics » : méthode générale. Scénarios construits sur American Water multipliée par 0,305. Étage 1 à corriger pour WTRG : cash-flow libre calculé sans l'investissement (série vide depuis 2019)."
+}
