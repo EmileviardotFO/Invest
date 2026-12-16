@@ -37,7 +37,7 @@ def bloc(tk):
     a("liens: " + " ; ".join(f"{t} ({r})" for t, r in F['liens']))
     a("averifier: " + " ; ".join(F['averifier']))
     a("sources: " + " ; ".join(F['sources']))
-    a("depuis_la_derniere_fiche: " + F.get('depuis', 'première fiche complète'))
+    a("depuis_la_derniere_fiche: " + (F.get('depuis_la_derniere_fiche') or F.get('depuis') or 'première fiche'))
     a("=== FIN ===")
     return "\n".join(L)
 if __name__ == '__main__':
