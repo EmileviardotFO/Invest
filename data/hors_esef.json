@@ -1,4 +1,4 @@
-{"updated": "2026-12-15", "note": "Sociétés européennes classées à la main sans ratios calculés à partir des rapports ESEF, et pourquoi. Pour en couvrir une à la main : déposer son rapport annuel au format xBRL-JSON (ou le paquet ESEF .zip) dans data/manuel/<SYMBOLE>/ ; le champ manuel liste ce qui y a été trouvé. Lecture automatique des dépôts manuels : pas encore écrite (aucun dépôt à ce jour).","rows":[
+{"updated": "2026-12-16", "note": "Sociétés européennes classées à la main sans ratios calculés à partir des rapports ESEF, et pourquoi. Pour en couvrir une à la main : déposer son rapport annuel au format xBRL-JSON (ou le paquet ESEF .zip) dans data/manuel/<SYMBOLE>/ ; le champ manuel liste ce qui y a été trouvé. Lecture automatique des dépôts manuels : pas encore écrite (aucun dépôt à ce jour).","rows":[
 {"tk": "AI.PA", "nom": "Air Liquide", "pays": "France", "maillon": "chimie", "raison": "aucun dépôt ESEF relié à ce symbole (société absente de filings.xbrl.org ou nom trop différent)"},
 {"tk": "KER.PA", "nom": "Kering", "pays": "France", "maillon": "luxe-mode", "raison": "dernier rapport ESEF disponible : exercice clos le 2023-12-31 (plus récent absent de filings.xbrl.org ou illisible) ; écartée pour ne pas publier de ratio périmé"},
 {"tk": "AM.PA", "nom": "Dassault Aviation", "pays": "France", "maillon": "aeronautique-defense", "raison": "aucun dépôt ESEF relié à ce symbole (société absente de filings.xbrl.org ou nom trop différent)"},
@@ -14,6 +14,7 @@
 {"tk": "TRI.PA", "nom": "Trigano", "pays": "France", "maillon": "maison-equipement", "raison": "aucun dépôt ESEF relié à ce symbole (société absente de filings.xbrl.org ou nom trop différent)"},
 {"tk": "VIRP.PA", "nom": "Virbac", "pays": "France", "maillon": "pharma", "raison": "aucun dépôt ESEF relié à ce symbole (société absente de filings.xbrl.org ou nom trop différent)"},
 {"tk": "DEC.PA", "nom": "JCDecaux", "pays": "France", "maillon": "medias", "raison": "dernier rapport ESEF disponible : exercice clos le 2021-12-31 (plus récent absent de filings.xbrl.org ou illisible) ; écartée pour ne pas publier de ratio périmé"},
+{"tk": "NXI.PA", "nom": "Nexity", "pays": "France", "maillon": "construction-residentielle", "raison": "capitalisation calculée 294 M$ < 300 M$"},
 {"tk": "ELIOR.PA", "nom": "Elior", "pays": "France", "maillon": "restauration", "raison": "petite capitalisation trop peu échangée (moins de 1 M$ par jour)"},
 {"tk": "SCHP.PA", "nom": "Séché Environnement", "pays": "France", "maillon": "dechets-environnement", "raison": "petite capitalisation trop peu échangée (moins de 1 M$ par jour)"},
 {"tk": "FNAC.PA", "nom": "Fnac Darty", "pays": "France", "maillon": "distribution-specialisee", "raison": "petite capitalisation trop peu échangée (moins de 1 M$ par jour)"},
@@ -77,7 +78,7 @@
 {"tk": "FLS.CO", "nom": "FLSmidth", "pays": "Danemark", "maillon": "machines", "raison": "dernier rapport ESEF disponible : exercice clos le 2022-12-31 (plus récent absent de filings.xbrl.org ou illisible) ; écartée pour ne pas publier de ratio périmé"},
 {"tk": "SYDB.CO", "nom": "Sydbank", "pays": "Danemark", "maillon": "banques", "raison": "cours Yahoo introuvable"},
 {"tk": "SCHO.CO", "nom": "Schouw", "pays": "Danemark", "maillon": "conglomerats", "raison": "dépôts trouvés mais comptes illisibles ou moins de 2 exercices (ou rapports pas encore téléchargés)"},
-{"tk": "GSF.OL", "nom": "Grieg Seafood", "pays": "Norvège", "maillon": "agriculture", "raison": "capitalisation calculée 229 M$ < 300 M$"},
+{"tk": "GSF.OL", "nom": "Grieg Seafood", "pays": "Norvège", "maillon": "agriculture", "raison": "capitalisation calculée 226 M$ < 300 M$"},
 {"tk": "TOM.OL", "nom": "Tomra", "pays": "Norvège", "maillon": "machines", "raison": "dernier rapport ESEF disponible : exercice clos le 2023-12-31 (plus récent absent de filings.xbrl.org ou illisible) ; écartée pour ne pas publier de ratio périmé"},
 {"tk": "SCHA.OL", "nom": "Schibsted", "pays": "Norvège", "maillon": "medias", "raison": "aucun dépôt ESEF relié à ce symbole (société absente de filings.xbrl.org ou nom trop différent)"},
 {"tk": "BWO.OL", "nom": "BW Offshore", "pays": "Norvège", "maillon": "services-petroliers", "raison": "petite capitalisation trop peu échangée (moins de 1 M$ par jour)"},
