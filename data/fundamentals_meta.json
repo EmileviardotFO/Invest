@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "parametres": {
   "MIN_MCAP": 300000000.0,
   "REF_MCAP": 2000000000.0,
@@ -178,17 +178,17 @@
    "Revenues": 1666,
    "RevenuesNetOfInterestExpense": 14,
    "Revenue": 343,
-   "RevenueFromContractWithCustomerIncludingAssessedTax": 302,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 303,
    "RevenueFromContractsWithCustomers": 73,
    "SalesRevenueGoodsNet": 2,
    "SalesRevenueNet": 5
   },
   "mb": {
-   "GrossProfit": 2431
+   "GrossProfit": 2432
   },
   "cogs": {
    "CostOfGoodsAndServicesSold": 1489,
-   "CostOfRevenue": 1243,
+   "CostOfRevenue": 1244,
    "CostOfSales": 304,
    "CostOfGoodsSold": 65
   },
@@ -197,31 +197,31 @@
    "ProfitLossFromOperatingActivities": 359
   },
   "rn": {
-   "NetIncomeLoss": 4064,
+   "NetIncomeLoss": 4065,
    "ProfitLoss": 254,
    "ProfitLossAttributableToOwnersOfParent": 292,
    "NetIncomeLossAvailableToCommonStockholdersBasic": 190
   },
   "da": {
-   "DepreciationDepletionAndAmortization": 2459,
+   "DepreciationDepletionAndAmortization": 2461,
    "DepreciationAmortizationAndAccretionNet": 199,
-   "DepreciationAndAmortization": 953,
+   "DepreciationAndAmortization": 952,
    "DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 30,
    "DepreciationAndAmortisationExpense": 263
   },
   "dep": {
-   "Depreciation": 3244
+   "Depreciation": 3245
   },
   "amort": {
-   "AmortizationOfIntangibleAssets": 3051
+   "AmortizationOfIntangibleAssets": 3052
   },
   "cfo": {
-   "NetCashProvidedByUsedInOperatingActivities": 4253,
+   "NetCashProvidedByUsedInOperatingActivities": 4254,
    "CashFlowsFromUsedInOperatingActivities": 452,
    "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": 81
   },
   "capex": {
-   "PaymentsToAcquirePropertyPlantAndEquipment": 3438,
+   "PaymentsToAcquirePropertyPlantAndEquipment": 3439,
    "PaymentsToAcquireProductiveAssets": 481,
    "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": 393
   },
@@ -231,20 +231,20 @@
    "DividendsPaidClassifiedAsFinancingActivities": 195
   },
   "rachats": {
-   "PaymentsForRepurchaseOfCommonStock": 2809,
+   "PaymentsForRepurchaseOfCommonStock": 2810,
    "PaymentsToAcquireOrRedeemEntitysShares": 188
   },
   "sbc": {
-   "ShareBasedCompensation": 3728,
+   "ShareBasedCompensation": 3729,
    "AllocatedShareBasedCompensationExpense": 362,
    "AdjustmentsForSharebasedPayments": 323
   },
   "tax": {
-   "IncomeTaxExpenseBenefit": 4142,
+   "IncomeTaxExpenseBenefit": 4143,
    "IncomeTaxExpenseContinuingOperations": 441
   },
   "pretax": {
-   "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": 3731,
+   "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": 3732,
    "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments": 271,
    "ProfitLossBeforeTax": 438
   }
@@ -2717,12 +2717,6 @@
    ]
   ],
   [
-   "FEIM",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "AIP",
    [
     "dette introuvable : balise à vérifier"
@@ -3597,7 +3591,7 @@
  "par_secteur": {
   "tech": 172,
   "logiciels": 196,
-  "luxe": 262,
+  "luxe": 263,
   "sante": 404,
   "finance": 422,
   "alimentation": 65,
@@ -3613,11 +3607,11 @@
  "journal": [
   "Téléchargé company_tickers_exchange.json (1 Mo)",
   "6018 déposants cotés sur CBOE, NYSE, Nasdaq",
-  "Téléchargé submissions.zip (1585 Mo)",
-  "5217 déposants avec 10-K, 10-Q ou 20-F",
+  "Téléchargé submissions.zip (1586 Mo)",
+  "5218 déposants avec 10-K, 10-Q ou 20-F",
   "Téléchargé companyfacts.zip (1432 Mo)",
-  "4810 sociétés avec au moins 3 exercices (342 s)",
-  "Cours trouvés : 4809 sur 4810",
-  "Univers (capitalisation ≥ 300 M$) : 2523 sociétés"
+  "4811 sociétés avec au moins 3 exercices (256 s)",
+  "Cours trouvés : 4811 sur 4811",
+  "Univers (capitalisation ≥ 300 M$) : 2524 sociétés"
  ]
 }
