@@ -8,7 +8,7 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-16 05:14 UTC.
+Généré le 2026-12-16 13:33 UTC.
 
 ## Objectif
 
@@ -36,10 +36,10 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 
 | Secteur | Faites | dont complètes | À faire |
 |---|---|---|---|
-| sante | 13 | 2 | 76 |
-| electrification | 12 | 3 | 122 |
+| sante | 13 | 2 | 77 |
+| electrification | 12 | 3 | 123 |
 | logiciels | 12 | 5 | 62 |
-| finance | 11 | 4 | 93 |
+| finance | 11 | 4 | 94 |
 | luxe | 10 | 1 | 117 |
 | tech | 10 | 1 | 61 |
 | defense | 7 | 0 | 36 |
