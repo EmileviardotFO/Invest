@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 98
+- pas encore contrôlée : 99
 - corrigé : 27
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **98** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **99** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -200,6 +200,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - AAL.L — rapide, analyse du 2026-12-16
 - ALNY — complète, analyse du 2026-12-16
 - ALO.PA — rapide, analyse du 2026-12-16
+- AMBEA.ST — rapide, analyse du 2026-12-16
 - CNA.L — rapide, analyse du 2026-12-16
 - EPI-A.ST — rapide, analyse du 2026-12-16
 - GSK.L — rapide, analyse du 2026-12-16
