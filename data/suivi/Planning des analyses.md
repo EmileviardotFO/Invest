@@ -10,14 +10,13 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-16 01:31 UTC.
 
-**File** : 961 à faire · 5 en cours · 97 faites (file mise à jour le 2026-12-16).
+**File** : 961 à faire · 4 en cours · 98 faites (file mise à jour le 2026-12-16).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - ALNYLAM PHARMACEUTICALS, INC. (ALNY) — complète, commencée 2026-12-16
-- Vaisala Oyj (VAIAS.HE) — rapide, commencée 2026-12-16
 - Epiroc Aktiebolag (EPI-A.ST) — rapide, commencée 2026-12-16
 - GSK PLC (GSK.L) — rapide, commencée 2026-12-16
 - Anglo American (AAL.L) — rapide, commencée 2026-12-16
