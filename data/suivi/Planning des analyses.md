@@ -8,16 +8,15 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-16 01:31 UTC.
+Généré le 2026-12-16 01:32 UTC.
 
-**File** : 961 à faire · 3 en cours · 99 faites (file mise à jour le 2026-12-16).
+**File** : 961 à faire · 2 en cours · 100 faites (file mise à jour le 2026-12-16).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - ALNYLAM PHARMACEUTICALS, INC. (ALNY) — complète, commencée 2026-12-16
-- GSK PLC (GSK.L) — rapide, commencée 2026-12-16
 - Anglo American (AAL.L) — rapide, commencée 2026-12-16
 
 ## Nuit du 16/12/2026

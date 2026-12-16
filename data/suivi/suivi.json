@@ -1,11 +1,11 @@
 {
- "genere": "2026-12-16 01:31 UTC",
+ "genere": "2026-12-16 01:32 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1063,
   "todo": 961,
-  "en_cours": 3,
-  "fait": 99,
+  "en_cours": 2,
+  "fait": 100,
   "maj_file": "2026-12-16"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "ALNY",
    "name": "ALNYLAM PHARMACEUTICALS, INC.",
    "type": "complete",
-   "started": "2026-12-16"
-  },
-  {
-   "symbol": "GSK.L",
-   "name": "GSK PLC",
-   "type": "rapide",
    "started": "2026-12-16"
   },
   {
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 17,
-  "rapide": 82
+  "rapide": 83
  },
  "rythme_7_jours": {
   "complete": 2.1,
-  "rapide": 10.0
+  "rapide": 10.1
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1010,9 +1004,9 @@
   {
    "date": "2026-12-16",
    "complete": 0,
-   "rapide": 4,
+   "rapide": 5,
    "cumul_complete": 17,
-   "cumul_rapide": 82
+   "cumul_rapide": 83
   }
  ],
  "secteurs": {
@@ -1062,7 +1056,7 @@
    "complete_fait": 0
   },
   "sante": {
-   "fait": 10,
+   "fait": 11,
    "todo": 77,
    "complete_fait": 1
   },
@@ -1490,7 +1484,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 92,
+  "pas encore contrôlée": 93,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -1943,6 +1937,11 @@
   },
   {
    "symbole": "EPI-A.ST",
+   "date": "2026-12-16",
+   "type": "rapide"
+  },
+  {
+   "symbole": "GSK.L",
    "date": "2026-12-16",
    "type": "rapide"
   },
