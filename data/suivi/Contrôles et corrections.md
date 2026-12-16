@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 96
+- pas encore contrôlée : 97
 - corrigé : 27
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **96** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **97** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -204,6 +204,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - EPI-A.ST — rapide, analyse du 2026-12-16
 - GSK.L — rapide, analyse du 2026-12-16
 - KALMAR.HE — rapide, analyse du 2026-12-16
+- MRL.MC — rapide, analyse du 2026-12-16
 - PSON.L — rapide, analyse du 2026-12-16
 - VAIAS.HE — rapide, analyse du 2026-12-16
 
