@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-16 13:33 UTC",
+ "genere": "2026-12-17 01:27 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1068,
-  "todo": 959,
-  "en_cours": 0,
-  "fait": 109,
+  "todo": 952,
+  "en_cours": 6,
+  "fait": 110,
   "maj_file": "2026-12-16"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-17 01:13",
-   "utc": "2026-12-17 01:13",
-   "complete": [
-    {
-     "symbol": "FTI",
-     "name": "TechnipFMC plc",
-     "maillon": "services-petroliers",
-     "pays": "États-Unis",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-14 : qualité 76 et valorisation 60, seuils de repli (70 / 60) faute de pair noté dans le maillon Services pétroliers ; PER ajusté 17,6, VE/EBIT 12,3, cash-flow libre 7,1 %, trésorerie nette ; marge au plus haut de dix ans et commandes Subsea en recul (commandes / facturation 0,8 au 3e trimestre) : durée du cycle offshore à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "STOR-B.ST",
-     "name": "Storskogen",
-     "maillon": "conglomerats",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 331
-    },
-    {
-     "symbol": "CVSG.L",
-     "name": "CVS GROUP PLC",
-     "maillon": "soins-distribution",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 342
-    },
-    {
-     "symbol": "III.L",
-     "name": "3i Group",
-     "maillon": "gestion-actifs",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 346
-    },
-    {
-     "symbol": "ERO",
-     "name": "Ero Copper Corp.",
-     "maillon": "metaux-mines",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 356
-    },
-    {
-     "symbol": "BE",
-     "name": "Bloom Energy Corp",
-     "maillon": "equipement-electrique",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 358
-    },
-    {
-     "symbol": "MGEE",
-     "name": "MGE ENERGY INC",
-     "maillon": "electricite",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 359
-    }
-   ]
+   "symbol": "FTI",
+   "name": "TechnipFMC plc",
+   "type": "complete",
+   "started": "2026-12-17"
   },
+  {
+   "symbol": "CVSG.L",
+   "name": "CVS GROUP PLC",
+   "type": "rapide",
+   "started": "2026-12-17"
+  },
+  {
+   "symbol": "III.L",
+   "name": "3i Group",
+   "type": "rapide",
+   "started": "2026-12-17"
+  },
+  {
+   "symbol": "ERO",
+   "name": "Ero Copper Corp.",
+   "type": "rapide",
+   "started": "2026-12-17"
+  },
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy Corp",
+   "type": "rapide",
+   "started": "2026-12-17"
+  },
+  {
+   "symbol": "MGEE",
+   "name": "MGE ENERGY INC",
+   "type": "rapide",
+   "started": "2026-12-17"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-17 04:47",
    "utc": "2026-12-17 04:47",
@@ -919,6 +891,71 @@
      "priority": 565
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-24 01:13",
+   "utc": "2026-12-24 01:13",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 357,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "POST",
+     "name": "Post Holdings, Inc.",
+     "maillon": "agroalimentaire",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 566
+    },
+    {
+     "symbol": "CVE",
+     "name": "CENOVUS ENERGY INC.",
+     "maillon": "exploration-production",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 568
+    },
+    {
+     "symbol": "BCPC",
+     "name": "BALCHEM CORP",
+     "maillon": "chimie",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 569
+    },
+    {
+     "symbol": "HEI",
+     "name": "HEICO CORP",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 570
+    },
+    {
+     "symbol": "USNA",
+     "name": "USANA HEALTH SCIENCES INC",
+     "maillon": "pharma",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 571
+    },
+    {
+     "symbol": "MICC.AS",
+     "name": "The Magnum Ice Cream Company N.V.",
+     "maillon": "agroalimentaire",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 580
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 19,
-  "rapide": 90
+  "rapide": 91
  },
  "rythme_7_jours": {
-  "complete": 2.4,
-  "rapide": 11.1
+  "complete": 2.1,
+  "rapide": 9.6
  },
  "projection_objectif": {
-  "complete": "2026-12-29",
-  "rapide": "2027-01-04"
+  "complete": "2027-01-01",
+  "rapide": "2027-01-08"
  },
  "historique": [
   {
@@ -994,6 +1031,13 @@
    "rapide": 12,
    "cumul_complete": 19,
    "cumul_rapide": 90
+  },
+  {
+   "date": "2026-12-17",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 19,
+   "cumul_rapide": 91
   }
  ],
  "secteurs": {
@@ -1008,18 +1052,18 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 12,
-   "todo": 123,
+   "fait": 13,
+   "todo": 121,
    "complete_fait": 3
   },
   "energie": {
    "fait": 7,
-   "todo": 71,
+   "todo": 70,
    "complete_fait": 0
   },
   "finance": {
    "fait": 11,
-   "todo": 94,
+   "todo": 93,
    "complete_fait": 4
   },
   "immobilier": {
@@ -1039,17 +1083,17 @@
   },
   "mines": {
    "fait": 5,
-   "todo": 89,
+   "todo": 88,
    "complete_fait": 0
   },
   "sante": {
    "fait": 13,
-   "todo": 77,
+   "todo": 76,
    "complete_fait": 2
   },
   "services-publics": {
    "fait": 7,
-   "todo": 59,
+   "todo": 58,
    "complete_fait": 2
   },
   "tech": {
@@ -1471,7 +1515,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 100,
+  "pas encore contrôlée": 101,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -1975,6 +2019,11 @@
   {
    "symbole": "WTRG",
    "date": "2026-12-16",
+   "type": "rapide"
+  },
+  {
+   "symbole": "STOR-B.ST",
+   "date": "2026-12-17",
    "type": "rapide"
   }
  ],

@@ -8,22 +8,22 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-16 13:33 UTC.
+Généré le 2026-12-17 01:27 UTC.
 
-**File** : 959 à faire · 0 en cours · 109 faites (file mise à jour le 2026-12-16).
+**File** : 952 à faire · 6 en cours · 110 faites (file mise à jour le 2026-12-16).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 17/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : TechnipFMC plc (FTI) — services-petroliers · États-Unis · source promotion
-- Rapide : Storskogen (STOR-B.ST) — conglomerats · Suède · source radar · petite capitalisation
-- Rapide : CVS GROUP PLC (CVSG.L) — soins-distribution · Royaume-Uni · source radar · petite capitalisation
-- Rapide : 3i Group (III.L) — gestion-actifs · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Ero Copper Corp. (ERO) — metaux-mines · États-Unis · source radar
-- Rapide : Bloom Energy Corp (BE) — equipement-electrique · États-Unis · source leader
-- Rapide : MGE ENERGY INC (MGEE) — electricite · États-Unis · source radar
+- TechnipFMC plc (FTI) — complète, commencée 2026-12-17
+- CVS GROUP PLC (CVSG.L) — rapide, commencée 2026-12-17
+- 3i Group (III.L) — rapide, commencée 2026-12-17
+- Ero Copper Corp. (ERO) — rapide, commencée 2026-12-17
+- Bloom Energy Corp (BE) — rapide, commencée 2026-12-17
+- MGE ENERGY INC (MGEE) — rapide, commencée 2026-12-17
+
+## Nuit du 17/12/2026
 
 ### Passe de 04:47
 - **Complète** : FirstCash Holdings, Inc. (FCFS) — distribution-specialisee · États-Unis · source promotion
@@ -153,4 +153,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : MARKS AND SPENCER GROUP P.L.C. (MKS.L) — grande-distribution · Royaume-Uni · source leader
 - Rapide : Cairn Homes Public Limited Company (CRN.L) — construction-residentielle · Royaume-Uni · source radar · petite capitalisation
 - Rapide : TAKE TWO INTERACTIVE SOFTWARE INC (TTWO) — medias · États-Unis · source leader
+
+## Nuit du 24/12/2026
+
+### Passe de 01:13
+- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- Rapide : Post Holdings, Inc. (POST) — agroalimentaire · États-Unis · source radar
+- Rapide : CENOVUS ENERGY INC. (CVE) — exploration-production · États-Unis · source leader
+- Rapide : BALCHEM CORP (BCPC) — chimie · États-Unis · source radar
+- Rapide : HEICO CORP (HEI) — aeronautique-defense · États-Unis · source leader
+- Rapide : USANA HEALTH SCIENCES INC (USNA) — pharma · États-Unis · source radar · petite capitalisation
+- Rapide : The Magnum Ice Cream Company N.V. (MICC.AS) — agroalimentaire · Pays-Bas · source leader
 
