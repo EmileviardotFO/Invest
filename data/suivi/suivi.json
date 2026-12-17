@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-17 05:08 UTC",
+ "genere": "2026-12-17 05:10 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1070,
   "todo": 947,
-  "en_cours": 1,
-  "fait": 122,
+  "en_cours": 0,
+  "fait": 123,
   "maj_file": "2026-12-16"
  },
- "en_cours": [
-  {
-   "symbol": "FCFS",
-   "name": "FirstCash Holdings, Inc.",
-   "type": "complete",
-   "started": "2026-12-17"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-18 01:13",
@@ -934,15 +927,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 20,
+  "complete": 21,
   "rapide": 102
  },
  "rythme_7_jours": {
-  "complete": 2.3,
+  "complete": 2.4,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2026-12-31",
+  "complete": "2026-12-30",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1004,9 +997,9 @@
   },
   {
    "date": "2026-12-17",
-   "complete": 1,
+   "complete": 2,
    "rapide": 12,
-   "cumul_complete": 20,
+   "cumul_complete": 21,
    "cumul_rapide": 102
   }
  ],
@@ -1047,9 +1040,9 @@
    "complete_fait": 5
   },
   "luxe": {
-   "fait": 10,
+   "fait": 11,
    "todo": 116,
-   "complete_fait": 1
+   "complete_fait": 2
   },
   "mines": {
    "fait": 7,
@@ -1807,11 +1800,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "FCFS",
-   "date": "2026-12-14",
-   "type": "rapide"
-  },
-  {
    "symbole": "FTAI",
    "date": "2026-12-14",
    "type": "rapide"
@@ -2000,6 +1988,11 @@
    "symbole": "ERO",
    "date": "2026-12-17",
    "type": "rapide"
+  },
+  {
+   "symbole": "FCFS",
+   "date": "2026-12-17",
+   "type": "complète"
   },
   {
    "symbole": "FTI",
