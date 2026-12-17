@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-17 01:27 UTC",
+ "genere": "2026-12-17 01:31 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1069,
   "todo": 953,
-  "en_cours": 1,
-  "fait": 115,
+  "en_cours": 0,
+  "fait": 116,
   "maj_file": "2026-12-16"
  },
- "en_cours": [
-  {
-   "symbol": "FTI",
-   "name": "TechnipFMC plc",
-   "type": "complete",
-   "started": "2026-12-17"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-17 04:47",
@@ -934,15 +927,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 19,
+  "complete": 20,
   "rapide": 96
  },
  "rythme_7_jours": {
-  "complete": 2.1,
+  "complete": 2.3,
   "rapide": 10.3
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
+  "complete": "2026-12-31",
   "rapide": "2027-01-06"
  },
  "historique": [
@@ -1004,9 +997,9 @@
   },
   {
    "date": "2026-12-17",
-   "complete": 0,
+   "complete": 1,
    "rapide": 6,
-   "cumul_complete": 19,
+   "cumul_complete": 20,
    "cumul_rapide": 96
   }
  ],
@@ -1027,9 +1020,9 @@
    "complete_fait": 3
   },
   "energie": {
-   "fait": 7,
+   "fait": 8,
    "todo": 70,
-   "complete_fait": 0
+   "complete_fait": 1
   },
   "finance": {
    "fait": 12,
@@ -1817,11 +1810,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "FTI",
-   "date": "2026-12-14",
-   "type": "rapide"
-  },
-  {
    "symbole": "GLP",
    "date": "2026-12-14",
    "type": "rapide"
@@ -2005,6 +1993,11 @@
    "symbole": "ERO",
    "date": "2026-12-17",
    "type": "rapide"
+  },
+  {
+   "symbole": "FTI",
+   "date": "2026-12-17",
+   "type": "complète"
   },
   {
    "symbole": "III.L",
