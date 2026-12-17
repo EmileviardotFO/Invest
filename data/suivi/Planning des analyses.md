@@ -10,14 +10,13 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-17 01:27 UTC.
 
-**File** : 952 à faire · 6 en cours · 110 faites (file mise à jour le 2026-12-16).
+**File** : 952 à faire · 5 en cours · 111 faites (file mise à jour le 2026-12-16).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - TechnipFMC plc (FTI) — complète, commencée 2026-12-17
-- CVS GROUP PLC (CVSG.L) — rapide, commencée 2026-12-17
 - 3i Group (III.L) — rapide, commencée 2026-12-17
 - Ero Copper Corp. (ERO) — rapide, commencée 2026-12-17
 - Bloom Energy Corp (BE) — rapide, commencée 2026-12-17

@@ -4,8 +4,8 @@
  "file": {
   "total": 1068,
   "todo": 952,
-  "en_cours": 6,
-  "fait": 110,
+  "en_cours": 5,
+  "fait": 111,
   "maj_file": "2026-12-16"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "FTI",
    "name": "TechnipFMC plc",
    "type": "complete",
-   "started": "2026-12-17"
-  },
-  {
-   "symbol": "CVSG.L",
-   "name": "CVS GROUP PLC",
-   "type": "rapide",
    "started": "2026-12-17"
   },
   {
@@ -965,11 +959,11 @@
  },
  "realise": {
   "complete": 19,
-  "rapide": 91
+  "rapide": 92
  },
  "rythme_7_jours": {
   "complete": 2.1,
-  "rapide": 9.6
+  "rapide": 9.7
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1035,9 +1029,9 @@
   {
    "date": "2026-12-17",
    "complete": 0,
-   "rapide": 1,
+   "rapide": 2,
    "cumul_complete": 19,
-   "cumul_rapide": 91
+   "cumul_rapide": 92
   }
  ],
  "secteurs": {
@@ -1087,7 +1081,7 @@
    "complete_fait": 0
   },
   "sante": {
-   "fait": 13,
+   "fait": 14,
    "todo": 76,
    "complete_fait": 2
   },
@@ -1515,7 +1509,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 101,
+  "pas encore contrôlée": 102,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2019,6 +2013,11 @@
   {
    "symbole": "WTRG",
    "date": "2026-12-16",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CVSG.L",
+   "date": "2026-12-17",
    "type": "rapide"
   },
   {
