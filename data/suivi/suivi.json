@@ -4,8 +4,8 @@
  "file": {
   "total": 1069,
   "todo": 946,
-  "en_cours": 6,
-  "fait": 117,
+  "en_cours": 5,
+  "fait": 118,
   "maj_file": "2026-12-16"
  },
  "en_cours": [
@@ -24,12 +24,6 @@
   {
    "symbol": "HER.MI",
    "name": "Hera",
-   "type": "rapide",
-   "started": "2026-12-17"
-  },
-  {
-   "symbol": "JBSS",
-   "name": "SANFILIPPO JOHN B & SON INC",
    "type": "rapide",
    "started": "2026-12-17"
   },
@@ -965,11 +959,11 @@
  },
  "realise": {
   "complete": 20,
-  "rapide": 97
+  "rapide": 98
  },
  "rythme_7_jours": {
   "complete": 2.3,
-  "rapide": 10.4
+  "rapide": 10.6
  },
  "projection_objectif": {
   "complete": "2026-12-31",
@@ -1035,14 +1029,14 @@
   {
    "date": "2026-12-17",
    "complete": 1,
-   "rapide": 7,
+   "rapide": 8,
    "cumul_complete": 20,
-   "cumul_rapide": 97
+   "cumul_rapide": 98
   }
  ],
  "secteurs": {
   "alimentation": {
-   "fait": 5,
+   "fait": 6,
    "todo": 66,
    "complete_fait": 0
   },
@@ -1515,7 +1509,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 107,
+  "pas encore contrôlée": 108,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2038,6 +2032,11 @@
   },
   {
    "symbole": "III.L",
+   "date": "2026-12-17",
+   "type": "rapide"
+  },
+  {
+   "symbole": "JBSS",
    "date": "2026-12-17",
    "type": "rapide"
   },

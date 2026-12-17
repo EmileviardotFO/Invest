@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 107
+- pas encore contrôlée : 108
 - corrigé : 27
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **107** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **108** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -214,6 +214,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - ERO — rapide, analyse du 2026-12-17
 - FTI — complète, analyse du 2026-12-17
 - III.L — rapide, analyse du 2026-12-17
+- JBSS — rapide, analyse du 2026-12-17
 - LITE — rapide, analyse du 2026-12-17
 - MGEE — rapide, analyse du 2026-12-17
 - STOR-B.ST — rapide, analyse du 2026-12-17
