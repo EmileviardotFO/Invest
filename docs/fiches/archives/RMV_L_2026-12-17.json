@@ -1,0 +1,291 @@
+{
+ "tk": "RMV.L",
+ "name": "Rightmove plc",
+ "place": "Bourse de Londres",
+ "cur": "GBp",
+ "date": "2026-12-17",
+ "type": "rapide",
+ "cours": 548.4,
+ "verdict": "à surveiller — métier d'une rentabilité rare (66 % de marge d'exploitation) à 19 fois le bénéfice contre 26 fois en médiane depuis 2020 ; mais la croissance tombe à 6-7 %, l'IA coûte et menace à la fois, et une action collective de 1,56 Md£, soit 40 % de la capitalisation, attend sa décision d'admission",
+ "notes": {
+  "q": 83,
+  "p": 60,
+  "v": 70,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère déclenché à ce stade. Pas de risque de refinancement : aucune dette au 2026-06-30, ligne de crédit de 200 M£ jusqu'en 2029. Contentieux à suivre de près : demande d'action collective jusqu'à 1,56 Md£ (frais jugés excessifs facturés aux agents), audience les 2 et 3 novembre 2026, décision en attente. Aucune provision pour la demande elle-même ; frais juridiques de 4 à 7 M£ prévus en 2026.",
+ "structurel": "Mixte. Passager : marché immobilier britannique faible (demande −10 %, ventes conclues −9 %, taux fixes à cinq ans de 5,5 %) et programmes neufs en recul. Potentiellement structurel : dépenses d'IA qui font croître les coûts (+17 %) plus vite que les ventes (+7 %), et risque que les assistants d'IA détournent la recherche de logements ; à ce jour ils pèsent moins de 1 % du trafic.",
+ "these": "Premier portail immobilier britannique. Les agents paient un abonnement parce que les acheteurs y sont, et réciproquement. Très peu de capital, presque tout le bénéfice devient du cash et sert à racheter des actions. Trois questions décident du reste : la justice, l'IA et la capacité à continuer d'augmenter les tarifs. Le prix tient compte d'une partie du doute, pas d'une condamnation lourde.",
+ "histoire": "Société britannique créée en 2000 par de grands réseaux d'agences, cotée à Londres depuis 2006 (dates à relire). Septembre 2024 : offres de REA Group refusées (à relire). Novembre 2025 : annonce de dépenses d'IA, cours en chute de plus de 25 % en séance. Avril 2026 : action collective déposée par Jeremy Newman. Sachem Head détiendrait environ 6 % (presse, septembre 2026).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Point de passage presque obligé de l'immobilier britannique : 19 357 agences et programmes membres",
+    "Fidélité des agences de 96 % au premier semestre"
+   ],
+   "contre": [
+    "Un seul pays et un seul secteur",
+    "Membres stables : la croissance vient du prix, pas du nombre"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Effet de réseau qui se lit dans la marge : 66 à 71 % depuis 2020",
+    "Revenu par membre de 1 726 £ par mois, +7 %"
+   ],
+   "contre": [
+    "Le pouvoir de prix est précisément ce que l'action collective attaque",
+    "IA : l'accès à l'annonce peut se déplacer ; la société cite elle-même ce risque",
+    "Rétention des agences à 92 % à fin octobre contre 93 % (Online Marketplaces)"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Abonnements mensuels : revenu presque entièrement récurrent",
+    "Investissements d'environ 10 M£ pour 425 M£ de ventes ; encaissement de 107 % du résultat d'exploitation en 2025"
+   ],
+   "contre": [
+    "Coûts en hausse de 17 % au premier semestre, marge visée d'au moins 67 % contre 70 %",
+    "Programmes neufs en recul de 6 %"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Aucune dette au 2026-06-30, comptes simples",
+    "Écart faible entre ajusté et comptable : 30,0 contre 28,8 pence",
+    "Nombre d'actions en baisse d'environ 2,5 % par an"
+   ],
+   "contre": [
+    "Rachats désormais en partie financés par la dette",
+    "Passif éventuel de 1,56 Md£ non provisionné"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 19,0 contre 26,4 en médiane propre depuis 2020 ; 16 fois le bénéfice ajusté visé pour 2027",
+    "Rendement du cash-flow libre de 5,8 %, croissance supposée d'à peine 2 % par an"
+   ],
+   "contre": [
+    "VE / EBIT de 13,7, au niveau du maillon européen (13,7, deux sociétés seulement)",
+    "Le multiple ne compte pas le contentieux : 1,56 Md£ ajouterait 5,4 fois le résultat d'exploitation"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Espérance d'environ 9 % à 12 mois, 5 % par an à 5 ans",
+    "Plus de 400 M£ rendus aux actionnaires d'ici juillet 2027, soit 10 % de la capitalisation"
+   ],
+   "contre": [
+    "Cas défavorable à 5 ans de −9 % par an si IA et justice se cumulent",
+    "La hausse du bénéfice par action doit beaucoup aux rachats"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Nombre d'actions",
+   "713,97 millions",
+   "Droits de vote après les rachats du 23 au 27 novembre 2026 (724,3 émises − 10,4 d'autocontrôle). L'étage 1 retenait 775 millions (moyenne 2025)."
+  ],
+  [
+   "Capitalisation",
+   "3 915 M£ (≈ 4,7 Md€)",
+   "548,4 pence (clôture du 2026-12-16) × 713,97 ; 1 £ = 1,195 € (étage 1)."
+  ],
+  [
+   "PER",
+   "19,0 comptable ; 18,3 ajusté",
+   "BPA de douze mois : 28,1 + 14,8 − 14,1 = 28,8 p ; ajusté 29,1 + 15,6 − 14,7 = 30,0 p."
+  ],
+  [
+   "PER sur objectifs de la société",
+   "17,6 en 2026 ; 16,0 en 2027",
+   "29,1 × 1,07 = 31,1 p ; × 1,10 = 34,3 p (objectifs « au moins »)."
+  ],
+  [
+   "VE / EBIT",
+   "13,7",
+   "Résultat d'exploitation : 287,9 + 148,2 − 145,4 = 290,7 M£. VE ≈ 3 915 + dette nette estimée à 55 M£ fin novembre (hypothèse : 34 M£ de trésorerie en juin, 30 de dividende, environ 155 de rachats, environ 95 de cash généré)."
+  ],
+  [
+   "Marge d'exploitation",
+   "66,2 % sur douze mois",
+   "290,7 / (425,1 + 225,8 − 211,7 = 439,2 M£)."
+  ],
+  [
+   "Cash-flow libre 2025",
+   "226,1 M£, 5,8 %",
+   "236,3 − 0,9 − 9,3 ; / 3 915."
+  ],
+  [
+   "Conversion",
+   "104 %",
+   "226,1 / 217,1."
+  ],
+  [
+   "Contentieux / capitalisation",
+   "40 %",
+   "1 560 / 3 915 : maximum demandé, pas une estimation."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 2,2 % par an",
+   "8 % − 5,8 %, contre 6-7 % visés pour les ventes."
+  ],
+  [
+   "Espérance",
+   "12 mois : ≈ 9 % ; 5 ans : ≈ 5 %/an",
+   "Scénarios pondérés, 2 % de dividende ; asymétrie 34,0 / 32,2 = 1,06."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Action collective refusée ou réduite : 35 p × 21 → 735 p (+34 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Objectifs tenus, procédure en cours : 33,5 p × 18 → 603 p (+10 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Action admise en totalité et marché immobilier faible : 31 p × 12 → 372 p (−32 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "L'IA renforce le portail : bénéfice +12 % par an, 19 fois → 1 038 p : +16 % par an dividende compris."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance de 8 % par an grâce aux rachats, 17 fois → 774 p : +9 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Trafic détourné et indemnités : 28 p × 11 → 308 p : −9 % par an."
+  }
+ ],
+ "risques": [
+  "Action collective : jusqu'à 1,56 Md£ et, surtout, une limite durable aux hausses de tarifs (perte permanente possible).",
+  "IA : recherche de logements qui passerait par des assistants généralistes.",
+  "Marché immobilier : taux élevés, programmes neufs en baisse.",
+  "Dépenses d'IA sans revenu nouveau visible.",
+  "Taxe sur les services numériques si les revenus éligibles dépassent 500 M£."
+ ],
+ "changer": "Plus positif : admission refusée ou limitée aux seuls agents volontaires ; croissance des ventes de retour au-dessus de 8 % ; marge stable à 67 % ou plus. Plus négatif : admission complète, rétention des agences sous 90 %, part des assistants d'IA au-dessus de 5 % du trafic, marge sous 65 %.",
+ "faits": [
+  {
+   "d": "2025-11-07",
+   "t": "Plan de dépenses d'IA : bénéfice 2026 attendu en hausse de 3 à 5 % seulement ; chute de plus de 25 % en séance (Investing.com)."
+  },
+  {
+   "d": "2026-04",
+   "t": "Dépôt de l'action collective."
+  },
+  {
+   "d": "2026-07-31",
+   "t": "Premier semestre : ventes 225,8 M£ (+7 %), résultat d'exploitation 148,2 M£, objectif de croissance ramené de 8-10 % à 6-8 %."
+  },
+  {
+   "d": "2026-11-03",
+   "t": "Fin de l'audience d'admission, décision en délibéré."
+  },
+  {
+   "d": "2026-11-06",
+   "t": "Objectifs 2026 : ventes +6 à +7 %, BPA ajusté d'au moins +7 % ; 2027 : au moins +10 %."
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Clôture à 548,4 p."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026 (fin février, à confirmer)"
+  },
+  {
+   "d": "2027-S1",
+   "t": "Décision d'admission de l'action collective (date inconnue)"
+  },
+  {
+   "d": "2027-07",
+   "t": "Résultats du 1er semestre 2027 (à confirmer)"
+  }
+ ],
+ "niveaux": "548,4 p le 2026-12-16 ; plus haut de clôture d'un an 582,2 p (2026-11-13) ; plus bas 417,9 p de clôture (2026-06-19). Repères sur le BPA de douze mois (28,8 p) : 15 fois = 432 p ; 17 = 490 p ; 20 = 576 p.",
+ "dividende": "10,64 p au titre de 2025 (+9 %), rendement 1,9 %, 38 % du bénéfice ; acompte 2026 de 4,17 p. L'essentiel du retour passe par les rachats.",
+ "acces": "Londres, en pence. Société britannique : hors PEA, compte-titres. Pas de retenue à la source britannique sur les dividendes ; droit de timbre de 0,5 % à l'achat. ISIN et disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "action collective": -2,
+  "recherche par IA": -2,
+  "taux hypothécaires britanniques": -1,
+  "construction neuve": 1,
+  "livre sterling": 1
+ },
+ "liens": [
+  [
+   "AUTO.L",
+   "pair (petites annonces automobiles)"
+  ],
+  [
+   "GOOGL",
+   "concurrent indirect et pair du maillon"
+  ],
+  [
+   "CSGP",
+   "propriétaire d'OnTheMarket, concurrent"
+  ],
+  [
+   "REA.AX",
+   "ancien acquéreur potentiel"
+  ]
+ ],
+ "averifier": [
+  "Dette nette à fin 2026 (tirage de la ligne de crédit non publié)",
+  "Couverture d'assurance du contentieux",
+  "Dates de création, de cotation et des offres de REA",
+  "Deux mesures de rétention : 96 % au semestre (société), 92 % à fin octobre (presse)"
+ ],
+ "sources": [
+  "Rightmove, point d'activité (2026-11-06, plc.rightmove.co.uk)",
+  "Rightmove, résultats et présentation du 1er semestre 2026 (2026-07-31)",
+  "Rightmove, résultats 2025 (2026-02-27)",
+  "Today's Conveyancer, 2026-11-05 ; Online Marketplaces, 2026-11-06",
+  "Rachats du 23 au 27 novembre 2026 (Kalkine, reprise de l'avis officiel)",
+  "Cours : data/market.json, 2026-12-16 ; médianes : data/sectors.json"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 4,5×16 + 4×12) / 56 = 83 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées : NE se comparent PAS à celles d'une analyse complète. Couche « logiciels-ia » appliquée pour la récurrence et le risque d'IA ; pairs du maillon : Alphabet 76 / 60 (complète), Reddit 69 / 70 (rapide). PROMUE en analyse complète : première en qualité du maillon et à égalité de tête en valorisation ; règle de repli (70 / 60) aussi remplie. Le radar annonçait un PER de 2 : erreur d'unité pence / livres."
+}
