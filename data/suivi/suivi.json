@@ -1,54 +1,67 @@
 {
- "genere": "2026-12-17 01:31 UTC",
+ "genere": "2026-12-17 05:05 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1069,
-  "todo": 953,
-  "en_cours": 0,
-  "fait": 116,
+  "todo": 946,
+  "en_cours": 6,
+  "fait": 117,
   "maj_file": "2026-12-16"
  },
- "en_cours": [],
+ "en_cours": [
+  {
+   "symbol": "FCFS",
+   "name": "FirstCash Holdings, Inc.",
+   "type": "complete",
+   "started": "2026-12-17"
+  },
+  {
+   "symbol": "SYENS.BR",
+   "name": "Syensqo",
+   "type": "rapide",
+   "started": "2026-12-17"
+  },
+  {
+   "symbol": "HER.MI",
+   "name": "Hera",
+   "type": "rapide",
+   "started": "2026-12-17"
+  },
+  {
+   "symbol": "JBSS",
+   "name": "SANFILIPPO JOHN B & SON INC",
+   "type": "rapide",
+   "started": "2026-12-17"
+  },
+  {
+   "symbol": "PLX.PA",
+   "name": "PLUXEE N.V.",
+   "type": "rapide",
+   "started": "2026-12-17"
+  },
+  {
+   "symbol": "RMV.L",
+   "name": "RIGHTMOVE PLC",
+   "type": "rapide",
+   "started": "2026-12-17"
+  }
+ ],
  "planning": [
   {
-   "heure_locale": "2026-12-17 04:47",
-   "utc": "2026-12-17 04:47",
+   "heure_locale": "2026-12-18 01:13",
+   "utc": "2026-12-18 01:13",
    "complete": [
     {
-     "symbol": "FCFS",
-     "name": "FirstCash Holdings, Inc.",
-     "maillon": "distribution-specialisee",
-     "pays": "États-Unis",
+     "symbol": "ICG.L",
+     "name": "Intermediate Capital Group",
+     "maillon": "gestion-actifs",
+     "pays": "Royaume-Uni",
      "source": "promotion",
      "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-14 : qualité 73 et valorisation 60 (règle de repli qualité ≥ 70 et valorisation ≥ 60 : un seul autre noté dans le maillon, Carvana 67/30, maillon d’ailleurs mal adapté à un prêteur sur gage) — valorisation tout juste au seuil ; AFF en recul et levier 2,7 fois à creuser"
+     "reason": "Promue par la passe rapide du 2026-12-15 : qualité 78 et valorisation 80, règle de repli (70 / 60) faute de pair noté dans le maillon Gestion d'actifs ; PER 12,1 contre 17,5 pour le maillon européen, gestion hors actif net ≈ 7,2 fois le FRE après impôt, dividende 5,1 % ; portefeuille propre égal à 94 % des fonds propres, crédit privé et levées après 2028 à juger"
     }
    ],
    "rapide": [
-    {
-     "symbol": "LITE",
-     "name": "Lumentum Holdings Inc.",
-     "maillon": "equipement-telecom",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 360
-    },
-    {
-     "symbol": "SYENS.BR",
-     "name": "Syensqo",
-     "maillon": "chimie",
-     "pays": "Belgique",
-     "source": "leader",
-     "priority": 361
-    },
-    {
-     "symbol": "HER.MI",
-     "name": "Hera",
-     "maillon": "gaz-eau",
-     "pays": "Italie",
-     "source": "leader",
-     "priority": 369
-    },
     {
      "symbol": "TEF.MC",
      "name": "Telefónica",
@@ -72,31 +85,6 @@
      "pays": "Belgique",
      "source": "leader",
      "priority": 373
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-18 01:13",
-   "utc": "2026-12-18 01:13",
-   "complete": [
-    {
-     "symbol": "ICG.L",
-     "name": "Intermediate Capital Group",
-     "maillon": "gestion-actifs",
-     "pays": "Royaume-Uni",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-15 : qualité 78 et valorisation 80, règle de repli (70 / 60) faute de pair noté dans le maillon Gestion d'actifs ; PER 12,1 contre 17,5 pour le maillon européen, gestion hors actif net ≈ 7,2 fois le FRE après impôt, dividende 5,1 % ; portefeuille propre égal à 94 % des fonds propres, crédit privé et levées après 2028 à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "JBSS",
-     "name": "SANFILIPPO JOHN B & SON INC",
-     "maillon": "agroalimentaire",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 375
     },
     {
      "symbol": "BBVA.MC",
@@ -107,28 +95,12 @@
      "priority": 384
     },
     {
-     "symbol": "PLX.PA",
-     "name": "PLUXEE N.V.",
-     "maillon": "paiements",
-     "pays": "Pays-Bas",
-     "source": "radar",
-     "priority": 385
-    },
-    {
      "symbol": "CCC.L",
      "name": "COMPUTACENTER PLC",
      "maillon": "services-info",
      "pays": "Royaume-Uni",
      "source": "leader",
      "priority": 386
-    },
-    {
-     "symbol": "RMV.L",
-     "name": "RIGHTMOVE PLC",
-     "maillon": "internet",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 387
     },
     {
      "symbol": "ENI.MI",
@@ -919,6 +891,71 @@
      "priority": 580
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-24 04:47",
+   "utc": "2026-12-24 04:47",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 357,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "CLA-B.ST",
+     "name": "Cloetta AB",
+     "maillon": "agroalimentaire",
+     "pays": "Suède",
+     "source": "radar",
+     "priority": 581
+    },
+    {
+     "symbol": "AKE.PA",
+     "name": "ARKEMA",
+     "maillon": "chimie",
+     "pays": "France",
+     "source": "leader",
+     "priority": 582
+    },
+    {
+     "symbol": "BREE.L",
+     "name": "BREEDON GROUP PLC",
+     "maillon": "materiaux-construction",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 583
+    },
+    {
+     "symbol": "SVT.L",
+     "name": "SEVERN TRENT PLC",
+     "maillon": "gaz-eau",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 584
+    },
+    {
+     "symbol": "EVN.VI",
+     "name": "EVN AG",
+     "maillon": "electricite",
+     "pays": "Autriche",
+     "source": "radar",
+     "priority": 585
+    },
+    {
+     "symbol": "DRI",
+     "name": "DARDEN RESTAURANTS INC",
+     "maillon": "restauration",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 593
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,11 +965,11 @@
  },
  "realise": {
   "complete": 20,
-  "rapide": 96
+  "rapide": 97
  },
  "rythme_7_jours": {
   "complete": 2.3,
-  "rapide": 10.3
+  "rapide": 10.4
  },
  "projection_objectif": {
   "complete": "2026-12-31",
@@ -998,15 +1035,15 @@
   {
    "date": "2026-12-17",
    "complete": 1,
-   "rapide": 6,
+   "rapide": 7,
    "cumul_complete": 20,
-   "cumul_rapide": 96
+   "cumul_rapide": 97
   }
  ],
  "secteurs": {
   "alimentation": {
    "fait": 5,
-   "todo": 67,
+   "todo": 66,
    "complete_fait": 0
   },
   "defense": {
@@ -1026,7 +1063,7 @@
   },
   "finance": {
    "fait": 12,
-   "todo": 94,
+   "todo": 93,
    "complete_fait": 4
   },
   "immobilier": {
@@ -1036,17 +1073,17 @@
   },
   "logiciels": {
    "fait": 12,
-   "todo": 62,
+   "todo": 61,
    "complete_fait": 5
   },
   "luxe": {
    "fait": 10,
-   "todo": 117,
+   "todo": 116,
    "complete_fait": 1
   },
   "mines": {
    "fait": 6,
-   "todo": 88,
+   "todo": 87,
    "complete_fait": 0
   },
   "sante": {
@@ -1056,12 +1093,12 @@
   },
   "services-publics": {
    "fait": 8,
-   "todo": 58,
+   "todo": 57,
    "complete_fait": 2
   },
   "tech": {
-   "fait": 10,
-   "todo": 61,
+   "fait": 11,
+   "todo": 60,
    "complete_fait": 1
   },
   "telecoms-medias": {
@@ -1478,7 +1515,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 106,
+  "pas encore contrôlée": 107,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2001,6 +2038,11 @@
   },
   {
    "symbole": "III.L",
+   "date": "2026-12-17",
+   "type": "rapide"
+  },
+  {
+   "symbole": "LITE",
    "date": "2026-12-17",
    "type": "rapide"
   },
