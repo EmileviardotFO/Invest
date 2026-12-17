@@ -4,8 +4,8 @@
  "file": {
   "total": 1069,
   "todo": 953,
-  "en_cours": 3,
-  "fait": 113,
+  "en_cours": 2,
+  "fait": 114,
   "maj_file": "2026-12-16"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "FTI",
    "name": "TechnipFMC plc",
    "type": "complete",
-   "started": "2026-12-17"
-  },
-  {
-   "symbol": "BE",
-   "name": "Bloom Energy Corp",
-   "type": "rapide",
    "started": "2026-12-17"
   },
   {
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 19,
-  "rapide": 94
+  "rapide": 95
  },
  "rythme_7_jours": {
   "complete": 2.1,
-  "rapide": 10.0
+  "rapide": 10.1
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1017,9 +1011,9 @@
   {
    "date": "2026-12-17",
    "complete": 0,
-   "rapide": 4,
+   "rapide": 5,
    "cumul_complete": 19,
-   "cumul_rapide": 94
+   "cumul_rapide": 95
   }
  ],
  "secteurs": {
@@ -1034,7 +1028,7 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 13,
+   "fait": 14,
    "todo": 121,
    "complete_fait": 3
   },
@@ -1497,7 +1491,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 104,
+  "pas encore contrôlée": 105,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2001,6 +1995,11 @@
   {
    "symbole": "WTRG",
    "date": "2026-12-16",
+   "type": "rapide"
+  },
+  {
+   "symbole": "BE",
+   "date": "2026-12-17",
    "type": "rapide"
   },
   {
