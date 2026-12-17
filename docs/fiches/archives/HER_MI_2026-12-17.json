@@ -1,0 +1,278 @@
+{
+ "tk": "HER.MI",
+ "name": "Hera S.p.A.",
+ "place": "Euronext Milan",
+ "cur": "EUR",
+ "date": "2026-12-17",
+ "type": "rapide",
+ "cours": 3.72,
+ "verdict": "attendre — service public italien régulier et correctement payé (11,5 fois le bénéfice, 12,3 fois le résultat d'exploitation, dividende de 4,3 %) ; le rendement du cash-flow de 16 % de l'étage 1 est faux (environ 6 % une fois les investissements comptés) et la dette remonte à 3 fois l'EBITDA",
+ "notes": {
+  "q": 66,
+  "p": 60,
+  "v": 70,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère déclenché. Dette financière nette de 4 618,1 M€ au 2026-09-30, 2,98 fois l'EBITDA de douze mois, contre 2,57 fin 2025 ; coût moyen de la dette longue d'environ 2,8 % (société).",
+ "structurel": "Passager pour le cours (−16 % sous le plus haut), lié surtout au décret italien sur les factures d'énergie et à la hausse de l'impôt régional. Les fondamentaux avancent : EBITDA ajusté +6,9 % et bénéfice ajusté +16,5 % sur neuf mois.",
+ "these": "Société de services aux collectivités d'Émilie-Romagne et du nord-est : réseaux d'eau, de gaz et d'électricité, déchets, vente d'énergie à environ 4,4 millions de clients. Croissance lente, plan tenu, dividende en hausse. Le prix est juste, pas bradé. Le point à surveiller est la dette, qui finance à la fois 5,5 Md€ d'investissements et des rachats.",
+ "histoire": "Née en 2002 du regroupement de régies municipales d'Émilie-Romagne (date à relire), cotée à Milan, communes toujours actionnaires de référence. 2026 : rachat de Sostelia (traitement des eaux) et prise de contrôle de SEA (déchets spéciaux) ; accords signés pour Kronos Polymer Polska et Gigas Rete.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Réseaux locaux indispensables : 40,3 % de l'EBITDA ajusté de neuf mois",
+    "Un des premiers acteurs italiens du traitement des déchets : 27,4 % de l'EBITDA"
+   ],
+   "contre": [
+    "Présence limitée à quelques régions d'un seul pays",
+    "30,1 % de l'EBITDA vient de la vente d'énergie, marché concurrentiel"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Concessions et permis d'exploiter : peu de concurrents directs",
+    "Filière déchets intégrée, investissements +17,8 % sur neuf mois"
+   ],
+   "contre": [
+    "Les concessions sont remises en concurrence à terme",
+    "Base de clients énergie en baisse à 4,4 millions après la fin des marchés protégés"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Revenus réguliers : environ 60 % des investissements de développement vont aux activités régulées",
+    "Objectif 2029 : EBITDA de 1 760 M€, rendement du capital de 9,3 %"
+   ],
+   "contre": [
+    "Investissements lourds : 1 028 M€ en 2025",
+    "EBITDA 2025 en baisse de 3,2 % avec la fin de marges exceptionnelles"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Coût de la dette bas, environ 2,8 %",
+    "Fonds de roulement maîtrisé en 2025 (+80 M€)"
+   ],
+   "contre": [
+    "Dette nette +674 M€ en neuf mois, à 2,98 fois l'EBITDA : au-dessus de l'objectif de 2,6",
+    "Fonds propres en léger recul (4 344 contre 4 400 M€)"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 11,5 contre 14,5 pour le maillon européen, sous sa médiane propre (14,4)",
+    "Dividende de 4,3 %, 49 % du bénéfice"
+   ],
+   "contre": [
+    "VE / EBIT de 12,3, un peu au-dessus du maillon (11,7)",
+    "Cash-flow libre réel d'environ 6 %, pas 16 %"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Espérance d'environ 7 % à 12 mois et 8 % par an à 5 ans, dividende compris",
+    "Baisse limitée par le caractère régulier des bénéfices"
+   ],
+   "contre": [
+    "Hausse plafonnée : asymétrie de 0,95",
+    "Le rendement dépend de décisions politiques italiennes"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Nombre d'actions",
+   "1 464,7 millions",
+   "Bénéfice de neuf mois 304,6 M€ / 0,208 € = 1 464 ; étage 1 : 1 464,67."
+  ],
+  [
+   "Capitalisation",
+   "5 449 M€",
+   "3,72 € (clôture du 2026-12-16) × 1 464,7."
+  ],
+  [
+   "Bénéfice de douze mois",
+   "474,2 M€, 0,324 € par action",
+   "464,3 + 304,6 − 294,7, part du groupe, en comptable."
+  ],
+  [
+   "PER",
+   "11,5",
+   "3,72 / 0,324. Maillon européen 14,5."
+  ],
+  [
+   "VE / EBIT et VE / EBITDA",
+   "12,3 ; 6,5",
+   "VE = 5 449 + 4 618 = 10 067 M€, minoritaires non comptés ; EBIT 802,9 + 535,2 − 519,9 = 818,2 ; EBITDA 1 537,2 + 1 047,9 − 1 037,2 = 1 547,9."
+  ],
+  [
+   "Cash-flow libre 2025",
+   "≈ 325 M€, 6,0 %",
+   "La société cite 761 M€ après le seul entretien (592 M€) ; moins 436 M€ de développement = 325 M€. L'étage 1 (16,2 %) ne comptait pas les investissements dans les concessions."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "2,98",
+   "4 618,1 / 1 547,9."
+  ],
+  [
+   "Dividende",
+   "0,16 €, 4,3 %, 49 % du bénéfice",
+   "Objectif de 0,19 € en 2029."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 2 % par an",
+   "8 % − 6,0 %."
+  ],
+  [
+   "Espérance",
+   "12 mois : ≈ 7 % ; 5 ans : ≈ 8 %/an",
+   "Scénarios pondérés ; asymétrie 22,3 / 23,4 = 0,95."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Rachats bien intégrés, taux en baisse : 0,35 € × 13 → 4,55 € (+22 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Plan suivi : 0,335 € × 11,8 → 3,95 € (+6 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Nouvelle mesure fiscale ou taux en hausse : 0,30 € × 9,5 → 2,85 € (−23 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Plan dépassé : 0,44 € × 13 → 5,72 € : +14 % par an dividende compris."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Plan tenu : 0,39 € × 12 → 4,68 € : +9 % par an."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Bénéfice stable, multiple bas : 0,30 € × 9,5 → 2,85 € : −1 % par an."
+  }
+ ],
+ "risques": [
+  "Politique italienne : décret sur les factures, impôt régional relevé (taux d'impôt 29,5 % contre 29 %).",
+  "Dette et rachats : au-delà de 3 fois l'EBITDA, la marge de manœuvre se réduit.",
+  "Vente d'énergie : concurrence et départ de clients.",
+  "Renouvellement des concessions d'eau et de gaz.",
+  "Hausse des taux : la dette est à 2,8 % en moyenne."
+ ],
+ "changer": "Plus positif : dette sous 2,7 fois l'EBITDA, cash-flow libre au-dessus de 400 M€ après tous les investissements, cours vers 3,20 €. Plus négatif : dette au-dessus de 3,2 fois, nouvelle taxe sur les réseaux, perte d'une concession importante.",
+ "faits": [
+  {
+   "d": "2026-01-21",
+   "t": "Plan à 2029 : 5,5 Md€ d'investissements, EBITDA de 1 760 M€."
+  },
+  {
+   "d": "2026-03-25",
+   "t": "Exercice 2025 : EBITDA 1 537,2 M€, bénéfice du groupe 464,3 M€, dividende 0,16 €."
+  },
+  {
+   "d": "2026-10-07",
+   "t": "Clôture à 3,43 €, plus bas d'un an."
+  },
+  {
+   "d": "2026-11-11",
+   "t": "Neuf mois : EBITDA 1 047,9 M€, bénéfice 304,6 M€ ; dette 4 618,1 M€."
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Clôture à 3,72 €."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Actualisation du plan (à confirmer)"
+  },
+  {
+   "d": "2027-03",
+   "t": "Résultats 2026 (à confirmer)"
+  },
+  {
+   "d": "2027-06",
+   "t": "Détachement du dividende (à confirmer)"
+  }
+ ],
+ "niveaux": "3,72 € le 2026-12-16 ; plus haut de 52 semaines 4,43 € (étage 1) ; plus bas de clôture 3,43 € (2026-10-07). Repères sur le bénéfice (0,324 €) : 10 fois = 3,24 € ; 13 = 4,21 €.",
+ "dividende": "0,16 € au titre de 2025 (+6,7 %), détaché en juin 2026 ; 0,19 € visé en 2029. Environ 72 % du cash-flow libre après tous les investissements.",
+ "acces": "Euronext Milan, en euros. Société italienne : a priori éligible au PEA (à confirmer). Retenue italienne de 26 %, en partie récupérable : à vérifier. ISIN et disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "taux d'intérêt": -2,
+  "politique énergétique italienne": -2,
+  "prix du gaz et de l'électricité": 0,
+  "volumes de déchets industriels": 1,
+  "inflation (réseaux)": 1
+ },
+ "liens": [
+  [
+   "A2A.MI",
+   "pair italien"
+  ],
+  [
+   "IRE.MI",
+   "pair italien (Iren, à ne pas confondre avec IREN)"
+  ],
+  [
+   "CNA.L",
+   "pair du maillon"
+  ],
+  [
+   "WTRG",
+   "pair du maillon"
+  ]
+ ],
+ "averifier": [
+  "Intérêts minoritaires et options de vente, à ajouter à la valeur d'entreprise",
+  "Calendrier des concessions d'eau et de gaz",
+  "Cash-flow de 2026 après les rachats",
+  "Part des communes au capital"
+ ],
+ "sources": [
+  "Gruppo Hera, communiqué des neuf mois 2026 (2026-11-11, euroborsa.it)",
+  "Gruppo Hera, résultats 2025 (2026-03-25) et transcription de la conférence",
+  "Plan 2025-2029 (gruppohera.it)",
+  "Cours : étage 1 Europe, 2026-12-16 ; médianes : data/sectors.json"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3,5×16 + 3,5×16 + 2,5×12) / 56 = 66 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées : NE se comparent PAS à celles d'une analyse complète. Couche « électrification-énergie » peu adaptée à une régie multiservice : méthode générale, avec dette, part régulée et concessions. Correction d'étage 1 proposée, non faite : compter les ajouts aux actifs de concession dans les investissements. Pairs du maillon : WTRG 74 / 50, CNA 54 / 60."
+}

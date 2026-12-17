@@ -4,8 +4,8 @@
  "file": {
   "total": 1069,
   "todo": 946,
-  "en_cours": 3,
-  "fait": 120,
+  "en_cours": 2,
+  "fait": 121,
   "maj_file": "2026-12-16"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "FCFS",
    "name": "FirstCash Holdings, Inc.",
    "type": "complete",
-   "started": "2026-12-17"
-  },
-  {
-   "symbol": "HER.MI",
-   "name": "Hera",
-   "type": "rapide",
    "started": "2026-12-17"
   },
   {
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 20,
-  "rapide": 100
+  "rapide": 101
  },
  "rythme_7_jours": {
   "complete": 2.3,
-  "rapide": 10.9
+  "rapide": 11.0
  },
  "projection_objectif": {
   "complete": "2026-12-31",
@@ -1017,9 +1011,9 @@
   {
    "date": "2026-12-17",
    "complete": 1,
-   "rapide": 10,
+   "rapide": 11,
    "cumul_complete": 20,
-   "cumul_rapide": 100
+   "cumul_rapide": 101
   }
  ],
  "secteurs": {
@@ -1074,7 +1068,7 @@
    "complete_fait": 2
   },
   "services-publics": {
-   "fait": 8,
+   "fait": 9,
    "todo": 57,
    "complete_fait": 2
   },
@@ -1497,7 +1491,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 110,
+  "pas encore contrôlée": 111,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2017,6 +2011,11 @@
    "symbole": "FTI",
    "date": "2026-12-17",
    "type": "complète"
+  },
+  {
+   "symbole": "HER.MI",
+   "date": "2026-12-17",
+   "type": "rapide"
   },
   {
    "symbole": "III.L",
