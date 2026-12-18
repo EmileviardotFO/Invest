@@ -1,0 +1,301 @@
+{
+ "tk": "CCC.L",
+ "name": "Computacenter plc",
+ "place": "Bourse de Londres",
+ "cur": "GBP",
+ "cours": 47.52,
+ "verdict": "attendre — une année exceptionnelle (bénéfice du 1er semestre presque doublé, objectif relevé deux fois) à 16,7 fois le bénéfice attendu pour 2026, mais la croissance vient des achats de serveurs de quelques géants du cloud, un marché à très faible marge qui peut se retourner vite",
+ "eliminatoires": "Aucun critère déclenché. Trésorerie nette de 309 M£ au 2026-06-30 (133 M£ après loyers), ligne de 400 M£ jusqu'en décembre 2029. Les mouvements de fonds de roulement sont énormes : 2,9 Md£ dus aux fournisseurs et 1,3 Md£ de stocks.",
+ "structurel": "Hausse cyclique forte, dont une partie peut être durable. Ventes +72 % au 1er semestre et carnet de produits de 12,6 Md£ : c'est le cycle d'investissement dans l'IA. Le recul de 17 % depuis le plus haut a commencé avant même le relèvement d'objectif du 26 octobre ; cause unique non établie.",
+ "these": "Revendeur et intégrateur informatique britannique devenu un maillon logistique des centres de données. Le bénéfice explose avec les volumes, et la trésorerie reste positive. Mais la société achète et revend : 2,2 % de marge sur ventes. Le prix suppose que 2026 n'est pas un sommet.",
+ "histoire": "Fondée en 1981 par Philip Hulme et Peter Ogden, cotée à Londres en 1998 (à relire). Présente au Royaume-Uni, en Allemagne, en France et, par acquisitions, en Amérique du Nord. Janvier 2026 : AgreeYa et GAI rachetées pour 124 M£. Journée investisseurs le 2026-11-24, sans nouveau chiffre.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Relais entre les fabricants et de très grands clients : achat, assemblage en usine, livraison mondiale",
+    "Carnet de commandes fermes de 12,6 Md£ fin septembre, contre 9,3 Md£ fin juin",
+    "Services : 935 M£ au semestre (+16 %)"
+   ],
+   "contre": [
+    "Dépend des fabricants de serveurs et de puces",
+    "Amérique du Nord : 65 % du résultat des régions au 1er semestre"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Centres d'intégration et relations anciennes avec les grands comptes",
+    "Marge brute par client élevée en services"
+   ],
+   "contre": [
+    "Marge opérationnelle de 2,2 % des ventes : peu de pouvoir de prix",
+    "Le géant du cloud peut acheter en direct ou mettre les revendeurs en concurrence"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Très peu de capital : 30 M£ d'investissements au semestre",
+    "Paiements d'avance et comptes séquestres limitent le cash immobilisé"
+   ],
+   "contre": [
+    "Infogérance, la partie récurrente, en recul de 2,9 %",
+    "Ventes de matériel ponctuelles, liées aux budgets d'IA",
+    "Part des premiers clients non publiée dans les documents lus"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie nette positive et ligne de crédit doublée à 400 M£",
+    "Cash-flow libre de 272 M£ sur douze mois"
+   ],
+   "contre": [
+    "Stocks multipliés par quatre en un an : 317 à 1 260 M£",
+    "Trésorerie de fin d'année gonflée par des avances de clients (606 M£ en décembre, 309 en juin)",
+    "Écart de 33 M£ entre résultat ajusté et publié en 2025"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 16,7 sur l'objectif 2026 de la société",
+    "VE / EBIT ajusté de 14,0 contre 16,4 pour le maillon européen"
+   ],
+   "contre": [
+    "PER ajusté de douze mois 21,2, comptable 24,5",
+    "PER médian de ses dernières années : 16,1 selon l'étage 1",
+    "Bénéfice possiblement proche d'un sommet"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Pré-annonce le 28 janvier 2027 avec un carnet record"
+   ],
+   "contre": [
+    "Espérance faible : environ 2 % à 12 mois",
+    "Asymétrie de 0,77 : la baisse possible dépasse la hausse"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "47,52 £",
+   "Clôture du 2026-12-17, 4 752 pence (docs/charts/CCC_L.json)."
+  ],
+  [
+   "Capitalisation",
+   "4 956 M£ (≈ 5,9 Md€)",
+   "47,52 × 104,3 M d'actions (moyenne de base du 1er semestre 2026) ; 0,839 £ par euro."
+  ],
+  [
+   "BPA ajusté de douze mois",
+   "2,245 £",
+   "175,1 + 101,9 − 52,5 pence, dilué."
+  ],
+  [
+   "PER",
+   "21,2 ajusté ; 24,5 comptable",
+   "47,52 / 2,245 ; / 1,937 (145,5 + 94,7 − 46,5 pence)."
+  ],
+  [
+   "PER sur l'objectif 2026",
+   "16,7",
+   "Résultat avant impôt ajusté d'au moins 425 M£ × 70,5 % après impôt / 105,4 M d'actions = 2,84 £."
+  ],
+  [
+   "Valeur d'entreprise",
+   "4 823 M£",
+   "4 956 − 133,0 de trésorerie nette après loyers (juin, point bas saisonnier)."
+  ],
+  [
+   "VE / EBIT ajusté",
+   "14,0",
+   "4 823 / (274,7 + 153,1 − 82,1 = 345,7)."
+  ],
+  [
+   "Cash-flow libre de douze mois",
+   "272 M£ ; 5,5 %",
+   "206,9 − 138,9 + 203,8, définition de la société. Volatil : dépend des avances de clients."
+  ],
+  [
+   "Marge opérationnelle",
+   "2,2 %",
+   "153,1 / 6 845,2 M£ au 1er semestre 2026 ; 3,0 % en 2025."
+  ],
+  [
+   "Carnet sur ventes",
+   "≈ 1,4 an",
+   "12,6 Md£ / 9,19 Md£ de ventes 2025."
+  ],
+  [
+   "Dividende",
+   "0,781 £ ; 1,6 %",
+   "51,0 + 27,1 pence ; 35 % du BPA ajusté."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 2,0 %",
+   "Scénarios pondérés, dividende (1,6 %) compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 0,9 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "0,77",
+   "32,6 % contre −42,6 %, hors dividende."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 24,3 ; VE / EBIT 16,4 ; cash-flow libre 6,0 %",
+   "data/sectors.json, services informatiques européens (12). Atea, seul vrai comparable noté : PER 16,8."
+  ]
+ ],
+ "risques": [
+  "Arrêt ou report des achats d'un ou deux géants du cloud : le bénéfice nord-américain fondrait en quelques trimestres.",
+  "Stocks : matériel commandé pour un client qui ne paie plus (perte permanente).",
+  "Pénurie ou allocation de puces par les fabricants.",
+  "Allemagne : résultat en baisse de 10,6 % au semestre.",
+  "Infogérance en recul, menacée par l'automatisation."
+ ],
+ "changer": "Plus positif : carnet encore au-dessus de 12 Md£ en mars 2027 ; objectif 2027 au-dessus de 450 M£ ; part des premiers clients publiée et sous 30 % ; cours vers 40 £. Plus négatif : carnet sous 9 Md£ ; trésorerie nette négative en fin d'année ; marge sous 2 %.",
+ "faits": [
+  {
+   "d": "2026-03-12",
+   "t": "Exercice 2025 : résultat avant impôt ajusté de 272 M£, BPA ajusté de 175,1 pence."
+  },
+  {
+   "d": "2026-09",
+   "t": "1er semestre : ventes 6 845 M£ (+72 %), résultat avant impôt ajusté 152 M£ (+87 %) ; objectif annuel d'au moins 380 M£."
+  },
+  {
+   "d": "2026-10-26",
+   "t": "Objectif relevé à au moins 425 M£ ; carnet de produits de 12,6 Md£."
+  },
+  {
+   "d": "2026-11-24",
+   "t": "Journée investisseurs à Hatfield : pas de nouvel objectif chiffré trouvé."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01-28",
+   "t": "Point d'activité avant résultats"
+  },
+  {
+   "d": "2027-03",
+   "t": "Résultats annuels 2026 (date à confirmer)"
+  }
+ ],
+ "niveaux": "47,52 £ ; plus haut de 52 semaines 56,95 ; environ 43 £ début décembre. Repères : 14 fois le BPA 2026 attendu = 39,8 £ ; 20 fois = 56,8 £.",
+ "dividende": "74,6 pence au titre de 2025 ; acompte 2026 de 27,1 pence (+15 %). Politique : bénéfice ajusté de 2 à 2,5 fois le dividende.",
+ "acces": "Londres, en livres (cotation en pence). Société britannique : non éligible au PEA. Pas de retenue à la source britannique ; droit de timbre de 0,5 %. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "dépenses d'IA des géants du cloud": 2,
+  "disponibilité des puces": 1,
+  "budgets informatiques des entreprises": 1,
+  "dollar contre livre": 1,
+  "substitution par l'IA dans l'infogérance": -1,
+  "dépenses publiques": 1
+ },
+ "liens": [
+  [
+   "ATEA.OL",
+   "concurrent noté (Nordiques)"
+  ],
+  [
+   "BC8.DE",
+   "concurrent (Bechtle)"
+  ],
+  [
+   "SCT.L",
+   "concurrent (Softcat)"
+  ],
+  [
+   "NVDA",
+   "fournisseur indirect"
+  ]
+ ],
+ "averifier": [
+  "Part des premiers clients, surtout géants du cloud",
+  "Contenu exact de la journée du 24 novembre",
+  "Cause de la baisse d'octobre (presse inaccessible)",
+  "Nombre d'actions exact en circulation",
+  "Échéancier du carnet de 12,6 Md£"
+ ],
+ "sources": [
+  "Computacenter, résultats du 1er semestre 2026 (investors.computacenter.com)",
+  "Computacenter, point du 3e trimestre (2026-10-26)",
+  "Computacenter, résultats annuels 2025 (2026-03-12)",
+  "Investing.com, 2026-11-24 (journée investisseurs)",
+  "Étage 1 Europe, data/sectors.json, docs/charts/CCC_L.json"
+ ],
+ "date": "2026-12-18",
+ "type": "rapide",
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Carnet livré, nouvelles commandes des géants du cloud : BPA ajusté 2027 3,50 × 18 → environ 63,00 £ (+33 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance ralentie après 2026 : 3,05 × 16 → environ 48,80 £ (+3 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Un grand client reporte ses achats : 2,10 × 13 → environ 27,30 £ (−43 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Dépenses d'IA durables et services en hausse : 4,60 × 16 → environ 73,60 £ (+11 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance modérée : 3,40 × 15 → environ 51,00 £ (+3 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Retour au métier d'avant le boom : 2,00 × 12 → environ 24,00 £ (−11 %/an dividende compris)."
+  }
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3×16 + 2,5×16 + 4×12) / 56 = 64 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 3 = 60. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pairs notés en passe rapide : IBM 78 / 60, Atea 62 / 50 ; règle de repli (70 / 60) non remplie. Couche « logiciels et IA », maillon services-info, appliquée : commandes, part récurrente, cash. Analyse, pas une recommandation.",
+ "notes": {
+  "q": 64,
+  "p": 50,
+  "v": 60,
+  "conf": "moyenne"
+ }
+}

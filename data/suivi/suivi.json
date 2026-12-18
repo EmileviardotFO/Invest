@@ -1,20 +1,14 @@
 {
- "genere": "2026-12-18 05:00 UTC",
+ "genere": "2026-12-18 05:01 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1075,
   "todo": 938,
-  "en_cours": 3,
-  "fait": 134,
+  "en_cours": 2,
+  "fait": 135,
   "maj_file": "2026-12-18"
  },
  "en_cours": [
-  {
-   "symbol": "CCC.L",
-   "name": "COMPUTACENTER PLC",
-   "type": "rapide",
-   "started": "2026-12-18T04:50Z"
-  },
   {
    "symbol": "ENI.MI",
    "name": "ENI S.P.A.",
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 23,
-  "rapide": 111
+  "rapide": 112
  },
  "rythme_7_jours": {
   "complete": 2.4,
-  "rapide": 10.7
+  "rapide": 10.9
  },
  "projection_objectif": {
   "complete": "2026-12-30",
@@ -1024,9 +1018,9 @@
   {
    "date": "2026-12-18",
    "complete": 2,
-   "rapide": 9,
+   "rapide": 10,
    "cumul_complete": 23,
-   "cumul_rapide": 111
+   "cumul_rapide": 112
   }
  ],
  "secteurs": {
@@ -1061,7 +1055,7 @@
    "complete_fait": 1
   },
   "logiciels": {
-   "fait": 14,
+   "fait": 15,
    "todo": 61,
    "complete_fait": 5
   },
@@ -1504,7 +1498,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 121,
+  "pas encore contrôlée": 122,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2067,6 +2061,11 @@
   },
   {
    "symbole": "BBVA.MC",
+   "date": "2026-12-18",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CCC.L",
    "date": "2026-12-18",
    "type": "rapide"
   },
