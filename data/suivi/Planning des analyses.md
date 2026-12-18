@@ -10,13 +10,12 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-18 01:32 UTC.
 
-**File** : 945 à faire · 3 en cours · 127 faites (file mise à jour le 2026-12-18).
+**File** : 945 à faire · 2 en cours · 128 faites (file mise à jour le 2026-12-18).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
-- Salvatore Ferragamo (SFER.MI) — rapide, commencée 2026-12-18
 - Ipsos (IPS.PA) — rapide, commencée 2026-12-18
 - Telefónica (TEF.MC) — rapide, commencée 2026-12-18
 

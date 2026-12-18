@@ -4,17 +4,11 @@
  "file": {
   "total": 1075,
   "todo": 945,
-  "en_cours": 3,
-  "fait": 127,
+  "en_cours": 2,
+  "fait": 128,
   "maj_file": "2026-12-18"
  },
  "en_cours": [
-  {
-   "symbol": "SFER.MI",
-   "name": "Salvatore Ferragamo",
-   "type": "rapide",
-   "started": "2026-12-18"
-  },
   {
    "symbol": "IPS.PA",
    "name": "Ipsos",
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 22,
-  "rapide": 105
+  "rapide": 106
  },
  "rythme_7_jours": {
   "complete": 2.3,
-  "rapide": 9.9
+  "rapide": 10.0
  },
  "projection_objectif": {
   "complete": "2026-12-31",
@@ -1024,9 +1018,9 @@
   {
    "date": "2026-12-18",
    "complete": 1,
-   "rapide": 3,
+   "rapide": 4,
    "cumul_complete": 22,
-   "cumul_rapide": 105
+   "cumul_rapide": 106
   }
  ],
  "secteurs": {
@@ -1066,7 +1060,7 @@
    "complete_fait": 5
   },
   "luxe": {
-   "fait": 11,
+   "fait": 12,
    "todo": 116,
    "complete_fait": 2
   },
@@ -1504,7 +1498,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 115,
+  "pas encore contrôlée": 116,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2082,6 +2076,11 @@
   },
   {
    "symbole": "RATO-B.ST",
+   "date": "2026-12-18",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SFER.MI",
    "date": "2026-12-18",
    "type": "rapide"
   }

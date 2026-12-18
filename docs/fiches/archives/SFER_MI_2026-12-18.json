@@ -1,0 +1,281 @@
+{
+ "tk": "SFER.MI",
+ "name": "Salvatore Ferragamo S.p.A.",
+ "place": "Euronext Milan",
+ "cur": "EUR",
+ "cours": 5.01,
+ "verdict": "éviter à ce stade, piège possible — le titre a perdu 54 % depuis son plus haut, mais il n'est pas bon marché : environ 57 fois le bénéfice ajusté et 26 fois l'EBIT loyers compris, avec des ventes qui rebaissent et un poste de directeur général toujours vacant",
+ "eliminatoires": "Aucun critère déclenché, une réserve forte. Solvabilité correcte : 124,5 M€ de trésorerie nette hors loyers, 421 M€ de dette loyers compris (2,3 fois l'EBITDA) au 2026-06-30. Gouvernance fragile : pas de directeur général permanent en octobre 2026, depuis le départ de Marco Gobbetti annoncé en février 2025.",
+ "structurel": "Plutôt structurel. Trois années de baisse des ventes, perte de la clientèle chinoise, marque en repositionnement sans pilote permanent. Le luxe entier souffre en décembre 2026, mais Ferragamo part avec la marge la plus mince.",
+ "these": "Petite capitalisation (≈ 0,83 Md€). Maison florentine de chaussures et maroquinerie. Les économies ont ramené un petit bénéfice au 1er semestre, puis les ventes ont rebaissé. Tant que les boutiques ne progressent pas, les loyers mangent presque tout le cash.",
+ "histoire": "Maison fondée à Florence par Salvatore Ferragamo, cotée à Milan depuis 2011 (à relire), contrôlée par la famille ; Leonardo Ferragamo préside. Marco Gobbetti, directeur général venu de Burberry, est parti en 2025. Dépréciations de 83,6 M€ en 2024 et 45,7 M€ en 2025.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Marque reconnue, 45 % des ventes en chaussures",
+    "Amérique du Nord : 34 % des ventes, +11 % à change constant sur neuf mois"
+   ],
+   "contre": [
+    "Très petite face à LVMH, Kering ou Prada",
+    "Vente en gros volontairement réduite : −13 % en neuf mois"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Marge brute remontée à 69,2 % au 1er semestre"
+   ],
+   "contre": [
+    "Marge d'EBIT ajustée de 5,0 % sur douze mois contre 18,5 % pour le maillon",
+    "Asie-Pacifique −11 % au 3e trimestre"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Vente directe : 80 % du chiffre d'affaires"
+   ],
+   "contre": [
+    "Coûts fixes lourds : 545 M€ d'engagements de loyers",
+    "Aucun revenu récurrent"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie nette de 124,5 M€ hors loyers",
+    "Stocks en baisse de 10 %"
+   ],
+   "contre": [
+    "Dette de 2,3 fois l'EBITDA avec les loyers",
+    "Deux exercices de perte, dépréciations répétées"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "1,4 fois l'actif net"
+   ],
+   "contre": [
+    "VE / EBIT d'environ 26 contre 13,8 pour le maillon",
+    "Cash-flow libre après loyers de 2,3 %",
+    "La baisse du cours a suivi celle des bénéfices"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Nomination d'un directeur général ou offre sur la société : options non chiffrées"
+   ],
+   "contre": [
+    "Espérance négative à 12 mois et à 5 ans",
+    "Dernier trimestre attendu en ralentissement (Banca Akros)"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "5,01 €",
+   "Clôture relevée à l'étage 1 (daté du 2026-12-17)."
+  ],
+  [
+   "Capitalisation",
+   "830 M€",
+   "5,01 × 165,68 millions (hors 3,113 millions d'actions propres)."
+  ],
+  [
+   "Résultat net de douze mois",
+   "9,8 M€ ; 14,5 ajusté",
+   "−49,2 + 1,5 + 57,5 ; −3 + 1,5 + 16 (au 2026-06-30)."
+  ],
+  [
+   "PER",
+   "≈ 85 comptable ; ≈ 57 ajusté",
+   "830 / 9,8 ; / 14,5. Bénéfice proche de zéro : ratio peu parlant."
+  ],
+  [
+   "EBIT ajusté de douze mois",
+   "48,1 M€, 5,0 % des ventes",
+   "24,3 + 20,9 + 2,9 ; ventes 970,4 M€."
+  ],
+  [
+   "VE / EBIT, loyers compris",
+   "≈ 26",
+   "(830 + 421) / 48,1. Maillon européen 13,8."
+  ],
+  [
+   "Cash-flow libre après loyers",
+   "18,7 M€, 2,3 %",
+   "−13,5 + 7,6 + 72,6 = 66,7 de flux après loyers, − 48 d'investissements. L'étage 1 affiche 13,2 % avant loyers."
+  ],
+  [
+   "Cours / actif net",
+   "1,42",
+   "830 / 586,3."
+  ],
+  [
+   "Dette nette / EBITDA, loyers compris",
+   "2,3",
+   "421 / (165,7 + 89,6 − 72,5 = 182,8)."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ -11,2 %",
+   "Scénarios pondérés, dividende de 0,0 % compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ -5,5 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "1,10",
+   "47,7 % contre −43,5 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 20,
+   "t": "Directeur général nommé, EBIT vers 80 M€ : BPA ≈ 0,23 × 32 → environ 7,40 € (+48 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "EBIT vers 45 M€ : BPA ≈ 0,085 × 52 → environ 4,40 € (−12 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "Retour en perte : 0,8 fois l'actif net de 3,54 € → environ 2,83 € (−44 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 20,
+   "t": "Marge d'EBIT vers 10 % : BPA ≈ 0,36 × 22 → environ 7,90 € (+10 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Marge vers 7 % : BPA ≈ 0,19 × 22 → environ 4,20 € (−3 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "Marque qui s'efface, pertes répétées → environ 2,00 € (−17 %/an dividende compris)."
+  }
+ ],
+ "risques": [
+  "Ventes encore en baisse alors que les coûts ont déjà été coupés (perte permanente possible).",
+  "Absence de directeur général permanent.",
+  "Chine et Asie.",
+  "Dollar : un tiers des ventes en Amérique du Nord, gains de couverture en forte baisse.",
+  "Nouvelles dépréciations de boutiques."
+ ],
+ "changer": "Plus positif : directeur général nommé ; ventes des boutiques au-dessus de +5 % deux trimestres de suite ; EBIT annuel au-dessus de 70 M€. Plus négatif : 4e trimestre en baisse de plus de 5 % ; trésorerie nette sous 80 M€ ; nouvelle dépréciation.",
+ "faits": [
+  {
+   "d": "2026-03-11",
+   "t": "Exercice 2025 : ventes 976,5 M€, perte de 49,2 M€, pas de dividende."
+  },
+  {
+   "d": "2026-08-03",
+   "t": "1er semestre : EBIT 20,9 M€, bénéfice 1,5 M€ ; titre en forte baisse le lendemain (ralentissement de juillet)."
+  },
+  {
+   "d": "2026-10-20",
+   "t": "Neuf mois : 674,8 M€ (−2,8 %) ; plus de 7 % de baisse en séance le 21."
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Banca Akros abaisse son objectif de 10 à 6 € ; titre −4,3 %."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Ventes annuelles 2026 (date à confirmer)"
+  },
+  {
+   "d": "2027-03",
+   "t": "Résultats annuels 2026 (date à confirmer)"
+  }
+ ],
+ "niveaux": "5,01 € ; plus haut de 52 semaines 10,96. Repère : actif net 3,54 € par action. Objectifs d'octobre (opinions) : 5,5 à 8,5 €.",
+ "dividende": "Aucun pour 2025 ; 16,6 M€ versés en 2024.",
+ "acces": "Milan, en euros. Société italienne : éligible au PEA. Retenue italienne de 26 % (15 % par convention). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "clientèle chinoise": 2,
+  "consommation américaine": 2,
+  "dollar": 1,
+  "touristes": 1,
+  "loyers": -1,
+  "droits de douane": -1
+ },
+ "liens": [
+  [
+   "KER.PA",
+   "concurrent"
+  ],
+  [
+   "BRBY.L",
+   "comparable en redressement (Burberry)"
+  ],
+  [
+   "1913.HK",
+   "concurrent (Prada)"
+  ],
+  [
+   "MONC.MI",
+   "concurrent (Moncler)"
+  ]
+ ],
+ "averifier": [
+  "Nomination éventuelle d'un directeur général depuis le 2026-10-21",
+  "Part exacte de la famille et pacte d'actionnaires",
+  "Achats d'actions par la famille en septembre (source non retenue)",
+  "Dates d'histoire",
+  "Financement et échéances des lignes bancaires",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "Ferragamo, communiqués du 2026-03-11, 2026-08-03 et 2026-10-20",
+  "Il Sole 24 Ore, 2026-08-04",
+  "Milano Finanza, 2026-10-21 et 2026-12-16",
+  "MarketScreener, 2025-02 (départ du directeur général)",
+  "Étage 1 Europe, data/sectors.json"
+ ],
+ "date": "2026-12-18",
+ "type": "rapide",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (2,5×12 + 2×16 + 2×16 + 3×12) / 56 = 46 ; potentiel = 20 × 1,5 = 30 ; valorisation = 20 × 1,5 = 30. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Aucun pair du maillon luxe et mode relu ici ; règle de repli non remplie. Radar trompeur : cash-flow libre de l'étage 1 (13,2 %) calculé avant loyers et sur l'exercice 2024. Analyse, pas une recommandation.",
+ "notes": {
+  "q": 46,
+  "p": 30,
+  "v": 30,
+  "conf": "moyenne"
+ }
+}
