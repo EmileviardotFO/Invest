@@ -4,18 +4,11 @@
  "file": {
   "total": 1075,
   "todo": 945,
-  "en_cours": 1,
-  "fait": 129,
+  "en_cours": 0,
+  "fait": 130,
   "maj_file": "2026-12-18"
  },
- "en_cours": [
-  {
-   "symbol": "TEF.MC",
-   "name": "Telefónica",
-   "type": "rapide",
-   "started": "2026-12-18"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-18 04:47",
@@ -935,15 +928,15 @@
  },
  "realise": {
   "complete": 22,
-  "rapide": 107
+  "rapide": 108
  },
  "rythme_7_jours": {
   "complete": 2.3,
-  "rapide": 10.1
+  "rapide": 10.3
  },
  "projection_objectif": {
   "complete": "2026-12-31",
-  "rapide": "2027-01-07"
+  "rapide": "2027-01-06"
  },
  "historique": [
   {
@@ -1012,9 +1005,9 @@
   {
    "date": "2026-12-18",
    "complete": 1,
-   "rapide": 5,
+   "rapide": 6,
    "cumul_complete": 22,
-   "cumul_rapide": 107
+   "cumul_rapide": 108
   }
  ],
  "secteurs": {
@@ -1079,7 +1072,7 @@
    "complete_fait": 1
   },
   "telecoms-medias": {
-   "fait": 6,
+   "fait": 7,
    "todo": 65,
    "complete_fait": 0
   }
@@ -1492,7 +1485,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 117,
+  "pas encore contrôlée": 118,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2080,6 +2073,11 @@
   },
   {
    "symbole": "SFER.MI",
+   "date": "2026-12-18",
+   "type": "rapide"
+  },
+  {
+   "symbole": "TEF.MC",
    "date": "2026-12-18",
    "type": "rapide"
   }

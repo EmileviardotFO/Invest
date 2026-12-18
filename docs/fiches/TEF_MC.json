@@ -1,0 +1,291 @@
+{
+ "tk": "TEF.MC",
+ "name": "Telefónica, S.A.",
+ "place": "Bourse de Madrid",
+ "cur": "EUR",
+ "cours": 3.58,
+ "verdict": "attendre — l'Espagne et le Brésil progressent et le cash visé monte à 3,1 Md€, mais la croissance reste d'environ 1 %, l'Allemagne recule et la dette pèse une fois et demie la capitalisation loyers compris : le prix bas paie des risques réels",
+ "eliminatoires": "Aucun critère déclenché. Dette nette de 25 186 M€ au 2026-09-30 (33 438 avec les loyers), durée moyenne de 11,2 ans, liquidité de 17,5 Md€ qui couvre trois ans d'échéances selon la direction, coût moyen de 2,85 %. Obligations hybrides classées en fonds propres : montant non relevé, dette économique sous-estimée d'autant.",
+ "structurel": "Mixte. En cours d'amélioration : sortie d'Amérique latine hispanophone, désendettement, Espagne à +2,5 %. Structurel défavorable : marchés européens mûrs, perte de revenus de gros en Allemagne, fibre britannique à remettre à plat.",
+ "these": "Opérateur historique espagnol recentré sur quatre pays. Le cash couvre largement un dividende réduit et la dette baisse lentement. Pour que l'action vaille nettement plus, il faut que l'Allemagne cesse de reculer ou que l'Europe laisse fusionner les opérateurs.",
+ "histoire": "Opérateur historique espagnol, privatisé dans les années 1990 (à relire). 2025-2026 : ventes successives en Amérique latine, 2 269 M€ de pertes des activités cédées en 2025. 4 novembre 2025 : plan stratégique et dividende 2026 réduit de moitié ; le titre perd 13 %. Mexique classé en activité abandonnée. Royaume-Uni : moitié de VMO2, non consolidée.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Infrastructure indispensable, premier opérateur en Espagne et au Brésil",
+    "302 millions d'accès"
+   ],
+   "contre": [
+    "Service perçu comme interchangeable",
+    "Numéro trois ou suiveur en Allemagne selon les segments (à relire)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Espagne : résiliation de 0,7 % par mois, revenu de 90,4 € par client",
+    "Brésil : ventes +7,4 % à change constant, EBITDA +9,9 %"
+   ],
+   "contre": [
+    "Allemagne : ventes −2,9 % au 3e trimestre",
+    "Pression sur les prix d'entrée de gamme en Espagne"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Abonnements : revenu très récurrent",
+    "Investissements contenus à 12 % des ventes"
+   ],
+   "contre": [
+    "Croissance d'environ 1 %, sous l'inflation",
+    "Métier lourd en capital"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "17,5 Md€ de liquidité, dette longue et peu chère",
+    "Dette nette réduite de 1,6 Md€ en neuf mois"
+   ],
+   "contre": [
+    "2,7 fois l'EBITDA ajusté loyers compris, sans les hybrides",
+    "Pertes nettes de 4,3 Md€ en 2025 ; restructurations chaque année"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "VE / EBITDA de 4,6 contre 6,8 pour le maillon",
+    "Cash-flow libre de 11,2 % sur douze mois"
+   ],
+   "contre": [
+    "L'essentiel de la valeur appartient aux créanciers",
+    "9,6 % seulement sans le remboursement d'impôt ; coupons hybrides à déduire"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Objectif de cash 2026 relevé",
+    "Options : consolidation en Allemagne ou en Espagne"
+   ],
+   "contre": [
+    "Espérance de 5 % par an à 5 ans",
+    "Objectif de ventes abaissé"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "3,58 €",
+   "Clôture du 2026-12-17 (docs/charts/TEF_MC.json) ; étage 1 : 3,55."
+  ],
+  [
+   "Capitalisation",
+   "20 145 M€",
+   "3,58 × 5 627 millions (moyenne pondérée du 1er semestre 2026)."
+  ],
+  [
+   "PER comptable",
+   "non calculable",
+   "Activités poursuivies sur douze mois : −2 049 + 1 333 − 1 096 = −1 812 M€."
+  ],
+  [
+   "PER ajusté",
+   "≈ 12 (estimation)",
+   "BPA ajusté ≈ 0,30 € au 2026-06-30 : ≈ 0,34 − 0,19 + 0,15. Le 0,34 de 2025 est estimé : 2 122 M€ − ≈ 220 de coupons hybrides, / 5 638 millions."
+  ],
+  [
+   "EBITDA ajusté de douze mois",
+   "12 307 M€",
+   "11 918 + 8 846 − 8 457 (8 846 / 1,046)."
+  ],
+  [
+   "VE / EBITDA ajusté",
+   "4,6",
+   "(20 145 + 33 438 de dette et loyers + 3 640 de minoritaires au bilan) / 12 307. Hybrides et VMO2 non comptés."
+  ],
+  [
+   "VE / EBIT ajusté",
+   "≈ 10,8",
+   "57 223 / (12 307 − 6 994) ; amortissements = 2 × 3 497 M€ du 1er semestre."
+  ],
+  [
+   "Cash-flow libre de douze mois",
+   "2 259 M€, 11,2 % ; 9,6 % sans l'impôt remboursé",
+   "2 069 + 1 963 − 1 773 ; − 334 M€."
+  ],
+  [
+   "Cash visé pour 2026",
+   "3 100 M€, 15,4 %",
+   "Suppose ≈ 1 137 M€ au seul 4e trimestre."
+  ],
+  [
+   "Dette / EBITDA, loyers compris",
+   "2,7",
+   "33 438 / 12 307 ; la société publie 2,63 après loyers."
+  ],
+  [
+   "Dividende",
+   "0,15 €, 4,2 %, 27 % du cash visé",
+   "0,15 × 5 627 = 844 M€."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 6,5 %",
+   "Scénarios pondérés, dividende de 4,2 % compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 5,1 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "1,15",
+   "38,0 % contre −33,0 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Allemagne en croissance, cash tenu : BPA ajusté 0,38 × 13 → environ 4,94 € (+38 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Objectifs tenus : 0,33 × 11,5 → environ 3,79 € (+6 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Real faible, guerre des prix, apport au Royaume-Uni : 0,24 × 10 → environ 2,40 € (−33 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Consolidation en Europe : BPA ajusté +9 %/an, PER 12,5 → environ 5,77 € (+14 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "+4 %/an, PER 11,5 → environ 4,20 € (+7 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "−5 %/an, PER 9 → environ 2,09 € (−6 %/an dividende compris)."
+  }
+ ],
+ "risques": [
+  "Dette : 33,4 Md€ avec les loyers, plus les hybrides.",
+  "Real brésilien (environ un tiers des ventes) et refinancement.",
+  "Allemagne : retour à la croissance promis pour 2027, pas prouvé.",
+  "VMO2 : distributions 2026 en cours de réexamen.",
+  "Grande acquisition financée par une augmentation de capital."
+ ],
+ "changer": "Plus positif : cash 2026 d'au moins 3,1 Md€ et objectif 2027 plus haut ; Allemagne en croissance ; dette sous 2,5 fois ; cours vers 3,0 € (10 fois le bénéfice ajusté). Plus négatif : cash manqué au 4e trimestre ; augmentation de capital ; apport d'argent à VMO2.",
+ "faits": [
+  {
+   "d": "2025-11-04",
+   "t": "Plan stratégique, dividende 2026 réduit de moitié ; titre −13 %."
+  },
+  {
+   "d": "2026-02-24",
+   "t": "Exercice 2025 : perte nette de 4 318 M€."
+  },
+  {
+   "d": "2026-11-12",
+   "t": "Neuf mois : cash visé relevé à ≈ 3,1 Md€, croissance des ventes abaissée à 1-1,5 %."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats annuels 2026 et objectifs 2027 (date à confirmer)"
+  },
+  {
+   "d": "2027-06",
+   "t": "Dividende de 0,15 €, sous réserve de l'assemblée"
+  }
+ ],
+ "niveaux": "3,58 € ; plus haut de 52 semaines 4,10. Repères : 10 fois le BPA ajusté ≈ 3,0 € ; 13 fois ≈ 3,9 €.",
+ "dividende": "0,30 € versés sur douze mois (décembre 2025 et juin 2026), puis 0,15 € par an à partir du versement de juin 2027.",
+ "acces": "Madrid, en euros. Société espagnole : éligible au PEA. Retenue espagnole de 19 % (15 % par convention). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "taux d'intérêt": -1,
+  "real brésilien": 1,
+  "concurrence par les prix": -2,
+  "fusions entre opérateurs": 2,
+  "réglementation européenne": 1,
+  "inflation des loyers": -1
+ },
+ "liens": [
+  [
+   "O2D.DE",
+   "filiale allemande (retirée de la cote, à relire)"
+  ],
+  [
+   "VOD.L",
+   "concurrent"
+  ],
+  [
+   "DTE.DE",
+   "concurrent"
+  ],
+  [
+   "VIVT3.SA",
+   "filiale brésilienne"
+  ]
+ ],
+ "averifier": [
+  "Montant des hybrides et des engagements de départ",
+  "BPA ajusté publié de 2025 (ici estimé)",
+  "Définition du cash-flow libre : avant ou après coupons hybrides",
+  "Nombre d'actions au 2026-09-30",
+  "Compte de résultat complet du 3e trimestre non lu",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "Telefónica, communiqué du 3e trimestre (2026-11-12) et transcription",
+  "Telefónica, rapport du 1er semestre 2026",
+  "Telefónica, évolution de la dette au 2026-09-30",
+  "Telefónica, résultats 2025 (2026-02-24)",
+  "Público, 2025-11-04 (dividende)",
+  "Étage 1 Europe, data/sectors.json"
+ ],
+ "date": "2026-12-18",
+ "type": "rapide",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 2,5×16 + 3×16 + 2×12) / 56 = 53 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 3 = 60. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Maillon télécoms : Comcast seul noté (62 / 80) ; règle de repli non remplie. L'étage 1 (VE / EBIT de 35,4) est faussé par les restructurations de 2025. Analyse, pas une recommandation.",
+ "notes": {
+  "q": 53,
+  "p": 50,
+  "v": 60,
+  "conf": "moyenne"
+ }
+}
