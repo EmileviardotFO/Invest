@@ -4,17 +4,11 @@
  "file": {
   "total": 1075,
   "todo": 945,
-  "en_cours": 4,
-  "fait": 126,
+  "en_cours": 3,
+  "fait": 127,
   "maj_file": "2026-12-18"
  },
  "en_cours": [
-  {
-   "symbol": "ATEA.OL",
-   "name": "Atea",
-   "type": "rapide",
-   "started": "2026-12-18"
-  },
   {
    "symbol": "SFER.MI",
    "name": "Salvatore Ferragamo",
@@ -953,15 +947,15 @@
  },
  "realise": {
   "complete": 22,
-  "rapide": 104
+  "rapide": 105
  },
  "rythme_7_jours": {
   "complete": 2.3,
-  "rapide": 9.7
+  "rapide": 9.9
  },
  "projection_objectif": {
   "complete": "2026-12-31",
-  "rapide": "2027-01-08"
+  "rapide": "2027-01-07"
  },
  "historique": [
   {
@@ -1030,9 +1024,9 @@
   {
    "date": "2026-12-18",
    "complete": 1,
-   "rapide": 2,
+   "rapide": 3,
    "cumul_complete": 22,
-   "cumul_rapide": 104
+   "cumul_rapide": 105
   }
  ],
  "secteurs": {
@@ -1067,7 +1061,7 @@
    "complete_fait": 1
   },
   "logiciels": {
-   "fait": 13,
+   "fait": 14,
    "todo": 62,
    "complete_fait": 5
   },
@@ -1510,7 +1504,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 114,
+  "pas encore contrôlée": 115,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2069,6 +2063,11 @@
   {
    "symbole": "SYENS.BR",
    "date": "2026-12-17",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ATEA.OL",
+   "date": "2026-12-18",
    "type": "rapide"
   },
   {

@@ -1,0 +1,275 @@
+{
+ "tk": "ATEA.OL",
+ "name": "Atea ASA",
+ "place": "Euronext Oslo",
+ "cur": "NOK",
+ "cours": 183.6,
+ "verdict": "attendre — très bonne année, mais portée pour moitié par la hausse des prix du matériel : au plus haut de 52 semaines, 19 fois le bénéfice hors plus-value et 2,6 % de cash-flow libre pour un distributeur à 3,7 % de marge",
+ "eliminatoires": "Aucun critère déclenché. Dette nette de 1 349 M NOK au 2026-09-30, 0,6 fois l'EBITDA (plafond bancaire 2,5). Les 1 884 M NOK de créances cédées sont un financement hors dette à garder en tête.",
+ "structurel": "Mixte. Structurel : défense (+40 % environ au 3e trimestre) et numérisation du secteur public nordique, coûts tenus. Cyclique : prix des PC (+20 % environ) et des serveurs. La direction attend un ralentissement dès le 4e trimestre.",
+ "these": "Atea vend, installe et entretient l'informatique des administrations et entreprises nordiques. Métier solide mais à marge mince, dépendant des constructeurs. Le bénéfice profite d'une inflation du matériel qui ne durera pas forcément, et le cours la traite comme acquise.",
+ "histoire": "Groupe norvégien né du regroupement de distributeurs informatiques nordiques (dates à relire), dirigé par Steinar Sønsteby. Premier actionnaire : Consolidated Holdings (Danemark), 28,5 %. Février 2026 : vente de 51 % d'AppXite. Ne pas confondre avec Atea Pharmaceuticals (Nasdaq : AVIR).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Premier intégrateur nordique et balte, client public important",
+    "Fournit des postes de travail à l'OTAN depuis le Danemark"
+   ],
+   "contre": [
+    "Revend surtout la technologie des autres",
+    "Dépendance à quelques constructeurs"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Taille et contrats-cadres publics",
+    "Charges en baisse de 0,3 % au 3e trimestre pendant que les ventes montent"
+   ],
+   "contre": [
+    "Marge d'exploitation de 3,7 % sur douze mois",
+    "Danemark : 18 M DKK d'EBIT sur 1 503 de ventes"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Services : 6 970 M NOK en neuf mois, 23 % des ventes",
+    "Très peu de capital fixe"
+   ],
+   "contre": [
+    "Marge brute en baisse de 3,8 points sur un an",
+    "Environ la moitié de la hausse du matériel vient des prix"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Dette faible, trésorerie nette en fin d'année (975 M NOK fin 2025)",
+    "4 761 M NOK de liquidité"
+   ],
+   "contre": [
+    "Cash-flow libre de douze mois : 526 M NOK, 43 % du bénéfice",
+    "1 884 M NOK de créances cédées ; stocks gonflés, en baisse depuis le 3e trimestre"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "VE / EBIT de 15,2, sous le maillon européen (16,4)",
+    "Dividende de 4,1 %"
+   ],
+   "contre": [
+    "PER de 19,2 hors plus-value",
+    "Cash-flow libre de 2,6 % contre 6,0 % pour le maillon"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Croissance attendue jusqu'en 2027 par la direction"
+   ],
+   "contre": [
+    "Asymétrie de 0,77, cours au plus haut"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "183,60 NOK",
+   "Clôture relevée à l'étage 1 (daté du 2026-12-17)."
+  ],
+  [
+   "Capitalisation",
+   "20 482 M NOK (≈ 1,9 Md€)",
+   "183,6 × (112,384 − 0,824 d'autocontrôle)."
+  ],
+  [
+   "BPA de douze mois",
+   "10,93 NOK ; 9,57 hors plus-value",
+   "7,87 + 7,95 − 4,89 ; moins 152 / 111,42 (plus-value supposée non imposée)."
+  ],
+  [
+   "PER",
+   "16,8 ; 19,2 hors plus-value",
+   "Étage 1 : 23,8 sur 2025 seul. Maillon européen 24,3."
+  ],
+  [
+   "EBIT ajusté de douze mois",
+   "1 529 M NOK, 3,7 % des ventes",
+   "1 377 + 1 049 − 897 ; ventes 41 189 M NOK."
+  ],
+  [
+   "VE / EBIT",
+   "15,2 ; 16,4 avec les créances cédées",
+   "(20 482 + 1 349 + 1 420 de loyers) / 1 529 ; + 1 884. Point haut saisonnier de la dette."
+  ],
+  [
+   "Cash-flow libre",
+   "526 M NOK, 2,6 %",
+   "786 − 1 325 + 1 065 ; avant loyers remboursés."
+  ],
+  [
+   "Objectif 2026 hors plus-value",
+   "≈ 1 559 à 1 594 M NOK d'EBIT",
+   "1 049 + 510 à 545 ; l'objectif publié (1 710 à 1 745) contient les 152."
+  ],
+  [
+   "Dividende",
+   "7,50 NOK, 4,1 %, 78 % du BPA ajusté",
+   "837 M NOK, plus que le cash-flow libre de douze mois."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "0,6",
+   "1 349 / (2 156 + 1 611 − 1 476)."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 1,1 %",
+   "Scénarios pondérés, dividende de 4,1 % compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 4,5 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "0,77",
+   "30,7 % contre −39,8 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Cycle des centres de données prolongé : BPA 12,0 × 20 → environ 240 NOK (+31 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Croissance qui ralentit : BPA 10,8 × 17,5 → environ 189 NOK (+3 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Prix du matériel et volumes retombent : BPA 8,5 × 13 → environ 110 NOK (−40 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "BPA +10 %/an, PER 18 → environ 277 NOK (+13 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "BPA +6 %/an, PER 16 → environ 205 NOK (+6 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "BPA stable, PER 12 → environ 115 NOK (−5 %/an dividende compris)."
+  }
+ ],
+ "risques": [
+  "Retournement des prix et des volumes de matériel.",
+  "Marge brute qui continue de baisser.",
+  "Budgets publics nordiques.",
+  "Besoin en fonds de roulement et dépendance aux cessions de créances."
+ ],
+ "changer": "Plus positif : cash-flow libre 2026 au-dessus de 1 000 M NOK ; services en croissance de plus de 8 % ; cours vers 145 NOK (15 fois le bénéfice hors plus-value). Plus négatif : EBIT du 4e trimestre sous 510 M NOK ; marge brute sous 25 % ; stocks qui ne refluent pas.",
+ "faits": [
+  {
+   "d": "2026-02",
+   "t": "Vente de 51 % d'AppXite, plus-value de 152 M NOK."
+  },
+  {
+   "d": "2026-10-22",
+   "t": "3e trimestre : EBIT 405 M NOK (+16,5 %) ; objectif du 4e trimestre 510 à 545."
+  },
+  {
+   "d": "2026-11",
+   "t": "Second versement du dividende, 3,75 NOK."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats annuels 2026 (date à confirmer)"
+  },
+  {
+   "d": "2027-05",
+   "t": "Premier versement du dividende (habitude)"
+  }
+ ],
+ "niveaux": "183,6 NOK, plus haut de 52 semaines. Repères : 15 fois le BPA hors plus-value = 144 NOK ; 17 fois = 163.",
+ "dividende": "7,50 NOK en 2026 en deux fois, 4,1 %. Politique : 70 à 100 % du bénéfice.",
+ "acces": "Oslo, en couronnes norvégiennes. Société norvégienne (EEE) : éligible au PEA en principe. Retenue de 25 %, 15 % par convention. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "prix du matériel informatique": 1,
+  "centres de données": 1,
+  "budgets publics et défense": 2,
+  "taux d'intérêt": -1,
+  "couronne norvégienne": 1,
+  "droits de douane": 0
+ },
+ "liens": [
+  [
+   "DUST.ST",
+   "concurrent (Dustin)"
+  ],
+  [
+   "BECHF.DE",
+   "comparable (Bechtle, symbole à vérifier)"
+  ],
+  [
+   "CCC.L",
+   "comparable (Computacenter)"
+  ]
+ ],
+ "averifier": [
+  "Loyers remboursés par an",
+  "Traitement fiscal de la plus-value",
+  "Cause de la dernière hausse du cours",
+  "Poids des premiers fournisseurs",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "Atea, rapport du 3e trimestre 2026 (atea.com, 2026-10-22)",
+  "Atea, transcription de la présentation du 2026-10-22",
+  "Étage 1 Europe, data/sectors.json"
+ ],
+ "date": "2026-12-18",
+ "type": "rapide",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 3×16 + 3×16 + 3,5×12) / 56 = 62 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 2,5 = 50. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Maillon services informatiques : Paychex et IBM notés, métiers trop différents ; règle de repli non remplie. Analyse, pas une recommandation.",
+ "notes": {
+  "q": 62,
+  "p": 50,
+  "v": 50,
+  "conf": "moyenne"
+ }
+}
