@@ -1,9 +1,9 @@
 {
- "genere": "2026-12-18 05:02 UTC",
+ "genere": "2026-12-18 05:03 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
-  "total": 1075,
-  "todo": 938,
+  "total": 1076,
+  "todo": 939,
   "en_cours": 0,
   "fait": 137,
   "maj_file": "2026-12-18"
@@ -210,13 +210,13 @@
    "utc": "2026-12-20 04:47",
    "complete": [
     {
-     "symbol": "NFLX",
-     "name": "NETFLIX INC",
-     "maillon": "medias",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 273,
-     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
+     "symbol": "CTPNV.AS",
+     "name": "CTP",
+     "maillon": "foncieres",
+     "pays": "Pays-Bas",
+     "source": "promotion",
+     "priority": 31,
+     "reason": "Promue par la passe rapide du 2026-12-18 : qualité 71 et valorisation 80, deuxième en qualité et première en valorisation des foncières notées en passe rapide, règle de repli (70 / 60) remplie ; 0,62 fois l'actif net, 12,6 fois le bénéfice EPRA visé, loyers +12,5 % ; endettement de 46,6 % au-dessus de la cible, réévaluations presque nulles et taux à juger"
     }
    ],
    "rapide": [
@@ -275,13 +275,13 @@
    "utc": "2026-12-21 01:13",
    "complete": [
     {
-     "symbol": "CVX",
-     "name": "CHEVRON CORP",
-     "maillon": "integre-raffinage",
+     "symbol": "NFLX",
+     "name": "NETFLIX INC",
+     "maillon": "medias",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 280,
-     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+     "priority": 273,
+     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -340,13 +340,13 @@
    "utc": "2026-12-21 04:47",
    "complete": [
     {
-     "symbol": "GE",
-     "name": "GENERAL ELECTRIC CO",
-     "maillon": "aeronautique-defense",
+     "symbol": "CVX",
+     "name": "CHEVRON CORP",
+     "maillon": "integre-raffinage",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 287,
-     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
+     "priority": 280,
+     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -405,13 +405,13 @@
    "utc": "2026-12-22 01:13",
    "complete": [
     {
-     "symbol": "HLMA.L",
-     "name": "Halma",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
+     "symbol": "GE",
+     "name": "GENERAL ELECTRIC CO",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
      "source": "leader",
-     "priority": 301,
-     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
+     "priority": 287,
+     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -470,13 +470,13 @@
    "utc": "2026-12-22 04:47",
    "complete": [
     {
-     "symbol": "EXO.AS",
-     "name": "Exor",
-     "maillon": "conglomerats",
-     "pays": "Pays-Bas",
+     "symbol": "HLMA.L",
+     "name": "Halma",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 305,
-     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
+     "priority": 301,
+     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -535,13 +535,13 @@
    "utc": "2026-12-23 01:13",
    "complete": [
     {
-     "symbol": "DIE.BR",
-     "name": "D'IETEREN GROUP",
-     "maillon": "distribution-specialisee",
-     "pays": "Belgique",
+     "symbol": "EXO.AS",
+     "name": "Exor",
+     "maillon": "conglomerats",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 315,
-     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
+     "priority": 305,
+     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -600,13 +600,13 @@
    "utc": "2026-12-23 04:47",
    "complete": [
     {
-     "symbol": "NOKIA.HE",
-     "name": "Nokia Oyj",
-     "maillon": "equipement-telecom",
-     "pays": "Finlande",
+     "symbol": "DIE.BR",
+     "name": "D'IETEREN GROUP",
+     "maillon": "distribution-specialisee",
+     "pays": "Belgique",
      "source": "leader",
-     "priority": 316,
-     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
+     "priority": 315,
+     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -665,13 +665,13 @@
    "utc": "2026-12-24 01:13",
    "complete": [
     {
-     "symbol": "BIM.PA",
-     "name": "bioMérieux",
-     "maillon": "outils-diagnostic",
-     "pays": "France",
+     "symbol": "NOKIA.HE",
+     "name": "Nokia Oyj",
+     "maillon": "equipement-telecom",
+     "pays": "Finlande",
      "source": "leader",
-     "priority": 372,
-     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
+     "priority": 316,
+     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -730,13 +730,13 @@
    "utc": "2026-12-24 04:47",
    "complete": [
     {
-     "symbol": "WKL.AS",
-     "name": "Wolters Kluwer",
-     "maillon": "logiciels",
-     "pays": "Pays-Bas",
+     "symbol": "BIM.PA",
+     "name": "bioMérieux",
+     "maillon": "outils-diagnostic",
+     "pays": "France",
      "source": "leader",
-     "priority": 373,
-     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
+     "priority": 372,
+     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -795,13 +795,13 @@
    "utc": "2026-12-25 01:13",
    "complete": [
     {
-     "symbol": "WMT",
-     "name": "Walmart Inc.",
-     "maillon": "grande-distribution",
-     "pays": "États-Unis",
+     "symbol": "WKL.AS",
+     "name": "Wolters Kluwer",
+     "maillon": "logiciels",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 374,
-     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+     "priority": 373,
+     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -860,13 +860,13 @@
    "utc": "2026-12-25 04:47",
    "complete": [
     {
-     "symbol": "SHEL.L",
-     "name": "Shell",
-     "maillon": "integre-raffinage",
-     "pays": "Pays-Bas",
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
      "source": "leader",
-     "priority": 383,
-     "reason": "Leader européen du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+     "priority": 374,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -1038,7 +1038,7 @@
   },
   "immobilier": {
    "fait": 6,
-   "todo": 36,
+   "todo": 37,
    "complete_fait": 1
   },
   "logiciels": {
