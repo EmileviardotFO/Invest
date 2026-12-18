@@ -1,0 +1,285 @@
+{
+ "tk": "MING.OL",
+ "name": "SpareBank 1 SMN (certificats de fonds propres)",
+ "place": "Euronext Oslo",
+ "cur": "NOK",
+ "cours": 217.6,
+ "verdict": "attendre — banque régionale norvégienne très solide (CET1 de 17,1 %, pertes infimes) mais le bénéfice recule de 10 % sur neuf mois et le titre, à 3 % de son plus haut, se paie 12,3 fois le bénéfice et 1,6 fois l'actif net",
+ "eliminatoires": "Aucun critère déclenché. CET1 de 17,1 % contre une exigence totale de 14,0 % ; ratio de levier de 7,0 % ; 73 % du financement de marché à plus d'un an.",
+ "structurel": "Plutôt passager : la marge d'intérêt recule (−6 % sur neuf mois) et les sociétés associées rapportent moins au 3e trimestre. La banque centrale est remontée à 4,50 % en septembre et la banque relève ses taux au 30 novembre, ce qui devrait aider avec retard. À surveiller comme structurel : coûts en hausse et dépôts qui stagnent (+0,9 %).",
+ "these": "Première banque du centre de la Norvège, 268 Md NOK de prêts dont les deux tiers aux ménages, complétée par le courtage immobilier, la comptabilité et une part de SpareBank 1 Gruppen (assurance). Rentable et surcapitalisée. Au prix actuel, l'acheteur touche surtout le dividende.",
+ "histoire": "Caisse d'épargne de Trondheim, membre de l'alliance SpareBank 1 (dates à relire). 2023 : fusion avec SpareBank 1 Søre Sunnmøre (à relire) ; sa fondation est le premier porteur, 7,26 %. Un certificat de fonds propres n'est pas une action : il ne porte que sur 66,8 % du capital, le reste appartient à la collectivité.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Ancrage fort au centre de la Norvège",
+    "Alliance SpareBank 1 : informatique et produits partagés"
+   ],
+   "contre": [
+    "Une seule région, économie petite",
+    "Remplaçable pour un emprunteur national"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Rentabilité de 13,2 % sur neuf mois avec plus de capital que l'exigence",
+    "Prêts +5,2 % sur un an"
+   ],
+   "contre": [
+    "Marge d'intérêt en baisse : concurrence et décalage de taux",
+    "Coefficient d'exploitation passé de 38,9 à 41,6 %"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Commissions, immobilier, comptabilité et assurance : 42 % des revenus avec les associés",
+    "Deux tiers des prêts aux ménages"
+   ],
+   "contre": [
+    "Immobilier locatif : environ 11 % des prêts",
+    "Dépôts stables, donc dépendance au marché obligataire"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "CET1 de 17,1 % contre 15,9 % visés",
+    "Pertes de 0,08 % des prêts ; créances douteuses 0,85 %"
+   ],
+   "contre": [
+    "CET1 en baisse de 0,7 point en un an",
+    "Pertes presque doublées sur neuf mois (152 contre 80 M NOK)"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Dividende de 6,2 %",
+    "Excédent de capital d'environ 7,9 NOK par certificat"
+   ],
+   "contre": [
+    "PER de 12,3, au-dessus de sa médiane (9,9) et du maillon (12,0)",
+    "1,61 fois l'actif net contre 1,4"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Cas central à 9 % par an à 5 ans grâce au dividende"
+   ],
+   "contre": [
+    "Asymétrie de 0,57 : le plus haut est proche"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "217,60 NOK",
+   "Clôture relevée à l'étage 1 (daté du 2026-12-17)."
+  ],
+  [
+   "Nombre de certificats",
+   "144,22 millions",
+   "Rapport du 3e trimestre 2026. L'étage 1 retient 228,41 millions : faux (résultat total divisé au lieu de la part des porteurs)."
+  ],
+  [
+   "Capitalisation",
+   "31 381 M NOK (≈ 2,9 Md€)",
+   "217,6 × 144,2156 ; 10,84 NOK par euro (étage 1)."
+  ],
+  [
+   "BPA de douze mois",
+   "17,62 NOK",
+   "19,08 + 13,03 − 14,49."
+  ],
+  [
+   "PER",
+   "12,3",
+   "217,6 / 17,62 ; maillon européen 12,0."
+  ],
+  [
+   "Cours / actif net",
+   "1,61",
+   "217,6 / 135,18."
+  ],
+  [
+   "Rentabilité",
+   "13,2 % sur neuf mois (publié)",
+   "12,4 % au 3e trimestre contre 15,9 %."
+  ],
+  [
+   "Coefficient d'exploitation",
+   "41,6 % contre 38,9 %",
+   "2 730 / 6 561 ; 2 671 / 6 873 M NOK (neuf mois, associés compris)."
+  ],
+  [
+   "Coût du risque",
+   "≈ 0,08 % des prêts",
+   "152 × 4/3 / 268 300."
+  ],
+  [
+   "Excédent de capital",
+   "≈ 7,9 NOK par certificat",
+   "(17,1 − 15,9 %) × 141,5 Md NOK de risques pondérés (26 610 / 18,8 %) × 66,8 % / 144,2."
+  ],
+  [
+   "Dividende",
+   "13,50 NOK, 6,2 %, 71 % du bénéfice",
+   "1 947 M NOK / 144,2 = 13,50 ; / 217,6 ; / 19,08."
+  ],
+  [
+   "VE, cash-flow libre",
+   "non retenus (banque)",
+   "Sans objet."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 1,9 %",
+   "Scénarios pondérés, dividende de 6,2 % compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 7,4 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "0,57",
+   "21,0 % contre −36,7 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Taux à 4,50 % répercutés, pertes basses : BPA 19,5 × 13,5 → environ 263 NOK (+21 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "BPA 18,0 × 12 → environ 216 NOK (−1 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Pertes sur entreprises et marge d'intérêt en baisse : BPA 14,5 × 9,5 → environ 138 NOK (−37 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "BPA +6 %/an, PER 13 → environ 307 NOK (+13 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "BPA +3 %/an, PER 12 → environ 245 NOK (+9 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "BPA −2 %/an, PER 9,5 → environ 151 NOK (−1 %/an dividende compris)."
+  }
+ ],
+ "risques": [
+  "Pertes sur entreprises et immobilier professionnel si les taux restent à 4,50 %.",
+  "Concurrence sur le crédit logement et les dépôts.",
+  "Exigences de capital norvégiennes, parmi les plus élevées d'Europe.",
+  "Couronne norvégienne pour un investisseur en euros ; titre peu échangé."
+ ],
+ "changer": "Plus positif : rentabilité revenue au-dessus de 14 % deux trimestres de suite ; marge d'intérêt en hausse ; cours vers 175-180 NOK (10 fois le bénéfice). Plus négatif : pertes au-dessus de 0,25 % des prêts ; CET1 sous 16 % ; rentabilité sous 12 %.",
+ "faits": [
+  {
+   "d": "2026-02-12",
+   "t": "Résultats 2025 : 4 367 M NOK, dividende de 13,50 NOK."
+  },
+  {
+   "d": "2026-09",
+   "t": "La Banque de Norvège porte son taux à 4,50 %."
+  },
+  {
+   "d": "2026-10-29",
+   "t": "3e trimestre : résultat 954 M NOK (−19 %), BPA 4,19 NOK."
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Hausse des taux appliqués aux particuliers."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats annuels et dividende (date à confirmer)"
+  },
+  {
+   "d": "2027-04",
+   "t": "Détachement probable du dividende"
+  }
+ ],
+ "niveaux": "217,6 NOK ; plus haut de 52 semaines 224,4. Repères : 10 fois le BPA = 176 NOK ; actif net 135,2 NOK.",
+ "dividende": "13,50 NOK pour 2025, 71 % du bénéfice. Politique : environ la moitié du bénéfice des porteurs ; 2025 va au-delà.",
+ "acces": "Oslo, en couronnes norvégiennes. Éligibilité PEA d'un certificat de fonds propres : à vérifier. Retenue norvégienne de 25 %, 15 % par convention. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "taux directeur norvégien": 1,
+  "pertes sur crédits": -2,
+  "immobilier norvégien": 1,
+  "concurrence sur les dépôts": -1,
+  "couronne norvégienne": 1,
+  "exigences de capital": -1
+ },
+ "liens": [
+  [
+   "SB1NO.OL",
+   "pair de l'alliance (SpareBank 1 Sør-Norge)"
+  ],
+  [
+   "DNB.OL",
+   "concurrent"
+  ]
+ ],
+ "averifier": [
+  "Montant par certificat de 13,50 NOK : lu dans un tableau ambigu, recoupé par 1 947 M NOK / 144,2",
+  "Part exacte de l'immobilier professionnel dans les prêts risqués",
+  "Historique de la fusion de 2023",
+  "Éligibilité PEA",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "SpareBank 1 SMN, rapport du 3e trimestre 2026 (sparebank1.no)",
+  "Communiqué du 2026-10-29 (inderes.fi)",
+  "Étage 1 Europe, data/sectors.json"
+ ],
+ "date": "2026-12-18",
+ "type": "rapide",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 3,5×16 + 3,5×16 + 4,5×12) / 56 = 72 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 2,5 = 50. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Maillon banques : Wells Fargo 68 / 70, Western Alliance 65 / 80, Northpointe 55 / 80. Qualité au-dessus, valorisation en dessous : pas de promotion. Erreur de l'étage 1 : 228,41 millions de titres contre 144,2 ; capitalisation surestimée de 58 %. Analyse, pas une recommandation.",
+ "notes": {
+  "q": 72,
+  "p": 50,
+  "v": 50,
+  "conf": "moyenne"
+ }
+}
