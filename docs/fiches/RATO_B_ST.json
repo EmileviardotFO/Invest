@@ -1,0 +1,277 @@
+{
+ "tk": "RATO-B.ST",
+ "name": "Ratos AB (action B)",
+ "place": "Nasdaq Stockholm",
+ "cur": "SEK",
+ "cours": 45.5,
+ "verdict": "à surveiller — petite capitalisation en plein recentrage : les deux foyers de problèmes sont vendus, les bénéfices remontent, mais le PER de 7 affiché par le radar est un leurre (plus-value de 2025) et le cours est déjà au plus haut de 52 semaines, à peu près à la valeur comptable",
+ "eliminatoires": "Aucun critère déclenché. Dette nette de 2 462 M SEK hors loyers au 2026-09-30 (1,0 fois l'EBITDA selon la société), avant l'encaissement attendu d'environ 800 M SEK. Échéancier et auditeur non relus.",
+ "structurel": "Structurel et plutôt favorable : sortie de la jardinerie (Plantasjen) et de la vente de véhicules (Kvd), décidée en mars 2026 et exécutée en novembre. La hausse du résultat du 3e trimestre (EBITA ajusté +29 %) est en partie cyclique (Diab, Aibel).",
+ "these": "Petite capitalisation (≈ 1,3 Md€). Holding suédoise de PME industrielles et de services, plus des parts dans Aibel (énergie en mer) et Sentia (bâtiment, 30,7 %). Nouvelle stratégie 2026 : moins de sociétés, des acquisitions d'appoint, un actif net publié par participation en 2027. L'intérêt dépend de la preuve que les plateformes gagnent au moins 10 % de marge.",
+ "histoire": "Ancienne maison suédoise d'investissement (origines à relire). 2025 : sortie de la construction (airteam, introduction en bourse de Sentia), 2 809 M SEK de résultat des activités cédées. 19 mars 2026 : nouvelle stratégie sous Gustaf Salford. Novembre 2026 : vente de Kvd (15) et de Plantasjen (24).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Positions de niche : âmes de matériaux composites (Diab), présentation en magasin (HL Display), entretien d'infrastructures (Presis)"
+   ],
+   "contre": [
+    "Ensemble disparate, sans lien industriel entre les sociétés",
+    "Cœur nordique et cyclique"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "HL Display à 14,9 % et LEDiL à 15,1 % de marge d'EBITA au 3e trimestre",
+    "Aibel : 359 M SEK d'EBITA ajusté en neuf mois (+20 %)"
+   ],
+   "contre": [
+    "Marge de 8,7 % seulement en 2025 sur le cœur majoritaire (base de la société)",
+    "Speed et TFS reculent"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Moins de distribution de détail après les deux ventes",
+    "Croissance interne de 5,9 % au 3e trimestre"
+   ],
+   "contre": [
+    "Peu de revenu récurrent publié",
+    "Dépréciations répétées : 1 049 M SEK sur Plantasjen en 2025, encore ≈ 1 Md à la vente"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Dette nette de 1,0 fois l'EBITDA hors loyers",
+    "Flux d'exploitation de 2 454 M SEK sur douze mois"
+   ],
+   "contre": [
+    "Minoritaires de 2 396 M SEK à ne pas oublier",
+    "Résultat comptable en perte sur douze mois"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "VE ≈ 8,9 fois l'EBITA ajusté de douze mois, 9,6 fois après les deux ventes",
+    "Environ 1,0 fois l'actif net ; 1,07 après les pertes de cession"
+   ],
+   "contre": [
+    "PER comptable non calculable ; celui du radar est faux",
+    "Plus haut de 52 semaines (45,6 SEK)"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Actif net par participation publié dès 2027 : peut révéler Aibel et Sentia"
+   ],
+   "contre": [
+    "Asymétrie de 0,85 ; espérance de 4 % à 12 mois"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "45,50 SEK",
+   "Clôture relevée à l'étage 1 (daté du 2026-12-17)."
+  ],
+  [
+   "Capitalisation",
+   "14 902 M SEK (≈ 1,3 Md€)",
+   "45,5 × 327 510 688 actions (2026-09-30) ; 11,37 SEK par euro (étage 1)."
+  ],
+  [
+   "BPA de douze mois",
+   "≈ −0,73 SEK (activités poursuivies)",
+   "−2,07 + 4,57 − 3,23 ; la société publie −0,72."
+  ],
+  [
+   "PER du radar (7,0)",
+   "écarté",
+   "6,46 SEK en 2025, dont 2 809 M SEK de résultat des activités cédées."
+  ],
+  [
+   "VE / EBITA ajusté",
+   "8,9",
+   "(14 902 + 2 462 de dette hors loyers + 2 396 de minoritaires) / 2 230 M SEK. L'EBITA comprend les parts d'Aibel et Sentia."
+  ],
+  [
+   "VE / EBITA après les deux ventes",
+   "≈ 9,6",
+   "(14 902 + 1 662 + 2 396) / (2 078 − 94). Dette réduite des ≈ 100 et ≈ 700 M SEK attendus ; mélange d'EBITA ajusté et publié pour Kvd."
+  ],
+  [
+   "Cours / actif net",
+   "0,99 ; ≈ 1,07 après pertes de cession",
+   "45,5 / 46,13 ; (15 109 − 1 000 − 180) / 327,5 = 42,5 SEK."
+  ],
+  [
+   "Flux d'exploitation − investissements",
+   "2 074 M SEK, 13,9 %",
+   "2 454 − (394 + 289 − 303). AVANT remboursement des loyers, non relevé : flatteur."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "1,0 hors loyers ; 1,9 avec",
+   "Publié."
+  ],
+  [
+   "Sentia",
+   "≈ 18 % de la capitalisation",
+   "2,7 Md SEK (valeur de marché selon la société) / 14,9."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 4,4 %",
+   "Scénarios pondérés, dividende de 3,1 % compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 6,2 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "0,85",
+   "31,3 % contre −36,6 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "EBITA du périmètre restant à 2 250 M SEK, 10,5 fois → environ 59,7 SEK (+31 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "EBITA de 2 080 M SEK, 9,5 fois → environ 47,9 SEK (+5 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Cycle industriel et Aibel en recul : 1 800 M SEK, 7,5 fois → environ 28,8 SEK (−37 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "EBITA +8 %/an, 10,5 fois, dette et minoritaires ramenés à 2,5 Md SEK → environ 85,8 SEK (+17 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "EBITA +4 %/an, 9 fois, 3,0 Md SEK → environ 57,2 SEK (+8 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "EBITA à 1 700 M SEK, 7,5 fois → environ 26,5 SEK (−7 %/an dividende compris)."
+  }
+ ],
+ "risques": [
+  "Nouvelles dépréciations dans des sociétés peu performantes (Oase, Speed).",
+  "Cycle industriel et pétrolier nordique (Diab, Aibel).",
+  "Acquisitions d'appoint payées trop cher.",
+  "Clôture des deux ventes soumise aux autorités ; 182 M SEK de Plantasjen payés par un prêt au vendeur sur huit ans."
+ ],
+ "changer": "Plus positif : marge d'EBITA du cœur au-dessus de 10 % ; actif net publié nettement au-dessus du cours ; repli vers 38 SEK. Plus négatif : dette au-dessus de 2,5 fois l'EBITDA ; nouvelle dépréciation de plus de 500 M SEK ; baisse d'Aibel.",
+ "faits": [
+  {
+   "d": "2026-03-19",
+   "t": "Stratégie 2026-2028 : croissance ≥ 5 %, marge ≥ 10 %, dette de 1,5 à 2,5 fois l'EBITDA."
+  },
+  {
+   "d": "2026-10-23",
+   "t": "3e trimestre : ventes 4 427 M SEK (+5,9 % organique), EBITA ajusté 480 (+29 %)."
+  },
+  {
+   "d": "2026-11-15",
+   "t": "Vente de Kvd : 715 M SEK, perte d'environ 180."
+  },
+  {
+   "d": "2026-11-24",
+   "t": "Vente de Plantasjen : 400 M SEK hors loyers, perte d'environ 1 Md."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01-28",
+   "t": "Résultats annuels 2026"
+  },
+  {
+   "d": "2027-03",
+   "t": "Clôtures attendues des deux ventes (1er trimestre)"
+  },
+  {
+   "d": "2027-04-20",
+   "t": "1er trimestre 2027"
+  }
+ ],
+ "niveaux": "45,50 SEK, plus haut de 52 semaines 45,60. Repères : actif net 46,1 SEK, ≈ 42,5 après pertes ; 8 fois l'EBITA restant ≈ 36 SEK.",
+ "dividende": "1,40 SEK pour 2025, 3,1 %. Objectif : 30 à 50 % du bénéfice ajusté.",
+ "acces": "Stockholm, en couronnes suédoises. Société suédoise : éligible au PEA en principe ; retenue suédoise de 30 %, 15 % par convention. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "cycle industriel nordique": 2,
+  "investissements pétroliers et gaziers": 1,
+  "taux d'intérêt": -1,
+  "consommation": 0,
+  "couronne suédoise": 0
+ },
+ "liens": [
+  [
+   "STOR-B.ST",
+   "comparable (Storskogen)"
+  ],
+  [
+   "INVE-B.ST",
+   "comparable (Investor)"
+  ]
+ ],
+ "averifier": [
+  "Chiffres retraités du 2026-12-02 (tableur non lu)",
+  "Loyers remboursés, donc cash-flow libre réel",
+  "Valeur de la part dans Aibel",
+  "Actionnaire de contrôle (votes A), auditeur, échéancier de la dette",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "Ratos, rapport du 3e trimestre 2026 (mfn.se, 2026-10-23)",
+  "Ratos, communiqués du 2026-03-19, 2026-11-15, 2026-11-24 et 2026-12-02",
+  "Étage 1 Europe"
+ ],
+ "date": "2026-12-18",
+ "type": "rapide",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (2,5×12 + 3×16 + 2,5×16 + 3,5×12) / 56 = 57 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Maillon « conglomérats » : deux sociétés notées seulement, dont Storskogen (55 / 70) ; règle de repli (70 / 60) non remplie. Radar et étage 1 trompeurs (PER 7,0 gonflé par une plus-value, dette introuvable). Analyse, pas une recommandation.",
+ "notes": {
+  "q": 57,
+  "p": 60,
+  "v": 70,
+  "conf": "moyenne"
+ }
+}
