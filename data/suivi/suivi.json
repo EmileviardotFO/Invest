@@ -1,20 +1,14 @@
 {
- "genere": "2026-12-18 04:54 UTC",
+ "genere": "2026-12-18 04:58 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1075,
   "todo": 938,
-  "en_cours": 6,
-  "fait": 131,
+  "en_cours": 5,
+  "fait": 132,
   "maj_file": "2026-12-18"
  },
  "en_cours": [
-  {
-   "symbol": "CTPNV.AS",
-   "name": "CTP",
-   "type": "rapide",
-   "started": "2026-12-18T04:50Z"
-  },
   {
    "symbol": "UMI.BR",
    "name": "Umicore",
@@ -965,11 +959,11 @@
  },
  "realise": {
   "complete": 23,
-  "rapide": 108
+  "rapide": 109
  },
  "rythme_7_jours": {
   "complete": 2.4,
-  "rapide": 10.3
+  "rapide": 10.4
  },
  "projection_objectif": {
   "complete": "2026-12-30",
@@ -1042,9 +1036,9 @@
   {
    "date": "2026-12-18",
    "complete": 2,
-   "rapide": 6,
+   "rapide": 7,
    "cumul_complete": 23,
-   "cumul_rapide": 108
+   "cumul_rapide": 109
   }
  ],
  "secteurs": {
@@ -1074,7 +1068,7 @@
    "complete_fait": 5
   },
   "immobilier": {
-   "fait": 5,
+   "fait": 6,
    "todo": 36,
    "complete_fait": 1
   },
@@ -1522,7 +1516,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 118,
+  "pas encore contrôlée": 119,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2080,6 +2074,11 @@
   },
   {
    "symbole": "ATEA.OL",
+   "date": "2026-12-18",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CTPNV.AS",
    "date": "2026-12-18",
    "type": "rapide"
   },

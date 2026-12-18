@@ -1,0 +1,305 @@
+{
+ "tk": "CTPNV.AS",
+ "name": "CTP N.V.",
+ "place": "Euronext Amsterdam",
+ "cur": "EUR",
+ "cours": 12.84,
+ "verdict": "à surveiller, candidate à une analyse complète — CTP se paie 0,62 fois son actif net et 12,6 fois le bénéfice visé pour 2026, alors que ses loyers progressent de 12,5 %. La décote a une raison : une dette à 46,6 % de la valeur des actifs, au-dessus de son propre objectif, et des actifs qui ne s'apprécient presque plus",
+ "eliminatoires": "Aucun critère déclenché. Liquidité de 2,1 Md€ pour une première échéance de 500 M€ en février 2027, dette à 99,9 % fixe ou couverte, 4,5 ans de durée moyenne. Couverture des intérêts de 2,5 fois contre 1,5 exigée par les prêteurs. Réserve : endettement (46,6 %) au-dessus de la cible de 40 à 45 %.",
+ "structurel": "Mixte. Les loyers, les taux d'occupation et le bénéfice récurrent montent : rien de cassé dans l'activité. Mais le gain de valeur des actifs tombe de 774 à 56 M€ sur neuf mois : le moteur qui faisait baisser l'endettement s'est arrêté. Cause précise de la baisse de 34 % depuis le plus haut : non identifiée dans une source retenue.",
+ "these": "Propriétaire et constructeur d'entrepôts en Europe centrale, qui bâtit à 10 % de rendement sur coût et se finance à 3,3 %. Tant que cet écart dure, le bénéfice grandit. Le point faible est le bilan : sans hausse de valeur des actifs, la croissance consomme de la dette.",
+ "histoire": "Groupe fondé en République tchèque, société de droit néerlandais, cotée à Amsterdam depuis mars 2021 (à relire). Dirigé par son fondateur Remon Vos, actionnaire majoritaire (part à relire). Présent dans 11 pays. Ne pas confondre avec les CTP américaines ou CTP plc.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "15,1 millions de m² loués dans 11 pays, surtout en Europe centrale et orientale",
+    "Réserve foncière de 33,4 millions de m² : plus de deux fois le parc actuel",
+    "Aucun locataire au-dessus de 2,2 % des loyers, les 50 premiers font 33 % (fin 2025)"
+   ],
+   "contre": [
+    "Roumanie en surcapacité passagère selon la direction",
+    "Très dépendant de l'industrie et de la logistique d'Europe centrale"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Construit à 10,0 % de rendement sur coût quand son parc rapporte 6,5 % : création de valeur à chaque livraison",
+    "63 % des nouvelles locations viennent de clients déjà présents ; environ 93 % de fidélité",
+    "Parc en grappes : le client s'agrandit sur place"
+   ],
+   "contre": [
+    "Loyers signés au 3e trimestre stables : 5,63 € par m² contre 5,64",
+    "93 % d'occupation : correct, pas exceptionnel"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Loyers contractuels de 6,3 ans en moyenne, 99,3 % encaissés",
+    "Loyers à périmètre constant +4,8 %"
+   ],
+   "contre": [
+    "Un développeur : 1,5 Md€ investis en 2025 pour 383 M€ de flux d'exploitation",
+    "Pré-locations des chantiers en recul, vers 55 % selon la direction",
+    "Livraisons 2026 ramenées au bas de la fourchette, environ 1,4 million de m²"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Dette fixe ou couverte à 99,9 %, coût moyen de 3,3 %",
+    "Aucune échéance avant février 2027, liquidité de 2,1 Md€"
+   ],
+   "contre": [
+    "Endettement de 46,6 % contre 46,1 % fin 2025 et une cible de 40 à 45 %",
+    "Dette nette de 9,5 fois l'EBITDA normalisé (9,3 fin 2025), plafond visé 10",
+    "Nouvel emprunt à 3,625 %, plus cher que la dette en place",
+    "Dividende en actions émis vers 12,75 €, bien sous l'actif net : dilution"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "0,62 fois l'actif net EPRA (20,78 €)",
+    "12,6 fois le bénéfice EPRA visé pour 2026, avec une croissance de 7 % par action",
+    "Dividende d'environ 5,4 %"
+   ],
+   "contre": [
+    "L'actif net repose sur des expertises à 6,5 % de rendement brut : un demi-point de plus l'ampute d'environ 2,5 € par action",
+    "VE / EBITDA d'environ 16 contre 14,1 pour le maillon européen"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Espérance d'environ 16 % à 12 mois et 9 % par an à 5 ans",
+    "Asymétrie favorable : 1,49"
+   ],
+   "contre": [
+    "Très sensible aux taux longs",
+    "Pas de vente d'actifs prévue pour baisser la dette"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "12,84 €",
+   "Clôture du 2026-12-17 (étage 1, data/fundamentals/eu.json ; pas de fichier de graphique)."
+  ],
+  [
+   "Actions",
+   "501,96 M",
+   "Après le dividende en actions d'octobre 2026 (communiqué). L'étage 1 utilise 456,3 M (2024)."
+  ],
+  [
+   "Capitalisation",
+   "6 445 M€",
+   "12,84 × 501,96."
+  ],
+  [
+   "Dette nette (estimation)",
+   "≈ 9 040 M€",
+   "46,6 % × 19,4 Md€ d'actifs. La société ne publie que le ratio dans le communiqué."
+  ],
+  [
+   "Cours / actif net EPRA",
+   "0,62",
+   "12,84 / 20,78 (2026-09-30, avant les actions nouvelles)."
+  ],
+  [
+   "PER EPRA, douze mois",
+   "14,3",
+   "0,85 + 0,75 − 0,70 = 0,90 €, bénéfice EPRA ajusté de la société."
+  ],
+  [
+   "PER EPRA sur l'objectif 2026",
+   "12,6",
+   "12,84 / 1,02 (objectif de 1,01 à 1,03 €). Il faut 0,27 € au 4e trimestre, contre 0,25 en moyenne."
+  ],
+  [
+   "Rendement du bénéfice EPRA",
+   "6,8 %",
+   "(405,0 + 365,2 − 332,6) = 438 M€ / capitalisation. Le cash-flow libre après chantiers est négatif."
+  ],
+  [
+   "VE / EBITDA normalisé (estimation)",
+   "≈ 16,3",
+   "15 486 / 952 ; EBITDA déduit du ratio publié de 9,5."
+  ],
+  [
+   "Choc de rendement",
+   "≈ −2,5 € par action, −12 %",
+   "HYPOTHÈSE : rendement de 6,5 à 7,0 % sur 17,4 Md€ = −1,24 Md€ / 502 M, avant impôt différé."
+  ],
+  [
+   "Prix du dividende en actions",
+   "≈ 12,75 €",
+   "36,95 droits × 0,345 €."
+  ],
+  [
+   "Dividende",
+   "≈ 0,69 € ; 5,4 %",
+   "2 × acompte de 0,345 €. HYPOTHÈSE : solde égal à l'acompte ; politique de 70 à 80 % du bénéfice EPRA."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 16,1 %",
+   "Scénarios pondérés, dividende (5,4 %) compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 8,7 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "1,49",
+   "35,2 % contre −23,7 %, hors dividende."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 10,7 ; VE / EBITDA 14,1 ; endettement 6,0 fois",
+   "data/sectors.json, foncières européennes. PER comptables, gonflés par les réévaluations : peu comparables."
+  ]
+ ],
+ "risques": [
+  "Baisse de la valeur des actifs : elle pousserait l'endettement vers 50 % et pourrait imposer une augmentation de capital (perte permanente).",
+  "Taux longs en hausse : effet double, sur la dette et sur les expertises.",
+  "Chantiers loués trop lentement (1,7 million de m² en cours).",
+  "Dilution répétée par le dividende en actions sous l'actif net.",
+  "Actionnaire majoritaire et dirigeant fondateur : minoritaires peu influents."
+ ],
+ "changer": "Plus positif : endettement sous 45 % sans émission d'actions ; obligation de février 2027 refinancée sous 3,75 % ; pré-locations au-dessus de 60 %. Plus négatif : endettement au-dessus de 48 % ; résultat de réévaluation négatif ; couverture des intérêts sous 2,2 fois ; note de crédit abaissée.",
+ "faits": [
+  {
+   "d": "2026-02-26",
+   "t": "Exercice 2025 : bénéfice EPRA ajusté de 0,85 € par action, actif net de 20,39 €."
+  },
+  {
+   "d": "2026-08",
+   "t": "Obligation verte de 500 M€ à trois ans, coupon de 3,625 %."
+  },
+  {
+   "d": "2026-10-05",
+   "t": "88,7 % du capital choisit le dividende en actions : 11,8 millions de titres créés."
+  },
+  {
+   "d": "2026-10-29",
+   "t": "Neuf mois : loyers bruts 632 M€ (+12,5 %), bénéfice net 320 M€ (−63 %), rachat d'actions de 100 M€ au plus."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Remboursement de 500 M€ et résultats annuels (date à confirmer)"
+  }
+ ],
+ "niveaux": "12,84 € ; plus haut de 52 semaines 19,60. Repères : 10 fois le bénéfice 2026 = 10,2 € ; 15 fois = 15,3 € ; actif net 20,78 €.",
+ "dividende": "0,63 € au titre de 2025 ; acompte 2026 de 0,345 €. Payable en actions ou en espèces.",
+ "acces": "Amsterdam, en euros. Société néerlandaise ; éligibilité au PEA à vérifier (foncière). Retenue néerlandaise de 15 %. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "taux d'intérêt longs": -2,
+  "demande d'entrepôts en Europe centrale": 2,
+  "relocalisation industrielle en Europe": 1,
+  "coûts de construction": -1,
+  "guerre en Ukraine": -1,
+  "inflation (loyers indexés)": 1
+ },
+ "liens": [
+  [
+   "SGRO.L",
+   "concurrent (Segro)"
+  ],
+  [
+   "PLD",
+   "concurrent (Prologis)"
+  ],
+  [
+   "WDP.BR",
+   "concurrent, Roumanie et Benelux"
+  ],
+  [
+   "MRL.MC",
+   "foncière notée du maillon"
+  ]
+ ],
+ "averifier": [
+  "Dette nette et EBITDA exacts (estimés ici à partir des ratios)",
+  "Note et perspective S&P : un titre évoque une perspective négative, page illisible et non datée",
+  "Part de Remon Vos",
+  "Cause de la baisse du cours depuis le plus haut",
+  "PEA et Trade Republic"
+ ],
+ "sources": [
+  "CTP, communiqué du 3e trimestre 2026 (2026-10-29, ctp.eu)",
+  "CTP, résultats 2025 (2026-02-26)",
+  "CTP, dividende en actions (2026-10-05)",
+  "Transcription de la conférence du 3e trimestre (Investing.com)",
+  "Étage 1 Europe, data/sectors.json"
+ ],
+ "date": "2026-12-18",
+ "type": "rapide",
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Livraisons tenues, refinancement bon marché : bénéfice EPRA 1,12 × 15,5 → environ 17,36 € (+35 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Objectifs tenus sans réévaluation : 1,08 × 13,5 → environ 14,58 € (+14 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Rendements exigés en hausse, locations lentes : 0,98 × 10 → environ 9,80 € (−24 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Milliard d'euros de loyers dépassé, dette sous 45 % : 1,45 × 15 → environ 21,75 € (+17 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Bénéfice par action +6,5 %/an : 1,25 × 13 → environ 16,25 € (+10 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Actifs dévalués, augmentation de capital : 0,95 × 9,5 → environ 9,03 € (−2 %/an dividende compris)."
+  }
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 3,5×16 + 2,5×12) / 56 = 71 ; potentiel = 20 × 3,5 = 70 ; valorisation = 20 × 4 = 80. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Foncière : bénéfice EPRA et actif net à la place du cash-flow libre. Pairs notés en passe rapide : Simon Property 73 / 50, Merlin 68 / 60, Camden 66 / 70 : deuxième en qualité, première en valorisation, et règle de repli (70 / 60) remplie : PROMUE. Pas de couche « immobilier ». Analyse, pas une recommandation.",
+ "notes": {
+  "q": 71,
+  "p": 70,
+  "v": 80,
+  "conf": "moyenne"
+ }
+}
