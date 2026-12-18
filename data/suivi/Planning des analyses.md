@@ -8,9 +8,9 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-18 08:14 UTC.
+Généré le 2026-12-18 08:29 UTC.
 
-**File** : 944 à faire · 0 en cours · 137 faites (file mise à jour le 2026-12-18).
+**File** : 946 à faire · 0 en cours · 137 faites (file mise à jour le 2026-12-18).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
@@ -126,7 +126,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : LEONARDO - SOCIETA' PER AZIONI (LDO.MI) — aeronautique-defense · Italie · source leader
 
 ### Passe de 04:47
-- **Complète** : bioMérieux (BIM.PA) — outils-diagnostic · France · source leader
+- **Complète** : Coloplast (COLO-B.CO) — materiel-medical · Danemark · source leader
 - Rapide : FINCANTIERI S.P.A. (FCT.MI) — aeronautique-defense · Italie · source radar
 - Rapide : MARKS AND SPENCER GROUP P.L.C. (MKS.L) — grande-distribution · Royaume-Uni · source leader
 - Rapide : Cairn Homes Public Limited Company (CRN.L) — construction-residentielle · Royaume-Uni · source radar · petite capitalisation
@@ -137,7 +137,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 25/12/2026
 
 ### Passe de 01:13
-- **Complète** : Wolters Kluwer (WKL.AS) — logiciels · Pays-Bas · source leader
+- **Complète** : Compass Group (CPG.L) — restauration · Royaume-Uni · source leader
 - Rapide : BALCHEM CORP (BCPC) — chimie · États-Unis · source radar
 - Rapide : HEICO CORP (HEI) — aeronautique-defense · États-Unis · source leader
 - Rapide : USANA HEALTH SCIENCES INC (USNA) — pharma · États-Unis · source radar · petite capitalisation
@@ -146,7 +146,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : ARKEMA (AKE.PA) — chimie · France · source leader
 
 ### Passe de 04:47
-- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- **Complète** : bioMérieux (BIM.PA) — outils-diagnostic · France · source leader
 - Rapide : BREEDON GROUP PLC (BREE.L) — materiaux-construction · Royaume-Uni · source radar · petite capitalisation
 - Rapide : SEVERN TRENT PLC (SVT.L) — gaz-eau · Royaume-Uni · source leader
 - Rapide : EVN AG (EVN.VI) — electricite · Autriche · source radar
