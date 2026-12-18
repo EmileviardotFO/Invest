@@ -1,0 +1,295 @@
+{
+ "tk": "UMI.BR",
+ "name": "Umicore SA",
+ "place": "Euronext Bruxelles",
+ "cur": "EUR",
+ "cours": 17.51,
+ "verdict": "attendre — un redressement réel et un prix modéré (9,8 fois le bénéfice ajusté de douze mois), mais ce bénéfice a été gonflé par les métaux précieux du 1er semestre : sur le rythme attendu au 2e, le PER remonte vers 14",
+ "eliminatoires": "Aucun critère déclenché. Dette nette de 1 451 M€ au 2026-06-30 (1,52 fois l'EBITDA selon la société), trésorerie de 1 799 M€ contre 892 M€ de dettes à moins d'un an. Point à connaître : l'or de production a été vendu (525 M€ encaissés en 2025) puis loué ; c'est une forme de financement qui n'apparaît pas dans la dette.",
+ "structurel": "Mixte. Le redressement des marges et la discipline d'investissement sont réels. Mais le recul d'un tiers depuis août arrive sans mauvaise nouvelle propre trouvée : HYPOTHÈSE, le marché retire la prime liée aux métaux. Structurel à plus long terme : le pot catalytique disparaîtra avec la voiture thermique, et la batterie, censée le remplacer, ne gagne presque rien.",
+ "these": "Groupe belge de recyclage de métaux précieux et de catalyseurs automobiles, qui finance une activité de batteries décevante. La catalyse et le recyclage sont rentables et difficiles à copier. Le bénéfice dépend du prix des métaux, et les usines de batteries avec Volkswagen absorbent le cash.",
+ "histoire": "Issu de l'Union Minière, société belge ancienne recentrée sur la technologie des matériaux (dates à relire). 2024 : perte nette de 1 480 M€ après dépréciation des batteries. 2025 : vente et location de l'or de production, gain après impôt de 383 M€. Ionway : coentreprise de matériaux de batteries avec PowerCo (Volkswagen).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Recycle des métaux rares dont l'Europe manque : platine, palladium, rhodium, or, argent",
+    "Catalyse à niveau record en 2025 : 450 M€ d'EBITDA ajusté",
+    "Matériaux de batteries produits en Europe, sujet de souveraineté"
+   ],
+   "contre": [
+    "La catalyse, plus de la moitié de l'EBITDA 2025, dépend du moteur thermique",
+    "Batteries : quelques clients automobiles seulement (Volkswagen)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Procédé de recyclage complexe, peu d'usines comparables au monde",
+    "Rentabilité des capitaux de 23,0 % au 1er semestre 2026 (16,4 % un an avant)",
+    "Marge d'EBITDA de 30,2 % des ventes hors métaux"
+   ],
+   "contre": [
+    "Une partie de la marge vient du prix des métaux, pas de l'avantage",
+    "Batteries : concurrence asiatique moins chère"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Contrats de batteries avec volumes minimums payés",
+    "Métaux couverts en bonne partie jusqu'en 2028",
+    "60 M€ d'économies au semestre"
+   ],
+   "contre": [
+    "2e semestre attendu nettement plus faible : environ 425 M€ d'EBITDA contre 577",
+    "L'EBITDA des batteries (19 M€ pour les cathodes) repose sur des indemnités de volumes, pas sur des ventes"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Dette nette de 1 451 M€, 1,5 fois l'EBITDA",
+    "Flux opérationnel libre de 295 M€ au semestre"
+   ],
+   "contre": [
+    "Après 185 M€ versés à Ionway et aux coentreprises et 58 M€ d'intérêts, il n'en reste qu'environ 52",
+    "Or loué plutôt que détenu : engagement hors dette",
+    "Fonds propres réduits à 2 451 M€ après la perte de 2024"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "PER ajusté de 9,8 ; VE / EBIT ajusté de 7,9 contre 15,9 pour le maillon européen",
+    "VE / EBITDA de 5,7 contre 6,8"
+   ],
+   "contre": [
+    "PER d'environ 14 sur le rythme du 2e semestre (estimation à nous)",
+    "PER bas en haut de cycle des métaux : piège classique",
+    "Bénéfice publié de douze mois gonflé par la vente de l'or : non retenu"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Décision d'agrandir le recyclage attendue au 2e semestre 2026",
+    "Cours déjà 34 % sous son plus haut"
+   ],
+   "contre": [
+    "Espérance modeste : environ 3 % à 12 mois et 5 % par an à 5 ans",
+    "Prix des métaux imprévisible"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "17,51 €",
+   "Clôture du 2026-12-17 (docs/charts/UMI_BR.json) ; étage 1 : 17,35."
+  ],
+  [
+   "Capitalisation",
+   "4 212 M€",
+   "17,51 × 240,56 M d'actions hors autocontrôle (2025-12-31)."
+  ],
+  [
+   "BPA ajusté de douze mois",
+   "1,78 €",
+   "1,20 + 1,14 − 0,56 (au 2026-06-30)."
+  ],
+  [
+   "PER ajusté",
+   "9,8",
+   "17,51 / 1,78. Le comptable (384,5 + 240 − 137 = 488 M€, PER 8,6) contient l'essentiel du gain de 383 M€ sur l'or."
+  ],
+  [
+   "Dette nette",
+   "1 451 M€",
+   "2 358 + 892 − 1 799, au 2026-06-30."
+  ],
+  [
+   "VE / EBIT ajusté",
+   "7,9",
+   "(4 212 + 1 451) / (579 + 442 − 302 = 719)."
+  ],
+  [
+   "VE / EBITDA ajusté",
+   "5,7",
+   "5 663 / (847 + 577 − 432 = 992)."
+  ],
+  [
+   "PER au rythme du 2e semestre",
+   "≈ 13,7",
+   "HYPOTHÈSE : EBITDA de 425 M€ (objectif d'un peu plus de 1 Md€ − 577), amortissements 135, intérêts 80, impôt 21,5 %, minoritaires 11 : 1,28 € par an."
+  ],
+  [
+   "Flux opérationnel libre 2025",
+   "524 M€ ; 12,4 %",
+   "Définition de la société, AVANT apports aux coentreprises et intérêts ; traitement des 525 M€ tirés de l'or à relire."
+  ],
+  [
+   "Cash du 1er semestre après coentreprises et intérêts",
+   "≈ 52 M€",
+   "295 − 185 − 58."
+  ],
+  [
+   "Dividende",
+   "0,50 € ; 2,9 %",
+   "42 % du BPA ajusté 2025."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 3,4 %",
+   "Scénarios pondérés, dividende (2,9 %) compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 4,6 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "1,09",
+   "41,1 % contre −37,6 %, hors dividende."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 44,9 ; VE / EBIT 15,9 ; VE / EBITDA 6,8",
+   "data/sectors.json, chimie européenne (11 sociétés ; PER gonflé par des bénéfices déprimés)."
+  ]
+ ],
+ "risques": [
+  "Chute des métaux précieux : elle toucherait le recyclage, puis les couvertures à leur échéance.",
+  "Nouvelle dépréciation des usines de batteries ou apports supplémentaires à Ionway (perte permanente).",
+  "Déclin du moteur thermique plus rapide que prévu.",
+  "Grand investissement de recyclage décidé en haut de cycle.",
+  "Location d'or : coût et disponibilité."
+ ],
+ "changer": "Plus positif : EBITDA du 2e semestre au-dessus de 450 M€ ; apports aux coentreprises divisés par deux en 2027 ; cours vers 14 € (11 fois le rythme bas). Plus négatif : EBITDA 2026 sous 1 Md€ ; dette au-dessus de 2 fois l'EBITDA ; contrat Volkswagen réduit.",
+ "faits": [
+  {
+   "d": "2026-02-20",
+   "t": "Exercice 2025 : EBITDA ajusté 847 M€ (+11 %), bénéfice net de 385 M€ dont 383 de gain sur l'or."
+  },
+  {
+   "d": "2026-07-31",
+   "t": "1er semestre : EBITDA ajusté 577 M€ (+33,5 %), objectif 2026 relevé à un peu plus de 1 Md€."
+  },
+  {
+   "d": "2026-11-26",
+   "t": "Le titre a perdu 32 % en trois mois, sans cause propre identifiée par la presse."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats annuels 2026 (date à confirmer)"
+  }
+ ],
+ "niveaux": "17,51 € ; plus haut de 52 semaines 26,50 ; 16,15 le 2026-11-18. Repères : 8 fois le BPA de douze mois = 14,2 € ; 12 fois = 21,4 €.",
+ "dividende": "0,80 € jusqu'en 2024, 0,25 € en 2025, 0,50 € en 2026.",
+ "acces": "Bruxelles, en euros. Société belge : éligible au PEA. Retenue belge de 30 % (15 % par convention, sur demande). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "platine, palladium, rhodium": 2,
+  "or et argent": 1,
+  "production de voitures thermiques": 2,
+  "demande de batteries en Europe": 1,
+  "dollar": 1,
+  "taux d'intérêt": -1
+ },
+ "liens": [
+  [
+   "JMAT.L",
+   "concurrent (Johnson Matthey)"
+  ],
+  [
+   "BAS.DE",
+   "concurrent en catalyse (BASF)"
+  ],
+  [
+   "VOW3.DE",
+   "client et partenaire (Ionway)"
+  ],
+  [
+   "SYENS.BR",
+   "comparable noté du maillon"
+  ]
+ ],
+ "averifier": [
+  "Cause de la baisse d'août à novembre 2026",
+  "Part exacte de l'EBITDA due au prix des métaux",
+  "Quantité d'or louée et coût",
+  "Engagements restants envers Ionway",
+  "Décision sur l'agrandissement du recyclage",
+  "Bilan au-delà du 2026-06-30"
+ ],
+ "sources": [
+  "Umicore, résultats du 1er semestre 2026 (2026-07-31) et présentation",
+  "Umicore, communiqué annuel 2025 (2026-02-20, Euronext)",
+  "Idéal Investisseur, 2026-11-26 (variation du cours)",
+  "Étage 1 Europe, data/sectors.json, docs/charts/UMI_BR.json"
+ ],
+ "date": "2026-12-18",
+ "type": "rapide",
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Métaux précieux de nouveau en hausse, batteries rentables : BPA ajusté 1,90 × 13 → environ 24,70 € (+41 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Métaux stables, catalyse solide : 1,45 × 12,5 → environ 18,12 € (+4 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Métaux en baisse, contrats de batteries renégociés : 0,95 × 11,5 → environ 10,92 € (−38 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Recyclage agrandi et batteries à l'équilibre : 2,40 × 13 → environ 31,20 € (+15 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "1,75 × 12,5 → environ 21,88 € (+8 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Déclin du pot catalytique, nouvelle dépréciation : 0,90 × 11 → environ 9,90 € (−9 %/an dividende compris)."
+  }
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3,5×16 + 3×16 + 3×12) / 56 = 65 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pairs notés en passe rapide : PPG 67 / 70, Syensqo 65 / 40 ; règle de repli (70 / 60) non remplie. Couche « mines et matériaux » consultée (bénéfice de milieu de cycle). L'étage 1 est périmé (exercice 2024, dette absente) : corrigé ici. Analyse, pas une recommandation.",
+ "notes": {
+  "q": 65,
+  "p": 50,
+  "v": 70,
+  "conf": "moyenne"
+ }
+}
