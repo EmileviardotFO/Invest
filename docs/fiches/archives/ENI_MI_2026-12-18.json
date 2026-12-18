@@ -1,0 +1,293 @@
+{
+ "tk": "ENI.MI",
+ "name": "Eni S.p.A.",
+ "place": "Euronext Milan",
+ "cur": "EUR",
+ "cours": 23.2,
+ "verdict": "attendre — bilan assaini et retours aux actionnaires élevés, mais les 8,8 fois le bénéfice reposent sur un pétrole à 94 $ ; avec le résultat de 2025 (69 $), le PER serait de 13,4",
+ "eliminatoires": "Aucun critère déclenché. Dette nette de 6 702 M€ avant loyers et 12 316 avec, pour 57,6 Md€ de fonds propres ; taux d'endettement publié de 10 %. Des obligations perpétuelles sont classées en fonds propres : dette économique un peu sous-estimée.",
+ "structurel": "Hausse surtout passagère : le Brent passe de 70,85 à 94,05 $ en moyenne sur neuf mois. Une partie est durable : production sous-jacente +7 % et dette nette presque divisée par 1,5 en neuf mois. Le recul de 16 % depuis le 23 octobre suit un sommet ; l'acompte exceptionnel de 0,46 € détaché le 7 décembre en explique une partie (environ 2 points).",
+ "these": "Groupe pétrolier et gazier italien, bon explorateur, qui vend des parts de ses filiales (Plenitude, Enilive) et de ses gisements pour se financer. Au prix actuel du pétrole, il rend plus de 12 % de sa valeur en un an. À 60-65 $, il n'y a plus de décote.",
+ "histoire": "Compagnie nationale italienne fondée en 1953, privatisée à partir de 1995 ; l'État italien garde environ 30 % avec la CDP (à relire). 2026 : Plenitude passe de 70 à 65 % et sort du périmètre consolidé. Ne pas confondre avec Enel.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Production de 1,83 million de barils équivalent pétrole par jour au 3e trimestre (+4 %, +7 % sous-jacent)",
+    "Rôle clé dans l'approvisionnement en gaz de l'Italie",
+    "Filiales de transition valorisées par des investisseurs extérieurs : 1,56 Md€ apportés à Plenitude"
+   ],
+   "contre": [
+    "Présence dans des pays instables d'Afrique et du Moyen-Orient",
+    "État actionnaire : intérêts pas toujours alignés"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Exploration reconnue, découvertes revendues en partie avant exploitation",
+    "Raffinage et biocarburants : Enilive vise 1,4 Md€ d'EBITDA en 2026"
+   ],
+   "contre": [
+    "Pas de maîtrise du prix de vente",
+    "Chimie (Versalis) : 401 M€ de pertes sur neuf mois"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Activités de détail et renouvelables moins cycliques (Plenitude, Enilive)",
+    "Négoce de gaz rentable : environ 1,5 Md€ attendus en 2026"
+   ],
+   "contre": [
+    "86 % du résultat vient de l'exploration-production",
+    "Beaucoup de capital : 7 Md€ d'investissements bruts en 2026",
+    "Revenu non récurrent : il suit le baril"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Dette nette de 6,7 Md€ avant loyers, contre 9,5 fin 2025",
+    "Taux d'endettement de 10 %",
+    "Cash-flow libre de 6,1 Md€ sur douze mois"
+   ],
+   "contre": [
+    "Retours de 2026 (8,3 Md€) supérieurs au cash-flow libre : la différence vient des cessions",
+    "Hybrides et minoritaires : engagements en plus de la dette",
+    "Grand écart habituel entre résultat ajusté et publié"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER ajusté de 8,8 ; cash-flow libre de 9,1 %",
+    "Dividende ordinaire de 4,7 %, plus 5,7 % de rachats"
+   ],
+   "contre": [
+    "Sur le bénéfice de 2025 : 13,4 fois",
+    "Cours en hausse de 44 % depuis fin 2025 : le pétrole cher est déjà payé",
+    "Valero, seul pair noté, se paie 8 fois en haut de cycle"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Soutien du cours par les rachats (3,8 Md€ en 2026)"
+   ],
+   "contre": [
+    "Espérance presque nulle à 12 mois : environ 0 %, dividende compris",
+    "Asymétrie de 0,80 : un retour du baril vers 62 $ coûterait plus que la hausse ne rapporterait"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "23,20 €",
+   "Clôture du 2026-12-17 (docs/charts/ENI_MI.json) ; étage 1 : 22,84."
+  ],
+  [
+   "Capitalisation",
+   "67,0 Md€",
+   "23,20 × 2 886,5 M d'actions (moyenne du 3e trimestre 2026). L'étage 1 compte 3 343,6 M : erreur de +16 %, corrigée ici."
+  ],
+  [
+   "Bénéfice ajusté de douze mois",
+   "7 632 M€ ; 2,64 € par action",
+   "4 989 + 6 436 − 3 793, part du groupe, avant coupons hybrides (≈ −0,08 €)."
+  ],
+  [
+   "PER ajusté",
+   "8,8",
+   "23,20 / 2,64. Comptable : 8,7 (2 608 + 7 595 − 2 518 = 7 685 M€, gains de cession compris)."
+  ],
+  [
+   "PER sur l'année 2025",
+   "13,4",
+   "4 989 / 2 886,5 = 1,73 €, Brent moyen de 69 $. Repère de milieu de cycle."
+  ],
+  [
+   "VE / EBIT ajusté proforma",
+   "4,6",
+   "(66 967 + 12 316 de dette et loyers + 3 132 de minoritaires) / (12 223 + 14 905 − 9 358 = 17 770). EBIT avant une fiscalité pétrolière lourde et avec la part des sociétés associées : non comparable aux 15,3 du maillon, calculés sur le publié."
+  ],
+  [
+   "Cash-flow libre de douze mois",
+   "6 071 M€ ; 9,1 %",
+   "Exploitation 14 406 (13 330 + 10 056 − 8 980) − investissements 8 335 (8 702 + 5 423 − 5 790 ; 2025 déduit de l'étage 1)."
+  ],
+  [
+   "Retours aux actionnaires 2026",
+   "≈ 8,3 Md€ ; 12,4 %",
+   "(1,10 + 0,46 €) × 2 886,5 M + 3,8 Md€ de rachats."
+  ],
+  [
+   "Dette nette / fonds propres et dette",
+   "10 % ; 18 % avec les loyers",
+   "6,7 / (6,7 + 57,6) ; 12,3 / (12,3 + 57,6)."
+  ],
+  [
+   "Dividende ordinaire",
+   "1,10 € ; 4,7 %",
+   "41 % du bénéfice ajusté de douze mois ; 64 % de celui de 2025."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 0,5 %",
+   "Scénarios pondérés, dividende (4,7 %, ordinaire seul) compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 4,1 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "0,80",
+   "24,5 % contre −30,6 %, hors dividende."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 19,9 ; VE / EBIT 15,3 ; cash-flow libre 5,7 %",
+   "data/sectors.json, pétroliers européens (10), sur les comptes publiés de 2025, pétrole plus bas."
+  ]
+ ],
+ "risques": [
+  "Retour du Brent vers 60-65 $ : le bénéfice perdrait environ un tiers ou plus.",
+  "Dépréciations d'actifs si le pétrole baisse durablement (perte permanente).",
+  "Pays à risque : Libye, Égypte, Afrique de l'Ouest.",
+  "Chimie : pertes qui durent malgré la restructuration.",
+  "Taxes exceptionnelles en Italie."
+ ],
+ "changer": "Plus positif : flux d'exploitation 2027 annoncé au-dessus de 14 Md€ avec un Brent à 75 $ ; chimie à l'équilibre ; cours vers 18 € (environ 10 fois le bénéfice 2025). Plus négatif : Brent sous 70 $ sans baisse des rachats ; endettement au-dessus de 20 % ; impôt exceptionnel.",
+ "faits": [
+  {
+   "d": "2026-02-26",
+   "t": "Exercice 2025 : bénéfice ajusté de 4 989 M€ (−5 %), Brent à 69 $."
+  },
+  {
+   "d": "2026-10-23",
+   "t": "3e trimestre : bénéfice ajusté de 2 801 M€ (+125 %), rachats portés à 3,8 Md€, dividende exceptionnel de 0,46 €."
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Détachement du dividende exceptionnel, payé le 9 décembre."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats annuels 2026 et plan (date à confirmer)"
+  },
+  {
+   "d": "2027-03",
+   "t": "Versement trimestriel du dividende ordinaire"
+  }
+ ],
+ "niveaux": "23,20 € ; plus haut de 52 semaines 27,65 (2026-10-23). Repères : 10 fois le bénéfice 2025 = 17,3 € ; 10 fois le bénéfice de douze mois = 26,4 €.",
+ "dividende": "1,10 € pour 2026 (+5 %), en quatre versements, plus 0,46 € exceptionnel.",
+ "acces": "Milan, en euros (aussi à New York). Société italienne : éligible au PEA. Retenue italienne de 26 % (15 % par convention, à récupérer). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "prix du pétrole": 2,
+  "prix du gaz en Europe": 1,
+  "dollar": 1,
+  "marges de raffinage": 1,
+  "conflit au Moyen-Orient": 1,
+  "fiscalité exceptionnelle": -2,
+  "prix du carbone": -1
+ },
+ "liens": [
+  [
+   "TTE.PA",
+   "concurrent (TotalEnergies)"
+  ],
+  [
+   "SHEL.L",
+   "concurrent (Shell)"
+  ],
+  [
+   "REP.MC",
+   "concurrent (Repsol)"
+  ],
+  [
+   "VLO",
+   "pair noté du maillon (raffinage)"
+  ]
+ ],
+ "averifier": [
+  "Nombre exact d'actions en circulation fin décembre",
+  "Montant total des obligations perpétuelles",
+  "Part de l'État italien",
+  "Investissements 2025 comptables (déduits de l'étage 1)",
+  "Sensibilité publiée du bénéfice à 1 $ de Brent",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "Eni, résultats du 3e trimestre 2026 (2026-10-23, eni.com)",
+  "Eni, résultats du 4e trimestre 2025 (2026-02-26)",
+  "Étage 1 Europe, data/sectors.json, docs/charts/ENI_MI.json"
+ ],
+ "date": "2026-12-18",
+ "type": "rapide",
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Pétrole au-dessus de 95 $ : BPA ajusté 2,75 × 10,5 → environ 28,88 € (+24 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Pétrole vers 80 $ : 2,15 × 10,5 → environ 22,57 € (−3 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Pétrole vers 62 $ : 1,40 × 11,5 → environ 16,10 € (−31 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Pétrole cher et valeur des filiales reconnue : 2,90 × 10,5 → environ 30,45 € (+11 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Pétrole vers 75-80 $, rachats d'actions continus : 2,30 × 10,5 → environ 24,15 € (+6 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Pétrole vers 60 $, chimie toujours en perte : 1,30 × 11 → environ 14,30 € (−5 %/an dividende compris)."
+  }
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3×16 + 2,5×16 + 4×12) / 56 = 64 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 3 = 60. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pair noté en passe rapide : Valero 63 / 40 (raffineur pur, peu comparable) ; règle de repli (70 / 60) non remplie. Valorisation jugée au bénéfice de milieu de cycle, pas au sommet. Pas de couche « énergie pétrole ». Analyse, pas une recommandation.",
+ "notes": {
+  "q": 64,
+  "p": 50,
+  "v": 60,
+  "conf": "moyenne"
+ }
+}

@@ -4,17 +4,11 @@
  "file": {
   "total": 1075,
   "todo": 938,
-  "en_cours": 2,
-  "fait": 135,
+  "en_cours": 1,
+  "fait": 136,
   "maj_file": "2026-12-18"
  },
  "en_cours": [
-  {
-   "symbol": "ENI.MI",
-   "name": "ENI S.P.A.",
-   "type": "rapide",
-   "started": "2026-12-18T04:50Z"
-  },
   {
    "symbol": "ENG.MC",
    "name": "Enagás",
@@ -941,15 +935,15 @@
  },
  "realise": {
   "complete": 23,
-  "rapide": 112
+  "rapide": 113
  },
  "rythme_7_jours": {
   "complete": 2.4,
-  "rapide": 10.9
+  "rapide": 11.0
  },
  "projection_objectif": {
   "complete": "2026-12-30",
-  "rapide": "2027-01-05"
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
@@ -1018,9 +1012,9 @@
   {
    "date": "2026-12-18",
    "complete": 2,
-   "rapide": 10,
+   "rapide": 11,
    "cumul_complete": 23,
-   "cumul_rapide": 112
+   "cumul_rapide": 113
   }
  ],
  "secteurs": {
@@ -1040,7 +1034,7 @@
    "complete_fait": 4
   },
   "energie": {
-   "fait": 8,
+   "fait": 9,
    "todo": 69,
    "complete_fait": 1
   },
@@ -1498,7 +1492,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 122,
+  "pas encore contrôlée": 123,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2071,6 +2065,11 @@
   },
   {
    "symbole": "CTPNV.AS",
+   "date": "2026-12-18",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ENI.MI",
    "date": "2026-12-18",
    "type": "rapide"
   },
