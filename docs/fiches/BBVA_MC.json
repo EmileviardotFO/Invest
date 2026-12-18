@@ -1,0 +1,302 @@
+{
+ "tk": "BBVA.MC",
+ "name": "Banco Bilbao Vizcaya Argentaria, S.A.",
+ "place": "Bourse de Madrid",
+ "cur": "EUR",
+ "cours": 20.74,
+ "verdict": "à surveiller — l'une des banques les plus rentables d'Europe (22 % sur fonds propres tangibles) à 10,4 fois le bénéfice, mais le prix a déjà reconnu cette qualité (2,1 fois l'actif net tangible), le crédit gonfle de 21 % en un an et la moitié du bénéfice vient du Mexique",
+ "eliminatoires": "Aucun critère déclenché. Ratio de fonds propres durs (CET1) de 12,21 % contre 8,97 % exigés ; créances douteuses de 2,6 %, couvertes à 84 %. À surveiller : ce ratio perd 1,2 point en un an, il était de 13,42 %.",
+ "structurel": "Passager à ce stade. Le cours a reculé de 18 % depuis septembre (25,40 à 20,74 €) alors que le bénéfice de neuf mois monte de 13,6 % et que l'objectif de rentabilité a été relevé. Cause unique non identifiée. Ce qui pourrait devenir structurel : une croissance du crédit plus rapide que celle des fonds propres.",
+ "these": "Première banque du Mexique et l'une des grandes d'Espagne. La rentabilité est très élevée et l'essentiel du bénéfice revient à l'actionnaire. Le risque est concentré : un choc au Mexique toucherait la moitié du résultat. Le prix n'est plus celui d'une banque décotée.",
+ "histoire": "Banque espagnole née de la fusion de Banco Bilbao Vizcaya et d'Argentaria (dates à relire) ; siège à Bilbao. Présente au Mexique, en Turquie (Garanti BBVA) et en Amérique du Sud. Offre sur Banco Sabadell lancée en 2024, échouée en octobre 2025 (à relire). Plan 2025-2028 en cours.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Leader au Mexique : 4 522 M€ de bénéfice sur neuf mois (+17 %)",
+    "Espagne : 3 106 M€, stable à haut niveau",
+    "Deux marchés qui ne suivent pas le même cycle"
+   ],
+   "contre": [
+    "Mexique = 45 % du bénéfice des divisions",
+    "Turquie et Amérique du Sud : inflation et monnaies instables (16 %)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Rentabilité sur fonds propres tangibles de 22,0 % contre 19,7 % un an avant",
+    "Coefficient d'exploitation de 37,9 % : très peu de coûts par euro de revenu",
+    "Banque numérique en avance, peu coûteuse à étendre"
+   ],
+   "contre": [
+    "Part de marché en baisse dans le crédit immobilier espagnol",
+    "Une partie de la rentabilité vient des taux élevés des pays émergents"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Dépôts bon marché au Mexique et en Espagne",
+    "Marge d'intérêt du 3e trimestre +16,5 % à change constant"
+   ],
+   "contre": [
+    "Revenus liés aux taux et aux monnaies",
+    "Crédits aux grandes entreprises en forte hausse, à marge plus faible"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "CET1 de 12,21 %, plus de 3 points au-dessus de l'exigence",
+    "Créances douteuses en baisse : 2,6 contre 2,8 %"
+   ],
+   "contre": [
+    "CET1 déjà proche du haut de la cible (11,5 à 12 %) : moins de marge pour distribuer",
+    "Prêts bruts de 448 à 541 Md€ en un an (+21 %) : le risque se voit avec retard",
+    "Coût du risque en hausse : 1,44 contre 1,35 % ; Turquie au-dessus des prévisions"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 10,4 contre 12,0 pour les banques européennes",
+    "Dividende de 4,7 %, plus des rachats (nombre d'actions −4,4 % en un an)"
+   ],
+   "contre": [
+    "2,1 fois l'actif net tangible, contre 1,4 fois les fonds propres pour le maillon",
+    "PER médian de ses dernières années : 7,1 selon l'étage 1",
+    "Cours multiplié par plus de deux depuis fin 2024"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Plan de 36 Md€ à distribuer ou en excédent sur 2025-2028, près du tiers de la capitalisation",
+    "Espérance d'environ 6 % à 12 mois et 8 % par an à 5 ans"
+   ],
+   "contre": [
+    "Asymétrie défavorable : 0,72",
+    "Dépend du peso et des taux mexicains"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "20,74 €",
+   "Clôture du 2026-12-17 (docs/charts/BBVA_MC.json) ; étage 1 : 20,65."
+  ],
+  [
+   "Capitalisation",
+   "114,3 Md€",
+   "20,74 × 5 511 M d'actions en circulation au 2026-09-30. L'étage 1 utilise 5 972 M (moyenne 2025 trop ancienne)."
+  ],
+  [
+   "BPA de douze mois",
+   "2,00 €",
+   "1,76 + 1,57 − 1,33, comptable."
+  ],
+  [
+   "PER",
+   "10,4",
+   "20,74 / 2,00 ; 9,9 sur le bénéfice de douze mois (11 599 M€) rapporté aux actions d'aujourd'hui."
+  ],
+  [
+   "Cours / actif net tangible",
+   "2,08",
+   "20,74 / 9,95 € (2026-09-30)."
+  ],
+  [
+   "Cours / actif net",
+   "1,97",
+   "20,74 / 10,54 €."
+  ],
+  [
+   "Multiple justifié par la rentabilité",
+   "≈ 2,0 à 2,3 fois",
+   "HYPOTHÈSE : (rentabilité − croissance 4 %) / (coût 12 % − 4 %) avec 20 à 22 %. Le cours ne paie ni trop ni trop peu si cette rentabilité dure."
+  ],
+  [
+   "Part du Mexique",
+   "45 %",
+   "4 522 / (9 066 + 974 de frais centraux)."
+  ],
+  [
+   "Croissance du crédit",
+   "+20,7 %",
+   "540,8 / 447,9 Md€ ; une partie tient aux changes."
+  ],
+  [
+   "Dividende de douze mois",
+   "0,97 € ; 4,7 %",
+   "0,60 (avril) + 0,37 (octobre 2026)."
+  ],
+  [
+   "Plan de distribution",
+   "≈ 31 % de la capitalisation",
+   "36 / 114,3 Md€, sur 2025-2028, une partie déjà versée."
+  ],
+  [
+   "VE / EBIT et cash-flow libre",
+   "non pertinents",
+   "Banque."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 6,2 %",
+   "Scénarios pondérés, dividende (4,7 %) compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 7,8 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "0,72",
+   "24,6 % contre −34,4 %, hors dividende."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 12,0 ; cours / fonds propres 1,4 ; rentabilité 12,5 %",
+   "data/sectors.json, banques européennes (30)."
+  ]
+ ],
+ "risques": [
+  "Récession ou choc politique au Mexique, près de la moitié du bénéfice.",
+  "Crédit qui croît de 21 % : pertes à venir si la sélection s'est relâchée (perte permanente possible).",
+  "Peso, lire et peso argentin.",
+  "Baisse des taux en Espagne et au Mexique.",
+  "Grande acquisition : la tentative sur Sabadell montre l'appétit."
+ ],
+ "changer": "Plus positif : CET1 stabilisé au-dessus de 12 % avec une rentabilité de 20 % ; coût du risque sous 1,40 % ; cours vers 18 € (9 fois le bénéfice). Plus négatif : CET1 sous 11,5 % ; coût du risque du Mexique au-dessus de 3,5 % ; nouvelle offre géante.",
+ "faits": [
+  {
+   "d": "2026-10-15",
+   "t": "Acompte sur dividende de 0,37 € ; deuxième tranche de rachats lancée la veille."
+  },
+  {
+   "d": "2026-10-29",
+   "t": "Neuf mois : bénéfice de 9 066 M€ (+13,6 %), rentabilité tangible de 22,0 %, CET1 de 12,21 %."
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Clôture à 20,74 €, 18 % sous le sommet de septembre."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Résultats annuels 2026 (fin janvier ou début février, à confirmer)"
+  },
+  {
+   "d": "2027-04",
+   "t": "Solde du dividende"
+  }
+ ],
+ "niveaux": "20,74 € ; plus haut de 52 semaines 25,41. Repères : 9 fois le BPA = 18,0 € ; 12 fois = 24,0 € ; actif net tangible 9,95 €.",
+ "dividende": "0,92 € au titre de 2025 (40 à 50 % du bénéfice selon la politique, à relire), plus 5,96 Md€ de rachats autorisés en 2026 (3,96 + 2,0).",
+ "acces": "Madrid, en euros (aussi à New York). Société espagnole : éligible au PEA. Retenue espagnole de 19 % (15 % par convention). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "économie mexicaine": 2,
+  "peso mexicain": 1,
+  "taux en zone euro": 1,
+  "taux au Mexique": 1,
+  "lire turque": 1,
+  "coût du risque": -2,
+  "réglementation bancaire": -1
+ },
+ "liens": [
+  [
+   "SAN.MC",
+   "concurrent (Santander, aussi au Mexique)"
+  ],
+  [
+   "CABK.MC",
+   "concurrent espagnol"
+  ],
+  [
+   "SAB.MC",
+   "ancienne cible"
+  ],
+  [
+   "GARAN.IS",
+   "filiale turque"
+  ]
+ ],
+ "averifier": [
+  "Cause de la baisse d'octobre et décembre 2026",
+  "Part des changes dans la croissance du crédit",
+  "Politique exacte de distribution",
+  "Rapport trimestriel lu à moitié",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "BBVA, rapport trimestriel 3T 2026 (2026-10-29, bbva.com)",
+  "Transcription de la conférence du 3e trimestre 2026 (fool.com)",
+  "Étage 1 Europe, data/sectors.json, docs/charts/BBVA_MC.json"
+ ],
+ "date": "2026-12-18",
+ "type": "rapide",
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Mexique et Espagne au-dessus du plan, rachats : BPA 2027 2,35 × 11 → environ 25,85 € (+25 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Plan tenu : 2,20 × 10 → environ 22,00 € (+6 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Coût du risque en hausse au Mexique, peso et lire faibles : 1,70 × 8 → environ 13,60 € (−34 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Rentabilité au-dessus de 20 %, rachats continus : 3,30 × 10,5 → environ 34,65 € (+16 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance de 6,5 %/an du BPA : 2,75 × 9,5 → environ 26,12 € (+10 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Récession mexicaine, crédit trop rapide : 1,70 × 7,5 → environ 12,75 € (−5 %/an dividende compris)."
+  }
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 3,5×16 + 3×12) / 56 = 73 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3 = 60. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Banque : CET1, coût du risque, rentabilité tangible et cours / actif net à la place de la VE et du cash-flow. Pairs notés en passe rapide : SpareBank 1 SMN 72 / 50, Western Alliance 65 / 80, Northpointe 55 / 80 : première en qualité, mais troisième en valorisation, donc pas de promotion. Pas de couche « banques ». Analyse, pas une recommandation.",
+ "notes": {
+  "q": 73,
+  "p": 60,
+  "v": 60,
+  "conf": "moyenne"
+ }
+}
