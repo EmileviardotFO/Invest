@@ -8,22 +8,22 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-17 08:28 UTC.
+Généré le 2026-12-18 01:29 UTC.
 
-**File** : 952 à faire · 0 en cours · 123 faites (file mise à jour le 2026-12-17).
+**File** : 945 à faire · 6 en cours · 124 faites (file mise à jour le 2026-12-18).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 18/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : Intermediate Capital Group (ICG.L) — gestion-actifs · Royaume-Uni · source promotion
-- Rapide : Ratos (RATO-B.ST) — conglomerats · Suède · source radar · petite capitalisation
-- Rapide : SpareBank 1 SMN (MING.OL) — banques · Norvège · source radar
-- Rapide : Atea (ATEA.OL) — services-info · Norvège · source radar
-- Rapide : Salvatore Ferragamo (SFER.MI) — luxe-mode · Italie · source radar · petite capitalisation
-- Rapide : Ipsos (IPS.PA) — medias · France · source radar · petite capitalisation
-- Rapide : Telefónica (TEF.MC) — telecoms · Espagne · source leader
+- Ratos (RATO-B.ST) — rapide, commencée 2026-12-18
+- SpareBank 1 SMN (MING.OL) — rapide, commencée 2026-12-18
+- Atea (ATEA.OL) — rapide, commencée 2026-12-18
+- Salvatore Ferragamo (SFER.MI) — rapide, commencée 2026-12-18
+- Ipsos (IPS.PA) — rapide, commencée 2026-12-18
+- Telefónica (TEF.MC) — rapide, commencée 2026-12-18
+
+## Nuit du 18/12/2026
 
 ### Passe de 04:47
 - **Complète** : Kalmar Oyj (KALMAR.HE) — machines · Finlande · source promotion
@@ -153,4 +153,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : USANA HEALTH SCIENCES INC (USNA) — pharma · États-Unis · source radar · petite capitalisation
 - Rapide : The Magnum Ice Cream Company N.V. (MICC.AS) — agroalimentaire · Pays-Bas · source leader
 - Rapide : Cloetta AB (CLA-B.ST) — agroalimentaire · Suède · source radar · petite capitalisation
+
+## Nuit du 25/12/2026
+
+### Passe de 01:13
+- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- Rapide : ARKEMA (AKE.PA) — chimie · France · source leader
+- Rapide : BREEDON GROUP PLC (BREE.L) — materiaux-construction · Royaume-Uni · source radar · petite capitalisation
+- Rapide : SEVERN TRENT PLC (SVT.L) — gaz-eau · Royaume-Uni · source leader
+- Rapide : EVN AG (EVN.VI) — electricite · Autriche · source radar
+- Rapide : DARDEN RESTAURANTS INC (DRI) — restauration · États-Unis · source leader
+- Rapide : AMERICAN STATES WATER CO (AWR) — gaz-eau · États-Unis · source radar
 

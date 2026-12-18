@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-17 08:28 UTC",
+ "genere": "2026-12-18 01:29 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1075,
-  "todo": 952,
-  "en_cours": 0,
-  "fait": 123,
-  "maj_file": "2026-12-17"
+  "todo": 945,
+  "en_cours": 6,
+  "fait": 124,
+  "maj_file": "2026-12-18"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-18 01:13",
-   "utc": "2026-12-18 01:13",
-   "complete": [
-    {
-     "symbol": "ICG.L",
-     "name": "Intermediate Capital Group",
-     "maillon": "gestion-actifs",
-     "pays": "Royaume-Uni",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-15 : qualité 78 et valorisation 80, règle de repli (70 / 60) faute de pair noté dans le maillon Gestion d'actifs ; PER 12,1 contre 17,5 pour le maillon européen, gestion hors actif net ≈ 7,2 fois le FRE après impôt, dividende 5,1 % ; portefeuille propre égal à 94 % des fonds propres, crédit privé et levées après 2028 à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "RATO-B.ST",
-     "name": "Ratos",
-     "maillon": "conglomerats",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 347
-    },
-    {
-     "symbol": "MING.OL",
-     "name": "SpareBank 1 SMN",
-     "maillon": "banques",
-     "pays": "Norvège",
-     "source": "radar",
-     "priority": 355
-    },
-    {
-     "symbol": "ATEA.OL",
-     "name": "Atea",
-     "maillon": "services-info",
-     "pays": "Norvège",
-     "source": "radar",
-     "priority": 357
-    },
-    {
-     "symbol": "SFER.MI",
-     "name": "Salvatore Ferragamo",
-     "maillon": "luxe-mode",
-     "pays": "Italie",
-     "source": "radar",
-     "priority": 370
-    },
-    {
-     "symbol": "IPS.PA",
-     "name": "Ipsos",
-     "maillon": "medias",
-     "pays": "France",
-     "source": "radar",
-     "priority": 371
-    },
-    {
-     "symbol": "TEF.MC",
-     "name": "Telefónica",
-     "maillon": "telecoms",
-     "pays": "Espagne",
-     "source": "leader",
-     "priority": 384
-    }
-   ]
+   "symbol": "RATO-B.ST",
+   "name": "Ratos",
+   "type": "rapide",
+   "started": "2026-12-18"
   },
+  {
+   "symbol": "MING.OL",
+   "name": "SpareBank 1 SMN",
+   "type": "rapide",
+   "started": "2026-12-18"
+  },
+  {
+   "symbol": "ATEA.OL",
+   "name": "Atea",
+   "type": "rapide",
+   "started": "2026-12-18"
+  },
+  {
+   "symbol": "SFER.MI",
+   "name": "Salvatore Ferragamo",
+   "type": "rapide",
+   "started": "2026-12-18"
+  },
+  {
+   "symbol": "IPS.PA",
+   "name": "Ipsos",
+   "type": "rapide",
+   "started": "2026-12-18"
+  },
+  {
+   "symbol": "TEF.MC",
+   "name": "Telefónica",
+   "type": "rapide",
+   "started": "2026-12-18"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-18 04:47",
    "utc": "2026-12-18 04:47",
@@ -919,6 +891,71 @@
      "priority": 593
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-25 01:13",
+   "utc": "2026-12-25 01:13",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 374,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "AKE.PA",
+     "name": "ARKEMA",
+     "maillon": "chimie",
+     "pays": "France",
+     "source": "leader",
+     "priority": 594
+    },
+    {
+     "symbol": "BREE.L",
+     "name": "BREEDON GROUP PLC",
+     "maillon": "materiaux-construction",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 595
+    },
+    {
+     "symbol": "SVT.L",
+     "name": "SEVERN TRENT PLC",
+     "maillon": "gaz-eau",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 596
+    },
+    {
+     "symbol": "EVN.VI",
+     "name": "EVN AG",
+     "maillon": "electricite",
+     "pays": "Autriche",
+     "source": "radar",
+     "priority": 597
+    },
+    {
+     "symbol": "DRI",
+     "name": "DARDEN RESTAURANTS INC",
+     "maillon": "restauration",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 598
+    },
+    {
+     "symbol": "AWR",
+     "name": "AMERICAN STATES WATER CO",
+     "maillon": "gaz-eau",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 599
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,16 +964,16 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 21,
+  "complete": 22,
   "rapide": 102
  },
  "rythme_7_jours": {
-  "complete": 2.4,
-  "rapide": 11.1
+  "complete": 2.3,
+  "rapide": 9.4
  },
  "projection_objectif": {
-  "complete": "2026-12-30",
-  "rapide": "2027-01-04"
+  "complete": "2026-12-31",
+  "rapide": "2027-01-09"
  },
  "historique": [
   {
@@ -1001,6 +1038,13 @@
    "rapide": 12,
    "cumul_complete": 21,
    "cumul_rapide": 102
+  },
+  {
+   "date": "2026-12-18",
+   "complete": 1,
+   "rapide": 0,
+   "cumul_complete": 22,
+   "cumul_rapide": 102
   }
  ],
  "secteurs": {
@@ -1016,7 +1060,7 @@
   },
   "electrification": {
    "fait": 14,
-   "todo": 122,
+   "todo": 121,
    "complete_fait": 3
   },
   "energie": {
@@ -1025,9 +1069,9 @@
    "complete_fait": 1
   },
   "finance": {
-   "fait": 13,
-   "todo": 94,
-   "complete_fait": 4
+   "fait": 14,
+   "todo": 92,
+   "complete_fait": 5
   },
   "immobilier": {
    "fait": 5,
@@ -1036,12 +1080,12 @@
   },
   "logiciels": {
    "fait": 13,
-   "todo": 63,
+   "todo": 62,
    "complete_fait": 5
   },
   "luxe": {
    "fait": 11,
-   "todo": 117,
+   "todo": 116,
    "complete_fait": 2
   },
   "mines": {
@@ -1066,7 +1110,7 @@
   },
   "telecoms-medias": {
    "fait": 5,
-   "todo": 67,
+   "todo": 65,
    "complete_fait": 0
   }
  },
@@ -1860,11 +1904,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "ICG.L",
-   "date": "2026-12-15",
-   "type": "rapide"
-  },
-  {
    "symbole": "IT",
    "date": "2026-12-15",
    "type": "complète"
@@ -2043,6 +2082,11 @@
    "symbole": "SYENS.BR",
    "date": "2026-12-17",
    "type": "rapide"
+  },
+  {
+   "symbole": "ICG.L",
+   "date": "2026-12-18",
+   "type": "complète"
   }
  ],
  "revues": [
