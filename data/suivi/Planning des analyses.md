@@ -8,22 +8,20 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-18 01:32 UTC.
+Généré le 2026-12-18 04:54 UTC.
 
-**File** : 945 à faire · 0 en cours · 130 faites (file mise à jour le 2026-12-18).
+**File** : 938 à faire · 6 en cours · 131 faites (file mise à jour le 2026-12-18).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 18/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : Kalmar Oyj (KALMAR.HE) — machines · Finlande · source promotion
-- Rapide : CTP (CTPNV.AS) — foncieres · Pays-Bas · source leader
-- Rapide : Umicore (UMI.BR) — chimie · Belgique · source leader
-- Rapide : BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA (BBVA.MC) — banques · Espagne · source leader
-- Rapide : COMPUTACENTER PLC (CCC.L) — services-info · Royaume-Uni · source leader
-- Rapide : ENI S.P.A. (ENI.MI) — integre-raffinage · Italie · source leader
-- Rapide : Enagás (ENG.MC) — gaz-eau · Espagne · source leader
+- CTP (CTPNV.AS) — rapide, commencée 2026-12-18T04:50Z
+- Umicore (UMI.BR) — rapide, commencée 2026-12-18T04:50Z
+- BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA (BBVA.MC) — rapide, commencée 2026-12-18T04:50Z
+- COMPUTACENTER PLC (CCC.L) — rapide, commencée 2026-12-18T04:50Z
+- ENI S.P.A. (ENI.MI) — rapide, commencée 2026-12-18T04:50Z
+- Enagás (ENG.MC) — rapide, commencée 2026-12-18T04:50Z
 
 ## Nuit du 19/12/2026
 
@@ -155,4 +153,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : EVN AG (EVN.VI) — electricite · Autriche · source radar
 - Rapide : DARDEN RESTAURANTS INC (DRI) — restauration · États-Unis · source leader
 - Rapide : AMERICAN STATES WATER CO (AWR) — gaz-eau · États-Unis · source radar
+
+### Passe de 04:47
+- **Complète** : Shell (SHEL.L) — integre-raffinage · Pays-Bas · source leader
+- Rapide : TYSON FOODS, INC. (TSN) — agroalimentaire · États-Unis · source leader
+- Rapide : SIRIUS XM HOLDINGS INC. (SIRI) — medias · États-Unis · source radar
+- Rapide : Amrize Ltd (AMRZ) — materiaux-construction · États-Unis · source leader
+- Rapide : OppFi Inc. (OPFI) — credit-conso · États-Unis · source radar · petite capitalisation
+- Rapide : Banijay Group N.V. (BNJ.AS) — medias · Pays-Bas · source leader
+- Rapide : Havas N.V. (HAVAS.AS) — medias · Pays-Bas · source radar · petite capitalisation
 

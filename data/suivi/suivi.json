@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-18 01:32 UTC",
+ "genere": "2026-12-18 04:54 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1075,
-  "todo": 945,
-  "en_cours": 0,
-  "fait": 130,
+  "todo": 938,
+  "en_cours": 6,
+  "fait": 131,
   "maj_file": "2026-12-18"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-18 04:47",
-   "utc": "2026-12-18 04:47",
-   "complete": [
-    {
-     "symbol": "KALMAR.HE",
-     "name": "Kalmar Oyj",
-     "maillon": "machines",
-     "pays": "Finlande",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-16 : qualité 76 et valorisation 70, au-dessus des pairs notés du maillon Machines sur les deux notes réunies ; PER 13,6 et VE/EBIT 10,1 contre 29,4 et 19,6 pour le maillon européen, trésorerie nette, cash-flow libre normalisé 6,2 % ; marge du 3e trimestre en recul, services et demande américaine (droits de douane) à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "CTPNV.AS",
-     "name": "CTP",
-     "maillon": "foncieres",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 386
-    },
-    {
-     "symbol": "UMI.BR",
-     "name": "Umicore",
-     "maillon": "chimie",
-     "pays": "Belgique",
-     "source": "leader",
-     "priority": 388
-    },
-    {
-     "symbol": "BBVA.MC",
-     "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA",
-     "maillon": "banques",
-     "pays": "Espagne",
-     "source": "leader",
-     "priority": 398
-    },
-    {
-     "symbol": "CCC.L",
-     "name": "COMPUTACENTER PLC",
-     "maillon": "services-info",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 399
-    },
-    {
-     "symbol": "ENI.MI",
-     "name": "ENI S.P.A.",
-     "maillon": "integre-raffinage",
-     "pays": "Italie",
-     "source": "leader",
-     "priority": 400
-    },
-    {
-     "symbol": "ENG.MC",
-     "name": "Enagás",
-     "maillon": "gaz-eau",
-     "pays": "Espagne",
-     "source": "leader",
-     "priority": 401
-    }
-   ]
+   "symbol": "CTPNV.AS",
+   "name": "CTP",
+   "type": "rapide",
+   "started": "2026-12-18T04:50Z"
   },
+  {
+   "symbol": "UMI.BR",
+   "name": "Umicore",
+   "type": "rapide",
+   "started": "2026-12-18T04:50Z"
+  },
+  {
+   "symbol": "BBVA.MC",
+   "name": "BANCO BILBAO VIZCAYA ARGENTARIA SOCIEDAD ANONIMA",
+   "type": "rapide",
+   "started": "2026-12-18T04:50Z"
+  },
+  {
+   "symbol": "CCC.L",
+   "name": "COMPUTACENTER PLC",
+   "type": "rapide",
+   "started": "2026-12-18T04:50Z"
+  },
+  {
+   "symbol": "ENI.MI",
+   "name": "ENI S.P.A.",
+   "type": "rapide",
+   "started": "2026-12-18T04:50Z"
+  },
+  {
+   "symbol": "ENG.MC",
+   "name": "Enagás",
+   "type": "rapide",
+   "started": "2026-12-18T04:50Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-19 01:13",
    "utc": "2026-12-19 01:13",
@@ -919,6 +891,71 @@
      "priority": 599
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-25 04:47",
+   "utc": "2026-12-25 04:47",
+   "complete": [
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell",
+     "maillon": "integre-raffinage",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 383,
+     "reason": "Leader européen du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "TSN",
+     "name": "TYSON FOODS, INC.",
+     "maillon": "agroalimentaire",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 608
+    },
+    {
+     "symbol": "SIRI",
+     "name": "SIRIUS XM HOLDINGS INC.",
+     "maillon": "medias",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 609
+    },
+    {
+     "symbol": "AMRZ",
+     "name": "Amrize Ltd",
+     "maillon": "materiaux-construction",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 610
+    },
+    {
+     "symbol": "OPFI",
+     "name": "OppFi Inc.",
+     "maillon": "credit-conso",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 611
+    },
+    {
+     "symbol": "BNJ.AS",
+     "name": "Banijay Group N.V.",
+     "maillon": "medias",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 613
+    },
+    {
+     "symbol": "HAVAS.AS",
+     "name": "Havas N.V.",
+     "maillon": "medias",
+     "pays": "Pays-Bas",
+     "source": "radar",
+     "priority": 621
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,15 +964,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 22,
+  "complete": 23,
   "rapide": 108
  },
  "rythme_7_jours": {
-  "complete": 2.3,
+  "complete": 2.4,
   "rapide": 10.3
  },
  "projection_objectif": {
-  "complete": "2026-12-31",
+  "complete": "2026-12-30",
   "rapide": "2027-01-06"
  },
  "historique": [
@@ -1004,9 +1041,9 @@
   },
   {
    "date": "2026-12-18",
-   "complete": 1,
+   "complete": 2,
    "rapide": 6,
-   "cumul_complete": 22,
+   "cumul_complete": 23,
    "cumul_rapide": 108
   }
  ],
@@ -1022,28 +1059,28 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 15,
-   "todo": 121,
-   "complete_fait": 3
+   "fait": 16,
+   "todo": 120,
+   "complete_fait": 4
   },
   "energie": {
    "fait": 8,
-   "todo": 70,
+   "todo": 69,
    "complete_fait": 1
   },
   "finance": {
    "fait": 15,
-   "todo": 92,
+   "todo": 91,
    "complete_fait": 5
   },
   "immobilier": {
    "fait": 5,
-   "todo": 37,
+   "todo": 36,
    "complete_fait": 1
   },
   "logiciels": {
    "fait": 14,
-   "todo": 62,
+   "todo": 61,
    "complete_fait": 5
   },
   "luxe": {
@@ -1053,7 +1090,7 @@
   },
   "mines": {
    "fait": 7,
-   "todo": 87,
+   "todo": 86,
    "complete_fait": 0
   },
   "sante": {
@@ -1063,7 +1100,7 @@
   },
   "services-publics": {
    "fait": 9,
-   "todo": 57,
+   "todo": 56,
    "complete_fait": 2
   },
   "tech": {
@@ -1947,11 +1984,6 @@
    "type": "complète"
   },
   {
-   "symbole": "KALMAR.HE",
-   "date": "2026-12-16",
-   "type": "rapide"
-  },
-  {
    "symbole": "MRL.MC",
    "date": "2026-12-16",
    "type": "rapide"
@@ -2060,6 +2092,11 @@
    "symbole": "IPS.PA",
    "date": "2026-12-18",
    "type": "rapide"
+  },
+  {
+   "symbole": "KALMAR.HE",
+   "date": "2026-12-18",
+   "type": "complète"
   },
   {
    "symbole": "MING.OL",
