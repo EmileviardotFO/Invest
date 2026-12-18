@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "parametres": {
   "MIN_MCAP": 300000000.0,
   "REF_MCAP": 2000000000.0,
@@ -1366,8 +1366,7 @@
   [
    "LYFT",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier",
-    "PER < 2"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -3245,8 +3244,7 @@
   [
    "EOSE",
    [
-    "marge brute impossible",
-    "PER < 2"
+    "marge brute impossible"
    ]
   ],
   [
@@ -3534,6 +3532,12 @@
    ]
   ],
   [
+   "CAMP",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "NAUT",
    [
     "dette introuvable : balise à vérifier"
@@ -3546,7 +3550,31 @@
    ]
   ],
   [
+   "LRMR",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
    "KYTX",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "SABS",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "RCAT",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "MRAM",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -3590,14 +3618,14 @@
  ],
  "par_secteur": {
   "tech": 173,
-  "logiciels": 196,
-  "luxe": 264,
-  "sante": 406,
-  "finance": 421,
-  "alimentation": 65,
+  "logiciels": 197,
+  "luxe": 267,
+  "sante": 411,
+  "finance": 423,
+  "alimentation": 64,
   "energie": 124,
   "defense": 44,
-  "electrification": 346,
+  "electrification": 348,
   "telecoms-medias": 66,
   "mines": 166,
   "immobilier": 154,
@@ -3607,11 +3635,11 @@
  "journal": [
   "Téléchargé company_tickers_exchange.json (1 Mo)",
   "6020 déposants cotés sur CBOE, NYSE, Nasdaq",
-  "Téléchargé submissions.zip (1586 Mo)",
+  "Téléchargé submissions.zip (1587 Mo)",
   "5218 déposants avec 10-K, 10-Q ou 20-F",
   "Téléchargé companyfacts.zip (1432 Mo)",
-  "4811 sociétés avec au moins 3 exercices (259 s)",
+  "4811 sociétés avec au moins 3 exercices (415 s)",
   "Cours trouvés : 4811 sur 4811",
-  "Univers (capitalisation ≥ 300 M$) : 2528 sociétés"
+  "Univers (capitalisation ≥ 300 M$) : 2540 sociétés"
  ]
 }
