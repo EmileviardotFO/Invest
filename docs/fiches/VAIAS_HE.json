@@ -3,360 +3,198 @@
  "name": "Vaisala Oyj (Vaisala Corporation)",
  "place": "Nasdaq Helsinki",
  "cur": "EUR",
- "date": "2026-12-16",
- "type": "rapide",
- "cours": 59.4,
- "verdict": "à surveiller — Vaisala est une belle société d'instruments de mesure (marge brute de 59 % sur neuf mois, trésorerie nette avant Atmo, cash-flow supérieur au résultat), tirée par les centres de données et les semi-conducteurs. À 28 fois le bénéfice de douze mois et 21,5 fois le résultat d'exploitation, elle coûte moins que la médiane de son maillon européen, mais le prix suppose que le record du 3e trimestre 2026 dure, alors que la météo et l'éolien reculent. L'espérance pondérée à 5 ans est d'environ +5 % par an : correct, pas assez pour un signal franc",
- "notes": {
-  "q": 76,
-  "p": 50,
-  "v": 60,
-  "conf": "moyenne"
- },
- "eliminatoires": "Aucun critère éliminatoire déclenché. Refinancement : trésorerie nette de 20,0 M€ au 2026-09-30 (loyers compris) ; le prêt de 70 M€ qui échoit en décembre 2027 est couvert par un prêt à terme de 100 M€ signé le 2026-10-28 (trois ans, deux options d'un an, clause d'endettement testée chaque semestre). Pas d'anomalie comptable relevée dans les documents lus ; auditeur proposé à l'assemblée de 2026 : PricewaterhouseCoopers Oy. Gouvernance : les actions K (20 voix chacune) portent 65 % des voix pour 8,5 % du capital, point de vigilance et non critère éliminatoire.",
- "structurel": "Mixte. Le repli de 10,3 % depuis le plus haut (66,20 €) n'a pas de cause fondamentale publiée : l'objectif 2026 a été relevé le 2026-10-12 et les commandes du 3e trimestre sont un record. C'est un reflux du prix, donc plutôt passager. En dessous, deux mouvements de fond s'opposent : la croissance des mesures industrielles (centres de données, semi-conducteurs, batteries, énergie), et le recul des ventes liées à l'éolien dans la météo. La part durable de la demande des centres de données reste la grande inconnue.",
- "these": "Vaisala vend des capteurs et systèmes de mesure (humidité, température, gaz, météo). Les mesures industrielles font 47 % des ventes des neuf premiers mois 2026 et environ 70 % de l'EBITA du groupe ; leur marge d'EBITA a atteint 31,7 % au 3e trimestre. Le bilan est sain et le cash-flow libre de douze mois (101,8 M€) dépasse le résultat net. À 59,40 €, la société vaut 2,16 Md€. Le cours suppose environ 3,3 % de croissance annuelle du cash-flow, ce qui est raisonnable, à condition que l'élan des centres de données ne soit pas un pic.",
- "histoire": "Vaisala Oyj, siège à Vantaa (Finlande), LEI 743700RNDD7KU11HW873, ISIN de l'action A FI0009900682. Actions A cotées à Helsinki (liste hors cote en 1988, cote officielle depuis 1994) ; divisions du titre par quatre en 2000 et par deux en 2018. Actions K non cotées. Organisation 2026 en trois activités : Industrial Measurements, Xweather (données et abonnements météo) et Weather, Energy and Environment. Acquisition d'Atmo, Inc. (prévision météo par IA, San Francisco), annoncée le 2026-06-17 et finalisée le 2026-10-28. Date de création et premières étapes : non relevées dans un document de la société. Dirigeant : Kai Öistämö.",
- "piliers": [
-  {
-   "id": "02",
-   "nom": "Positionnement stratégique",
-   "note": 4,
-   "conf": "moyenne",
-   "pour": [
-    "Fournisseur d'instruments pour des usages où l'erreur coûte cher : présent chez presque tous les instituts météorologiques et les 50 plus grands laboratoires pharmaceutiques, clients dans plus de 150 pays (rapport annuel 2025)",
-    "Bien placé sur des dépenses en hausse : centres de données, semi-conducteurs, batteries et énergie tirent Industrial Measurements, dont les ventes montent de 28 % au 3e trimestre 2026 (77,8 contre 60,7 M€)",
-    "Contrats publics de longue durée : projet aéroportuaire de 25 M€ en Indonésie sur trois ans, observation météo en Ukraine pour environ 16 M€ (décembre 2026)"
-   ],
-   "contre": [
-    "Météo, énergie et environnement en baisse : ventes −11 % au 3e trimestre 2026 (70,9 contre 79,3 M€), énergies renouvelables attendues en recul",
-    "Dépendance aux budgets publics et aux grands projets, donc livraisons irrégulières",
-    "La prévision météo par IA peut déplacer la valeur vers les modèles ; Vaisala a dû acheter Atmo pour s'y renforcer"
-   ]
-  },
-  {
-   "id": "04",
-   "nom": "Avantage concurrentiel",
-   "note": 4,
-   "conf": "moyenne",
-   "pour": [
-    "Marge brute de 55,2 % en 2025 et de 58,9 % sur neuf mois 2026 : signe d'un vrai pouvoir de prix sur des capteurs de précision",
-    "Marge d'EBITA d'Industrial Measurements de 31,7 % au 3e trimestre 2026, 25,2 % au premier semestre",
-    "La société revendique une position de leader mondial sur ses produits clés et consacre 68,3 M€ à la R&D (11,4 % des ventes 2025)"
-   ],
-   "contre": [
-    "Aucune part de marché chiffrée dans les documents lus : le leadership est une affirmation de la société",
-    "L'avantage est inégal : marge d'EBITA de la météo de 9,8 % au premier semestre 2026, Xweather à 4,6 %",
-    "Partenariat avec NVIDIA encore sans revenus (conférence du 3e trimestre) : une vitrine, pas un avantage prouvé"
-   ]
-  },
-  {
-   "id": "05",
-   "nom": "Modèle économique",
-   "note": 3,
-   "conf": "moyenne",
-   "pour": [
-    "Peu de capital immobilisé : investissements de 14,1 M€ sur douze mois, soit 2,3 % des ventes",
-    "Revenus d'abonnement en croissance : 60,9 M€ en rythme annuel fin septembre 2026 (+9 %)",
-    "Carnet de 215,0 M€ (+19 % sur un an), environ 4,2 mois de ventes ; commandes record de 164,6 M€ au 3e trimestre"
-   ],
-   "contre": [
-    "Part récurrente encore faible : les abonnements pèsent environ 10 % des ventes de douze mois",
-    "Demande des centres de données venant surtout de constructions nouvelles ; commandes d'Industrial Measurements en recul par rapport au 2e trimestre",
-    "Marge du 3e trimestre embellie par 4 M€ de remboursements de droits de douane américains : 22,5 % au lieu de 24,9 %"
-   ]
-  },
-  {
-   "id": "09",
-   "nom": "Santé financière et comptable",
-   "note": 4.5,
-   "conf": "moyenne",
-   "pour": [
-    "Trésorerie nette de 20,0 M€ au 2026-09-30, loyers compris (dette nette de 38,0 M€ un an plus tôt)",
-    "Cash-flow libre de douze mois de 101,8 M€, soit 134 % du résultat net ; 115 % en 2025",
-    "Rentabilité des fonds propres publiée de 22,3 % ; dilution très faible (environ 0,2 % par an selon l'étage 1)"
-   ],
-   "contre": [
-    "L'achat d'Atmo fait repasser le groupe en dette nette : environ 36 M€ par notre estimation, plus un complément de prix possible de 60 M$",
-    "Atmo n'est pas rentable : 2 M$ de ventes en 2025 pour un prix fixe de 70 M$",
-    "Capital à deux vitesses : 65 % des voix pour 8,5 % du capital (actions K)"
-   ]
-  },
-  {
-   "id": "14",
-   "nom": "Valorisation",
-   "note": 3,
-   "conf": "moyenne",
-   "pour": [
-    "PER de douze mois 28,4 contre 38,6 de médiane du maillon européen ; VE / EBIT 21,5 contre 28,8",
-    "Rendement du cash-flow libre de 4,7 % contre 3,2 % pour le maillon (base différente : cash-flow de douze mois contre dernier exercice)",
-    "Multiples sous leur médiane 2020-2025 (PER 31,8, VE / EBIT 22,9 selon l'étage 1)"
-   ],
-   "contre": [
-    "Multiple absolu élevé pour une société dont les ventes ont progressé de 5,1 % par an sur trois ans",
-    "Bénéfice de douze mois porté par un trimestre record et un remboursement ponctuel : PER d'environ 29,6 sans lui",
-    "Maillon étroit (6 sociétés de référence) et hétérogène : comparaison fragile"
-   ]
-  },
-  {
-   "id": "15",
-   "nom": "Scénarios et décision",
-   "note": 2.5,
-   "conf": "faible",
-   "pour": [
-    "Scénario favorable à 5 ans : environ +14,6 % par an si l'industrie garde son élan",
-    "Espérance pondérée positive : environ +5,0 % par an à 5 ans, +3,9 % à 12 mois dividende compris"
-   ],
-   "contre": [
-    "Espérance inférieure au rendement de 8 % exigé",
-    "Asymétrie neutre à 12 mois : +38 % contre −38 % (ratio 1,0)"
-   ]
-  }
- ],
+ "verdict": "à surveiller, bonne société au prix plein — l'analyse complète confirme la qualité : le capital rapporte environ 23 % après impôt, la recherche est entièrement passée en charges et la marge est montée de 10 à 17 % en sept ans. Elle corrige aussi la crainte de la passe rapide : les centres de données ne font qu'environ 5 % des ventes du groupe. Mais le bénéfice de 2026 est aidé par un remboursement de droits et un cash exceptionnel, et les achats de sociétés ne sont pas encore prouvés. À 28 fois le bénéfice, l'espérance reste vers 5 % par an",
+ "eliminatoires": "Aucun critère éliminatoire déclenché. Refinancement : prêt de 70 M€ à échéance de décembre 2027, couvert par un prêt à terme de 100 M€ signé le 2026-10-28 ; ligne de 50 M€ non tirée jusqu'en octobre 2028 ; clause d'endettement respectée fin 2025. Comptes : frais de développement de nouveaux produits non inscrits à l'actif. Gouvernance : les actions K (20 voix) concentrent 65 % des voix pour 8,5 % du capital ; vigilance, pas critère.",
+ "structurel": "Plutôt passager. Le titre est environ 11 % sous son sommet (66,20 €) sans mauvaise nouvelle publiée : l'objectif 2026 a été relevé en octobre. La hausse de 2026, elle, est en partie structurelle (mesures industrielles, marge brute) et en partie passagère (remboursement de droits, pic de construction de centres de données attendu en 2026-2027 par Inderes). Côté météo, le recul de l'éolien est un vrai affaiblissement.",
+ "these": "Fabricant finlandais de capteurs de précision, peu endetté et très rentable. Les mesures industrielles (47 % des ventes, environ 70 % du résultat) portent la croissance ; la météo, plus grosse, stagne. Le cours de 59,10 € suppose 3 à 4 % de croissance annuelle du cash : c'est atteignable, mais cela laisse peu de marge si la marge record de 2026 reflue.",
+ "histoire": "Vaisala Oyj, siège à Vantaa (Finlande), LEI 743700RNDD7KU11HW873, ISIN de l'action A FI0009900682. Actions A cotées à Helsinki (liste hors cote en 1988, cote officielle depuis 1994) ; divisions du titre par quatre en 2000 et par deux en 2018. Actions K non cotées, 20 voix chacune. Premier actionnaire : Novametor Oy (10,36 % du capital, 23,89 % des voix fin 2025) ; fondation Weisell-Säätiö 3,95 %. Achats : Speedwell Climate et Nevis Technology (octobre 2024), WeatherDesk (décembre 2024, 67 M€), Quanterra (septembre 2025), Atmo (octobre 2026). Dirigeant : Kai Öistämö. Date de création : non relevée dans un document de la société.",
  "calculs": [
   [
    "Cours retenu",
-   "59,40 €",
-   "Clôture Nasdaq Helsinki du 2026-12-15 (étage 1)."
+   "59,10 €",
+   "Dernière clôture de l'étage 1, datée du 2026-12-16 ; celles des 17 et 18 décembre ne sont pas disponibles."
   ],
   [
    "Actions",
    "36 403 493",
-   "36 686 728 actions (3 051 928 K et 33 634 800 A) − 283 235 actions propres au 2026-10-27 (page actionnaires de la société). Le total comprend les actions créées à l'automne 2026 ; l'étage 1 retient 36,46 M (moyenne pondérée)."
+   "36 686 728 actions (K et A) − 283 235 actions propres au 2026-10-27 (page actionnaires de la société)."
   ],
   [
    "Capitalisation",
-   "2 162 M€ (≈ 2 325 M$)",
-   "59,40 × 36 403 493. Les actions K, non cotées, sont comptées au cours de l'action A ; change 1,0754 (BCE, 2026-12-14)."
-  ],
-  [
-   "Dette nette publiée",
-   "−20,0 M€ (trésorerie nette)",
-   "Tableau du 3e trimestre 2026. La définition comprend les loyers : contrôle au 2026-06-30, 70,0 + 27,5 de loyers − 82,5 de trésorerie = 15,0, pour 15,1 publiés."
-  ],
-  [
-   "Dette nette après Atmo (retenue)",
-   "≈ 36 M€",
-   "−20,0 + numéraire estimé 56,1 M€ (70 M$ / 1,0754 = 65,1 M€ − 9 M€ payés en actions). Hypothèse à nous ; complément de prix de 60 M$ au plus non compté."
+   "2 151 M€",
+   "59,10 × 36,403 M ; actions K comptées au cours de l'action A."
   ],
   [
    "Valeur d'entreprise",
-   "≈ 2 198 M€",
-   "2 162,4 + 36,1. Avant Atmo : 2 142 M€."
+   "≈ 2 188 M€",
+   "2 151,4 − 20,0 de trésorerie nette au 2026-09-30 (loyers compris) + 56,1 de numéraire estimé pour Atmo. Complément de 60 M$ au plus non compté."
   ],
   [
-   "Douze mois glissants (au 2026-09-30)",
-   "CA 613,7 ; EBITDA 129,1 ; EBITA 109,6 ; EBIT 102,4 ; RN 75,7 M€ ; BPA 2,09 €",
-   "Exercice 2025 + neuf mois 2026 − neuf mois 2025 : CA 596,9 + 451,4 − 434,6 ; EBITA 94,2 + 83,4 − 68,0 ; EBIT 85,1 + 77,8 − 60,5 ; amortissements 27,7 + 20,0 − 21,0 ; RN 59,8 + 57,4 − 41,5 ; BPA 1,65 + 1,58 − 1,14."
+   "Douze mois au 2026-09-30",
+   "CA 613,7 ; EBITA 109,6 ; EBIT 102,4 ; RN 75,7 M€ ; BPA 2,09 €",
+   "2025 + neuf mois 2026 − neuf mois 2025 : EBIT 85,1 + 77,8 − 60,5 ; BPA 1,65 + 1,58 − 1,14."
   ],
   [
-   "PER douze mois (retenu)",
-   "28,4",
-   "59,40 / 2,09. Sans le remboursement de droits de douane (4 M€ avant impôt, ≈ 0,084 € par action) : 29,6."
+   "PER",
+   "28,3 ; 29,5 sans le remboursement de droits",
+   "59,10 / 2,09 ; 4 M€ avant impôt retirés, impôt de 23,5 %."
   ],
   [
-   "PER exercice 2025",
-   "36,0",
-   "59,40 / 1,65 (étage 1 : 36,2)."
+   "VE / EBIT",
+   "21,4 ; 22,2 sans le remboursement",
+   "2 187,5 / 102,4 ; / 98,4."
   ],
   [
-   "PER 2026 implicite de l'objectif",
-   "≈ 27,2 (26,0 à 28,6)",
-   "EBITA visé 110-120 M€ − 7,2 d'amortissement d'acquisitions (douze mois) − 4 de frais financiers, × 0,765 après impôt, / 36,4 M d'actions = 2,08 à 2,29 €. Frais financiers et impôt : hypothèses à nous."
+   "Cash-flow libre de douze mois",
+   "101,8 M€ ; 4,7 %",
+   "115,9 de flux d'exploitation − 14,1 d'investissements."
   ],
   [
-   "VE / EBIT douze mois (retenu)",
-   "21,5",
-   "2 198 / 102,4. Avant Atmo : 20,9 ; sans le remboursement de droits : 22,3. Étage 1 (exercice 2025) : 25,4."
+   "Cash-flow libre normalisé",
+   "≈ 88 M€ ; 4,1 %",
+   "75,7 de résultat net + 26,7 d'amortissements − 14,1 d'investissements. La moyenne 2023-2025 n'était que de 66 M€ (3,1 %)."
   ],
   [
-   "VE / EBITA et VE / EBITDA",
-   "20,1 ; 17,0",
-   "2 198 / 109,6 ; 2 198 / 129,1. Sur le milieu de l'objectif 2026 (EBITA 115 M€) : 19,1."
-  ],
-  [
-   "Cash-flow libre douze mois",
-   "101,8 M€ ; rendement 4,7 %",
-   "Flux d'exploitation 115,9 (90,4 + 84,4 − 58,9) − investissements 14,1 (21,4 + 8,7 − 16,0). Après environ 3,2 M€ de loyers remboursés (montant 2025) : 4,6 %."
-  ],
-  [
-   "Cash-flow libre 2025",
-   "69,0 M€ ; rendement 3,2 %",
-   "90,4 − 21,4."
-  ],
-  [
-   "Conversion FCF / résultat net",
+   "Conversion en cash",
    "134 % (douze mois) ; 115 % (2025)",
    "101,8 / 75,7 ; 69,0 / 59,8."
   ],
   [
-   "Dette nette / EBITDA",
-   "−0,15 ; ≈ 0,3 après Atmo",
-   "−20,0 / 129,1 ; 36,1 / 129,1."
+   "ROIC après impôt",
+   "≈ 22,8 % ; écart au coût du capital ≈ +14 points",
+   "102,4 × (1 − 23,5 %) / (≈ 364 de fonds propres − 20,0). Fonds propres déduits du ratio publié de −5,5 %. Après Atmo : ≈ 19 %. Coût du capital pris à 9 %."
   ],
   [
-   "Marge d'exploitation douze mois",
-   "16,7 %",
-   "102,4 / 613,7 (2025 : 14,3 %). Marge d'EBITA : 17,9 %."
+   "Croissance 2017-2025",
+   "ventes +7,6 %/an ; BPA +10,2 %/an",
+   "(596,9 / 332,6)^(1/8) − 1 ; (1,65 / 0,76)^(1/8) − 1, BPA 2017 ajusté de la division par deux. Acquisitions comprises."
   ],
   [
-   "Poids d'Industrial Measurements (neuf mois)",
-   "47 % des ventes ; ≈ 70 % de l'EBITA",
-   "(132,2 + 77,8) / 451,4 ; (33,4 + 24,7) / 83,4, premier semestre et 3e trimestre additionnés."
+   "Poids des centres de données",
+   "≈ 5 % des ventes du groupe",
+   "Environ 10 % des mesures industrielles (présentation du 2e trimestre 2026) × 47 %. Avec semi-conducteurs et électricité liée : un peu moins du tiers (Inderes), soit environ 14 % du groupe."
   ],
   [
-   "Commandes / facturation",
-   "1,01 au 3e trimestre ; 0,95 sur neuf mois",
-   "164,6 / 162,9 ; 429,5 / 451,4."
+   "Commandes / ventes, mesures industrielles",
+   "≈ 0,98 au 3e trimestre",
+   "Carnet de 56,0 à 54,5 M€ pour 77,8 M€ de ventes : commandes ≈ 76,3 M€, hors effet de change."
   ],
   [
    "Croissance implicite",
-   "≈ 3,3 %/an",
-   "8 % − 4,7 %."
+   "≈ 3,3 %/an ; 3,9 % sur cash normalisé",
+   "8 % − 4,7 % ; 8 % − 4,1 %."
   ],
   [
    "Dividende",
-   "0,86 € ; rendement 1,4 %",
-   "0,86 / 59,40 ; 52 % du BPA 2025."
-  ],
-  [
-   "Rendement attendu 12 mois",
-   "≈ +2,4 % hors dividende (+3,9 % avec)",
-   "Favorable 25 % : BPA 2027 2,65 € × 31 = 82,2 € (+38 %) ; central 50 % : 2,30 × 27 = 62,1 € (+5 %) ; défavorable 25 % : 1,85 × 20 = 37,0 € (−38 %). Hypothèses à nous."
-  ],
-  [
-   "Rendement attendu 5 ans",
-   "≈ +5,0 %/an pondéré",
-   "Favorable 25 % : BPA 2031 4,00 €, PER 28, dividendes cumulés 5,5 € (+14,6 %/an) ; central 50 % : 3,10 €, PER 24, 5,0 € (+6,0 %/an) ; défavorable 25 % : 2,20 €, PER 17, 4,7 € (−6,7 %/an). Hypothèses à nous."
-  ],
-  [
-   "Asymétrie",
-   "1,0",
-   "+38,3 % contre −37,7 %."
+   "0,86 € ; 1,5 %",
+   "52 % du BPA 2025 ; 45 % du cash-flow libre 2025 (31,2 / 69,0)."
   ],
   [
    "Écart à la médiane du maillon",
-   "PER −26 % ; VE/EBIT −25 %",
-   "Médianes européennes composants-instruments : PER 38,6, VE/EBIT 28,8, FCF 3,2 %, marge d'exploitation 16,8 % (data/sectors.json, 6 sociétés). 28,4 / 38,6 ; 21,5 / 28,8. Médianes sur le dernier exercice, nos ratios sur douze mois : à base égale (exercice 2025), l'écart est de −6 % et −12 %."
+   "PER −28 % ; VE / EBIT −29 %",
+   "28,3 / 39,1 ; 21,4 / 30,0 (data/sectors.json, Europe, 6 sociétés). Bases différentes : douze mois contre dernier exercice."
   ],
   [
-   "Repli depuis le plus haut",
-   "−10,3 %",
-   "59,40 / 66,20 € (plus haut de 52 semaines, étage 1)."
+   "Espérance à 12 mois",
+   "≈ 5,5 %",
+   "Scénarios pondérés, dividende compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 5,2 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "1,04",
+   "39,0 % contre −37,4 %, hors dividende."
   ]
  ],
- "scen12": [
-  {
-   "n": "favorable",
-   "p": 25,
-   "t": "La demande des centres de données et des semi-conducteurs se prolonge, la météo se stabilise : BPA 2027 de 2,65 €, 31 fois, environ 82 € (+38 %)."
-  },
-  {
-   "n": "central",
-   "p": 50,
-   "t": "Croissance modérée, pertes d'Atmo absorbées, pas de nouveau remboursement de droits : BPA 2027 de 2,30 €, 27 fois, environ 62 € (+5 %)."
-  },
-  {
-   "n": "défavorable",
-   "p": 25,
-   "t": "Pause des constructions de centres de données et nouveau recul de l'éolien : BPA 2027 de 1,85 €, 20 fois, environ 37 € (−38 %)."
-  }
- ],
- "scen5": [
-  {
-   "n": "favorable",
-   "p": 25,
-   "t": "L'industrie devient l'essentiel du groupe et les abonnements météo passent à l'échelle : BPA 2031 de 4,00 €, PER 28, environ +14,6 %/an dividendes compris."
-  },
-  {
-   "n": "central",
-   "p": 50,
-   "t": "Ventes proches de l'objectif de 7 % par an et marge en légère hausse : BPA 2031 de 3,10 €, PER 24, environ +6,0 %/an."
-  },
-  {
-   "n": "défavorable",
-   "p": 25,
-   "t": "Le cycle des centres de données retombe et l'IA banalise la donnée météo : BPA 2031 de 2,20 €, PER 17, environ −6,7 %/an."
-  }
- ],
  "risques": [
-  "Retournement des constructions de centres de données et de semi-conducteurs, moteur principal du bénéfice de 2026.",
-  "Météo et éolien : ventes en baisse, projets publics irréguliers, marge d'EBITA d'environ 10 % au premier semestre.",
-  "Atmo : prix fixe de 70 M$ et complément de 60 M$ au plus pour une société déficitaire à 2 M$ de ventes en 2025 ; risque de dépréciation.",
-  "Dollar et yuan : 38 % des ventes 2025 dans les Amériques, 25 % en Asie-Pacifique ; droits de douane américains.",
-  "Contrôle par les actions K (65 % des voix) : poids réduit des actionnaires de l'action A.",
-  "Liquidité du titre : environ 2,2 M€ échangés par jour en moyenne (étage 1)."
+  "Retour de la marge à la normale : 2026 cumule remboursement de droits, dollar favorable et ventes industrielles record.",
+  "Acquisitions : 70 M$ fixes, et jusqu'à 60 M$ de plus, pour Atmo (2 M$ de ventes en 2025) ; la maison mère a déjà déprécié de 12,8 M€ les titres d'une filiale après Speedwell. Perte permanente possible.",
+  "Pause des constructions de centres de données et d'usines de semi-conducteurs après 2027.",
+  "Météo et éolien : 58 % des ventes 2025 avec l'ancienne division, commandes publiques irrégulières, ventes −11 % au 3e trimestre.",
+  "Multiple élevé : passer de 28 à 20 fois le bénéfice coûterait environ 30 %, à bénéfice égal."
  ],
- "changer": "Plus positif : commandes d'Industrial Measurements de nouveau en hausse d'un trimestre à l'autre ; objectif 2027 au-dessus de 120 M€ d'EBITA ; abonnements au-delà de 15 % des ventes ; cours sous 50 € (environ 24 fois le BPA de douze mois) sans dégradation. Plus négatif : marge d'EBITA d'Industrial Measurements sous 22 % ; commandes inférieures aux ventes deux trimestres de suite ; dépréciation ou pertes d'Atmo supérieures à 10 M€ par an.",
+ "changer": "Plus positif : objectif 2027 d'EBITA au-dessus de 120 M€ le 11 février ; commandes industrielles au-dessus des ventes deux trimestres de suite ; abonnements au-delà de 70 M€ par an ; cours vers 50 € (24 fois le bénéfice). Plus négatif : marge brute du groupe sous 56 % ; perte d'Atmo supérieure à 10 M€ par an ; nouvelle dépréciation d'acquisition ; carnet industriel sous 45 M€.",
  "faits": [
   {
    "d": "2026-02-12",
-   "t": "Exercice 2025 : CA 596,9 M€ (+5,7 %), EBITA 94,2 M€, résultat net 59,8 M€, BPA 1,65 €, dividende de 0,86 €."
+   "t": "Exercice 2025 : ventes 596,9 M€ (+5,7 %), EBITA 94,2 M€, BPA 1,65 € contre 1,76 ; carnet de 185,8 M€ contre 215,0."
   },
   {
    "d": "2026-06-17",
-   "t": "Annonce de l'achat d'Atmo, Inc. : 70 M$ fixes, jusqu'à 60 M$ de complément sur 2026-2028."
+   "t": "Annonce de l'achat d'Atmo, Inc. : 70 M$ fixes et jusqu'à 60 M$ de complément sur 2026-2028."
+  },
+  {
+   "d": "2026-07-21",
+   "t": "2e trimestre : commandes industrielles +26 %, carnet industriel de 56,0 M€ ; centres de données ≈ 10 % des ventes de la division."
   },
   {
    "d": "2026-10-12",
-   "t": "Objectif 2026 relevé : EBITA de 110-120 M€ (95-110 auparavant), ventes de 610-630 M€ (600-630)."
+   "t": "Objectif 2026 relevé : EBITA de 110-120 M€ (95-110), ventes de 610-630 M€."
   },
   {
    "d": "2026-10-27",
-   "t": "3e trimestre 2026 : commandes 164,6 M€ (+38 %), ventes 162,9 M€ (+6 %), EBITA 40,6 M€ (24,9 %), dont 4 M€ de remboursements de droits de douane liés à 2025."
+   "t": "3e trimestre : commandes 164,6 M€ (+38 %), ventes 162,9 M€ (+6 %), EBITA 40,6 M€ dont 4 M€ de droits de douane remboursés."
   },
   {
    "d": "2026-10-28",
-   "t": "Achat d'Atmo finalisé (dont 120 185 actions A remises) et prêt à terme de 100 M€ signé."
+   "t": "Atmo finalisé (120 185 actions A remises, 20 salariés) ; prêt à terme de 100 M€ signé."
   },
   {
    "d": "2026-12-10",
-   "t": "Projet météo en Ukraine d'environ 16 M€ (le site de la société l'affiche au 2026-12-11)."
+   "t": "Inderes affiche « alléger », objectif de 64 € ; en octobre, son avis était « accumuler » avec 66 € (opinion d'analyste)."
   },
   {
-   "d": "2026-12-15",
-   "t": "Clôture à 59,40 €, 10,3 % sous le plus haut de 52 semaines."
+   "d": "2026-12-10",
+   "t": "Nouveau directeur de la technologie, Johannes Rastas ; projet météo de 16 M€ en Ukraine confirmé."
   }
  ],
  "dates": [
   {
    "d": "2027-02-11",
-   "t": "Résultats de l'exercice 2026, objectif 2027 et proposition de dividende."
+   "t": "Résultats 2026, objectif 2027 et dividende."
   },
   {
    "d": "2027-03-23",
-   "t": "Assemblée générale annuelle."
+   "t": "Assemblée générale."
   },
   {
    "d": "2027-04-23",
-   "t": "Résultats du 1er trimestre 2027."
+   "t": "Résultats du 1er trimestre."
   },
   {
    "d": "2027-07-21",
-   "t": "Résultats du 1er semestre 2027."
+   "t": "Résultats du 1er semestre."
+  },
+  {
+   "d": "2027-12",
+   "t": "Échéance du prêt de 70 M€."
   }
  ],
- "niveaux": "59,40 € au 2026-12-15 ; plus haut de 52 semaines 66,20 € (étage 1) ; clôture de fin 2025 : 44,05 €. Repères calculés par nous : 24 fois le BPA de douze mois = 50 € ; 27 fois 2,30 € = 62 € ; 20 fois 1,85 € = 37 €.",
- "dividende": "0,86 € au titre de 2025 (payé le 2026-04-02), 0,85 € au titre de 2024. Rendement 1,4 %, distribution de 52 % du résultat 2025 ; 31,2 M€ versés, soit 31 % du cash-flow libre de douze mois. Série longue à relever.",
- "acces": "Nasdaq Helsinki, en euros, symbole VAIAS, ISIN FI0009900682. Société finlandaise, donc de l'Union européenne : a priori éligible au PEA (à confirmer auprès du courtier). Retenue à la source finlandaise et procédure de réduction : à vérifier. Disponibilité Trade Republic : à vérifier.",
+ "niveaux": "59,10 € le 2026-12-16 ; plus haut de 52 semaines 66,20 € (étage 1). Repères : 24 fois le BPA de douze mois = 50 € ; 20 fois = 42 € ; 27 fois 2,35 € (2027, hypothèse) = 63 €.",
+ "dividende": "En hausse ou stable chaque année depuis 2018 : 0,58 € (2018), 0,61, 0,61, 0,68, 0,72, 0,75, 0,85, 0,86 € (2025), soit 5,8 % par an. Rendement de 1,5 %. Un versement par an ; le dernier le 2026-04-02.",
+ "acces": "Nasdaq Helsinki, en euros, action A. Société finlandaise : a priori éligible au PEA. Retenue à la source finlandaise : taux à vérifier. Disponibilité Trade Republic : à vérifier. Titre peu liquide : environ 1,5 M$ échangés par jour.",
  "sensibilites": {
-  "constructions de centres de données": 2,
-  "investissements des semi-conducteurs et batteries": 1,
+  "constructions de centres de données": 1,
+  "investissements des semi-conducteurs et batteries": 2,
   "budgets météo et aéroports publics": 1,
   "énergie éolienne": -1,
   "dollar fort": 1,
   "droits de douane américains": -1,
-  "prévision météo par IA": 0,
-  "taux d'intérêt": 0
+  "prévision météo par IA": 1,
+  "taux d'intérêt": -1
  },
  "liens": [
   [
    "NVDA",
-   "partenaire (Xweather, alerte précoce ; pas encore de revenus)"
+   "partenaire (Xweather ; pas encore de revenus)"
   ],
   [
    "GRMN",
-   "même maillon dans notre classement, métier différent (Garmin)"
+   "même maillon dans notre classement, métier différent"
   ],
   [
    "VRT",
@@ -368,26 +206,366 @@
   ]
  ],
  "averifier": [
-  "Rapport complet du 3e trimestre 2026 (PDF) : non lu, page inaccessible. Bilan détaillé au 2026-09-30 (trésorerie, emprunts, fonds propres) non relevé ; seule la dette nette publiée est utilisée.",
-  "Numéraire réellement versé pour Atmo, part conditionnée et pertes attendues en 2027 : montant estimé par nous.",
-  "Part des centres de données et des semi-conducteurs dans les ventes : non chiffrée dans les documents lus.",
-  "Parts de marché et noms des concurrents directs dans un document officiel.",
-  "Principaux actionnaires des actions K et A : liste non relevée.",
-  "Différence de 1 000 actions propres entre notre décompte (154 420 + 250 000 − 120 185) et le chiffre publié (283 235) : effet nul sur le calcul, émission gratuite de 250 000 actions déduite des deux totaux publiés.",
-  "Ligne d'investissement de 2024 (84,8 M€ dans le tableau de flux contre 19,1 M€ dans les chiffres clés) : non expliquée.",
-  "Disponibilité Trade Republic, éligibilité au PEA chez le courtier, retenue à la source."
+  "Clôtures des 17 et 18 décembre 2026",
+  "Numéraire versé pour Atmo (56 M€ = estimation), perte attendue en 2027 et amortissement de l'achat",
+  "Parts de marché et concurrents : aucun document de la société ne les chiffre",
+  "Fonds propres au 2026-09-30 : déduits du ratio d'endettement publié, pas lus au bilan",
+  "Bénéfice des mesures industrielles sans les remboursements de droits : la direction a refusé de le chiffrer",
+  "Consensus complet et positions courtes",
+  "Trade Republic, PEA, retenue à la source"
  ],
  "sources": [
-  "Vaisala, Interim Report January-September 2026 (communiqué du 2026-10-27, globenewswire.com/news-release/2026/10/27/3388701)",
-  "Vaisala, Half Year Financial Report January-June 2026 (ml-eu.globenewswire.com/Resource/Download/e657ec32-1114-4ee6-887b-fae7c8f28752)",
-  "Vaisala, Financial Statement Release January-December 2025 (vaisala.com/sites/default/files/documents)",
-  "Vaisala, relèvement de l'objectif 2026 et chiffres par activité (2026-10-12, vaisala.com/en/stock-exchange-releases/2026-10)",
-  "Vaisala, acquisition d'Atmo : annonce (2026-06-17) et finalisation (2026-10-29, globenewswire.com/news-release/2026/10/29/3390949)",
-  "Vaisala, prêt à terme de 100 M€ (2026-10-28) et calendrier 2027 (2026-10-26), repris par Inderes",
-  "Vaisala, page actions et actionnaires ; rapport annuel 2025 (première partie) ; convocation à l'assemblée de 2026",
-  "Investing.com, transcription de la conférence du 3e trimestre 2026 (marges par activité, remboursement de droits) : source secondaire",
-  "Étage 1 Invest Outlook : data/fundamentals/eu.json (cours du 2026-12-15), data/sectors.json, data/fx.json"
+  "Vaisala, rapport annuel 2025 (notes lues aux trois quarts) et rapport de rémunération 2025",
+  "Vaisala, rapport janvier-septembre 2026 (2026-10-27)",
+  "Vaisala, présentation du 2e trimestre 2026",
+  "Vaisala, comptes annuels publiés de 2017, 2019, 2020, 2021 et revue financière 2024",
+  "Vaisala, annonce (2026-06-17) et finalisation (2026-10-29) de l'achat d'Atmo",
+  "Transcription de la conférence du 3e trimestre (Investing.com) : source secondaire",
+  "Inderes, 2026-10-08 et 2026-12-10 ; Evli, 2026-04-20 (opinions d'analystes)",
+  "Passe rapide Invest Outlook du 2026-12-16 ; étage 1 Europe, data/sectors.json"
  ],
- "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 3×16 + 4,5×12) / 56 = 76,4 → 76 ; potentiel = 20 × 2,5 = 50 (seul pilier 15) ; valorisation = 20 × 3 = 60 (seul pilier 14). Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. PER et VE / EBIT sur douze mois glissants au 2026-09-30, base publiée, remboursement de droits de douane compris ; valeur d'entreprise corrigée de l'achat d'Atmo par une estimation à nous. Cash-flow libre = flux d'exploitation − investissements, hors acquisitions. Contrôle de l'étage 1 : CA (597), résultat net (60) et EBIT (85) 2025 exacts ; sa dette nette de −8 M€ (85 − 93) ne compte pas les 22 M€ de loyers, d'où 14,3 M€ publiés par la société fin 2025. Aucune couche sectorielle pour les instruments de mesure : méthode générale. Seul pair noté du maillon : Garmin, métier trop différent pour être comparé."
+ "depuis_la_derniere_fiche": "Analyse complète après la passe rapide du 2026-12-16. Notes 74 / 65 / 60 contre 76 / 50 / 60, NON comparables (rapide renormalisée sur six piliers) ; les six piliers communs sont inchangés. Nouveau : centres de données chiffrés à environ 5 % des ventes du groupe, alors que la rapide les laissait « non chiffrés » ; investissements de 2024 expliqués (19,1 + 65,7 M€ de WeatherDesk) ; cash normalisé de 4,1 % et non 4,7 % ; dépréciation de 12,8 M€ chez la maison mère ; Inderes passé à « alléger ». Cours 59,10 contre 59,40 €. BPA central 2027 porté de 2,30 à 2,35 €. Verdict inchangé : à surveiller.",
+ "series10": {
+  "unit": "M€",
+  "note": "Marge = résultat d'exploitation comptable / ventes. Cash-flow libre = flux d'exploitation − investissements, hors acquisitions (65,7 M€ liés à WeatherDesk exclus en 2024). Dividendes de 2016 et 2017 ajustés de la division par deux de 2018 ; celui de 2017 comprend 0,50 € exceptionnel. 2016 : marge réduite par 10,5 M€ de dépréciation.",
+  "rows": [
+   {
+    "y": 2016,
+    "ca": 319.1,
+    "mop": 7.0,
+    "rn": 18.8,
+    "fcf": 34.1,
+    "div": 0.5
+   },
+   {
+    "y": 2017,
+    "ca": 332.6,
+    "mop": 12.3,
+    "rn": 27.2,
+    "fcf": 40.7,
+    "div": 1.05
+   },
+   {
+    "y": 2018,
+    "ca": 348.8,
+    "mop": 11.2,
+    "rn": 29.5,
+    "fcf": 33.8,
+    "div": 0.58
+   },
+   {
+    "y": 2019,
+    "ca": 403.6,
+    "mop": 10.2,
+    "rn": 33.6,
+    "fcf": 14.0,
+    "div": 0.61
+   },
+   {
+    "y": 2020,
+    "ca": 379.5,
+    "mop": 11.8,
+    "rn": 32.8,
+    "fcf": 10.0,
+    "div": 0.61
+   },
+   {
+    "y": 2021,
+    "ca": 437.9,
+    "mop": 11.4,
+    "rn": 39.5,
+    "fcf": 60.8,
+    "div": 0.68
+   },
+   {
+    "y": 2022,
+    "ca": 514.2,
+    "mop": 12.2,
+    "rn": 45.1,
+    "fcf": 16.1,
+    "div": 0.72
+   },
+   {
+    "y": 2023,
+    "ca": 540.4,
+    "mop": 12.3,
+    "rn": 48.9,
+    "fcf": 69.9,
+    "div": 0.75
+   },
+   {
+    "y": 2024,
+    "ca": 564.6,
+    "mop": 14.7,
+    "rn": 63.7,
+    "fcf": 59.8,
+    "div": 0.85
+   },
+   {
+    "y": 2025,
+    "ca": 596.9,
+    "mop": 14.3,
+    "rn": 59.8,
+    "fcf": 69.0,
+    "div": 0.86
+   }
+  ]
+ },
+ "cours": 59.1,
+ "date": "2026-12-19",
+ "type": "complète",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Instruments là où l'erreur coûte cher : plus de 50 des premiers groupes pharmaceutiques, instituts météo, aéroports, clients dans plus de 150 pays",
+    "Placé sur plusieurs dépenses en hausse : centres de données, semi-conducteurs, batteries, réseaux électriques",
+    "Aucune limite de capacité signalée pour suivre la demande industrielle"
+   ],
+   "contre": [
+    "La météo dépend de budgets publics et de grands projets",
+    "La prévision par IA peut déplacer la valeur du capteur vers le modèle"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Mesures industrielles bien réparties : sciences de la vie ≈ 30 %, centres de données ≈ 10 %, électricité ≈ 10 %",
+    "Ventes 2025 équilibrées : Amériques 38 %, Europe, Moyen-Orient et Afrique 37 %, Asie-Pacifique 25 %",
+    "Ventes industrielles +28 % au 3e trimestre 2026"
+   ],
+   "contre": [
+    "Éolien attendu en baisse, aviation et météorologie stables",
+    "Asie-Pacifique en recul de 14 % en 2025 (173,2 à 149,4 M€)",
+    "Taille des marchés non publiée"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Marge brute de 55 % en 2025 et 59 % sur neuf mois, sans le poids de la recherche",
+    "Marge de la division industrielle de 31,7 % au 3e trimestre",
+    "La direction garde pour elle les droits de douane récupérés : elle n'a pas besoin de baisser ses prix"
+   ],
+   "contre": [
+    "Aucune part de marché chiffrée : la place de leader reste une affirmation de la société",
+    "Avantage inégal : marge de 17,3 % en météo et 9,4 % chez Xweather au 3e trimestre"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Peu de capital : investissements de 2 à 4 % des ventes",
+    "Abonnements de 60,9 M€ par an, +9 %, avec 79 % de marge brute",
+    "Carnet de 215 M€, plus de quatre mois de ventes"
+   ],
+   "contre": [
+    "70 % des ventes 2025 reconnues à la livraison : peu de récurrent",
+    "Les abonnements ne font qu'un dixième des ventes",
+    "La demande des centres de données vient surtout de bâtiments neufs"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Objectifs de 2021 (7 % de croissance, 15 % de marge) presque tenus dès 2024 : environ 9 % par an et 14,7 %",
+    "Ventes et résultat 2022 au-dessus ou dans la fourchette annoncée ; objectif 2026 relevé",
+    "Prime liée au résultat (50 %) et aux ventes (40 %) ; elle baisse quand le résultat plafonne"
+   ],
+   "contre": [
+    "Nouveaux objectifs moins précis : « améliorer la marge », sans chiffre",
+    "65 % des voix chez les actions K, 8,5 % du capital",
+    "Plan d'actions fondé sur le rendement boursier et le résultat, pas sur la rentabilité du capital"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Ventes +7,6 % et BPA +10,2 % par an de 2017 à 2025",
+    "Commandes de neuf mois +18 %"
+   ],
+   "contre": [
+    "BPA 2025 en baisse : 1,65 contre 1,76 €",
+    "Une partie de la croissance est achetée : quatre sociétés en 2024-2025",
+    "Neuf mois 2026 : ventes +4 % seulement, l'industrie compense la météo"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Marge d'exploitation : 10,2 % (2019), 11,8, 11,4, 12,2, 12,3, 14,7, 14,3 % (2025), 16,7 % sur douze mois",
+    "Le capital rapporte environ 23 % après impôt"
+   ],
+   "contre": [
+    "Remboursement de droits de 4 M€ dans le trimestre record : 22,5 % de marge sans lui, contre 24,9 %",
+    "Le rendement du capital tombe vers 19 % une fois Atmo payé"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Trésorerie nette de 20 M€ avant Atmo ; échéances couvertes jusqu'en 2028",
+    "Recherche de 68,3 M€ entièrement en charges : résultat non embelli",
+    "Tests de dépréciation larges : 298 M€ de marge de sécurité pour la météo, 41 M€ pour Xweather"
+   ],
+   "contre": [
+    "Cash de douze mois au-dessus du rythme normal, d'environ 14 M€",
+    "Retour en dette nette après Atmo, environ 36 M€ (estimation)"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Dividende couvert deux fois par le cash en 2025",
+    "Capital réinvesti dans la recherche, 11,4 % des ventes"
+   ],
+   "contre": [
+    "Environ 98 M€ d'achats en 2024-2025, puis 70 M$ pour Atmo : environ deux ans et demi de cash-flow libre moyen",
+    "Titres de filiale dépréciés de 12,8 M€ chez la maison mère après la réorganisation de Speedwell",
+    "Atmo payé 35 fois ses ventes de 2025, 12 fois ses contrats de 2026"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Recherche à 11,4 % des ventes, stable depuis trois ans",
+    "Atmo et le partenariat avec NVIDIA : avance possible dans la prévision par IA",
+    "6 M$ de contrats signés chez Atmo pour 2026, contre 2 M$ de ventes en 2025"
+   ],
+   "contre": [
+    "Aucun revenu sensible encore tiré de l'IA",
+    "Xweather ne pèse qu'un dixième des ventes"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Ventes réparties entre trois régions et de nombreux clients",
+    "Garanties données limitées : 19,9 M€"
+   ],
+   "contre": [
+    "44 % des ventes en euros seulement ; dollar 34 %, yuan 8 %",
+    "Droits de douane américains : ils ont pesé sur la marge brute de 2025",
+    "Aucun client dominant cité, mais concentration non vérifiée"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Prévisions relevées en octobre : Inderes +7 à 8 % sur l'EBITA 2027-2028",
+    "Le cours suppose 3 à 4 % de croissance par an"
+   ],
+   "contre": [
+    "Inderes passe d'« accumuler » à « alléger » : les bonnes nouvelles sont dans le prix",
+    "Le même bureau attend un pic de croissance des centres de données entre fin 2026 et 2027",
+    "Un seul avis récent lu, consensus non relevé"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 28,3 et VE / EBIT de 21,4, sous la médiane du maillon (39,1 et 30,0)",
+    "Sous sa propre médiane 2020-2025 pour le PER (31,8)"
+   ],
+   "contre": [
+    "Cash normalisé de 4,1 % seulement, et 3,1 % sur la moyenne de trois ans",
+    "Maillon étroit, six sociétés : comparaison fragile",
+    "Payé environ 27 fois le bénéfice que son propre objectif 2026 laisse attendre"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Scénario favorable crédible si l'industrie garde son élan",
+    "Bilan qui limite le risque de perte définitive"
+   ],
+   "contre": [
+    "Espérance d'environ 5 % par an, sous les 8 % exigés",
+    "Asymétrie neutre : autant à perdre qu'à gagner à 12 mois"
+   ]
+  }
+ ],
+ "notes": {
+  "q": 74,
+  "p": 65,
+  "v": 60,
+  "conf": "moyenne"
+ },
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Centres de données et semi-conducteurs prolongent leur élan : BPA 2027 de 2,65 × 31 → environ 82,15 € (+39 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Industrie en croissance modérée, pertes d'Atmo absorbées : BPA 2027 de 2,35 × 27 → environ 63,45 € (+7 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Pause des chantiers et nouveau recul de l'éolien : BPA 2027 de 1,85 × 20 → environ 37,00 € (−37 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "L'industrie devient l'essentiel du groupe, les abonnements grandissent : BPA 2031 de 4 × 28 → environ 112,00 € (+15 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Ventes proches de +7 % par an, marge à peine plus haute : BPA 2031 de 3,15 × 24 → environ 75,60 € (+6 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Le cycle retombe et l'IA banalise la donnée météo : BPA 2031 de 2,2 × 17 → environ 37,40 € (−7 %/an, dividendes compris)."
+  }
+ ],
+ "note_methode": "Analyse complète, 14 piliers notés (02-15). Qualité = 0,2 × (4×12 + 4×16 + 3×16 + 4×8 + 3,5×10 + 4×12 + 4,5×12 + 3×8 + 3×6) = 74 ; potentiel = 0,2 × (3,5×30 + 4×25 + 3×15 + 2,5×30) = 65 ; valorisation = 0,2 × (3×70 + 3×30) = 60. Pas de couche « instruments de mesure » : méthode générale, avec commandes, carnet, abonnements et recherche. Exercice civil. Analyse, pas une recommandation."
 }

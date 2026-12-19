@@ -8,22 +8,22 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-18 08:29 UTC.
+Généré le 2026-12-19 01:32 UTC.
 
-**File** : 946 à faire · 0 en cours · 137 faites (file mise à jour le 2026-12-18).
+**File** : 939 à faire · 6 en cours · 138 faites (file mise à jour le 2026-12-18).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 19/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : Vaisala Oyj (VAIAS.HE) — composants-instruments · Finlande · source promotion
-- Rapide : DEME (DEME.BR) — construction-ingenierie · Belgique · source radar
-- Rapide : CONDUIT HOLDINGS LIMITED (CRE.L) — assurance · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Tietoevry (TIETO.HE) — services-info · Finlande · source radar
-- Rapide : DR. MARTENS PLC (DOCS.L) — luxe-mode · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Wallenstam (WALL-B.ST) — foncieres · Suède · source radar
-- Rapide : WPP (WPP.L) — medias · Royaume-Uni · source leader
+- DEME (DEME.BR) — rapide, commencée 2026-12-19T01:13Z
+- CONDUIT HOLDINGS LIMITED (CRE.L) — rapide, commencée 2026-12-19T01:13Z
+- Tietoevry (TIETO.HE) — rapide, commencée 2026-12-19T01:13Z
+- DR. MARTENS PLC (DOCS.L) — rapide, commencée 2026-12-19T01:13Z
+- Wallenstam (WALL-B.ST) — rapide, commencée 2026-12-19T01:13Z
+- WPP (WPP.L) — rapide, commencée 2026-12-19T01:13Z
+
+## Nuit du 19/12/2026
 
 ### Passe de 04:47
 - **Complète** : 3i Group (III.L) — gestion-actifs · Royaume-Uni · source promotion
@@ -153,4 +153,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : DARDEN RESTAURANTS INC (DRI) — restauration · États-Unis · source leader
 - Rapide : AMERICAN STATES WATER CO (AWR) — gaz-eau · États-Unis · source radar
 - Rapide : TYSON FOODS, INC. (TSN) — agroalimentaire · États-Unis · source leader
+
+## Nuit du 26/12/2026
+
+### Passe de 01:13
+- **Complète** : Wolters Kluwer (WKL.AS) — logiciels · Pays-Bas · source leader
+- Rapide : SIRIUS XM HOLDINGS INC. (SIRI) — medias · États-Unis · source radar
+- Rapide : Amrize Ltd (AMRZ) — materiaux-construction · États-Unis · source leader
+- Rapide : OppFi Inc. (OPFI) — credit-conso · États-Unis · source radar · petite capitalisation
+- Rapide : Banijay Group N.V. (BNJ.AS) — medias · Pays-Bas · source leader
+- Rapide : Havas N.V. (HAVAS.AS) — medias · Pays-Bas · source radar · petite capitalisation
+- Rapide : LAND SECURITIES GROUP PLC (LAND.L) — foncieres · Royaume-Uni · source leader
 

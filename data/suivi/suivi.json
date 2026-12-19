@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-18 08:29 UTC",
+ "genere": "2026-12-19 01:32 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1083,
-  "todo": 946,
-  "en_cours": 0,
-  "fait": 137,
+  "todo": 939,
+  "en_cours": 6,
+  "fait": 138,
   "maj_file": "2026-12-18"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-19 01:13",
-   "utc": "2026-12-19 01:13",
-   "complete": [
-    {
-     "symbol": "VAIAS.HE",
-     "name": "Vaisala Oyj",
-     "maillon": "composants-instruments",
-     "pays": "Finlande",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-16 : qualité 76 et valorisation 60, règle de repli (70 / 60) faute de pairs comparables, valorisation juste au seuil ; PER 28,4, VE/EBIT 21,5, cash-flow libre 4,7 % ; durée de la demande des centres de données et rachat d'Atmo à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "DEME.BR",
-     "name": "DEME",
-     "maillon": "construction-ingenierie",
-     "pays": "Belgique",
-     "source": "radar",
-     "priority": 374
-    },
-    {
-     "symbol": "CRE.L",
-     "name": "CONDUIT HOLDINGS LIMITED",
-     "maillon": "assurance",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 383
-    },
-    {
-     "symbol": "TIETO.HE",
-     "name": "Tietoevry",
-     "maillon": "services-info",
-     "pays": "Finlande",
-     "source": "radar",
-     "priority": 389
-    },
-    {
-     "symbol": "DOCS.L",
-     "name": "DR. MARTENS PLC",
-     "maillon": "luxe-mode",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 397
-    },
-    {
-     "symbol": "WALL-B.ST",
-     "name": "Wallenstam",
-     "maillon": "foncieres",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 402
-    },
-    {
-     "symbol": "WPP.L",
-     "name": "WPP",
-     "maillon": "medias",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 416
-    }
-   ]
+   "symbol": "DEME.BR",
+   "name": "DEME",
+   "type": "rapide",
+   "started": "2026-12-19T01:13Z"
   },
+  {
+   "symbol": "CRE.L",
+   "name": "CONDUIT HOLDINGS LIMITED",
+   "type": "rapide",
+   "started": "2026-12-19T01:13Z"
+  },
+  {
+   "symbol": "TIETO.HE",
+   "name": "Tietoevry",
+   "type": "rapide",
+   "started": "2026-12-19T01:13Z"
+  },
+  {
+   "symbol": "DOCS.L",
+   "name": "DR. MARTENS PLC",
+   "type": "rapide",
+   "started": "2026-12-19T01:13Z"
+  },
+  {
+   "symbol": "WALL-B.ST",
+   "name": "Wallenstam",
+   "type": "rapide",
+   "started": "2026-12-19T01:13Z"
+  },
+  {
+   "symbol": "WPP.L",
+   "name": "WPP",
+   "type": "rapide",
+   "started": "2026-12-19T01:13Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-19 04:47",
    "utc": "2026-12-19 04:47",
@@ -919,6 +891,71 @@
      "priority": 622
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-26 01:13",
+   "utc": "2026-12-26 01:13",
+   "complete": [
+    {
+     "symbol": "WKL.AS",
+     "name": "Wolters Kluwer",
+     "maillon": "logiciels",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 411,
+     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "SIRI",
+     "name": "SIRIUS XM HOLDINGS INC.",
+     "maillon": "medias",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 623
+    },
+    {
+     "symbol": "AMRZ",
+     "name": "Amrize Ltd",
+     "maillon": "materiaux-construction",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 624
+    },
+    {
+     "symbol": "OPFI",
+     "name": "OppFi Inc.",
+     "maillon": "credit-conso",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 625
+    },
+    {
+     "symbol": "BNJ.AS",
+     "name": "Banijay Group N.V.",
+     "maillon": "medias",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 627
+    },
+    {
+     "symbol": "HAVAS.AS",
+     "name": "Havas N.V.",
+     "maillon": "medias",
+     "pays": "Pays-Bas",
+     "source": "radar",
+     "priority": 635
+    },
+    {
+     "symbol": "LAND.L",
+     "name": "LAND SECURITIES GROUP PLC",
+     "maillon": "foncieres",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 636
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,16 +964,16 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 23,
+  "complete": 24,
   "rapide": 114
  },
  "rythme_7_jours": {
-  "complete": 2.4,
-  "rapide": 11.1
+  "complete": 1.9,
+  "rapide": 10.3
  },
  "projection_objectif": {
-  "complete": "2026-12-30",
-  "rapide": "2027-01-04"
+  "complete": "2027-01-02",
+  "rapide": "2027-01-07"
  },
  "historique": [
   {
@@ -1008,6 +1045,13 @@
    "rapide": 12,
    "cumul_complete": 23,
    "cumul_rapide": 114
+  },
+  {
+   "date": "2026-12-19",
+   "complete": 1,
+   "rapide": 0,
+   "cumul_complete": 24,
+   "cumul_rapide": 114
   }
  ],
  "secteurs": {
@@ -1023,7 +1067,7 @@
   },
   "electrification": {
    "fait": 16,
-   "todo": 121,
+   "todo": 120,
    "complete_fait": 4
   },
   "energie": {
@@ -1033,22 +1077,22 @@
   },
   "finance": {
    "fait": 16,
-   "todo": 92,
+   "todo": 91,
    "complete_fait": 5
   },
   "immobilier": {
    "fait": 6,
-   "todo": 38,
+   "todo": 37,
    "complete_fait": 1
   },
   "logiciels": {
    "fait": 15,
-   "todo": 62,
+   "todo": 61,
    "complete_fait": 5
   },
   "luxe": {
    "fait": 12,
-   "todo": 118,
+   "todo": 117,
    "complete_fait": 2
   },
   "mines": {
@@ -1067,13 +1111,13 @@
    "complete_fait": 2
   },
   "tech": {
-   "fait": 11,
-   "todo": 60,
-   "complete_fait": 1
+   "fait": 12,
+   "todo": 59,
+   "complete_fait": 2
   },
   "telecoms-medias": {
    "fait": 7,
-   "todo": 65,
+   "todo": 64,
    "complete_fait": 0
   }
  },
@@ -1962,11 +2006,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "VAIAS.HE",
-   "date": "2026-12-16",
-   "type": "rapide"
-  },
-  {
    "symbole": "WTRG",
    "date": "2026-12-16",
    "type": "rapide"
@@ -2110,6 +2149,11 @@
    "symbole": "UMI.BR",
    "date": "2026-12-18",
    "type": "rapide"
+  },
+  {
+   "symbole": "VAIAS.HE",
+   "date": "2026-12-19",
+   "type": "complète"
   }
  ],
  "revues": [
