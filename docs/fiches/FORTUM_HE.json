@@ -1,0 +1,288 @@
+{
+ "tk": "FORTUM.HE",
+ "name": "Fortum Oyj",
+ "place": "Nasdaq Helsinki",
+ "cur": "EUR",
+ "cours": 22.27,
+ "verdict": "à surveiller, belle société trop chère — hydraulique et nucléaire nordiques, bilan sain, contrat de 22 ans avec Google. Mais 26,5 fois le bénéfice et 1,6 % de cash-flow libre, pour un résultat qui ne progressera guère en 2027 avec une électricité déjà vendue à 42 €",
+ "eliminatoires": "Aucun critère déclenché. Dette nette de 1 811 M€ au 2026-09-30, 1,4 fois l'EBITDA comparable.",
+ "structurel": "Structurel et favorable pour la demande (centres de données, électrification), mais déjà payé. Le recul de 10 % depuis le plus haut est passager.",
+ "these": "Électricité sans carbone, disponible jour et nuit : ce que cherchent les centres de données. La valeur dépend de nouveaux contrats au-dessus du prix de marché. Le prix du contrat Google n'est pas publié, donc l'essentiel de la thèse ne se vérifie pas encore.",
+ "histoire": "Fortum Oyj, Espoo (Finlande), LEI 635400IUIZZIUJSAMF76 ; contrôlée par l'État finlandais (part à relire). Sortie d'Uniper en 2022 et perte des actifs russes en 2023. Octobre 2026 : contrat Google et achat de 91,92 % d'Elmera (vente d'électricité en Norvège).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Hydraulique et nucléaire nordiques, sans carbone, impossibles à reproduire",
+    "Contrat nucléaire de 22 ans avec Google : jusqu'à la moitié de Loviisa de 2030 à 2049"
+   ],
+   "contre": [
+    "Nouveaux contrats liés au raccordement : règles de priorité attendues début 2027",
+    "Dépend d'un marché nordique souvent excédentaire"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Coûts de production très bas : marge opérationnelle comparable proche de 17 % malgré des prix modestes",
+    "Prix obtenu de 45,5 €/MWh au 3e trimestre, optimisation de l'hydraulique de 8 à 10 €/MWh"
+   ],
+   "contre": [
+    "L'optimisation doit retomber à 6-8 €/MWh dès 2027",
+    "Fiabilité nucléaire en baisse : 23 TWh en 2026 contre 26 en année normale"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Couvertures : 70 % de 2027 à 42 €, 45 % de 2028 à 42 €",
+    "La visibilité s'allonge avec les contrats directs"
+   ],
+   "contre": [
+    "Hors contrats, le bénéfice suit la pluie et le prix de marché",
+    "Prix couverts inférieurs au prix obtenu aujourd'hui : pas de hausse du résultat en vue pour 2027"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Dette nette de 1 811 M€, 1,4 fois l'EBITDA",
+    "≈ 1,7 fois après l'achat d'Elmera (463 M€)"
+   ],
+   "contre": [
+    "Investissements d'environ 550 M€ en 2026 : il reste ≈ 316 M€ de cash",
+    "Passé lourd : pertes de 2022 et 2023 avec Uniper et la Russie"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 1.5,
+   "conf": "élevée",
+   "pour": [
+    "Qualité et rareté des actifs, option centres de données"
+   ],
+   "contre": [
+    "PER comparable de 26,5 contre 18,9 pour le maillon européen",
+    "VE / résultat opérationnel de 22,3 contre 16,7",
+    "Cash-flow libre d'environ 1,6 %, dividende de 3,3 % non couvert par lui"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Un deuxième contrat du type Google changerait l'échelle",
+    "UBS a relevé son avis après le contrat (opinion)"
+   ],
+   "contre": [
+    "Asymétrie défavorable : le cours suppose déjà de nouveaux contrats",
+    "Dividende versé à 88 % du bénéfice : peu de marge pour croître"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "22,27 €",
+   "Clôture du 2026-12-18 (docs/charts/FORTUM_HE.json). L'étage 1 affiche 21,99 €."
+  ],
+  [
+   "Capitalisation",
+   "19 991 M€",
+   "22,27 × 897,65 M d'actions."
+  ],
+  [
+   "Valeur d'entreprise",
+   "21 802 M€ ; 22 265 M€ avec Elmera",
+   "+ 1 811 de dette nette ; + 463. L'étage 1 n'a pas trouvé la dette et comptait une trésorerie nette : sa VE (16 836) est fausse."
+  ],
+  [
+   "VE / résultat opérationnel comparable",
+   "22,3",
+   "21 802 / 979, douze mois au 2026-09-30."
+  ],
+  [
+   "VE / EBITDA comparable",
+   "16,7",
+   "21 802 / 1 303."
+  ],
+  [
+   "PER de douze mois",
+   "26,5 comparable ; 24,7 comptable",
+   "22,27 / 0,84 ; / 0,90 €."
+  ],
+  [
+   "Cash-flow libre",
+   "≈ 316 M€ ; 1,6 %",
+   "866 de flux d'exploitation − 550 d'investissements prévus en 2026. Estimation."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "1,4 ; ≈ 1,7 avec Elmera",
+   "1 811 / 1 303 ; 2 274 / 1 303, sans l'EBITDA d'Elmera."
+  ],
+  [
+   "Dividende",
+   "0,74 € ; 3,3 %",
+   "88 % du bénéfice comparable de douze mois."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 6,4 %/an",
+   "8 % − 1,6 %. Beaucoup pour un électricien aux prix couverts à plat."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 18,9 ; VE / EBIT 16,7 ; cash-flow libre 2,3 %",
+   "data/sectors.json, électricité, Europe. Constellation : 70 / 70 en analyse complète ; MGE Energy 78 / 60, Avista 63 / 70 en passe rapide."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ −0,7 %",
+   "Scénarios pondérés, dividende compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 5,3 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "0,67",
+   "19,0 % contre −28,2 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Autre grand contrat de centre de données, prix nordiques au-dessus de 50 € → environ 26,50 € (+19 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Prix couverts à 42 €, BPA d'environ 0,88 € × 24 → environ 21,50 € (−3 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Année humide, prix sous 35 €, BPA de 0,75 € × 21 → environ 16,00 € (−28 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Contrats à long terme au-dessus du marché, BPA de 1,50 € × 23 → environ 34,00 € (+12 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "BPA de 1,20 € × 21 → environ 25,00 € (+6 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Demande des centres de données décevante, BPA de 0,85 € × 19 → environ 16,00 € (−3 %/an, dividendes compris)."
+  }
+ ],
+ "risques": [
+  "Retour à un multiple normal (19 à 20 fois) sans nouveau contrat.",
+  "Prix nordiques bas en année humide et venteuse.",
+  "Pannes ou prolongation plus coûteuse du nucléaire.",
+  "Centres de données retardés par les raccordements.",
+  "Choix industriels de l'État actionnaire ; nouvelle grande acquisition (intérêt affiché pour des actifs nordiques d'Uniper)."
+ ],
+ "changer": "Plus positif : deuxième contrat long d'au moins 2 TWh par an ; couvertures 2028 au-dessus de 47 € ; cours sous 17 € (20 fois). Plus négatif : production nucléaire 2027 sous 24 TWh ; optimisation sous 6 €/MWh ; rachat d'actifs au-delà de 2,5 fois l'EBITDA de dette.",
+ "faits": [
+  {
+   "d": "2026-10-23",
+   "t": "Offre sur Elmera réglée : 463 M€ pour environ 92 % du capital."
+  },
+  {
+   "d": "2026-10-28",
+   "t": "Neuf mois : résultat opérationnel comparable 729 M€ (+8 %) ; contrat nucléaire de 22 ans avec Google ; production nucléaire 2026 ramenée à environ 23 TWh."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Clôture à 22,27 €."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026 et dividende (date à confirmer)"
+  },
+  {
+   "d": "2027-03-31",
+   "t": "Assemblée générale"
+  }
+ ],
+ "niveaux": "22,27 € ; plus haut de 52 semaines 24,74 €. Repères sur 0,84 € de bénéfice : 20 fois = 16,8 € ; 25 fois = 21,0 €.",
+ "dividende": "1,14 € (2022), 0,91 (2023), 1,15 (2024), 1,40 (2025), 0,74 € (2026). Irrégulier : il suit le bénéfice.",
+ "acces": "Nasdaq Helsinki, en euros. Société finlandaise : éligible au PEA (à confirmer). Retenue à la source finlandaise, taux conventionnel à vérifier. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "prix de l'électricité nordique": 2,
+  "centres de données": 2,
+  "pluviométrie": 1,
+  "disponibilité nucléaire": 2,
+  "taux d'intérêt": -1,
+  "réglementation et État actionnaire": -1
+ },
+ "liens": [
+  [
+   "GOOGL",
+   "client (contrat nucléaire)"
+  ],
+  [
+   "CEG",
+   "comparable américain noté (Constellation)"
+  ],
+  [
+   "ORSTED.CO",
+   "comparable nordique"
+  ],
+  [
+   "VER.VI",
+   "comparable hydraulique (Verbund)"
+  ]
+ ],
+ "averifier": [
+  "Prix du contrat Google (non publié)",
+  "Investissements réellement décaissés sur douze mois",
+  "Part de l'État finlandais",
+  "Provisions et fonds nucléaires",
+  "Retenue à la source ; Trade Republic"
+ ],
+ "sources": [
+  "Fortum, rapport de janvier à septembre 2026 (Cision, 2026-10-28)",
+  "Transcription de la conférence du 3e trimestre (automatique, secondaire)",
+  "Investing.com : avis d'UBS relevé (opinion)",
+  "Cours et dividendes : docs/charts/FORTUM_HE.json ; maillon : data/sectors.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 3×16 + 4×12) / 56 = 74 ; potentiel = 20 × 2 = 40 ; valorisation = 20 × 1,5 = 30. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Couche électrification-énergie lue pour les équipementiers, peu adaptée à un producteur : méthode générale. Pas de promotion : valorisation sous 60. Analyse, pas une recommandation.",
+ "type": "rapide",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "notes": {
+  "q": 74,
+  "p": 40,
+  "v": 30,
+  "conf": "moyenne"
+ },
+ "date": "2026-12-19"
+}

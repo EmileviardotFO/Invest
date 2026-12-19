@@ -4,17 +4,11 @@
  "file": {
   "total": 1083,
   "todo": 932,
-  "en_cours": 4,
-  "fait": 147,
+  "en_cours": 3,
+  "fait": 148,
   "maj_file": "2026-12-18"
  },
  "en_cours": [
-  {
-   "symbol": "FORTUM.HE",
-   "name": "Fortum",
-   "type": "rapide",
-   "started": "2026-12-19T04:47Z"
-  },
   {
    "symbol": "KKR",
    "name": "KKR & Co. Inc.",
@@ -953,11 +947,11 @@
  },
  "realise": {
   "complete": 25,
-  "rapide": 122
+  "rapide": 123
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.4
+  "rapide": 11.6
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1037,9 +1031,9 @@
   {
    "date": "2026-12-19",
    "complete": 2,
-   "rapide": 8,
+   "rapide": 9,
    "cumul_complete": 25,
-   "cumul_rapide": 122
+   "cumul_rapide": 123
   }
  ],
  "secteurs": {
@@ -1094,7 +1088,7 @@
    "complete_fait": 2
   },
   "services-publics": {
-   "fait": 10,
+   "fait": 11,
    "todo": 55,
    "complete_fait": 2
   },
@@ -1517,7 +1511,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 132,
+  "pas encore contrôlée": 133,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2145,6 +2139,11 @@
   },
   {
    "symbole": "DOCS.L",
+   "date": "2026-12-19",
+   "type": "rapide"
+  },
+  {
+   "symbole": "FORTUM.HE",
    "date": "2026-12-19",
    "type": "rapide"
   },
