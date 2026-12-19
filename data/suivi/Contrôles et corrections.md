@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 127
+- pas encore contrôlée : 128
 - corrigé : 27
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **127** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **128** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -235,6 +235,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - UMI.BR — rapide, analyse du 2026-12-18
 - CRE.L — rapide, analyse du 2026-12-19
 - DEME.BR — rapide, analyse du 2026-12-19
+- DOCS.L — rapide, analyse du 2026-12-19
 - TIETO.HE — rapide, analyse du 2026-12-19
 - VAIAS.HE — complète, analyse du 2026-12-19
 

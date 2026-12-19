@@ -1,0 +1,304 @@
+{
+ "tk": "DOCS.L",
+ "name": "Dr. Martens plc",
+ "place": "Bourse de Londres",
+ "cur": "GBP",
+ "verdict": "à surveiller, piège possible — petite capitalisation. Dix fois le bénéfice ajusté et un cash-flow libre de 18 % de la capitalisation semblent donnés, mais ces chiffres datent d'avant la chute : les ventes du 2e trimestre reculent d'environ 15 %, les bottes de 20 % sur six mois, et la société dit elle-même que l'année dépend de Noël. Attendre les chiffres de l'hiver coûte peu",
+ "eliminatoires": "Aucun critère déclenché, mais surveillance étroite. Prêt de 250 M£ et ligne de 100 M£ prolongés jusqu'en novembre 2028 ; une seule clause : dette nette sous 3 fois l'EBITDA, contre 2,2 fois fin septembre. À dette égale, il faudrait que l'EBITDA de douze mois tombe d'environ 72 à 53 M£ pour la rompre.",
+ "structurel": "Plutôt structurel, à confirmer. La société accuse un été très chaud, mais les ventes baissent depuis l'exercice 2023 (1 000 à 765 M£) et le Royaume-Uni, marché d'origine, perd 21 %. La météo explique une partie du dernier semestre, pas quatre ans de recul.",
+ "these": "Marque britannique de bottes, aux marges brutes élevées (65 %), dont la demande s'use. Le plan de redressement a relevé le bénéfice en 2026 en réduisant coûts et remises, sans ramener la croissance. Si les bottes repartent, le titre est très bon marché ; sinon, la dette prend le dessus.",
+ "histoire": "Dr. Martens plc, LEI 213800QPT8YM6NQZPH28, ISIN GB00BL6NGV24, cotée à Londres depuis janvier 2021. Ancien propriétaire et premier actionnaire : Permira, via IngreLux (part à relire). Directeur général : Ije Nwokorie. Exercice décalé, clos fin mars : « exercice 2026 » = douze mois au 2026-03-29.",
+ "calculs": [
+  [
+   "Cours retenu",
+   "42,95 pence (0,4295 £)",
+   "Clôture du 2026-12-18 (docs/charts/DOCS_L.json)."
+  ],
+  [
+   "Actions",
+   "956,6 M",
+   "967,473 M émises − 10,857 M détenues par les fiducies de salariés au 2026-03-29."
+  ],
+  [
+   "Capitalisation",
+   "≈ 411 M£ (≈ 490 M€)",
+   "0,4295 × 956,6."
+  ],
+  [
+   "Dette nette loyers compris",
+   "213,5 M£ (mars) ; 310,8 M£ (septembre)",
+   "Pic de stocks en septembre. Hors loyers : 69,7 et 158,9 M£."
+  ],
+  [
+   "Valeur d'entreprise",
+   "624 M£ (mars) ; 722 M£ (septembre)",
+   "411 + 213,5 ; 411 + 310,8."
+  ],
+  [
+   "PER",
+   "17,2 (comptable, exercice 2026) ; 10,2 (ajusté)",
+   "42,95 / 2,5 ; 42,95 / 4,2 pence."
+  ],
+  [
+   "PER comptable de douze mois",
+   "≈ 14,8",
+   "42,95 / (2,5 + 1,0 − 0,6 = 2,9 pence), dont 8,7 M£ de gain ponctuel sur des droits de douane."
+  ],
+  [
+   "VE / EBIT",
+   "10,9 (comptable) ; 9,8 (ajusté, douze mois)",
+   "624 / 57,0 ; 722 / (79,3 − 3,1 − 2,8 = 73,4)."
+  ],
+  [
+   "Cash-flow libre de l'exercice 2026",
+   "73,6 M£ ; 17,9 %",
+   "141,1 de flux d'exploitation − 11,9 d'investissements − 55,6 de loyers. L'étage 1 affiche 31 % : il oublie les loyers."
+  ],
+  [
+   "Ventes de douze mois",
+   "733,3 M£",
+   "764,9 + 290,4 − 322,0, contre 1 000 M£ pour l'exercice 2023."
+  ],
+  [
+   "Marge de sécurité de la clause bancaire",
+   "EBITDA ≈ 72 M£, seuil ≈ 53 M£",
+   "158,9 / 2,2 ; 158,9 / 3. Estimation, base septembre."
+  ],
+  [
+   "Dividende",
+   "2,55 pence ; 5,9 %",
+   "102 % du bénéfice comptable, 33 % du cash-flow libre de l'exercice 2026."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 17,6 ; VE / EBIT 13,9",
+   "data/sectors.json, luxe et mode, Europe : marges et croissance bien supérieures."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 4,4 %",
+   "Scénarios pondérés, dividende compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 4,4 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "1,23",
+   "66,5 % contre −53,9 %, hors dividende."
+  ]
+ ],
+ "risques": [
+  "Usure de la marque : les bottes, 44 % des ventes, reculent de 20 %. Perte permanente possible.",
+  "Saison d'hiver ratée : promotions, stocks à solder (205,8 M£) et clause de dette plus proche.",
+  "Dépréciation de l'écart d'acquisition (240,7 M£, soit plus de la moitié de la capitalisation).",
+  "Droits de douane américains : 9,9 M£ payés lors de l'exercice 2026.",
+  "Réputation du prix : moins de remises, moins de volume."
+ ],
+ "changer": "Plus positif : ventes du 3e trimestre en recul de moins de 5 % ; bénéfice ajusté avant impôt confirmé au-dessus de 55 M£ ; dette nette sous 210 M£ en mars. Plus négatif : avertissement en janvier ; dette au-dessus de 2,5 fois l'EBITDA ; dividende suspendu ; nouvelle renégociation bancaire.",
+ "faits": [
+  {
+   "d": "2026-05-01",
+   "t": "Prêt et ligne de crédit prolongés jusqu'en novembre 2028."
+  },
+  {
+   "d": "2026-05-19",
+   "t": "Exercice 2026 : ventes 764,9 M£ (−2,9 %), bénéfice ajusté avant impôt 55,0 M£ (+61 %), dette nette 213,5 M£."
+  },
+  {
+   "d": "2026-11-12",
+   "t": "1er semestre : ventes 290,4 M£ (−9,8 %), Royaume-Uni −21 %, perte ajustée avant impôt de 13,7 M£. Le titre perd 14,7 % dans la séance."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Clôture à 42,95 pence, environ la moitié du plus haut de 52 semaines."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Point sur les ventes de Noël (date à confirmer)"
+  },
+  {
+   "d": "2027-05",
+   "t": "Résultats de l'exercice clos en mars 2027 (date à confirmer)"
+  }
+ ],
+ "niveaux": "42,95 pence ; plus haut récent 88,5 pence. Repères : 8 fois le bénéfice ajusté 2026 = 34 pence ; 13 fois = 55 pence.",
+ "dividende": "2,55 pence (exercices 2025 et 2026) ; acompte de 0,85 pence maintenu en novembre 2026. Il était de 5,84 pence en 2022-2023.",
+ "acces": "Londres, en pence. Société britannique : non éligible au PEA. Pas de retenue à la source ; droit de timbre de 0,5 %. Disponibilité Trade Republic : à vérifier (le titre est coté en Allemagne). Petite capitalisation : environ 1,3 M$ échangés par jour.",
+ "sensibilites": {
+  "consommation britannique et américaine": 2,
+  "mode des bottes": 2,
+  "hiver doux": -2,
+  "droits de douane américains": -1,
+  "taux d'intérêt": -1,
+  "dollar fort": 1
+ },
+ "liens": [
+  [
+   "SFER.MI",
+   "valeur notée du maillon (46 / 30)"
+  ],
+  [
+   "DECK",
+   "concurrent (Ugg, Hoka)"
+  ],
+  [
+   "BIRK",
+   "concurrent (Birkenstock)"
+  ],
+  [
+   "CROX",
+   "concurrent (Crocs)"
+  ]
+ ],
+ "averifier": [
+  "Petite capitalisation : part de Permira, poids du premier client grossiste, nom et avis de l'auditeur",
+  "Définition exacte de l'EBITDA de la clause bancaire",
+  "Ventes depuis octobre",
+  "Plan d'économies de 25 M£ évoqué par la presse",
+  "Titre inscrit chez Trade Republic"
+ ],
+ "sources": [
+  "Dr. Martens, résultats du 1er semestre de l'exercice 2027 (2026-11-12)",
+  "Dr. Martens, résultats de l'exercice 2026 (2026-05-19)",
+  "Reuters et Alliance News, 2026-11-12",
+  "Cours : docs/charts/DOCS_L.json",
+  "Étage 1 Europe, data/sectors.json"
+ ],
+ "cours": 0.4295,
+ "date": "2026-12-19",
+ "type": "rapide",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Marque connue dans le monde entier, produit reconnaissable",
+    "Vente directe : 53 % des ventes du semestre"
+   ],
+   "contre": [
+    "Dépend d'un seul objet, la botte",
+    "Royaume-Uni −21 %, Japon −11 %"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Marge brute de 65 %, stable malgré la chute des ventes",
+    "Chaussures basses (+1 %) et sandales (+5 %) résistent"
+   ],
+   "contre": [
+    "Ventes en baisse depuis trois exercices",
+    "Sensible à la mode, sans barrière technique"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Grossistes mieux orientés en 2026 (+2,5 %)",
+    "Investissements faibles"
+   ],
+   "contre": [
+    "Aucun revenu récurrent ; presque tout le bénéfice se fait l'hiver",
+    "Coûts fixes élevés : 55,6 M£ de loyers par an"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Échéances repoussées à novembre 2028",
+    "Cash-flow libre de 73,6 M£ et stocks mieux tenus lors de l'exercice 2026"
+   ],
+   "contre": [
+    "2,2 fois l'EBITDA pour une limite de 3",
+    "Ligne de crédit réduite de 126,5 à 100 M£",
+    "Frais exceptionnels chaque année : 16,3 puis 12,1 M£"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "10,2 fois le bénéfice ajusté, 9,8 fois l'EBIT ajusté de douze mois",
+    "Cash-flow libre passé de 18 % de la capitalisation"
+   ],
+   "contre": [
+    "17 fois le bénéfice comptable",
+    "Le bénéfice de référence est menacé : le consensus de 65,7 M£ suppose un hiver réussi"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Hausse forte si les ventes se stabilisent",
+    "La direction a déjà relevé la marge une fois"
+   ],
+   "contre": [
+    "Résultat presque binaire : Noël décide",
+    "Scénario défavorable à −54 %, avec une probabilité de 35 %"
+   ]
+  }
+ ],
+ "notes": {
+  "q": 47,
+  "p": 40,
+  "v": 70,
+  "conf": "moyenne"
+ },
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Hiver réussi, bottes stabilisées : BPA ajusté de l'exercice 2028 de 5,5 × 13 → environ 71,50 pence (+66 %)."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "Ventes −7 %, économies qui compensent en partie : BPA ajusté de l'exercice 2028 de 3,8 × 11,5 → environ 43,70 pence (+2 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "Hiver raté, promotions et charges fixes : BPA ajusté de l'exercice 2028 de 1,8 × 11 → environ 19,80 pence (−54 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Marque relancée, marge d'EBIT de 13 % : BPA ajusté de l'exercice 2032 de 8,5 × 12,5 → environ 106,25 pence (+23 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "Petite marque rentable, sans croissance : BPA ajusté de l'exercice 2032 de 5 × 11 → environ 55,00 pence (+10 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "Déclin prolongé, dividende coupé : BPA ajusté de l'exercice 2032 de 1,5 × 10 → environ 15,00 pence (−15 %/an, dividendes compris)."
+  }
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (2,5×12 + 2,5×16 + 2×16 + 2,5×12) / 56 = 47 ; potentiel = 20 × 2 = 40 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Seul pair noté en passe rapide : Ferragamo 46 / 30. Règle de repli (70 / 60) non remplie : qualité trop basse. Pas de couche « luxe et mode » : méthode générale. Petite capitalisation. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche."
+}
