@@ -1,0 +1,293 @@
+{
+ "tk": "KKR",
+ "name": "KKR & Co. Inc.",
+ "place": "NYSE",
+ "cur": "USD",
+ "cours": 92.24,
+ "verdict": "à surveiller, candidate à une analyse complète — un des grands gérants d'actifs privés, commissions en hausse de 23 %, 32 % sous son plus haut. 15,6 fois le bénéfice ajusté, mais 17,6 fois une fois payés les salariés en actions : un prix correct pour cette croissance, pas une aubaine. Le risque à creuser est l'assureur Global Atlantic",
+ "eliminatoires": "Aucun critère déclenché. Dette de la gestion : 9,3 Md$, liquidités 5,4 Md$. À approfondir : qualité des placements de Global Atlantic.",
+ "structurel": "Plutôt passager. La défiance envers le crédit privé et la lenteur des sorties pèsent sur le multiple, pas sur les commissions. Deviendrait structurel si les pertes de crédit atteignaient l'assureur ou si les levées se tarissaient.",
+ "these": "Les commissions croissent vite et sont en bonne partie perpétuelles. Le marché doute du reste : assurance et plus-values. Si les sorties repartent en 2027, le bénéfice ajusté dépasse 7 $ avec un an de retard.",
+ "histoire": "KKR & Co. Inc., New York, CIK 1404912, fondée en 1976, cotée à New York depuis 2010 ; Global Atlantic détenu à 100 % depuis janvier 2024 (à relire). Co-directeurs généraux : Joseph Bae et Scott Nuttall.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "804 Md$ d'encours, l'un des trois ou quatre premiers gérants mondiaux d'actifs privés",
+    "Trois moteurs : gestion, assurance (Global Atlantic, 223 Md$), participations gardées longtemps"
+   ],
+   "contre": [
+    "Modèle de plus en plus complexe : gérant, assureur et holding à la fois"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "116 Md$ levés en douze mois ; fonds mondial d'infrastructures clos à 19,2 Md$",
+    "Clients particuliers : encours de 45 Md$, +55 % sur un an"
+   ],
+   "contre": [
+    "Blackstone, Apollo, Ares et Brookfield visent les mêmes clients",
+    "Assurance : concurrence vive et marges serrées, résultat de 230 M$ contre 305 un an plus tôt"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Commissions de gestion de 4,8 Md$ sur douze mois, +23 % ; marge de 71 % sur le résultat lié aux commissions",
+    "344 Md$ de capitaux perpétuels, 43 % des encours ; 146 Md$ engagés à investir"
+   ],
+   "contre": [
+    "Commissions de performance liées aux ventes de participations, encore lentes",
+    "Bénéfice ajusté calculé avant la rémunération en actions (≈ 780 M$ par an)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "9,3 Md$ de dette face à 5,4 Md$ de liquidités et 8,9 Md$ de placements dans la gestion",
+    "Rachats d'actions : plus de 900 M$ en 2026 à 92 $ en moyenne"
+   ],
+   "contre": [
+    "Global Atlantic : bilan d'assureur à effet de levier, prêts privés difficiles à évaluer",
+    "Bénéfice comptable très inférieur au bénéfice ajusté : 2,15 Md$ contre 4,39 sur neuf mois"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "15,6 fois le bénéfice ajusté, 18,6 fois le seul résultat lié aux commissions",
+    "32 % sous le plus haut de 52 semaines"
+   ],
+   "contre": [
+    "17,6 fois après rémunération en actions, 24 fois en comptable, contre 16,0 pour le maillon",
+    "Dividende de 0,85 % seulement"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Résultat lié aux commissions +24 % par action au 3e trimestre",
+    "Ventes déjà signées ou visibles : plus de 3,5 Md$ de revenus à venir"
+   ],
+   "contre": [
+    "L'objectif de plus de 7 $ en 2026 a été abandonné au printemps : 4,80 $ sur neuf mois",
+    "Un choc de crédit toucherait à la fois commissions, assureur et participations"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "92,24 $",
+   "Clôture du 2026-12-18 (docs/charts/KKR.json). L'étage 1 affiche 89,44 $ (17 décembre)."
+  ],
+  [
+   "Capitalisation",
+   "85,1 Md$ (≈ 79,5 Md€)",
+   "92,24 × 922,2 M d'actions ajustées (3e trimestre 2026)."
+  ],
+  [
+   "Bénéfice ajusté de douze mois",
+   "5,92 $ par action",
+   "Définition de la société, après impôt, avant rémunération en actions."
+  ],
+  [
+   "PER ajusté",
+   "15,6",
+   "92,24 / 5,92."
+  ],
+  [
+   "PER ajusté après rémunération en actions",
+   "17,6",
+   "HYPOTHÈSE : 195 M$ au 3e trimestre × 4 = 780 M$, moins 20 % d'impôt ; 5,24 $ par action."
+  ],
+  [
+   "PER comptable",
+   "≈ 24",
+   "Résultat de douze mois de l'étage 1 : 3 413 M$ / 892 M d'actions = 3,83 $."
+  ],
+  [
+   "Cours / résultat lié aux commissions",
+   "18,6",
+   "92,24 / 4,96 $. Ignore l'assureur et les participations."
+  ],
+  [
+   "VE, cash-flow libre",
+   "non retenus (financière)",
+   "Les comptes consolident les fonds et l'assureur."
+  ],
+  [
+   "Cours / fonds propres",
+   "2,6 ; rentabilité 11,3 %",
+   "Étage 1, au cours de 89,44 $."
+  ],
+  [
+   "Dividende",
+   "0,78 $ ; 0,85 %",
+   "4 × 0,195 ; 13 % du bénéfice ajusté."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 1,6 %/an",
+   "8 % − 6,4 % (5,92 / 92,24)."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 16,0 ; cours / fonds propres 3,3 ; rentabilité 18,8 %",
+   "data/sectors.json, gestion d'actifs, États-Unis (29 sociétés)."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 12,8 %",
+   "Scénarios pondérés, dividende compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 9,1 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "1,41",
+   "46,4 % contre −32,8 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Sorties qui repartent, bénéfice ajusté 2027 de 7,50 $ × 18 → environ 135,00 $ (+46 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Bénéfice ajusté 2027 de 6,75 $ × 16 → environ 108,00 $ (+17 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Défauts de crédit et ventes gelées : 5,20 $ × 12 → environ 62,00 $ (−33 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Trajectoire de la société vers 15 $ en dix ans tenue : 11,70 $ × 18 → environ 210,00 $ (+19 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Bénéfice ajusté de 9,70 $ × 15,5 → environ 150,00 $ (+11 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Commissions sous pression, pertes chez l'assureur : 5,80 $ × 12 → environ 70,00 $ (−4 %/an, dividendes compris)."
+  }
+ ],
+ "risques": [
+  "Pertes de crédit chez Global Atlantic ou dans les fonds (perte permanente).",
+  "Sorties encore repoussées : bénéfice ajusté 2027 sous 6 $.",
+  "Demandes de retrait des particuliers dans les fonds ouverts.",
+  "Réglementation des assureurs détenus par des gérants.",
+  "Complexité des comptes : le bénéfice ajusté flatte."
+ ],
+ "changer": "Plus positif : bénéfice ajusté au-dessus de 1,80 $ trois trimestres de suite ; résultat d'assurance de retour au-dessus de 280 M$ ; cours vers 78 $ (15 fois après rémunération en actions). Plus négatif : levées sous 80 Md$ sur douze mois ; retraits supérieurs aux entrées dans les fonds pour particuliers ; hausse marquée des défauts.",
+ "faits": [
+  {
+   "d": "2026-05",
+   "t": "1er trimestre : l'objectif de plus de 7 $ de bénéfice ajusté en 2026 devient peu probable, sorties retardées."
+  },
+  {
+   "d": "2026-11-09",
+   "t": "3e trimestre : résultat lié aux commissions 1,32 Md$ (+27 %), bénéfice ajusté 1,78 $ (+26 %), encours 804 Md$ ; 500 M$ de rachats supplémentaires."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Clôture à 92,24 $, après 85,04 $ le 15 décembre."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026 et objectifs 2027 (date à confirmer)"
+  }
+ ],
+ "niveaux": "92,24 $ ; plus bas récent 85,04 $ (2026-12-15) ; plus haut de 52 semaines 135,82 $. Repères sur 5,92 $ : 13 fois = 77 $ ; 18 fois = 107 $.",
+ "dividende": "0,78 $ par an (4 × 0,195), relevé de 0,01 $ par trimestre chaque année ; la société préfère les rachats et le réinvestissement.",
+ "acces": "NYSE, en dollars. Non éligible au PEA. Retenue américaine de 15 % avec le formulaire W-8BEN. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "sorties et introductions en bourse": 2,
+  "écarts de crédit et défauts": -2,
+  "levées de fonds": 2,
+  "marchés actions": 2,
+  "taux longs": -1,
+  "réglementation de l'assurance": -1
+ },
+ "liens": [
+  [
+   "BX",
+   "concurrent (Blackstone)"
+  ],
+  [
+   "APO",
+   "concurrent (Apollo)"
+  ],
+  [
+   "ARES",
+   "concurrent (Ares)"
+  ],
+  [
+   "ICG.L",
+   "valeur notée du maillon (ICG)"
+  ],
+  [
+   "III.L",
+   "valeur notée du maillon (3i)"
+  ]
+ ],
+ "averifier": [
+  "Qualité de crédit et prêts non cotés de Global Atlantic",
+  "Retraits dans les fonds pour particuliers",
+  "Rémunération en actions exacte sur douze mois",
+  "Résultat comptable de douze mois part des actionnaires ordinaires",
+  "Cause du rebond du 17 et du 18 décembre",
+  "Trade Republic"
+ ],
+ "sources": [
+  "KKR, communiqué du 3e trimestre 2026 (8-K, sec.gov, 2026-11-09)",
+  "KKR, présentation aux investisseurs de décembre 2026",
+  "Transcription du 3e trimestre (Motley Fool) et résumé du 1er trimestre (Yahoo Finance) : sources secondaires",
+  "Cours : docs/charts/KKR.json ; étage 1, data/sectors.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4,5×12 + 4×16 + 4×16 + 3,5×12) / 56 = 80 ; potentiel = 20 × 3,5 = 70 ; valorisation = 20 × 3 = 60. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Aucun gérant américain noté ; pairs du maillon en Europe : ICG 75 / 67 et 3i 77 / 67 en analyse complète, métiers et tailles différents. Règle de repli (70 / 60) : promue, valorisation pile au seuil. Pas de couche « gestion d'actifs » : méthode générale. Analyse, pas une recommandation.",
+ "type": "rapide",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "notes": {
+  "q": 80,
+  "p": 70,
+  "v": 60,
+  "conf": "moyenne"
+ },
+ "date": "2026-12-19"
+}
