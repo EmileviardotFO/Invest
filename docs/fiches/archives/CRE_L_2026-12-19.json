@@ -1,0 +1,297 @@
+{
+ "tk": "CRE.L",
+ "name": "Conduit Holdings Limited",
+ "place": "Bourse de Londres",
+ "cur": "GBP",
+ "verdict": "à surveiller, décote réelle mais métier en baisse de prix — petite capitalisation. Le réassureur se paie 0,73 fois son actif net et environ 4 fois le bénéfice de douze mois, sans dette. Mais ce bénéfice vient d'une année sans grande catastrophe, les tarifs baissent de 10 % en dommages aux biens, et 2025 a montré qu'un seul sinistre suffit à effacer la marge technique",
+ "eliminatoires": "Aucun critère déclenché. Pas d'emprunt identifié dans les comptes lus (loyers de 0,4 M$, frais financiers de 0,5 M$ au semestre) ; ratio de solvabilité des Bermudes de 252 % fin 2025, plancher interne de 200 %. Vigilance : une seule note financière, A- chez AM Best ; la perdre fermerait une partie du marché.",
+ "structurel": "Cyclique. La décote sur l'actif net reflète la baisse des tarifs de réassurance, pas une perte : le 1er semestre 2026 est bénéficiaire (80,3 M$). Faiblesse plus durable : la marge technique reste inférieure à celle des grands réassureurs.",
+ "these": "Réassureur des Bermudes créé en 2020, sans passé de sinistres anciens et sans dette. Il rend du capital (dividende de 6,5 % et rachats). Mais il arrive dans une phase où les prix baissent, avec une taille modeste et une note A-. La décote paie ce risque, sans plus de certitude.",
+ "histoire": "Conduit Holdings Limited, Pembroke (Bermudes), LEI 21380085AE62D1BXSF19, cotée à Londres depuis décembre 2020 ; filiale Conduit Reinsurance Limited (Conduit Re). Ne pas confondre avec Conduit Pharmaceuticals. Directeur général Neil Eckert, remplacé par Christian Dunleavy le 2027-03-01 ; Mark Pickering directeur financier depuis le 2026-11-30.",
+ "calculs": [
+  [
+   "Cours retenu",
+   "4,34 £ = 5,55 $",
+   "Clôture du 2026-12-18 (étage 1) ; 1,278 dollar pour une livre, change implicite de l'étage 1 (BCE)."
+  ],
+  [
+   "Actions",
+   "≈ 147,6 M (estimation)",
+   "165 239 997 − 16 936 265 actions propres au 2026-06-30, moins environ 0,7 M rachetées ensuite (reste de 46 M$ sur un programme de 50 M$)."
+  ],
+  [
+   "Capitalisation",
+   "≈ 819 M$ (≈ 641 M£)",
+   "5,55 × 147,6."
+  ],
+  [
+   "Cours / actif net tangible",
+   "0,73",
+   "5,55 / 7,56 $ au 2026-06-30 ; 0,75 sur l'actif dilué de 7,39 $."
+  ],
+  [
+   "PER",
+   "4,1 (douze mois) ; 7,5 (2025)",
+   "BPA 0,74 + 0,52 + 0,09 = 1,35 $ ; 5,55 / 0,74. Les douze mois excluent les incendies de Californie (janvier 2025) : base trop favorable."
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "11,1 % (2025) ; 7,8 % au 1er semestre 2026",
+   "Chiffres publiés ; ancienne et nouvelle définition."
+  ],
+  [
+   "Rentabilité que le cours suppose",
+   "≈ 8,8 %",
+   "0,73 × 12 % de coût du capital."
+  ],
+  [
+   "Retour aux actionnaires",
+   "≈ 12,6 %",
+   "Dividende de 0,36 $ × 147,6 M + programme de rachat de 50 M$, rapportés à la capitalisation."
+  ],
+  [
+   "Poids d'un incendie de Californie",
+   "≈ 14 % de la capitalisation",
+   "118,6 M$ de perte nette / 819."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 16,1 ; cours / actif net 2,1 ; rentabilité 15,1 %",
+   "data/sectors.json, assurance, Europe : grands groupes multirisques, peu comparables."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 16,0 %",
+   "Scénarios pondérés, dividende compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 10,8 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "1,41",
+   "46,2 % contre −32,8 %, hors dividende."
+  ]
+ ],
+ "risques": [
+  "Grande catastrophe : la perte nette des incendies de 2025 (118,6 M$) valait plus d'un an de bénéfice.",
+  "Baisse des tarifs : −10 % en dommages aux biens, −7 % en spécialités sur neuf mois 2026, et nouvelle baisse attendue au 1er janvier 2027.",
+  "Sous-provisionnement en responsabilité civile, branche à déroulement long où les primes montent (perte permanente).",
+  "Perte de la note A- : accès au marché réduit.",
+  "Changement de directeur général et de directeur financier en même temps."
+ ],
+ "changer": "Plus positif : ratio combiné non actualisé sous 93 % sur l'année 2026 ; renouvellements de janvier avec une baisse inférieure à 7 % ; rachats poursuivis sous l'actif net. Plus négatif : renforcement de provisions en responsabilité civile ; ratio combiné au-dessus de 100 % sans grande catastrophe ; perspective négative chez AM Best.",
+ "faits": [
+  {
+   "d": "2026-02-18",
+   "t": "Exercice 2025 : résultat global 116,8 M$, rentabilité de 11,1 %, ratio combiné non actualisé de 101,5 % après 119 M$ d'incendies en Californie."
+  },
+  {
+   "d": "2026-07-29",
+   "t": "1er semestre : résultat de 80,3 M$ contre une perte de 13,5 M$, ratio combiné de 92,6 %, actif net tangible de 7,56 $ par action."
+  },
+  {
+   "d": "2026-11",
+   "t": "Neuf mois : primes de 999,9 M$ (−3,8 %), dommages aux biens −10 % de primes et de tarifs ; placements de 2,3 Md$."
+  },
+  {
+   "d": "2026-11-30",
+   "t": "Arrivée du nouveau directeur financier, Mark Pickering."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01-01",
+   "t": "Renouvellements de janvier"
+  },
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026 (date à confirmer)"
+  },
+  {
+   "d": "2027-03-01",
+   "t": "Christian Dunleavy devient directeur général"
+  }
+ ],
+ "niveaux": "4,34 £ ; plus haut de 52 semaines ≈ 4,80 £ (l'étage 1 le donne en dollars : 6,14 $). Repères : actif net tangible = 5,92 £ ; 0,60 fois l'actif net = 3,55 £.",
+ "dividende": "0,36 $ par an, en deux versements de 0,18 $ : 6,5 %. 49 % du bénéfice 2025. Stable.",
+ "acces": "Londres, cotation en livres, comptes en dollars. Société des Bermudes : non éligible au PEA. Pas de retenue à la source aux Bermudes (à vérifier). Disponibilité Trade Republic : à vérifier. Petite capitalisation : environ 2 M$ échangés par jour.",
+ "sensibilites": {
+  "tarifs de réassurance": 2,
+  "catastrophes naturelles": -2,
+  "taux courts et moyens": 1,
+  "inflation des sinistres": -1,
+  "dollar face à la livre": 1,
+  "capital disponible chez les réassureurs et obligations catastrophe": -2
+ },
+ "liens": [
+  [
+   "LRE.L",
+   "concurrent (Lancashire)"
+  ],
+  [
+   "HSX.L",
+   "concurrent (Hiscox)"
+  ],
+  [
+   "BEZ.L",
+   "concurrent (Beazley)"
+  ],
+  [
+   "RNR",
+   "concurrent (RenaissanceRe)"
+  ],
+  [
+   "MFC",
+   "valeur notée du maillon, métier différent"
+  ]
+ ],
+ "averifier": [
+  "Petite capitalisation : actionnaires de référence et part de chaque courtier ou client non relevés",
+  "Nombre exact d'actions en décembre 2026",
+  "Pertes maximales probables en dollars",
+  "Ratio de solvabilité à fin 2026",
+  "Titre inscrit chez Trade Republic"
+ ],
+ "sources": [
+  "Conduit, résultats du 1er semestre 2026 (2026-07-29, texte repris par ShareAware)",
+  "Conduit, présentation des résultats 2025 (2026-02-18) et rapport annuel 2025 (lu en partie ; auditeur KPMG Audit Limited)",
+  "Conduit, point du 3e trimestre 2026 : résumé d'Investegate et transcription d'Investing.com (sources secondaires)",
+  "Enquêtes Fitch et Moody's de septembre 2026 sur les renouvellements, citées par la presse",
+  "Étage 1 Europe, data/sectors.json"
+ ],
+ "cours": 4.34,
+ "date": "2026-12-19",
+ "type": "rapide",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Trois branches équilibrées : biens 53 %, responsabilité 31 %, spécialités 16 % des primes",
+    "Aucun engagement d'avant 2021"
+   ],
+   "contre": [
+    "Petit acteur d'un métier où la taille et la note comptent",
+    "Une seule note, A- chez AM Best"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Structure légère : 68 salariés",
+    "Couverture renforcée pour 2026 : l'incendie de 2025 coûterait moitié moins selon la société"
+   ],
+   "contre": [
+    "Ratio combiné non actualisé de 101,5 % en 2025 et 97,1 % en 2024 : marge technique mince",
+    "Prix fixés par un marché où les capitaux abondent"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Revenus de placement réguliers : 2,3 Md$ placés, rendement de 4,3 à 5,2 %",
+    "Contrats renouvelés chaque année"
+   ],
+   "contre": [
+    "Pas de pouvoir de prix quand le cycle baisse",
+    "Primes en recul de 3,8 % sur neuf mois"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Aucun emprunt ; solvabilité de 252 %",
+    "Portefeuille noté AA, durée de 2,9 ans",
+    "140 M$ de marge de prudence au-dessus des provisions"
+   ],
+   "contre": [
+    "Responsabilité civile en hausse de 9 % : le risque de provisions se verra tard",
+    "Solvabilité en baisse (271 % en 2024)"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "0,73 fois l'actif net tangible pour une rentabilité publiée de 11 %",
+    "Dividende de 6,5 % et rachats sous l'actif net, qui enrichissent ceux qui restent"
+   ],
+   "contre": [
+    "PER de 4 trompeur : année sans grand sinistre",
+    "Décote normale pour une société notée A- en phase de baisse des prix"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "Espérance positive même avec un multiple inchangé",
+    "Asymétrie favorable"
+   ],
+   "contre": [
+    "Résultat dominé par le hasard des catastrophes",
+    "Deux dirigeants clés nouveaux"
+   ]
+  }
+ ],
+ "notes": {
+  "q": 51,
+  "p": 70,
+  "v": 80,
+  "conf": "moyenne"
+ },
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Année calme, baisse des tarifs qui ralentit : actif net par action fin 2027 de 7,05 × 0,9 → environ 6,34 £ (+46 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Rentabilité de 9 à 10 %, décote inchangée : actif net par action fin 2027 de 6,5 × 0,75 → environ 4,88 £ (+12 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Grande catastrophe ou provisions à renforcer : actif net par action fin 2027 de 5,3 × 0,55 → environ 2,92 £ (−33 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Cycle qui se retourne, rentabilité de 13 % : actif net par action 2031 de 9 × 1 → environ 9,00 £ (+20 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Rentabilité moyenne de 9 %, dividende maintenu : actif net par action 2031 de 7,5 × 0,78 → environ 5,85 £ (+11 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Deux années de gros sinistres : actif net par action 2031 de 5,5 × 0,6 → environ 3,30 £ (+1 %/an, dividendes compris)."
+  }
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (2,5×12 + 2×16 + 2,5×16 + 3,5×12) / 56 = 51 ; potentiel = 20 × 3,5 = 70 ; valorisation = 20 × 4 = 80. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Couche « assurance » appliquée (cours / actif net, rentabilité, solvabilité) ; ni VE, ni cash-flow libre. La couche reste à compléter pour la réassurance. Seuls pairs notés : F&G 48 / 77 et Manulife 71 / 60, analyses complètes d'assureurs vie, non comparables. Règle de repli (70 / 60) non remplie. Petite capitalisation. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche."
+}

@@ -10,13 +10,12 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-19 01:36 UTC.
 
-**File** : 939 à faire · 5 en cours · 139 faites (file mise à jour le 2026-12-18).
+**File** : 939 à faire · 4 en cours · 140 faites (file mise à jour le 2026-12-18).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
-- CONDUIT HOLDINGS LIMITED (CRE.L) — rapide, commencée 2026-12-19T01:13Z
 - Tietoevry (TIETO.HE) — rapide, commencée 2026-12-19T01:13Z
 - DR. MARTENS PLC (DOCS.L) — rapide, commencée 2026-12-19T01:13Z
 - Wallenstam (WALL-B.ST) — rapide, commencée 2026-12-19T01:13Z
