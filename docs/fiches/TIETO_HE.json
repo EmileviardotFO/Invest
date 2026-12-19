@@ -1,0 +1,310 @@
+{
+ "tk": "TIETO.HE",
+ "name": "Tieto Oyj (ex-TietoEVRY)",
+ "place": "Nasdaq Helsinki",
+ "cur": "EUR",
+ "verdict": "à surveiller — les coûts baissent et la marge remonte à 16 %, mais les ventes reculent encore de 5 à 6 % en 2026. À 11,5 fois le bénéfice ajusté et 9,2 fois l'EBITA ajusté, le cours paie une stabilisation, pas une reprise. C'est la croissance de 2027, promise par la direction, qui tranchera",
+ "eliminatoires": "Aucun critère déclenché. Dette nette de 490,6 M€, 1,3 fois l'EBITDA (1,9 fois selon la base ajustée de la direction) ; prêts à échéance de 2028, obligation de 300 M€ en 2031, ligne de 250 M€ non tirée jusqu'en 2029. Vigilance : l'acheteur de Tech Services réclame environ 110 M€ en arbitrage, demande que Tieto juge sans fondement.",
+ "structurel": "Mixte. Une partie du recul est passagère : une décision de justice avait gonflé le 3e trimestre 2025 de 22 M€, et de vieux contrats s'éteignent. Mais même sans ces effets les ventes baissent d'environ 4 %, le carnet de 2 % : l'IA pousse des clients à retarder ou découper leurs projets, et cela peut durer.",
+ "these": "Éditeur et prestataire informatique nordique recentré sur le conseil, les logiciels bancaires, la santé et l'industrie. Les économies sont réelles (125 M€ par an). Il reste à prouver que l'ensemble peut croître.",
+ "histoire": "Groupe finlandais, LEI 549300EW2KM4KROKQV31, né de la fusion de Tieto et d'EVRY en 2019 (à relire), renommé Tieto Oyj (TietoEVRY auparavant). Vente de l'infogérance Tech Services (2025), de Bekk (2026-02-02) et des activités Edlevo et paie (2026-06-01, 93 M€). Dirigeant : Endre Rangnes.",
+ "calculs": [
+  [
+   "Cours retenu",
+   "18,52 €",
+   "Clôture du 2026-12-18 (docs/charts/TIETO_HE.json)."
+  ],
+  [
+   "Actions",
+   "109,487 M",
+   "En circulation au 2026-09-30. L'étage 1 retient 119,1 M (2025) : trop, après environ 8 % de rachats."
+  ],
+  [
+   "Capitalisation",
+   "2 028 M€",
+   "18,52 × 109,487."
+  ],
+  [
+   "Valeur d'entreprise",
+   "2 518 M€",
+   "2 028 + 490,6 de dette nette."
+  ],
+  [
+   "Douze mois au 2026-09-30",
+   "ventes 1 728,7 ; EBITA ajusté 274,8 ; EBIT 306,5 M€",
+   "2025 + neuf mois 2026 − neuf mois 2025. L'EBIT contient 77,2 M€ de gains de cession."
+  ],
+  [
+   "PER ajusté",
+   "11,5",
+   "18,52 / (1,39 + 1,17 − 0,95 = 1,61 €), définition de la société."
+  ],
+  [
+   "PER comptable, activités poursuivies",
+   "9,4 ; ≈ 14 sans les gains de cession",
+   "18,52 / 1,96 ; gains de 77,2 M€ retirés, environ 0,68 € par action, sans effet d'impôt."
+  ],
+  [
+   "VE / EBITA ajusté",
+   "9,2",
+   "2 518 / 274,8."
+  ],
+  [
+   "VE / EBIT sans les gains",
+   "11,0",
+   "2 518 / 229,3."
+  ],
+  [
+   "Cash-flow libre de douze mois",
+   "≈ 137 M€ ; 6,8 %",
+   "224,5 (2025) + 63,0 − 150,3. 224,5 M€ en 2025, activités vendues comprises : 11,1 %. Loyers non déduits."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "1,3",
+   "490,6 / 378,9 ; EBITDA gonflé par les gains de cession."
+  ],
+  [
+   "Écart d'acquisition / fonds propres",
+   "125 %",
+   "1 339,4 / 1 075,4."
+  ],
+  [
+   "Dividende",
+   "0,88 € ; 4,8 %",
+   "Deux versements de 0,44 € en 2026 ; 55 % du bénéfice ajusté."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 24,1 ; VE / EBIT 17,0 ; cash 6,0 %",
+   "data/sectors.json, services informatiques, Europe."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 3,9 %",
+   "Scénarios pondérés, dividende compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 6,4 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "0,78",
+   "29,9 % contre −38,0 %, hors dividende."
+  ]
+ ],
+ "risques": [
+  "Déflation des projets informatiques par l'IA : moins d'heures facturées.",
+  "Logiciels bancaires : ventes −18 % au 3e trimestre (dont l'effet de la décision de justice) et 80,4 M€ de développements dépréciés en 2025.",
+  "Arbitrage de Tech Services : 110 M€ réclamés, 5 % de la capitalisation.",
+  "Écart d'acquisition supérieur aux fonds propres : nouvelle dépréciation possible.",
+  "Embauche de 500 à 600 personnes nettes avant d'avoir les commandes."
+ ],
+ "changer": "Plus positif : croissance organique positive au 1er semestre 2027 ; carnet au-dessus de 2,05 Md€ ; cash-flow libre au-dessus de 180 M€. Plus négatif : 4e trimestre pire que −3 % ; marge ajustée sous 14,5 % ; provision sur l'arbitrage ; dividende réduit.",
+ "faits": [
+  {
+   "d": "2026-06-01",
+   "t": "Vente d'Edlevo et de la paie pour 93,0 M€, gain de 57,1 M€."
+  },
+  {
+   "d": "2026-10-26",
+   "t": "Objectif 2026 : croissance organique ramenée entre −6 et −5 %, marge d'EBITA ajusté relevée à 15,5-16,0 %."
+  },
+  {
+   "d": "2026-10-27",
+   "t": "3e trimestre : ventes 389,6 M€ (−11 % en organique), EBITA ajusté 70,2 M€ (18,0 %). Le titre perd 6,3 % dans la séance. Vente de l'activité papier à Valmet signée."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Rachat d'actions de 90 M€ en cours, jusqu'à la mi-janvier 2027, après un premier de 150 M€."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026, objectif 2027 et dividende (date à confirmer)"
+  }
+ ],
+ "niveaux": "18,52 € ; plus haut de 52 semaines 21,34 €. Repères : 10 fois le bénéfice ajusté = 16,1 € ; 13 fois = 20,9 €.",
+ "dividende": "1,50 € en 2025, ramené à 0,88 € en 2026 après la vente de Tech Services. Deux versements par an (mars et septembre).",
+ "acces": "Nasdaq Helsinki, en euros (aussi Oslo et Stockholm). Société finlandaise : a priori éligible au PEA. Retenue à la source finlandaise : taux à vérifier. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "substitution par l'IA": -2,
+  "budgets informatiques nordiques": 2,
+  "dépenses publiques et santé": 1,
+  "couronnes suédoise et norvégienne": 1,
+  "inflation salariale": -1,
+  "rachats d'actions": 1
+ },
+ "liens": [
+  [
+   "ATEA.OL",
+   "pair nordique noté (62 / 50)"
+  ],
+  [
+   "CCC.L",
+   "pair européen noté (64 / 60)"
+  ],
+  [
+   "CAP.PA",
+   "concurrent (Capgemini)"
+  ],
+  [
+   "TEMN.SW",
+   "concurrent en logiciels bancaires (Temenos)"
+  ],
+  [
+   "VALMT.HE",
+   "acheteur de l'activité papier"
+  ]
+ ],
+ "averifier": [
+  "Part récurrente des ventes de logiciels",
+  "Cash-flow libre sans les activités vendues et après loyers",
+  "Issue de l'arbitrage, attendue dans environ 18 mois",
+  "25,8 M€ de trésorerie bloqués en Ukraine",
+  "Année exacte et étapes de la fusion",
+  "PEA, Trade Republic, retenue à la source"
+ ],
+ "sources": [
+  "Tieto, rapport du 3e trimestre 2026 (2026-10-27)",
+  "Transcription de la conférence du 3e trimestre (Investing.com) : source secondaire",
+  "Cours et dividendes : docs/charts/TIETO_HE.json",
+  "Étage 1 Europe, data/sectors.json"
+ ],
+ "cours": 18.52,
+ "date": "2026-12-19",
+ "type": "rapide",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Positions solides en banque, santé et secteur public dans les pays nordiques",
+    "Le logiciel pèse un peu plus de 60 % des ventes au 3e trimestre"
+   ],
+   "contre": [
+    "Marché régional, sans portée mondiale",
+    "Dans le conseil, remplaçable par Accenture, Capgemini ou CGI"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Logiciels de santé : 33 % de marge au 3e trimestre",
+    "Logiciels installés au cœur des banques et hôpitaux, longs à remplacer"
+   ],
+   "contre": [
+    "Ventes en baisse dans les quatre divisions au 3e trimestre",
+    "Conseil −11 %",
+    "80,4 M€ de développements bancaires dépréciés en 2025"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Carnet de 2,0 Md€, plus d'un an de ventes",
+    "Investissements faibles, environ 3 % des ventes"
+   ],
+   "contre": [
+    "Part récurrente non publiée dans le rapport lu",
+    "Conseil facturé au temps passé : 39 % des ventes"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "1,3 fois l'EBITDA et pas de grosse échéance avant 2028",
+    "Dette nette en baisse : 490,6 contre 551,9 M€ un an avant, malgré les rachats"
+   ],
+   "contre": [
+    "Cash d'exploitation de neuf mois : 108,3 contre 193,4 M€",
+    "Éléments ponctuels à répétition : environ 2 % des ventes en 2026",
+    "Écart d'acquisition supérieur aux fonds propres"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "PER ajusté de 11,5 et VE / EBIT de 11,0 hors gains, contre 24,1 et 17,0 pour le maillon",
+    "Cash-flow libre de 6,8 % et dividende de 4,8 %"
+   ],
+   "contre": [
+    "Bénéfice ajusté par la société ; 14 fois en comptable sans les gains",
+    "Décote habituelle pour des ventes qui baissent"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "La direction dit avoir touché le fond et vise une croissance nette en 2027",
+    "Programme de rachat de 90 M€ en cours, 4,4 % de la capitalisation"
+   ],
+   "contre": [
+    "Objectif de croissance abaissé en octobre",
+    "Espérance sous les 8 % exigés, asymétrie défavorable"
+   ]
+  }
+ ],
+ "notes": {
+  "q": 60,
+  "p": 50,
+  "v": 80,
+  "conf": "moyenne"
+ },
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Croissance retrouvée dès le printemps : BPA 2027 de 1,85 × 13 → environ 24,05 € (+30 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Ventes stables, marge de 16 % : BPA 2027 de 1,65 × 11,5 → environ 18,97 € (+2 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Ventes encore en baisse de 5 % : BPA 2027 de 1,35 × 8,5 → environ 11,48 € (−38 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Logiciels en croissance de 5 %, rachats poursuivis : BPA 2031 de 2,5 × 13 → environ 32,50 € (+15 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance de 1 à 2 %, marge tenue : BPA 2031 de 1,95 × 11,5 → environ 22,43 € (+8 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "L'IA rogne le conseil et le logiciel bancaire : BPA 2031 de 1,2 × 8,5 → environ 10,20 € (−5 %/an, dividendes compris)."
+  }
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 2,5×16 + 3,5×16 + 3×12) / 56 = 60 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 4 = 80. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pairs notés en passe rapide : IBM 78 / 60, Computacenter 64 / 60, Atea 62 / 50 : première en valorisation mais dernière en qualité, pas de promotion. Couche « logiciels et IA », maillon services-info, appliquée. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche."
+}

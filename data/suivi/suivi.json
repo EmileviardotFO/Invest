@@ -4,17 +4,11 @@
  "file": {
   "total": 1083,
   "todo": 939,
-  "en_cours": 4,
-  "fait": 140,
+  "en_cours": 3,
+  "fait": 141,
   "maj_file": "2026-12-18"
  },
  "en_cours": [
-  {
-   "symbol": "TIETO.HE",
-   "name": "Tietoevry",
-   "type": "rapide",
-   "started": "2026-12-19T01:13Z"
-  },
   {
    "symbol": "DOCS.L",
    "name": "DR. MARTENS PLC",
@@ -953,11 +947,11 @@
  },
  "realise": {
   "complete": 24,
-  "rapide": 116
+  "rapide": 117
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 10.6
+  "rapide": 10.7
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1037,9 +1031,9 @@
   {
    "date": "2026-12-19",
    "complete": 1,
-   "rapide": 2,
+   "rapide": 3,
    "cumul_complete": 24,
-   "cumul_rapide": 116
+   "cumul_rapide": 117
   }
  ],
  "secteurs": {
@@ -1074,7 +1068,7 @@
    "complete_fait": 1
   },
   "logiciels": {
-   "fait": 15,
+   "fait": 16,
    "todo": 61,
    "complete_fait": 5
   },
@@ -1517,7 +1511,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 126,
+  "pas encore contrôlée": 127,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2145,6 +2139,11 @@
   },
   {
    "symbole": "DEME.BR",
+   "date": "2026-12-19",
+   "type": "rapide"
+  },
+  {
+   "symbole": "TIETO.HE",
    "date": "2026-12-19",
    "type": "rapide"
   },
