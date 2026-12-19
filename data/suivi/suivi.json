@@ -4,18 +4,11 @@
  "file": {
   "total": 1083,
   "todo": 939,
-  "en_cours": 1,
-  "fait": 143,
+  "en_cours": 0,
+  "fait": 144,
   "maj_file": "2026-12-18"
  },
- "en_cours": [
-  {
-   "symbol": "WPP.L",
-   "name": "WPP",
-   "type": "rapide",
-   "started": "2026-12-19T01:13Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-19 04:47",
@@ -935,11 +928,11 @@
  },
  "realise": {
   "complete": 24,
-  "rapide": 119
+  "rapide": 120
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.0
+  "rapide": 11.1
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1019,9 +1012,9 @@
   {
    "date": "2026-12-19",
    "complete": 1,
-   "rapide": 5,
+   "rapide": 6,
    "cumul_complete": 24,
-   "cumul_rapide": 119
+   "cumul_rapide": 120
   }
  ],
  "secteurs": {
@@ -1086,7 +1079,7 @@
    "complete_fait": 2
   },
   "telecoms-medias": {
-   "fait": 7,
+   "fait": 8,
    "todo": 64,
    "complete_fait": 0
   }
@@ -1499,7 +1492,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 129,
+  "pas encore contrôlée": 130,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2147,6 +2140,11 @@
   },
   {
    "symbole": "WALL-B.ST",
+   "date": "2026-12-19",
+   "type": "rapide"
+  },
+  {
+   "symbole": "WPP.L",
    "date": "2026-12-19",
    "type": "rapide"
   }

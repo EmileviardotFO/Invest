@@ -1,0 +1,311 @@
+{
+ "tk": "WPP.L",
+ "name": "WPP plc",
+ "place": "Bourse de Londres",
+ "cur": "GBP",
+ "verdict": "à surveiller, rebond déjà payé en partie — les ventes cessent presque de baisser et le titre a gagné 79 % depuis son creux. Sept fois le bénéfice ajusté paraît bon marché, mais ce bénéfice ne devient pas du cash : 202 M£ de cash-flow libre en 2025 pour près de 700 M£ de bénéfice ajusté, et une dette moyenne de 3,2 Md£",
+ "eliminatoires": "Aucun critère déclenché. Liquidité de 4,1 Md£ au 2026-06-30, ligne de 2,5 Md$ non tirée jusqu'en 2031 et sans clause financière ; la direction dit avoir refinancé ses obligations jusqu'en 2028. Vigilance : écarts d'acquisition dépréciés de 641 M£ en 2025 après 237 M£ en 2024.",
+ "structurel": "Mixte. Les pertes de clients de 2025 sont passagères et s'effacent. L'automatisation de la création publicitaire par l'IA et la vente directe des grandes plateformes sont structurelles : la création recule encore de 5,1 % au 3e trimestre.",
+ "these": "Un des premiers groupes publicitaires mondiaux, en plein plan de redressement (Elevate28). Le prix suppose une activité en déclin lent. Si la croissance revient en 2027, le multiple peut remonter ; sinon, la dette et les frais de restructuration absorbent le cash.",
+ "histoire": "WPP plc, LEI 549300LSGBXPYHXGDT93, cotée à Londres et à New York (ADR). Marques : WPP Media (ex-GroupM), Ogilvy, VML, AKQA, Burson. Directrice générale : Cindy Rose, depuis 2025. Plan Elevate28 annoncé le 2026-02-26 : 500 M£ d'économies brutes par an d'ici 2028.",
+ "calculs": [
+  [
+   "Cours retenu",
+   "406,4 pence (4,064 £)",
+   "Clôture du 2026-12-18 (docs/charts/WPP_L.json) ; l'étage 1 affiche 3,93 £."
+  ],
+  [
+   "Actions",
+   "1 078,8 M",
+   "1 091 394 251 − 12 591 893 actions propres, fin 2025."
+  ],
+  [
+   "Capitalisation",
+   "4 384 M£ (≈ 5,2 Md€)",
+   "4,064 × 1 078,8."
+  ],
+  [
+   "Dette nette",
+   "3 000 M£ au 2026-09-30 ; 3 200 M£ en moyenne sur douze mois",
+   "Définition de la société, hors loyers (1 896 M£ fin 2025, étage 1) ; aidée de 214 M£ par un changement comptable."
+  ],
+  [
+   "Valeur d'entreprise",
+   "7 584 M£ ; 9 480 M£ loyers compris",
+   "4 384 + 3 200 ; + 1 896. Dette moyenne retenue : celle de fin de période flatte."
+  ],
+  [
+   "Résultat d'exploitation ajusté de douze mois",
+   "1 307 M£",
+   "1 321 + 398 − 412, au 2026-06-30."
+  ],
+  [
+   "VE / résultat ajusté",
+   "5,8 ; 7,3 loyers compris",
+   "7 584 / 1 307 ; 9 480 / 1 307. Le second ratio est prudent : le résultat ajusté a déjà supporté les loyers en partie."
+  ],
+  [
+   "VE / EBIT comptable",
+   "18,0",
+   "7 584 / (382 + 261 − 221 = 422), après dépréciations et restructurations."
+  ],
+  [
+   "PER ajusté de douze mois",
+   "7,0",
+   "406,4 / (63,2 + 15,1 − 20,0 = 58,3 pence). Résultat comptable négatif : −22,3 pence."
+  ],
+  [
+   "Cash-flow libre 2025",
+   "202 M£ ; 4,6 %",
+   "Ajusté, définition de la société, après intérêts, impôt, loyers et fonds de roulement ; 738 M£ en 2024. Les 15 % de l'étage 1 ignorent loyers et intérêts."
+  ],
+  [
+   "Conversion en cash 2025",
+   "≈ 29 %",
+   "202 / (64,6 pence × 1 076 M = 695 M£ de bénéfice ajusté)."
+  ],
+  [
+   "Dette moyenne / EBITDA ajusté",
+   "2,2",
+   "3 304 / 1 516 au 2026-06-30."
+  ],
+  [
+   "Dividende",
+   "15 pence ; 3,7 %",
+   "162 M£ par an, soit 80 % du cash-flow libre 2025."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 18,6 ; VE / EBIT 13,5",
+   "data/sectors.json, médias, Europe. Ipsos : qualité 69, valorisation 90 en passe rapide."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 4,6 %",
+   "Scénarios pondérés, dividende compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 6,6 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "0,93",
+   "38,0 % contre −40,9 %, hors dividende."
+  ]
+ ],
+ "risques": [
+  "IA et plateformes : les annonceurs produisent et achètent eux-mêmes (perte permanente).",
+  "Cash trop faible face à la dette : environ 250 M£ de restructuration décaissés en 2026.",
+  "Pertes de clients encore entre 5 et 6 % des ventes par an, non compensées par les gains.",
+  "Marge du 2e semestre attendue en baisse, jusqu'à 2 points.",
+  "Nouvelles dépréciations d'agences."
+ ],
+ "changer": "Plus positif : croissance organique positive avant la mi-2027 ; cash-flow libre au-dessus de 400 M£ ; dette moyenne sous 2,9 Md£. Plus négatif : objectif de marge 2027 sous 12 % ; perte d'un des dix premiers clients ; création encore en baisse de plus de 4 % au 1er semestre 2027.",
+ "faits": [
+  {
+   "d": "2026-02-26",
+   "t": "Exercice 2025 : ventes nettes −5,4 % en organique, marge ajustée de 13,0 %, perte par action de 20,0 pence, 641 M£ de dépréciations."
+  },
+  {
+   "d": "2026-08-06",
+   "t": "1er semestre : ventes nettes −4,7 % en organique, marge ajustée de 8,4 %, BPA ajusté de 15,1 pence (−24,5 %) à cause de l'impôt."
+  },
+  {
+   "d": "2026-10-29",
+   "t": "3e trimestre : ventes nettes −2,1 % en organique, WPP Media +0,3 %, création −5,1 % ; objectif annuel de marge de 12 à 13 % maintenu."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Clôture à 406,4 pence, contre 227,1 pence au plus bas de l'été."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026, objectif 2027 et dividende (date à confirmer)"
+  }
+ ],
+ "niveaux": "406,4 pence ; plus bas 227,1 et plus haut 433,6 pence sur 2026. Repères : 5 fois le bénéfice ajusté = 292 pence ; 8,5 fois = 496 pence.",
+ "dividende": "39,4 pence (2024), ramené à 15,0 pence (2025). Acompte 2026 de 7,5 pence, inchangé.",
+ "acces": "Londres, en pence ; ADR à New York. Société de Jersey, résidente fiscale britannique (à vérifier) : non éligible au PEA. Pas de retenue à la source britannique. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "budgets publicitaires mondiaux": 2,
+  "automatisation par l'IA": -2,
+  "gains et pertes de clients": 2,
+  "taux d'intérêt": -1,
+  "dollar fort": 1,
+  "frais de restructuration": -1
+ },
+ "liens": [
+  [
+   "PUB.PA",
+   "concurrent (Publicis)"
+  ],
+  [
+   "OMC",
+   "concurrent (Omnicom)"
+  ],
+  [
+   "IPS.PA",
+   "valeur notée du maillon (Ipsos)"
+  ],
+  [
+   "GOOGL",
+   "partenaire et concurrent (plateformes)"
+  ],
+  [
+   "KO",
+   "client (Coca-Cola)"
+  ]
+ ],
+ "averifier": [
+  "Nombre d'actions en décembre 2026",
+  "Loyers inclus ou non dans le résultat ajusté : double compte partiel possible",
+  "Ventes d'actifs à l'étude",
+  "Échéance de 750 M€ en mai 2027 : refinancement affirmé par la direction, non relu",
+  "Série longue du cash-flow libre ajusté",
+  "Trade Republic, régime fiscal du dividende"
+ ],
+ "sources": [
+  "WPP, point du 3e trimestre 2026 (2026-10-29)",
+  "WPP, résultats et présentation du 1er semestre 2026 (2026-08-06)",
+  "WPP, résultats 2025 et plan Elevate28 (2026-02-26)",
+  "Transcription de la conférence du 3e trimestre (Investing.com) : source secondaire",
+  "Cours : docs/charts/WPP_L.json ; étage 1 Europe, data/sectors.json"
+ ],
+ "cours": 4.064,
+ "date": "2026-12-19",
+ "type": "rapide",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Taille mondiale dans l'achat d'espaces et la création",
+    "Grands comptes conservés ou gagnés en 2026 : Coca-Cola, Nestlé, Uber"
+   ],
+   "contre": [
+    "Intermédiaire entre annonceurs et plateformes : place menacée",
+    "Part des vingt-cinq premiers clients encore en baisse (−2,7 % au 3e trimestre)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Puissance d'achat média, de retour à la croissance (+0,3 %)",
+    "Production +2,5 %"
+   ],
+   "contre": [
+    "Perd du terrain : ventes nettes −5,4 % en 2025",
+    "Création −5,1 %, sans signe de fond"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Contrats pluriannuels, peu de capital à investir",
+    "Coûts ajustables : 500 M£ d'économies visées d'ici 2028"
+   ],
+   "contre": [
+    "Contrats remis en jeu régulièrement : 5 à 6 % des ventes perdues par an",
+    "Résultat concentré sur le 2e semestre"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Aucune clause financière, liquidité de 4,1 Md£",
+    "Dette nette en baisse de 600 M£ sur un an, dont 214 M£ d'effet comptable"
+   ],
+   "contre": [
+    "2,2 fois l'EBITDA ajusté, hors loyers",
+    "Cash-flow libre de 202 M£ en 2025, contre 738 M£ en 2024",
+    "Éléments exceptionnels chaque année : 939 M£ d'écart entre ajusté et comptable en 2025"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "PER ajusté de 7,0 et VE / résultat ajusté de 5,8, contre 18,6 et 13,5",
+    "Cash-flow libre 2026 possible vers 6 % (estimation)"
+   ],
+   "contre": [
+    "18 fois l'EBIT comptable",
+    "Cash-flow libre 2025 de 4,6 % seulement",
+    "Le titre a déjà pris 79 % depuis le creux"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Retour à la croissance visé en 2027",
+    "Levier important si la marge repasse 14 %"
+   ],
+   "contre": [
+    "Asymétrie légèrement défavorable après le rebond",
+    "Dividende déjà réduit de 62 % en 2025 : la direction protège la dette d'abord"
+   ]
+  }
+ ],
+ "notes": {
+  "q": 53,
+  "p": 50,
+  "v": 70,
+  "conf": "moyenne"
+ },
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Croissance revenue, cession d'actifs : BPA ajusté 2027 de 66 × 8,5 → environ 561,00 pence (+38 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Ventes stables, marge de 12,5 % : BPA ajusté 2027 de 60 × 7 → environ 420,00 pence (+3 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Nouvelles pertes de clients, marge sous 11 % : BPA ajusté 2027 de 48 × 5 → environ 240,00 pence (−41 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Elevate28 réussi, marge de 15 % : BPA ajusté 2031 de 95 × 9 → environ 855,00 pence (+19 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance de 1 %, dette réduite : BPA ajusté 2031 de 70 × 7,5 → environ 525,00 pence (+8 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "L'IA rogne la création et l'achat média : BPA ajusté 2031 de 42 × 5 → environ 210,00 pence (−9 %/an, dividendes compris)."
+  }
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (2,5×12 + 2,5×16 + 3×16 + 2,5×12) / 56 = 53 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pairs notés en passe rapide : Pearson 75 / 50, Ipsos 69 / 90, Live Nation 66 / 30, Roblox 62 / 40, Versant 59 / 90 : dernière en qualité, pas de promotion. Pas de couche « médias » : méthode générale. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche."
+}
