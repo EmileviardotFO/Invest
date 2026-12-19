@@ -8,28 +8,26 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-19 01:37 UTC.
+Généré le 2026-12-19 05:03 UTC.
 
-**File** : 939 à faire · 0 en cours · 144 faites (file mise à jour le 2026-12-18).
+**File** : 932 à faire · 6 en cours · 145 faites (file mise à jour le 2026-12-18).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 19/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : 3i Group (III.L) — gestion-actifs · Royaume-Uni · source promotion
-- Rapide : Imerys (NK.PA) — metaux-mines · France · source leader
-- Rapide : Fortum (FORTUM.HE) — electricite · Finlande · source leader
-- Rapide : ETABLISSEMENTS MAUREL ET PROM (MAU.PA) — exploration-production · France · source radar · petite capitalisation
-- Rapide : KKR & Co. Inc. (KKR) — gestion-actifs · États-Unis · source leader
-- Rapide : JOHN WILEY & SONS, INC. (WLY) — medias · États-Unis · source radar
-- Rapide : CrowdStrike Holdings, Inc. (CRWD) — logiciels · États-Unis · source leader
+- Imerys (NK.PA) — rapide, commencée 2026-12-19T04:47Z
+- Fortum (FORTUM.HE) — rapide, commencée 2026-12-19T04:47Z
+- ETABLISSEMENTS MAUREL ET PROM (MAU.PA) — rapide, commencée 2026-12-19T04:47Z
+- KKR & Co. Inc. (KKR) — rapide, commencée 2026-12-19T04:47Z
+- JOHN WILEY & SONS, INC. (WLY) — rapide, commencée 2026-12-19T04:47Z
+- Millrose Properties, Inc. (MRP) — rapide, commencée 2026-12-19T04:47Z
 
 ## Nuit du 20/12/2026
 
 ### Passe de 01:13
 - **Complète** : Rightmove (RMV.L) — internet · Royaume-Uni · source promotion
-- Rapide : Millrose Properties, Inc. (MRP) — foncieres · États-Unis · source radar
+- Rapide : CrowdStrike Holdings, Inc. (CRWD) — logiciels · États-Unis · source leader
 - Rapide : CHARTER COMMUNICATIONS, INC. /MO/ (CHTR) — telecoms · États-Unis · source leader
 - Rapide : INSTEEL INDUSTRIES INC (IIIN) — acier-aluminium · États-Unis · source radar · petite capitalisation
 - Rapide : SAAB Aktiebolag (SAAB-B.ST) — aeronautique-defense · Suède · source leader
@@ -155,4 +153,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Banijay Group N.V. (BNJ.AS) — medias · Pays-Bas · source leader
 - Rapide : Havas N.V. (HAVAS.AS) — medias · Pays-Bas · source radar · petite capitalisation
 - Rapide : LAND SECURITIES GROUP PLC (LAND.L) — foncieres · Royaume-Uni · source leader
+
+### Passe de 04:47
+- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- Rapide : COVIVIO HOTELS (COVH.PA) — foncieres · France · source radar
+- Rapide : HMS Networks AB (HMS.ST) — composants-instruments · Suède · source leader
+- Rapide : OXFORD INSTRUMENTS PLC (OXIG.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
+- Rapide : DIGITAL REALTY TRUST, INC. (DLR) — foncieres · États-Unis · source leader
+- Rapide : Gaming & Leisure Properties, Inc. (GLPI) — foncieres · États-Unis · source radar
+- Rapide : PFIZER INC (PFE) — pharma · États-Unis · source leader
 

@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-19 01:37 UTC",
+ "genere": "2026-12-19 05:03 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1083,
-  "todo": 939,
-  "en_cours": 0,
-  "fait": 144,
+  "todo": 932,
+  "en_cours": 6,
+  "fait": 145,
   "maj_file": "2026-12-18"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-19 04:47",
-   "utc": "2026-12-19 04:47",
-   "complete": [
-    {
-     "symbol": "III.L",
-     "name": "3i Group",
-     "maillon": "gestion-actifs",
-     "pays": "Royaume-Uni",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-17 : qualité 77 et valorisation 70, règle de repli (70 / 60) avec un seul pair noté (ICG, 78 / 80, déjà promu) ; cours à 0,84 fois l'actif net actualisé, Action payée environ 15 fois l'EBITDA contre 18,5 dans les comptes ; trois quarts du portefeuille sur Action et ventes comparables en ralentissement à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "NK.PA",
-     "name": "Imerys",
-     "maillon": "metaux-mines",
-     "pays": "France",
-     "source": "leader",
-     "priority": 417
-    },
-    {
-     "symbol": "FORTUM.HE",
-     "name": "Fortum",
-     "maillon": "electricite",
-     "pays": "Finlande",
-     "source": "leader",
-     "priority": 426
-    },
-    {
-     "symbol": "MAU.PA",
-     "name": "ETABLISSEMENTS MAUREL ET PROM",
-     "maillon": "exploration-production",
-     "pays": "France",
-     "source": "radar",
-     "priority": 429
-    },
-    {
-     "symbol": "KKR",
-     "name": "KKR & Co. Inc.",
-     "maillon": "gestion-actifs",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 430
-    },
-    {
-     "symbol": "WLY",
-     "name": "JOHN WILEY & SONS, INC.",
-     "maillon": "medias",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 431
-    },
-    {
-     "symbol": "CRWD",
-     "name": "CrowdStrike Holdings, Inc.",
-     "maillon": "logiciels",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 440
-    }
-   ]
+   "symbol": "NK.PA",
+   "name": "Imerys",
+   "type": "rapide",
+   "started": "2026-12-19T04:47Z"
   },
+  {
+   "symbol": "FORTUM.HE",
+   "name": "Fortum",
+   "type": "rapide",
+   "started": "2026-12-19T04:47Z"
+  },
+  {
+   "symbol": "MAU.PA",
+   "name": "ETABLISSEMENTS MAUREL ET PROM",
+   "type": "rapide",
+   "started": "2026-12-19T04:47Z"
+  },
+  {
+   "symbol": "KKR",
+   "name": "KKR & Co. Inc.",
+   "type": "rapide",
+   "started": "2026-12-19T04:47Z"
+  },
+  {
+   "symbol": "WLY",
+   "name": "JOHN WILEY & SONS, INC.",
+   "type": "rapide",
+   "started": "2026-12-19T04:47Z"
+  },
+  {
+   "symbol": "MRP",
+   "name": "Millrose Properties, Inc.",
+   "type": "rapide",
+   "started": "2026-12-19T04:47Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-20 01:13",
    "utc": "2026-12-20 01:13",
@@ -91,12 +63,12 @@
    ],
    "rapide": [
     {
-     "symbol": "MRP",
-     "name": "Millrose Properties, Inc.",
-     "maillon": "foncieres",
+     "symbol": "CRWD",
+     "name": "CrowdStrike Holdings, Inc.",
+     "maillon": "logiciels",
      "pays": "États-Unis",
-     "source": "radar",
-     "priority": 441
+     "source": "leader",
+     "priority": 440
     },
     {
      "symbol": "CHTR",
@@ -919,6 +891,71 @@
      "priority": 636
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-26 04:47",
+   "utc": "2026-12-26 04:47",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 412,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "COVH.PA",
+     "name": "COVIVIO HOTELS",
+     "maillon": "foncieres",
+     "pays": "France",
+     "source": "radar",
+     "priority": 637
+    },
+    {
+     "symbol": "HMS.ST",
+     "name": "HMS Networks AB",
+     "maillon": "composants-instruments",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 638
+    },
+    {
+     "symbol": "OXIG.L",
+     "name": "OXFORD INSTRUMENTS PLC",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 639
+    },
+    {
+     "symbol": "DLR",
+     "name": "DIGITAL REALTY TRUST, INC.",
+     "maillon": "foncieres",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 640
+    },
+    {
+     "symbol": "GLPI",
+     "name": "Gaming & Leisure Properties, Inc.",
+     "maillon": "foncieres",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 641
+    },
+    {
+     "symbol": "PFE",
+     "name": "PFIZER INC",
+     "maillon": "pharma",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 650
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,15 +964,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 24,
+  "complete": 25,
   "rapide": 120
  },
  "rythme_7_jours": {
-  "complete": 1.9,
+  "complete": 2.0,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-02",
+  "complete": "2027-01-01",
   "rapide": "2027-01-05"
  },
  "historique": [
@@ -1011,9 +1048,9 @@
   },
   {
    "date": "2026-12-19",
-   "complete": 1,
+   "complete": 2,
    "rapide": 6,
-   "cumul_complete": 24,
+   "cumul_complete": 25,
    "cumul_rapide": 120
   }
  ],
@@ -1035,17 +1072,17 @@
   },
   "energie": {
    "fait": 9,
-   "todo": 69,
+   "todo": 68,
    "complete_fait": 1
   },
   "finance": {
-   "fait": 17,
-   "todo": 91,
-   "complete_fait": 5
+   "fait": 18,
+   "todo": 89,
+   "complete_fait": 6
   },
   "immobilier": {
    "fait": 7,
-   "todo": 37,
+   "todo": 36,
    "complete_fait": 1
   },
   "logiciels": {
@@ -1060,7 +1097,7 @@
   },
   "mines": {
    "fait": 8,
-   "todo": 86,
+   "todo": 85,
    "complete_fait": 0
   },
   "sante": {
@@ -1070,7 +1107,7 @@
   },
   "services-publics": {
    "fait": 10,
-   "todo": 56,
+   "todo": 55,
    "complete_fait": 2
   },
   "tech": {
@@ -1080,7 +1117,7 @@
   },
   "telecoms-medias": {
    "fait": 8,
-   "todo": 64,
+   "todo": 63,
    "complete_fait": 0
   }
  },
@@ -2004,11 +2041,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "III.L",
-   "date": "2026-12-17",
-   "type": "rapide"
-  },
-  {
    "symbole": "JBSS",
    "date": "2026-12-17",
    "type": "rapide"
@@ -2127,6 +2159,11 @@
    "symbole": "DOCS.L",
    "date": "2026-12-19",
    "type": "rapide"
+  },
+  {
+   "symbole": "III.L",
+   "date": "2026-12-19",
+   "type": "complète"
   },
   {
    "symbole": "TIETO.HE",
