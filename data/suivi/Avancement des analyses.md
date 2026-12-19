@@ -8,14 +8,14 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-19 05:07 UTC.
+Généré le 2026-12-19 05:08 UTC.
 
 ## Objectif
 
 | | Objectif au 07/01/2027 | Réalisé | Reste | Rythme (moyenne 7 derniers jours actifs) | Atteint vers |
 |---|---|---|---|---|---|
 | Complètes | 50 | 25 | 25 | 2,0 / jour | 2027-01-01 |
-| Rapides | 300 | 125 | 175 | 11,9 / jour | 2027-01-03 |
+| Rapides | 300 | 126 | 174 | 12,0 / jour | 2027-01-03 |
 
 Décompte : éléments passés à « fait » dans `data/queue.json` (les analyses faites hors de la file, comme les passes sectorielles d'avant le 8/12, ne sont pas comptées ici).
 
@@ -33,7 +33,7 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | 2026-12-16 | 2 | 12 | 19 | 90 |
 | 2026-12-17 | 2 | 12 | 21 | 102 |
 | 2026-12-18 | 2 | 12 | 23 | 114 |
-| 2026-12-19 | 2 | 11 | 25 | 125 |
+| 2026-12-19 | 2 | 12 | 25 | 126 |
 
 ## Couverture par secteur
 
@@ -49,8 +49,8 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | energie | 10 | 1 | 68 |
 | mines | 9 | 0 | 85 |
 | telecoms-medias | 9 | 0 | 63 |
+| immobilier | 8 | 1 | 36 |
 | defense | 7 | 0 | 36 |
-| immobilier | 7 | 1 | 36 |
 | alimentation | 6 | 0 | 66 |
 
 ## Revues du dimanche

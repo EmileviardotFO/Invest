@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-19 05:07 UTC",
+ "genere": "2026-12-19 05:08 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1083,
   "todo": 932,
-  "en_cours": 1,
-  "fait": 150,
+  "en_cours": 0,
+  "fait": 151,
   "maj_file": "2026-12-18"
  },
- "en_cours": [
-  {
-   "symbol": "MRP",
-   "name": "Millrose Properties, Inc.",
-   "type": "rapide",
-   "started": "2026-12-19T04:47Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-20 01:13",
@@ -935,11 +928,11 @@
  },
  "realise": {
   "complete": 25,
-  "rapide": 125
+  "rapide": 126
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.9
+  "rapide": 12.0
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1019,9 +1012,9 @@
   {
    "date": "2026-12-19",
    "complete": 2,
-   "rapide": 11,
+   "rapide": 12,
    "cumul_complete": 25,
-   "cumul_rapide": 125
+   "cumul_rapide": 126
   }
  ],
  "secteurs": {
@@ -1051,7 +1044,7 @@
    "complete_fait": 6
   },
   "immobilier": {
-   "fait": 7,
+   "fait": 8,
    "todo": 36,
    "complete_fait": 1
   },
@@ -1499,7 +1492,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 135,
+  "pas encore contrôlée": 136,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2147,6 +2140,11 @@
   },
   {
    "symbole": "MAU.PA",
+   "date": "2026-12-19",
+   "type": "rapide"
+  },
+  {
+   "symbole": "MRP",
    "date": "2026-12-19",
    "type": "rapide"
   },
