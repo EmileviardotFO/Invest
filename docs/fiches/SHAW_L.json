@@ -1,0 +1,307 @@
+{
+ "tk": "SHAW.L",
+ "name": "Shawbrook Group plc",
+ "place": "Bourse de Londres",
+ "cur": "GBp",
+ "type": "rapide",
+ "cours": 277.5,
+ "verdict": "à surveiller, piège possible — petite capitalisation. Banque spécialisée payée 0,86 fois son actif net tangible malgré 17 % de rentabilité : soit le marché se trompe, soit il n'y croit pas. Le doute porte sur le crédit : les prêts douteux ont pris 17 % en six mois, le coût du risque un tiers en un an, et une partie du bénéfice vient de ventes de prêts. Cotée depuis quatorze mois seulement, 25 % sous son prix d'introduction",
+ "eliminatoires": "Aucun critère déclenché. Fonds propres durs (CET1) de 13,4 % au 2026-09-30, total de 16,8 % pour une exigence de 13,74 % ; liquidité de 166 %. Vigilance : 659 M£ de prêts douteux, couverts à 19,6 % seulement ; la part non couverte représente 31 % des fonds propres tangibles (garanties immobilières non comptées).",
+ "structurel": "Indécis, et c'est le sujet. Passager si la hausse des prêts douteux se limite, comme le dit la société, aux programmes de promotion d'avant 2022 (147,6 M£). Structurel si la croissance de 16 à 18 % par an a relâché la sélection. Deux semestres de plus sont nécessaires pour trancher.",
+ "these": "Une banque de niche rentable, vendue en bourse par ses fonds propriétaires au bon moment du cycle. Le prix paie largement le risque si la rentabilité tient ; l'historique coté est trop court pour le savoir.",
+ "histoire": "Banque britannique spécialisée créée en 2011 (Yahoo indique 2010 ; à relire), déjà cotée de 2015 à 2017 puis rachetée par BC Partners et Pollen Street (à relire). Nouvelle cotation le 2025-10-30 à 370 p. Structure de contrôle Marlin Bidco dissoute en janvier 2026. Mai 2026 : étude d'une fusion avec Aldermore (Sky) ; fin novembre, Lloyds est donné favori (City AM). Directeur général : Marcelino Castrillo.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Prêteur aux propriétaires bailleurs et aux PME, segments délaissés par les grandes banques",
+    "20,3 Md£ de prêts, 19,6 Md£ de dépôts"
+   ],
+   "contre": [
+    "Petite part d'un marché dominé par de grands réseaux",
+    "Le rapprochement avec Aldermore semble lui échapper"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Marge d'intérêt de 4,1 à 4,4 %, bien au-dessus des grandes banques",
+    "Coefficient d'exploitation de 36,4 %, contre 40 % un an plus tôt"
+   ],
+   "contre": [
+    "Dépôts rémunérés au prix du marché : pas de comptes courants gratuits",
+    "Paragon, OneSavings Bank et Aldermore sur les mêmes métiers"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Revenus d'intérêts récurrents, +14 % au semestre",
+    "Revente de prêts qui libère des fonds propres"
+   ],
+   "contre": [
+    "25,8 M£ de gains sur ces ventes au semestre, 13 % du résultat avant impôt",
+    "68 % des prêts liés à l'immobilier"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "CET1 en hausse d'un point depuis janvier : 13,4 %",
+    "Pertes réelles faibles : 13 points de base"
+   ],
+   "contre": [
+    "Prêts douteux : 561 → 659 M£ en six mois, environ 3,7 % des prêts au bilan",
+    "Coût du risque de 57 points de base contre 42",
+    "Coût des fonds propres hybrides : 8,375 %"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 4,
+   "conf": "faible",
+   "pour": [
+    "0,86 fois l'actif net tangible pour 16 à 17 % de rentabilité",
+    "PER de 5,5 ajusté, environ 7,3 comptable, contre 11,9 pour les banques européennes"
+   ],
+   "contre": [
+    "Le prix suppose une rentabilité divisée par deux : signal autant qu'occasion",
+    "Pas encore de dividende"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Espérance d'environ 11 % à 12 mois, mais très dispersée",
+    "Asymétrie de 1,26 ; premier dividende en 2027"
+   ],
+   "contre": [
+    "Cas défavorable à −35 %",
+    "Les fonds d'origine restent vendeurs potentiels"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "277,5 p",
+   "Clôture du 2026-12-18 (docs/charts/SHAW_L.json)."
+  ],
+  [
+   "Nombre d'actions",
+   "520,2 millions",
+   "27 049 203 droits de vote = 5,20 % (déclaration de Wellington, avril 2026). L'étage 1 retient 558,6."
+  ],
+  [
+   "Capitalisation",
+   "1 444 M£ ; 1,73 Md€ ; ≈ 1,85 Md$ : petite capitalisation",
+   "2,775 × 520,2 ; 1 £ = 1,1956 € ; 1 € = 1,0704 $."
+  ],
+  [
+   "Actif net tangible",
+   "1 683 M£ ; ≈ 324 p par action",
+   "2 099,6 de fonds propres − 267,8 de titres hybrides − 148,9 d'incorporels, au 2026-06-30."
+  ],
+  [
+   "Cours / actif net tangible",
+   "0,86",
+   "277,5 / 323,5."
+  ],
+  [
+   "PER",
+   "5,5 ajusté ; ≈ 7,3 comptable",
+   "Ajusté : 47 + 26,5 − 23,1 = 50,4 p. Comptable : 196 + 146,2 − 119,5 = 222,7 M£ (2025 lu à l'étage 1), moins environ 25 M£ de coupons hybrides (estimation), / 520,2 = 38 p. Les frais d'introduction pèsent sur le 2e semestre 2025."
+  ],
+  [
+   "Rentabilité des fonds propres tangibles",
+   "16,0 % comptable ; 17,0 % ajustée",
+   "1er semestre 2026, base actif net tangible, chiffres publiés."
+  ],
+  [
+   "Prêts douteux",
+   "≈ 3,7 % ; couverture de 19,6 %",
+   "659 / 17 900 M£ de prêts au bilan (encours de septembre : approximation)."
+  ],
+  [
+   "Prêts douteux non couverts / fonds propres tangibles",
+   "31 %",
+   "659 × 80,4 % / 1 683. Avant garanties."
+  ],
+  [
+   "VE, cash-flow libre",
+   "sans objet",
+   "Banque."
+  ],
+  [
+   "Comparaison au maillon",
+   "Europe : PER 11,9 ; cours / fonds propres 1,4 ; rentabilité 12,5 %",
+   "data/sectors.json. Notés en rapide : BBVA 73 / 60, SpareBank 1 SMN 72 / 50, Western Alliance 65 / 80."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 11,4 %",
+   "Scénarios pondérés, dividende compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 5,5 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "1,26",
+   "44,1 % contre −35,1 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Coût du risque ramené à 40 points de base, premier dividende : 1,1 fois l'actif net tangible → environ 400 p (+44 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Objectifs tenus, coût du risque stable : 0,88 fois 365 p → environ 320 p (+15 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Pertes sur la promotion immobilière, coût du risque au-dessus de 100 points : 0,55 fois → environ 180 p (−35 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Rentabilité de 17 à 18 % confirmée : 1,0 fois 560 p → environ 560 p (+15 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Rentabilité de 13 à 14 % : 0,8 fois 520 p → environ 420 p (+9 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Récession et immobilier : 0,5 fois 380 p → environ 190 p (−7 %/an, dividendes compris)."
+  }
+ ],
+ "risques": [
+  "Pertes de crédit sur l'immobilier et la promotion (perte permanente possible).",
+  "Titres mis en vente par BC Partners et Pollen Street.",
+  "Récession britannique, taux en hausse et bailleurs fragilisés.",
+  "Dépendance aux gains de cession de prêts pour tenir la rentabilité affichée.",
+  "Nouvelles règles de fonds propres (Bâle 3.1)."
+ ],
+ "changer": "Plus positif : prêts douteux en baisse deux semestres de suite ; coût du risque sous 45 points de base ; dividende d'au moins 30 % du bénéfice. Plus négatif : coût du risque au-dessus de 80 points ; CET1 sous 12,5 % ; couverture des prêts douteux relevée brutalement.",
+ "faits": [
+  {
+   "d": "2025-10-30",
+   "t": "Introduction à Londres à 370 p."
+  },
+  {
+   "d": "2026-03-12",
+   "t": "Résultats 2025 : résultat avant impôt ajusté de 340,5 M£ (+16 %)."
+  },
+  {
+   "d": "2026-08-05",
+   "t": "1er semestre : résultat avant impôt 194,6 M£ (+19 %), prêts douteux 659 M£."
+  },
+  {
+   "d": "2026-11-12",
+   "t": "3e trimestre : prêts 20,3 Md£, CET1 13,4 %, objectifs confirmés ; titre +4,2 % à 301 p."
+  },
+  {
+   "d": "2026-11-20",
+   "t": "Plus bas de clôture à 267 p, 46 % sous le plus haut de février (490,5 p) ; cause non identifiée."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-03",
+   "t": "Résultats 2026 et premier dividende (mi-mars, à confirmer)"
+  },
+  {
+   "d": "2027-08",
+   "t": "1er semestre 2027 (à confirmer)"
+  }
+ ],
+ "niveaux": "277,5 p le 2026-12-18 ; introduction à 370 p ; plus bas 267 p en clôture (2026-11-20). Repères sur 324 p d'actif net tangible : 0,6 fois = 194 p ; 1 fois = 324 p ; 1,2 = 388 p.",
+ "dividende": "Aucun à ce jour. Premier dividende ordinaire prévu en 2027 au titre de 2026, montant non annoncé.",
+ "acces": "Londres, en pence. Société britannique : hors PEA. Pas de retenue à la source britannique ; droit de timbre de 0,5 %. Échanges d'environ 2 M$ par jour. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "immobilier britannique": 2,
+  "coût du risque": -2,
+  "taux directeurs": -1,
+  "concurrence sur les dépôts": -1,
+  "ventes de titres par les fonds": -2,
+  "réglementation bancaire": -1
+ },
+ "liens": [
+  [
+   "OSB.L",
+   "concurrent (OneSavings Bank)"
+  ],
+  [
+   "PAG.L",
+   "concurrent (Paragon)"
+  ],
+  [
+   "LLOY.L",
+   "acheteur pressenti d'Aldermore"
+  ],
+  [
+   "WAL",
+   "valeur notée du maillon"
+  ],
+  [
+   "MING.OL",
+   "valeur notée du maillon"
+  ]
+ ],
+ "averifier": [
+  "Part actuelle de BC Partners et Pollen Street : environ trois quarts selon Yahoo, à relire dans les déclarations",
+  "Résultat net comptable 2025 (196 M£, étage 1) et coupons hybrides",
+  "Cause de la baisse depuis février",
+  "Garanties des prêts douteux",
+  "Dépendance à un client ou à un partenaire",
+  "Dates de création et première cotation",
+  "Auditeur : rapport non lu ; aucun retard de dépôt repéré",
+  "Émissions d'actions récentes hors introduction",
+  "Trade Republic"
+ ],
+ "sources": [
+  "Shawbrook, rapport semestriel au 2026-06-30 (août 2026, lu en partie)",
+  "Shawbrook, point du 3e trimestre 2026 (2026-11-12)",
+  "Shawbrook, résultats 2025 (2026-03-12)",
+  "Déclarations de Wellington (mars et avril 2026)",
+  "Alliance News via MarketScreener (2026-11-12) et LSE.co.uk (2026-11-29) pour Aldermore",
+  "Cours : docs/charts/SHAW_L.json ; étage 1 Europe ; data/sectors.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 3×16 + 3×16 + 3×12) / 56 = 60 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 4 = 80. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de promotion (qualité sous 70). Pas de couche sectorielle pour les banques : méthode générale, avec l'actif net tangible, les fonds propres durs et le coût du risque. Fiche de petite capitalisation : contrôles supplémentaires faits ou listés dans « à vérifier ». Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-20",
+ "notes": {
+  "q": 60,
+  "p": 60,
+  "v": 80,
+  "conf": "faible"
+ }
+}
