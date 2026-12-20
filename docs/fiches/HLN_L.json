@@ -1,0 +1,301 @@
+{
+ "tk": "HLN.L",
+ "name": "Haleon plc",
+ "place": "Bourse de Londres",
+ "cur": "GBp",
+ "type": "rapide",
+ "cours": 357.3,
+ "verdict": "à surveiller, candidate à une analyse complète — leader mondial de la santé sans ordonnance (Sensodyne, Panadol, Voltaren, Centrum), à 18 fois le bénéfice ajusté et 6,2 % de cash-flow libre. Le titre a perdu 15 % le 29 octobre quand l'objectif de ventes est passé de 3-5 % à 2,5 %. Le bénéfice, lui, tient : objectif maintenu. La question est la croissance en volume, presque nulle",
+ "eliminatoires": "Aucun critère déclenché. Dette nette de 7,5 Md£ au 2026-06-30, 2,5 fois l'EBITDA ajusté, en baisse et conforme à la cible ; intérêts d'environ 255 M£ par an pour 2,6 Md£ de résultat d'exploitation ajusté.",
+ "structurel": "Mixte. Passager : hiver doux pour les rhumes, Centrum importé bloqué en Chine (0,7 % des ventes), changement de distribution au Brésil. Structurel à surveiller : l'objectif de 4 à 6 % de croissance par an n'a été atteint ni en 2025 (3,0 %) ni en 2026 (environ 2,5 %), et l'essentiel vient des prix.",
+ "these": "Des marques de pharmacie que l'on rachète sans regarder le prix, une marge qui monte et beaucoup de cash. Le marché a puni le ralentissement des ventes. Si la croissance revient vers 4 %, le prix est attirant ; si elle reste à 2,5 %, il est juste.",
+ "histoire": "Activité de santé grand public de GSK, fusionnée avec celles de Novartis (2015) puis de Pfizer (2019), scindée et cotée à Londres et New York en juillet 2022. GSK et Pfizer ont vendu leurs participations depuis (à relire). Directeur général : Brian McNamara. La date de création de 1715 donnée par Yahoo est celle d'un ancêtre de GSK.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Numéro un mondial ou proche sur l'hygiène dentaire sensible et les antidouleurs (rang à relire)",
+    "Recommandé par dentistes et pharmaciens"
+   ],
+   "contre": [
+    "Grande distribution et pharmacies en position de force en Amérique du Nord"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Hygiène dentaire +7,8 % sur neuf mois, plus de trois fois le marché en Amérique du Nord",
+    "Marge brute ajustée de 66,5 %, en hausse de 1,4 point"
+   ],
+   "contre": [
+    "Antidouleurs, vitamines et rhume : −4 à +2 %, face aux marques de distributeurs",
+    "Europe : volumes en baisse de 2 %"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Achats répétés et peu cycliques",
+    "Investissements de 3,7 % des ventes",
+    "Ventes réparties sur quatre grandes régions"
+   ],
+   "contre": [
+    "Croissance de 2,6 % sur neuf mois, dont 2,1 de prix et 0,5 de volume"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "élevée",
+   "pour": [
+    "Cash-flow libre supérieur au bénéfice (120 %)",
+    "Endettement ramené à 2,5 fois l'EBITDA"
+   ],
+   "contre": [
+    "7,5 Md£ de dette nette",
+    "Bénéfice comptable en baisse de 5,5 % au semestre : restructuration"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Cash-flow libre de 6,2 % contre 4,8 % pour le maillon européen",
+    "PER ajusté de 18,0, comptable de 19,7, contre 28,5 fin 2023",
+    "Rachats de 500 M£ par an, 1,6 % du capital"
+   ],
+   "contre": [
+    "VE / EBIT comptable de 16,3 contre 15,6 pour le maillon",
+    "Unilever et Reckitt ressortent moins chers à l'étage 1"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Asymétrie de 1,64 ; baisse limitée à −16 % dans le cas défavorable",
+    "Espérance d'environ 10 % à 12 mois"
+   ],
+   "contre": [
+    "Environ 7 % par an à cinq ans, sous le seuil de 10 %"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "357,3 p",
+   "Clôture du 2026-12-18 (docs/charts/HLN_L.json)."
+  ],
+  [
+   "Capitalisation",
+   "31 258 M£ ; 37,4 Md€",
+   "3,573 × 8 748,4 M de droits de vote (2026-11-30, 6-K). 1 £ = 1,1956 €."
+  ],
+  [
+   "PER",
+   "18,0 ajusté ; 19,7 comptable",
+   "Douze mois au 2026-06-30 : 18,8 + 10,3 − 9,2 = 19,9 p ; 18,5 + 8,5 − 8,9 = 18,1 p."
+  ],
+  [
+   "Valeur d'entreprise",
+   "38 771 M£",
+   "31 258 + 7 513 de dette nette (2026-06-30)."
+  ],
+  [
+   "VE / EBIT",
+   "14,6 ajusté ; 16,3 comptable",
+   "2 526 + 1 364 − 1 243 = 2 647 M£ ; 2 412 + 1 172 − 1 203 = 2 381 M£."
+  ],
+  [
+   "Marge d'exploitation ajustée",
+   "23,7 % sur douze mois",
+   "2 647 / (11 030 + 5 602 − 5 480 = 11 152 M£)."
+  ],
+  [
+   "Cash-flow libre",
+   "1 948 M£ ; 6,2 %",
+   "1 913 + 769 − 734, définition de la société. L'étage 1 donne 7,2 % sans déduire les intérêts."
+  ],
+  [
+   "Conversion en cash",
+   "120 %",
+   "1 948 / (1 667 + 762 − 806)."
+  ],
+  [
+   "Dette nette / EBITDA ajusté",
+   "2,5",
+   "Publié au 2026-06-30 ; 2,6 fin 2025."
+  ],
+  [
+   "Centrum en Chine",
+   "0,7 % des ventes",
+   "75 / 11 030 M£."
+  ],
+  [
+   "Rachats d'actions",
+   "1,6 % du capital par an",
+   "500 / 31 258."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 1,8 %/an",
+   "8 % − 6,2 %."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 19,3 ; VE / EBIT 15,6 ; cash-flow 4,8 %",
+   "data/sectors.json, Europe. Aucune autre valeur du maillon n'est notée."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 9,8 %",
+   "Scénarios pondérés, dividende de 7,5 p compris (hypothèse)."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 7,1 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "1,64",
+   "26,2 % contre −16,0 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Croissance de 4 % en vue pour 2027 : 22 p × 20,5 → environ 451 p (+26 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance de 3 %, marge en hausse : 21,3 p × 18,5 → environ 394 p (+10 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Nouvel avertissement : 20 p × 15 → environ 300 p (−16 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Retour à 4-5 % de croissance : 31 p × 20 → environ 620 p (+14 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance de 3 %, bénéfice par action +7 % par an : 28 p × 17,5 → environ 490 p (+9 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Marques de distributeurs et volumes en baisse : 21 p × 13 → environ 273 p (−3 %/an, dividendes compris)."
+  }
+ ],
+ "risques": [
+  "Croissance durablement sous 3 % : le multiple suivrait.",
+  "Marques de distributeurs, surtout aux États-Unis.",
+  "Réglementation : blocage de Centrum en Chine sans date de fin, débats sur le paracétamol.",
+  "Hausses de prix qui ne passent plus.",
+  "Dette à 2,5 fois l'EBITDA."
+ ],
+ "changer": "Plus positif : volumes au-dessus de +1,5 % deux trimestres de suite ; Amérique du Nord au-dessus de 3 % ; objectif 2027 d'au moins 3,5 %. Plus négatif : objectif 2027 sous 3 % ; marge brute en baisse ; nouveau pays bloqué ; objectif de moyen terme abandonné.",
+ "faits": [
+  {
+   "d": "2026-07-30",
+   "t": "1er semestre : croissance organique de 2,6 %, résultat ajusté +8,2 % à changes constants ; objectif de 3 à 5 % encore confirmé."
+  },
+  {
+   "d": "2026-10-29",
+   "t": "3e trimestre : croissance de 2,6 %, objectif annuel ramené à environ 2,5 %, profit maintenu, 500 M£ de rachats de plus ; titre −15 %."
+  },
+  {
+   "d": "2026-11-30",
+   "t": "8 748 millions de droits de vote."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02-25",
+   "t": "Résultats 2026 et objectif 2027 (date indiquée par Yahoo, à confirmer)"
+  }
+ ],
+ "niveaux": "357,3 p ; plus haut de 52 semaines 411 ; 319 p fin octobre. Repères sur 19,9 p : 15 fois = 299 p ; 18 = 358 p ; 20 = 398 p.",
+ "dividende": "7,1 p au titre de 2025, acompte 2026 de 2,4 p (+9 %) ; 7,3 p sur douze mois, 2,0 %. 37 % du bénéfice ajusté.",
+ "acces": "Londres, en pence ; certificats à New York (HLN). Société britannique : hors PEA. Pas de retenue à la source britannique ; droit de timbre de 0,5 % à Londres. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "saison de rhume et grippe": 1,
+  "consommation américaine": 1,
+  "Chine (réglementation)": -1,
+  "marques de distributeurs": -2,
+  "livre sterling": -1,
+  "rachats d'actions": 1,
+  "taux d'intérêt": -1
+ },
+ "liens": [
+  [
+   "GSK.L",
+   "ancienne maison mère"
+  ],
+  [
+   "KVUE",
+   "concurrent (Kenvue)"
+  ],
+  [
+   "RKT.L",
+   "concurrent (Reckitt)"
+  ],
+  [
+   "PG",
+   "concurrent"
+  ],
+  [
+   "BAYN.DE",
+   "concurrent (santé grand public)"
+  ]
+ ],
+ "averifier": [
+  "Échéancier et coût de la dette",
+  "Parts de marché et rangs mondiaux",
+  "Sort du rachat de Kenvue par Kimberly-Clark et effet sur le multiple du secteur",
+  "Trajectoire exacte de l'objectif de moyen terme : texte du communiqué tronqué",
+  "Dette nette au 2026-09-30",
+  "Trade Republic"
+ ],
+ "sources": [
+  "Haleon, point du 3e trimestre 2026 (6-K, 2026-10-29)",
+  "Haleon, 1er semestre 2026 (6-K, 2026-07-30)",
+  "Haleon, résultats 2025 (6-K, février 2026)",
+  "Haleon, droits de vote au 2026-11-30 (6-K, 2026-12-01)",
+  "Interactive Investor (2026-10-29) pour la séance",
+  "Étage 1 Europe ; data/sectors.json ; docs/charts/HLN_L.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 4,5×16 + 3×12) / 56 = 79 ; potentiel = 20 × 3 ; valorisation = 20 × 3.5. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Aucune autre valeur du maillon « hygiène-beauté » n'est notée : règle de repli (qualité ≥ 70, valorisation ≥ 60) remplie, donc PROMUE en analyse complète. Pas de couche sectorielle pour les biens de consommation : méthode générale, avec le partage prix / volume. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-20",
+ "notes": {
+  "q": 79,
+  "p": 60,
+  "v": 70,
+  "conf": "moyenne"
+ }
+}
