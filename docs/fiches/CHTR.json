@@ -1,0 +1,301 @@
+{
+ "tk": "CHTR",
+ "name": "Charter Communications, Inc.",
+ "place": "Nasdaq",
+ "cur": "USD",
+ "type": "rapide",
+ "cours": 183.91,
+ "verdict": "à surveiller, piège possible — câblo-opérateur endetté de 108,6 Md$ pour environ 30 Md$ de capitalisation. Il perd des abonnés internet au rythme de 2,7 % par an et son résultat opérationnel recule de 4 %. Le pari est ailleurs : des investissements qui passent de 13 à 11 Md$ au plus en 2027 pourraient presque doubler le cash-flow libre. À ce niveau de dette, un petit écart dans un sens ou dans l'autre change tout pour l'actionnaire ; le titre a déjà repris 65 % depuis la fin octobre",
+ "eliminatoires": "Aucun critère déclenché, mais le plus proche de l'être de cette passe. Dette nette de 3,93 fois l'EBITDA, 4,15 avec les actions de préférence de Cox ; nouveaux emprunts garantis émis entre 6,05 et 7,85 %. Liquidité citée : 0,6 Md$ de trésorerie et 2,4 Md$ de lignes. Échéancier complet non relevé.",
+ "structurel": "Plutôt structurel. La fibre et l'internet par réseau mobile prennent des clients au câble depuis plusieurs années, et les pertes s'aggravent (156 000 contre 109 000 sur le périmètre d'origine). La hausse du cash-flow attendue en 2027 vient de la baisse des investissements, pas de la croissance.",
+ "these": "Un réseau rentable mais attaqué, acheté à crédit. Si l'EBITDA se stabilise, l'action vaut beaucoup plus ; s'il baisse de 5 % par an, la dette absorbe tout. C'est un pari à effet de levier, pas une valeur de rendement.",
+ "histoire": "Grand câblo-opérateur américain, marque Spectrum, devenu le premier avec Cox (rang à relire). Fusions de 2016 avec Time Warner Cable et Bright House. 19 août 2026 : rachat de Cox Communications et absorption de Liberty Broadband le même jour. Cox Enterprises détient environ 26 % du capital tous titres convertis. Directeur général : Chris Winfrey. Ne pas confondre avec Charter Hall (Australie).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "36,7 millions de clients, 70,7 millions de foyers raccordables",
+    "Réseau fixe en place : coûteux à reproduire partout"
+   ],
+   "contre": [
+    "Maillon remplaçable là où la fibre arrive",
+    "Dépend du réseau d'un autre opérateur pour le mobile"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Offre groupée : 508 000 lignes mobiles gagnées au trimestre"
+   ],
+   "contre": [
+    "233 000 abonnés internet perdus au trimestre, Cox compris",
+    "Dépréciation de 6,3 Md$ sur les concessions : la société admet une valeur moindre"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Abonnements mensuels, revenu récurrent",
+    "Mobile +17 % ; 2 Md$ d'économies et plus de 1 Md$ de synergies visés"
+   ],
+   "contre": [
+    "Investissements de 13 Md$ en 2026 : près de la moitié de l'EBITDA",
+    "Vidéo −10 %, internet −4 % en revenu"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 1.5,
+   "conf": "élevée",
+   "pour": [
+    "Objectif de 3,5 fois l'EBITDA sous trois ans",
+    "Échange d'anciennes dettes sous leur valeur : 1,4 Md$ de gain"
+   ],
+   "contre": [
+    "108,6 Md$ de dette, 3,6 fois la capitalisation",
+    "Nouveaux emprunts à 6 ou 7 %, bien plus chers que les anciens",
+    "6 Md$ d'actions de préférence à 6,875 %"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "5,2 fois l'EBITDA",
+    "Cash-flow libre publié de 12,6 % de la capitalisation, avant la baisse des investissements"
+   ],
+   "contre": [
+    "Comcast se paie au même multiple avec bien moins de dette",
+    "Un multiple d'EBITDA plus bas de 0,5 fois enlève environ 84 $ par action"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Cas favorable à +58 %"
+   ],
+   "contre": [
+    "Espérance presque nulle après 65 % de rebond",
+    "Cas défavorable à −48 %, voire bien pire à cinq ans"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "183,91 $",
+   "Clôture du 2026-12-18 (docs/charts/CHTR.json)."
+  ],
+  [
+   "Nombre d'actions",
+   "≈ 163,6 millions",
+   "114,5 M d'actions de classe A (10-Q) + 33,6 M de parts de Cox + ≈ 15,5 M de parts d'Advance/Newhouse. L'étage 1 retient environ 271 M : erreur, sa capitalisation de 49,8 Md$ est fausse."
+  ],
+  [
+   "Capitalisation",
+   "30,1 Md$ ; 28,1 Md€",
+   "183,91 × 163,6."
+  ],
+  [
+   "Valeur d'entreprise",
+   "144,3 Md$",
+   "30,1 + 6,2 d'actions de préférence + 108,6 de dette − 0,6 de trésorerie."
+  ],
+  [
+   "EBITDA ajusté, douze mois, périmètre complet",
+   "≈ 27,5 Md$",
+   "Déduit du ratio de 3,93 donné par la direction : 108,0 / 3,93."
+  ],
+  [
+   "VE / EBITDA",
+   "5,2",
+   "144,3 / 27,5. L'étage 1 affiche 10,6 : actions en trop, Cox compté pour six semaines."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "3,93 ; 4,15 avec les actions de préférence",
+   "(108,0 + 6,2) / 27,5. L'étage 1 affiche 7,3, pour la même raison."
+  ],
+  [
+   "Cash-flow libre",
+   "3,79 Md$ ; 12,6 %",
+   "Douze mois publiés ; Cox inclus depuis le 19 août seulement."
+  ],
+  [
+   "Cash-flow libre 2027",
+   "≈ 7 Md$, 43 $ par action : HYPOTHÈSE",
+   "EBITDA 26,5 − investissements 11,0 − intérêts 6,2 − préférence 0,4 − impôts et divers 1,8. Non publié par la société."
+  ],
+  [
+   "PER",
+   "sans signification",
+   "Perte de 20,50 $ au 3e trimestre après dépréciation ; 0,38 $ sur neuf mois. Le BPA de 36,20 $ de 2025 n'est plus comparable."
+  ],
+  [
+   "Effet de levier",
+   "0,1 fois l'EBITDA ≈ 17 $ par action",
+   "27,5 × 0,1 / 163,6."
+  ],
+  [
+   "Perte d'abonnés internet",
+   "≈ 2,7 %/an",
+   "233 000 × 4 / 34,3 M."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 12,6 ; VE / EBITDA 7,4 ; dette 2,2 fois",
+   "data/sectors.json. Comcast noté 62 / 80 et Telefónica 53 / 60, en rapide."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 2 %",
+   "Scénarios pondérés. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 3 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités."
+  ],
+  [
+   "Asymétrie",
+   "1,19",
+   "57,7 % contre −48,3 %."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Pertes d'abonnés réduites, 7 Md$ de cash-flow en vue : environ 290 $ (+58 %)."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "EBITDA stable, dette à 3,8 fois : environ 205 $ (+11 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "EBITDA en baisse de 3 %, multiple de 4,8, un peu de dette remboursée : environ 95 $ (−48 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Dette à 3 fois, actions rachetées : environ 480 $ (+21 %/an)."
+  },
+  {
+   "n": "central",
+   "p": 40,
+   "t": "EBITDA stable, dette remboursée lentement : environ 290 $ (+10 %/an)."
+  },
+  {
+   "n": "défavorable",
+   "p": 35,
+   "t": "Érosion de 4 % par an : il reste peu pour l'actionnaire, environ 70 $ (−18 %/an)."
+  }
+ ],
+ "risques": [
+  "Dette : un EBITDA en baisse durable peut effacer l'essentiel des fonds propres (perte permanente).",
+  "Fibre, internet par réseau mobile et Starlink : pertes d'abonnés qui s'accélèrent.",
+  "Refinancement d'anciennes dettes bon marché à 6 ou 7 %.",
+  "Intégration de Cox : systèmes, centres d'appels, départs de clients.",
+  "Cox Enterprises et Advance/Newhouse : actionnaires de poids aux intérêts propres."
+ ],
+ "changer": "Plus positif : moins de 100 000 abonnés internet perdus par trimestre ; EBITDA stable deux trimestres de suite ; dette sous 3,7 fois ; investissements 2027 confirmés sous 11 Md$. Plus négatif : EBITDA en recul de plus de 5 % ; dette au-dessus de 4 fois ; nouvelle dépréciation ; rachats d'actions financés par l'emprunt.",
+ "faits": [
+  {
+   "d": "2026-08-19",
+   "t": "Rachat de Cox conclu : 4,2 Md$ en cash, 33,6 M de parts et 6 Md$ de préférence ; absorption de Liberty Broadband."
+  },
+  {
+   "d": "2026-11-06",
+   "t": "3e trimestre : EBITDA −4 % à périmètre comparable, 233 000 abonnés internet perdus, dépréciation de 6,3 Md$, plan d'économies de 2 Md$."
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Titre +9 % en séance après les propos du directeur général : pas d'effet notable de Starlink, hypothèse de concurrence inchangée."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01-29",
+   "t": "Résultats du 4e trimestre (date indiquée par Yahoo, à confirmer)"
+  },
+  {
+   "d": "2027-06",
+   "t": "Près de la moitié des synergies de Cox attendue"
+  }
+ ],
+ "niveaux": "183,91 $ ; plus haut de 52 semaines 248,19 ; environ 111 $ fin octobre. Repères en VE / EBITDA : 4,8 fois ≈ 108 $ ; 5,5 fois ≈ 226 $ ; 6 fois ≈ 310 $.",
+ "dividende": "Aucun. Rachats d'actions de 1,9 Md$ sur neuf mois, presque arrêtés depuis l'été : priorité au désendettement.",
+ "acces": "Nasdaq, en dollars. Hors PEA. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "taux d'intérêt": -2,
+  "concurrence de la fibre et du mobile": -2,
+  "Starlink": -1,
+  "baisse des investissements": 2,
+  "synergies de Cox": 2,
+  "construction de logements": 1,
+  "baisse de la vidéo": -1
+ },
+ "liens": [
+  [
+   "CMCSA",
+   "pair, valeur notée du maillon"
+  ],
+  [
+   "TMUS",
+   "concurrent (internet par réseau mobile)"
+  ],
+  [
+   "VZ",
+   "concurrent et fournisseur du réseau mobile"
+  ],
+  [
+   "T",
+   "concurrent (fibre)"
+  ]
+ ],
+ "averifier": [
+  "Échéancier complet et coût moyen de la dette",
+  "Parts exactes d'Advance/Newhouse (15,5 M retenues, effet dilutif du 10-Q)",
+  "EBITDA de douze mois publié (ici déduit du ratio)",
+  "Impôts de 2027",
+  "Investissements par rapport aux concurrents",
+  "Successeur du directeur financier"
+ ],
+ "sources": [
+  "Charter, résultats du 3e trimestre 2026 (2026-11-06)",
+  "Charter, 10-Q au 2026-09-30 (SEC, lu aux deux tiers)",
+  "Charter, conclusion des opérations Cox et Liberty Broadband (2026-08-19)",
+  "Transcription de la conférence du 3e trimestre (TradingKey)",
+  "Unusual Whales (2026-12-08) pour les propos tenus à la conférence UBS",
+  "Étage 1 (SEC), corrigé ; data/sectors.json ; docs/charts/CHTR.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 2,5×16 + 3,5×16 + 1,5×12) / 56 = 54 ; potentiel = 20 × 2 ; valorisation = 20 × 3.5. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche « télécoms » : méthode générale, avec VE / EBITDA et cash-flow libre ; le PER n'a pas de sens cette année. Pas de promotion (qualité sous 70). Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-20",
+ "notes": {
+  "q": 54,
+  "p": 40,
+  "v": 70,
+  "conf": "moyenne"
+ }
+}

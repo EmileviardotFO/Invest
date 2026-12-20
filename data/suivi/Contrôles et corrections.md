@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 143
+- pas encore contrôlée : 144
 - corrigé : 27
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **143** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **144** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -244,6 +244,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - WALL-B.ST — rapide, analyse du 2026-12-19
 - WLY — rapide, analyse du 2026-12-19
 - WPP.L — rapide, analyse du 2026-12-19
+- CHTR — rapide, analyse du 2026-12-20
 - CRWD — rapide, analyse du 2026-12-20
 - CTPNV.AS — complète, analyse du 2026-12-20
 - DLN.L — rapide, analyse du 2026-12-20
