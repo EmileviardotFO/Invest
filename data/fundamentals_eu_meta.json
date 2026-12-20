@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "parametres": {
   "MIN_MCAP": 300000000.0,
   "REF_MCAP": 2000000000.0,
@@ -100,7 +100,7 @@
   },
   "GB": {
    "societes": 775,
-   "couvertes": 240,
+   "couvertes": 239,
    "reliees": 454
   },
   "PL": {
@@ -8853,14 +8853,14 @@
    "GVS S.P.A.",
    "Italie",
    "",
-   121645.0
+   122013.0
   ],
   [
    "CABKA.AS",
    "Cabka N.V.",
    "Pays-Bas",
    "",
-   55701.0
+   56194.0
   ],
   [
    "JAR.L",
@@ -8881,28 +8881,28 @@
    "H. LUNDBECK A/S",
    "Danemark",
    "",
-   9888.0
+   9941.0
   ],
   [
    "SDLF.L",
    "STANDARD LIFE PLC",
    "Royaume-Uni",
    "",
-   9484.0
+   9535.0
   ],
   [
    "AI.MC",
    "AIRTIFICIAL INTELLIGENCE STRUCTURES SA",
    "Espagne",
    "",
-   7688.0
+   7763.0
   ],
   [
    "AMP.MC",
    "AMPER, S.A.",
    "Espagne",
    "",
-   6592.0
+   6647.0
   ],
   [
    "0NWQ.L",
@@ -8916,7 +8916,7 @@
    "JOHNSON MATTHEY PLC",
    "Royaume-Uni",
    "",
-   5163.0
+   5228.0
   ],
   [
    "GLB.L",
@@ -8926,6 +8926,13 @@
    4782.0
   ],
   [
+   "ITH.L",
+   "ITHACA ENERGY PLC",
+   "Royaume-Uni",
+   "",
+   4645.0
+  ],
+  [
    "VENDO.OL",
    "VEND MARKETPLACES ASA",
    "Norvège",
@@ -8933,18 +8940,11 @@
    4645.0
   ],
   [
-   "ITH.L",
-   "ITHACA ENERGY PLC",
-   "Royaume-Uni",
-   "",
-   4585.0
-  ],
-  [
    "FLU.VI",
    "Flughafen Wien Aktiengesellschaft",
    "Autriche",
    "",
-   4253.0
+   4186.0
   ],
   [
    "MCOV-B.ST",
@@ -8958,7 +8958,7 @@
    "Hiab Oyj",
    "Finlande",
    "",
-   3294.0
+   3280.0
   ],
   [
    "VID.MC",
@@ -8972,21 +8972,21 @@
    "GREENCOAT UK WIND PLC",
    "Royaume-Uni",
    "",
-   3051.0
+   3093.0
   ],
   [
    "HOC.L",
    "HOCHSCHILD MINING PLC",
    "Royaume-Uni",
    "",
-   2566.0
+   2536.0
   ],
   [
    "VOLCAR-B.ST",
    "Volvo Car AB",
    "Suède",
    "",
-   2315.0
+   2268.0
   ],
   [
    "ENRO.ST",
@@ -8996,32 +8996,32 @@
    2229.0
   ],
   [
-   "BDB.MI",
-   "BANCO DI DESIO E DELLA BRIANZA SOCIETA' PER AZIONI",
-   "Italie",
-   "",
-   2045.0
-  ],
-  [
    "VIMIAN.ST",
    "Vimian Group AB",
    "Suède",
    "",
-   2018.0
+   2051.0
+  ],
+  [
+   "BDB.MI",
+   "BANCO DI DESIO E DELLA BRIANZA SOCIETA' PER AZIONI",
+   "Italie",
+   "",
+   2008.0
   ],
   [
    "EKTA-B.ST",
    "Elekta AB (publ)",
    "Suède",
    "",
-   1977.0
+   1990.0
   ],
   [
    "BEIA-B.ST",
    "Beijer Alma AB",
    "Suède",
    "",
-   1871.0
+   1879.0
   ],
   [
    "HBX.MC",
@@ -9031,158 +9031,172 @@
    1654.0
   ],
   [
-   "GRE.MC",
-   "GRENERGY RENOVABLES SA",
-   "Espagne",
-   "",
-   1580.0
-  ],
-  [
    "ART.MC",
    "ARTECHE LANTEGI ELKARTEA SA",
    "Espagne",
    "",
-   1562.0
+   1568.0
+  ],
+  [
+   "GRE.MC",
+   "GRENERGY RENOVABLES SA",
+   "Espagne",
+   "",
+   1564.0
   ],
   [
    "GRI.L",
    "GRAINGER PLC",
    "Royaume-Uni",
    "",
-   1534.0
+   1550.0
   ],
   [
    "GIMB.BR",
    "Gimv",
    "Belgique",
    "",
-   1475.0
+   1519.0
   ],
   [
    "ICOS.MI",
    "INTERCOS S.P.A.",
    "Italie",
    "",
-   1458.0
+   1465.0
   ],
   [
    "ENOG.L",
    "ENERGEAN PLC",
    "Royaume-Uni",
    "",
-   1401.0
-  ],
-  [
-   "NANO.PA",
-   "NANOBIOTIX",
-   "France",
-   "",
-   1399.0
+   1419.0
   ],
   [
    "PTEC.L",
    "PLAYTECH PLC",
    "Royaume-Uni",
    "",
-   1371.0
-  ],
-  [
-   "ELM.L",
-   "ELEMENTIS PLC",
-   "Royaume-Uni",
-   "",
-   1363.0
+   1377.0
   ],
   [
    "RPI.L",
    "RASPBERRY PI HOLDINGS PLC",
    "Royaume-Uni",
    "",
-   1321.0
+   1363.0
+  ],
+  [
+   "ELM.L",
+   "ELEMENTIS PLC",
+   "Royaume-Uni",
+   "",
+   1357.0
   ],
   [
    "NCAB.ST",
    "NCAB Group AB (publ)",
    "Suède",
    "",
-   1273.0
+   1288.0
   ],
   [
    "NOLA-B.ST",
    "Nolato Aktiebolag",
    "Suède",
    "",
-   1255.0
+   1279.0
   ],
   [
    "BETS-B.ST",
    "Betsson AB",
    "Suède",
    "",
-   1249.0
+   1253.0
   ],
   [
    "GAMA.L",
    "GAMMA COMMUNICATIONS PLC",
    "Royaume-Uni",
    "",
-   1247.0
+   1246.0
   ],
   [
    "ACAD.ST",
    "AcadeMedia AB",
    "Suède",
    "",
-   1221.0
+   1219.0
   ],
   [
    "BWE.OL",
    "BW ENERGY LIMITED",
    "Norvège",
    "",
-   1212.0
-  ],
-  [
-   "ALIG.ST",
-   "Alimak Group AB (publ)",
-   "Suède",
-   "",
-   1188.0
+   1207.0
   ],
   [
    "MILDEF.ST",
    "MilDef Group AB",
    "Suède",
    "",
-   1178.0
+   1204.0
+  ],
+  [
+   "ALIG.ST",
+   "Alimak Group AB (publ)",
+   "Suède",
+   "",
+   1190.0
   ],
   [
    "RUSTA.ST",
    "Rusta AB (publ)",
    "Suède",
    "",
-   1133.0
+   1160.0
   ],
   [
    "NEWA-B.ST",
    "New Wave Group AB",
    "Suède",
    "",
-   1128.0
+   1154.0
   ],
   [
    "NORBT.OL",
    "NORBIT ASA",
    "Norvège",
    "",
-   1110.0
+   1111.0
+  ],
+  [
+   "MIPS.ST",
+   "Mips AB",
+   "Suède",
+   "",
+   1109.0
+  ],
+  [
+   "INSTAL.ST",
+   "Instalco AB",
+   "Suède",
+   "",
+   1104.0
   ],
   [
    "WAVE.PA",
    "WAVESTONE",
    "France",
    "",
-   1089.0
+   1104.0
+  ],
+  [
+   "VCT.L",
+   "VICTREX PLC",
+   "Royaume-Uni",
+   "",
+   1085.0
   ],
   [
    "PTVAIAOM0003.LS",
@@ -9192,25 +9206,18 @@
    1084.0
   ],
   [
-   "MIPS.ST",
-   "Mips AB",
+   "BOOZT.ST",
+   "Boozt AB",
    "Suède",
    "",
-   1076.0
+   1032.0
   ],
   [
-   "VCT.L",
-   "VICTREX PLC",
-   "Royaume-Uni",
-   "",
-   1074.0
-  ],
-  [
-   "INSTAL.ST",
-   "Instalco AB",
+   "VIT-B.ST",
+   "Vitec Software Group AB (publ)",
    "Suède",
    "",
-   1026.0
+   1029.0
   ],
   [
    "OCI.L",
@@ -9220,37 +9227,23 @@
    1026.0
   ],
   [
-   "APOTEA.ST",
-   "Apotea AB (publ)",
-   "Suède",
+   "STG.CO",
+   "SCANDINAVIAN TOBACCO GROUP A/S",
+   "Danemark",
    "",
    1020.0
   ],
   [
-   "BOOZT.ST",
-   "Boozt AB",
-   "Suède",
-   "",
-   1013.0
-  ],
-  [
-   "AUB.PA",
-   "AUBAY",
-   "France",
-   "",
-   1012.0
-  ],
-  [
-   "VIT-B.ST",
-   "Vitec Software Group AB (publ)",
+   "APOTEA.ST",
+   "Apotea AB (publ)",
    "Suède",
    "",
    1010.0
   ],
   [
-   "STG.CO",
-   "SCANDINAVIAN TOBACCO GROUP A/S",
-   "Danemark",
+   "AUB.PA",
+   "AUBAY",
+   "France",
    "",
    1008.0
   ],
@@ -9259,63 +9252,63 @@
    "Scandi Standard AB (publ)",
    "Suède",
    "",
-   1004.0
-  ],
-  [
-   "MRN.PA",
-   "MERSEN",
-   "France",
-   "",
-   982.0
+   1006.0
   ],
   [
    "ARIS.MI",
    "Ariston Holding N.V.",
    "Pays-Bas",
    "",
-   967.0
+   993.0
   ],
   [
-   "WIZZ.L",
-   "WIZZ AIR HOLDINGS PLC",
-   "Royaume-Uni",
+   "MRN.PA",
+   "MERSEN",
+   "France",
    "",
-   963.0
+   993.0
   ],
   [
    "FCH.L",
    "FUNDING CIRCLE HOLDINGS PLC",
    "Royaume-Uni",
    "",
-   956.0
+   970.0
+  ],
+  [
+   "WIZZ.L",
+   "WIZZ AIR HOLDINGS PLC",
+   "Royaume-Uni",
+   "",
+   966.0
   ],
   [
    "MGAM.L",
    "MORGAN ADVANCED MATERIALS PLC",
    "Royaume-Uni",
    "",
-   948.0
+   952.0
   ],
   [
    "SYNC.L",
    "SYNCONA LIMITED",
    "Royaume-Uni",
    "",
-   944.0
+   947.0
   ],
   [
-   "MEDCL.PA",
-   "MEDINCELL S.A.",
-   "France",
+   "APN.L",
+   "APPLIED NUTRITION PLC",
+   "Royaume-Uni",
    "",
-   929.0
+   933.0
   ],
   [
    "MPCC.OL",
    "MPC CONTAINER SHIPS ASA",
    "Norvège",
    "",
-   923.0
+   929.0
   ],
   [
    "INWI.ST",
@@ -9325,18 +9318,25 @@
    918.0
   ],
   [
-   "APN.L",
-   "APPLIED NUTRITION PLC",
-   "Royaume-Uni",
+   "MEDCL.PA",
+   "MEDINCELL S.A.",
+   "France",
    "",
-   915.0
+   917.0
   ],
   [
    "ARJO-B.ST",
    "Arjo AB (publ)",
    "Suède",
    "",
-   912.0
+   915.0
+  ],
+  [
+   "NANO.PA",
+   "NANOBIOTIX",
+   "France",
+   "",
+   914.0
   ],
   [
    "PHM.MC",
@@ -9353,207 +9353,221 @@
    903.0
   ],
   [
-   "SLP-B.ST",
-   "Swedish Logistic Property AB",
-   "Suède",
-   "",
-   898.0
-  ],
-  [
    "GFRD.L",
    "GALLIFORD TRY HOLDINGS PLC",
    "Royaume-Uni",
    "",
-   889.0
+   899.0
   ],
   [
-   "LAMDA.AT",
-   "LAMDA Development - Ανώνυμη Εταιρεία Συμμετοχών και Αξιοποίησης Ακινήτων",
-   "Grèce",
+   "SLP-B.ST",
+   "Swedish Logistic Property AB",
+   "Suède",
    "",
-   874.0
+   897.0
   ],
   [
    "SDIP-B.ST",
    "Sdiptech AB (publ)",
    "Suède",
    "",
-   872.0
+   882.0
   ],
   [
    "THRL.L",
    "TARGET HEALTHCARE REIT PLC",
    "Royaume-Uni",
    "",
-   868.0
+   873.0
   ],
   [
    "XPS.L",
    "XPS PENSIONS GROUP PLC",
    "Royaume-Uni",
    "",
-   860.0
+   873.0
   ],
   [
    "IVSO.ST",
    "INVISIO AB",
    "Suède",
    "",
-   851.0
+   859.0
+  ],
+  [
+   "LAMDA.AT",
+   "LAMDA Development - Ανώνυμη Εταιρεία Συμμετοχών και Αξιοποίησης Ακινήτων",
+   "Grèce",
+   "",
+   859.0
   ],
   [
    "MOON.L",
    "MOONPIG GROUP PLC",
    "Royaume-Uni",
    "",
-   843.0
-  ],
-  [
-   "SFL.MI",
-   "SAFILO GROUP S.P.A.",
-   "Italie",
-   "",
-   834.0
-  ],
-  [
-   "BYLOT.AT",
-   "BALLY'S INTRALOT Α.Ε.",
-   "Grèce",
-   "",
-   830.0
+   846.0
   ],
   [
    "LIAB.ST",
    "Lindab International AB",
    "Suède",
    "",
-   830.0
+   835.0
+  ],
+  [
+   "SFL.MI",
+   "SAFILO GROUP S.P.A.",
+   "Italie",
+   "",
+   827.0
+  ],
+  [
+   "BYLOT.AT",
+   "BALLY'S INTRALOT Α.Ε.",
+   "Grèce",
+   "",
+   824.0
   ],
   [
    "GRK.HE",
    "GRK Infra Oyj",
    "Finlande",
    "",
-   811.0
-  ],
-  [
-   "PIA.MI",
-   "PIAGGIO & C. S.P.A.",
-   "Italie",
-   "",
-   789.0
-  ],
-  [
-   "TEP.L",
-   "TELECOM PLUS PLC",
-   "Royaume-Uni",
-   "",
-   788.0
+   817.0
   ],
   [
    "TRN.L",
    "TRAINLINE PLC",
    "Royaume-Uni",
    "",
-   788.0
+   814.0
   ],
   [
    "SYNSAM.ST",
    "Synsam AB (publ)",
    "Suède",
    "",
-   786.0
+   796.0
+  ],
+  [
+   "PIA.MI",
+   "PIAGGIO & C. S.P.A.",
+   "Italie",
+   "",
+   785.0
+  ],
+  [
+   "TEP.L",
+   "TELECOM PLUS PLC",
+   "Royaume-Uni",
+   "",
+   782.0
   ],
   [
    "HTRO.ST",
    "HEXATRONIC GROUP AB",
    "Suède",
    "",
-   752.0
+   761.0
   ],
   [
    "HFG.L",
    "HILTON FOOD GROUP PLC",
    "Royaume-Uni",
    "",
-   748.0
-  ],
-  [
-   "MCAP.ST",
-   "MedCap AB (publ)",
-   "Suède",
-   "",
-   744.0
+   756.0
   ],
   [
    "GEN.L",
    "Genuit Group plc",
    "Royaume-Uni",
    "",
-   742.0
+   752.0
+  ],
+  [
+   "MCAP.ST",
+   "MedCap AB (publ)",
+   "Suède",
+   "",
+   750.0
   ],
   [
    "LOGI-B.ST",
    "Logistea AB",
    "Suède",
    "",
-   740.0
+   745.0
   ],
   [
    "ENDUR.OL",
    "ENDÚR ASA",
    "Norvège",
    "",
-   726.0
+   741.0
   ],
   [
    "PLAZ-B.ST",
    "Platzer Fastigheter Holding AB (publ)",
    "Suède",
    "",
-   718.0
+   728.0
   ],
   [
    "TTALO.HE",
    "Terveystalo Oyj",
    "Finlande",
    "",
-   710.0
-  ],
-  [
-   "HANZA.ST",
-   "HANZA AB",
-   "Suède",
-   "",
-   706.0
+   712.0
   ],
   [
    "ANOD-B.ST",
    "Addnode Group Aktiebolag (publ)",
    "Suède",
    "",
-   700.0
+   703.0
   ],
   [
    "HARVIA.HE",
    "Harvia Oyj",
    "Finlande",
    "",
-   685.0
+   702.0
   ],
   [
-   "GUBRA.CO",
-   "Gubra A/S",
-   "Danemark",
+   "HANZA.ST",
+   "HANZA AB",
+   "Suède",
    "",
-   676.0
+   697.0
   ],
   [
    "ENGCON-B.ST",
    "engcon AB",
    "Suède",
    "",
-   674.0
+   676.0
+  ],
+  [
+   "HFD.L",
+   "HALFORDS GROUP PLC",
+   "Royaume-Uni",
+   "",
+   673.0
+  ],
+  [
+   "GUBRA.CO",
+   "Gubra A/S",
+   "Danemark",
+   "",
+   669.0
+  ],
+  [
+   "XFAB.PA",
+   "X-Fab Silicon Foundries",
+   "Belgique",
+   "",
+   666.0
   ],
   [
    "ATG.L",
@@ -9563,46 +9577,53 @@
    664.0
   ],
   [
-   "XFAB.PA",
-   "X-Fab Silicon Foundries",
-   "Belgique",
-   "",
-   662.0
-  ],
-  [
-   "HFD.L",
-   "HALFORDS GROUP PLC",
-   "Royaume-Uni",
-   "",
-   660.0
-  ],
-  [
    "SVEAF-B.ST",
    "Sveafastigheter AB (publ)",
    "Suède",
    "",
-   651.0
+   653.0
   ],
   [
    "LBIRD.PA",
    "LUMIBIRD",
    "France",
    "",
-   624.0
-  ],
-  [
-   "BMY.L",
-   "BLOOMSBURY PUBLISHING PLC",
-   "Royaume-Uni",
-   "",
-   620.0
+   623.0
   ],
   [
    "SVOL-B.ST",
    "Svolder Aktiebolag",
    "Suède",
    "",
-   604.0
+   619.0
+  ],
+  [
+   "BMY.L",
+   "BLOOMSBURY PUBLISHING PLC",
+   "Royaume-Uni",
+   "",
+   616.0
+  ],
+  [
+   "ZAP.OL",
+   "ZAPTEC ASA",
+   "Norvège",
+   "",
+   614.0
+  ],
+  [
+   "JSG.L",
+   "JOHNSON SERVICE GROUP PLC",
+   "Royaume-Uni",
+   "",
+   605.0
+  ],
+  [
+   "THG.L",
+   "THG PLC",
+   "Royaume-Uni",
+   "",
+   602.0
   ],
   [
    "AT.L",
@@ -9612,151 +9633,130 @@
    597.0
   ],
   [
-   "FAST.AS",
-   "Fastned B.V.",
-   "Pays-Bas",
-   "",
-   597.0
-  ],
-  [
-   "ASC.L",
-   "ASOS PLC",
-   "Royaume-Uni",
-   "",
-   594.0
-  ],
-  [
-   "YIT.HE",
-   "YIT Oyj",
-   "Finlande",
-   "",
-   594.0
-  ],
-  [
-   "ZAP.OL",
-   "ZAPTEC ASA",
-   "Norvège",
-   "",
-   591.0
-  ],
-  [
-   "JSG.L",
-   "JOHNSON SERVICE GROUP PLC",
-   "Royaume-Uni",
-   "",
-   590.0
-  ],
-  [
    "OXB.L",
    "OXFORD BIOMEDICA PLC",
    "Royaume-Uni",
    "",
-   589.0
-  ],
-  [
-   "ALFA.L",
-   "ALFA FINANCIAL SOFTWARE HOLDINGS PLC",
-   "Royaume-Uni",
-   "",
-   588.0
-  ],
-  [
-   "THG.L",
-   "THG PLC",
-   "Royaume-Uni",
-   "",
-   587.0
-  ],
-  [
-   "WIX.L",
-   "WICKES GROUP PLC",
-   "Royaume-Uni",
-   "",
-   584.0
+   597.0
   ],
   [
    "WKP.L",
    "WORKSPACE GROUP PLC",
    "Royaume-Uni",
    "",
-   579.0
+   593.0
+  ],
+  [
+   "ALFA.L",
+   "ALFA FINANCIAL SOFTWARE HOLDINGS PLC",
+   "Royaume-Uni",
+   "",
+   592.0
+  ],
+  [
+   "ASC.L",
+   "ASOS PLC",
+   "Royaume-Uni",
+   "",
+   590.0
+  ],
+  [
+   "FAST.AS",
+   "Fastned B.V.",
+   "Pays-Bas",
+   "",
+   588.0
+  ],
+  [
+   "WIX.L",
+   "WICKES GROUP PLC",
+   "Royaume-Uni",
+   "",
+   587.0
   ],
   [
    "KID.OL",
    "KID ASA",
    "Norvège",
    "",
-   575.0
+   583.0
+  ],
+  [
+   "YIT.HE",
+   "YIT Oyj",
+   "Finlande",
+   "",
+   582.0
   ],
   [
    "FSG.L",
    "FORESIGHT GROUP HOLDINGS LIMITED",
    "Royaume-Uni",
    "",
-   558.0
-  ],
-  [
-   "XVIVO.ST",
-   "Xvivo Perfusion Aktiebolag",
-   "Suède",
-   "",
-   557.0
+   568.0
   ],
   [
    "RVRC.ST",
    "RVRC Holding AB",
    "Suède",
    "",
-   549.0
+   551.0
   ],
   [
    "TBTG.L",
    "THE BEAUTY TECH GROUP PLC",
    "Royaume-Uni",
    "",
-   548.0
+   546.0
   ],
   [
-   "GNFT.PA",
-   "SA GENFIT",
-   "France",
+   "XVIVO.ST",
+   "Xvivo Perfusion Aktiebolag",
+   "Suède",
    "",
-   539.0
+   545.0
   ],
   [
    "SBRE.L",
    "SABRE INSURANCE GROUP PLC",
    "Royaume-Uni",
    "",
-   516.0
+   526.0
   ],
   [
    "AO.L",
    "AO WORLD PLC",
    "Royaume-Uni",
    "",
-   507.0
-  ],
-  [
-   "TTG.L",
-   "TT ELECTRONICS PLC",
-   "Royaume-Uni",
-   "",
-   504.0
-  ],
-  [
-   "GKP.L",
-   "GULF KEYSTONE PETROLEUM LIMITED",
-   "Royaume-Uni",
-   "",
-   502.0
+   510.0
   ],
   [
    "BOWL.L",
    "HOLLYWOOD BOWL GROUP PLC",
    "Royaume-Uni",
    "",
-   501.0
+   508.0
+  ],
+  [
+   "GKP.L",
+   "GULF KEYSTONE PETROLEUM LIMITED",
+   "Royaume-Uni",
+   "",
+   508.0
+  ],
+  [
+   "TTG.L",
+   "TT ELECTRONICS PLC",
+   "Royaume-Uni",
+   "",
+   508.0
+  ],
+  [
+   "GNFT.PA",
+   "SA GENFIT",
+   "France",
+   "",
+   505.0
   ],
   [
    "ENC.MC",
@@ -9766,165 +9766,158 @@
    500.0
   ],
   [
-   "MSLH.L",
-   "MARSHALLS PLC",
-   "Royaume-Uni",
+   "RAY-B.ST",
+   "RaySearch Laboratories AB (publ)",
+   "Suède",
    "",
-   482.0
+   494.0
   ],
   [
    "ENQ.L",
    "ENQUEST PLC",
    "Royaume-Uni",
    "",
-   480.0
+   482.0
   ],
   [
-   "ACAST.ST",
-   "Acast AB (publ)",
-   "Suède",
-   "",
-   478.0
-  ],
-  [
-   "RAY-B.ST",
-   "RaySearch Laboratories AB (publ)",
-   "Suède",
-   "",
-   477.0
-  ],
-  [
-   "SMWH.L",
-   "WH SMITH PLC",
+   "MSLH.L",
+   "MARSHALLS PLC",
    "Royaume-Uni",
    "",
-   476.0
+   477.0
   ],
   [
    "STEM.L",
    "STHREE PLC",
    "Royaume-Uni",
    "",
-   472.0
+   475.0
   ],
   [
-   "MN.MI",
-   "ARNOLDO MONDADORI EDITORE SPA",
-   "Italie",
+   "ACAST.ST",
+   "Acast AB (publ)",
+   "Suède",
    "",
-   449.0
+   474.0
+  ],
+  [
+   "SMWH.L",
+   "WH SMITH PLC",
+   "Royaume-Uni",
+   "",
+   474.0
   ],
   [
    "RNK.L",
    "THE RANK GROUP PLC",
    "Royaume-Uni",
    "",
-   448.0
-  ],
-  [
-   "BUFAB.ST",
-   "Bufab AB (publ)",
-   "Suède",
-   "",
-   444.0
+   456.0
   ],
   [
    "ATO.PA",
    "ATOS SE",
    "France",
    "",
-   443.0
+   451.0
   ],
   [
    "PAY.L",
    "PAYPOINT PLC",
    "Royaume-Uni",
    "",
-   438.0
+   448.0
+  ],
+  [
+   "MN.MI",
+   "ARNOLDO MONDADORI EDITORE SPA",
+   "Italie",
+   "",
+   442.0
+  ],
+  [
+   "BUFAB.ST",
+   "Bufab AB (publ)",
+   "Suède",
+   "",
+   440.0
   ],
   [
    "ENITY.ST",
    "Enity Holding AB (publ)",
    "Suède",
    "",
-   391.0
+   393.0
   ],
   [
    "HEM.ST",
    "Hemnet Group AB (publ)",
    "Suède",
    "",
-   388.0
-  ],
-  [
-   "HUNT.OL",
-   "HUNTER GROUP ASA",
-   "Norvège",
-   "",
-   385.0
-  ],
-  [
-   "EGTX.ST",
-   "Egetis Therapeutics AB (publ)",
-   "Suède",
-   "",
-   383.0
-  ],
-  [
-   "MARS.L",
-   "MARSTON'S PLC",
-   "Royaume-Uni",
-   "",
-   373.0
+   392.0
   ],
   [
    "OVZON.ST",
    "Ovzon AB (publ)",
    "Suède",
    "",
-   371.0
+   387.0
+  ],
+  [
+   "EGTX.ST",
+   "Egetis Therapeutics AB (publ)",
+   "Suède",
+   "",
+   378.0
+  ],
+  [
+   "MARS.L",
+   "MARSTON'S PLC",
+   "Royaume-Uni",
+   "",
+   375.0
+  ],
+  [
+   "HUNT.OL",
+   "HUNTER GROUP ASA",
+   "Norvège",
+   "",
+   367.0
   ],
   [
    "FORT.L",
    "FORTERRA PLC",
    "Royaume-Uni",
    "",
-   362.0
-  ],
-  [
-   "PRTC.L",
-   "PURETECH HEALTH PLC",
-   "Royaume-Uni",
-   "",
-   360.0
+   358.0
   ],
   [
    "BMAX.ST",
    "Byggmax Group AB",
    "Suède",
    "",
-   347.0
+   350.0
   ],
   [
    "SIVE.ST",
    "Sivers Semiconductors AB",
    "Suède",
    "",
-   342.0
-  ],
-  [
-   "LUCE.L",
-   "LUCECO PLC",
-   "Royaume-Uni",
-   "",
-   339.0
+   337.0
   ],
   [
    "CARD.L",
    "CARD FACTORY PLC",
    "Royaume-Uni",
    "",
-   328.0
+   330.0
+  ],
+  [
+   "LUCE.L",
+   "LUCECO PLC",
+   "Royaume-Uni",
+   "",
+   330.0
   ],
   [
    "MCG.L",
@@ -9938,28 +9931,28 @@
    "IBSTOCK PLC",
    "Royaume-Uni",
    "",
-   314.0
+   315.0
   ],
   [
    "SFOR.L",
    "S4 CAPITAL PLC",
    "Royaume-Uni",
    "",
-   297.0
+   299.0
   ],
   [
    "STB.L",
    "SECURE TRUST BANK PUBLIC LIMITED COMPANY",
    "Royaume-Uni",
    "",
-   296.0
+   298.0
   ],
   [
    "PRT.MI",
    "ESPRINET S.P.A.",
    "Italie",
    "",
-   286.0
+   287.0
   ]
  ],
  "alertes": [
@@ -11548,12 +11541,6 @@
    ]
   ],
   [
-   "PRTC.L",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "PTEC.L",
    [
     "dette lue par composantes : à vérifier"
@@ -11672,11 +11659,11 @@
   "Recherche Yahoo : 0 sociétés cherchées, 0 trouvées (0 s) ; 0 reportées au prochain passage",
   "Rapports à lire : 4800 (4800 déjà en cache, 0 à télécharger)",
   "Rapports illisibles ou non téléchargés : 32",
-  "Téléchargés : 0 ; reportés au prochain passage (temps écoulé) : 0 (277 s)",
+  "Téléchargés : 0 ; reportés au prochain passage (temps écoulé) : 0 (425 s)",
   "Sociétés avec au moins 2 exercices lisibles : 1900",
   "Cours trouvés : 1891 sur 1900",
-  "Fiches Yahoo lues : 800",
-  "Univers (capitalisation ≥ 300 M$) : 814 sociétés",
+  "Fiches Yahoo lues : 727",
+  "Univers (capitalisation ≥ 300 M$) : 813 sociétés",
   "BGEO.L : pas de taux BCE pour GBP -> GEL",
   "SEPL.L : pas de taux BCE pour GBP -> NGN"
  ]
