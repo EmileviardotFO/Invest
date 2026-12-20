@@ -4,17 +4,11 @@
  "file": {
   "total": 1090,
   "todo": 932,
-  "en_cours": 3,
-  "fait": 155,
+  "en_cours": 2,
+  "fait": 156,
   "maj_file": "2026-12-19"
  },
  "en_cours": [
-  {
-   "symbol": "DLN.L",
-   "name": "Derwent London",
-   "type": "rapide",
-   "started": "2026-12-20"
-  },
   {
    "symbol": "IP.MI",
    "name": "Interpump",
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 26,
-  "rapide": 129
+  "rapide": 130
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 10.7
+  "rapide": 10.9
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1038,9 +1032,9 @@
   {
    "date": "2026-12-20",
    "complete": 1,
-   "rapide": 3,
+   "rapide": 4,
    "cumul_complete": 26,
-   "cumul_rapide": 129
+   "cumul_rapide": 130
   }
  ],
  "secteurs": {
@@ -1070,7 +1064,7 @@
    "complete_fait": 6
   },
   "immobilier": {
-   "fait": 8,
+   "fait": 9,
    "todo": 36,
    "complete_fait": 1
   },
@@ -1518,7 +1512,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 139,
+  "pas encore contrôlée": 140,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2197,6 +2191,11 @@
   {
    "symbole": "WPP.L",
    "date": "2026-12-19",
+   "type": "rapide"
+  },
+  {
+   "symbole": "DLN.L",
+   "date": "2026-12-20",
    "type": "rapide"
   },
   {
