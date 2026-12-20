@@ -8,7 +8,7 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-20 08:19 UTC.
+Généré le 2026-12-20 21:26 UTC.
 
 ## Objectif
 
@@ -40,20 +40,21 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 
 | Secteur | Faites | dont complètes | À faire |
 |---|---|---|---|
-| finance | 21 | 6 | 93 |
-| electrification | 19 | 4 | 123 |
-| logiciels | 18 | 6 | 59 |
-| luxe | 15 | 2 | 119 |
-| sante | 14 | 2 | 77 |
-| tech | 12 | 2 | 59 |
-| services-publics | 11 | 2 | 55 |
-| energie | 10 | 1 | 69 |
-| immobilier | 10 | 2 | 36 |
-| mines | 10 | 0 | 84 |
-| telecoms-medias | 10 | 0 | 62 |
-| defense | 9 | 0 | 34 |
-| alimentation | 6 | 0 | 66 |
+| finance | 21 | 6 | 122 |
+| electrification | 19 | 4 | 152 |
+| logiciels | 18 | 6 | 72 |
+| luxe | 15 | 2 | 151 |
+| sante | 14 | 2 | 105 |
+| tech | 12 | 2 | 89 |
+| services-publics | 11 | 2 | 64 |
+| energie | 10 | 1 | 91 |
+| immobilier | 10 | 2 | 44 |
+| mines | 10 | 0 | 116 |
+| telecoms-medias | 10 | 0 | 66 |
+| defense | 9 | 0 | 41 |
+| alimentation | 6 | 0 | 74 |
 
 ## Revues du dimanche
 
 - [2026-12-13](https://github.com/EmileviardotFO/Invest/blob/main/data/revues/2026-12-13.md) — dans le coffre : [[2026-12-13 Revue]]
+- [2026-12-20](https://github.com/EmileviardotFO/Invest/blob/main/data/revues/2026-12-20.md) — dans le coffre : [[2026-12-20 Revue]]
