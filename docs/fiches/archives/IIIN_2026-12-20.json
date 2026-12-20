@@ -1,0 +1,294 @@
+{
+ "tk": "IIIN",
+ "name": "Insteel Industries, Inc.",
+ "place": "NYSE",
+ "cur": "USD",
+ "type": "rapide",
+ "cours": 23.86,
+ "verdict": "à surveiller — petite capitalisation. Premier fabricant américain d'armatures en fil d'acier pour béton, sans dette, mais pris en ciseau : l'acier, le gazole et les salaires montent plus vite que ses prix. La marge brute est tombée à 10 % contre 14,4 % un an plus tôt. Le PER de 16 repose sur un bénéfice un quart sous la moyenne de onze ans : creux de cycle probable, retournement pas encore visible",
+ "eliminatoires": "Aucun critère déclenché. Aucune dette, ligne de 100 M$ non utilisée, 37,5 M$ de trésorerie au 2026-10-03, dont environ 20 M$ distribués le 11 décembre. Les 24 prochains mois sont financés.",
+ "structurel": "Plutôt passager : les volumes progressent (+10,6 % au trimestre, une semaine de plus aidant) et la marge suit l'écart entre prix de vente et prix du fil. Une part peut durer : les droits de 50 % sur l'acier renchérissent la matière première et ne protègent presque plus le toron de précontrainte, selon la direction.",
+ "these": "Un métier simple et cyclique, tenu sans dette par une direction prudente. Acheté en bas de cycle, il a déjà très bien payé (bénéfice ×20 de 2019 à 2022). Mais rien ne montre encore que les prix rattrapent les coûts.",
+ "histoire": "Société de Mount Airy (Caroline du Nord), dirigée par H. O. Woltz III, issu de la famille fondatrice (à relire). Deux produits : treillis soudé (424,5 M$ en 2025) et toron de précontrainte (223,2 M$). Exercice décalé, clos le samedi le plus proche du 30 septembre ; 53 semaines en 2026.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Premier fabricant américain d'armatures en fil pour le béton",
+    "Aucun client au-dessus de 10 % des ventes (exercice 2025)"
+   ],
+   "contre": [
+    "Ne produit pas son acier : 27 % du fil était importé en 2025",
+    "85 % des ventes liées à la construction non résidentielle"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Taille et réseau d'usines sur un produit lourd et coûteux à transporter",
+    "Treillis structurel sur mesure : la clientèle s'élargit"
+   ],
+   "contre": [
+    "Nucor et d'autres concurrents fabriquent leur propre acier",
+    "Sept hausses de prix depuis décembre 2025, et la marge baisse quand même"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2,
+   "conf": "élevée",
+   "pour": [
+    "Peu d'investissement : 1,6 % des ventes en 2026"
+   ],
+   "contre": [
+    "Aucun revenu récurrent, pas de carnet notable",
+    "Marge brute entre 6 et 24 % selon l'année"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Aucune dette, 380 M$ de fonds propres",
+    "Comptes simples, auditeur Grant Thornton depuis 2002, opinion sans réserve en 2025",
+    "Nombre d'actions stable"
+   ],
+   "contre": [
+    "Stocks en hausse : 150,8 M$ contre 137,8",
+    "Engagements de retraite de 12 M$ sans actifs en face"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "1,2 fois les fonds propres",
+    "11,7 fois le bénéfice moyen de onze ans",
+    "VE / EBIT de 11,9 contre 17,9 pour le maillon"
+   ],
+   "contre": [
+    "PER de 15,8, dans la moyenne du maillon (16,1)",
+    "Investissements prévus de 30 M$ en 2027 contre 11,8 : cash-flow libre sous pression"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Espérance d'environ 11 % à 12 mois, asymétrie de 1,59"
+   ],
+   "contre": [
+    "Environ 6 % par an à cinq ans",
+    "La direction annonce un premier trimestre encore difficile"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "23,86 $",
+   "Clôture du 2026-12-18 (étage 1). Après détachement du dividende exceptionnel de 1 $."
+  ],
+  [
+   "Capitalisation",
+   "462 M$ ; 432 M€ : petite capitalisation",
+   "23,86 × 19,36 M d'actions (page de garde). 1 € = 1,0704 $."
+  ],
+  [
+   "PER",
+   "15,8",
+   "23,86 / 1,51 $ de bénéfice dilué, exercice clos le 2026-10-03."
+  ],
+  [
+   "PER sur bénéfice moyen",
+   "11,7",
+   "462 / 39,5 M$ : moyenne des exercices 2016 à 2026."
+  ],
+  [
+   "Valeur d'entreprise",
+   "≈ 447 M$",
+   "462 − 17,5 de trésorerie après les 1,03 $ par action versés le 11 décembre + 2 de loyers."
+  ],
+  [
+   "VE / EBIT",
+   "11,9",
+   "447 / 37,5 M$ : marge brute 75,7 − frais 37,4 − restructuration 0,8, calcul fait sur le communiqué."
+  ],
+  [
+   "VE / EBITDA",
+   "≈ 8,0",
+   "EBIT + 18,4 M$ d'amortissements (exercice 2025, 2026 non relevé)."
+  ],
+  [
+   "Cash-flow libre",
+   "24,8 M$ ; 5,4 %",
+   "36,6 − 11,8."
+  ],
+  [
+   "Conversion en cash",
+   "84 %",
+   "24,8 / 29,5."
+  ],
+  [
+   "Cours / fonds propres",
+   "1,22",
+   "462 / 379,6, avant le dividende exceptionnel."
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "7,8 %",
+   "29,5 / 379,6."
+  ],
+  [
+   "Marge brute",
+   "10,2 % contre 14,4 % en moyenne depuis 2016",
+   "75,7 / 739,5 ; moyenne simple des onze exercices."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 16,1 ; VE / EBIT 17,9 ; cash-flow 5,2 %",
+   "data/sectors.json, acier et aluminium. Aucune valeur du maillon notée en passe rapide ; Century Aluminum 46 / 67 en complète, métier différent."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 11,1 %",
+   "Scénarios pondérés, dividende de 0,62 $ compris (hypothèse)."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 6,2 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "1,59",
+   "42,5 % contre −26,7 %."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Les prix rattrapent les coûts, marge de 15 % : 2,40 $ × 14 → environ 34 $ (+42 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Marge de 12 % au second semestre : 1,80 $ × 15 → environ 27 $ (+13 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Marge sous 9 %, chantiers retardés : 1,10 $ × 16 → environ 17,50 $ (−27 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Infrastructures et centres de données : 3,20 $ × 13 → environ 42 $ (+15 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Bénéfice de milieu de cycle : 2,20 $ × 14 → environ 31 $ (+8 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Importations et récession du bâtiment : 1,30 $ × 14 → environ 18 $ (−4 %/an, dividendes compris)."
+  }
+ ],
+ "risques": [
+  "Marge : coût du fil, du gazole et du travail plus rapide que les prix.",
+  "Politique commerciale : droits à 50 % sur l'acier, déficit américain de fil d'environ 1,3 million de tonnes.",
+  "Construction non résidentielle en recul hors centres de données.",
+  "Nouvelle ligne de 20 M$ sans engagement ferme de clients.",
+  "Titre peu échangé : environ 4 M$ par jour."
+ ],
+ "changer": "Plus positif : marge brute au-dessus de 13 % deux trimestres de suite ; économies de la fermeture d'Upper Sandusky chiffrées ; stocks en baisse. Plus négatif : marge sous 9 % au premier trimestre ; volumes en baisse ; dette pour financer la nouvelle ligne.",
+ "faits": [
+  {
+   "d": "2026-04-16",
+   "t": "2e trimestre décevant : titre autour de −20 % en séance."
+  },
+  {
+   "d": "2026-10-22",
+   "t": "Exercice 2026 : ventes 739,5 M$ (+14,2 %), bénéfice 29,5 M$ (−28 %), marge brute de 10,0 % au 4e trimestre ; titre d'environ −8 % le lendemain."
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Dividende exceptionnel de 1 $ et ordinaire de 0,03 $ versés."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Résultats du 1er trimestre (mi-janvier, à confirmer)"
+  }
+ ],
+ "niveaux": "23,86 $ ; plus haut de 52 semaines 38,11 ; 30,39 $ avant les résultats d'octobre. Repères : fonds propres d'environ 18,6 $ par action après dividende ; 15 fois le bénéfice moyen = 30,6 $.",
+ "dividende": "0,12 $ par an, plus 1 $ exceptionnel en 2025 et 2026 : 1,12 $ au total, 4,7 % du cours, mais 74 % du bénéfice 2026. L'exceptionnel n'est pas garanti.",
+ "acces": "NYSE, en dollars, ISIN US45774W1080. Hors PEA. Retenue américaine de 15 % avec le formulaire W-8BEN. Cotée aussi à Francfort ; disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "prix du fil d'acier": -2,
+  "construction non résidentielle américaine": 2,
+  "centres de données": 1,
+  "infrastructures publiques": 1,
+  "droits de douane": -1,
+  "énergie et transport": -1,
+  "taux d'intérêt": -1
+ },
+ "liens": [
+  [
+   "NUE",
+   "concurrent intégré (Nucor)"
+  ],
+  [
+   "CMC",
+   "pair (armatures)"
+  ],
+  [
+   "CENX",
+   "valeur notée du maillon"
+  ]
+ ],
+ "averifier": [
+  "Rapport annuel 2026 (10-K) non lu : page accessible incomplète ; clients, produits et auditeur datent de l'exercice 2025",
+  "Actionnaire de contrôle : aucun repéré, part du dirigeant non relevée",
+  "Amortissements 2026",
+  "Cause de la baisse de novembre et décembre, au-delà du dividende détaché",
+  "Retard de dépôt ou émission d'actions : aucun repéré",
+  "Trade Republic"
+ ],
+ "sources": [
+  "Insteel, résultats de l'exercice 2026 (SEC, 2026-10-22)",
+  "Insteel, transcription de la conférence (TradingKey, 2026-10-22)",
+  "Insteel, rapport annuel 2025 (10-K, octobre 2025)",
+  "Insteel, dividendes (2026-11-09)",
+  "The Motley Fool (2026-04-16) pour la séance d'avril ; Finviz (octobre 2026)",
+  "Étage 1 (SEC) ; data/sectors.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 3×16 + 2×16 + 4,5×12) / 56 = 61 ; potentiel = 20 × 3 ; valorisation = 20 × 3.5. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Couche « mines-matériaux » non appliquée : transformateur d'acier, sans mine ni fonderie. Pas de promotion (qualité sous 70). Contrôles de petite capitalisation faits ou listés dans « à vérifier ». Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-20",
+ "notes": {
+  "q": 61,
+  "p": 60,
+  "v": 70,
+  "conf": "moyenne"
+ }
+}
