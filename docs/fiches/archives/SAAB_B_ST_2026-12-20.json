@@ -1,0 +1,294 @@
+{
+ "tk": "SAAB-B.ST",
+ "name": "Saab AB",
+ "place": "Nasdaq Stockholm",
+ "cur": "SEK",
+ "type": "rapide",
+ "cours": 710.9,
+ "verdict": "attendre — exécution remarquable (ventes +30,6 % au trimestre, carnet de 364 MdSEK, près de quatre ans d'activité), mais le cours le sait : 51 fois le bénéfice des douze derniers mois, 38 fois le résultat d'exploitation, contre 30 et 23,5 pour la défense européenne. Même une bonne trajectoire laisse peu de rendement à ce prix",
+ "eliminatoires": "Aucun critère déclenché. Trésorerie nette de 8,7 MdSEK au 2026-09-30, ligne de 6 MdSEK non utilisée.",
+ "structurel": "Structurel : le réarmement européen remplit le carnet pour des années et les capacités doublent. Le risque n'est pas l'activité mais le multiple, passé de 30 à 51 fois le bénéfice en deux ans.",
+ "these": "Un des rares groupes européens à savoir faire un avion de combat, un sous-marin et un radar. La croissance est visible jusqu'à la fin de la décennie. Elle est aussi payée d'avance.",
+ "histoire": "Société suédoise fondée en 1937 pour équiper l'armée de l'air. Sans lien actuel avec les voitures Saab, séparées en 1990 (à relire). La famille Wallenberg, par Investor AB, en est l'actionnaire de référence (part à relire). Action divisée par quatre en 2024. Directeur général : Micael Johansson.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Fournisseur souverain de la Suède, aujourd'hui dans l'Otan",
+    "Avions, radars, sous-marins, missiles : gamme rare pour cette taille",
+    "76 % du carnet hors de Suède (juin 2026)"
+   ],
+   "contre": [
+    "Réacteur du Gripen d'origine américaine : exportations soumises à Washington (à relire)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "GlobalEye et Gripen gagnent des contrats face à de plus gros",
+    "Missiles et munitions : 19 % de marge au premier semestre"
+   ],
+   "contre": [
+    "Avions : 6 % de marge seulement",
+    "Le F-35 reste le choix dominant en Europe"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Carnet de 364 MdSEK, 3,9 années de ventes",
+    "Trois fois plus de commandes que de ventes au trimestre"
+   ],
+   "contre": [
+    "L'État suédois fait 32 % des ventes",
+    "Grosses commandes irrégulières, acomptes qui gonflent le cash"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4.5,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie nette doublée depuis janvier : 8,7 MdSEK",
+    "Retraites presque entièrement couvertes"
+   ],
+   "contre": [
+    "14,5 MdSEK de dettes brutes, loyers compris",
+    "Investissements en hausse de moitié : 3,9 MdSEK au semestre"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 1.5,
+   "conf": "élevée",
+   "pour": [
+    "Croissance très supérieure au maillon"
+   ],
+   "contre": [
+    "PER de 51 contre 29,8 pour le maillon européen",
+    "VE / EBIT de 38 contre 23,5",
+    "Cash-flow libre de 1,1 % (2025)"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 1.5,
+   "conf": "faible",
+   "pour": [
+    "Carnet qui protège le chiffre d'affaires"
+   ],
+   "contre": [
+    "Espérance négative à 12 mois et à cinq ans",
+    "Asymétrie de 0,62"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "710,9 SEK",
+   "Clôture du 2026-12-18 (docs/charts/SAAB_B_ST.json)."
+  ],
+  [
+   "Capitalisation",
+   "382,9 MdSEK ; ≈ 33,9 Md€",
+   "710,9 × 538,65 M d'actions hors autodétention (2026-06-30). Change de l'étage 1."
+  ],
+  [
+   "Valeur d'entreprise",
+   "374,2 MdSEK",
+   "382,9 − 8,7 de trésorerie nette (2026-09-30)."
+  ],
+  [
+   "PER",
+   "51,0 sur douze mois ; 60,8 sur 2025",
+   "11,70 + 9,18 − 6,94 = 13,94 SEK dilué ; neuf mois = 1er semestre + 3e trimestre."
+  ],
+  [
+   "VE / EBIT",
+   "37,7",
+   "374 247 / (8 066 + 6 659 − 4 805 = 9 920 MSEK)."
+  ],
+  [
+   "Marge d'exploitation",
+   "10,2 % sur neuf mois",
+   "6 659 / 65 170."
+  ],
+  [
+   "Cash-flow libre",
+   "4 206 MSEK en 2025 ; 1,1 %",
+   "Définition de la société. L'étage 1 affiche 5 993, autre définition. Neuf mois 2026 : 5 053."
+  ],
+  [
+   "Conversion en cash 2025",
+   "67 %",
+   "4 206 / 6 314."
+  ],
+  [
+   "Carnet / ventes",
+   "3,9 ans",
+   "364,2 / 92,7 MdSEK sur douze mois (ventes de neuf mois 2025 reconstituées)."
+  ],
+  [
+   "Part de l'État suédois",
+   "32 %",
+   "14 186 / 44 617 au premier semestre."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 6,9 %/an à l'infini",
+   "8 % − 1,1 %."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 29,8 ; VE / EBIT 23,5 ; cash-flow 4,0 %",
+   "data/sectors.json, Europe. Notés en rapide : Howmet 85 / 40, General Dynamics 78 / 50, Northrop 77 / 60."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ −5,7 %",
+   "Scénarios pondérés, dividende de 2,40 SEK compris."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ −1,7 %/an",
+   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "0,62",
+   "26,6 % contre −42,9 %."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Nouvelles commandes géantes, marge en hausse : 18 SEK × 50 → environ 900 SEK (+27 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Ventes +20 %, multiple qui se tasse : 17 SEK × 42 → environ 714 SEK (stable)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Cessez-le-feu durable, secteur dégonflé : 14,5 SEK × 28 → environ 406 SEK (−43 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Bénéfice ×2,4 : 34 SEK × 32 → environ 1 088 SEK (+9 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Bénéfice doublé : 28 SEK × 26 → environ 728 SEK (+1 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Budgets plafonnés, retards de livraison : 18 SEK × 17 → environ 306 SEK (−15 %/an, dividendes compris)."
+  }
+ ],
+ "risques": [
+  "Multiple : revenir à celui du maillon coûte 40 % sans mauvaise nouvelle (perte durable possible).",
+  "Montée en cadence : de 15 à 25 ou 30 avions par an.",
+  "Contrats ukrainiens : financement et calendrier politiques.",
+  "Contrats à prix fixe et sous-marins : dépassements de coûts.",
+  "Couronne suédoise forte."
+ ],
+ "changer": "Plus positif : cours sous 30 fois le bénéfice ; marge au-dessus de 12 % ; objectifs relevés au-delà de 2027. Plus négatif : marge des avions sous 5 % ; commande ukrainienne annulée ; carnet en baisse deux trimestres de suite.",
+ "faits": [
+  {
+   "d": "2026-02-05",
+   "t": "Exercice 2025 : objectif de croissance porté à environ 22 % par an sur 2023-2027 ; pas d'objectif propre à 2026."
+  },
+  {
+   "d": "2026-10-23",
+   "t": "3e trimestre : commandes 65,8 MdSEK, dont 24,6 pour des Gripen destinés à l'Ukraine ; résultat d'exploitation +42 %."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Accord avec le Brésil sur 16 Gripen supplémentaires, 2,2 Md$ (Zonebourse, titre seul lu)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02-05",
+   "t": "Résultats 2026 (date indiquée par Yahoo, à confirmer)"
+  }
+ ],
+ "niveaux": "710,9 SEK ; plus haut de 52 semaines 731,2. Repères sur 13,94 SEK : 25 fois = 349 ; 30 fois = 418 ; 40 fois = 558.",
+ "dividende": "2,40 SEK au titre de 2025, en deux versements ; 0,3 % du cours, 21 % du bénéfice.",
+ "acces": "Stockholm, en couronnes. Société suédoise : éligible au PEA en principe, à confirmer auprès du teneur de compte. Retenue suédoise de 30 %, ramenée à 15 % par la convention. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "budgets de défense européens": 2,
+  "guerre en Ukraine": 2,
+  "taux d'intérêt": -1,
+  "couronne suédoise": -1,
+  "montée en cadence": 1,
+  "relations avec les États-Unis": -1
+ },
+ "liens": [
+  [
+   "ERJ",
+   "partenaire (Embraer, Gripen au Brésil)"
+  ],
+  [
+   "HO.PA",
+   "concurrent (radars)"
+  ],
+  [
+   "LDO.MI",
+   "concurrent"
+  ],
+  [
+   "BA.L",
+   "concurrent"
+  ],
+  [
+   "GE",
+   "fournisseur (réacteur du Gripen)"
+  ]
+ ],
+ "averifier": [
+  "Rapport complet du 3e trimestre : page accessible incomplète ; chiffres de neuf mois pris chez Quartr et recoupés avec les trimestres",
+  "Nature du contrat brésilien : accord ou commande ferme",
+  "Part d'Investor AB et droits de vote",
+  "Nombre d'actions après septembre",
+  "PEA et Trade Republic"
+ ],
+ "sources": [
+  "Saab, résultats du 3e trimestre 2026 (2026-10-23, Cision)",
+  "Saab, rapport du 1er semestre 2026",
+  "Saab, résultats 2025 (2026-02-05)",
+  "Quartr, synthèse du 3e trimestre 2026",
+  "Zonebourse (2026-12-18) pour le Brésil",
+  "Étage 1 Europe ; data/sectors.json ; docs/charts/SAAB_B_ST.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4,5×12 + 4×16 + 4×16 + 4,5×12) / 56 = 84 ; potentiel = 20 × 1.5 ; valorisation = 20 × 1.5. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche « défense » : méthode générale, avec le carnet. Pas de promotion (valorisation de 30). Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-20",
+ "notes": {
+  "q": 84,
+  "p": 30,
+  "v": 30,
+  "conf": "moyenne"
+ }
+}
