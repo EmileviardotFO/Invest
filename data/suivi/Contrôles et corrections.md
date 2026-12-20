@@ -8,7 +8,7 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-19 05:08 UTC.
+Généré le 2026-12-20 01:23 UTC.
 
 Brief du double contrôle (relecture indépendante, à la source, des analyses de la semaine ; tous les dimanches à 07 h 23 depuis le 14/12/2026, quotidien avant).
 
@@ -215,7 +215,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - LITE — rapide, analyse du 2026-12-17
 - MGEE — rapide, analyse du 2026-12-17
 - PLX.PA — rapide, analyse du 2026-12-17
-- RMV.L — rapide, analyse du 2026-12-17
 - STOR-B.ST — rapide, analyse du 2026-12-17
 - SYENS.BR — rapide, analyse du 2026-12-17
 - ATEA.OL — rapide, analyse du 2026-12-18
@@ -246,4 +245,5 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - WALL-B.ST — rapide, analyse du 2026-12-19
 - WLY — rapide, analyse du 2026-12-19
 - WPP.L — rapide, analyse du 2026-12-19
+- RMV.L — complète, analyse du 2026-12-20
 

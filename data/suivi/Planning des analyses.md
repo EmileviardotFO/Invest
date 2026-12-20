@@ -8,22 +8,22 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-19 07:58 UTC.
+Généré le 2026-12-20 01:23 UTC.
 
-**File** : 939 à faire · 0 en cours · 151 faites (file mise à jour le 2026-12-19).
+**File** : 932 à faire · 6 en cours · 152 faites (file mise à jour le 2026-12-19).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 20/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : Rightmove (RMV.L) — internet · Royaume-Uni · source promotion
-- Rapide : Signify (LIGHT.AS) — equipement-electrique · Pays-Bas · source radar · petite capitalisation
-- Rapide : IntegraFin (IHP.L) — marches-capitaux · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Dometic (DOM.ST) — equipementiers-auto · Suède · source radar · petite capitalisation
-- Rapide : Derwent London (DLN.L) — foncieres · Royaume-Uni · source radar
-- Rapide : Interpump (IP.MI) — machines · Italie · source radar
-- Rapide : Shawbrook (SHAW.L) — banques · Royaume-Uni · source radar · petite capitalisation
+- Signify (LIGHT.AS) — rapide, commencée 2026-12-20
+- IntegraFin (IHP.L) — rapide, commencée 2026-12-20
+- Dometic (DOM.ST) — rapide, commencée 2026-12-20
+- Derwent London (DLN.L) — rapide, commencée 2026-12-20
+- Interpump (IP.MI) — rapide, commencée 2026-12-20
+- Shawbrook (SHAW.L) — rapide, commencée 2026-12-20
+
+## Nuit du 20/12/2026
 
 ### Passe de 04:47
 - **Complète** : CTP (CTPNV.AS) — foncieres · Pays-Bas · source promotion
@@ -153,4 +153,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Banijay Group N.V. (BNJ.AS) — medias · Pays-Bas · source leader
 - Rapide : Havas N.V. (HAVAS.AS) — medias · Pays-Bas · source radar · petite capitalisation
 - Rapide : LAND SECURITIES GROUP PLC (LAND.L) — foncieres · Royaume-Uni · source leader
+
+## Nuit du 27/12/2026
+
+### Passe de 01:13
+- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- Rapide : COVIVIO HOTELS (COVH.PA) — foncieres · France · source radar
+- Rapide : HMS Networks AB (HMS.ST) — composants-instruments · Suède · source leader
+- Rapide : OXFORD INSTRUMENTS PLC (OXIG.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
+- Rapide : DIGITAL REALTY TRUST, INC. (DLR) — foncieres · États-Unis · source leader
+- Rapide : Gaming & Leisure Properties, Inc. (GLPI) — foncieres · États-Unis · source radar
+- Rapide : PFIZER INC (PFE) — pharma · États-Unis · source leader
 

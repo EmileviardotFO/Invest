@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-19 07:58 UTC",
+ "genere": "2026-12-20 01:23 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1090,
-  "todo": 939,
-  "en_cours": 0,
-  "fait": 151,
+  "todo": 932,
+  "en_cours": 6,
+  "fait": 152,
   "maj_file": "2026-12-19"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-20 01:13",
-   "utc": "2026-12-20 01:13",
-   "complete": [
-    {
-     "symbol": "RMV.L",
-     "name": "Rightmove",
-     "maillon": "internet",
-     "pays": "Royaume-Uni",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-17 : qualité 83 et valorisation 70, en tête du maillon Internet noté (Alphabet 76 / 60, Reddit 69 / 70) et règle de repli remplie ; PER 19,0 contre 26,4 en médiane, marge de 66 %, cash-flow libre 5,8 % ; action collective de 1,56 Md£ (40 % de la capitalisation) et effet de l'IA à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "LIGHT.AS",
-     "name": "Signify",
-     "maillon": "equipement-electrique",
-     "pays": "Pays-Bas",
-     "source": "radar",
-     "priority": 372
-    },
-    {
-     "symbol": "IHP.L",
-     "name": "IntegraFin",
-     "maillon": "marches-capitaux",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 373
-    },
-    {
-     "symbol": "DOM.ST",
-     "name": "Dometic",
-     "maillon": "equipementiers-auto",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 403
-    },
-    {
-     "symbol": "DLN.L",
-     "name": "Derwent London",
-     "maillon": "foncieres",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 411
-    },
-    {
-     "symbol": "IP.MI",
-     "name": "Interpump",
-     "maillon": "machines",
-     "pays": "Italie",
-     "source": "radar",
-     "priority": 412
-    },
-    {
-     "symbol": "SHAW.L",
-     "name": "Shawbrook",
-     "maillon": "banques",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 413
-    }
-   ]
+   "symbol": "LIGHT.AS",
+   "name": "Signify",
+   "type": "rapide",
+   "started": "2026-12-20"
   },
+  {
+   "symbol": "IHP.L",
+   "name": "IntegraFin",
+   "type": "rapide",
+   "started": "2026-12-20"
+  },
+  {
+   "symbol": "DOM.ST",
+   "name": "Dometic",
+   "type": "rapide",
+   "started": "2026-12-20"
+  },
+  {
+   "symbol": "DLN.L",
+   "name": "Derwent London",
+   "type": "rapide",
+   "started": "2026-12-20"
+  },
+  {
+   "symbol": "IP.MI",
+   "name": "Interpump",
+   "type": "rapide",
+   "started": "2026-12-20"
+  },
+  {
+   "symbol": "SHAW.L",
+   "name": "Shawbrook",
+   "type": "rapide",
+   "started": "2026-12-20"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-20 04:47",
    "utc": "2026-12-20 04:47",
@@ -919,6 +891,71 @@
      "priority": 649
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-27 01:13",
+   "utc": "2026-12-27 01:13",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 428,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "COVH.PA",
+     "name": "COVIVIO HOTELS",
+     "maillon": "foncieres",
+     "pays": "France",
+     "source": "radar",
+     "priority": 650
+    },
+    {
+     "symbol": "HMS.ST",
+     "name": "HMS Networks AB",
+     "maillon": "composants-instruments",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 651
+    },
+    {
+     "symbol": "OXIG.L",
+     "name": "OXFORD INSTRUMENTS PLC",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 652
+    },
+    {
+     "symbol": "DLR",
+     "name": "DIGITAL REALTY TRUST, INC.",
+     "maillon": "foncieres",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 653
+    },
+    {
+     "symbol": "GLPI",
+     "name": "Gaming & Leisure Properties, Inc.",
+     "maillon": "foncieres",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 654
+    },
+    {
+     "symbol": "PFE",
+     "name": "PFIZER INC",
+     "maillon": "pharma",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 663
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,16 +964,16 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 25,
+  "complete": 26,
   "rapide": 126
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.9,
+  "rapide": 10.3
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-02",
+  "rapide": "2027-01-06"
  },
  "historique": [
   {
@@ -1015,6 +1052,13 @@
    "rapide": 12,
    "cumul_complete": 25,
    "cumul_rapide": 126
+  },
+  {
+   "date": "2026-12-20",
+   "complete": 1,
+   "rapide": 0,
+   "cumul_complete": 26,
+   "cumul_rapide": 126
   }
  ],
  "secteurs": {
@@ -1030,7 +1074,7 @@
   },
   "electrification": {
    "fait": 17,
-   "todo": 122,
+   "todo": 120,
    "complete_fait": 4
   },
   "energie": {
@@ -1040,22 +1084,22 @@
   },
   "finance": {
    "fait": 19,
-   "todo": 92,
+   "todo": 90,
    "complete_fait": 6
   },
   "immobilier": {
    "fait": 8,
-   "todo": 37,
+   "todo": 36,
    "complete_fait": 1
   },
   "logiciels": {
-   "fait": 16,
-   "todo": 61,
-   "complete_fait": 5
+   "fait": 17,
+   "todo": 60,
+   "complete_fait": 6
   },
   "luxe": {
    "fait": 13,
-   "todo": 118,
+   "todo": 117,
    "complete_fait": 2
   },
   "mines": {
@@ -2024,11 +2068,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "RMV.L",
-   "date": "2026-12-17",
-   "type": "rapide"
-  },
-  {
    "symbole": "STOR-B.ST",
    "date": "2026-12-17",
    "type": "rapide"
@@ -2177,6 +2216,11 @@
    "symbole": "WPP.L",
    "date": "2026-12-19",
    "type": "rapide"
+  },
+  {
+   "symbole": "RMV.L",
+   "date": "2026-12-20",
+   "type": "complète"
   }
  ],
  "revues": [
