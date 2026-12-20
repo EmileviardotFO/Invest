@@ -8,22 +8,20 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-20 01:26 UTC.
+Généré le 2026-12-20 05:06 UTC.
 
-**File** : 933 à faire · 0 en cours · 158 faites (file mise à jour le 2026-12-19).
+**File** : 926 à faire · 6 en cours · 159 faites (file mise à jour le 2026-12-19).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 20/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : CTP (CTPNV.AS) — foncieres · Pays-Bas · source promotion
-- Rapide : CrowdStrike Holdings, Inc. (CRWD) — logiciels · États-Unis · source leader
-- Rapide : CHARTER COMMUNICATIONS, INC. /MO/ (CHTR) — telecoms · États-Unis · source leader
-- Rapide : INSTEEL INDUSTRIES INC (IIIN) — acier-aluminium · États-Unis · source radar · petite capitalisation
-- Rapide : SAAB Aktiebolag (SAAB-B.ST) — aeronautique-defense · Suède · source leader
-- Rapide : QINETIQ GROUP PLC (QQ.L) — aeronautique-defense · Royaume-Uni · source radar
-- Rapide : HALEON PLC (HLN.L) — hygiene-beaute · Royaume-Uni · source leader
+- CrowdStrike Holdings, Inc. (CRWD) — rapide, commencée 2026-12-20T04:49Z
+- CHARTER COMMUNICATIONS, INC. /MO/ (CHTR) — rapide, commencée 2026-12-20T04:49Z
+- INSTEEL INDUSTRIES INC (IIIN) — rapide, commencée 2026-12-20T04:49Z
+- SAAB Aktiebolag (SAAB-B.ST) — rapide, commencée 2026-12-20T04:49Z
+- QINETIQ GROUP PLC (QQ.L) — rapide, commencée 2026-12-20T04:49Z
+- HALEON PLC (HLN.L) — rapide, commencée 2026-12-20T04:49Z
 
 ## Nuit du 21/12/2026
 
@@ -155,4 +153,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : DIGITAL REALTY TRUST, INC. (DLR) — foncieres · États-Unis · source leader
 - Rapide : Gaming & Leisure Properties, Inc. (GLPI) — foncieres · États-Unis · source radar
 - Rapide : PFIZER INC (PFE) — pharma · États-Unis · source leader
+
+### Passe de 04:47
+- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- Rapide : MACOM Technology Solutions Holdings, Inc. (MTSI) — semi-conducteurs · États-Unis · source radar
+- Rapide : UGI CORP /PA/ (UGI) — gaz-eau · États-Unis · source leader
+- Rapide : NERDWALLET, INC. (NRDS) — services-info · États-Unis · source radar · petite capitalisation
+- Rapide : Addtech AB (ADDT-B.ST) — distribution-industrielle · Suède · source leader
+- Rapide : Konecranes Oyj (KCR.HE) — machines · Finlande · source radar
+- Rapide : AddLife AB (ALIF-B.ST) — soins-distribution · Suède · source leader
 

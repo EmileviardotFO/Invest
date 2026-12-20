@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-20 01:26 UTC",
+ "genere": "2026-12-20 05:06 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1091,
-  "todo": 933,
-  "en_cours": 0,
-  "fait": 158,
+  "todo": 926,
+  "en_cours": 6,
+  "fait": 159,
   "maj_file": "2026-12-19"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-20 04:47",
-   "utc": "2026-12-20 04:47",
-   "complete": [
-    {
-     "symbol": "CTPNV.AS",
-     "name": "CTP",
-     "maillon": "foncieres",
-     "pays": "Pays-Bas",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-18 : qualité 71 et valorisation 80, deuxième en qualité et première en valorisation des foncières notées en passe rapide, règle de repli (70 / 60) remplie ; 0,62 fois l'actif net, 12,6 fois le bénéfice EPRA visé, loyers +12,5 % ; endettement de 46,6 % au-dessus de la cible, réévaluations presque nulles et taux à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "CRWD",
-     "name": "CrowdStrike Holdings, Inc.",
-     "maillon": "logiciels",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 454
-    },
-    {
-     "symbol": "CHTR",
-     "name": "CHARTER COMMUNICATIONS, INC. /MO/",
-     "maillon": "telecoms",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 455
-    },
-    {
-     "symbol": "IIIN",
-     "name": "INSTEEL INDUSTRIES INC",
-     "maillon": "acier-aluminium",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 470
-    },
-    {
-     "symbol": "SAAB-B.ST",
-     "name": "SAAB Aktiebolag",
-     "maillon": "aeronautique-defense",
-     "pays": "Suède",
-     "source": "leader",
-     "priority": 472
-    },
-    {
-     "symbol": "QQ.L",
-     "name": "QINETIQ GROUP PLC",
-     "maillon": "aeronautique-defense",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 473
-    },
-    {
-     "symbol": "HLN.L",
-     "name": "HALEON PLC",
-     "maillon": "hygiene-beaute",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 481
-    }
-   ]
+   "symbol": "CRWD",
+   "name": "CrowdStrike Holdings, Inc.",
+   "type": "rapide",
+   "started": "2026-12-20T04:49Z"
   },
+  {
+   "symbol": "CHTR",
+   "name": "CHARTER COMMUNICATIONS, INC. /MO/",
+   "type": "rapide",
+   "started": "2026-12-20T04:49Z"
+  },
+  {
+   "symbol": "IIIN",
+   "name": "INSTEEL INDUSTRIES INC",
+   "type": "rapide",
+   "started": "2026-12-20T04:49Z"
+  },
+  {
+   "symbol": "SAAB-B.ST",
+   "name": "SAAB Aktiebolag",
+   "type": "rapide",
+   "started": "2026-12-20T04:49Z"
+  },
+  {
+   "symbol": "QQ.L",
+   "name": "QINETIQ GROUP PLC",
+   "type": "rapide",
+   "started": "2026-12-20T04:49Z"
+  },
+  {
+   "symbol": "HLN.L",
+   "name": "HALEON PLC",
+   "type": "rapide",
+   "started": "2026-12-20T04:49Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-21 01:13",
    "utc": "2026-12-21 01:13",
@@ -919,6 +891,71 @@
      "priority": 663
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-27 04:47",
+   "utc": "2026-12-27 04:47",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 428,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "MTSI",
+     "name": "MACOM Technology Solutions Holdings, Inc.",
+     "maillon": "semi-conducteurs",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 664
+    },
+    {
+     "symbol": "UGI",
+     "name": "UGI CORP /PA/",
+     "maillon": "gaz-eau",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 665
+    },
+    {
+     "symbol": "NRDS",
+     "name": "NERDWALLET, INC.",
+     "maillon": "services-info",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 666
+    },
+    {
+     "symbol": "ADDT-B.ST",
+     "name": "Addtech AB",
+     "maillon": "distribution-industrielle",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 668
+    },
+    {
+     "symbol": "KCR.HE",
+     "name": "Konecranes Oyj",
+     "maillon": "machines",
+     "pays": "Finlande",
+     "source": "radar",
+     "priority": 669
+    },
+    {
+     "symbol": "ALIF-B.ST",
+     "name": "AddLife AB",
+     "maillon": "soins-distribution",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 677
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,15 +964,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 26,
+  "complete": 27,
   "rapide": 132
  },
  "rythme_7_jours": {
-  "complete": 1.9,
+  "complete": 2.0,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-02",
+  "complete": "2027-01-01",
   "rapide": "2027-01-05"
  },
  "historique": [
@@ -1018,9 +1055,9 @@
   },
   {
    "date": "2026-12-20",
-   "complete": 1,
+   "complete": 2,
    "rapide": 6,
-   "cumul_complete": 26,
+   "cumul_complete": 27,
    "cumul_rapide": 132
   }
  ],
@@ -1032,7 +1069,7 @@
   },
   "defense": {
    "fait": 7,
-   "todo": 36,
+   "todo": 34,
    "complete_fait": 0
   },
   "electrification": {
@@ -1051,23 +1088,23 @@
    "complete_fait": 6
   },
   "immobilier": {
-   "fait": 9,
-   "todo": 36,
-   "complete_fait": 1
+   "fait": 10,
+   "todo": 35,
+   "complete_fait": 2
   },
   "logiciels": {
    "fait": 17,
-   "todo": 60,
+   "todo": 59,
    "complete_fait": 6
   },
   "luxe": {
    "fait": 14,
-   "todo": 117,
+   "todo": 116,
    "complete_fait": 2
   },
   "mines": {
    "fait": 9,
-   "todo": 85,
+   "todo": 84,
    "complete_fait": 0
   },
   "sante": {
@@ -1087,7 +1124,7 @@
   },
   "telecoms-medias": {
    "fait": 9,
-   "todo": 63,
+   "todo": 62,
    "complete_fait": 0
   }
  },
@@ -2056,11 +2093,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "CTPNV.AS",
-   "date": "2026-12-18",
-   "type": "rapide"
-  },
-  {
    "symbole": "ENG.MC",
    "date": "2026-12-18",
    "type": "rapide"
@@ -2179,6 +2211,11 @@
    "symbole": "WPP.L",
    "date": "2026-12-19",
    "type": "rapide"
+  },
+  {
+   "symbole": "CTPNV.AS",
+   "date": "2026-12-20",
+   "type": "complète"
   },
   {
    "symbole": "DLN.L",
