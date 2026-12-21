@@ -4,8 +4,8 @@
  "file": {
   "total": 1352,
   "todo": 1180,
-  "en_cours": 5,
-  "fait": 167,
+  "en_cours": 4,
+  "fait": 168,
   "maj_file": "2026-12-20"
  },
  "en_cours": [
@@ -24,12 +24,6 @@
   {
    "symbol": "PUUILO.HE",
    "name": "Puuilo",
-   "type": "rapide",
-   "started": "2026-12-21T01:15:00Z"
-  },
-  {
-   "symbol": "HEIA.AS",
-   "name": "Heineken N.V.",
    "type": "rapide",
    "started": "2026-12-21T01:15:00Z"
   },
@@ -959,15 +953,15 @@
  },
  "realise": {
   "complete": 27,
-  "rapide": 140
+  "rapide": 141
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.6
+  "rapide": 10.7
  },
  "projection_objectif": {
   "complete": "2027-01-04",
-  "rapide": "2027-01-06"
+  "rapide": "2027-01-05"
  },
  "historique": [
   {
@@ -1057,14 +1051,14 @@
   {
    "date": "2026-12-21",
    "complete": 0,
-   "rapide": 2,
+   "rapide": 3,
    "cumul_complete": 27,
-   "cumul_rapide": 140
+   "cumul_rapide": 141
   }
  ],
  "secteurs": {
   "alimentation": {
-   "fait": 6,
+   "fait": 7,
    "todo": 73,
    "complete_fait": 0
   },
@@ -1537,7 +1531,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 150,
+  "pas encore contrôlée": 151,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2281,6 +2275,11 @@
   {
    "symbole": "SHAW.L",
    "date": "2026-12-20",
+   "type": "rapide"
+  },
+  {
+   "symbole": "HEIA.AS",
+   "date": "2026-12-21",
    "type": "rapide"
   },
   {
