@@ -1,54 +1,67 @@
 {
- "genere": "2026-12-21 01:34 UTC",
+ "genere": "2026-12-21 05:05 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1352,
-  "todo": 1180,
-  "en_cours": 0,
-  "fait": 172,
+  "todo": 1173,
+  "en_cours": 6,
+  "fait": 173,
   "maj_file": "2026-12-20"
  },
- "en_cours": [],
+ "en_cours": [
+  {
+   "symbol": "IHP.L",
+   "name": "IntegraFin",
+   "type": "complete",
+   "started": "2026-12-21T04:50:33Z"
+  },
+  {
+   "symbol": "HMSO.L",
+   "name": "Hammerson",
+   "type": "rapide",
+   "started": "2026-12-21T04:50:33Z"
+  },
+  {
+   "symbol": "EPRO-B.ST",
+   "name": "Electrolux Professional",
+   "type": "rapide",
+   "started": "2026-12-21T04:50:33Z"
+  },
+  {
+   "symbol": "SBNOR.OL",
+   "name": "Sparebanken Norge",
+   "type": "rapide",
+   "started": "2026-12-21T04:50:33Z"
+  },
+  {
+   "symbol": "EL",
+   "name": "ESTEE LAUDER COMPANIES INC",
+   "type": "rapide",
+   "started": "2026-12-21T04:50:33Z"
+  },
+  {
+   "symbol": "ANTO.L",
+   "name": "ANTOFAGASTA PLC",
+   "type": "rapide",
+   "started": "2026-12-21T04:50:33Z"
+  }
+ ],
  "planning": [
   {
-   "heure_locale": "2026-12-21 04:47",
-   "utc": "2026-12-21 04:47",
+   "heure_locale": "2026-12-22 01:13",
+   "utc": "2026-12-22 01:13",
    "complete": [
     {
-     "symbol": "IHP.L",
-     "name": "IntegraFin",
-     "maillon": "marches-capitaux",
+     "symbol": "HLN.L",
+     "name": "Haleon",
+     "maillon": "hygiene-beaute",
      "pays": "Royaume-Uni",
      "source": "promotion",
      "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-20 : qualité 77 et valorisation 60, règle de repli (70 / 60) faute de comparables (S&P Global 82 / 60 en complète, Allfunds 75 / 40), valorisation pile au seuil ; PER 17,8 contre 22,4 en médiane, marge de 53 %, aucune dette ; érosion du tarif et dépendance aux marchés à juger"
+     "reason": "Promue par la passe rapide du 2026-12-20 : qualité 79 et valorisation 70, règle de repli (70 / 60) remplie, aucune autre valeur notée dans le maillon hygiène-beauté ; PER ajusté 18,0, cash-flow libre de 6,2 % contre 4,8 % en médiane, marge en hausse ; croissance ramenée à 2,5 %, volumes presque nuls et dette de 2,5 fois l'EBITDA à juger"
     }
    ],
    "rapide": [
-    {
-     "symbol": "HMSO.L",
-     "name": "Hammerson",
-     "maillon": "foncieres",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 439
-    },
-    {
-     "symbol": "EPRO-B.ST",
-     "name": "Electrolux Professional",
-     "maillon": "machines",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 440
-    },
-    {
-     "symbol": "SBNOR.OL",
-     "name": "Sparebanken Norge",
-     "maillon": "banques",
-     "pays": "Norvège",
-     "source": "radar",
-     "priority": 442
-    },
     {
      "symbol": "EPR.OL",
      "name": "Europris",
@@ -72,24 +85,7 @@
      "pays": "Danemark",
      "source": "radar",
      "priority": 500
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-22 01:13",
-   "utc": "2026-12-22 01:13",
-   "complete": [
-    {
-     "symbol": "HLN.L",
-     "name": "Haleon",
-     "maillon": "hygiene-beaute",
-     "pays": "Royaume-Uni",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-20 : qualité 79 et valorisation 70, règle de repli (70 / 60) remplie, aucune autre valeur notée dans le maillon hygiène-beauté ; PER ajusté 18,0, cash-flow libre de 6,2 % contre 4,8 % en médiane, marge en hausse ; croissance ramenée à 2,5 %, volumes presque nuls et dette de 2,5 fois l'EBITDA à juger"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "OLED",
      "name": "UNIVERSAL DISPLAY CORP \\PA\\",
@@ -97,14 +93,6 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 509
-    },
-    {
-     "symbol": "TDG",
-     "name": "TransDigm Group INC",
-     "maillon": "aeronautique-defense",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 511
     },
     {
      "symbol": "ECG",
@@ -115,28 +103,12 @@
      "priority": 512
     },
     {
-     "symbol": "EL",
-     "name": "ESTEE LAUDER COMPANIES INC",
-     "maillon": "hygiene-beaute",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 513
-    },
-    {
      "symbol": "CWCO",
      "name": "Consolidated Water Co. Ltd.",
      "maillon": "gaz-eau",
      "pays": "États-Unis",
      "source": "radar",
      "priority": 514
-    },
-    {
-     "symbol": "ANTO.L",
-     "name": "ANTOFAGASTA PLC",
-     "maillon": "metaux-mines",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 523
     }
    ]
   },
@@ -919,6 +891,71 @@
      "priority": 691
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-28 04:47",
+   "utc": "2026-12-28 04:47",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 457,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "KCR.HE",
+     "name": "Konecranes Oyj",
+     "maillon": "machines",
+     "pays": "Finlande",
+     "source": "radar",
+     "priority": 692
+    },
+    {
+     "symbol": "ALIF-B.ST",
+     "name": "AddLife AB",
+     "maillon": "soins-distribution",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 693
+    },
+    {
+     "symbol": "FAGR.BR",
+     "name": "Fagron",
+     "maillon": "pharma",
+     "pays": "Belgique",
+     "source": "radar",
+     "priority": 694
+    },
+    {
+     "symbol": "INDU-C.ST",
+     "name": "Aktiebolaget Industrivärden",
+     "maillon": "gestion-actifs",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 695
+    },
+    {
+     "symbol": "N91.L",
+     "name": "NINETY ONE PLC",
+     "maillon": "gestion-actifs",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 696
+    },
+    {
+     "symbol": "OTIS",
+     "name": "Otis Worldwide Corp",
+     "maillon": "materiaux-batiment-equip",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 697
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 28,
-  "rapide": 144
+  "rapide": 145
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.1
+  "rapide": 11.3
  },
  "projection_objectif": {
   "complete": "2027-01-02",
-  "rapide": "2027-01-05"
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
@@ -1026,9 +1063,9 @@
   {
    "date": "2026-12-21",
    "complete": 1,
-   "rapide": 6,
+   "rapide": 7,
    "cumul_complete": 28,
-   "cumul_rapide": 144
+   "cumul_rapide": 145
   }
  ],
  "secteurs": {
@@ -1038,13 +1075,13 @@
    "complete_fait": 0
   },
   "defense": {
-   "fait": 9,
-   "todo": 41,
+   "fait": 10,
+   "todo": 40,
    "complete_fait": 0
   },
   "electrification": {
    "fait": 21,
-   "todo": 150,
+   "todo": 149,
    "complete_fait": 4
   },
   "energie": {
@@ -1054,12 +1091,12 @@
   },
   "finance": {
    "fait": 23,
-   "todo": 120,
+   "todo": 118,
    "complete_fait": 7
   },
   "immobilier": {
    "fait": 10,
-   "todo": 44,
+   "todo": 43,
    "complete_fait": 2
   },
   "logiciels": {
@@ -1069,12 +1106,12 @@
   },
   "luxe": {
    "fait": 16,
-   "todo": 150,
+   "todo": 149,
    "complete_fait": 2
   },
   "mines": {
    "fait": 10,
-   "todo": 116,
+   "todo": 115,
    "complete_fait": 0
   },
   "sante": {
@@ -1506,7 +1543,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 154,
+  "pas encore contrôlée": 155,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2264,6 +2301,11 @@
   },
   {
    "symbole": "PUUILO.HE",
+   "date": "2026-12-21",
+   "type": "rapide"
+  },
+  {
+   "symbole": "TDG",
    "date": "2026-12-21",
    "type": "rapide"
   },

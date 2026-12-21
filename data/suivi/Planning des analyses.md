@@ -8,33 +8,31 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-21 01:34 UTC.
+Généré le 2026-12-21 05:05 UTC.
 
-**File** : 1180 à faire · 0 en cours · 172 faites (file mise à jour le 2026-12-20).
+**File** : 1173 à faire · 6 en cours · 173 faites (file mise à jour le 2026-12-20).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 21/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : IntegraFin (IHP.L) — marches-capitaux · Royaume-Uni · source promotion · petite capitalisation
-- Rapide : Hammerson (HMSO.L) — foncieres · Royaume-Uni · source radar
-- Rapide : Electrolux Professional (EPRO-B.ST) — machines · Suède · source radar · petite capitalisation
-- Rapide : Sparebanken Norge (SBNOR.OL) — banques · Norvège · source radar
-- Rapide : Europris (EPR.OL) — distribution-specialisee · Norvège · source radar · petite capitalisation
-- Rapide : Hacksaw AB (HACK.ST) — loisirs-voyage · Suède · source radar · petite capitalisation
-- Rapide : BIOMAR GROUP A/S (BIOMAR.CO) — agriculture · Danemark · source radar · petite capitalisation
+- IntegraFin (IHP.L) — complète, commencée 2026-12-21T04:50:33Z
+- Hammerson (HMSO.L) — rapide, commencée 2026-12-21T04:50:33Z
+- Electrolux Professional (EPRO-B.ST) — rapide, commencée 2026-12-21T04:50:33Z
+- Sparebanken Norge (SBNOR.OL) — rapide, commencée 2026-12-21T04:50:33Z
+- ESTEE LAUDER COMPANIES INC (EL) — rapide, commencée 2026-12-21T04:50:33Z
+- ANTOFAGASTA PLC (ANTO.L) — rapide, commencée 2026-12-21T04:50:33Z
 
 ## Nuit du 22/12/2026
 
 ### Passe de 01:13
 - **Complète** : Haleon (HLN.L) — hygiene-beaute · Royaume-Uni · source promotion
+- Rapide : Europris (EPR.OL) — distribution-specialisee · Norvège · source radar · petite capitalisation
+- Rapide : Hacksaw AB (HACK.ST) — loisirs-voyage · Suède · source radar · petite capitalisation
+- Rapide : BIOMAR GROUP A/S (BIOMAR.CO) — agriculture · Danemark · source radar · petite capitalisation
 - Rapide : UNIVERSAL DISPLAY CORP \PA\ (OLED) — composants-instruments · États-Unis · source radar
-- Rapide : TransDigm Group INC (TDG) — aeronautique-defense · États-Unis · source leader
 - Rapide : Everus Construction Group, Inc. (ECG) — construction-ingenierie · États-Unis · source radar
-- Rapide : ESTEE LAUDER COMPANIES INC (EL) — hygiene-beaute · États-Unis · source leader
 - Rapide : Consolidated Water Co. Ltd. (CWCO) — gaz-eau · États-Unis · source radar · petite capitalisation
-- Rapide : ANTOFAGASTA PLC (ANTO.L) — metaux-mines · Royaume-Uni · source leader
 
 ### Passe de 04:47
 - **Complète** : NETFLIX INC (NFLX) — medias · États-Unis · source leader
@@ -155,4 +153,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : UGI CORP /PA/ (UGI) — gaz-eau · États-Unis · source leader
 - Rapide : NERDWALLET, INC. (NRDS) — services-info · États-Unis · source radar · petite capitalisation
 - Rapide : Addtech AB (ADDT-B.ST) — distribution-industrielle · Suède · source leader
+
+### Passe de 04:47
+- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- Rapide : Konecranes Oyj (KCR.HE) — machines · Finlande · source radar
+- Rapide : AddLife AB (ALIF-B.ST) — soins-distribution · Suède · source leader
+- Rapide : Fagron (FAGR.BR) — pharma · Belgique · source radar
+- Rapide : Aktiebolaget Industrivärden (INDU-C.ST) — gestion-actifs · Suède · source leader
+- Rapide : NINETY ONE PLC (N91.L) — gestion-actifs · Royaume-Uni · source radar · petite capitalisation
+- Rapide : Otis Worldwide Corp (OTIS) — materiaux-batiment-equip · États-Unis · source leader
 
