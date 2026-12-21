@@ -4,8 +4,8 @@
  "file": {
   "total": 1352,
   "todo": 1180,
-  "en_cours": 2,
-  "fait": 170,
+  "en_cours": 1,
+  "fait": 171,
   "maj_file": "2026-12-20"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "KKR",
    "name": "KKR & Co. Inc.",
    "type": "complete",
-   "started": "2026-12-21T01:15:00Z"
-  },
-  {
-   "symbol": "PUUILO.HE",
-   "name": "Puuilo",
-   "type": "rapide",
    "started": "2026-12-21T01:15:00Z"
   }
  ],
@@ -941,11 +935,11 @@
  },
  "realise": {
   "complete": 27,
-  "rapide": 143
+  "rapide": 144
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 11.0
+  "rapide": 11.1
  },
  "projection_objectif": {
   "complete": "2027-01-04",
@@ -1039,9 +1033,9 @@
   {
    "date": "2026-12-21",
    "complete": 0,
-   "rapide": 5,
+   "rapide": 6,
    "cumul_complete": 27,
-   "cumul_rapide": 143
+   "cumul_rapide": 144
   }
  ],
  "secteurs": {
@@ -1081,7 +1075,7 @@
    "complete_fait": 6
   },
   "luxe": {
-   "fait": 15,
+   "fait": 16,
    "todo": 150,
    "complete_fait": 2
   },
@@ -1519,7 +1513,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 153,
+  "pas encore contrôlée": 154,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2272,6 +2266,11 @@
   },
   {
    "symbole": "HEIA.AS",
+   "date": "2026-12-21",
+   "type": "rapide"
+  },
+  {
+   "symbole": "PUUILO.HE",
    "date": "2026-12-21",
    "type": "rapide"
   },
