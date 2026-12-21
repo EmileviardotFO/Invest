@@ -4,8 +4,8 @@
  "file": {
   "total": 1352,
   "todo": 1173,
-  "en_cours": 5,
-  "fait": 174,
+  "en_cours": 4,
+  "fait": 175,
   "maj_file": "2026-12-20"
  },
  "en_cours": [
@@ -30,12 +30,6 @@
   {
    "symbol": "SBNOR.OL",
    "name": "Sparebanken Norge",
-   "type": "rapide",
-   "started": "2026-12-21T04:50:33Z"
-  },
-  {
-   "symbol": "ANTO.L",
-   "name": "ANTOFAGASTA PLC",
    "type": "rapide",
    "started": "2026-12-21T04:50:33Z"
   }
@@ -959,11 +953,11 @@
  },
  "realise": {
   "complete": 28,
-  "rapide": 146
+  "rapide": 147
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.4
+  "rapide": 11.6
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1057,9 +1051,9 @@
   {
    "date": "2026-12-21",
    "complete": 1,
-   "rapide": 8,
+   "rapide": 9,
    "cumul_complete": 28,
-   "cumul_rapide": 146
+   "cumul_rapide": 147
   }
  ],
  "secteurs": {
@@ -1104,7 +1098,7 @@
    "complete_fait": 2
   },
   "mines": {
-   "fait": 10,
+   "fait": 11,
    "todo": 115,
    "complete_fait": 0
   },
@@ -1537,7 +1531,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 156,
+  "pas encore contrôlée": 157,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2276,6 +2270,11 @@
   {
    "symbole": "SHAW.L",
    "date": "2026-12-20",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ANTO.L",
+   "date": "2026-12-21",
    "type": "rapide"
   },
   {
