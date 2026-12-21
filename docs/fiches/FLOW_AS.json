@@ -1,0 +1,328 @@
+{
+ "tk": "FLOW.AS",
+ "name": "Flow Traders Ltd.",
+ "place": "Euronext Amsterdam",
+ "cur": "EUR",
+ "cours": 22.96,
+ "verdict": "à surveiller — petite capitalisation. Teneur de marché sur ETF et ETP (plus de 25 % du marché européen selon la société), coté 7,6 fois le bénéfice et à peu près à ses fonds propres. Ce prix bas est l'habitude du titre (médiane de 7,8 sur dix ans) : les revenus suivent la volatilité, ont été divisés par près de deux entre le 2e et le 3e trimestre 2026, et le dividende est suspendu. Domiciliée aux Bermudes : hors PEA",
+ "eliminatoires": "Aucun critère déclenché. Emprunts de 197,5 M€ au 2026-06-30 (prêt privé de 200 M$ à six ans, SOFR + 500 points de base ; ligne renouvelable de 75 M$) pour 970 M€ de fonds propres ; clause de 3 fois le capital de négociation sur la dette, testée chaque jour, tenue à 5,8 fois. Auditeur EY. Amende réglementaire de 1,85 M€ en Asie payée en juillet 2026 : mineure, à suivre.",
+ "structurel": "Passager pour l'essentiel : le 3e trimestre 2026 a été calme (VIX moyen de 16,0 contre 18,3) et la crypto atone (revenus numériques 13,8 M€ contre 36,1 un an plus tôt). Structurel à surveiller : coûts fixes en hausse d'environ 18 % en 2026, concurrence des grands teneurs de marché sur les ETF européens, et revenus crypto en recul de 46 % sur neuf mois.",
+ "these": "Le marché paie Flow Traders comme un revenu de volatilité, pas comme une franchise. Si les volumes d'ETF continuent de croître (+15 % sur neuf mois) et que le capital de négociation porté à 1,1 Md€ rapporte, le bénéfice par action peut dépasser 4 € et le titre se rerater. Si les marchés restent calmes avec des coûts fixes de 240 M€, le bénéfice retombe vers 2 € et le prix est juste.",
+ "histoire": "Fondée en 2004 à Amsterdam par Roger Hodenius, Jan van Kuijk et Dennis Dijkstra (à relire au rapport annuel), cotée à Euronext Amsterdam depuis 2015 sous le nom Flow Traders N.V. Restructuration du 13 janvier 2023 : la tête du groupe devient Flow Traders Ltd., société exemptée de droit bermudien (ISIN BMG3602E1084), siège d'activité à Amsterdam, enregistrée aux Pays-Bas comme société étrangère. Depuis, le groupe n'est plus soumis aux exigences consolidées IFR/IFD ; seules les filiales réglementées le sont. Plan d'expansion du capital de négociation de juillet 2024 : dividende suspendu, prêt privé de 200 M$. Journée investisseurs du 2026-06-23 (« Horizon 2030 ») : plus de 1 Md€ de revenus nets de négociation, marge d'EBITDA au-delà de 45 % et rendement du capital de négociation au-delà de 50 % en 2030. Directeur général : Thomas Spitz. Exercice calé sur l'année civile.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Plus de 25 % des échanges d'ETP en Europe selon la société ; 1 940 Md€ négociés en 2025",
+    "Trois régions : Europe 64 % des revenus 2025, Asie 20 %, Amériques 15 %"
+   ],
+   "contre": [
+    "Revenus liés aux volumes et à la volatilité : rien de contractuel",
+    "Amériques : autant de volumes que l'Europe (898 contre 890 Md€) pour quatre fois moins de revenus"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Taille, technologie et 1,1 Md€ de capital de négociation",
+    "Volumes d'ETF du groupe +15 % sur neuf mois, part du marché d'environ 2,5 %"
+   ],
+   "contre": [
+    "Concurrents privés plus gros (Jane Street, Optiver, Susquehanna) ; la presse spécialisée parle de terrain perdu en Europe",
+    "Crypto : revenus −46 % sur neuf mois, 13 % du total"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Rémunération variable d'environ 28 % du résultat avant variable : amortit les mauvais trimestres",
+    "Pas d'actifs lourds : le capital de négociation tourne"
+   ],
+   "contre": [
+    "Revenus trimestriels de 78 à 156 M€ en un an (écart-type de 27 % de la moyenne)",
+    "Coûts fixes de 235 à 245 M€ en 2026, +18 % : 3e trimestre à 20 % de marge d'EBITDA"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Emprunts de 20 % des fonds propres ; clause de 3 fois tenue à 5,8 fois",
+    "Comptes audités par EY, publication trimestrielle à l'heure"
+   ],
+   "contre": [
+    "Dette chère et variable : SOFR + 500 points de base",
+    "Plus d'exigence de capital consolidée depuis 2023 ; dilution de 1,2 % par an par les plans d'actions"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 7,6 sur douze mois contre 23,2 pour le maillon européen",
+    "Cours / fonds propres de 1,04 contre 3,9 ; rentabilité des fonds propres d'environ 14 %"
+   ],
+   "contre": [
+    "PER médian du titre sur dix ans : 7,8, la décote est sa norme",
+    "Aucun dividende ni rachat : rien ne revient à l'actionnaire"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Asymétrie de 1,52 : +39 % si la volatilité revient",
+    "Cours proche des fonds propres : plancher partiel"
+   ],
+   "contre": [
+    "Espérance d'environ 5,6 % à 12 mois, sans dividende",
+    "Environ 6 % par an à cinq ans, sous le seuil de 10 %"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "22,96 €",
+   "Clôture du 2026-12-18 (étage 1 ; pas de fichier docs/charts/FLOW_AS.json)."
+  ],
+  [
+   "Nombre d'actions",
+   "44,07 M",
+   "45 671 645 émises − 1 600 582 autodétenues au 2026-06-30 (rapport semestriel)."
+  ],
+  [
+   "Capitalisation",
+   "1 012 M€ ; ≈ 1,08 Md$ : petite capitalisation",
+   "22,96 × 44,07 M ; 1 € = 1,07 $ (BCE, décembre 2026). L'étage 1 donne 1 029 M€ (44,82 M, moyenne pondérée)."
+  ],
+  [
+   "PER",
+   "7,6 de base ; 8,0 dilué",
+   "Douze mois au 2026-09-30 : 3,07 + 2,22 − 2,26 = 3,03 € ; 2,98 + 2,13 − 2,23 = 2,88 €. L'étage 1 donne 7,7 (exercice 2025)."
+  ],
+  [
+   "Résultat net sur douze mois",
+   "132,7 M€",
+   "133,6 + 97,6 − 98,5."
+  ],
+  [
+   "Revenus nets de négociation sur douze mois",
+   "512,0 M€ ; marge nette 26 %",
+   "485,8 + 388,2 − 362,0 ; 132,7 / 512,0."
+  ],
+  [
+   "Cours / fonds propres",
+   "1,04",
+   "1 012 / 970,4 M€ de fonds propres au 2026-06-30 ; 22,02 € par action."
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "≈ 14 %",
+   "132,7 / moyenne de 868,4 (fin 2025) et 970,4 (2026-06-30). Étage 1 : 15,4 % (2025). Maillon européen : 16,3 %."
+  ],
+  [
+   "Emprunts",
+   "197,5 M€ ; 20 % des fonds propres",
+   "Au 2026-06-30 : prêt privé 166,3 M€, ligne renouvelable 31,2 M€. Capital de négociation 1 150 M€, soit 5,8 fois la dette (clause : 3)."
+  ],
+  [
+   "VE, VE / EBIT, cash-flow libre",
+   "non retenus",
+   "Teneur de marché : la trésorerie est du capital de négociation chez les courtiers principaux."
+  ],
+  [
+   "Volatilité des revenus",
+   "de 78 à 156 M€ par trimestre",
+   "3T25 ≈ 78,2 (362,0 − 303,7 / 1,07), 4T25 123,8, 1T26 155,9, 2T26 147,8, 3T26 84,5 ; écart-type 27 % de la moyenne."
+  ],
+  [
+   "Rémunération variable",
+   "≈ 28 % du résultat avant variable",
+   "58,0 / (388,2 − 180,2) sur neuf mois 2026 ; 77,5 / (485,8 − 204,1) = 27,5 % en 2025."
+  ],
+  [
+   "Coûts fixes 2026",
+   "235 à 245 M€, +18 %",
+   "Milieu 240 / 204,1 en 2025 (objectif relevé de 220-230 en juillet)."
+  ],
+  [
+   "Dilution",
+   "+1,2 % par an",
+   "Actions moyennes neuf mois 44,02 M contre 43,51 M."
+  ],
+  [
+   "Dividende",
+   "0",
+   "Suspendu depuis juillet 2024 « pour un avenir prévisible » ; rien versé au titre de 2025."
+  ],
+  [
+   "Comparaison au maillon",
+   "Europe : PER 23,2 ; cours / fonds propres 3,9",
+   "data/sectors.json, 9 sociétés. Notés : S&P Global 82 / 60, IntegraFin 77 / 60, Allfunds 75 / 40 (qualité / valorisation)."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 5,6 %",
+   "Scénarios pondérés 25 / 50 / 25, sans dividende."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 6,1 %/an",
+   "Moyenne des rendements annualisés pondérée, sans dividende."
+  ],
+  [
+   "Asymétrie",
+   "1,52",
+   "39,4 % contre −26,0 %."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Volatilité et crypto reviennent : 4,0 € × 8 → environ 32 € (+39 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Revenus proches de 2026, coûts fixes stables : 3,0 € × 8 → environ 24 € (+5 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Marchés calmes, coûts à 240 M€ : 2,0 € × 8,5 → environ 17 € (−26 %), sous les fonds propres."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Objectif 2030 presque tenu (900 M€ de revenus, 45 % de marge) : 6,4 € × 9 → environ 58 € (+20 %/an)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "650 M€ de revenus, 38 % de marge : 3,8 € × 8 → environ 30 € (+5,5 %/an)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Revenus vers 450 M€, coûts rigides : 1,6 € × 10 → environ 16 € (−7 %/an)."
+  }
+ ],
+ "risques": [
+  "Volatilité durablement basse : 3e trimestre 2026 à 6,4 M€ de bénéfice.",
+  "Coûts fixes qui montent plus vite que les revenus.",
+  "Concurrence des grands teneurs de marché privés sur les ETF européens.",
+  "Crypto : revenus divisés par deux en un an.",
+  "Perte de négociation ou incident technique (risque opérationnel du métier).",
+  "Dette en dollars à taux variable ; amendes réglementaires (Asie, 2026)."
+ ],
+ "changer": "Plus positif : revenus trimestriels au-dessus de 130 M€ hors pic de volatilité ; coûts fixes 2027 stables ; retour d'un dividende ou de rachats ; crypto qui se reprend. Plus négatif : coûts fixes 2027 au-delà de 260 M€ ; volumes d'ETF du groupe en baisse sur un an ; nouvelle amende ; tirage durable de la ligne renouvelable.",
+ "faits": [
+  {
+   "d": "2026-02-12",
+   "t": "Exercice 2025 : revenus nets de négociation 485,8 M€ (+4 %), bénéfice 133,6 M€ (−16 %), BPA 3,07 €, fonds propres 868 M€."
+  },
+  {
+   "d": "2026-06-23",
+   "t": "Journée investisseurs « Horizon 2030 » : plus de 1 Md€ de revenus et 45 % de marge d'EBITDA visés en 2030 ; capital de négociation gardé vers 1,1 Md€."
+  },
+  {
+   "d": "2026-07-29",
+   "t": "1er semestre : revenus 303,7 M€ (+7 %), bénéfice 91,2 M€ ; coûts fixes 2026 relevés à 235-245 M€."
+  },
+  {
+   "d": "2026-07",
+   "t": "Amende réglementaire de 1,85 M€ en Asie payée."
+  },
+  {
+   "d": "2026-10-29",
+   "t": "3e trimestre : revenus 84,5 M€ (−43 % sur le trimestre), bénéfice 6,4 M€, marge d'EBITDA 20 %."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Point du 4e trimestre avant clôture (habituel, date à confirmer)"
+  },
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026 (mi-février d'habitude, date à confirmer)"
+  }
+ ],
+ "niveaux": "22,96 € ; plus haut de 52 semaines 30,34 € (−24 %). Fonds propres de 22,0 € par action. Repères sur 3,03 € : 6 fois = 18,2 € ; 8 fois = 24,2 € ; 10 fois = 30,3 €.",
+ "dividende": "Aucun : suspendu depuis juillet 2024 pour financer le capital de négociation ; la société dit qu'il n'y a aucune assurance d'un dividende une année donnée.",
+ "acces": "Euronext Amsterdam, en euros. Société de droit bermudien : non éligible au PEA. Retenue à la source : la Bermude n'en prélève pas, mais la résidence fiscale de la société (Pays-Bas ou non) est à vérifier ; sans objet tant que le dividende est suspendu. Échanges d'environ 4 M$ par jour. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "volatilité des marchés": 2,
+  "volumes d'ETF": 2,
+  "marché des cryptomonnaies": 1,
+  "taux d'intérêt américains": -1,
+  "concurrence des teneurs de marché": -1,
+  "réglementation": -1
+ },
+ "liens": [
+  [
+   "VIRT",
+   "concurrent coté (Virtu Financial)"
+  ],
+  [
+   "IHP.L",
+   "même maillon"
+  ],
+  [
+   "ALLFG.AS",
+   "même maillon"
+  ],
+  [
+   "ENX.PA",
+   "place de cotation et de négociation"
+  ]
+ ],
+ "averifier": [
+  "Résidence fiscale de Flow Traders Ltd. et retenue à la source en cas de reprise du dividende",
+  "Fonds propres au 2026-09-30",
+  "Exigences de capital des filiales réglementées",
+  "Participations actuelles des fondateurs (registre AFM : 12,2 % et 10,1 %, dates à relire)",
+  "Calendrier de la ligne renouvelable tirée de 35 M$",
+  "Part de marché européenne chiffrée par une source indépendante",
+  "Trade Republic"
+ ],
+ "sources": [
+  "Flow Traders, point du 3e trimestre 2026 (2026-10-29)",
+  "Flow Traders, rapport semestriel 2026 (revue limitée EY, 2026-07-29)",
+  "Flow Traders, résultats du 4e trimestre et de l'exercice 2025 (2026-02-12)",
+  "Flow Traders, rapport annuel 2025",
+  "Flow Traders, politique de dividende (flowtraders.com)",
+  "Idéal Investisseur (2026-06-23) pour la journée investisseurs",
+  "Étage 1 Europe ; data/sectors.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3×16 + 2,5×16 + 3×12) / 56 = 59 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Méthode financière : cours / fonds propres, rentabilité des fonds propres, PER, dette contre capital de négociation ; ni VE ni cash-flow libre. Pas de couche sectorielle pour les marchés de capitaux : méthode générale. Test de promotion : trois valeurs notées dans le maillon (S&P Global 82 / 60, IntegraFin 77 / 60, Allfunds 75 / 40) ; qualité de 59, la plus basse, hors du tiers supérieur : NON promue. Petite capitalisation : actionnaires fondateurs (environ 22 %, pas de contrôle), dépendance à la volatilité et aux ETF, financement à 24 mois couvert (prêt à six ans), émission d'actions limitée aux plans (+1,2 %/an), auditeur EY, publications à l'heure ; points ouverts dans « à vérifier ». Analyse, pas une recommandation.",
+ "type": "rapide",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "notes": {
+  "q": 59,
+  "p": 50,
+  "v": 70,
+  "conf": "moyenne"
+ },
+ "date": "2026-12-21",
+ "petite": true
+}
