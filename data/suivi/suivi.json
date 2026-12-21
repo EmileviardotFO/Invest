@@ -4,8 +4,8 @@
  "file": {
   "total": 1352,
   "todo": 1180,
-  "en_cours": 6,
-  "fait": 166,
+  "en_cours": 5,
+  "fait": 167,
   "maj_file": "2026-12-20"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "KKR",
    "name": "KKR & Co. Inc.",
    "type": "complete",
-   "started": "2026-12-21T01:15:00Z"
-  },
-  {
-   "symbol": "WEIR.L",
-   "name": "Weir",
-   "type": "rapide",
    "started": "2026-12-21T01:15:00Z"
   },
   {
@@ -965,11 +959,11 @@
  },
  "realise": {
   "complete": 27,
-  "rapide": 139
+  "rapide": 140
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.4
+  "rapide": 10.6
  },
  "projection_objectif": {
   "complete": "2027-01-04",
@@ -1063,9 +1057,9 @@
   {
    "date": "2026-12-21",
    "complete": 0,
-   "rapide": 1,
+   "rapide": 2,
    "cumul_complete": 27,
-   "cumul_rapide": 139
+   "cumul_rapide": 140
   }
  ],
  "secteurs": {
@@ -1080,7 +1074,7 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 20,
+   "fait": 21,
    "todo": 150,
    "complete_fait": 4
   },
@@ -1543,7 +1537,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 149,
+  "pas encore contrôlée": 150,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2291,6 +2285,11 @@
   },
   {
    "symbole": "TWEKA.AS",
+   "date": "2026-12-21",
+   "type": "rapide"
+  },
+  {
+   "symbole": "WEIR.L",
    "date": "2026-12-21",
    "type": "rapide"
   }
