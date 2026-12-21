@@ -1,11 +1,11 @@
 {
- "genere": "2026-12-21 05:05 UTC",
+ "genere": "2026-12-21 05:06 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1352,
   "todo": 1173,
-  "en_cours": 3,
-  "fait": 176,
+  "en_cours": 2,
+  "fait": 177,
   "maj_file": "2026-12-20"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "IHP.L",
    "name": "IntegraFin",
    "type": "complete",
-   "started": "2026-12-21T04:50:33Z"
-  },
-  {
-   "symbol": "EPRO-B.ST",
-   "name": "Electrolux Professional",
-   "type": "rapide",
    "started": "2026-12-21T04:50:33Z"
   },
   {
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 28,
-  "rapide": 148
+  "rapide": 149
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.7
+  "rapide": 11.9
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1045,9 +1039,9 @@
   {
    "date": "2026-12-21",
    "complete": 1,
-   "rapide": 10,
+   "rapide": 11,
    "cumul_complete": 28,
-   "cumul_rapide": 148
+   "cumul_rapide": 149
   }
  ],
  "secteurs": {
@@ -1062,7 +1056,7 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 21,
+   "fait": 22,
    "todo": 149,
    "complete_fait": 4
   },
@@ -1525,7 +1519,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 158,
+  "pas encore contrôlée": 159,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2273,6 +2267,11 @@
   },
   {
    "symbole": "EL",
+   "date": "2026-12-21",
+   "type": "rapide"
+  },
+  {
+   "symbole": "EPRO-B.ST",
    "date": "2026-12-21",
    "type": "rapide"
   },
