@@ -8,31 +8,31 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-20 21:26 UTC.
+Généré le 2026-12-21 01:28 UTC.
 
-**File** : 1187 à faire · 0 en cours · 165 faites (file mise à jour le 2026-12-20).
+**File** : 1180 à faire · 6 en cours · 166 faites (file mise à jour le 2026-12-20).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 21/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : KKR & Co. Inc. (KKR) — gestion-actifs · États-Unis · source promotion
-- Rapide : TKH Group (TWEKA.AS) — equipement-electrique · Pays-Bas · source leader
-- Rapide : Weir (WEIR.L) — machines · Royaume-Uni · source radar
-- Rapide : Flow Traders (FLOW.AS) — marches-capitaux · Pays-Bas · source radar · petite capitalisation
-- Rapide : Puuilo (PUUILO.HE) — distribution-specialisee · Finlande · source radar · petite capitalisation
-- Rapide : Hammerson (HMSO.L) — foncieres · Royaume-Uni · source radar
-- Rapide : Electrolux Professional (EPRO-B.ST) — machines · Suède · source radar · petite capitalisation
+- KKR & Co. Inc. (KKR) — complète, commencée 2026-12-21T01:15:00Z
+- Weir (WEIR.L) — rapide, commencée 2026-12-21T01:15:00Z
+- Flow Traders (FLOW.AS) — rapide, commencée 2026-12-21T01:15:00Z
+- Puuilo (PUUILO.HE) — rapide, commencée 2026-12-21T01:15:00Z
+- Heineken N.V. (HEIA.AS) — rapide, commencée 2026-12-21T01:15:00Z
+- TC ENERGY CORP (TRP) — rapide, commencée 2026-12-21T01:15:00Z
+
+## Nuit du 21/12/2026
 
 ### Passe de 04:47
 - **Complète** : IntegraFin (IHP.L) — marches-capitaux · Royaume-Uni · source promotion · petite capitalisation
+- Rapide : Hammerson (HMSO.L) — foncieres · Royaume-Uni · source radar
+- Rapide : Electrolux Professional (EPRO-B.ST) — machines · Suède · source radar · petite capitalisation
 - Rapide : Sparebanken Norge (SBNOR.OL) — banques · Norvège · source radar
 - Rapide : Europris (EPR.OL) — distribution-specialisee · Norvège · source radar · petite capitalisation
 - Rapide : Hacksaw AB (HACK.ST) — loisirs-voyage · Suède · source radar · petite capitalisation
-- Rapide : Heineken N.V. (HEIA.AS) — boissons · Pays-Bas · source leader
 - Rapide : BIOMAR GROUP A/S (BIOMAR.CO) — agriculture · Danemark · source radar · petite capitalisation
-- Rapide : TC ENERGY CORP (TRP) — transport-hydrocarbures · États-Unis · source leader
 
 ## Nuit du 22/12/2026
 
@@ -153,4 +153,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : HMS Networks AB (HMS.ST) — composants-instruments · Suède · source leader
 - Rapide : OXFORD INSTRUMENTS PLC (OXIG.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
 - Rapide : DIGITAL REALTY TRUST, INC. (DLR) — foncieres · États-Unis · source leader
+
+## Nuit du 28/12/2026
+
+### Passe de 01:13
+- **Complète** : Wolters Kluwer (WKL.AS) — logiciels · Pays-Bas · source leader
+- Rapide : Gaming & Leisure Properties, Inc. (GLPI) — foncieres · États-Unis · source radar
+- Rapide : PFIZER INC (PFE) — pharma · États-Unis · source leader
+- Rapide : MACOM Technology Solutions Holdings, Inc. (MTSI) — semi-conducteurs · États-Unis · source radar
+- Rapide : UGI CORP /PA/ (UGI) — gaz-eau · États-Unis · source leader
+- Rapide : NERDWALLET, INC. (NRDS) — services-info · États-Unis · source radar · petite capitalisation
+- Rapide : Addtech AB (ADDT-B.ST) — distribution-industrielle · Suède · source leader
 

@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-20 21:26 UTC",
+ "genere": "2026-12-21 01:28 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1352,
-  "todo": 1187,
-  "en_cours": 0,
-  "fait": 165,
+  "todo": 1180,
+  "en_cours": 6,
+  "fait": 166,
   "maj_file": "2026-12-20"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-21 01:13",
-   "utc": "2026-12-21 01:13",
-   "complete": [
-    {
-     "symbol": "KKR",
-     "name": "KKR & Co. Inc.",
-     "maillon": "gestion-actifs",
-     "pays": "États-Unis",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-19 : qualité 80 et valorisation 60, règle de repli (70 / 60) faute de gérant américain noté (ICG 75 / 67 et 3i 77 / 67, européens), valorisation pile au seuil ; 15,6 fois le bénéfice ajusté, 17,6 après rémunération en actions, commissions +23 % ; bilan de Global Atlantic et lenteur des sorties à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "TWEKA.AS",
-     "name": "TKH Group",
-     "maillon": "equipement-electrique",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 415
-    },
-    {
-     "symbol": "WEIR.L",
-     "name": "Weir",
-     "maillon": "machines",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 425
-    },
-    {
-     "symbol": "FLOW.AS",
-     "name": "Flow Traders",
-     "maillon": "marches-capitaux",
-     "pays": "Pays-Bas",
-     "source": "radar",
-     "priority": 427
-    },
-    {
-     "symbol": "PUUILO.HE",
-     "name": "Puuilo",
-     "maillon": "distribution-specialisee",
-     "pays": "Finlande",
-     "source": "radar",
-     "priority": 428
-    },
-    {
-     "symbol": "HMSO.L",
-     "name": "Hammerson",
-     "maillon": "foncieres",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 439
-    },
-    {
-     "symbol": "EPRO-B.ST",
-     "name": "Electrolux Professional",
-     "maillon": "machines",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 440
-    }
-   ]
+   "symbol": "KKR",
+   "name": "KKR & Co. Inc.",
+   "type": "complete",
+   "started": "2026-12-21T01:15:00Z"
   },
+  {
+   "symbol": "WEIR.L",
+   "name": "Weir",
+   "type": "rapide",
+   "started": "2026-12-21T01:15:00Z"
+  },
+  {
+   "symbol": "FLOW.AS",
+   "name": "Flow Traders",
+   "type": "rapide",
+   "started": "2026-12-21T01:15:00Z"
+  },
+  {
+   "symbol": "PUUILO.HE",
+   "name": "Puuilo",
+   "type": "rapide",
+   "started": "2026-12-21T01:15:00Z"
+  },
+  {
+   "symbol": "HEIA.AS",
+   "name": "Heineken N.V.",
+   "type": "rapide",
+   "started": "2026-12-21T01:15:00Z"
+  },
+  {
+   "symbol": "TRP",
+   "name": "TC ENERGY CORP",
+   "type": "rapide",
+   "started": "2026-12-21T01:15:00Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-21 04:47",
    "utc": "2026-12-21 04:47",
@@ -90,6 +62,22 @@
     }
    ],
    "rapide": [
+    {
+     "symbol": "HMSO.L",
+     "name": "Hammerson",
+     "maillon": "foncieres",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 439
+    },
+    {
+     "symbol": "EPRO-B.ST",
+     "name": "Electrolux Professional",
+     "maillon": "machines",
+     "pays": "Suède",
+     "source": "radar",
+     "priority": 440
+    },
     {
      "symbol": "SBNOR.OL",
      "name": "Sparebanken Norge",
@@ -115,28 +103,12 @@
      "priority": 498
     },
     {
-     "symbol": "HEIA.AS",
-     "name": "Heineken N.V.",
-     "maillon": "boissons",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 499
-    },
-    {
      "symbol": "BIOMAR.CO",
      "name": "BIOMAR GROUP A/S",
      "maillon": "agriculture",
      "pays": "Danemark",
      "source": "radar",
      "priority": 500
-    },
-    {
-     "symbol": "TRP",
-     "name": "TC ENERGY CORP",
-     "maillon": "transport-hydrocarbures",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 501
     }
    ]
   },
@@ -919,6 +891,71 @@
      "priority": 669
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-28 01:13",
+   "utc": "2026-12-28 01:13",
+   "complete": [
+    {
+     "symbol": "WKL.AS",
+     "name": "Wolters Kluwer",
+     "maillon": "logiciels",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 456,
+     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "GLPI",
+     "name": "Gaming & Leisure Properties, Inc.",
+     "maillon": "foncieres",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 677
+    },
+    {
+     "symbol": "PFE",
+     "name": "PFIZER INC",
+     "maillon": "pharma",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 679
+    },
+    {
+     "symbol": "MTSI",
+     "name": "MACOM Technology Solutions Holdings, Inc.",
+     "maillon": "semi-conducteurs",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 680
+    },
+    {
+     "symbol": "UGI",
+     "name": "UGI CORP /PA/",
+     "maillon": "gaz-eau",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 681
+    },
+    {
+     "symbol": "NRDS",
+     "name": "NERDWALLET, INC.",
+     "maillon": "services-info",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 682
+    },
+    {
+     "symbol": "ADDT-B.ST",
+     "name": "Addtech AB",
+     "maillon": "distribution-industrielle",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 691
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 27,
-  "rapide": 138
+  "rapide": 139
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.7,
+  "rapide": 10.4
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-04",
+  "rapide": "2027-01-06"
  },
  "historique": [
   {
@@ -1022,12 +1059,19 @@
    "rapide": 12,
    "cumul_complete": 27,
    "cumul_rapide": 138
+  },
+  {
+   "date": "2026-12-21",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 27,
+   "cumul_rapide": 139
   }
  ],
  "secteurs": {
   "alimentation": {
    "fait": 6,
-   "todo": 74,
+   "todo": 73,
    "complete_fait": 0
   },
   "defense": {
@@ -1036,18 +1080,18 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 19,
-   "todo": 152,
+   "fait": 20,
+   "todo": 150,
    "complete_fait": 4
   },
   "energie": {
    "fait": 10,
-   "todo": 91,
+   "todo": 90,
    "complete_fait": 1
   },
   "finance": {
    "fait": 21,
-   "todo": 122,
+   "todo": 120,
    "complete_fait": 6
   },
   "immobilier": {
@@ -1062,7 +1106,7 @@
   },
   "luxe": {
    "fait": 15,
-   "todo": 151,
+   "todo": 150,
    "complete_fait": 2
   },
   "mines": {
@@ -1499,7 +1543,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 148,
+  "pas encore contrôlée": 149,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2243,6 +2287,11 @@
   {
    "symbole": "SHAW.L",
    "date": "2026-12-20",
+   "type": "rapide"
+  },
+  {
+   "symbole": "TWEKA.AS",
+   "date": "2026-12-21",
    "type": "rapide"
   }
  ],
