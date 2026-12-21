@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-21 01:28 UTC",
+ "genere": "2026-12-21 01:34 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1352,
   "todo": 1180,
-  "en_cours": 1,
-  "fait": 171,
+  "en_cours": 0,
+  "fait": 172,
   "maj_file": "2026-12-20"
  },
- "en_cours": [
-  {
-   "symbol": "KKR",
-   "name": "KKR & Co. Inc.",
-   "type": "complete",
-   "started": "2026-12-21T01:15:00Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-21 04:47",
@@ -934,15 +927,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 27,
+  "complete": 28,
   "rapide": 144
  },
  "rythme_7_jours": {
-  "complete": 1.7,
+  "complete": 1.9,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-04",
+  "complete": "2027-01-02",
   "rapide": "2027-01-05"
  },
  "historique": [
@@ -1032,9 +1025,9 @@
   },
   {
    "date": "2026-12-21",
-   "complete": 0,
+   "complete": 1,
    "rapide": 6,
-   "cumul_complete": 27,
+   "cumul_complete": 28,
    "cumul_rapide": 144
   }
  ],
@@ -1060,9 +1053,9 @@
    "complete_fait": 1
   },
   "finance": {
-   "fait": 22,
+   "fait": 23,
    "todo": 120,
-   "complete_fait": 6
+   "complete_fait": 7
   },
   "immobilier": {
    "fait": 10,
@@ -2145,11 +2138,6 @@
    "type": "complète"
   },
   {
-   "symbole": "KKR",
-   "date": "2026-12-19",
-   "type": "rapide"
-  },
-  {
    "symbole": "MAU.PA",
    "date": "2026-12-19",
    "type": "rapide"
@@ -2268,6 +2256,11 @@
    "symbole": "HEIA.AS",
    "date": "2026-12-21",
    "type": "rapide"
+  },
+  {
+   "symbole": "KKR",
+   "date": "2026-12-21",
+   "type": "complète"
   },
   {
    "symbole": "PUUILO.HE",
