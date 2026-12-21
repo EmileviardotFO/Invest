@@ -10,14 +10,13 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-21 05:05 UTC.
 
-**File** : 1173 à faire · 4 en cours · 175 faites (file mise à jour le 2026-12-20).
+**File** : 1173 à faire · 3 en cours · 176 faites (file mise à jour le 2026-12-20).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - IntegraFin (IHP.L) — complète, commencée 2026-12-21T04:50:33Z
-- Hammerson (HMSO.L) — rapide, commencée 2026-12-21T04:50:33Z
 - Electrolux Professional (EPRO-B.ST) — rapide, commencée 2026-12-21T04:50:33Z
 - Sparebanken Norge (SBNOR.OL) — rapide, commencée 2026-12-21T04:50:33Z
 
