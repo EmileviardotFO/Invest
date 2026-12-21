@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 159
+- pas encore contrôlée : 160
 - corrigé : 27
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **159** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **160** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -265,6 +265,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - HMSO.L — rapide, analyse du 2026-12-21
 - KKR — complète, analyse du 2026-12-21
 - PUUILO.HE — rapide, analyse du 2026-12-21
+- SBNOR.OL — rapide, analyse du 2026-12-21
 - TDG — rapide, analyse du 2026-12-21
 - TRP — rapide, analyse du 2026-12-21
 - TWEKA.AS — rapide, analyse du 2026-12-21

@@ -1,0 +1,344 @@
+{
+ "tk": "SBNOR.OL",
+ "name": "Sparebanken Norge",
+ "place": "Euronext Oslo (Oslo Børs)",
+ "cur": "NOK",
+ "type": "rapide",
+ "cours": 202.55,
+ "verdict": "attendre — grande caisse d'épargne norvégienne très solide (CET1 de 18,1 %, pertes de 0,06 % des prêts, coûts à 32 % des revenus). Mais la croissance de 57 % vue par le radar vient de la fusion : par certificat, le bénéfice est stable en 2025 (+0,7 %) et recule de 8 % sur neuf mois en 2026. À 12,7 fois le bénéfice et environ 1,7 fois l'actif net, le prix suppose déjà les synergies.",
+ "eliminatoires": "Aucun critère déclenché. CET1 de 18,1 % contre 14,9 % exigés ; financement de marché important mais sécurisé (obligations sécurisées de Sparebanken Norge Boligkreditt) ; pas d'anomalie comptable repérée.",
+ "structurel": "Mixte. Structurel : la fusion change la taille, pas le rendement par certificat (BPA stable en 2025, −8,5 % sur neuf mois en 2026). Passager : les coûts de fusion (environ 25 M NOK par trimestre) et le recul de la marge d'intérêt, qui dépend du cycle des taux.",
+ "these": "Une caisse d'épargne régionale devenue nationale par trois fusions en sept mois. Le porteur de certificat reçoit 41 % d'un bénéfice solide et bien capitalisé. La hausse affichée vient de la taille ; le gain réel pour le porteur dépend des synergies et du capital libéré, déjà en partie dans le prix.",
+ "histoire": "Sparebanken Vest (Bergen, certificats cotés sous SVEG) absorbe Sparebanken Sør (Kristiansand) le 2025-05-02 et prend le nom de Sparebanken Norge (symbole SBNOR, ISIN NO0006000900 inchangé) : 1,437 certificat pour un certificat Sør, 59 895 314 certificats émis, 169 616 500 au total. Fusion juridique avec Oslofjord Sparebank le 2025-12-01 : 173 287 437 certificats fin 2025. Fusion informatique achevée en octobre 2026. Premiers porteurs : Sparebankstiftelsen Sparebanken Sør 10,0 %, SEB (prête-nom) 7,3 %, Sparebankstiftinga Hardanger 6,9 %.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Issue de Sparebanken Vest (Bergen), Sparebanken Sør (Kristiansand) puis Oslofjord Sparebank : 513,2 Md NOK de prêts au 2026-09-30",
+    "Banque de proximité dense sur la côte ouest et le sud, plus Bulder, marque de crédit immobilier en ligne visée à 86 Md NOK fin 2026"
+   ],
+   "contre": [
+    "Un seul pays, et la moitié du bilan en crédit immobilier aux particuliers",
+    "59 % des fonds propres appartiennent à la « communauté » (fondations, fonds de dons) : le porteur de certificat n'a que 41 % du bénéfice"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Coûts à 31,8 % des revenus sur neuf mois, contre 41,6 % pour SpareBank 1 SMN (fiche du 2026-12)",
+    "Taille : 425 M NOK de synergies de coûts visées fin 2027, 3,4 Md NOK de capital libéré visé"
+   ],
+   "contre": [
+    "Crédit immobilier banalisé, concurrence de DNB et des banques en ligne",
+    "Coefficient qui se dégrade (28,4 % sur neuf mois en 2025)"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Revenu d'intérêt récurrent : 9 400 M NOK en 2025, environ 80 % des revenus",
+    "Commissions en hausse : 493 M NOK au 3e trimestre 2026 (+9 %)"
+   ],
+   "contre": [
+    "Très sensible au taux de Norges Bank : marge d'intérêt en recul au 3e trimestre (2 664 contre 2 760 M NOK)",
+    "Dépôts = 46 % des prêts seulement : forte dépendance aux obligations sécurisées"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "CET1 de 18,1 % au 2026-09-30 contre 14,9 % exigés et 15,9 % visés",
+    "Pertes sur prêts : 233 M NOK sur neuf mois, environ 0,06 % des prêts par an",
+    "Prêts douteux : 0,71 % des prêts au 2025-09-30"
+   ],
+   "contre": [
+    "Financement de marché important (prêts 487,5 Md NOK pour 225,6 Md NOK de dépôts fin 2025)",
+    "Trois fusions en sept mois : comptes 2024 et 2025 non comparables, coûts de fusion encore en cours"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 12,7, proche de la médiane des banques européennes (12,1)",
+    "Rentabilité de 14,2 % sur neuf mois, au-dessus de la médiane (12,5 %)",
+    "Dividende 2025 de 12,0 NOK, 5,9 %"
+   ],
+   "contre": [
+    "Environ 1,7 fois l'actif net par certificat, contre 1,5 en médiane et 1,6 « justifié » par la rentabilité",
+    "PER au-dessus de sa médiane propre (9) d'après l'étage 1",
+    "Dividende 2025 à 72 % du bénéfice par certificat, au-delà de la politique (environ 50 %) : le prochain devrait baisser"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Synergies de coûts : environ +0,75 NOK par certificat, +5 %",
+    "Capital excédentaire de 2,2 points de CET1, capital libéré par la fusion"
+   ],
+   "contre": [
+    "Espérance d'environ 2,4 % à 12 mois, 4,4 %/an à 5 ans (hypothèses à nous)",
+    "Asymétrie de 0,61 : une baisse des taux ou des pertes immobilières pèserait plus que les synergies"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "202,55 NOK",
+   "Clôture du 2026-12-18 relevée à l'étage 1 (data/fundamentals/eu.json) ; pas de fichier docs/charts pour cette valeur."
+  ],
+  [
+   "Nombre de certificats",
+   "173,29 millions",
+   "Rapport annuel 2025 (173 287 437, nominal 25 NOK). L'étage 1 retient 370,26 millions : faux (résultat total du groupe divisé par le BPA, alors que le BPA ne porte que sur 41 % du résultat)."
+  ],
+  [
+   "Capitalisation",
+   "35 099 M NOK ; ≈ 3,28 Md€ ; ≈ 3,51 Md$",
+   "202,55 × 173,29 ; 10,70 NOK par euro (étage 1), 1 € = 1,0704 $ (BCE, 2026-12-18). L'étage 1 (74 997 M NOK) surestime de 114 %."
+  ],
+  [
+   "BPA de douze mois",
+   "15,91 NOK",
+   "4e trimestre 2025 3,90 + 1er 2026 4,48 + 2e 3,87 + 3e 3,66 (communiqués)."
+  ],
+  [
+   "PER",
+   "12,7 comptable",
+   "202,55 / 15,91 ; banques européennes 12,1 (data/sectors.json) ; SpareBank 1 SMN 12,3."
+  ],
+  [
+   "Croissance « 57 % »",
+   "Effet de fusion",
+   "Résultat net +41 % (6 574 contre 4 652 M NOK), base du dividende +38 %, nombre de certificats +58 % (109,8 → 173,3 millions), bilan +72 %. Par certificat : BPA 16,78 contre 16,66 (+0,7 %). Pas de pro forma 2024 publié dans le rapport annuel."
+  ],
+  [
+   "BPA sur neuf mois",
+   "12,01 contre 13,12 NOK (−8,5 %)",
+   "4,48 + 3,87 + 3,66 contre 4,78 + 4,33 + 4,01 (le 1er trimestre 2025 = Sparebanken Vest seule)."
+  ],
+  [
+   "Actif net par certificat",
+   "≈ 119 NOK fin 2025 ; ≈ 113 par la rentabilité",
+   "(54 751 − 4 280 hybrides) × 41,0 % / 173,29, avant versement du dividende ; recoupement : 12,01 × 4/3 / 14,2 %. Chiffre publié non trouvé."
+  ],
+  [
+   "Cours / actif net",
+   "≈ 1,7 (1,70 à 1,80)",
+   "202,55 / 119,4 ou / 112,8 ; médiane européenne 1,5. Justifié par la rentabilité : (14 − 3) / (10 − 3) = 1,57 (coût des fonds propres 10 %, croissance 3 % : hypothèses)."
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "14,2 % sur neuf mois (publié) ; 12,7 % au 3e trimestre",
+   "Objectif > 13 % ; 16,2 % hors effets de fusion."
+  ],
+  [
+   "CET1",
+   "18,1 % ; excédent de 2,2 points",
+   "Objectif 15,9 % ; exigence 14,9 % (communiqués)."
+  ],
+  [
+   "Coût du risque",
+   "≈ 0,06 % des prêts",
+   "(103 + 33 + 97) × 4/3 / 504 Md NOK de prêts moyens ; 3e trimestre : 0,08 %."
+  ],
+  [
+   "Coefficient d'exploitation",
+   "31,8 % sur neuf mois (28,4 %)",
+   "Publié ; objectif < 30 % hors coûts de fusion."
+  ],
+  [
+   "Dividende 2025",
+   "12,0 NOK ; 5,9 % ; 72 % du BPA",
+   "12,0 / 202,55 ; / 16,78. Distribution totale (porteurs, clients, dons) = 81,7 % du résultat : (2 079 + 1 470 + 1 528) / 6 213."
+  ],
+  [
+   "VE, cash-flow libre",
+   "non retenus (banque)",
+   "Sans objet."
+  ],
+  [
+   "Synergies par certificat",
+   "≈ 0,75 NOK, +4,7 %",
+   "425 M NOK × 75 % (impôt 25 %) × 41 % / 173,29."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 2,4 %",
+   "Scénarios pondérés, dividende supposé de 8 NOK (50 % du bénéfice) compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 4,4 %/an",
+   "Moyenne pondérée des rendements annualisés, dividendes cumulés non réinvestis."
+  ],
+  [
+   "Asymétrie",
+   "0,61",
+   "16,6 % contre −27,4 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Taux élevés, synergies en avance : 17,5 NOK × 13,5 → environ 236 NOK (+17 %)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "BPA d'environ 16,3, multiple stable : 16,3 × 12,5 → environ 204 NOK (+1 %), dividende d'environ 4 % en plus."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Baisse des taux et pertes immobilières : 14 NOK × 10,5 → environ 147 NOK (−27 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Synergies pleines, Bulder rentable : 21 NOK × 13 → environ 273 NOK (+9,6 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "BPA de 18,5, multiple de 12 → environ 222 NOK (+5,5 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Cycle immobilier norvégien, marges écrasées : 14 NOK × 10 → environ 140 NOK (−2,9 %/an, dividendes compris)."
+  }
+ ],
+ "risques": [
+  "Retournement de l'immobilier norvégien : la moitié du bilan en crédit immobilier.",
+  "Baisse des taux de Norges Bank : la marge d'intérêt recule déjà au 3e trimestre 2026.",
+  "Intégration de trois banques : synergies en retard (« réalisées dans une mesure limitée » au 3e trimestre 2026), départs, systèmes.",
+  "Dépendance au financement de marché (dépôts = 46 % des prêts).",
+  "Retour du dividende à 50 % du bénéfice après un exercice 2025 à 72 %."
+ ],
+ "changer": "Plus positif : coefficient d'exploitation sous 30 % hors coûts de fusion ; BPA trimestriel au-dessus de 4,3 NOK ; rachat ou dividende exceptionnel financé par le capital libéré ; cours sous 170 NOK (1,4 fois l'actif net) à résultats inchangés. Plus négatif : pertes au-dessus de 0,2 % des prêts ; CET1 sous 17 % ; rentabilité sous 12 % deux trimestres de suite.",
+ "faits": [
+  {
+   "d": "2025-05-02",
+   "t": "Fusion de Sparebanken Vest et Sparebanken Sør : naissance de Sparebanken Norge, 169,6 millions de certificats."
+  },
+  {
+   "d": "2025-12-01",
+   "t": "Fusion juridique avec Oslofjord Sparebank : 173,3 millions de certificats."
+  },
+  {
+   "d": "2026-01-30",
+   "t": "Résultats 2025 : avant impôt 8 110 M NOK (5 641), BPA 16,78 NOK (16,66), rentabilité 15,9 %, CET1 17,5 %, dividende 12,0 NOK (8,5)."
+  },
+  {
+   "d": "2026-04-30",
+   "t": "1er trimestre : BPA 4,48 NOK (4,78 pour Vest seule), rentabilité 16,1 %, programme de transformation (IA, crédit numérique, siège à Kristiansand)."
+  },
+  {
+   "d": "2026-08-11",
+   "t": "2e trimestre et journée investisseurs : BPA 3,87 (4,33), objectifs 2026-2028 (rentabilité > 13 %, coûts < 30 % des revenus, CET1 > 15,9 %, distribution d'environ 50 %)."
+  },
+  {
+   "d": "2026-10-30",
+   "t": "3e trimestre : avant impôt 2 138 M NOK, BPA 3,66 (4,01), rentabilité 12,7 %, CET1 18,1 %, prêts 513,2 Md NOK ; fusion informatique achevée."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Résultats du 4e trimestre et de l'exercice 2026, proposition de dividende (date à confirmer)"
+  },
+  {
+   "d": "2027-03",
+   "t": "Assemblée des déposants, détachement du dividende (à confirmer)"
+  },
+  {
+   "d": "2027-04",
+   "t": "Résultats du 1er trimestre 2027 (à confirmer)"
+  }
+ ],
+ "niveaux": "202,55 NOK le 2026-12-18 (plus haut d'un an 215,35). Repères sur 15,91 NOK de BPA : 10 fois = 159 NOK ; 12 = 191 NOK ; 14 = 223 NOK. Sur un actif net d'environ 119 NOK : 1,4 fois = 167 NOK ; 1,6 fois = 191 NOK.",
+ "dividende": "8,5 NOK (2024, Sparebanken Vest), 12,0 NOK (2025, 72 % du BPA, 5,9 %). Politique : environ 50 % du bénéfice ; une partie du résultat va aussi aux clients (dividende client de 1 470 M NOK) et aux dons. Un versement par an, au printemps.",
+ "acces": "Oslo, en couronnes norvégiennes. Éligibilité PEA d'un certificat de fonds propres norvégien : à vérifier. Retenue norvégienne de 25 %, ramenée à 15 % par la convention fiscale franco-norvégienne (formulaire à vérifier). Échanges d'environ 2,2 M$ par jour (étage 1). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "taux directeur norvégien": 1,
+  "pertes sur crédits": -2,
+  "immobilier norvégien": -1,
+  "concurrence sur les dépôts": -1,
+  "couronne norvégienne": 1,
+  "exigences de capital": -1,
+  "synergies de fusion": 1
+ },
+ "liens": [
+  [
+   "MING.OL",
+   "pair noté du maillon (SpareBank 1 SMN)"
+  ],
+  [
+   "SB1NO.OL",
+   "concurrent (SpareBank 1 Sør-Norge)"
+  ],
+  [
+   "DNB.OL",
+   "concurrent"
+  ],
+  [
+   "MORG.OL",
+   "concurrent (Sparebanken Møre)"
+  ],
+  [
+   "BBVA.MC",
+   "valeur notée du maillon"
+  ],
+  [
+   "WFC",
+   "valeur notée du maillon"
+  ]
+ ],
+ "averifier": [
+  "Actif net par certificat publié (estimé ici à 113-119 NOK)",
+  "Pro forma 2024 des trois banques réunies (non trouvé dans le rapport annuel)",
+  "Nombre de certificats au 2026-09-30 (rachats pour le plan d'épargne des salariés)",
+  "Exigence CET1 actuelle et risques pondérés : excédent de capital en NOK non chiffré",
+  "Effet de la hausse de taux de Norges Bank de juillet 2026 (source secondaire)",
+  "Auditeur : non lu dans le rapport annuel",
+  "Éligibilité PEA, procédure de retenue à 15 %, Trade Republic"
+ ],
+ "sources": [
+  "Sparebanken Norge, rapport annuel 2025 (Euronext Oslo, 2026-03-27)",
+  "Communiqués trimestriels 2026-01-30, 2026-04-30, 2026-08-11, 2026-10-30 (reprises Inderes des avis Oslo Børs)",
+  "Sparebanken Vest et Sparebanken Sør, informations pour la réalisation de la fusion (2025-04-23)",
+  "Quartr, résumés des présentations Q2 et Q3 2026 (source secondaire, objectifs)",
+  "Cours et change : data/fundamentals/eu.json (2026-12-18), data/fx.json (BCE), data/sectors.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3,5×16 + 3,5×16 + 4×12) / 56 = 72 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 2,5 = 50. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche sectorielle banque : méthode générale, ratios bancaires (cours / actif net par certificat, rentabilité, PER, CET1, coût du risque, distribution), pas de VE ni de cash-flow libre. Certificat de fonds propres : le BPA ne porte que sur la part des porteurs (41 %). Maillon banques : SpareBank 1 SMN 72 / 50, BBVA 73 / 60, Wells Fargo 68 / 70, Western Alliance 65 / 80, Shawbrook 60 / 80, Northpointe 55 / 80. Valorisation en dessous du tiers supérieur et sous 60 : pas de promotion. Erreurs de l'étage 1 : 370,26 millions de certificats contre 173,29, capitalisation surestimée de 114 % ; croissance de 57 % = effet de fusion. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-21",
+ "notes": {
+  "q": 72,
+  "p": 50,
+  "v": 50,
+  "conf": "moyenne"
+ }
+}
