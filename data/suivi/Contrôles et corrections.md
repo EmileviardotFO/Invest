@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 163
+- pas encore contrôlée : 164
 - corrigé : 27
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **163** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **164** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -272,5 +272,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - WEIR.L — rapide, analyse du 2026-12-21
 - ELE.MC — rapide, analyse du 2026-12-22
 - GLE.PA — rapide, analyse du 2026-12-22
+- RAT.L — rapide, analyse du 2026-12-22
 - SYSR.ST — rapide, analyse du 2026-12-22
 
