@@ -4,8 +4,8 @@
  "file": {
   "total": 1360,
   "todo": 1174,
-  "en_cours": 3,
-  "fait": 183,
+  "en_cours": 2,
+  "fait": 184,
   "maj_file": "2026-12-21"
  },
  "en_cours": [
@@ -18,12 +18,6 @@
   {
    "symbol": "BBOX.L",
    "name": "Tritax Big Box",
-   "type": "rapide",
-   "started": "2026-12-22T01:15:00Z"
-  },
-  {
-   "symbol": "TELIA.ST",
-   "name": "TELIA COMPANY AB",
    "type": "rapide",
    "started": "2026-12-22T01:15:00Z"
   }
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 29,
-  "rapide": 154
+  "rapide": 155
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.9
+  "rapide": 11.0
  },
  "projection_objectif": {
   "complete": "2027-01-04",
@@ -1052,9 +1046,9 @@
   {
    "date": "2026-12-22",
    "complete": 0,
-   "rapide": 4,
+   "rapide": 5,
    "cumul_complete": 29,
-   "cumul_rapide": 154
+   "cumul_rapide": 155
   }
  ],
  "secteurs": {
@@ -1119,7 +1113,7 @@
    "complete_fait": 2
   },
   "telecoms-medias": {
-   "fait": 10,
+   "fait": 11,
    "todo": 65,
    "complete_fait": 0
   }
@@ -1532,7 +1526,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 164,
+  "pas encore contrôlée": 165,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2355,6 +2349,11 @@
   },
   {
    "symbole": "SYSR.ST",
+   "date": "2026-12-22",
+   "type": "rapide"
+  },
+  {
+   "symbole": "TELIA.ST",
    "date": "2026-12-22",
    "type": "rapide"
   }
