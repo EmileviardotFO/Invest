@@ -1,0 +1,382 @@
+{
+ "tk": "TRE.MC",
+ "name": "Técnicas Reunidas, S.A.",
+ "place": "Bourse de Madrid",
+ "cur": "EUR",
+ "cours": 34.22,
+ "verdict": "à surveiller — ensemblier espagnol au carnet record (14 141 M€, 2,1 années de ventes) et en trésorerie nette (628 M€), mais cette trésorerie est en grande partie avancée par les clients, 87 % du carnet du Moyen-Orient est encore en ingénierie, la marge reste de 4 à 5 % et le titre se paie 15,8 fois le bénéfice de douze mois contre 9,8 en médiane propre sur six ans",
+ "eliminatoires": "Aucun critère déclenché. Trésorerie nette de 627,6 M€ au 2026-09-30 (communiqué des neuf mois, 2026-11-13), prêts de la SEPI (175 M€ participatif + 82,5 M€ ordinaire restant) remboursés par anticipation le 2025-12-01. Réserve forte : cette trésorerie repose sur le fonds de roulement (avances des clients) ; fonds propres de 668 M€ seulement face à 4 393 M€ de créances et 4 404 M€ de dettes fournisseurs au 2026-06-30. Gouvernance : héritiers de José Lladó 37,55 % (Araltec et Aragonesas, rapport de gouvernement d'entreprise 2024), président exécutif Juan Lladó : société familiale contrôlée de fait. Auditeur Deloitte depuis 2017.",
+ "structurel": "Mixte. Structurel et favorable : vague d'investissements gaziers et pétroliers du Golfe (ADNOC, Aramco, KJO), centrales à gaz pour les centres de données (Meta au Canada, RWE en Allemagne), carnet record. Passager mais lourd : le conflit au Moyen-Orient a coûté 45 M€ d'EBIT au premier trimestre 2026 et a fait tomber le carnet à 9 211 M€ fin mars avant les grands contrats du deuxième trimestre. Structurel et défavorable : métier de forfaits clés en main à 4-5 % de marge, où un seul contrat raté (Sitra pour Bapco, segment Upstream & Refining à −57,7 M€ d'EBIT en 2025) efface une année de bénéfice.",
+ "these": "Ingénieriste et constructeur clés en main (EPC) d'usines de raffinage, de traitement du gaz, de pétrochimie et de centrales électriques, surtout au Moyen-Orient. 2025 a été une année de redressement (CA +45 %, EBIT +61 %, prêts de l'État remboursés) ; 2026 une année de carnet (7 552 M€ de commandes en neuf mois, dont Upper Zakum pour plus de 5 Md€, le plus gros contrat de son histoire en maître d'œuvre unique). La société promet un bénéfice 2027 supérieur à celui de 2026 et reprend le dividende (30 % du résultat 2026). La thèse tient si les marges remontent vers 5 % sur un carnet très concentré ; elle casse si un grand forfait tourne mal ou si le Golfe se dégrade.",
+ "histoire": "Société madrilène fondée en 1959 (à relire), entrée en Bourse à Madrid en 2006, contrôlée par la famille Lladó. Sortie de l'Ibex 35 en 2019 après des contrats à perte ; prêts de la SEPI (fonds de soutien aux entreprises stratégiques) de 340 M€ en février 2022 ; augmentation de capital de 150,1 M€ en mai 2023 (24,4 M d'actions nouvelles, environ 6,15 € par action, calcul à nous), qui porte le capital à 80,3 M d'actions. Remboursement anticipé de la SEPI le 2025-12-01, retour dans l'Ibex 35 le 2026-12-21.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Carnet record de 14 141 M€ au 2026-09-30 (+23 % sur un an)",
+    "Contrats phares 2026 : Upper Zakum (ADNOC et Exxon, plus de 5 Md€), Dorra (KJO, plus de 1,4 Md€), centrale Greenlight pour Meta au Canada (570 M€)",
+    "Position dans les centrales à gaz pour centres de données (activité logée dans TR Power, filiale créée par apport partiel en 2026)"
+   ],
+   "contre": [
+    "Technologies bas carbone : moins de 1 % du carnet au 2026-06-30",
+    "Carnet à 64 % raffinage et amont pétrolier, 29 % gaz : dépendance au cycle des investissements pétroliers",
+    "Concentration régionale : environ 11,2 Md€ du carnet au Moyen-Orient (9,7 + 1,0 + 0,5 Md€, d'après Saudi Gulf Projects)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Références longues auprès d'ADNOC, d'Aramco et de QatarEnergy : nécessaires pour être qualifié aux appels d'offres",
+    "Maître d'œuvre unique sur Upper Zakum, sans partenaire de consortium"
+   ],
+   "contre": [
+    "Métier d'appels d'offres où le prix décide : marge d'EBIT de 4,3 % sur douze mois",
+    "Concurrents de grande taille (Saipem, Technip Energies, Maire, coréens et chinois)",
+    "Pertes répétées sur des forfaits (Upstream & Refining −57,7 M€ d'EBIT en 2025, Sitra)"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Carnet de 2,1 années de chiffre d'affaires : visibilité jusqu'en 2028",
+    "Commandes sur facturation de 1,58 en neuf mois 2026",
+    "Services d'ingénierie (254 M€ de ventes en 2025) moins risqués"
+   ],
+   "contre": [
+    "Ventes par projets, à forfait : quasi rien de récurrent (services environ 4 % du CA)",
+    "Marge moyenne de 1,4 % sur six exercices, écart-type de 3,5 points (étage 1) : années de pertes",
+    "Trésorerie dépendante du calendrier des avances et des encaissements"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Trésorerie nette de 627,6 M€ au 2026-09-30, prêts de l'État remboursés",
+    "Cash produit en 2025 d'environ 113 M€ avant remboursement de la SEPI, 72 % du bénéfice (calcul à nous)"
+   ],
+   "contre": [
+    "Trésorerie « empruntée » : besoin en fonds de roulement négatif (−145,7 M€ fin 2025), le saut de 344 à 628 M€ au troisième trimestre suit les avances des grands contrats",
+    "Fonds propres de 668 M€ pour 14,1 Md€ de carnet : peu de coussin en cas de contrat à perte",
+    "Garanties Bapco (418 M€ pour le consortium) appelées ; provisions à long terme portées de 82 à 127 M€ ; pas de tableau de flux dans les communiqués"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "VE / EBIT de 7,4 contre 10,3 en médiane du maillon européen (étage 1)",
+    "PER de 15,8 sur douze mois, sous le maillon (18,2)",
+    "Si le bénéfice 2027 monte comme promis, PER d'environ 12 sur 2027 (hypothèse à nous)"
+   ],
+   "contre": [
+    "PER 61 % au-dessus de sa médiane sur six ans (9,8, étage 1)",
+    "Le maillon se paie 41 % au-dessus de son historique : la comparaison au maillon flatte",
+    "Sans compter la trésorerie empruntée, VE / EBIT de 9,6"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Bénéfice 2027 annoncé supérieur à 2026",
+    "Indemnisation possible des surcoûts du Golfe par les clients au quatrième trimestre"
+   ],
+   "contre": [
+    "Espérance d'environ 1,5 % à 12 mois, dividende compris",
+    "Asymétrie de 0,85",
+    "Rendement attendu d'environ 3,3 % par an à 5 ans"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "34,22 €",
+   "Clôture du 2026-12-21 (étage 1), cohérente avec 33,64 € le 2026-12-10 (Finect) ; 27,28 € le 2026-08-10, plus haut de l'année 38,66 € le 2026-02-27 (Estrategias de Inversión). L'étage 1 donne un plus haut sur 52 semaines de 36,96 : à relire."
+  ],
+  [
+   "Actions",
+   "78,11 M",
+   "80 301 265 actions (capital inchangé depuis le 2023-05-08) moins 2 191 252 autodétenues (2,73 %, rapport de gouvernement 2024). Rachat de 50 M€ (environ 2 M d'actions) lancé le 2026-09-16 : actions déjà rachetées non déduites (à relire)."
+  ],
+  [
+   "Capitalisation",
+   "2 673 M€",
+   "34,22 × 78,11 M (étage 1 : 2 709, sur la moyenne pondérée de 79,16 M)."
+  ],
+  [
+   "Chiffre d'affaires de douze mois",
+   "6 664 M€",
+   "6 465,9 (2025) + 4 794,4 − 4 596,4 (neuf mois 2026 et 2025)."
+  ],
+  [
+   "EBIT de douze mois",
+   "289,2 M€ ; marge 4,3 %",
+   "291,1 + 202,6 − 204,5, comptable, après 45 M€ de provision Moyen-Orient, 37 M€ de gain Teesside et 30 M€ de provision de litige."
+  ],
+  [
+   "EBITDA de douze mois",
+   "331,0 M€",
+   "329,7 + 233,3 − 232,0."
+  ],
+  [
+   "Bénéfice de douze mois",
+   "169,4 M€ ; BPA 2,17 €",
+   "Part du groupe : 156,7 + 119,6 − 106,9."
+  ],
+  [
+   "PER",
+   "15,8 comptable sur douze mois ; 15,1 sur 2026 estimé",
+   "2 673 / 169,4. Estimation 2026 à nous : 119,6 + (295 − 202,6 − 10) × 0,7 = 177 M€, sur l'objectif d'EBIT d'environ 295 M€."
+  ],
+  [
+   "Valeur d'entreprise",
+   "2 138 M€",
+   "2 673 − 627,6 (trésorerie nette au 2026-09-30) + 92,3 (loyers IFRS 16 fin 2025 : 26,2 + 66,1)."
+  ],
+  [
+   "VE / EBIT",
+   "7,4 ; 9,6 sans la trésorerie",
+   "2 138 / 289,2. Sans compter la trésorerie nette (avances des clients) : 2 765 / 289,2. Étage 1 : 8,2."
+  ],
+  [
+   "VE / EBITDA",
+   "6,5",
+   "2 138 / 331,0."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "−1,6 (trésorerie nette)",
+   "(92,3 − 627,6) / 331,0, loyers inclus."
+  ],
+  [
+   "Cash-flow libre",
+   "≈ 113 M€ en 2025, rendement 4,2 % ; ≈ 376 M€ sur douze mois (14 %), gonflé par les avances",
+   "Pas de tableau de flux dans les communiqués : variation de la trésorerie nette avant remboursement de la SEPI. 2025 : 331,6 − 393,8 + 175. Douze mois : 627,6 − 427 + 175. Dépend du fonds de roulement : non représentatif."
+  ],
+  [
+   "Conversion en cash",
+   "≈ 72 % (2025)",
+   "113 / 156,7."
+  ],
+  [
+   "Carnet en années de CA",
+   "2,1",
+   "14 141 / 6 664. Commandes sur facturation des neuf mois : 7 552 / 4 794 = 1,58."
+  ],
+  [
+   "Dividende",
+   "≈ 0,68 € sur 2026 (2,0 %) ; acompte ≈ 0,27 €",
+   "30 % × 177 / 78,11 (estimation à nous) ; acompte d'environ 21 M€ en janvier 2027, montant par action à relire. Rachat de 50 M€ en plus (1,9 % de la capitalisation)."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 3,8 %/an",
+   "8 % moins le rendement du cash-flow libre 2025 (4,2 %)."
+  ],
+  [
+   "ROIC moins WACC",
+   "non calculé",
+   "Capitaux investis négatifs ou faibles (fonds de roulement négatif) : le ROIC de l'étage 1 (85,9 %) n'a pas de sens ici."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 1,5 %",
+   "Scénarios pondérés 25/50/25, dividende (2 %) compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 3,3 %/an",
+   "Moyenne pondérée des rendements annualisés, dividende compris."
+  ],
+  [
+   "Asymétrie",
+   "0,85",
+   "30,2 % contre −35,7 %, hors dividende."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 18,2 ; VE / EBIT 10,3 ; VE / EBITDA 6,7 ; marge 5,8 % ; PER historique 12,9",
+   "Étage 1, construction et ingénierie en Europe (23 sociétés, chiffres non relus). DEME (fiche rapide) : qualité 69, valorisation 70."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Marge vers 5 %, indemnisation des surcoûts du Golfe, nouveaux contrats gaziers : BPA 2027 de 3,30 × 13,5 → environ 44,50 € (+30 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Objectifs tenus, bénéfice 2027 d'environ 225 M€ : 2,90 × 12 → environ 34,80 € (+2 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Dérive d'un grand forfait ou aggravation du conflit, règlement Bapco coûteux : 2,00 × 11 → environ 22 € (−36 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Carnet exécuté à 5 % de marge, essor des centrales pour centres de données : 4,50 × 13 → environ 58,50 € (+13,8 %/an dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Cycle pétrolier et gazier qui ralentit après 2028, marge de 4,5 % : 3,60 × 11 → environ 39,60 € (+5,3 %/an dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Retour des contrats à perte comme en 2019-2022, carnet qui fond : 2,00 × 9 → environ 18 € (−11 %/an dividende compris)."
+  }
+ ],
+ "risques": [
+  "Contrat à forfait qui dérive : une perte de 5 % sur Upper Zakum (plus de 5 Md€) effacerait plus d'une année de bénéfice.",
+  "Conflit au Moyen-Orient et détroit d'Ormuz : environ 79 % du carnet dans le Golfe (calcul à nous, d'après Saudi Gulf Projects).",
+  "Trésorerie qui se retourne quand les avances sont consommées : besoin en fonds de roulement à financer.",
+  "Litiges : garanties de Sitra (Bapco, 418 M€ pour le consortium), provision de litige de 30 M€ ; arbitrage en cours.",
+  "Concentration clients : ADNOC, Aramco, KJO, Bapco.",
+  "Cycle des investissements pétroliers et gaziers : prix du pétrole, décisions des compagnies nationales."
+ ],
+ "changer": "Plus positif : marge d'EBIT de 5 % tenue deux trimestres de suite ; tableau de flux montrant un cash-flow libre positif hors avances ; règlement Bapco sans nouvelle charge ; part du gaz et des centrales en hausse. Plus négatif : nouvelle provision sur un grand projet ; trésorerie nette qui chute sans dividende ni rachat ; objectif 2026 manqué ; bénéfice 2027 inférieur à 2026.",
+ "faits": [
+  {
+   "d": "2025-12-01",
+   "t": "Remboursement anticipé des prêts de la SEPI : 175 M€ participatif et 82,5 M€ ordinaire restant (échéance prévue en août 2026)."
+  },
+  {
+   "d": "2026-02-27",
+   "t": "Exercice 2025 : CA 6 465,9 M€ (+45 %), EBIT 291,1 M€ (+61 %), bénéfice 156,7 M€ (+75 %), trésorerie nette 331,6 M€, carnet 10 553 M€ ; dividende de 30 % du résultat 2026."
+  },
+  {
+   "d": "2026-05-14",
+   "t": "Premier trimestre : provision de 45 M€ liée au conflit au Moyen-Orient, EBIT 31 M€ (−37 %), carnet 9 211 M€."
+  },
+  {
+   "d": "2026-06",
+   "t": "Contrat Upper Zakum (ADNOC et Exxon, Émirats), plus de 5 Md€, le plus gros de son histoire en maître d'œuvre unique."
+  },
+  {
+   "d": "2026-07-30",
+   "t": "Premier semestre : CA 3 060,8 M€ (+12 %), EBIT 104,2 M€, bénéfice 59,3 M€, carnet 13 938 M€."
+  },
+  {
+   "d": "2026-08-10",
+   "t": "Un tribunal britannique laisse Bapco appeler 418 M€ de garanties du consortium Técnicas Reunidas – Technip – Samsung (raffinerie de Sitra) ; la société dit les appels suspendus depuis juin."
+  },
+  {
+   "d": "2026-09-16",
+   "t": "Rachat d'actions de 50 M€ (environ 2 M d'actions)."
+  },
+  {
+   "d": "2026-11-13",
+   "t": "Neuf mois : CA 4 794,4 M€ (+4 %), EBIT 202,6 M€, bénéfice 119,6 M€ (+12 %), commandes 7 552 M€, carnet record 14 141 M€, trésorerie nette 627,6 M€ ; objectif d'EBIT 2026 relevé à environ 295 M€ ; acompte d'environ 21 M€."
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Retour dans l'Ibex 35 à la place d'Acciona Energía."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Acompte sur dividende 2026 (environ 21 M€, date à confirmer)"
+  },
+  {
+   "d": "2027-02",
+   "t": "Résultats annuels 2026 et objectifs 2027 (fin février les années précédentes, date à confirmer)"
+  },
+  {
+   "d": "à venir",
+   "t": "Issue de l'arbitrage et de la négociation avec Bapco (Sitra)"
+  }
+ ],
+ "niveaux": "34,22 €, 11 % sous le plus haut de l'année (38,66 € le 2026-02-27) ; 27,28 € le 2026-08-10 ; 20,64 € au plus bas du 2025-08-04. Repères : 12 fois le bénéfice de douze mois = 26 € ; 12 fois le bénéfice 2027 central (2,90 €) = 34,80 €.",
+ "dividende": "Aucun dividende de 2020 à 2025 (contraintes du prêt de la SEPI). Reprise : 30 % du résultat 2026, acompte d'environ 21 M€ (≈ 0,27 € par action, calcul à nous) en janvier 2027. Rachat de 50 M€ lancé le 2026-09-16.",
+ "acces": "Madrid, en euros. Société espagnole soumise à l'impôt sur les sociétés : éligible au PEA. Retenue espagnole de 19 %, ramenée à 15 % par la convention fiscale franco-espagnole (4 points à réclamer à l'Espagne). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "prix du pétrole et du gaz": 2,
+  "investissements des compagnies nationales du Golfe": 2,
+  "conflit au Moyen-Orient": -2,
+  "litiges et contrats à perte": -2,
+  "demande d'électricité des centres de données": 1,
+  "dollar contre euro": -1
+ },
+ "liens": [
+  [
+   "DEME.BR",
+   "pair du maillon construction-ingénierie, fiche rapide"
+  ],
+  [
+   "SPM.MI",
+   "concurrent (Saipem)"
+  ],
+  [
+   "TE.PA",
+   "concurrent et partenaire de consortium (Technip Energies, Sitra)"
+  ],
+  [
+   "MAIRE.MI",
+   "concurrent (Maire)"
+  ],
+  [
+   "028050.KS",
+   "partenaire de consortium (Samsung E&A, Sitra et Teesside)"
+  ]
+ ],
+ "averifier": [
+  "Actions rachetées depuis le 2026-09-16 et autodétention au 2026-12-31",
+  "Tableau des flux de trésorerie (comptes semestriels déposés à la CNMV)",
+  "Le prêt ordinaire de la SEPI était-il dans la dette financière de la trésorerie nette ?",
+  "Montant réellement payé au titre des garanties Bapco (Saudi Gulf Projects parle d'une baisse de 133 M€ de trésorerie avec le rachat)",
+  "Écart entre l'EBIT sous-jacent publié (247,6 M€) et le détail des éléments exceptionnels",
+  "Répartition du carnet par pays et part d'Upper Zakum",
+  "Participation actuelle des héritiers Lladó (succession) et de Cobas",
+  "Acompte par action et date",
+  "Année de création (1959)"
+ ],
+ "sources": [
+  "Técnicas Reunidas, communiqué des résultats 2025 (2026-02-27, PDF espagnol et anglais)",
+  "Técnicas Reunidas, communiqué du premier semestre 2026 (2026-07-30, PDF)",
+  "Técnicas Reunidas, nombre d'actions pour l'AG 2025 et rapport de gouvernement d'entreprise 2024 (2025-02)",
+  "Estrategias de Inversión : neuf mois 2026 (2026-11-13), Bapco (2026-08-10), SEPI et objectifs (2025-10-02), premier semestre (2026-07-30)",
+  "Demócrata (2026-11-13) et Quartr, résumé des résultats du troisième trimestre 2026 (2026-11-13)",
+  "El Español (2026-05-14) : premier trimestre 2026",
+  "MEED (2026-08-11) : garanties Bapco",
+  "Saudi Gulf Projects (2026-11) : contrats 2026 et carnet par région",
+  "Valencia Plaza (2023-05-03) : augmentation de capital",
+  "BORME (2026-03-13) : apport de l'activité centrales à TR Power",
+  "Finect (2026-12-11) : retour dans l'Ibex 35",
+  "Étage 1 Europe, data/sectors.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 2,5×16 + 2×16 + 3×12) / 56 = 51 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 3 = 60. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche sectorielle : méthode générale, avec en plus les repères d'un ensemblier (carnet en années de CA, commandes, marge d'exploitation, trésorerie nette lue avec le fonds de roulement, contrats à perte et litiges, prêt de la SEPI, augmentation de capital). Pilier 09 : la règle donnerait 5 (trésorerie nette), ramené à 3 car la trésorerie vient des avances des clients et les fonds propres sont minces. Cash-flow libre approché par la variation de trésorerie nette (pas de tableau de flux dans les communiqués). L'étage 1 a compté les actions en moyenne pondérée et donne un ROIC sans signification : corrigés ici. Exercice calendaire. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-22",
+ "type": "rapide",
+ "notes": {
+  "q": 51,
+  "p": 50,
+  "v": 60,
+  "conf": "faible"
+ }
+}

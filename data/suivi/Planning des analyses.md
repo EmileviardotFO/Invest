@@ -8,22 +8,20 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-22 01:38 UTC.
+Généré le 2026-12-22 05:04 UTC.
 
-**File** : 1174 à faire · 0 en cours · 186 faites (file mise à jour le 2026-12-21).
+**File** : 1167 à faire · 6 en cours · 187 faites (file mise à jour le 2026-12-21).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 22/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : Tritax Big Box (BBOX.L) — foncieres · Royaume-Uni · source promotion
-- Rapide : Técnicas Reunidas (TRE.MC) — construction-ingenierie · Espagne · source radar
-- Rapide : Vienna Insurance Group (VIG.VI) — assurance · Autriche · source radar
-- Rapide : Inmobiliaria Colonial (COL.MC) — foncieres · Espagne · source radar
-- Rapide : Europris (EPR.OL) — distribution-specialisee · Norvège · source radar · petite capitalisation
-- Rapide : Hacksaw AB (HACK.ST) — loisirs-voyage · Suède · source radar · petite capitalisation
-- Rapide : BIOMAR GROUP A/S (BIOMAR.CO) — agriculture · Danemark · source radar · petite capitalisation
+- Vienna Insurance Group (VIG.VI) — rapide, commencée 2026-12-22T04:50:24Z
+- Inmobiliaria Colonial (COL.MC) — rapide, commencée 2026-12-22T04:50:24Z
+- Europris (EPR.OL) — rapide, commencée 2026-12-22T04:50:24Z
+- Hacksaw AB (HACK.ST) — rapide, commencée 2026-12-22T04:50:24Z
+- BIOMAR GROUP A/S (BIOMAR.CO) — rapide, commencée 2026-12-22T04:50:24Z
+- Tritax Big Box (BBOX.L) — complète, commencée 2026-12-22T04:50:24Z
 
 ## Nuit du 23/12/2026
 
@@ -155,4 +153,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Fagron (FAGR.BR) — pharma · Belgique · source radar
 - Rapide : Aktiebolaget Industrivärden (INDU-C.ST) — gestion-actifs · Suède · source leader
 - Rapide : NINETY ONE PLC (N91.L) — gestion-actifs · Royaume-Uni · source radar · petite capitalisation
+
+### Passe de 04:47
+- **Complète** : Shell (SHEL.L) — integre-raffinage · Pays-Bas · source leader
+- Rapide : Otis Worldwide Corp (OTIS) — materiaux-batiment-equip · États-Unis · source leader
+- Rapide : Alliance Laundry Holdings Inc. (ALH) — materiaux-batiment-equip · États-Unis · source radar
+- Rapide : Ingram Micro Holding Corp (INGM) — distribution-electronique · États-Unis · source leader
+- Rapide : ACADIA PHARMACEUTICALS INC (ACAD) — pharma · États-Unis · source radar
+- Rapide : WILLIS TOWERS WATSON PLC (WTW) — courtiers-assurance · États-Unis · source leader
+- Rapide : SANDRIDGE ENERGY INC (SD) — exploration-production · États-Unis · source radar · petite capitalisation
 

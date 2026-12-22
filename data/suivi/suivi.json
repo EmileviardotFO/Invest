@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-22 01:38 UTC",
+ "genere": "2026-12-22 05:04 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1360,
-  "todo": 1174,
-  "en_cours": 0,
-  "fait": 186,
+  "todo": 1167,
+  "en_cours": 6,
+  "fait": 187,
   "maj_file": "2026-12-21"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-22 04:47",
-   "utc": "2026-12-22 04:47",
-   "complete": [
-    {
-     "symbol": "BBOX.L",
-     "name": "Tritax Big Box",
-     "maillon": "foncieres",
-     "pays": "Royaume-Uni",
-     "source": "promotion",
-     "priority": 32,
-     "reason": "Promue par la passe rapide du 2026-12-22 : qualité 72 (2e des 10 foncières notées) et valorisation 70 (seuil du tiers supérieur du maillon) ; 0,78 fois l'ANR EPRA mais 16,7 fois le bénéfice ajusté ; trancher le pari des centres de données (aucun locataire signé) et le mur de dette de 2028"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "TRE.MC",
-     "name": "Técnicas Reunidas",
-     "maillon": "construction-ingenierie",
-     "pays": "Espagne",
-     "source": "radar",
-     "priority": 453
-    },
-    {
-     "symbol": "VIG.VI",
-     "name": "Vienna Insurance Group",
-     "maillon": "assurance",
-     "pays": "Autriche",
-     "source": "radar",
-     "priority": 456
-    },
-    {
-     "symbol": "COL.MC",
-     "name": "Inmobiliaria Colonial",
-     "maillon": "foncieres",
-     "pays": "Espagne",
-     "source": "radar",
-     "priority": 457
-    },
-    {
-     "symbol": "EPR.OL",
-     "name": "Europris",
-     "maillon": "distribution-specialisee",
-     "pays": "Norvège",
-     "source": "radar",
-     "priority": 459
-    },
-    {
-     "symbol": "HACK.ST",
-     "name": "Hacksaw AB",
-     "maillon": "loisirs-voyage",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 524
-    },
-    {
-     "symbol": "BIOMAR.CO",
-     "name": "BIOMAR GROUP A/S",
-     "maillon": "agriculture",
-     "pays": "Danemark",
-     "source": "radar",
-     "priority": 525
-    }
-   ]
+   "symbol": "VIG.VI",
+   "name": "Vienna Insurance Group",
+   "type": "rapide",
+   "started": "2026-12-22T04:50:24Z"
   },
+  {
+   "symbol": "COL.MC",
+   "name": "Inmobiliaria Colonial",
+   "type": "rapide",
+   "started": "2026-12-22T04:50:24Z"
+  },
+  {
+   "symbol": "EPR.OL",
+   "name": "Europris",
+   "type": "rapide",
+   "started": "2026-12-22T04:50:24Z"
+  },
+  {
+   "symbol": "HACK.ST",
+   "name": "Hacksaw AB",
+   "type": "rapide",
+   "started": "2026-12-22T04:50:24Z"
+  },
+  {
+   "symbol": "BIOMAR.CO",
+   "name": "BIOMAR GROUP A/S",
+   "type": "rapide",
+   "started": "2026-12-22T04:50:24Z"
+  },
+  {
+   "symbol": "BBOX.L",
+   "name": "Tritax Big Box",
+   "type": "complete",
+   "started": "2026-12-22T04:50:24Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-23 01:13",
    "utc": "2026-12-23 01:13",
@@ -919,6 +891,71 @@
      "priority": 710
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-29 04:47",
+   "utc": "2026-12-29 04:47",
+   "complete": [
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell",
+     "maillon": "integre-raffinage",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 483,
+     "reason": "Leader européen du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "OTIS",
+     "name": "Otis Worldwide Corp",
+     "maillon": "materiaux-batiment-equip",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 711
+    },
+    {
+     "symbol": "ALH",
+     "name": "Alliance Laundry Holdings Inc.",
+     "maillon": "materiaux-batiment-equip",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 719
+    },
+    {
+     "symbol": "INGM",
+     "name": "Ingram Micro Holding Corp",
+     "maillon": "distribution-electronique",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 721
+    },
+    {
+     "symbol": "ACAD",
+     "name": "ACADIA PHARMACEUTICALS INC",
+     "maillon": "pharma",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 722
+    },
+    {
+     "symbol": "WTW",
+     "name": "WILLIS TOWERS WATSON PLC",
+     "maillon": "courtiers-assurance",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 723
+    },
+    {
+     "symbol": "SD",
+     "name": "SANDRIDGE ENERGY INC",
+     "maillon": "exploration-production",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 724
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,11 +965,11 @@
  },
  "realise": {
   "complete": 30,
-  "rapide": 156
+  "rapide": 157
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.1
+  "rapide": 11.3
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1033,15 +1070,15 @@
   {
    "date": "2026-12-22",
    "complete": 1,
-   "rapide": 6,
+   "rapide": 7,
    "cumul_complete": 30,
-   "cumul_rapide": 156
+   "cumul_rapide": 157
   }
  ],
  "secteurs": {
   "alimentation": {
    "fait": 7,
-   "todo": 73,
+   "todo": 72,
    "complete_fait": 0
   },
   "defense": {
@@ -1050,8 +1087,8 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 23,
-   "todo": 150,
+   "fait": 24,
+   "todo": 149,
    "complete_fait": 4
   },
   "energie": {
@@ -1061,12 +1098,12 @@
   },
   "finance": {
    "fait": 27,
-   "todo": 119,
+   "todo": 118,
    "complete_fait": 8
   },
   "immobilier": {
    "fait": 12,
-   "todo": 45,
+   "todo": 43,
    "complete_fait": 2
   },
   "logiciels": {
@@ -1076,7 +1113,7 @@
   },
   "luxe": {
    "fait": 18,
-   "todo": 148,
+   "todo": 146,
    "complete_fait": 3
   },
   "mines": {
@@ -1513,7 +1550,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 166,
+  "pas encore contrôlée": 167,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2346,6 +2383,11 @@
   },
   {
    "symbole": "TELIA.ST",
+   "date": "2026-12-22",
+   "type": "rapide"
+  },
+  {
+   "symbole": "TRE.MC",
    "date": "2026-12-22",
    "type": "rapide"
   }
