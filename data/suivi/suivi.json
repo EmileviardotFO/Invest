@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-22 01:28 UTC",
+ "genere": "2026-12-22 01:38 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1360,
   "todo": 1174,
-  "en_cours": 1,
-  "fait": 185,
+  "en_cours": 0,
+  "fait": 186,
   "maj_file": "2026-12-21"
  },
- "en_cours": [
-  {
-   "symbol": "HLN.L",
-   "name": "Haleon",
-   "type": "complete",
-   "started": "2026-12-22T01:15:00Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-22 04:47",
@@ -934,15 +927,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 29,
+  "complete": 30,
   "rapide": 156
  },
  "rythme_7_jours": {
-  "complete": 1.7,
+  "complete": 1.9,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-04",
+  "complete": "2027-01-02",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1039,9 +1032,9 @@
   },
   {
    "date": "2026-12-22",
-   "complete": 0,
+   "complete": 1,
    "rapide": 6,
-   "cumul_complete": 29,
+   "cumul_complete": 30,
    "cumul_rapide": 156
   }
  ],
@@ -1082,9 +1075,9 @@
    "complete_fait": 6
   },
   "luxe": {
-   "fait": 17,
+   "fait": 18,
    "todo": 148,
-   "complete_fait": 2
+   "complete_fait": 3
   },
   "mines": {
    "fait": 11,
@@ -2217,11 +2210,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "HLN.L",
-   "date": "2026-12-20",
-   "type": "rapide"
-  },
-  {
    "symbole": "IIIN",
    "date": "2026-12-20",
    "type": "rapide"
@@ -2340,6 +2328,11 @@
    "symbole": "GLE.PA",
    "date": "2026-12-22",
    "type": "rapide"
+  },
+  {
+   "symbole": "HLN.L",
+   "date": "2026-12-22",
+   "type": "complète"
   },
   {
    "symbole": "RAT.L",
