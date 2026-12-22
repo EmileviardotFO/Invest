@@ -1,20 +1,14 @@
 {
- "genere": "2026-12-22 05:04 UTC",
+ "genere": "2026-12-22 05:05 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1360,
   "todo": 1167,
-  "en_cours": 6,
-  "fait": 187,
+  "en_cours": 5,
+  "fait": 188,
   "maj_file": "2026-12-21"
  },
  "en_cours": [
-  {
-   "symbol": "VIG.VI",
-   "name": "Vienna Insurance Group",
-   "type": "rapide",
-   "started": "2026-12-22T04:50:24Z"
-  },
   {
    "symbol": "COL.MC",
    "name": "Inmobiliaria Colonial",
@@ -965,11 +959,11 @@
  },
  "realise": {
   "complete": 30,
-  "rapide": 157
+  "rapide": 158
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.3
+  "rapide": 11.4
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1070,9 +1064,9 @@
   {
    "date": "2026-12-22",
    "complete": 1,
-   "rapide": 7,
+   "rapide": 8,
    "cumul_complete": 30,
-   "cumul_rapide": 157
+   "cumul_rapide": 158
   }
  ],
  "secteurs": {
@@ -1097,7 +1091,7 @@
    "complete_fait": 1
   },
   "finance": {
-   "fait": 27,
+   "fait": 28,
    "todo": 118,
    "complete_fait": 8
   },
@@ -1550,7 +1544,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 167,
+  "pas encore contrôlée": 168,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2388,6 +2382,11 @@
   },
   {
    "symbole": "TRE.MC",
+   "date": "2026-12-22",
+   "type": "rapide"
+  },
+  {
+   "symbole": "VIG.VI",
    "date": "2026-12-22",
    "type": "rapide"
   }
