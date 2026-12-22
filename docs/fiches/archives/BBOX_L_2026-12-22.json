@@ -3,13 +3,13 @@
  "name": "Tritax Big Box REIT plc",
  "place": "Bourse de Londres",
  "cur": "GBp",
- "type": "rapide",
+ "type": "complète",
  "cours": 144.9,
- "verdict": "à surveiller, candidate à une analyse complète — premier bailleur de grands entrepôts au Royaume-Uni, à 0,78 fois son actif net et 5,7 % de dividende, avec un endettement modéré (33 % des actifs, note A3). Mais le PER de 10 du radar est trompeur : sur le bénéfice ajusté, on paie 16,7 fois. Le pari porte sur les centres de données près de Heathrow, encore sans locataire signé, et l'action a été placée à 164 p en août",
- "eliminatoires": "Aucun critère déclenché. Endettement de 32,9 % de la valeur du parc au 2026-06-30 (cible sous 35 %), note A3 chez Moody's, couverture des intérêts de 3,7 fois, plus de 530 M£ de liquidité avant le placement de 350 M£. Vigilance : environ 801 M£ d'échéances en 2028, dont 350 M£ de crédit relais à refinancer ; 76,2 % de la dette seulement fixée ou couverte ; gestion externe (frais de 14,0 M£ au semestre).",
- "structurel": "Plutôt passager. Le cours suit les taux longs britanniques et l'attente des centres de données ; l'activité locative, elle, progresse (loyers +5,1 % à périmètre constant au 1er semestre 2026). Structurel à surveiller : l'actif net ne monte plus (187,8 p fin 2025, 185,9 p en juin 2026) et une part du bénéfice 2025 venait de revenus ponctuels de gestion de projets (74,7 M£).",
- "these": "Des entrepôts loués près de dix ans en moyenne, avec des loyers de marché 29 % au-dessus des loyers payés : le bénéfice monte mécaniquement à chaque révision de bail. En plus, 507 MW d'électricité réservée pour des centres de données autour de Londres, à 9 à 11 % de rendement sur coût. Le cours paie l'entrepôt avec une décote et ne paie presque rien pour les centres de données ; il faut une première location signée pour le prouver.",
- "histoire": "Foncière (REIT) cotée à Londres depuis décembre 2013. Gérée de l'extérieur par Tritax Management, dont Aberdeen (ex-abrdn) est membre depuis son rachat de Tritax en 2024 (part exacte à relire). Rachat de UK Commercial Property REIT en 2024 (paiement en actions) ; portefeuille de Blackstone acheté 1 035 M£ en octobre 2025, en partie contre 233,1 M d'actions à 161 p (environ 8,6 % du capital). Placement de 213,4 M d'actions à 164 p en août 2026. Président : Nick Prettejohn remplace Aubrey Adams (annonce du 2026-10-07). Ne pas confondre avec Tritax EuroBox (vendue en 2024).",
+ "verdict": "à surveiller — premier bailleur coté de grands entrepôts au Royaume-Uni, à 0,78 fois son actif net (185,9 p) et 5,7 % de dividende, endettement modéré (32,9 %, note A3). Le prix n'est pas bas sur le bénéfice : 16,7 fois le bénéfice ajusté de douze mois, 20 fois l'EBITDA, et le rendement courant du capital (4,1 %) reste sous son coût. La hausse dépend des centres de données : la location de Manor Farm (34 M£ de loyer visé) est « chez les avocats » depuis août, toujours pas signée au 2026-12-22. Gestion externe payée sur l'actif net, avec 17,5 % des profits de développement des centres de données pour le gérant, et deux émissions sous l'actif net en dix mois",
+ "eliminatoires": "Aucun critère déclenché. Refinancement : ≈ 940 M£ dus d'ici fin 2028, face à 417 M£ de crédit non tiré (2031), 120 M£ de trésorerie, 350 M£ levés en août et des ventes à la valeur comptable ; note A3, accès au marché obligataire prouvé (300 M£ en novembre 2025). Aucune anomalie comptable relevée ; changement d'auditeur (BDO → Deloitte) ordinaire. Gouvernance : gestion externe et conflit d'intérêts sur les profits de développement, encadrés par un conseil indépendant : vigilance, pas élimination.",
+ "structurel": "Plutôt passager pour le cours, à surveiller pour le bénéfice par action. Passager : le cours suit les taux longs britanniques et l'attente des centres de données, alors que les loyers progressent (+5,1 % à périmètre constant). Structurel à surveiller : actif net plat depuis 2024, bénéfice EPRA par action en baisse, émissions sous l'actif net.",
+ "these": "Des entrepôts loués près de dix ans, avec des loyers de marché ≈ 29 % au-dessus des loyers payés : le bénéfice monte à chaque révision. En plus, 507 MW d'électricité réservée pour des centres de données autour de Londres, à 9 à 11 % de rendement sur coût. Le cours paie l'entrepôt avec une décote de 22 % et presque rien pour les centres de données. Mais sur le bénéfice, le prix est normal (16,7 fois), la gestion externe prélève ≈ 1 p par action et par an, et le financement passe par des émissions sous l'actif net : la première location de centre de données signée est le déclencheur.",
+ "histoire": "Foncière (REIT) cotée à Londres depuis décembre 2013. Gérée de l'extérieur par Tritax Management LLP, détenue à 60 % par Aberdeen depuis 2021, ≈ 80 % depuis avril 2026, 100 % prévus en 2029. Rachat de UK Commercial Property REIT en 2024 (paiement en actions) ; portefeuille de Blackstone acheté ≈ 1 035 M£ en octobre 2025, en partie contre 221,4 M d'actions à 161 p ; placement de 213,4 M d'actions à 164 p en août 2026. Note A3 (Moody's) depuis octobre 2025. Président : Nick Prettejohn remplace Aubrey Adams (annonce du 2026-10-07). Ne pas confondre avec Tritax EuroBox (vendue en 2024).",
  "piliers": [
   {
    "id": "02",
@@ -17,12 +17,28 @@
    "note": 4,
    "conf": "moyenne",
    "pour": [
-    "Parc de 7,68 Md£ au 2026-06-30, centré sur les grands entrepôts britanniques (rang de premier acteur coté à relire)",
-    "507 MW d'électricité réservée pour des centres de données, réserve de plus de 1 GW autour de Londres"
+    "Parc de 7,68 Md£ au 2026-06-30, 416 locataires, centré sur les grands entrepôts britanniques ; plus grand bailleur coté spécialisé du pays (rang à confirmer dans un document tiers)",
+    "Réserve foncière de 37,7 millions de pieds carrés et 507 MW d'électricité réservée pour des centres de données autour de Londres (rapport semestriel, 2026-08-05)",
+    "Bail de 20 ans signé avec Ocado à Knowsley (2026-12-14), en haut de la fourchette de 6 à 8 % de rendement sur coût"
    ],
    "contre": [
-    "Concentré sur un seul pays",
-    "Segro, LondonMetric et des fonds privés visent les mêmes clients ; Prologis a fait une offre sur Segro en 2026"
+    "Un seul pays",
+    "Segro (racheté par Prologis), LondonMetric et des fonds privés (EQT, Blackstone) visent les mêmes clients"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Vacance nationale des entrepôts en baisse à 6,8 %, chantiers spéculatifs en recul à 6,2 millions de pieds carrés (point d'activité du 2026-05-07)",
+    "Demande de centres de données autour de Londres, rareté de l'électricité réseau"
+   ],
+   "contre": [
+    "Prises à bail britanniques en baisse au 1er trimestre 2026 : 5,3 contre 6,0 millions de pieds carrés un an plus tôt",
+    "100 % Royaume-Uni : taux longs britanniques et consommation domestique",
+    "Loyers de marché des entrepôts de distribution : +0,7 % seulement au 1er trimestre 2026 (MSCI)"
    ]
   },
   {
@@ -31,29 +47,73 @@
    "note": 3.5,
    "conf": "moyenne",
    "pour": [
-    "Réserve foncière de 37,7 millions de pieds carrés, 354 M£ de loyers potentiels sur 25 sites",
-    "Électricité réservée près de Heathrow : la ressource la plus rare pour un centre de données",
-    "Livraisons louées à 7,4 % de rendement sur coût, contre 5,8 % de rendement d'expertise"
+    "Électricité réservée près de Heathrow (Manor Farm, 107 MW, permis accordé le 2026-06-10) : la ressource la plus rare pour un centre de données",
+    "Livraisons louées à 8,0 % de rendement sur coût en 2025, contre 5,7-5,8 % de rendement d'expertise",
+    "Réserve foncière déjà détenue : 354 M£ de loyers potentiels"
    ],
    "contre": [
     "Un entrepôt se copie dès qu'un terrain est disponible",
-    "Vacance de 6,5 %, dont 3,4 points sur des livraisons récentes encore vides"
+    "Vacance de 6,5 % au 2026-06-30, dont une part sur des livraisons récentes encore vides"
    ]
   },
   {
    "id": "05",
    "nom": "Modèle économique",
-   "note": 3.5,
+   "note": 4,
    "conf": "élevée",
    "pour": [
-    "Baux de 9,9 ans en moyenne, loyers contractuels de 355,7 M£",
-    "Loyers de marché estimés à 459,6 M£ : 29,2 % de potentiel de révision",
-    "Loyers +5,1 % à périmètre constant au 1er semestre 2026"
+    "Revenus presque entièrement locatifs : 355,7 M£ de loyers contractuels, baux de 9,9 ans en moyenne",
+    "Réversion de 103,9 M£ (≈ 29 %) : chaque révision remonte le loyer ; révisions de marché +39,7 % en moyenne début 2026",
+    "Revenus ponctuels de gestion de projets (DMA) limités : 15,5 M£ en 2025, 3 à 5 M£ attendus en 2026 (la fiche rapide citait 74,7 M£ : erreur corrigée)"
    ],
    "contre": [
-    "Revenus de gestion de projets (DMA) irréguliers : 74,7 M£ en 2025, rien au 1er semestre 2026",
-    "Centres de données : 185 M£ de travaux restants à Manor Farm, sous réserve d'un locataire, livraison au 2e trimestre 2028",
-    "Frais de gestion externe : 55,7 points de base par an en effectif"
+    "Croissance qui demande du capital : 100 à 200 M£ par an pour les centres de données, 150 à 250 M£ pour la logistique en 2026",
+    "Frais de gestion externe : 27,2 M£ en 2025, ≈ 57 points de base de l'actif net"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Objectif de bénéfice par action relevé en août 2026 (+65 % d'ici 2030-2031, contre +50 % d'ici 2030), 2025 et le 1er semestre 2026 dans la trajectoire",
+    "Nouveau président indépendant (Nick Prettejohn, annonce du 2026-10-07) ; Deloitte succède à BDO comme auditeur pour 2026",
+    "Le gérant réinvestit la moitié de sa part de profits de développement en actions"
+   ],
+   "contre": [
+    "Gestion externe par Tritax Management, détenue à 60 % par Aberdeen depuis 2021, ≈ 80 % depuis avril 2026, 100 % prévus en 2029 : frais de 0,7 % à 0,4 % de l'actif net EPRA par tranche, qui montent avec la taille, pas avec le bénéfice par action",
+    "En plus, sur les centres de données : frais de développement jusqu'à 5 % du coût et 17,5 % des profits de développement (Chelmsford, rapport semestriel 2026)",
+    "Deux émissions sous l'actif net en dix mois : 221,4 M d'actions à 161 p (Blackstone, 2025), 213,4 M à 164 p (août 2026) contre 186-188 p d'actif net"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Loyers à périmètre constant +4,2 % en 2025 et +5,1 % au 1er semestre 2026",
+    "Bénéfice ajusté hors DMA par action +4,1 % en 2025 (8,38 p) et +7,0 % au 1er semestre 2026 (4,41 p)"
+   ],
+   "contre": [
+    "Nombre d'actions +10,6 % en 2025 et +8 % en 2026 : la croissance du bénéfice total (+11 %) se dilue",
+    "Bénéfice EPRA par action en baisse : 8,93 p (2024), 8,42 p (2025), 3,95 p au 1er semestre 2026 contre 4,53 p",
+    "Actif net EPRA quasi plat : 185,6 p (2024), 187,8 p (2025), 185,9 p (juin 2026)"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Coût EPRA de 12,2 % hors vacance et 13,5 % vacance comprise (1er semestre 2026), parmi les plus bas des foncières",
+    "Développements à 7-8 % de rendement sur coût, centres de données visés à 9,3 % (Manor Farm) et 10-11 % (Chelmsford)"
+   ],
+   "contre": [
+    "Rendement courant du capital ≈ 4,1 % (résultat d'exploitation ajusté annualisé / actif net + dette nette), sous un coût du capital de 7 à 8 %",
+    "Couverture des intérêts en baisse : 4,5 fois au 1er semestre 2025, 3,7 fois au 1er semestre 2026"
    ]
   },
   {
@@ -62,15 +122,73 @@
    "note": 3.5,
    "conf": "moyenne",
    "pour": [
-    "Endettement de 32,9 % (32,1 % après ventes), note A3 chez Moody's",
-    "Couverture des intérêts de 3,7 fois ; coût moyen de la dette de 3,6 %",
-    "350 M£ levés en actions en août : la dette nette retombe vers 2,17 Md£"
+    "Endettement de 32,9 % de la valeur du parc (32,1 % après ventes), note A3 chez Moody's depuis le 2025-10-29",
+    "Coût moyen de la dette 3,6 % ; 417 M£ de crédit non tiré (échéance 2031) et 350 M£ levés en août",
+    "Obligations 2026 (65,6 M£) remboursées en décembre 2026"
    ],
    "contre": [
     "Dette nette de 7,9 fois l'EBITDA",
-    "Environ 801 M£ d'échéances en 2028, dont 350 M£ de crédit relais Santander",
-    "23,8 % de la dette à taux variable ; maturité moyenne de 4,0 ans",
-    "Changement d'auditeur : Deloitte remplace BDO pour l'exercice 2026"
+    "≈ 940 M£ à refinancer dans les 24 mois : 190 M£ de placements privés en mars-avril 2027, puis en 2028 250 M£ USPP à 2,86 %, 150 M£ de prêt à terme et 350 M£ de crédit relais Santander",
+    "23,8 % de la dette à taux variable (Santander compris) ; maturité moyenne 4,0 ans"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Ventes à la valeur comptable ou au-dessus : 199 M£ à EQT (2026-06-03), plus de 270 M£ réalisées ou signées au 2026-04-30 ; 93 % des actifs non stratégiques d'UKCM vendus",
+    "Capital recyclé vers des projets à 7-11 % de rendement sur coût contre 5,8 % de rendement d'expertise"
+   ],
+   "contre": [
+    "Achats payés en actions sous l'actif net (Blackstone à 161 p) : effet négatif sur l'actif net par action",
+    "Placement à 164 p (−12 % sur l'actif net) pour des centres de données sans loyer avant 2028-2031",
+    "Distribution de 95 % du bénéfice ajusté : peu d'autofinancement, d'où les émissions"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation",
+   "note": 3.5,
+   "conf": "faible",
+   "pour": [
+    "507 MW d'électricité réservée ; Manor Farm (107 MW) et Chelmsford (125 MW) ; deux projets du Grand Londres de 235 MW pour 2030-2031",
+    "Location de Manor Farm en cours de rédaction : ≈ 34 M£ de loyer annuel visé, 9,3 % de rendement sur coût"
+   ],
+   "contre": [
+    "Aucune location de centre de données signée au 2026-12-22",
+    "Solaire en toiture et revente d'énergie : montants non relevés"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Locataires diversifiés : 416 ; dix premiers = 40,6 % des loyers",
+    "Statut de REIT britannique : obligation de distribuer, pas d'impôt sur les sociétés au niveau de la foncière"
+   ],
+   "contre": [
+    "Amazon = 12,4 % des loyers",
+    "Taux longs : +0,25 point de rendement d'expertise ≈ −317 M£, −10,8 p d'actif net",
+    "Exécution des centres de données : 185 M£ de travaux à Manor Farm soumis à la location, conflit d'intérêts du gérant sur les profits de développement"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Prologis rachète Segro avec 39 % de prime sur son cours non perturbé (accord du 2026-08-04) : un acheteur privé paie le parc d'entrepôts britannique bien au-dessus des cours de Bourse",
+    "Le cours ne suppose qu'environ 2 % de croissance du bénéfice par an",
+    "Citigroup a commencé le suivi à l'achat le 2026-12-18 (objectif 204 p, source de presse secondaire)"
+   ],
+   "contre": [
+    "Décote durable des foncières britanniques : 0,6 à 0,8 fois l'actif net (Derwent 0,62, CTP 0,61)",
+    "Cours de 173 p au plus haut d'un an à 138,5 p le 2026-12-16 malgré de bonnes nouvelles d'exploitation"
    ]
   },
   {
@@ -79,14 +197,14 @@
    "note": 3.5,
    "conf": "moyenne",
    "pour": [
-    "0,78 fois l'actif net EPRA (185,9 p), alors que Prologis offre 1,14 fois l'actif net de Segro",
-    "Le cours suppose environ 5,6 % de rendement sur un parc expertisé à 4,70 % (rendement initial complété)",
+    "0,78 fois l'actif net EPRA (185,9 p)",
+    "Rendement implicite du parc ≈ 5,6 % contre 4,70 % de rendement initial complété à l'expertise",
     "Dividende de 5,7 % sur douze mois"
    ],
    "contre": [
-    "16,7 fois le bénéfice ajusté : le PER comptable de 10 du radar contient des réévaluations et des revenus ponctuels",
-    "Valeur d'entreprise d'environ 20 fois l'EBITDA",
-    "Rendement du bénéfice de 6,0 %, à peine au-dessus du coût de financement"
+    "16,7 fois le bénéfice ajusté et 18,5 fois le bénéfice EPRA de douze mois (CTP : 14,2 fois)",
+    "Valeur d'entreprise ≈ 20 fois l'EBITDA",
+    "Rendement du bénéfice de 6,0 %, sous le coût du capital"
    ]
   },
   {
@@ -95,12 +213,12 @@
    "note": 3,
    "conf": "faible",
    "pour": [
-    "Espérance d'environ 10 % à 12 mois, dividende compris",
-    "Asymétrie de 1,40"
+    "Espérance ≈ 10,2 % à 12 mois, dividende compris ; asymétrie de 1,45",
+    "Une location de Manor Farm signée suffirait à rouvrir l'écart avec l'actif net"
    ],
    "contre": [
-    "Environ 5,6 % par an à cinq ans : la hausse suppose la réussite des centres de données",
-    "Placement à 164 p sous l'actif net : la société émet sous sa valeur pour financer des projets sans loyer avant 2028"
+    "≈ 6,3 % par an à cinq ans, en dessous d'un coût du capital de 7 à 8 %",
+    "Le scénario favorable demande à la fois centres de données loués et taux plus bas"
    ]
   }
  ],
@@ -108,37 +226,47 @@
   [
    "Cours retenu",
    "144,9 p",
-   "Clôture du 2026-12-21 (docs/charts/BBOX_L.json)."
+   "Clôture du 2026-12-21 (docs/charts/BBOX_L.json, identique au 2026-12-18) ; 141,8 p le 2026-12-14 (Alliance News). Étage 1 : 1,44 £ cohérent."
   ],
   [
    "Nombre d'actions",
    "2 927,9 millions",
-   "2 714,5 M au 2026-06-30 + 213,4 M placées en août. L'étage 1 utilise 2 526 M (moyenne 2025), dépassé."
+   "2 714,5 M au 2026-06-30 (rapport semestriel, aucune en autodétention) + 213,4 M placées en août 2026 à 164 p."
   ],
   [
    "Capitalisation",
-   "4 243 M£ ; 5,1 Md€",
-   "1,449 × 2 927,9. 1 £ = 1,1956 € (taux BCE de l'étage 1, décembre 2026)."
+   "4 243 M£ ; 5,07 Md€",
+   "1,449 × 2 927,9. 1 £ = 1,1956 € (BCE, décembre 2026)."
   ],
   [
    "Dette nette",
    "2 518,5 M£ au 2026-06-30 ; ≈ 2 169 M£ pro forma",
-   "Dette brute 2 661,5 − trésorerie 120,2 (publié). Pro forma : − 350 M£ bruts du placement, hors frais et hors chantiers depuis juillet."
+   "2 661,5 tirés − 120,2 de trésorerie (publié). Pro forma : − 350 M£ bruts du placement, hors frais, ventes (85 M£) et chantiers depuis juillet."
   ],
   [
    "EBITDA",
    "≈ 319 M£ (annualisé)",
-   "2 518,5 / 7,9 : ratio dette nette / EBITDA publié au 2026-06-30."
+   "2 518,5 / 7,9 (ratio publié). Résultat d'exploitation ajusté du semestre : 153,6 M£, soit 307 M£ en rythme annuel."
   ],
   [
    "Valeur d'entreprise / EBITDA",
    "≈ 20,1",
-   "(4 243 + 2 169) / 319. L'étage 1 donne VE / EBIT de 11,5 sur un résultat 2025 gonflé."
+   "(4 243 + 2 169) / 319 = 6 411 / 319. Sur 307 M£ : 20,9."
   ],
   [
    "PER ajusté",
    "16,7 sur douze mois",
-   "8,38 − 4,12 + 4,41 = 8,67 p (bénéfice ajusté hors revenus DMA, publié). PER comptable sans valeur : réévaluations comprises."
+   "8,38 − 4,12 + 4,41 = 8,67 p (bénéfice ajusté hors DMA, publié)."
+  ],
+  [
+   "PER EPRA",
+   "18,5 sur douze mois",
+   "8,42 − 4,53 + 3,95 = 7,84 p (bénéfice EPRA dilué)."
+  ],
+  [
+   "PER comptable",
+   "sans objet",
+   "Contient les réévaluations (14,39 p en 2025, dont 198,6 M£ de plus-values d'expertise)."
   ],
   [
    "Rendement du bénéfice ajusté",
@@ -148,123 +276,145 @@
   [
    "Cours / actif net EPRA",
    "0,78 ; décote de 22 %",
-   "144,9 / 185,9 (NTA au 2026-06-30). Après placement à 164 p : (5 045,6 + 350) / 2 927,9 = 184,3 p, 0,79."
+   "144,9 / 185,9. Après placement : (5 045,6 + 350) / 2 927,9 = 184,3 p, 0,79."
   ],
   [
    "Rendement implicite du parc",
    "≈ 5,6 %",
-   "4,70 % / ((2 714,5 × 1,449 + 2 518,5) / 7 680) = 4,70 / 0,84."
+   "4,70 % × 7 680 / (2 714,5 × 1,449 + 2 518,5) = 4,70 / 0,84. Loyers nets annualisés (2 × 173,3) / 6 452 = 5,4 %."
   ],
   [
    "Dividende",
    "8,26 p sur douze mois ; 5,7 %",
-   "2,255 + 2,0 + 2,0 + 2,0. Couverture au 1er semestre : 4,41 / 4,00 = 1,10."
+   "2,255 + 2,0 + 2,0 + 2,0. Distribution : 95 % du bénéfice ajusté (couverture 1,05)."
   ],
   [
    "Cash-flow libre",
    "non calculé",
-   "Flux d'exploitation de 95,8 M£ au 1er semestre, chantiers de 79,6 M£ en logistique plus les centres de données : sans sens pour une foncière qui construit."
+   "Pour une foncière qui construit (81,2 M£ de travaux au semestre), le bénéfice ajusté sert de repère."
   ],
   [
    "Conversion en cash",
-   "≈ 80 %",
-   "95,8 / 119,4 M£ de bénéfice ajusté au 1er semestre 2026."
+   "≈ 119 %",
+   "(312,8 + 95,8) / (223,8 + 119,4) : flux d'exploitation / bénéfice ajusté, 2025 et 1er semestre 2026 (80 % au seul semestre)."
   ],
   [
    "ROIC − coût du capital",
-   "≈ −2,8 points",
-   "319 / 7 680 = 4,2 % de rendement courant contre 7 % (hypothèse)."
+   "≈ −3,4 points",
+   "307 / (5 045,6 + 2 518,5) = 4,1 % contre 7,5 % (hypothèse 7-8 %)."
+  ],
+  [
+   "Frais de gestion",
+   "≈ 28,7 M£ par an ; 57 pb ; ≈ 1,0 p par action",
+   "0,7 % jusqu'à 2 Md£, 0,6 % jusqu'à 3, 0,5 % jusqu'à 3,5, 0,4 % au-delà, sur 5 045,6 M£ d'actif net (barème AIC ; 14,0 M£ publiés au semestre)."
   ],
   [
    "Choc de rendement",
-   "+0,25 point = −317 M£, −11,7 p d'actif net, endettement 34,2 %",
+   "+0,25 point = −317 M£, −10,8 p d'actif net, endettement 34,2 %",
    "Rendement d'expertise de 5,8 à 6,05 % sur 7 680 M£ (hypothèse)."
   ],
   [
-   "Refinancement 2028",
-   "≈ −0,4 p par action et par an",
-   "801 M£ × 1,5 point de plus / 2 927,9 M d'actions (hypothèse de taux)."
+   "Refinancement 24 mois",
+   "≈ 940 M£",
+   "190 (2027) + 250 + 150 + 350 (2028). +1,5 point sur 750 M£ = ≈ −0,4 p par action et par an (hypothèse)."
   ],
   [
    "Croissance implicite",
    "≈ 2,0 %/an",
-   "8 % − 6,0 %, sur le bénéfice ajusté."
+   "8 % − 6,0 % de rendement du bénéfice."
   ],
   [
    "Comparaison au maillon",
    "PER médian 10,7 ; VE / EBIT 15,6",
-   "data/sectors.json, Europe, foncières : comptables, réévaluations comprises, non comparables. CTP : 0,61 fois l'actif net, 46,6 % d'endettement."
+   "data/sectors.json, Europe, foncières (28 sociétés) : comptables, réévaluations comprises, non relus, non comparables. Pairs : CTP 0,61 fois l'actif net, 14,2 fois le bénéfice EPRA ; Derwent 0,62 ; Segro 742 p avant l'offre (≈ 0,8 fois, à relire)."
   ],
   [
    "Espérance à 12 mois",
-   "≈ 9,9 %",
-   "Cours espéré 151,0 p (+4,2 %) + dividende de 8,26 p."
+   "≈ 10,2 %",
+   "Cours espéré 151,25 p (+4,4 %) + 8,4 p de dividende."
   ],
   [
    "Rendement attendu à 5 ans",
-   "≈ 5,6 %/an",
-   "Moyenne des rendements annualisés, pondérée par les probabilités, dividendes compris."
+   "≈ 6,3 %/an",
+   "Moyenne pondérée des rendements annualisés : 12,2 % / 6,9 % / −0,6 %, dividendes compris."
   ],
   [
    "Asymétrie",
-   "1,40",
-   "+22,2 % contre −15,8 %, hors dividende."
+   "1,45",
+   "+22,8 % contre −15,8 %, hors dividende."
   ]
  ],
  "scen12": [
   {
    "n": "favorable",
    "p": 25,
-   "t": "Manor Farm loué, taux longs calmés : 0,95 fois l'actif net → environ 177 p (+22 %)."
+   "t": "Location de Manor Farm signée (≈ 34 M£ de loyer), taux longs calmés : 0,95 fois l'actif net → environ 178 p (+23 %)."
   },
   {
    "n": "central",
    "p": 50,
-   "t": "Loyers en hausse, expertises stables, pas encore de location : 0,82 fois → environ 152,5 p (+5 %)."
+   "t": "Loyers en hausse, expertises stables, signature repoussée : 0,82 fois → environ 152,5 p (+5 %)."
   },
   {
    "n": "défavorable",
    "p": 25,
-   "t": "Taux longs en hausse, expertises −3 %, centres de données retardés : 0,68 fois 180 p → environ 122 p (−16 %)."
+   "t": "Taux longs en hausse, expertises −3 %, nouvelle émission : 0,68 fois 180 p → environ 122 p (−16 %)."
   }
  ],
  "scen5": [
   {
    "n": "favorable",
    "p": 25,
-   "t": "Centres de données livrés et loués, ambition de +65 % presque tenue : 12,5 p × 16 → environ 200 p (+11 %/an, dividendes compris)."
+   "t": "Centres de données livrés et loués, ambition de +65 % presque tenue : 13 p × 16 → environ 208 p (+12,2 %/an, dividendes compris)."
   },
   {
    "n": "central",
    "p": 50,
-   "t": "Révisions de loyers captées, un centre de données livré : 10 p × 15 → environ 150 p (+6 %/an, dividendes compris)."
+   "t": "Réversion captée, un centre de données loué, nouvelles émissions : 10,5 p × 15 → environ 158 p (+6,9 %/an, dividendes compris)."
   },
   {
    "n": "défavorable",
    "p": 25,
-   "t": "Pas de locataire, nouvelle émission, dette plus chère : 8 p × 13 → environ 104 p (−0,4 %/an, dividendes compris)."
+   "t": "Pas de locataire, dette plus chère, dilution : 8,2 p × 12,5 → environ 103 p (−0,6 %/an, dividendes compris)."
   }
  ],
  "risques": [
-  "Taux longs britanniques : chaque quart de point de rendement d'expertise retire environ 12 p d'actif net.",
-  "Centres de données sans locataire : 185 M£ de travaux en attente à Manor Farm, rendement repoussé.",
-  "Émissions d'actions sous l'actif net pour financer les projets (placement à 164 p en août).",
-  "Refinancement de 2028 : environ 801 M£ à renouveler, dette en partie variable.",
-  "Gestion externe : les frais suivent la taille du parc, pas le bénéfice par action."
+  "Taux longs britanniques : chaque quart de point de rendement d'expertise retire ≈ 11 p d'actif net.",
+  "Centres de données : location de Manor Farm toujours pas signée ; 185 M£ de travaux en attente, livraison au 2e trimestre 2028.",
+  "Émissions sous l'actif net pour financer les projets (161 p en 2025, 164 p en 2026).",
+  "Refinancement : ≈ 940 M£ d'ici fin 2028, dont 350 M£ de crédit relais à taux variable.",
+  "Gestion externe : frais sur l'actif net et 17,5 % des profits de développement pour le gérant.",
+  "Amazon = 12,4 % des loyers."
  ],
- "changer": "Plus positif : location de Manor Farm signée ; bénéfice ajusté 2026 au-dessus de 8,8 p ; actif net en hausse au 31 décembre ; refinancement de 2028 sous 4,5 %. Plus négatif : endettement au-dessus de 35 % ; nouvelle émission sous l'actif net ; dividende non couvert par le bénéfice ajusté ; vacance au-dessus de 8 %.",
+ "changer": "Plus positif : location de Manor Farm signée à ≈ 34 M£ ; bénéfice ajusté 2026 au-dessus de 8,8 p ; actif net en hausse au 31 décembre ; crédit Santander refinancé sous 4,5 % ; frais de gestion ramenés au bénéfice par action. Plus négatif : endettement au-dessus de 35 % ; nouvelle émission sous 0,85 fois l'actif net ; dividende non couvert par le bénéfice ajusté ; vacance au-dessus de 8 % ; location de Manor Farm abandonnée.",
  "faits": [
   {
-   "d": "2025-10-13",
-   "t": "Achat du portefeuille de Blackstone (1 035 M£), dont 233,1 M d'actions à 161 p."
+   "d": "2021",
+   "t": "Aberdeen (ex-abrdn) prend 60 % de Tritax Management, gérant externe."
   },
   {
-   "d": "2026-02",
-   "t": "Exercice 2025 : bénéfice ajusté hors DMA 8,38 p (+4,1 %), dividende 8,00 p, parc 7,89 Md£, endettement 33,2 %."
+   "d": "2025-10-13",
+   "t": "Achat du portefeuille de Blackstone (≈ 1 035 M£), dont 221,4 M d'actions à 161 p (+12,4 M en mai 2026 au titre des ajustements)."
+  },
+  {
+   "d": "2025-10-29",
+   "t": "Moody's relève la note à A3 ; Aberdeen annonce ≈ 80 % du gérant en avril 2026 et 100 % en 2029."
+  },
+  {
+   "d": "2025-11-06",
+   "t": "Obligation de 300 M£ à 7 ans ; rachat de 184,4 M£ des obligations 2026."
+  },
+  {
+   "d": "2026-02-27",
+   "t": "Exercice 2025 : bénéfice ajusté 8,87 p (8,38 p hors DMA, +4,1 %), EPRA 8,42 p, dividende 8,00 p, actif net 187,8 p, parc 7,89 Md£, endettement 33,2 %."
+  },
+  {
+   "d": "2026-05-07",
+   "t": "Point d'activité : 10,8 M£ de loyers ajoutés, révisions de marché +39,7 %, vacance 5,0 %, plus de 270 M£ de ventes."
   },
   {
    "d": "2026-06-03",
-   "t": "Vente de six entrepôts à EQT pour 199 M£, à la valeur comptable."
+   "t": "Vente de six entrepôts à EQT pour 199 M£."
   },
   {
    "d": "2026-06-10",
@@ -272,7 +422,7 @@
   },
   {
    "d": "2026-08-05",
-   "t": "1er semestre : bénéfice ajusté 4,41 p (+7,0 % hors DMA), actif net 185,9 p, endettement 32,9 %, ambition de +65 % du bénéfice par action d'ici 2030-2031 ; placement de 350 M£ à 164 p."
+   "t": "1er semestre : bénéfice ajusté 4,41 p (+7,0 % hors DMA), EPRA 3,95 p, actif net 185,9 p, endettement 32,9 % ; location de Manor Farm chez les avocats (≈ 34 M£, 9,3 %) ; ambition +65 % ; placement de 350 M£ à 164 p."
   },
   {
    "d": "2026-09-23",
@@ -285,25 +435,37 @@
   {
    "d": "2026-12-01",
    "t": "Nouveau bail à Sunbury-on-Thames après rénovation."
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Bail de 20 ans avec Ocado Retail pour 273 000 pieds carrés à Knowsley, en haut de la fourchette de 6-8 % de rendement sur coût ; loyer non publié."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Citigroup commence le suivi à l'achat, objectif 204 p (presse secondaire)."
   }
  ],
  "dates": [
   {
-   "d": "2026-12",
-   "t": "Remboursement de 65,6 M£ d'obligations à 2,625 %"
+   "d": "2027-01",
+   "t": "Point d'activité de l'exercice 2026 (en janvier les années précédentes, à confirmer)"
   },
   {
-   "d": "2027-02-25",
-   "t": "Résultats 2026 (date indiquée par Yahoo, à confirmer)"
+   "d": "2027-02-26",
+   "t": "Résultats 2026 (fin février les années précédentes, à confirmer)"
   },
   {
    "d": "2027-03",
-   "t": "Échéances PGIM 90 M£ (mars) et Barings 100 M£ (avril)"
+   "t": "Échéances de placements privés : 90 M£ (mars) et 100 M£ (avril)"
+  },
+  {
+   "d": "2028-04",
+   "t": "Échéance du crédit relais Santander (350 M£)"
   }
  ],
- "niveaux": "144,9 p le 2026-12-21 ; plus haut d'un an 173,3 p, plus bas 138,5 p (2026-12-16). Repères : placement 164 p ; Blackstone 161 p ; actif net 185,9 p ; 0,7 fois = 130 p ; 0,9 fois = 167 p ; 15 fois 8,67 p = 130 p ; 18 fois = 156 p.",
- "dividende": "7,00 p (2022), 7,30 (2023), 7,66 (2024), 8,00 (2025) ; trois acomptes de 2,00 p en 2026 (+4,4 %). Couvert 1,10 fois par le bénéfice ajusté du 1er semestre. Versé surtout en dividende de REIT (PID).",
- "acces": "Londres, en pence. Société britannique : hors PEA. Dividende de REIT (PID) soumis à une retenue britannique de 20 %, ramenable à 15 % par la convention fiscale franco-britannique (formulaire à demander) ; droit de timbre de 0,5 % à l'achat. Disponibilité Trade Republic : à vérifier.",
+ "niveaux": "144,9 p le 2026-12-21 ; plus haut d'un an 173,3 p, plus bas 138,5 p (2026-12-16). Repères : placement 164 p ; Blackstone 161 p ; actif net 185,9 p ; 0,7 fois = 130 p ; 0,9 fois = 167 p ; 15 fois 8,67 p = 130 p ; 18 fois = 156 p ; objectif Citigroup 204 p (1,1 fois l'actif net).",
+ "dividende": "7,00 p (2022), 7,30 (2023), 7,66 (2024), 8,00 (2025, +4,4 %) ; trois acomptes de 2,00 p en 2026. 8,26 p sur douze mois, 5,7 %. 95 % du bénéfice ajusté (couverture 1,05). Versé surtout en dividende de REIT (PID), trimestriel.",
+ "acces": "Londres, en pence (ISIN GB00BG49KP99). Société britannique : hors PEA. Dividende de REIT (PID) soumis à une retenue britannique de 20 %, ramenable à 15 % par la convention fiscale franco-britannique (formulaire de remboursement, à vérifier) ; droit de timbre de 0,5 % à l'achat. Disponibilité Trade Republic : à vérifier.",
  "sensibilites": {
   "taux d'intérêt longs britanniques": -2,
   "valeur d'expertise des entrepôts": 2,
@@ -311,12 +473,13 @@
   "commerce en ligne britannique": 1,
   "inflation (révisions de loyers)": 1,
   "coûts de construction": -1,
-  "livre sterling": -1
+  "livre sterling": -1,
+  "émissions d'actions": -1
  },
  "liens": [
   [
    "SGRO.L",
-   "concurrent et pair, visé par Prologis"
+   "concurrent, racheté par Prologis (accord du 2026-08-04)"
   ],
   [
    "LMP.L",
@@ -332,39 +495,48 @@
   ],
   [
    "ABDN.L",
-   "membre du gestionnaire externe (Aberdeen)"
+   "propriétaire du gérant externe (≈ 80 %)"
   ],
   [
    "AMZN",
-   "locataire (Kettering)"
+   "premier locataire (12,4 %)"
+  ],
+  [
+   "OCDO.L",
+   "locataire (Knowsley)"
   ]
  ],
  "averifier": [
-  "Location de Manor Farm signée ou non depuis août 2026",
-  "Part d'Aberdeen dans Tritax Management et formule exacte des frais (rapport annuel 2025)",
-  "Bénéfice EPRA 2025 et dividende couvert sur l'année",
-  "Rang de premier bailleur coté d'entrepôts au Royaume-Uni",
-  "Dette nette au 31 décembre 2026 et refinancement du crédit Santander",
-  "Ventes de 2026 réalisées (objectif jusqu'à 400 M£)",
+  "Location de Manor Farm : signée ou non (chez les avocats depuis août 2026 ; rien de publié au 2026-12-22)",
+  "Loyer et durée exacts du bail Ocado (non publiés)",
+  "Refinancement du crédit relais Santander (350 M£, avril 2028) et dette nette au 31 décembre 2026",
+  "Ventes 2026 réalisées (objectif jusqu'à 400 M£)",
+  "Rang de premier bailleur coté d'entrepôts au Royaume-Uni (document tiers)",
+  "Décotes de Segro avant l'offre et de LondonMetric à leurs derniers actifs nets publiés",
+  "Barème des frais : relu chez l'AIC, à confirmer dans le rapport annuel 2025 (part payée en actions)",
+  "Objectif Citigroup (source de presse secondaire)",
   "Récupération de la retenue britannique sur les PID pour un résident français",
   "Trade Republic"
  ],
  "sources": [
-  "Tritax Big Box, rapport semestriel 2026 (RNS, 2026-08-05, via lse.co.uk)",
-  "Tritax Big Box, résultat du placement (RNS, août 2026, via Investegate)",
-  "Tritax Big Box, résultats 2025 (RNS, février 2026, via Investegate)",
-  "Tritax Big Box, point d'activité du 2026-05-07 (Alliance News, Morningstar)",
-  "Vente à EQT (Alliance News, AJ Bell, 2026-06-03)",
-  "Achat du portefeuille Blackstone (Multimodal, 2025-10-13)",
-  "RNS du 2026-09-23 (Kettering) et du 2026-10-07 (président), londonstockexchange.com ; titres Sharecast",
-  "Cours : docs/charts/BBOX_L.json ; étage 1 Europe ; maillon : data/sectors.json"
+  "Tritax Big Box, rapport semestriel 2026 (RNS, 2026-08-05, lse.co.uk) : bénéfices, dette, échéances, frais, centres de données, parties liées",
+  "Tritax Big Box, résultats 2025 (RNS, 2026-02-27, copie PDF directorstalkinterviews.com)",
+  "Tritax Big Box, point d'activité du 2026-05-07 (lse.co.uk)",
+  "Aberdeen plc, communiqué du 2025-10-29 (part dans Tritax Management)",
+  "AIC, fiche des frais de Tritax Big Box (barème du contrat de gestion, frais courants 0,79 % au 2025-12-31)",
+  "Moody's relève la note à A3 (RNS, 2025-10-29, Investegate)",
+  "Résultat de l'offre de rachat des obligations 2026 (Investing.com, 2025-11-13)",
+  "Bail Ocado (DirectorsTalk et Alliance News / Morningstar, 2026-12-14)",
+  "Prologis-Segro (Nasdaq / RTTNews, 2026-08-04)",
+  "Citigroup (ad-hoc-news.de, 2026-12-20, source secondaire)",
+  "Fiche rapide BBOX.L du 2026-12-22 ; cours : docs/charts/BBOX_L.json ; maillon : data/sectors.json ; pairs : data/analyses.json"
  ],
- "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 3,5×16 + 3,5×16 + 3,5×12) / 56 = 72 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche sectorielle « immobilier » : méthode générale, avec bénéfice ajusté (EPRA), actif net EPRA (NTA), endettement, coût de la dette et occupation à la place du PER comptable et du cash-flow libre. Exercice clos en décembre. Promotion : qualité 72 (2e des 10 foncières notées) et valorisation 70 (au seuil du tiers supérieur, ex aequo avec quatre autres) : tiers supérieur du maillon « foncières » sur les deux notes, donc PROMUE en analyse complète. Comparaison faite avec des notes complètes et rapides mélangées (seules disponibles). Analyse, pas une recommandation.",
- "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Analyse complète, 14 piliers notés (02-15). Qualité = 0,2 × (4×12 + 3,5×16 + 4×16 + 2,5×8 + 3×10 + 3,5×12 + 3,5×12 + 3×8 + 3×6) = 0,2 × 344 = 68,8 → 69 ; potentiel = 0,2 × (3×30 + 3,5×25 + 3,5×15 + 3×30) = 0,2 × 320 = 64 ; valorisation = 0,2 × (3,5×70 + 3,5×30) = 70. Pas de couche sectorielle « foncières » : méthode générale, avec les repères d'une foncière — bénéfice ajusté et EPRA par action (douze mois), actif net EPRA (NTA) et décote, endettement (LTV), coût et maturité de la dette, rendement implicite du parc, occupation, réversion, frais de gestion en points de base — à la place du PER comptable et du cash-flow libre. Exercice calendaire ; douze mois au 2026-06-30. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Passe rapide du 2026-12-22 (72 / 60 / 70, renormalisée sur six piliers) → analyse complète (69 / 64 / 70, non comparable directement). Cours inchangé (144,9 p). Huit piliers ajoutés. Corrections : DMA de 15,5 M£ en 2025 (et non 74,7) ; Aberdeen détient le gérant depuis 2021 (60 %, ≈ 80 % depuis avril 2026). Nouveau : location de Manor Farm chez les avocats (≈ 34 M£, 9,3 %), toujours pas signée ; 17,5 % des profits de développement pour le gérant ; bénéfice EPRA en baisse ; bail Ocado de 20 ans (2026-12-14). Verdict inchangé.",
  "date": "2026-12-22",
  "notes": {
-  "q": 72,
-  "p": 60,
+  "q": 69,
+  "p": 64,
   "v": 70,
   "conf": "moyenne"
  }
