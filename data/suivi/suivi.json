@@ -2,19 +2,13 @@
  "genere": "2026-12-22 05:06 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
-  "total": 1361,
-  "todo": 1168,
-  "en_cours": 3,
-  "fait": 190,
+  "total": 1362,
+  "todo": 1169,
+  "en_cours": 2,
+  "fait": 191,
   "maj_file": "2026-12-21"
  },
  "en_cours": [
-  {
-   "symbol": "HACK.ST",
-   "name": "Hacksaw AB",
-   "type": "rapide",
-   "started": "2026-12-22T04:50:24Z"
-  },
   {
    "symbol": "BIOMAR.CO",
    "name": "BIOMAR GROUP A/S",
@@ -99,13 +93,13 @@
    "utc": "2026-12-23 04:47",
    "complete": [
     {
-     "symbol": "NFLX",
-     "name": "NETFLIX INC",
-     "maillon": "medias",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 273,
-     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
+     "symbol": "HACK.ST",
+     "name": "Hacksaw AB",
+     "maillon": "loisirs-voyage",
+     "pays": "Suède",
+     "source": "promotion",
+     "priority": 34,
+     "reason": "Promue par la passe rapide du 2026-12-22 (04 h 47) : qualité 71 et valorisation 80, premières du maillon loisirs-voyage ; 7,7 fois le bénéfice, aucune dette, mais « piège possible » : part non publiée des revenus de marchés non réglementés (Asie-Pacifique 22 %, licence de Curaçao), croissance tombée à 12 %"
     }
    ],
    "rapide": [
@@ -164,13 +158,13 @@
    "utc": "2026-12-24 01:13",
    "complete": [
     {
-     "symbol": "CVX",
-     "name": "CHEVRON CORP",
-     "maillon": "integre-raffinage",
+     "symbol": "NFLX",
+     "name": "NETFLIX INC",
+     "maillon": "medias",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 280,
-     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+     "priority": 273,
+     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -229,13 +223,13 @@
    "utc": "2026-12-24 04:47",
    "complete": [
     {
-     "symbol": "GE",
-     "name": "GENERAL ELECTRIC CO",
-     "maillon": "aeronautique-defense",
+     "symbol": "CVX",
+     "name": "CHEVRON CORP",
+     "maillon": "integre-raffinage",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 287,
-     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
+     "priority": 280,
+     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -294,13 +288,13 @@
    "utc": "2026-12-25 01:13",
    "complete": [
     {
-     "symbol": "HLMA.L",
-     "name": "Halma",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
+     "symbol": "GE",
+     "name": "GENERAL ELECTRIC CO",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
      "source": "leader",
-     "priority": 301,
-     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
+     "priority": 287,
+     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -359,13 +353,13 @@
    "utc": "2026-12-25 04:47",
    "complete": [
     {
-     "symbol": "EXO.AS",
-     "name": "Exor",
-     "maillon": "conglomerats",
-     "pays": "Pays-Bas",
+     "symbol": "HLMA.L",
+     "name": "Halma",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 305,
-     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
+     "priority": 301,
+     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -424,13 +418,13 @@
    "utc": "2026-12-26 01:13",
    "complete": [
     {
-     "symbol": "DIE.BR",
-     "name": "D'IETEREN GROUP",
-     "maillon": "distribution-specialisee",
-     "pays": "Belgique",
+     "symbol": "EXO.AS",
+     "name": "Exor",
+     "maillon": "conglomerats",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 315,
-     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
+     "priority": 305,
+     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -489,13 +483,13 @@
    "utc": "2026-12-26 04:47",
    "complete": [
     {
-     "symbol": "NOKIA.HE",
-     "name": "Nokia Oyj",
-     "maillon": "equipement-telecom",
-     "pays": "Finlande",
+     "symbol": "DIE.BR",
+     "name": "D'IETEREN GROUP",
+     "maillon": "distribution-specialisee",
+     "pays": "Belgique",
      "source": "leader",
-     "priority": 316,
-     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
+     "priority": 315,
+     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -554,13 +548,13 @@
    "utc": "2026-12-27 01:13",
    "complete": [
     {
-     "symbol": "DNO.OL",
-     "name": "DNO",
-     "maillon": "exploration-production",
-     "pays": "Norvège",
+     "symbol": "NOKIA.HE",
+     "name": "Nokia Oyj",
+     "maillon": "equipement-telecom",
+     "pays": "Finlande",
      "source": "leader",
-     "priority": 458,
-     "reason": "Leader européen du maillon Exploration et production de pétrole et gaz (n° 3 par capitalisation)"
+     "priority": 316,
+     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -619,13 +613,13 @@
    "utc": "2026-12-27 04:47",
    "complete": [
     {
-     "symbol": "COLO-B.CO",
-     "name": "Coloplast",
-     "maillon": "materiel-medical",
-     "pays": "Danemark",
+     "symbol": "DNO.OL",
+     "name": "DNO",
+     "maillon": "exploration-production",
+     "pays": "Norvège",
      "source": "leader",
-     "priority": 467,
-     "reason": "Leader européen du maillon Matériel médical (n° 3 par capitalisation)"
+     "priority": 458,
+     "reason": "Leader européen du maillon Exploration et production de pétrole et gaz (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -684,13 +678,13 @@
    "utc": "2026-12-28 01:13",
    "complete": [
     {
-     "symbol": "CPG.L",
-     "name": "Compass Group",
-     "maillon": "restauration",
-     "pays": "Royaume-Uni",
+     "symbol": "COLO-B.CO",
+     "name": "Coloplast",
+     "maillon": "materiel-medical",
+     "pays": "Danemark",
      "source": "leader",
-     "priority": 468,
-     "reason": "Leader européen du maillon Restauration (n° 1 par capitalisation)"
+     "priority": 467,
+     "reason": "Leader européen du maillon Matériel médical (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -749,13 +743,13 @@
    "utc": "2026-12-28 04:47",
    "complete": [
     {
-     "symbol": "BIM.PA",
-     "name": "bioMérieux",
-     "maillon": "outils-diagnostic",
-     "pays": "France",
+     "symbol": "CPG.L",
+     "name": "Compass Group",
+     "maillon": "restauration",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 469,
-     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
+     "priority": 468,
+     "reason": "Leader européen du maillon Restauration (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -814,13 +808,13 @@
    "utc": "2026-12-29 01:13",
    "complete": [
     {
-     "symbol": "WKL.AS",
-     "name": "Wolters Kluwer",
-     "maillon": "logiciels",
-     "pays": "Pays-Bas",
+     "symbol": "BIM.PA",
+     "name": "bioMérieux",
+     "maillon": "outils-diagnostic",
+     "pays": "France",
      "source": "leader",
-     "priority": 471,
-     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
+     "priority": 469,
+     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -879,13 +873,13 @@
    "utc": "2026-12-29 04:47",
    "complete": [
     {
-     "symbol": "WMT",
-     "name": "Walmart Inc.",
-     "maillon": "grande-distribution",
-     "pays": "États-Unis",
+     "symbol": "WKL.AS",
+     "name": "Wolters Kluwer",
+     "maillon": "logiciels",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 482,
-     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+     "priority": 471,
+     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 30,
-  "rapide": 160
+  "rapide": 161
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.7
+  "rapide": 11.9
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1052,9 +1046,9 @@
   {
    "date": "2026-12-22",
    "complete": 1,
-   "rapide": 10,
+   "rapide": 11,
    "cumul_complete": 30,
-   "cumul_rapide": 160
+   "cumul_rapide": 161
   }
  ],
  "secteurs": {
@@ -1094,8 +1088,8 @@
    "complete_fait": 6
   },
   "luxe": {
-   "fait": 19,
-   "todo": 146,
+   "fait": 20,
+   "todo": 147,
    "complete_fait": 3
   },
   "mines": {
@@ -1532,7 +1526,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 170,
+  "pas encore contrôlée": 171,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2355,6 +2349,11 @@
   },
   {
    "symbole": "GLE.PA",
+   "date": "2026-12-22",
+   "type": "rapide"
+  },
+  {
+   "symbole": "HACK.ST",
    "date": "2026-12-22",
    "type": "rapide"
   },
