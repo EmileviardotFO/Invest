@@ -1,62 +1,67 @@
 {
- "genere": "2026-12-21 09:11 UTC",
+ "genere": "2026-12-22 01:28 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
-  "total": 1359,
-  "todo": 1180,
-  "en_cours": 0,
-  "fait": 179,
+  "total": 1360,
+  "todo": 1174,
+  "en_cours": 6,
+  "fait": 180,
   "maj_file": "2026-12-21"
  },
- "en_cours": [],
+ "en_cours": [
+  {
+   "symbol": "HLN.L",
+   "name": "Haleon",
+   "type": "complete",
+   "started": "2026-12-22T01:15:00Z"
+  },
+  {
+   "symbol": "SYSR.ST",
+   "name": "Systemair",
+   "type": "rapide",
+   "started": "2026-12-22T01:15:00Z"
+  },
+  {
+   "symbol": "RAT.L",
+   "name": "Rathbones",
+   "type": "rapide",
+   "started": "2026-12-22T01:15:00Z"
+  },
+  {
+   "symbol": "BBOX.L",
+   "name": "Tritax Big Box",
+   "type": "rapide",
+   "started": "2026-12-22T01:15:00Z"
+  },
+  {
+   "symbol": "ELE.MC",
+   "name": "ENDESA SA",
+   "type": "rapide",
+   "started": "2026-12-22T01:15:00Z"
+  },
+  {
+   "symbol": "TELIA.ST",
+   "name": "TELIA COMPANY AB",
+   "type": "rapide",
+   "started": "2026-12-22T01:15:00Z"
+  }
+ ],
  "planning": [
   {
-   "heure_locale": "2026-12-22 01:13",
-   "utc": "2026-12-22 01:13",
+   "heure_locale": "2026-12-22 04:47",
+   "utc": "2026-12-22 04:47",
    "complete": [
-    {
-     "symbol": "HLN.L",
-     "name": "Haleon",
-     "maillon": "hygiene-beaute",
-     "pays": "Royaume-Uni",
-     "source": "promotion",
-     "priority": 31,
-     "reason": "Promue par la passe rapide du 2026-12-20 : qualité 79 et valorisation 70, règle de repli (70 / 60) remplie, aucune autre valeur notée dans le maillon hygiène-beauté ; PER ajusté 18,0, cash-flow libre de 6,2 % contre 4,8 % en médiane, marge en hausse ; croissance ramenée à 2,5 %, volumes presque nuls et dette de 2,5 fois l'EBITDA à juger"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "GLE.PA",
-     "name": "Société Générale",
-     "maillon": "banques",
-     "pays": "France",
-     "source": "leader",
-     "priority": 414
-    },
-    {
-     "symbol": "SYSR.ST",
-     "name": "Systemair",
-     "maillon": "materiaux-batiment-equip",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 443
-    },
-    {
-     "symbol": "RAT.L",
-     "name": "Rathbones",
-     "maillon": "gestion-actifs",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 444
-    },
     {
      "symbol": "BBOX.L",
      "name": "Tritax Big Box",
      "maillon": "foncieres",
      "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 445
-    },
+     "source": "promotion",
+     "priority": 32,
+     "reason": "Promue par la passe rapide du 2026-12-22 : qualité 72 (2e des 10 foncières notées) et valorisation 70 (seuil du tiers supérieur du maillon) ; 0,78 fois l'ANR EPRA mais 16,7 fois le bénéfice ajusté ; trancher le pari des centres de données (aucun locataire signé) et le mur de dette de 2028"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "TRE.MC",
      "name": "Técnicas Reunidas",
@@ -72,24 +77,7 @@
      "pays": "Autriche",
      "source": "radar",
      "priority": 456
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-22 04:47",
-   "utc": "2026-12-22 04:47",
-   "complete": [
-    {
-     "symbol": "NFLX",
-     "name": "NETFLIX INC",
-     "maillon": "medias",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 273,
-     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "COL.MC",
      "name": "Inmobiliaria Colonial",
@@ -121,7 +109,24 @@
      "pays": "Danemark",
      "source": "radar",
      "priority": 525
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-23 01:13",
+   "utc": "2026-12-23 01:13",
+   "complete": [
+    {
+     "symbol": "NFLX",
+     "name": "NETFLIX INC",
+     "maillon": "medias",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 273,
+     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "OLED",
      "name": "UNIVERSAL DISPLAY CORP \\PA\\",
@@ -137,24 +142,7 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 528
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-23 01:13",
-   "utc": "2026-12-23 01:13",
-   "complete": [
-    {
-     "symbol": "CVX",
-     "name": "CHEVRON CORP",
-     "maillon": "integre-raffinage",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 280,
-     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "CWCO",
      "name": "Consolidated Water Co. Ltd.",
@@ -172,28 +160,12 @@
      "priority": 538
     },
     {
-     "symbol": "ELE.MC",
-     "name": "ENDESA SA",
-     "maillon": "electricite",
-     "pays": "Espagne",
-     "source": "leader",
-     "priority": 539
-    },
-    {
      "symbol": "A2A.MI",
      "name": "A2A ENERGIA S.P.A.",
      "maillon": "electricite",
      "pays": "Italie",
      "source": "radar",
      "priority": 540
-    },
-    {
-     "symbol": "TELIA.ST",
-     "name": "TELIA COMPANY AB",
-     "maillon": "telecoms",
-     "pays": "Suède",
-     "source": "leader",
-     "priority": 541
     },
     {
      "symbol": "HTWS.L",
@@ -210,13 +182,13 @@
    "utc": "2026-12-23 04:47",
    "complete": [
     {
-     "symbol": "GE",
-     "name": "GENERAL ELECTRIC CO",
-     "maillon": "aeronautique-defense",
+     "symbol": "CVX",
+     "name": "CHEVRON CORP",
+     "maillon": "integre-raffinage",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 287,
-     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
+     "priority": 280,
+     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -275,13 +247,13 @@
    "utc": "2026-12-24 01:13",
    "complete": [
     {
-     "symbol": "HLMA.L",
-     "name": "Halma",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
+     "symbol": "GE",
+     "name": "GENERAL ELECTRIC CO",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
      "source": "leader",
-     "priority": 301,
-     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
+     "priority": 287,
+     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -340,13 +312,13 @@
    "utc": "2026-12-24 04:47",
    "complete": [
     {
-     "symbol": "EXO.AS",
-     "name": "Exor",
-     "maillon": "conglomerats",
-     "pays": "Pays-Bas",
+     "symbol": "HLMA.L",
+     "name": "Halma",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 305,
-     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
+     "priority": 301,
+     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -405,13 +377,13 @@
    "utc": "2026-12-25 01:13",
    "complete": [
     {
-     "symbol": "DIE.BR",
-     "name": "D'IETEREN GROUP",
-     "maillon": "distribution-specialisee",
-     "pays": "Belgique",
+     "symbol": "EXO.AS",
+     "name": "Exor",
+     "maillon": "conglomerats",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 315,
-     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
+     "priority": 305,
+     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -470,13 +442,13 @@
    "utc": "2026-12-25 04:47",
    "complete": [
     {
-     "symbol": "NOKIA.HE",
-     "name": "Nokia Oyj",
-     "maillon": "equipement-telecom",
-     "pays": "Finlande",
+     "symbol": "DIE.BR",
+     "name": "D'IETEREN GROUP",
+     "maillon": "distribution-specialisee",
+     "pays": "Belgique",
      "source": "leader",
-     "priority": 316,
-     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
+     "priority": 315,
+     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -535,13 +507,13 @@
    "utc": "2026-12-26 01:13",
    "complete": [
     {
-     "symbol": "DNO.OL",
-     "name": "DNO",
-     "maillon": "exploration-production",
-     "pays": "Norvège",
+     "symbol": "NOKIA.HE",
+     "name": "Nokia Oyj",
+     "maillon": "equipement-telecom",
+     "pays": "Finlande",
      "source": "leader",
-     "priority": 458,
-     "reason": "Leader européen du maillon Exploration et production de pétrole et gaz (n° 3 par capitalisation)"
+     "priority": 316,
+     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -600,13 +572,13 @@
    "utc": "2026-12-26 04:47",
    "complete": [
     {
-     "symbol": "COLO-B.CO",
-     "name": "Coloplast",
-     "maillon": "materiel-medical",
-     "pays": "Danemark",
+     "symbol": "DNO.OL",
+     "name": "DNO",
+     "maillon": "exploration-production",
+     "pays": "Norvège",
      "source": "leader",
-     "priority": 467,
-     "reason": "Leader européen du maillon Matériel médical (n° 3 par capitalisation)"
+     "priority": 458,
+     "reason": "Leader européen du maillon Exploration et production de pétrole et gaz (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -665,13 +637,13 @@
    "utc": "2026-12-27 01:13",
    "complete": [
     {
-     "symbol": "CPG.L",
-     "name": "Compass Group",
-     "maillon": "restauration",
-     "pays": "Royaume-Uni",
+     "symbol": "COLO-B.CO",
+     "name": "Coloplast",
+     "maillon": "materiel-medical",
+     "pays": "Danemark",
      "source": "leader",
-     "priority": 468,
-     "reason": "Leader européen du maillon Restauration (n° 1 par capitalisation)"
+     "priority": 467,
+     "reason": "Leader européen du maillon Matériel médical (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -730,13 +702,13 @@
    "utc": "2026-12-27 04:47",
    "complete": [
     {
-     "symbol": "BIM.PA",
-     "name": "bioMérieux",
-     "maillon": "outils-diagnostic",
-     "pays": "France",
+     "symbol": "CPG.L",
+     "name": "Compass Group",
+     "maillon": "restauration",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 469,
-     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
+     "priority": 468,
+     "reason": "Leader européen du maillon Restauration (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -795,13 +767,13 @@
    "utc": "2026-12-28 01:13",
    "complete": [
     {
-     "symbol": "WKL.AS",
-     "name": "Wolters Kluwer",
-     "maillon": "logiciels",
-     "pays": "Pays-Bas",
+     "symbol": "BIM.PA",
+     "name": "bioMérieux",
+     "maillon": "outils-diagnostic",
+     "pays": "France",
      "source": "leader",
-     "priority": 471,
-     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
+     "priority": 469,
+     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -860,13 +832,13 @@
    "utc": "2026-12-28 04:47",
    "complete": [
     {
-     "symbol": "WMT",
-     "name": "Walmart Inc.",
-     "maillon": "grande-distribution",
-     "pays": "États-Unis",
+     "symbol": "WKL.AS",
+     "name": "Wolters Kluwer",
+     "maillon": "logiciels",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 482,
-     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+     "priority": 471,
+     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -919,6 +891,71 @@
      "priority": 696
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-29 01:13",
+   "utc": "2026-12-29 01:13",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 482,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "ADDT-B.ST",
+     "name": "Addtech AB",
+     "maillon": "distribution-industrielle",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 705
+    },
+    {
+     "symbol": "KCR.HE",
+     "name": "Konecranes Oyj",
+     "maillon": "machines",
+     "pays": "Finlande",
+     "source": "radar",
+     "priority": 706
+    },
+    {
+     "symbol": "ALIF-B.ST",
+     "name": "AddLife AB",
+     "maillon": "soins-distribution",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 707
+    },
+    {
+     "symbol": "FAGR.BR",
+     "name": "Fagron",
+     "maillon": "pharma",
+     "pays": "Belgique",
+     "source": "radar",
+     "priority": 708
+    },
+    {
+     "symbol": "INDU-C.ST",
+     "name": "Aktiebolaget Industrivärden",
+     "maillon": "gestion-actifs",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 709
+    },
+    {
+     "symbol": "N91.L",
+     "name": "NINETY ONE PLC",
+     "maillon": "gestion-actifs",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 710
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 29,
-  "rapide": 150
+  "rapide": 151
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.7,
+  "rapide": 10.4
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-04",
+  "rapide": "2027-01-06"
  },
  "historique": [
   {
@@ -1029,6 +1066,13 @@
    "rapide": 12,
    "cumul_complete": 29,
    "cumul_rapide": 150
+  },
+  {
+   "date": "2026-12-22",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 29,
+   "cumul_rapide": 151
   }
  ],
  "secteurs": {
@@ -1044,7 +1088,7 @@
   },
   "electrification": {
    "fait": 22,
-   "todo": 151,
+   "todo": 150,
    "complete_fait": 4
   },
   "energie": {
@@ -1053,8 +1097,8 @@
    "complete_fait": 1
   },
   "finance": {
-   "fait": 25,
-   "todo": 121,
+   "fait": 26,
+   "todo": 119,
    "complete_fait": 8
   },
   "immobilier": {
@@ -1069,7 +1113,7 @@
   },
   "luxe": {
    "fait": 17,
-   "todo": 149,
+   "todo": 148,
    "complete_fait": 2
   },
   "mines": {
@@ -1084,7 +1128,7 @@
   },
   "services-publics": {
    "fait": 11,
-   "todo": 64,
+   "todo": 63,
    "complete_fait": 2
   },
   "tech": {
@@ -1094,7 +1138,7 @@
   },
   "telecoms-medias": {
    "fait": 10,
-   "todo": 66,
+   "todo": 65,
    "complete_fait": 0
   }
  },
@@ -1506,7 +1550,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 160,
+  "pas encore contrôlée": 161,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2310,6 +2354,11 @@
   {
    "symbole": "WEIR.L",
    "date": "2026-12-21",
+   "type": "rapide"
+  },
+  {
+   "symbole": "GLE.PA",
+   "date": "2026-12-22",
    "type": "rapide"
   }
  ],
