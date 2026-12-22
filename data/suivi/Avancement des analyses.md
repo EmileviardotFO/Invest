@@ -15,7 +15,7 @@ Généré le 2026-12-22 05:06 UTC.
 | | Objectif au 07/01/2027 | Réalisé | Reste | Rythme (moyenne 7 derniers jours actifs) | Atteint vers |
 |---|---|---|---|---|---|
 | Complètes | 50 | 30 | 20 | 1,9 / jour | 2027-01-02 |
-| Rapides | 300 | 161 | 139 | 11,9 / jour | 2027-01-03 |
+| Rapides | 300 | 162 | 138 | 12,0 / jour | 2027-01-03 |
 
 Décompte : éléments passés à « fait » dans `data/queue.json` (les analyses faites hors de la file, comme les passes sectorielles d'avant le 8/12, ne sont pas comptées ici).
 
@@ -36,7 +36,7 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | 2026-12-19 | 2 | 12 | 25 | 126 |
 | 2026-12-20 | 2 | 12 | 27 | 138 |
 | 2026-12-21 | 2 | 12 | 29 | 150 |
-| 2026-12-22 | 1 | 11 | 30 | 161 |
+| 2026-12-22 | 1 | 12 | 30 | 162 |
 
 ## Couverture par secteur
 
@@ -54,7 +54,7 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | mines | 11 | 0 | 115 |
 | telecoms-medias | 11 | 0 | 65 |
 | defense | 10 | 0 | 40 |
-| alimentation | 7 | 0 | 72 |
+| alimentation | 8 | 0 | 73 |
 
 ## Revues du dimanche
 

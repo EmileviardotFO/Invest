@@ -10,13 +10,12 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-22 05:06 UTC.
 
-**File** : 1169 à faire · 2 en cours · 191 faites (file mise à jour le 2026-12-21).
+**File** : 1170 à faire · 1 en cours · 192 faites (file mise à jour le 2026-12-21).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
-- BIOMAR GROUP A/S (BIOMAR.CO) — rapide, commencée 2026-12-22T04:50:24Z
 - Tritax Big Box (BBOX.L) — complète, commencée 2026-12-22T04:50:24Z
 
 ## Nuit du 23/12/2026
@@ -42,7 +41,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 24/12/2026
 
 ### Passe de 01:13
-- **Complète** : NETFLIX INC (NFLX) — medias · États-Unis · source leader
+- **Complète** : BIOMAR GROUP A/S (BIOMAR.CO) — agriculture · Danemark · source promotion · petite capitalisation
 - Rapide : Fastighets AB Balder (BALD-B.ST) — foncieres · Suède · source leader
 - Rapide : Carmila (CARM.PA) — foncieres · France · source radar
 - Rapide : SOITEC (SOI.PA) — semi-equipement · France · source leader
@@ -51,7 +50,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : WEBUILD S.P.A. (WBD.MI) — construction-ingenierie · Italie · source radar
 
 ### Passe de 04:47
-- **Complète** : CHEVRON CORP (CVX) — integre-raffinage · États-Unis · source leader
+- **Complète** : NETFLIX INC (NFLX) — medias · États-Unis · source leader
 - Rapide : HUMANA INC (HUM) — assurance-sante · États-Unis · source leader
 - Rapide : FAIR ISAAC CORP (FICO) — logiciels · États-Unis · source radar
 - Rapide : Enphase Energy, Inc. (ENPH) — renouvelables · États-Unis · source leader
@@ -62,7 +61,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 25/12/2026
 
 ### Passe de 01:13
-- **Complète** : GENERAL ELECTRIC CO (GE) — aeronautique-defense · États-Unis · source leader
+- **Complète** : CHEVRON CORP (CVX) — integre-raffinage · États-Unis · source leader
 - Rapide : DEMANT A/S (DEMANT.CO) — materiel-medical · Danemark · source leader
 - Rapide : Dynavox Group AB (DYVOX.ST) — materiel-medical · Suède · source radar · petite capitalisation
 - Rapide : Sampo Oyj (SAMPO.HE) — assurance · Finlande · source leader
@@ -71,7 +70,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : MONY GROUP PLC (MONY.L) — internet · Royaume-Uni · source radar · petite capitalisation
 
 ### Passe de 04:47
-- **Complète** : Halma (HLMA.L) — composants-instruments · Royaume-Uni · source leader
+- **Complète** : GENERAL ELECTRIC CO (GE) — aeronautique-defense · États-Unis · source leader
 - Rapide : TERADYNE, INC (TER) — semi-equipement · États-Unis · source leader
 - Rapide : Leonardo DRS, Inc. (DRS) — aeronautique-defense · États-Unis · source radar
 - Rapide : Block, Inc. (XYZ) — paiements · États-Unis · source leader
@@ -82,7 +81,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 26/12/2026
 
 ### Passe de 01:13
-- **Complète** : Exor (EXO.AS) — conglomerats · Pays-Bas · source leader
+- **Complète** : Halma (HLMA.L) — composants-instruments · Royaume-Uni · source leader
 - Rapide : SBM OFFSHORE N.V. (SBMO.AS) — services-petroliers · Pays-Bas · source leader
 - Rapide : AKER SOLUTIONS ASA (AKSO.OL) — services-petroliers · Norvège · source radar · petite capitalisation
 - Rapide : LEONARDO - SOCIETA' PER AZIONI (LDO.MI) — aeronautique-defense · Italie · source leader
@@ -91,7 +90,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Cairn Homes Public Limited Company (CRN.L) — construction-residentielle · Royaume-Uni · source radar · petite capitalisation
 
 ### Passe de 04:47
-- **Complète** : D'IETEREN GROUP (DIE.BR) — distribution-specialisee · Belgique · source leader
+- **Complète** : Exor (EXO.AS) — conglomerats · Pays-Bas · source leader
 - Rapide : TAKE TWO INTERACTIVE SOFTWARE INC (TTWO) — medias · États-Unis · source leader
 - Rapide : Post Holdings, Inc. (POST) — agroalimentaire · États-Unis · source radar
 - Rapide : CENOVUS ENERGY INC. (CVE) — exploration-production · États-Unis · source leader
@@ -102,7 +101,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 27/12/2026
 
 ### Passe de 01:13
-- **Complète** : Nokia Oyj (NOKIA.HE) — equipement-telecom · Finlande · source leader
+- **Complète** : D'IETEREN GROUP (DIE.BR) — distribution-specialisee · Belgique · source leader
 - Rapide : The Magnum Ice Cream Company N.V. (MICC.AS) — agroalimentaire · Pays-Bas · source leader
 - Rapide : Cloetta AB (CLA-B.ST) — agroalimentaire · Suède · source radar · petite capitalisation
 - Rapide : ARKEMA (AKE.PA) — chimie · France · source leader
@@ -111,7 +110,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : EVN AG (EVN.VI) — electricite · Autriche · source radar
 
 ### Passe de 04:47
-- **Complète** : DNO (DNO.OL) — exploration-production · Norvège · source leader
+- **Complète** : Nokia Oyj (NOKIA.HE) — equipement-telecom · Finlande · source leader
 - Rapide : DARDEN RESTAURANTS INC (DRI) — restauration · États-Unis · source leader
 - Rapide : AMERICAN STATES WATER CO (AWR) — gaz-eau · États-Unis · source radar
 - Rapide : TYSON FOODS, INC. (TSN) — agroalimentaire · États-Unis · source leader
@@ -122,7 +121,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 28/12/2026
 
 ### Passe de 01:13
-- **Complète** : Coloplast (COLO-B.CO) — materiel-medical · Danemark · source leader
+- **Complète** : DNO (DNO.OL) — exploration-production · Norvège · source leader
 - Rapide : Banijay Group N.V. (BNJ.AS) — medias · Pays-Bas · source leader
 - Rapide : Havas N.V. (HAVAS.AS) — medias · Pays-Bas · source radar · petite capitalisation
 - Rapide : LAND SECURITIES GROUP PLC (LAND.L) — foncieres · Royaume-Uni · source leader
@@ -131,7 +130,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : OXFORD INSTRUMENTS PLC (OXIG.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
 
 ### Passe de 04:47
-- **Complète** : Compass Group (CPG.L) — restauration · Royaume-Uni · source leader
+- **Complète** : Coloplast (COLO-B.CO) — materiel-medical · Danemark · source leader
 - Rapide : DIGITAL REALTY TRUST, INC. (DLR) — foncieres · États-Unis · source leader
 - Rapide : Gaming & Leisure Properties, Inc. (GLPI) — foncieres · États-Unis · source radar
 - Rapide : PFIZER INC (PFE) — pharma · États-Unis · source leader
@@ -142,7 +141,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 29/12/2026
 
 ### Passe de 01:13
-- **Complète** : bioMérieux (BIM.PA) — outils-diagnostic · France · source leader
+- **Complète** : Compass Group (CPG.L) — restauration · Royaume-Uni · source leader
 - Rapide : Addtech AB (ADDT-B.ST) — distribution-industrielle · Suède · source leader
 - Rapide : Konecranes Oyj (KCR.HE) — machines · Finlande · source radar
 - Rapide : AddLife AB (ALIF-B.ST) — soins-distribution · Suède · source leader
@@ -151,7 +150,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : NINETY ONE PLC (N91.L) — gestion-actifs · Royaume-Uni · source radar · petite capitalisation
 
 ### Passe de 04:47
-- **Complète** : Wolters Kluwer (WKL.AS) — logiciels · Pays-Bas · source leader
+- **Complète** : bioMérieux (BIM.PA) — outils-diagnostic · France · source leader
 - Rapide : Otis Worldwide Corp (OTIS) — materiaux-batiment-equip · États-Unis · source leader
 - Rapide : Alliance Laundry Holdings Inc. (ALH) — materiaux-batiment-equip · États-Unis · source radar
 - Rapide : Ingram Micro Holding Corp (INGM) — distribution-electronique · États-Unis · source leader
