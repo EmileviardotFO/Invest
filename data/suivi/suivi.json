@@ -1,9 +1,9 @@
 {
- "genere": "2026-12-22 08:55 UTC",
+ "genere": "2026-12-22 09:19 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
-  "total": 1372,
-  "todo": 1179,
+  "total": 1373,
+  "todo": 1180,
   "en_cours": 0,
   "fait": 193,
   "maj_file": "2026-12-22"
@@ -26,12 +26,20 @@
    ],
    "rapide": [
     {
+     "symbol": "PLNW.PA",
+     "name": "Planisware",
+     "maillon": "logiciels",
+     "pays": "France",
+     "source": "leader",
+     "priority": 458
+    },
+    {
      "symbol": "GDWN.L",
      "name": "Goodwin",
      "maillon": "machines",
      "pays": "Royaume-Uni",
      "source": "radar",
-     "priority": 458
+     "priority": 467
     },
     {
      "symbol": "MF.PA",
@@ -39,7 +47,7 @@
      "maillon": "gestion-actifs",
      "pays": "France",
      "source": "radar",
-     "priority": 467
+     "priority": 468
     },
     {
      "symbol": "RLIA.MC",
@@ -47,7 +55,7 @@
      "maillon": "foncieres",
      "pays": "Espagne",
      "source": "radar",
-     "priority": 468
+     "priority": 469
     },
     {
      "symbol": "AFRY.ST",
@@ -55,21 +63,13 @@
      "maillon": "construction-ingenierie",
      "pays": "Suède",
      "source": "radar",
-     "priority": 469
+     "priority": 471
     },
     {
      "symbol": "QLT.L",
      "name": "Quilter",
      "maillon": "gestion-actifs",
      "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 471
-    },
-    {
-     "symbol": "HUFV-A.ST",
-     "name": "Hufvudstaden",
-     "maillon": "foncieres",
-     "pays": "Suède",
      "source": "radar",
      "priority": 482
     }
@@ -91,12 +91,20 @@
    ],
    "rapide": [
     {
+     "symbol": "HUFV-A.ST",
+     "name": "Hufvudstaden",
+     "maillon": "foncieres",
+     "pays": "Suède",
+     "source": "radar",
+     "priority": 483
+    },
+    {
      "symbol": "SVS.L",
      "name": "Savills",
      "maillon": "services-entreprises",
      "pays": "Royaume-Uni",
      "source": "radar",
-     "priority": 483
+     "priority": 484
     },
     {
      "symbol": "DNB.OL",
@@ -104,7 +112,7 @@
      "maillon": "banques",
      "pays": "Norvège",
      "source": "radar",
-     "priority": 498
+     "priority": 500
     },
     {
      "symbol": "GFC.PA",
@@ -112,7 +120,7 @@
      "maillon": "foncieres",
      "pays": "France",
      "source": "radar",
-     "priority": 500
+     "priority": 509
     },
     {
      "symbol": "OLED",
@@ -120,20 +128,12 @@
      "maillon": "composants-instruments",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 551
+     "priority": 552
     },
     {
      "symbol": "ECG",
      "name": "Everus Construction Group, Inc.",
      "maillon": "construction-ingenierie",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 553
-    },
-    {
-     "symbol": "CWCO",
-     "name": "Consolidated Water Co. Ltd.",
-     "maillon": "gaz-eau",
      "pays": "États-Unis",
      "source": "radar",
      "priority": 554
@@ -156,12 +156,20 @@
    ],
    "rapide": [
     {
+     "symbol": "CWCO",
+     "name": "Consolidated Water Co. Ltd.",
+     "maillon": "gaz-eau",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 555
+    },
+    {
      "symbol": "BRG.OL",
      "name": "BORREGAARD ASA",
      "maillon": "chimie",
      "pays": "Norvège",
      "source": "radar",
-     "priority": 556
+     "priority": 557
     },
     {
      "symbol": "A2A.MI",
@@ -169,7 +177,7 @@
      "maillon": "electricite",
      "pays": "Italie",
      "source": "radar",
-     "priority": 557
+     "priority": 565
     },
     {
      "symbol": "HTWS.L",
@@ -177,7 +185,7 @@
      "maillon": "telecoms",
      "pays": "Royaume-Uni",
      "source": "radar",
-     "priority": 565
+     "priority": 566
     },
     {
      "symbol": "CHEF",
@@ -185,7 +193,7 @@
      "maillon": "distribution-alimentaire",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 566
+     "priority": 567
     },
     {
      "symbol": "GMED",
@@ -193,15 +201,7 @@
      "maillon": "materiel-medical",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 567
-    },
-    {
-     "symbol": "BALL",
-     "name": "BALL Corp",
-     "maillon": "emballage",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 569
+     "priority": 568
     }
    ]
   },
@@ -221,12 +221,20 @@
    ],
    "rapide": [
     {
+     "symbol": "BALL",
+     "name": "BALL Corp",
+     "maillon": "emballage",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 570
+    },
+    {
      "symbol": "HG",
      "name": "Hamilton Insurance Group, Ltd.",
      "maillon": "assurance",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 570
+     "priority": 571
     },
     {
      "symbol": "PSA",
@@ -234,7 +242,7 @@
      "maillon": "foncieres",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 571
+     "priority": 579
     },
     {
      "symbol": "ADEA",
@@ -242,7 +250,7 @@
      "maillon": "telecoms",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 579
+     "priority": 580
     },
     {
      "symbol": "BALD-B.ST",
@@ -250,7 +258,7 @@
      "maillon": "foncieres",
      "pays": "Suède",
      "source": "leader",
-     "priority": 581
+     "priority": 582
     },
     {
      "symbol": "CARM.PA",
@@ -258,14 +266,6 @@
      "maillon": "foncieres",
      "pays": "France",
      "source": "radar",
-     "priority": 582
-    },
-    {
-     "symbol": "SOI.PA",
-     "name": "SOITEC",
-     "maillon": "semi-equipement",
-     "pays": "France",
-     "source": "leader",
      "priority": 583
     }
    ]
@@ -286,12 +286,20 @@
    ],
    "rapide": [
     {
+     "symbol": "SOI.PA",
+     "name": "SOITEC",
+     "maillon": "semi-equipement",
+     "pays": "France",
+     "source": "leader",
+     "priority": 584
+    },
+    {
      "symbol": "DSCV.L",
      "name": "DISCOVERIE GROUP PLC",
      "maillon": "composants-instruments",
      "pays": "Royaume-Uni",
      "source": "radar",
-     "priority": 584
+     "priority": 585
     },
     {
      "symbol": "SKA-B.ST",
@@ -299,7 +307,7 @@
      "maillon": "construction-ingenierie",
      "pays": "Suède",
      "source": "leader",
-     "priority": 585
+     "priority": 593
     },
     {
      "symbol": "WBD.MI",
@@ -307,7 +315,7 @@
      "maillon": "construction-ingenierie",
      "pays": "Italie",
      "source": "radar",
-     "priority": 593
+     "priority": 594
     },
     {
      "symbol": "HUM",
@@ -315,7 +323,7 @@
      "maillon": "assurance-sante",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 594
+     "priority": 595
     },
     {
      "symbol": "FICO",
@@ -323,15 +331,7 @@
      "maillon": "logiciels",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 595
-    },
-    {
-     "symbol": "ENPH",
-     "name": "Enphase Energy, Inc.",
-     "maillon": "renouvelables",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 597
+     "priority": 596
     }
    ]
   },
@@ -351,12 +351,20 @@
    ],
    "rapide": [
     {
+     "symbol": "ENPH",
+     "name": "Enphase Energy, Inc.",
+     "maillon": "renouvelables",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 598
+    },
+    {
      "symbol": "SOBO",
      "name": "South Bow Corp",
      "maillon": "transport-hydrocarbures",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 598
+     "priority": 599
     },
     {
      "symbol": "CPRT",
@@ -364,7 +372,7 @@
      "maillon": "services-entreprises",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 599
+     "priority": 607
     },
     {
      "symbol": "BELFA",
@@ -372,7 +380,7 @@
      "maillon": "composants-instruments",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 607
+     "priority": 608
     },
     {
      "symbol": "DEMANT.CO",
@@ -380,7 +388,7 @@
      "maillon": "materiel-medical",
      "pays": "Danemark",
      "source": "leader",
-     "priority": 609
+     "priority": 610
     },
     {
      "symbol": "DYVOX.ST",
@@ -388,14 +396,6 @@
      "maillon": "materiel-medical",
      "pays": "Suède",
      "source": "radar",
-     "priority": 610
-    },
-    {
-     "symbol": "SAMPO.HE",
-     "name": "Sampo Oyj",
-     "maillon": "assurance",
-     "pays": "Finlande",
-     "source": "leader",
      "priority": 611
     }
    ]
@@ -416,12 +416,20 @@
    ],
    "rapide": [
     {
+     "symbol": "SAMPO.HE",
+     "name": "Sampo Oyj",
+     "maillon": "assurance",
+     "pays": "Finlande",
+     "source": "leader",
+     "priority": 612
+    },
+    {
      "symbol": "LRE.L",
      "name": "LANCASHIRE HOLDINGS LIMITED",
      "maillon": "assurance",
      "pays": "Royaume-Uni",
      "source": "radar",
-     "priority": 612
+     "priority": 613
     },
     {
      "symbol": "SECT-B.ST",
@@ -429,7 +437,7 @@
      "maillon": "logiciels",
      "pays": "Suède",
      "source": "leader",
-     "priority": 613
+     "priority": 621
     },
     {
      "symbol": "MONY.L",
@@ -437,7 +445,7 @@
      "maillon": "internet",
      "pays": "Royaume-Uni",
      "source": "radar",
-     "priority": 621
+     "priority": 622
     },
     {
      "symbol": "TER",
@@ -445,7 +453,7 @@
      "maillon": "semi-equipement",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 622
+     "priority": 623
     },
     {
      "symbol": "DRS",
@@ -453,15 +461,7 @@
      "maillon": "aeronautique-defense",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 623
-    },
-    {
-     "symbol": "XYZ",
-     "name": "Block, Inc.",
-     "maillon": "paiements",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 625
+     "priority": 624
     }
    ]
   },
@@ -481,12 +481,20 @@
    ],
    "rapide": [
     {
+     "symbol": "XYZ",
+     "name": "Block, Inc.",
+     "maillon": "paiements",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 626
+    },
+    {
      "symbol": "BKE",
      "name": "BUCKLE INC",
      "maillon": "luxe-mode",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 626
+     "priority": 627
     },
     {
      "symbol": "VRSN",
@@ -494,7 +502,7 @@
      "maillon": "services-info",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 627
+     "priority": 635
     },
     {
      "symbol": "CSV",
@@ -502,7 +510,7 @@
      "maillon": "services-entreprises",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 635
+     "priority": 636
     },
     {
      "symbol": "SBMO.AS",
@@ -510,7 +518,7 @@
      "maillon": "services-petroliers",
      "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 637
+     "priority": 638
     },
     {
      "symbol": "AKSO.OL",
@@ -518,14 +526,6 @@
      "maillon": "services-petroliers",
      "pays": "Norvège",
      "source": "radar",
-     "priority": 638
-    },
-    {
-     "symbol": "LDO.MI",
-     "name": "LEONARDO - SOCIETA' PER AZIONI",
-     "maillon": "aeronautique-defense",
-     "pays": "Italie",
-     "source": "leader",
      "priority": 639
     }
    ]
@@ -546,12 +546,20 @@
    ],
    "rapide": [
     {
+     "symbol": "LDO.MI",
+     "name": "LEONARDO - SOCIETA' PER AZIONI",
+     "maillon": "aeronautique-defense",
+     "pays": "Italie",
+     "source": "leader",
+     "priority": 640
+    },
+    {
      "symbol": "FCT.MI",
      "name": "FINCANTIERI S.P.A.",
      "maillon": "aeronautique-defense",
      "pays": "Italie",
      "source": "radar",
-     "priority": 640
+     "priority": 641
     },
     {
      "symbol": "MKS.L",
@@ -559,7 +567,7 @@
      "maillon": "grande-distribution",
      "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 641
+     "priority": 649
     },
     {
      "symbol": "CRN.L",
@@ -567,7 +575,7 @@
      "maillon": "construction-residentielle",
      "pays": "Royaume-Uni",
      "source": "radar",
-     "priority": 649
+     "priority": 650
     },
     {
      "symbol": "TTWO",
@@ -575,7 +583,7 @@
      "maillon": "medias",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 650
+     "priority": 651
     },
     {
      "symbol": "POST",
@@ -583,15 +591,7 @@
      "maillon": "agroalimentaire",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 651
-    },
-    {
-     "symbol": "CVE",
-     "name": "CENOVUS ENERGY INC.",
-     "maillon": "exploration-production",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 653
+     "priority": 652
     }
    ]
   },
@@ -611,12 +611,20 @@
    ],
    "rapide": [
     {
+     "symbol": "CVE",
+     "name": "CENOVUS ENERGY INC.",
+     "maillon": "exploration-production",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 654
+    },
+    {
      "symbol": "BCPC",
      "name": "BALCHEM CORP",
      "maillon": "chimie",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 654
+     "priority": 655
     },
     {
      "symbol": "HEI",
@@ -624,7 +632,7 @@
      "maillon": "aeronautique-defense",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 655
+     "priority": 663
     },
     {
      "symbol": "USNA",
@@ -632,7 +640,7 @@
      "maillon": "pharma",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 663
+     "priority": 664
     },
     {
      "symbol": "MICC.AS",
@@ -640,7 +648,7 @@
      "maillon": "agroalimentaire",
      "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 665
+     "priority": 666
     },
     {
      "symbol": "CLA-B.ST",
@@ -648,14 +656,6 @@
      "maillon": "agroalimentaire",
      "pays": "Suède",
      "source": "radar",
-     "priority": 666
-    },
-    {
-     "symbol": "AKE.PA",
-     "name": "ARKEMA",
-     "maillon": "chimie",
-     "pays": "France",
-     "source": "leader",
      "priority": 667
     }
    ]
@@ -670,18 +670,26 @@
      "maillon": "exploration-production",
      "pays": "Norvège",
      "source": "leader",
-     "priority": 484,
+     "priority": 485,
      "reason": "Leader européen du maillon Exploration et production de pétrole et gaz (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
+    {
+     "symbol": "AKE.PA",
+     "name": "ARKEMA",
+     "maillon": "chimie",
+     "pays": "France",
+     "source": "leader",
+     "priority": 668
+    },
     {
      "symbol": "BREE.L",
      "name": "BREEDON GROUP PLC",
      "maillon": "materiaux-construction",
      "pays": "Royaume-Uni",
      "source": "radar",
-     "priority": 668
+     "priority": 669
     },
     {
      "symbol": "SVT.L",
@@ -689,7 +697,7 @@
      "maillon": "gaz-eau",
      "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 669
+     "priority": 677
     },
     {
      "symbol": "EVN.VI",
@@ -697,7 +705,7 @@
      "maillon": "electricite",
      "pays": "Autriche",
      "source": "radar",
-     "priority": 677
+     "priority": 678
     },
     {
      "symbol": "DRI",
@@ -705,7 +713,7 @@
      "maillon": "restauration",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 678
+     "priority": 679
     },
     {
      "symbol": "AWR",
@@ -713,15 +721,7 @@
      "maillon": "gaz-eau",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 679
-    },
-    {
-     "symbol": "TSN",
-     "name": "TYSON FOODS, INC.",
-     "maillon": "agroalimentaire",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 681
+     "priority": 680
     }
    ]
   },
@@ -735,18 +735,26 @@
      "maillon": "materiel-medical",
      "pays": "Danemark",
      "source": "leader",
-     "priority": 485,
+     "priority": 486,
      "reason": "Leader européen du maillon Matériel médical (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
+    {
+     "symbol": "TSN",
+     "name": "TYSON FOODS, INC.",
+     "maillon": "agroalimentaire",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 682
+    },
     {
      "symbol": "SIRI",
      "name": "SIRIUS XM HOLDINGS INC.",
      "maillon": "medias",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 682
+     "priority": 683
     },
     {
      "symbol": "AMRZ",
@@ -754,7 +762,7 @@
      "maillon": "materiaux-construction",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 683
+     "priority": 691
     },
     {
      "symbol": "OPFI",
@@ -762,7 +770,7 @@
      "maillon": "credit-conso",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 691
+     "priority": 692
     },
     {
      "symbol": "BNJ.AS",
@@ -770,7 +778,7 @@
      "maillon": "medias",
      "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 693
+     "priority": 694
     },
     {
      "symbol": "HAVAS.AS",
@@ -778,14 +786,6 @@
      "maillon": "medias",
      "pays": "Pays-Bas",
      "source": "radar",
-     "priority": 694
-    },
-    {
-     "symbol": "LAND.L",
-     "name": "LAND SECURITIES GROUP PLC",
-     "maillon": "foncieres",
-     "pays": "Royaume-Uni",
-     "source": "leader",
      "priority": 695
     }
    ]
@@ -800,18 +800,26 @@
      "maillon": "restauration",
      "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 486,
+     "priority": 487,
      "reason": "Leader européen du maillon Restauration (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
+    {
+     "symbol": "LAND.L",
+     "name": "LAND SECURITIES GROUP PLC",
+     "maillon": "foncieres",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 696
+    },
     {
      "symbol": "COVH.PA",
      "name": "COVIVIO HOTELS",
      "maillon": "foncieres",
      "pays": "France",
      "source": "radar",
-     "priority": 696
+     "priority": 697
     },
     {
      "symbol": "HMS.ST",
@@ -819,7 +827,7 @@
      "maillon": "composants-instruments",
      "pays": "Suède",
      "source": "leader",
-     "priority": 697
+     "priority": 705
     },
     {
      "symbol": "OXIG.L",
@@ -827,7 +835,7 @@
      "maillon": "composants-instruments",
      "pays": "Royaume-Uni",
      "source": "radar",
-     "priority": 705
+     "priority": 706
     },
     {
      "symbol": "DLR",
@@ -835,7 +843,7 @@
      "maillon": "foncieres",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 706
+     "priority": 707
     },
     {
      "symbol": "GLPI",
@@ -843,15 +851,7 @@
      "maillon": "foncieres",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 707
-    },
-    {
-     "symbol": "PFE",
-     "name": "PFIZER INC",
-     "maillon": "pharma",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 709
+     "priority": 708
     }
    ]
   },
@@ -865,18 +865,26 @@
      "maillon": "outils-diagnostic",
      "pays": "France",
      "source": "leader",
-     "priority": 487,
+     "priority": 495,
      "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
+    {
+     "symbol": "PFE",
+     "name": "PFIZER INC",
+     "maillon": "pharma",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 710
+    },
     {
      "symbol": "MTSI",
      "name": "MACOM Technology Solutions Holdings, Inc.",
      "maillon": "semi-conducteurs",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 710
+     "priority": 711
     },
     {
      "symbol": "UGI",
@@ -884,7 +892,7 @@
      "maillon": "gaz-eau",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 711
+     "priority": 719
     },
     {
      "symbol": "NRDS",
@@ -892,7 +900,7 @@
      "maillon": "services-info",
      "pays": "États-Unis",
      "source": "radar",
-     "priority": 719
+     "priority": 720
     },
     {
      "symbol": "ADDT-B.ST",
@@ -900,7 +908,7 @@
      "maillon": "distribution-industrielle",
      "pays": "Suède",
      "source": "leader",
-     "priority": 721
+     "priority": 722
     },
     {
      "symbol": "KCR.HE",
@@ -908,14 +916,6 @@
      "maillon": "machines",
      "pays": "Finlande",
      "source": "radar",
-     "priority": 722
-    },
-    {
-     "symbol": "ALIF-B.ST",
-     "name": "AddLife AB",
-     "maillon": "soins-distribution",
-     "pays": "Suède",
-     "source": "leader",
      "priority": 723
     }
    ]
@@ -1071,7 +1071,7 @@
   },
   "logiciels": {
    "fait": 18,
-   "todo": 72,
+   "todo": 73,
    "complete_fait": 6
   },
   "luxe": {
