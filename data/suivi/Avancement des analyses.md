@@ -15,7 +15,7 @@ Généré le 2026-12-23 01:30 UTC.
 | | Objectif au 07/01/2027 | Réalisé | Reste | Rythme (moyenne 7 derniers jours actifs) | Atteint vers |
 |---|---|---|---|---|---|
 | Complètes | 50 | 31 | 19 | 1,7 / jour | 2027-01-04 |
-| Rapides | 300 | 167 | 133 | 11,0 / jour | 2027-01-05 |
+| Rapides | 300 | 168 | 132 | 11,1 / jour | 2027-01-04 |
 
 Décompte : éléments passés à « fait » dans `data/queue.json` (les analyses faites hors de la file, comme les passes sectorielles d'avant le 8/12, ne sont pas comptées ici).
 
@@ -37,7 +37,7 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | 2026-12-20 | 2 | 12 | 27 | 138 |
 | 2026-12-21 | 2 | 12 | 29 | 150 |
 | 2026-12-22 | 2 | 12 | 31 | 162 |
-| 2026-12-23 | 0 | 5 | 31 | 167 |
+| 2026-12-23 | 0 | 6 | 31 | 168 |
 
 ## Couverture par secteur
 
@@ -47,7 +47,7 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | electrification | 25 | 4 | 151 |
 | luxe | 20 | 3 | 147 |
 | logiciels | 19 | 6 | 72 |
-| immobilier | 14 | 3 | 45 |
+| immobilier | 15 | 3 | 45 |
 | sante | 14 | 2 | 105 |
 | mines | 12 | 0 | 114 |
 | services-publics | 12 | 2 | 63 |

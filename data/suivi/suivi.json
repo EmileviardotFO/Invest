@@ -4,8 +4,8 @@
  "file": {
   "total": 1373,
   "todo": 1173,
-  "en_cours": 2,
-  "fait": 198,
+  "en_cours": 1,
+  "fait": 199,
   "maj_file": "2026-12-22"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "COL.MC",
    "name": "Inmobiliaria Colonial",
    "type": "complete",
-   "started": "2026-12-23T01:13:54Z"
-  },
-  {
-   "symbol": "RLIA.MC",
-   "name": "Realia",
-   "type": "rapide",
    "started": "2026-12-23T01:13:54Z"
   }
  ],
@@ -941,15 +935,15 @@
  },
  "realise": {
   "complete": 31,
-  "rapide": 167
+  "rapide": 168
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 11.0
+  "rapide": 11.1
  },
  "projection_objectif": {
   "complete": "2027-01-04",
-  "rapide": "2027-01-05"
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
@@ -1053,9 +1047,9 @@
   {
    "date": "2026-12-23",
    "complete": 0,
-   "rapide": 5,
+   "rapide": 6,
    "cumul_complete": 31,
-   "cumul_rapide": 167
+   "cumul_rapide": 168
   }
  ],
  "secteurs": {
@@ -1085,7 +1079,7 @@
    "complete_fait": 8
   },
   "immobilier": {
-   "fait": 14,
+   "fait": 15,
    "todo": 45,
    "complete_fait": 3
   },
@@ -1533,7 +1527,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 177,
+  "pas encore contrôlée": 178,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2421,6 +2415,11 @@
   },
   {
    "symbole": "PLNW.PA",
+   "date": "2026-12-23",
+   "type": "rapide"
+  },
+  {
+   "symbole": "RLIA.MC",
    "date": "2026-12-23",
    "type": "rapide"
   }
