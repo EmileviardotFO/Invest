@@ -47,7 +47,7 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | electrification | 27 | 4 | 149 |
 | luxe | 20 | 3 | 146 |
 | logiciels | 19 | 6 | 72 |
-| immobilier | 18 | 4 | 43 |
+| immobilier | 18 | 4 | 44 |
 | sante | 14 | 2 | 105 |
 | mines | 12 | 0 | 114 |
 | services-publics | 12 | 2 | 63 |

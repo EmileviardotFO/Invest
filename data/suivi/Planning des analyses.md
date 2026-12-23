@@ -10,7 +10,7 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-23 05:09 UTC.
 
-**File** : 1166 à faire · 1 en cours · 206 faites (file mise à jour le 2026-12-22).
+**File** : 1167 à faire · 1 en cours · 206 faites (file mise à jour le 2026-12-22).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
@@ -30,7 +30,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : HELIOS TOWERS PLC (HTWS.L) — telecoms · Royaume-Uni · source radar · petite capitalisation
 
 ### Passe de 04:47
-- **Complète** : NETFLIX INC (NFLX) — medias · États-Unis · source leader
+- **Complète** : Gecina (GFC.PA) — foncieres · France · source promotion
 - Rapide : GLOBUS MEDICAL INC (GMED) — materiel-medical · États-Unis · source radar
 - Rapide : Hamilton Insurance Group, Ltd. (HG) — assurance · États-Unis · source radar
 - Rapide : Public Storage (PSA) — foncieres · États-Unis · source leader
@@ -41,7 +41,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 25/12/2026
 
 ### Passe de 01:13
-- **Complète** : CHEVRON CORP (CVX) — integre-raffinage · États-Unis · source leader
+- **Complète** : NETFLIX INC (NFLX) — medias · États-Unis · source leader
 - Rapide : SOITEC (SOI.PA) — semi-equipement · France · source leader
 - Rapide : DISCOVERIE GROUP PLC (DSCV.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
 - Rapide : Skanska AB (SKA-B.ST) — construction-ingenierie · Suède · source leader
@@ -50,7 +50,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : FAIR ISAAC CORP (FICO) — logiciels · États-Unis · source radar
 
 ### Passe de 04:47
-- **Complète** : GENERAL ELECTRIC CO (GE) — aeronautique-defense · États-Unis · source leader
+- **Complète** : CHEVRON CORP (CVX) — integre-raffinage · États-Unis · source leader
 - Rapide : Enphase Energy, Inc. (ENPH) — renouvelables · États-Unis · source leader
 - Rapide : South Bow Corp (SOBO) — transport-hydrocarbures · États-Unis · source radar
 - Rapide : COPART INC (CPRT) — services-entreprises · États-Unis · source leader
@@ -61,7 +61,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 26/12/2026
 
 ### Passe de 01:13
-- **Complète** : Halma (HLMA.L) — composants-instruments · Royaume-Uni · source leader
+- **Complète** : GENERAL ELECTRIC CO (GE) — aeronautique-defense · États-Unis · source leader
 - Rapide : Sampo Oyj (SAMPO.HE) — assurance · Finlande · source leader
 - Rapide : LANCASHIRE HOLDINGS LIMITED (LRE.L) — assurance · Royaume-Uni · source radar
 - Rapide : SECTRA Aktiebolag (SECT-B.ST) — logiciels · Suède · source leader
@@ -70,7 +70,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Leonardo DRS, Inc. (DRS) — aeronautique-defense · États-Unis · source radar
 
 ### Passe de 04:47
-- **Complète** : Exor (EXO.AS) — conglomerats · Pays-Bas · source leader
+- **Complète** : Halma (HLMA.L) — composants-instruments · Royaume-Uni · source leader
 - Rapide : Block, Inc. (XYZ) — paiements · États-Unis · source leader
 - Rapide : BUCKLE INC (BKE) — luxe-mode · États-Unis · source radar
 - Rapide : VERISIGN INC/CA (VRSN) — services-info · États-Unis · source leader
@@ -81,7 +81,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 27/12/2026
 
 ### Passe de 01:13
-- **Complète** : D'IETEREN GROUP (DIE.BR) — distribution-specialisee · Belgique · source leader
+- **Complète** : Exor (EXO.AS) — conglomerats · Pays-Bas · source leader
 - Rapide : LEONARDO - SOCIETA' PER AZIONI (LDO.MI) — aeronautique-defense · Italie · source leader
 - Rapide : FINCANTIERI S.P.A. (FCT.MI) — aeronautique-defense · Italie · source radar
 - Rapide : MARKS AND SPENCER GROUP P.L.C. (MKS.L) — grande-distribution · Royaume-Uni · source leader
@@ -90,7 +90,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Post Holdings, Inc. (POST) — agroalimentaire · États-Unis · source radar
 
 ### Passe de 04:47
-- **Complète** : Nokia Oyj (NOKIA.HE) — equipement-telecom · Finlande · source leader
+- **Complète** : D'IETEREN GROUP (DIE.BR) — distribution-specialisee · Belgique · source leader
 - Rapide : CENOVUS ENERGY INC. (CVE) — exploration-production · États-Unis · source leader
 - Rapide : BALCHEM CORP (BCPC) — chimie · États-Unis · source radar
 - Rapide : HEICO CORP (HEI) — aeronautique-defense · États-Unis · source leader
@@ -101,7 +101,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 28/12/2026
 
 ### Passe de 01:13
-- **Complète** : DNO (DNO.OL) — exploration-production · Norvège · source leader
+- **Complète** : Nokia Oyj (NOKIA.HE) — equipement-telecom · Finlande · source leader
 - Rapide : ARKEMA (AKE.PA) — chimie · France · source leader
 - Rapide : BREEDON GROUP PLC (BREE.L) — materiaux-construction · Royaume-Uni · source radar · petite capitalisation
 - Rapide : SEVERN TRENT PLC (SVT.L) — gaz-eau · Royaume-Uni · source leader
@@ -110,7 +110,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : AMERICAN STATES WATER CO (AWR) — gaz-eau · États-Unis · source radar
 
 ### Passe de 04:47
-- **Complète** : Coloplast (COLO-B.CO) — materiel-medical · Danemark · source leader
+- **Complète** : DNO (DNO.OL) — exploration-production · Norvège · source leader
 - Rapide : TYSON FOODS, INC. (TSN) — agroalimentaire · États-Unis · source leader
 - Rapide : SIRIUS XM HOLDINGS INC. (SIRI) — medias · États-Unis · source radar
 - Rapide : Amrize Ltd (AMRZ) — materiaux-construction · États-Unis · source leader
@@ -121,7 +121,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 29/12/2026
 
 ### Passe de 01:13
-- **Complète** : Compass Group (CPG.L) — restauration · Royaume-Uni · source leader
+- **Complète** : Coloplast (COLO-B.CO) — materiel-medical · Danemark · source leader
 - Rapide : LAND SECURITIES GROUP PLC (LAND.L) — foncieres · Royaume-Uni · source leader
 - Rapide : COVIVIO HOTELS (COVH.PA) — foncieres · France · source radar
 - Rapide : HMS Networks AB (HMS.ST) — composants-instruments · Suède · source leader
@@ -130,7 +130,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Gaming & Leisure Properties, Inc. (GLPI) — foncieres · États-Unis · source radar
 
 ### Passe de 04:47
-- **Complète** : bioMérieux (BIM.PA) — outils-diagnostic · France · source leader
+- **Complète** : Compass Group (CPG.L) — restauration · Royaume-Uni · source leader
 - Rapide : PFIZER INC (PFE) — pharma · États-Unis · source leader
 - Rapide : MACOM Technology Solutions Holdings, Inc. (MTSI) — semi-conducteurs · États-Unis · source radar
 - Rapide : UGI CORP /PA/ (UGI) — gaz-eau · États-Unis · source leader
@@ -141,7 +141,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 30/12/2026
 
 ### Passe de 01:13
-- **Complète** : Wolters Kluwer (WKL.AS) — logiciels · Pays-Bas · source leader
+- **Complète** : bioMérieux (BIM.PA) — outils-diagnostic · France · source leader
 - Rapide : AddLife AB (ALIF-B.ST) — soins-distribution · Suède · source leader
 - Rapide : Fagron (FAGR.BR) — pharma · Belgique · source radar
 - Rapide : Aktiebolaget Industrivärden (INDU-C.ST) — gestion-actifs · Suède · source leader
@@ -150,7 +150,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Alliance Laundry Holdings Inc. (ALH) — materiaux-batiment-equip · États-Unis · source radar
 
 ### Passe de 04:47
-- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- **Complète** : Wolters Kluwer (WKL.AS) — logiciels · Pays-Bas · source leader
 - Rapide : Ingram Micro Holding Corp (INGM) — distribution-electronique · États-Unis · source leader
 - Rapide : ACADIA PHARMACEUTICALS INC (ACAD) — pharma · États-Unis · source radar
 - Rapide : WILLIS TOWERS WATSON PLC (WTW) — courtiers-assurance · États-Unis · source leader
