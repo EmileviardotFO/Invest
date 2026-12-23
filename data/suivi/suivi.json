@@ -4,8 +4,8 @@
  "file": {
   "total": 1373,
   "todo": 1166,
-  "en_cours": 5,
-  "fait": 202,
+  "en_cours": 4,
+  "fait": 203,
   "maj_file": "2026-12-22"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "HACK.ST",
    "name": "Hacksaw AB",
    "type": "complete",
-   "started": "2026-12-23T04:50Z"
-  },
-  {
-   "symbol": "HUFV-A.ST",
-   "name": "Hufvudstaden",
-   "type": "rapide",
    "started": "2026-12-23T04:50Z"
   },
   {
@@ -959,11 +953,11 @@
  },
  "realise": {
   "complete": 32,
-  "rapide": 170
+  "rapide": 171
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.4
+  "rapide": 11.6
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1071,9 +1065,9 @@
   {
    "date": "2026-12-23",
    "complete": 1,
-   "rapide": 8,
+   "rapide": 9,
    "cumul_complete": 32,
-   "cumul_rapide": 170
+   "cumul_rapide": 171
   }
  ],
  "secteurs": {
@@ -1103,7 +1097,7 @@
    "complete_fait": 8
   },
   "immobilier": {
-   "fait": 16,
+   "fait": 17,
    "todo": 43,
    "complete_fait": 4
   },
@@ -1551,7 +1545,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 180,
+  "pas encore contrôlée": 181,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2434,6 +2428,11 @@
   },
   {
    "symbole": "GDWN.L",
+   "date": "2026-12-23",
+   "type": "rapide"
+  },
+  {
+   "symbole": "HUFV-A.ST",
    "date": "2026-12-23",
    "type": "rapide"
   },

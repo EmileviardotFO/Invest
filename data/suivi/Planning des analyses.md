@@ -10,14 +10,13 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-23 05:09 UTC.
 
-**File** : 1166 à faire · 5 en cours · 202 faites (file mise à jour le 2026-12-22).
+**File** : 1166 à faire · 4 en cours · 203 faites (file mise à jour le 2026-12-22).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - Hacksaw AB (HACK.ST) — complète, commencée 2026-12-23T04:50Z
-- Hufvudstaden (HUFV-A.ST) — rapide, commencée 2026-12-23T04:50Z
 - Savills (SVS.L) — rapide, commencée 2026-12-23T04:50Z
 - DNB (DNB.OL) — rapide, commencée 2026-12-23T04:50Z
 - Gecina (GFC.PA) — rapide, commencée 2026-12-23T04:50Z
