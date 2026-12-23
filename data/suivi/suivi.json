@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-23 01:30 UTC",
+ "genere": "2026-12-23 01:52 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1373,
   "todo": 1173,
-  "en_cours": 1,
-  "fait": 199,
+  "en_cours": 0,
+  "fait": 200,
   "maj_file": "2026-12-22"
  },
- "en_cours": [
-  {
-   "symbol": "COL.MC",
-   "name": "Inmobiliaria Colonial",
-   "type": "complete",
-   "started": "2026-12-23T01:13:54Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-23 04:47",
@@ -934,15 +927,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 31,
+  "complete": 32,
   "rapide": 168
  },
  "rythme_7_jours": {
-  "complete": 1.7,
+  "complete": 1.9,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-04",
+  "complete": "2027-01-02",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1046,9 +1039,9 @@
   },
   {
    "date": "2026-12-23",
-   "complete": 0,
+   "complete": 1,
    "rapide": 6,
-   "cumul_complete": 31,
+   "cumul_complete": 32,
    "cumul_rapide": 168
   }
  ],
@@ -1079,9 +1072,9 @@
    "complete_fait": 8
   },
   "immobilier": {
-   "fait": 15,
+   "fait": 16,
    "todo": 45,
-   "complete_fait": 3
+   "complete_fait": 4
   },
   "logiciels": {
    "fait": 19,
@@ -2339,11 +2332,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "COL.MC",
-   "date": "2026-12-22",
-   "type": "rapide"
-  },
-  {
    "symbole": "ELE.MC",
    "date": "2026-12-22",
    "type": "rapide"
@@ -2402,6 +2390,11 @@
    "symbole": "CHEF",
    "date": "2026-12-23",
    "type": "rapide"
+  },
+  {
+   "symbole": "COL.MC",
+   "date": "2026-12-23",
+   "type": "complète"
   },
   {
    "symbole": "GDWN.L",
