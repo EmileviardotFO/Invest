@@ -1,0 +1,391 @@
+{
+ "tk": "PLNW.PA",
+ "name": "Planisware SA",
+ "place": "Euronext Paris",
+ "cur": "EUR",
+ "type": "rapide",
+ "cours": 26.95,
+ "verdict": "attendre — éditeur de niche de grande qualité (91 % de revenus récurrents, attrition de 1,4 %, marge d'exploitation de 30,7 %, 204 M€ de trésorerie sans dette, FCF supérieur au bénéfice) dont la croissance réaccélère (+14,9 % à change constant au 3e trimestre 2026) ; mais après +82 % depuis le plus bas de février 2026, le cours de 26,95 € paie 33 fois le bénéfice de douze mois et 3,2 % de rendement du FCF, dans la médiane du maillon : l'espérance à 12 mois (environ 4 %) ne rémunère pas le risque d'un retour à 8-10 % de croissance",
+ "eliminatoires": "Aucun critère déclenché. Aucune dette financière, trésorerie de 204,5 M€ au 2026-06-30 (loyers IFRS 16 : 18,2 M€), FCF ajusté de 59,3 M€ en 2025 (119 % du résultat net). Auditeurs KPMG et Forvis Mazars. Gouvernance : société contrôlée par la holding des cofondateurs Olhada (63,3 % du capital au 2024-12-31, droits de vote doubles probables : la CDC détenait 4,94 % du capital pour 2,95 % des droits de vote en septembre 2026) ; flottant d'environ 32 % ; pas un critère éliminatoire, mais l'actionnaire minoritaire n'a pas voix au chapitre.",
+ "structurel": "Passager, pour l'essentiel. Le ralentissement de 2025 (+10,3 % à change constant, cycles de vente allongés, forte baisse d'une agence gouvernementale asiatique) et la chute du cours à 14,84 € le 2026-02-26 relevaient du cycle des budgets informatiques ; la réaccélération de 2026 (+13,6 %, +16,0 %, +14,9 % à change constant sur les trois trimestres) et l'attrition de 1,4 % le confirment. Point structurel à suivre : la rétention nette est tombée de 117 % à 110 % (nouvelle méthode) en 2025, et l'IA peut soit renforcer la plateforme (Prisma), soit banaliser une partie du pilotage de projets.",
+ "these": "Planisware édite une plateforme de gestion de portefeuille de projets (PPM) pour les directions R&D, ingénierie et informatique des grands groupes (pharmacie, aéronautique et défense, automobile, énergie), environ 650 clients dans plus de 35 pays. Le logiciel est au cœur de la décision d'investissement en R&D du client : très collant (attrition de 1,4 % en 2025), très rentable (EBITDA ajusté de 37,4 %) et autofinancé. La thèse tient si la croissance reste au-dessus de 12-13 % à change constant ; à 33 fois le bénéfice, le marché la suppose déjà. Le titre redevient intéressant sur un recul vers 20-22 € à croissance intacte.",
+ "histoire": "Fondée en 1996 par Pierre Demonsant et ses associés (date d'après la présentation de la société, à relire), éditeur parisien resté indépendant. Fonds Ardian minoritaire avant la bourse (Axa Private Equity, devenue Ardian, au capital, d'après CFNews). Introduction en bourse le 2024-04-18 à 16,00 € (et non en octobre 2024), capitalisation d'environ 1,1 Md€ : 15,1 M d'actions existantes cédées (241 M€) par Ardian, Olhada et des salariés ; la société n'a rien levé. Ardian est sorti progressivement ; Olhada garde la majorité. Directeur général : Loïc Sautour ; le cofondateur Pierre Demonsant reste actif. Nommée « Leader » du Magic Quadrant de Gartner pour la gestion adaptative de projets chaque année de 2022 à 2026 (selon la société). Plus bas historique de 14,84 € le 2026-02-26 (−43 % sur un an), puis forte remontée avec la réaccélération.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Plateforme qui pilote les portefeuilles de R&D et d'ingénierie des grands groupes : la pharmacie et l'aéronautique y arbitrent des milliards d'investissement (pilier « Développement produit et innovation » : 57,8 M€ au 1er semestre 2026, +19,4 % à change constant)",
+    "Environ 650 clients dans plus de 35 pays, aucun au-delà de 10 % du CA (rapport semestriel 2026)",
+    "Classée « Leader » par Gartner (gestion adaptative de projets) de 2022 à 2026, selon la société"
+   ],
+   "contre": [
+    "Concurrents bien plus grands qui peuvent l'intégrer dans une offre plus large : Oracle (Primavera), ServiceNow (gestion stratégique de portefeuille), Microsoft, Planview",
+    "Le pilier « gouvernance informatique » stagne (+1,6 % à change constant au 1er semestre 2026) et « automatisation des projets » recule (−21,0 %)",
+    "Dépendance aux budgets de R&D d'une poignée de secteurs (pharmacie, défense, automobile)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Attrition de 1,4 % en 2025 (2,0 % en 2024) : coûts de changement très élevés une fois les processus de R&D bâtis sur l'outil",
+    "Marge d'exploitation de 30,7 % en 2025 contre 21,6 % de médiane européenne du maillon (data/sectors.json) ; marge brute en hausse de 110 points à 73,8 %",
+    "Croissance du SaaS de +16,7 % à change constant en 2025, sans acquisition"
+   ],
+   "contre": [
+    "Rétention nette en baisse : 110 % en 2025 contre 117 % en 2024 (nouvelle méthode), 112 % contre 121 % (ancienne)",
+    "Marge brute de 73,8 % sous celle des éditeurs SaaS purs (souvent 80 % et plus) : une part de services (support évolutif, intégration)",
+    "Taille modeste (198 M€ de CA, 881 salariés au 2026-06-30) face aux budgets de R&D d'Oracle ou ServiceNow, en pleine course à l'IA"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "91 % de revenus récurrents en 2025 (179,7 M€) et 90 % au 3e trimestre 2026 ; seuil de 40 % largement dépassé",
+    "SaaS et hébergement : 93,7 M€ en 2025 (+16,7 % à change constant), 53,2 M€ au 1er semestre 2026 (+16,5 % publié), désormais la moitié du CA",
+    "Peu de capital : investissements de 3,1 % du CA en 2025 ; FCF ajusté de 59,3 M€ (30 % du CA)"
+   ],
+   "contre": [
+    "Maintenance (−5,2 %) et licences perpétuelles (−31,5 %) en recul au 1er semestre 2026 : la migration vers le SaaS freine la croissance publiée",
+    "ARR et carnet (RPO) non publiés : visibilité seulement par la part récurrente et la rétention",
+    "Investissements à 5,8 % du CA au 1er semestre 2026 (6,2 M€), ramenés vers 3 % selon la société"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Aucune dette financière ; trésorerie de 204,5 M€ au 2026-06-30, soit 11 % de la capitalisation (186,2 M€ net des loyers IFRS 16)",
+    "FCF ajusté de 59,3 M€ en 2025 = 119 % du résultat net (50,0 M€) ; conversion EBITDA ajusté → FCF de 80,1 %, 107,8 % au 1er semestre 2026",
+    "Dilution maîtrisée : actions gratuites de 4,5 M€ (2,3 % du CA) ; rachat de 668 646 actions (10 M€) annulées le 2026-06-02, 69,59 M d'actions au 2026-06-30"
+   ],
+   "contre": [
+    "Résultat financier très volatil (5,4 M€ en 2024, 0,1 M€ en 2025, environ 4,0 M€ au 1er semestre 2026) : effets de change sur la trésorerie en dollars",
+    "EBITDA « ajusté » qui réintègre les actions gratuites (4,5 M€) : écart de 13,3 M€ avec le résultat d'exploitation, à garder en tête",
+    "Trésorerie peu employée (rachats de 10 M€ par an seulement) : elle pèse sur le rendement des fonds propres"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 33,3 sur douze mois (BPA de 0,81 €) contre 33,7 de médiane européenne et 39,5 de médiane États-Unis + Europe du maillon",
+    "VE / EBIT de 26,1 sur douze mois contre 25,0 (Europe) et 32,7 (ensemble) ; règle de 40 à 45-52 (croissance de 14,9 % + marge FCF de 30 % ou EBITDA ajusté de 37,4 %)",
+    "Environ 28 fois le BPA 2027 estimé si la croissance de 14 % se maintient (hypothèse de la passe)"
+   ],
+   "contre": [
+    "Rendement du FCF de 3,2 % (2,9 % après actions gratuites) contre 4,7 % de médiane européenne du maillon",
+    "Cours en hausse de 82 % depuis le plus bas du 2026-02-26 (14,84 €) et à 3,6 % du plus haut d'un an (27,95 €) : la réaccélération est dans le prix",
+    "VE / CA de 7,8 : n'est justifié que par une croissance à deux chiffres durable"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Rendement attendu d'environ 6,6 % par an à cinq ans (scénarios pondérés, dividende compris)",
+    "Bilan sans dette et marge élevée : le scénario défavorable est un retour à 8 % de croissance, pas une menace sur l'entreprise"
+   ],
+   "contre": [
+    "Espérance d'environ 3,9 % à 12 mois, dividende compris",
+    "Asymétrie de 0,97 : +34 % au mieux contre −35 % au pire ; le titre a déjà perdu 43 % en un an jusqu'en février 2026 sur un simple ralentissement"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "26,95 €",
+   "Clôture du 2026-12-22 (étage 1 Europe, Yahoo) ; pas de fichier docs/charts. Plus haut d'un an 27,95 € ; plus bas historique 14,84 € en séance le 2026-02-26 (Idéal Investisseur). Le site Idéal Investisseur affichait 26,15 € le 2026-12-22, heure non précisée : à relire."
+  ],
+  [
+   "Actions",
+   "69,20 M",
+   "69 589 080 actions au 2026-06-30 moins 388 969 actions autodétenues (rapport financier semestriel 2026), après annulation de 668 646 actions le 2026-06-02. Étage 1 : 70,42 M (moyenne pondérée 2025)."
+  ],
+  [
+   "Capitalisation",
+   "1 865 M€ (1,86 Md€ ; 1,99 Md$)",
+   "26,95 × 69,20 M ; change BCE du 2026-12-22 : 1,069 $ par euro (data/fx.json). Juste sous le seuil de 2 Md$ des petites capitalisations ; l'étage 1 la classe en référence (2 032 M$)."
+  ],
+  [
+   "Dette nette",
+   "−204,5 M€ hors loyers ; −186,2 M€ loyers IFRS 16 inclus",
+   "Aucune dette bancaire ; trésorerie 204,5 M€ et dettes de loyers 18,2 M€ au 2026-06-30 (rapport semestriel). L'étage 1 « dette introuvable » s'explique : il n'y en a pas. Trésorerie de 195,6 M€ au 2025-12-31."
+  ],
+  [
+   "Valeur d'entreprise",
+   "1 679 M€",
+   "1 865 − 204,5 + 18,2 (loyers comptés comme dette). Étage 1 : 1 702."
+  ],
+  [
+   "CA de douze mois",
+   "216,1 M€",
+   "198,0 (2025) − 95,8 − 49,6 (1er semestre et 3e trimestre 2025) + 106,1 + 57,4 (2026)."
+  ],
+  [
+   "EBIT de douze mois",
+   "64,4 M€",
+   "60,8 (2025) − 27,1 (1er semestre 2025, déduit de 30,7 / 1,134) + 30,7 (1er semestre 2026). Résultat d'exploitation = résultat opérationnel courant, aucun élément non courant en 2025 et 2026."
+  ],
+  [
+   "EBITDA ajusté de douze mois",
+   "78,0 M€",
+   "74,1 − 34,3 + 38,2 ; ajusté = EBIT + amortissements + actions gratuites (rapprochement de la société)."
+  ],
+  [
+   "PER",
+   "33,3 sur douze mois ; 38,0 sur 2025 ; ≈ 31,7 sur 2026 estimé",
+   "BPA 12 mois : 0,71 (2025) − 0,31 (1er semestre 2025) + 0,41 (1er semestre 2026) = 0,81 € ; BPA de base = dilué au 1er semestre 2026. Retirer la trésorerie et ses produits financiers ne change presque rien (≈ 32,6)."
+  ],
+  [
+   "VE / EBIT",
+   "26,1 sur douze mois ; 27,6 sur 2025",
+   "1 679 / 64,4 et 1 679 / 60,8. VE / EBITDA ajusté : 21,5. Étage 1 : 28,0."
+  ],
+  [
+   "VE / CA",
+   "7,8",
+   "1 679 / 216,1."
+  ],
+  [
+   "Cash-flow libre",
+   "59,3 M€ (ajusté, publié) ; 63,1 M€ (flux − investissements)",
+   "2025 : flux d'exploitation 69,2 − investissements 6,1 = 63,1 ; FCF ajusté de la société 59,3 (après éléments financiers classés en exploitation). 1er semestre 2026 : 49,4 − 6,2 = 43,2."
+  ],
+  [
+   "Rendement du FCF",
+   "3,2 % (2,9 % après actions gratuites)",
+   "59,3 / 1 865 ; (59,3 − 4,5) / 1 865. Sur 63,1 : 3,4 %."
+  ],
+  [
+   "Conversion FCF / RN",
+   "119 %",
+   "59,3 / 50,0 (2025) ; 126 % sur 63,1."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "−2,4 (trésorerie nette)",
+   "−186,2 / 78,0."
+  ],
+  [
+   "Règle de 40",
+   "45 à 52",
+   "Croissance à change constant du 3e trimestre 2026 (14,9 %) + marge de FCF ajusté 2025 (29,9 %) = 45 ; + marge d'EBITDA ajusté (37,4 %) = 52."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 4,8 %/an",
+   "8 % − 3,2 %. Le cours suppose une croissance du FCF d'environ 5 % par an à perpétuité : moins que la croissance actuelle, mais un logiciel finit par ralentir."
+  ],
+  [
+   "Hypothèse 2026-2027",
+   "BPA 2026 ≈ 0,85 € ; 2027 ≈ 0,97 €",
+   "CA 2026 = 198 × 1,115 (≥ 13 % à change constant moins l'effet dollar) ; EBITDA ajusté 37,4 % ; EBIT = EBITDA − 9,5 (amortissements) − 4,6 (actions gratuites) ; + 6 M€ de produits financiers ; impôt 21 % (taux 2025 : 10,9 / 60,9 = 18 %) ; 2027 : +14 %. Hypothèses de la passe, pas un consensus."
+  ],
+  [
+   "Dividende",
+   "0,36 € (versé le 2026-06-24), 1,3 %",
+   "Payout de 51 % du BPA 2025 (politique : environ 50 %)."
+  ],
+  [
+   "ROIC moins coût du capital",
+   "non calculé",
+   "Capitaux investis négatifs ou quasi nuls hors trésorerie : ratio sans signification (étage 1 : 273 %, aberrant)."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 3,9 %",
+   "Cours espéré ≈ 27,65 € (+2,6 %) + dividende de 1,3 %."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 6,6 %/an",
+   "Moyenne pondérée des rendements annualisés des trois scénarios, dividende de 1,5 %/an compris."
+  ],
+  [
+   "Asymétrie",
+   "0,97",
+   "+34 % (36,0 €) contre −35 % (17,6 €)."
+  ],
+  [
+   "Comparaison au maillon",
+   "PER 33,3 contre 33,7 (Europe, 8) et 39,5 (ensemble, 93) ; VE / EBIT 26,1 contre 25,0 et 32,7 ; FCF 3,2 % contre 4,7 % et 3,9 %",
+   "data/sectors.json ; croissance médiane de l'ensemble sur un an : 15,5 % (Planisware : 7,9 % publié en 2025, 14,9 % à change constant au 3e trimestre 2026). Prix dans la médiane pour une qualité supérieure à la médiane."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Croissance 2026 au-dessus de 14 % et objectif 2027 de 15 % ou plus, rétention nette qui remonte, monétisation de Prisma (IA) : 36 fois un BPA 2027 de 1,00 € → environ 36,0 € (+34 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Objectifs 2026 tenus (≥ 13 % à change constant, marge ≥ 37,4 %), prévision 2027 vers 12-14 % : 30 fois 0,95 € → environ 28,5 € (+6 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Prévision 2027 décevante (retour vers 8-10 %), budgets de R&D pharmaceutiques ou informatiques coupés, dollar faible : 20 fois 0,88 € → environ 17,6 € (−35 %), proche du plus bas de février 2026."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Croissance de 15 % par an, marge en hausse : BPA 2031 de 1,75 € × 30 → environ 52,5 € (+15,8 %/an, dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance de 11-12 % par an : BPA de 1,45 € × 25 → environ 36,2 € (+7,6 %/an, dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Croissance de 6 % par an, pression de l'IA et des grands éditeurs : BPA de 1,10 € × 18 → environ 19,8 € (−4,5 %/an, dividende compris)."
+  }
+ ],
+ "risques": [
+  "Prévision 2027 (publiée avec les résultats annuels, fin février 2027) : le titre a perdu 5,7 % le jour des résultats 2025 et 43 % sur un an jusqu'en février 2026 sur un simple ralentissement.",
+  "Dollar : 42 % du CA en Amérique du Nord au 1er semestre 2026 ; l'effet de change a retiré 4 points de croissance au 1er semestre 2026 (+10,8 % publié contre +14,8 %). Le dollar s'est raffermi depuis (1,069 $ par euro le 2026-12-22 contre 1,139 au 2026-06-30), ce qui devrait aider la croissance publiée.",
+  "Concurrence et IA : Oracle, ServiceNow, Microsoft et des outils d'IA générative peuvent rendre une partie du pilotage de projets moins coûteuse ; Prisma n'est qu'en version bêta (octobre 2026).",
+  "Concentration sectorielle sur la R&D pharmaceutique, l'aéronautique-défense et l'automobile ; contrat d'une agence gouvernementale asiatique en forte baisse en 2026.",
+  "Rétention nette en baisse (110 % contre 117 %) : moins d'extensions chez les clients existants.",
+  "Actionnaire de contrôle (Olhada, 63 % du capital, droits de vote doubles probables) : flottant d'environ 32 %, échanges d'environ 1,8 M€ par jour (étage 1) ; ventes de blocs possibles (Ardian sorti, la CDC passée sous 5 % le 2026-09-21)."
+ ],
+ "changer": "Plus positif : recul du cours vers 20-22 € sans dégradation de la croissance (environ 25 fois le BPA 2026) ; prévision 2027 de 15 % ou plus à change constant ; rétention nette qui remonte au-dessus de 115 % ; publication d'un ARR ou d'un carnet ; emploi de la trésorerie (rachats plus importants ou acquisitions bien payées). Plus négatif : croissance sous 10 % à change constant ; attrition au-dessus de 3 % ; marge d'EBITDA ajusté sous 35 % ; perte d'un grand client pharmaceutique ou de défense ; cession de bloc par Olhada.",
+ "faits": [
+  {
+   "d": "2024-04-18",
+   "t": "Introduction en bourse à 16,00 € (capitalisation d'environ 1,1 Md€) ; 15,1 M d'actions existantes cédées par Ardian, Olhada et des salariés ; aucun produit pour la société."
+  },
+  {
+   "d": "2025-12-15",
+   "t": "Kepler Cheuvreux commence à suivre le titre à l'achat (objectif 26 €) ; cours de 22,25 €."
+  },
+  {
+   "d": "2026-02-26",
+   "t": "Exercice 2025 : CA 198,0 M€ (+7,9 % publié, +10,3 % à change constant), récurrent 91 %, SaaS +16,7 % à change constant, EBITDA ajusté 74,1 M€ (37,4 %), RN 50,0 M€, BPA 0,71 €, FCF ajusté 59,3 M€, trésorerie 195,6 M€, dividende 0,36 €, rétention nette 110 %, attrition 1,4 %. Le cours touche son plus bas historique (14,84 €)."
+  },
+  {
+   "d": "2026-03-03",
+   "t": "Mandat de rachat de 10 M€ confié à Rothschild Martin Maurel : 668 646 actions rachetées du 4 mars au 15 avril, annulées le 2026-06-02."
+  },
+  {
+   "d": "2026-07-30",
+   "t": "1er semestre 2026 : CA 106,1 M€ (+10,8 % publié, +14,8 % à change constant), EBIT 30,7 M€, RN 28,6 M€ (+32 %), BPA 0,41 €, EBITDA ajusté 36,0 %, FCF ajusté 41,2 M€, trésorerie 204,5 M€ ; objectifs relevés : croissance ≥ 13 % à change constant, marge ≥ 37,4 %."
+  },
+  {
+   "d": "2026-09-21",
+   "t": "La Caisse des dépôts passe sous 5 % du capital (4,94 % du capital, 2,95 % des droits de vote) après des ventes de CDC Croissance."
+  },
+  {
+   "d": "2026-10-23",
+   "t": "3e trimestre 2026 : CA 57,4 M€ (+15,6 % publié, +14,9 % à change constant), récurrent 51,7 M€ (90 %, +16,6 % à change constant) ; version bêta de Prisma (IA) ; objectifs 2026 confirmés."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026 et prévision 2027 (fin février les années précédentes ; date à confirmer)"
+  },
+  {
+   "d": "2027-04",
+   "t": "Chiffre d'affaires du 1er trimestre 2027 (mi-avril les années précédentes)"
+  },
+  {
+   "d": "2027-06",
+   "t": "Assemblée générale et dividende 2026"
+  }
+ ],
+ "niveaux": "26,95 € le 2026-12-22 ; plus haut d'un an 27,95 € ; plus bas historique 14,84 € (2026-02-26) ; introduction à 16,00 € (2024-04-18). Repères : 25 fois le BPA 2026 estimé (0,85 €) = 21,2 € ; 30 fois = 25,5 € ; rendement du FCF de 4,7 % (médiane européenne du maillon) = 59,3 / 0,047 / 69,2 ≈ 18,2 € par action. Objectif de Kepler Cheuvreux en décembre 2025 : 26 € (non relu depuis).",
+ "dividende": "Premier dividende au titre de 2024 (21,8 M€ versés en 2025, environ 0,31 € par action, à relire) ; 0,36 € au titre de 2025, versé le 2026-06-24 (24,9 M€). Politique d'environ 50 % du résultat net. Rendement de 1,3 %. Rachats de 10 M€ par an en 2025 et 2026 : rendement total pour l'actionnaire d'environ 1,9 %.",
+ "acces": "Euronext Paris (compartiment A), en euros, ISIN FR001400PFU4. Société anonyme française soumise à l'impôt sur les sociétés : éligible au PEA (à confirmer auprès du courtier) ; éligibilité au PEA-PME à vérifier (moins de 5 000 salariés et CA sous 1,5 Md€, mais contrôle par une holding). Dividende français : pas de retenue étrangère ; pour un résident fiscal français, prélèvement forfaitaire unique au compte-titres, exonération d'impôt dans le PEA. Disponibilité Trade Republic : à vérifier (cotée aussi à Stuttgart et Francfort, code A40B0L).",
+ "sensibilites": {
+  "budgets de R&D (pharmacie, défense, automobile)": 1,
+  "budgets informatiques discrétionnaires": 1,
+  "substitution par l'IA": -1,
+  "adoption de l'IA en entreprise": 1,
+  "dollar": 1,
+  "taux d'intérêt": -1,
+  "inflation salariale": -1,
+  "dépenses publiques": 0,
+  "rachats d'actions": 0
+ },
+ "liens": [
+  [
+   "ORCL",
+   "concurrent (Primavera), fiche rapide du maillon"
+  ],
+  [
+   "NOW",
+   "concurrent en gestion stratégique de portefeuille (ServiceNow)"
+  ],
+  [
+   "MSFT",
+   "concurrent (Project, Planner) et partenaire de cloud"
+  ],
+  [
+   "ADBE",
+   "éditeur noté du maillon (analyse complète)"
+  ],
+  [
+   "INTU",
+   "éditeur noté du maillon (analyse complète)"
+  ],
+  [
+   "XZO",
+   "éditeur noté du maillon (fiche rapide)"
+  ],
+  [
+   "DSY.PA",
+   "Dassault Systèmes, logiciels de R&D et d'ingénierie, mêmes clients industriels"
+  ]
+ ],
+ "averifier": [
+  "Actionnariat au 2025-12-31 et droits de vote d'Olhada (document d'enregistrement universel 2025) ; part du flottant",
+  "Disponibilité Trade Republic ; éligibilité PEA-PME",
+  "Part du secteur public et de la défense dans le CA ; poids de l'agence gouvernementale asiatique",
+  "Composition du FCF ajusté (éléments financiers retirés) et remboursements de loyers sur l'année",
+  "Cours du 2026-12-22 : 26,95 € (étage 1) contre 26,15 € affiché par Idéal Investisseur",
+  "Date de création (1996) et historique d'actionnariat avant la bourse",
+  "Dividende par action versé en 2025 au titre de 2024",
+  "Date des résultats 2026"
+ ],
+ "sources": [
+  "Planisware, communiqué des résultats 2025 (2026-02-26), planisware.com (PDF « FY 2025 results – PR » et page Corporate news)",
+  "Planisware, rapport financier semestriel 2026 (comptes au 2026-06-30, auditeurs KPMG et Forvis Mazars, 2026-07-30) et communiqué du 1er semestre 2026",
+  "Chiffre d'affaires du 3e trimestre 2026 (2026-10-23) : AOF via Fortuneo, ABC Bourse ; communiqué du 3e trimestre 2025 (GlobeNewswire, 2025-10-21) pour la base",
+  "Planisware, structure actionnariale au 2024-12-31 (PDF) et communiqué de succès de l'introduction en bourse (2024-04-18)",
+  "Franchissement de seuil de la CDC (Option Finance, AOF, 2026-09-25)",
+  "Idéal Investisseur (2025-12-15 et 2026-02-26) pour l'initiation de Kepler Cheuvreux et le plus bas historique",
+  "Planisware, page « Analyst recognition » (Gartner, source société)",
+  "Cours et seuils : étage 1 Europe (data/fundamentals/eu.json) ; change : data/fx.json (BCE) ; maillon : data/sectors.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 4×16 + 4,5×16 + 5×12) / 56 = 20 × 238 / 56 = 85 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 3 = 60. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Couche sectorielle methode/secteurs/logiciels-ia.md appliquée (maillon « éditeurs ») : part récurrente, rétention nette (NRR) et attrition, règle de 40, VE / CA, FCF après actions gratuites, ARR et RPO (non publiés). Douze mois glissants reconstruits depuis les semestres (les montants du 1er semestre 2025 sont déduits des taux de croissance publiés). Le cours n'a pas pu être relu chez Yahoo (accès refusé) : clôture de l'étage 1. Le document d'enregistrement universel 2025 n'a pas été lu (actionnariat à fin 2025 non relu). Exercice clos le 31 décembre. Correction de la consigne : l'introduction en bourse date d'avril 2024, pas d'octobre 2024. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-23",
+ "notes": {
+  "q": 85,
+  "p": 50,
+  "v": 60,
+  "conf": "moyenne"
+ }
+}

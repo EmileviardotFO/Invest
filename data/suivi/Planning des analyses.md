@@ -8,46 +8,46 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-22 09:19 UTC.
+Généré le 2026-12-23 01:30 UTC.
 
-**File** : 1180 à faire · 0 en cours · 193 faites (file mise à jour le 2026-12-22).
+**File** : 1173 à faire · 6 en cours · 194 faites (file mise à jour le 2026-12-22).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 23/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : Inmobiliaria Colonial (COL.MC) — foncieres · Espagne · source promotion
-- Rapide : Planisware (PLNW.PA) — logiciels · France · source leader
-- Rapide : Goodwin (GDWN.L) — machines · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Wendel (MF.PA) — gestion-actifs · France · source radar
-- Rapide : Realia (RLIA.MC) — foncieres · Espagne · source radar
-- Rapide : AFRY (AFRY.ST) — construction-ingenierie · Suède · source radar · petite capitalisation
-- Rapide : Quilter (QLT.L) — gestion-actifs · Royaume-Uni · source radar
+- Inmobiliaria Colonial (COL.MC) — complète, commencée 2026-12-23T01:13:54Z
+- Goodwin (GDWN.L) — rapide, commencée 2026-12-23T01:13:54Z
+- Wendel (MF.PA) — rapide, commencée 2026-12-23T01:13:54Z
+- Realia (RLIA.MC) — rapide, commencée 2026-12-23T01:13:54Z
+- Chefs' Warehouse, Inc. (CHEF) — rapide, commencée 2026-12-23T01:13:54Z
+- BALL Corp (BALL) — rapide, commencée 2026-12-23T01:13:54Z
+
+## Nuit du 23/12/2026
 
 ### Passe de 04:47
 - **Complète** : Hacksaw AB (HACK.ST) — loisirs-voyage · Suède · source promotion · petite capitalisation
+- Rapide : AFRY (AFRY.ST) — construction-ingenierie · Suède · source radar · petite capitalisation
+- Rapide : Quilter (QLT.L) — gestion-actifs · Royaume-Uni · source radar
 - Rapide : Hufvudstaden (HUFV-A.ST) — foncieres · Suède · source radar
 - Rapide : Savills (SVS.L) — services-entreprises · Royaume-Uni · source radar
 - Rapide : DNB (DNB.OL) — banques · Norvège · source radar
 - Rapide : Gecina (GFC.PA) — foncieres · France · source radar
-- Rapide : UNIVERSAL DISPLAY CORP \PA\ (OLED) — composants-instruments · États-Unis · source radar
-- Rapide : Everus Construction Group, Inc. (ECG) — construction-ingenierie · États-Unis · source radar
 
 ## Nuit du 24/12/2026
 
 ### Passe de 01:13
 - **Complète** : BIOMAR GROUP A/S (BIOMAR.CO) — agriculture · Danemark · source promotion · petite capitalisation
+- Rapide : UNIVERSAL DISPLAY CORP \PA\ (OLED) — composants-instruments · États-Unis · source radar
+- Rapide : Everus Construction Group, Inc. (ECG) — construction-ingenierie · États-Unis · source radar
 - Rapide : Consolidated Water Co. Ltd. (CWCO) — gaz-eau · États-Unis · source radar · petite capitalisation
 - Rapide : BORREGAARD ASA (BRG.OL) — chimie · Norvège · source radar · petite capitalisation
 - Rapide : A2A ENERGIA S.P.A. (A2A.MI) — electricite · Italie · source radar
 - Rapide : HELIOS TOWERS PLC (HTWS.L) — telecoms · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Chefs' Warehouse, Inc. (CHEF) — distribution-alimentaire · États-Unis · source leader
-- Rapide : GLOBUS MEDICAL INC (GMED) — materiel-medical · États-Unis · source radar
 
 ### Passe de 04:47
 - **Complète** : NETFLIX INC (NFLX) — medias · États-Unis · source leader
-- Rapide : BALL Corp (BALL) — emballage · États-Unis · source leader
+- Rapide : GLOBUS MEDICAL INC (GMED) — materiel-medical · États-Unis · source radar
 - Rapide : Hamilton Insurance Group, Ltd. (HG) — assurance · États-Unis · source radar
 - Rapide : Public Storage (PSA) — foncieres · États-Unis · source leader
 - Rapide : Adeia Inc. (ADEA) — telecoms · États-Unis · source radar · petite capitalisation
@@ -153,4 +153,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : NERDWALLET, INC. (NRDS) — services-info · États-Unis · source radar · petite capitalisation
 - Rapide : Addtech AB (ADDT-B.ST) — distribution-industrielle · Suède · source leader
 - Rapide : Konecranes Oyj (KCR.HE) — machines · Finlande · source radar
+
+## Nuit du 30/12/2026
+
+### Passe de 01:13
+- **Complète** : Wolters Kluwer (WKL.AS) — logiciels · Pays-Bas · source leader
+- Rapide : AddLife AB (ALIF-B.ST) — soins-distribution · Suède · source leader
+- Rapide : Fagron (FAGR.BR) — pharma · Belgique · source radar
+- Rapide : Aktiebolaget Industrivärden (INDU-C.ST) — gestion-actifs · Suède · source leader
+- Rapide : NINETY ONE PLC (N91.L) — gestion-actifs · Royaume-Uni · source radar · petite capitalisation
+- Rapide : Otis Worldwide Corp (OTIS) — materiaux-batiment-equip · États-Unis · source leader
+- Rapide : Alliance Laundry Holdings Inc. (ALH) — materiaux-batiment-equip · États-Unis · source radar
 
