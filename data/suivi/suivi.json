@@ -4,8 +4,8 @@
  "file": {
   "total": 1373,
   "todo": 1173,
-  "en_cours": 5,
-  "fait": 195,
+  "en_cours": 4,
+  "fait": 196,
   "maj_file": "2026-12-22"
  },
  "en_cours": [
@@ -24,12 +24,6 @@
   {
    "symbol": "RLIA.MC",
    "name": "Realia",
-   "type": "rapide",
-   "started": "2026-12-23T01:13:54Z"
-  },
-  {
-   "symbol": "CHEF",
-   "name": "Chefs' Warehouse, Inc.",
    "type": "rapide",
    "started": "2026-12-23T01:13:54Z"
   },
@@ -959,11 +953,11 @@
  },
  "realise": {
   "complete": 31,
-  "rapide": 164
+  "rapide": 165
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.6
+  "rapide": 10.7
  },
  "projection_objectif": {
   "complete": "2027-01-04",
@@ -1071,14 +1065,14 @@
   {
    "date": "2026-12-23",
    "complete": 0,
-   "rapide": 2,
+   "rapide": 3,
    "cumul_complete": 31,
-   "cumul_rapide": 164
+   "cumul_rapide": 165
   }
  ],
  "secteurs": {
   "alimentation": {
-   "fait": 8,
+   "fait": 9,
    "todo": 72,
    "complete_fait": 0
   },
@@ -1551,7 +1545,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 174,
+  "pas encore contrôlée": 175,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2415,6 +2409,11 @@
   {
    "symbole": "VIG.VI",
    "date": "2026-12-22",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CHEF",
+   "date": "2026-12-23",
    "type": "rapide"
   },
   {
