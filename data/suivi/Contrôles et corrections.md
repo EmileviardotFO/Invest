@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 173
+- pas encore contrôlée : 174
 - corrigé : 27
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **173** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **174** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -282,5 +282,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - TELIA.ST — rapide, analyse du 2026-12-22
 - TRE.MC — rapide, analyse du 2026-12-22
 - VIG.VI — rapide, analyse du 2026-12-22
+- GDWN.L — rapide, analyse du 2026-12-23
 - PLNW.PA — rapide, analyse du 2026-12-23
 
