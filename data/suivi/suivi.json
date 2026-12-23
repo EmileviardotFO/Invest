@@ -4,8 +4,8 @@
  "file": {
   "total": 1373,
   "todo": 1173,
-  "en_cours": 4,
-  "fait": 196,
+  "en_cours": 3,
+  "fait": 197,
   "maj_file": "2026-12-22"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "COL.MC",
    "name": "Inmobiliaria Colonial",
    "type": "complete",
-   "started": "2026-12-23T01:13:54Z"
-  },
-  {
-   "symbol": "MF.PA",
-   "name": "Wendel",
-   "type": "rapide",
    "started": "2026-12-23T01:13:54Z"
   },
   {
@@ -953,11 +947,11 @@
  },
  "realise": {
   "complete": 31,
-  "rapide": 165
+  "rapide": 166
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.7
+  "rapide": 10.9
  },
  "projection_objectif": {
   "complete": "2027-01-04",
@@ -1065,9 +1059,9 @@
   {
    "date": "2026-12-23",
    "complete": 0,
-   "rapide": 3,
+   "rapide": 4,
    "cumul_complete": 31,
-   "cumul_rapide": 165
+   "cumul_rapide": 166
   }
  ],
  "secteurs": {
@@ -1092,7 +1086,7 @@
    "complete_fait": 1
   },
   "finance": {
-   "fait": 28,
+   "fait": 29,
    "todo": 120,
    "complete_fait": 8
   },
@@ -1545,7 +1539,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 175,
+  "pas encore contrôlée": 176,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2418,6 +2412,11 @@
   },
   {
    "symbole": "GDWN.L",
+   "date": "2026-12-23",
+   "type": "rapide"
+  },
+  {
+   "symbole": "MF.PA",
    "date": "2026-12-23",
    "type": "rapide"
   },

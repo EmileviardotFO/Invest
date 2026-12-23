@@ -10,14 +10,13 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-23 01:30 UTC.
 
-**File** : 1173 à faire · 4 en cours · 196 faites (file mise à jour le 2026-12-22).
+**File** : 1173 à faire · 3 en cours · 197 faites (file mise à jour le 2026-12-22).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - Inmobiliaria Colonial (COL.MC) — complète, commencée 2026-12-23T01:13:54Z
-- Wendel (MF.PA) — rapide, commencée 2026-12-23T01:13:54Z
 - Realia (RLIA.MC) — rapide, commencée 2026-12-23T01:13:54Z
 - BALL Corp (BALL) — rapide, commencée 2026-12-23T01:13:54Z
 
