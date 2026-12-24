@@ -8,40 +8,38 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-24 01:47 UTC.
+Généré le 2026-12-24 05:09 UTC.
 
-**File** : 1169 à faire · 0 en cours · 214 faites (file mise à jour le 2026-12-23).
+**File** : 1162 à faire · 6 en cours · 215 faites (file mise à jour le 2026-12-23).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 24/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : Gecina (GFC.PA) — foncieres · France · source promotion
-- Rapide : Keller (KLR.L) — construction-ingenierie · Royaume-Uni · source radar
-- Rapide : Aberdeen Group (ABDN.L) — gestion-actifs · Royaume-Uni · source radar
-- Rapide : Kier (KIE.L) — construction-ingenierie · Royaume-Uni · source radar · petite capitalisation
-- Rapide : UNIVERSAL DISPLAY CORP \PA\ (OLED) — composants-instruments · États-Unis · source radar
-- Rapide : Everus Construction Group, Inc. (ECG) — construction-ingenierie · États-Unis · source radar
-- Rapide : Consolidated Water Co. Ltd. (CWCO) — gaz-eau · États-Unis · source radar · petite capitalisation
+- Gecina (GFC.PA) — complète, commencée 2026-12-24T04:50Z
+- Aberdeen Group (ABDN.L) — rapide, commencée 2026-12-24T04:50Z
+- Kier (KIE.L) — rapide, commencée 2026-12-24T04:50Z
+- Public Storage (PSA) — rapide, commencée 2026-12-24T04:50Z
+- Fastighets AB Balder (BALD-B.ST) — rapide, commencée 2026-12-24T04:50Z
+- SOITEC (SOI.PA) — rapide, commencée 2026-12-24T04:50Z
 
 ## Nuit du 25/12/2026
 
 ### Passe de 01:13
 - **Complète** : NETFLIX INC (NFLX) — medias · États-Unis · source leader
+- Rapide : UNIVERSAL DISPLAY CORP \PA\ (OLED) — composants-instruments · États-Unis · source radar
+- Rapide : Everus Construction Group, Inc. (ECG) — construction-ingenierie · États-Unis · source radar
+- Rapide : Consolidated Water Co. Ltd. (CWCO) — gaz-eau · États-Unis · source radar · petite capitalisation
 - Rapide : BORREGAARD ASA (BRG.OL) — chimie · Norvège · source radar · petite capitalisation
 - Rapide : A2A ENERGIA S.P.A. (A2A.MI) — electricite · Italie · source radar
 - Rapide : HELIOS TOWERS PLC (HTWS.L) — telecoms · Royaume-Uni · source radar · petite capitalisation
-- Rapide : GLOBUS MEDICAL INC (GMED) — materiel-medical · États-Unis · source radar
-- Rapide : Hamilton Insurance Group, Ltd. (HG) — assurance · États-Unis · source radar
-- Rapide : Public Storage (PSA) — foncieres · États-Unis · source leader
 
 ### Passe de 04:47
 - **Complète** : CHEVRON CORP (CVX) — integre-raffinage · États-Unis · source leader
+- Rapide : GLOBUS MEDICAL INC (GMED) — materiel-medical · États-Unis · source radar
+- Rapide : Hamilton Insurance Group, Ltd. (HG) — assurance · États-Unis · source radar
 - Rapide : Adeia Inc. (ADEA) — telecoms · États-Unis · source radar · petite capitalisation
-- Rapide : Fastighets AB Balder (BALD-B.ST) — foncieres · Suède · source leader
 - Rapide : Carmila (CARM.PA) — foncieres · France · source radar
-- Rapide : SOITEC (SOI.PA) — semi-equipement · France · source leader
 - Rapide : DISCOVERIE GROUP PLC (DSCV.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
 - Rapide : Skanska AB (SKA-B.ST) — construction-ingenierie · Suède · source leader
 
@@ -155,4 +153,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Ingram Micro Holding Corp (INGM) — distribution-electronique · États-Unis · source leader
 - Rapide : ACADIA PHARMACEUTICALS INC (ACAD) — pharma · États-Unis · source radar
 - Rapide : WILLIS TOWERS WATSON PLC (WTW) — courtiers-assurance · États-Unis · source leader
+
+### Passe de 04:47
+- **Complète** : Shell (SHEL.L) — integre-raffinage · Pays-Bas · source leader
+- Rapide : SANDRIDGE ENERGY INC (SD) — exploration-production · États-Unis · source radar · petite capitalisation
+- Rapide : REPLY S.P.A. (REY.MI) — services-info · Italie · source leader
+- Rapide : Qt Group Oyj (QTCOM.HE) — logiciels · Finlande · source radar · petite capitalisation
+- Rapide : RUBIS (RUI.PA) — transport-hydrocarbures · France · source leader
+- Rapide : LISI (FII.PA) — aeronautique-defense · France · source radar
+- Rapide : KONGSBERG GRUPPEN ASA (KOG.OL) — aeronautique-defense · Norvège · source leader
 

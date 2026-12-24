@@ -1,54 +1,67 @@
 {
- "genere": "2026-12-24 01:47 UTC",
+ "genere": "2026-12-24 05:09 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1383,
-  "todo": 1169,
-  "en_cours": 0,
-  "fait": 214,
+  "todo": 1162,
+  "en_cours": 6,
+  "fait": 215,
   "maj_file": "2026-12-23"
  },
- "en_cours": [],
+ "en_cours": [
+  {
+   "symbol": "GFC.PA",
+   "name": "Gecina",
+   "type": "complete",
+   "started": "2026-12-24T04:50Z"
+  },
+  {
+   "symbol": "ABDN.L",
+   "name": "Aberdeen Group",
+   "type": "rapide",
+   "started": "2026-12-24T04:50Z"
+  },
+  {
+   "symbol": "KIE.L",
+   "name": "Kier",
+   "type": "rapide",
+   "started": "2026-12-24T04:50Z"
+  },
+  {
+   "symbol": "PSA",
+   "name": "Public Storage",
+   "type": "rapide",
+   "started": "2026-12-24T04:50Z"
+  },
+  {
+   "symbol": "BALD-B.ST",
+   "name": "Fastighets AB Balder",
+   "type": "rapide",
+   "started": "2026-12-24T04:50Z"
+  },
+  {
+   "symbol": "SOI.PA",
+   "name": "SOITEC",
+   "type": "rapide",
+   "started": "2026-12-24T04:50Z"
+  }
+ ],
  "planning": [
   {
-   "heure_locale": "2026-12-24 04:47",
-   "utc": "2026-12-24 04:47",
+   "heure_locale": "2026-12-25 01:13",
+   "utc": "2026-12-25 01:13",
    "complete": [
     {
-     "symbol": "GFC.PA",
-     "name": "Gecina",
-     "maillon": "foncieres",
-     "pays": "France",
-     "source": "promotion",
-     "priority": 36,
-     "reason": "Promue par la passe rapide du 2026-12-23 (04 h 47) : qualité 72 et valorisation 80, tiers supérieur des 12 foncières notées (seuils 68 et 70) ; 0,47 fois l'actif net NTA, 9,8 fois le résultat récurrent visé pour 2026, LTV 36 %, mais refinancement plus cher et croissance nulle avant 2028"
+     "symbol": "NFLX",
+     "name": "NETFLIX INC",
+     "maillon": "medias",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 273,
+     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
-    {
-     "symbol": "KLR.L",
-     "name": "Keller",
-     "maillon": "construction-ingenierie",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 498
-    },
-    {
-     "symbol": "ABDN.L",
-     "name": "Aberdeen Group",
-     "maillon": "gestion-actifs",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 529
-    },
-    {
-     "symbol": "KIE.L",
-     "name": "Kier",
-     "maillon": "construction-ingenierie",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 537
-    },
     {
      "symbol": "OLED",
      "name": "UNIVERSAL DISPLAY CORP \\PA\\",
@@ -72,24 +85,7 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 580
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-25 01:13",
-   "utc": "2026-12-25 01:13",
-   "complete": [
-    {
-     "symbol": "NFLX",
-     "name": "NETFLIX INC",
-     "maillon": "medias",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 273,
-     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "BRG.OL",
      "name": "BORREGAARD ASA",
@@ -113,30 +109,6 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 584
-    },
-    {
-     "symbol": "GMED",
-     "name": "GLOBUS MEDICAL INC",
-     "maillon": "materiel-medical",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 585
-    },
-    {
-     "symbol": "HG",
-     "name": "Hamilton Insurance Group, Ltd.",
-     "maillon": "assurance",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 594
-    },
-    {
-     "symbol": "PSA",
-     "name": "Public Storage",
-     "maillon": "foncieres",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 595
     }
    ]
   },
@@ -156,6 +128,22 @@
    ],
    "rapide": [
     {
+     "symbol": "GMED",
+     "name": "GLOBUS MEDICAL INC",
+     "maillon": "materiel-medical",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 585
+    },
+    {
+     "symbol": "HG",
+     "name": "Hamilton Insurance Group, Ltd.",
+     "maillon": "assurance",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 594
+    },
+    {
      "symbol": "ADEA",
      "name": "Adeia Inc.",
      "maillon": "telecoms",
@@ -164,28 +152,12 @@
      "priority": 596
     },
     {
-     "symbol": "BALD-B.ST",
-     "name": "Fastighets AB Balder",
-     "maillon": "foncieres",
-     "pays": "Suède",
-     "source": "leader",
-     "priority": 598
-    },
-    {
      "symbol": "CARM.PA",
      "name": "Carmila",
      "maillon": "foncieres",
      "pays": "France",
      "source": "radar",
      "priority": 599
-    },
-    {
-     "symbol": "SOI.PA",
-     "name": "SOITEC",
-     "maillon": "semi-equipement",
-     "pays": "France",
-     "source": "leader",
-     "priority": 607
     },
     {
      "symbol": "DSCV.L",
@@ -919,6 +891,71 @@
      "priority": 766
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-31 04:47",
+   "utc": "2026-12-31 04:47",
+   "complete": [
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell",
+     "maillon": "integre-raffinage",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 528,
+     "reason": "Leader européen du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "SD",
+     "name": "SANDRIDGE ENERGY INC",
+     "maillon": "exploration-production",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 767
+    },
+    {
+     "symbol": "REY.MI",
+     "name": "REPLY S.P.A.",
+     "maillon": "services-info",
+     "pays": "Italie",
+     "source": "leader",
+     "priority": 769
+    },
+    {
+     "symbol": "QTCOM.HE",
+     "name": "Qt Group Oyj",
+     "maillon": "logiciels",
+     "pays": "Finlande",
+     "source": "radar",
+     "priority": 779
+    },
+    {
+     "symbol": "RUI.PA",
+     "name": "RUBIS",
+     "maillon": "transport-hydrocarbures",
+     "pays": "France",
+     "source": "leader",
+     "priority": 780
+    },
+    {
+     "symbol": "FII.PA",
+     "name": "LISI",
+     "maillon": "aeronautique-defense",
+     "pays": "France",
+     "source": "radar",
+     "priority": 781
+    },
+    {
+     "symbol": "KOG.OL",
+     "name": "KONGSBERG GRUPPEN ASA",
+     "maillon": "aeronautique-defense",
+     "pays": "Norvège",
+     "source": "leader",
+     "priority": 782
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,11 +965,11 @@
  },
  "realise": {
   "complete": 34,
-  "rapide": 180
+  "rapide": 181
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.1
+  "rapide": 11.3
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1047,9 +1084,9 @@
   {
    "date": "2026-12-24",
    "complete": 1,
-   "rapide": 6,
+   "rapide": 7,
    "cumul_complete": 34,
-   "cumul_rapide": 180
+   "cumul_rapide": 181
   }
  ],
  "secteurs": {
@@ -1064,8 +1101,8 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 29,
-   "todo": 151,
+   "fait": 30,
+   "todo": 149,
    "complete_fait": 4
   },
   "energie": {
@@ -1075,12 +1112,12 @@
   },
   "finance": {
    "fait": 33,
-   "todo": 119,
+   "todo": 118,
    "complete_fait": 8
   },
   "immobilier": {
    "fait": 20,
-   "todo": 44,
+   "todo": 41,
    "complete_fait": 4
   },
   "logiciels": {
@@ -1110,7 +1147,7 @@
   },
   "tech": {
    "fait": 12,
-   "todo": 89,
+   "todo": 88,
    "complete_fait": 2
   },
   "telecoms-medias": {
@@ -1527,7 +1564,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 190,
+  "pas encore contrôlée": 191,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2455,6 +2492,11 @@
   },
   {
    "symbole": "FABG.ST",
+   "date": "2026-12-24",
+   "type": "rapide"
+  },
+  {
+   "symbole": "KLR.L",
    "date": "2026-12-24",
    "type": "rapide"
   },
