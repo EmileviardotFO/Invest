@@ -4,8 +4,8 @@
  "file": {
   "total": 1383,
   "todo": 1162,
-  "en_cours": 4,
-  "fait": 217,
+  "en_cours": 3,
+  "fait": 218,
   "maj_file": "2026-12-23"
  },
  "en_cours": [
@@ -18,12 +18,6 @@
   {
    "symbol": "KIE.L",
    "name": "Kier",
-   "type": "rapide",
-   "started": "2026-12-24T04:50Z"
-  },
-  {
-   "symbol": "BALD-B.ST",
-   "name": "Fastighets AB Balder",
    "type": "rapide",
    "started": "2026-12-24T04:50Z"
   },
@@ -953,15 +947,15 @@
  },
  "realise": {
   "complete": 34,
-  "rapide": 183
+  "rapide": 184
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.6
+  "rapide": 11.7
  },
  "projection_objectif": {
   "complete": "2027-01-02",
-  "rapide": "2027-01-04"
+  "rapide": "2027-01-03"
  },
  "historique": [
   {
@@ -1072,9 +1066,9 @@
   {
    "date": "2026-12-24",
    "complete": 1,
-   "rapide": 9,
+   "rapide": 10,
    "cumul_complete": 34,
-   "cumul_rapide": 183
+   "cumul_rapide": 184
   }
  ],
  "secteurs": {
@@ -1104,7 +1098,7 @@
    "complete_fait": 8
   },
   "immobilier": {
-   "fait": 21,
+   "fait": 22,
    "todo": 41,
    "complete_fait": 4
   },
@@ -1552,7 +1546,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 193,
+  "pas encore contrôlée": 194,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2475,6 +2469,11 @@
   },
   {
    "symbole": "ABDN.L",
+   "date": "2026-12-24",
+   "type": "rapide"
+  },
+  {
+   "symbole": "BALD-B.ST",
    "date": "2026-12-24",
    "type": "rapide"
   },
