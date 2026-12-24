@@ -8,16 +8,15 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-24 01:29 UTC.
+Généré le 2026-12-24 01:30 UTC.
 
-**File** : 1169 à faire · 6 en cours · 208 faites (file mise à jour le 2026-12-23).
+**File** : 1169 à faire · 5 en cours · 209 faites (file mise à jour le 2026-12-23).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - BIOMAR GROUP A/S (BIOMAR.CO) — complète, commencée 2026-12-24T01:14:07Z
-- Storebrand (STB.OL) — rapide, commencée 2026-12-24T01:14:07Z
 - Fabege (FABG.ST) — rapide, commencée 2026-12-24T01:14:07Z
 - Valmet (VALMT.HE) — rapide, commencée 2026-12-24T01:14:07Z
 - Banco Sabadell (SAB.MC) — rapide, commencée 2026-12-24T01:14:07Z
