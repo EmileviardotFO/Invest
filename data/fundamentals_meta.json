@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "parametres": {
   "MIN_MCAP": 300000000.0,
   "REF_MCAP": 2000000000.0,
@@ -174,21 +174,21 @@
  ],
  "balises_retenues": {
   "ca": {
-   "RevenueFromContractWithCustomerExcludingAssessedTax": 1953,
-   "Revenues": 1665,
+   "RevenueFromContractWithCustomerExcludingAssessedTax": 1954,
+   "Revenues": 1666,
    "RevenuesNetOfInterestExpense": 14,
    "Revenue": 344,
-   "RevenueFromContractWithCustomerIncludingAssessedTax": 304,
+   "RevenueFromContractWithCustomerIncludingAssessedTax": 303,
    "RevenueFromContractsWithCustomers": 73,
    "SalesRevenueGoodsNet": 2,
    "SalesRevenueNet": 5
   },
   "mb": {
-   "GrossProfit": 2431
+   "GrossProfit": 2433
   },
   "cogs": {
-   "CostOfGoodsAndServicesSold": 1488,
-   "CostOfRevenue": 1242,
+   "CostOfGoodsAndServicesSold": 1487,
+   "CostOfRevenue": 1244,
    "CostOfSales": 305,
    "CostOfGoodsSold": 65
   },
@@ -197,8 +197,8 @@
    "ProfitLossFromOperatingActivities": 360
   },
   "rn": {
-   "NetIncomeLoss": 4064,
-   "ProfitLoss": 253,
+   "NetIncomeLoss": 4063,
+   "ProfitLoss": 254,
    "ProfitLossAttributableToOwnersOfParent": 293,
    "NetIncomeLossAvailableToCommonStockholdersBasic": 188
   },
@@ -213,7 +213,7 @@
    "Depreciation": 3242
   },
   "amort": {
-   "AmortizationOfIntangibleAssets": 3049
+   "AmortizationOfIntangibleAssets": 3051
   },
   "cfo": {
    "NetCashProvidedByUsedInOperatingActivities": 4250,
@@ -221,8 +221,8 @@
    "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations": 81
   },
   "capex": {
-   "PaymentsToAcquirePropertyPlantAndEquipment": 3438,
-   "PaymentsToAcquireProductiveAssets": 480,
+   "PaymentsToAcquirePropertyPlantAndEquipment": 3437,
+   "PaymentsToAcquireProductiveAssets": 481,
    "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": 393
   },
   "div": {
@@ -1861,12 +1861,6 @@
    "UEC",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "CXW",
-   [
-    "PER < 2"
    ]
   ],
   [
@@ -3538,12 +3532,6 @@
    ]
   ],
   [
-   "SMRT",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "SMTI",
    [
     "marge brute > 90 % hors logiciel"
@@ -3551,12 +3539,6 @@
   ],
   [
    "VNDA",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "SABS",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -3571,6 +3553,12 @@
    "LRMR",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "FRD",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -3617,13 +3605,13 @@
   ]
  ],
  "par_secteur": {
-  "tech": 174,
-  "logiciels": 197,
-  "luxe": 268,
-  "sante": 410,
+  "tech": 173,
+  "logiciels": 195,
+  "luxe": 267,
+  "sante": 409,
   "finance": 422,
-  "energie": 125,
-  "alimentation": 64,
+  "energie": 126,
+  "alimentation": 63,
   "defense": 44,
   "electrification": 348,
   "telecoms-medias": 67,
@@ -3635,11 +3623,11 @@
  "journal": [
   "Téléchargé company_tickers_exchange.json (1 Mo)",
   "6016 déposants cotés sur CBOE, NYSE, Nasdaq",
-  "Téléchargé submissions.zip (1587 Mo)",
-  "5214 déposants avec 10-K, 10-Q ou 20-F",
+  "Téléchargé submissions.zip (1588 Mo)",
+  "5215 déposants avec 10-K, 10-Q ou 20-F",
   "Téléchargé companyfacts.zip (1433 Mo)",
-  "4808 sociétés avec au moins 3 exercices (356 s)",
+  "4808 sociétés avec au moins 3 exercices (363 s)",
   "Cours trouvés : 4808 sur 4808",
-  "Univers (capitalisation ≥ 300 M$) : 2545 sociétés"
+  "Univers (capitalisation ≥ 300 M$) : 2540 sociétés"
  ]
 }
