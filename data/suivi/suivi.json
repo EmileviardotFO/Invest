@@ -4,8 +4,8 @@
  "file": {
   "total": 1383,
   "todo": 1169,
-  "en_cours": 3,
-  "fait": 211,
+  "en_cours": 2,
+  "fait": 212,
   "maj_file": "2026-12-23"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "BIOMAR.CO",
    "name": "BIOMAR GROUP A/S",
    "type": "complete",
-   "started": "2026-12-24T01:14:07Z"
-  },
-  {
-   "symbol": "SAB.MC",
-   "name": "Banco Sabadell",
-   "type": "rapide",
    "started": "2026-12-24T01:14:07Z"
   },
   {
@@ -947,15 +941,15 @@
  },
  "realise": {
   "complete": 33,
-  "rapide": 178
+  "rapide": 179
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.9
+  "rapide": 11.0
  },
  "projection_objectif": {
   "complete": "2027-01-04",
-  "rapide": "2027-01-05"
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
@@ -1066,9 +1060,9 @@
   {
    "date": "2026-12-24",
    "complete": 0,
-   "rapide": 4,
+   "rapide": 5,
    "cumul_complete": 33,
-   "cumul_rapide": 178
+   "cumul_rapide": 179
   }
  ],
  "secteurs": {
@@ -1093,7 +1087,7 @@
    "complete_fait": 1
   },
   "finance": {
-   "fait": 32,
+   "fait": 33,
    "todo": 119,
    "complete_fait": 8
   },
@@ -1546,7 +1540,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 188,
+  "pas encore contrôlée": 189,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2474,6 +2468,11 @@
   },
   {
    "symbole": "FABG.ST",
+   "date": "2026-12-24",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SAB.MC",
    "date": "2026-12-24",
    "type": "rapide"
   },
