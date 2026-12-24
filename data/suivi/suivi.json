@@ -4,8 +4,8 @@
  "file": {
   "total": 1383,
   "todo": 1162,
-  "en_cours": 5,
-  "fait": 216,
+  "en_cours": 4,
+  "fait": 217,
   "maj_file": "2026-12-23"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "GFC.PA",
    "name": "Gecina",
    "type": "complete",
-   "started": "2026-12-24T04:50Z"
-  },
-  {
-   "symbol": "ABDN.L",
-   "name": "Aberdeen Group",
-   "type": "rapide",
    "started": "2026-12-24T04:50Z"
   },
   {
@@ -959,11 +953,11 @@
  },
  "realise": {
   "complete": 34,
-  "rapide": 182
+  "rapide": 183
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.4
+  "rapide": 11.6
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1078,9 +1072,9 @@
   {
    "date": "2026-12-24",
    "complete": 1,
-   "rapide": 8,
+   "rapide": 9,
    "cumul_complete": 34,
-   "cumul_rapide": 182
+   "cumul_rapide": 183
   }
  ],
  "secteurs": {
@@ -1105,7 +1099,7 @@
    "complete_fait": 1
   },
   "finance": {
-   "fait": 33,
+   "fait": 34,
    "todo": 118,
    "complete_fait": 8
   },
@@ -1558,7 +1552,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 192,
+  "pas encore contrôlée": 193,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2477,6 +2471,11 @@
   {
    "symbole": "SVS.L",
    "date": "2026-12-23",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ABDN.L",
+   "date": "2026-12-24",
    "type": "rapide"
   },
   {
