@@ -4,8 +4,8 @@
  "file": {
   "total": 1383,
   "todo": 1169,
-  "en_cours": 5,
-  "fait": 209,
+  "en_cours": 4,
+  "fait": 210,
   "maj_file": "2026-12-23"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "BIOMAR.CO",
    "name": "BIOMAR GROUP A/S",
    "type": "complete",
-   "started": "2026-12-24T01:14:07Z"
-  },
-  {
-   "symbol": "FABG.ST",
-   "name": "Fabege",
-   "type": "rapide",
    "started": "2026-12-24T01:14:07Z"
   },
   {
@@ -959,11 +953,11 @@
  },
  "realise": {
   "complete": 33,
-  "rapide": 176
+  "rapide": 177
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.6
+  "rapide": 10.7
  },
  "projection_objectif": {
   "complete": "2027-01-04",
@@ -1078,9 +1072,9 @@
   {
    "date": "2026-12-24",
    "complete": 0,
-   "rapide": 2,
+   "rapide": 3,
    "cumul_complete": 33,
-   "cumul_rapide": 176
+   "cumul_rapide": 177
   }
  ],
  "secteurs": {
@@ -1110,7 +1104,7 @@
    "complete_fait": 8
   },
   "immobilier": {
-   "fait": 18,
+   "fait": 19,
    "todo": 44,
    "complete_fait": 4
   },
@@ -1558,7 +1552,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 186,
+  "pas encore contrôlée": 187,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2482,6 +2476,11 @@
   {
    "symbole": "SVS.L",
    "date": "2026-12-23",
+   "type": "rapide"
+  },
+  {
+   "symbole": "FABG.ST",
+   "date": "2026-12-24",
    "type": "rapide"
   },
   {
