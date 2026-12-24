@@ -8,22 +8,22 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-23 08:52 UTC.
+Généré le 2026-12-24 01:29 UTC.
 
-**File** : 1176 à faire · 0 en cours · 207 faites (file mise à jour le 2026-12-23).
+**File** : 1169 à faire · 6 en cours · 208 faites (file mise à jour le 2026-12-23).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 24/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : BIOMAR GROUP A/S (BIOMAR.CO) — agriculture · Danemark · source promotion · petite capitalisation
-- Rapide : Spirax Group (SPX.L) — machines · Royaume-Uni · source radar
-- Rapide : Storebrand (STB.OL) — assurance · Norvège · source radar
-- Rapide : Fabege (FABG.ST) — foncieres · Suède · source radar
-- Rapide : Valmet (VALMT.HE) — machines · Finlande · source radar
-- Rapide : Banco Sabadell (SAB.MC) — banques · Espagne · source radar
-- Rapide : Unite Group (UTG.L) — foncieres · Royaume-Uni · source radar
+- BIOMAR GROUP A/S (BIOMAR.CO) — complète, commencée 2026-12-24T01:14:07Z
+- Storebrand (STB.OL) — rapide, commencée 2026-12-24T01:14:07Z
+- Fabege (FABG.ST) — rapide, commencée 2026-12-24T01:14:07Z
+- Valmet (VALMT.HE) — rapide, commencée 2026-12-24T01:14:07Z
+- Banco Sabadell (SAB.MC) — rapide, commencée 2026-12-24T01:14:07Z
+- Unite Group (UTG.L) — rapide, commencée 2026-12-24T01:14:07Z
+
+## Nuit du 24/12/2026
 
 ### Passe de 04:47
 - **Complète** : Gecina (GFC.PA) — foncieres · France · source promotion
@@ -153,4 +153,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : AddLife AB (ALIF-B.ST) — soins-distribution · Suède · source leader
 - Rapide : Fagron (FAGR.BR) — pharma · Belgique · source radar
 - Rapide : Aktiebolaget Industrivärden (INDU-C.ST) — gestion-actifs · Suède · source leader
+
+## Nuit du 31/12/2026
+
+### Passe de 01:13
+- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- Rapide : NINETY ONE PLC (N91.L) — gestion-actifs · Royaume-Uni · source radar · petite capitalisation
+- Rapide : Otis Worldwide Corp (OTIS) — materiaux-batiment-equip · États-Unis · source leader
+- Rapide : Alliance Laundry Holdings Inc. (ALH) — materiaux-batiment-equip · États-Unis · source radar
+- Rapide : Ingram Micro Holding Corp (INGM) — distribution-electronique · États-Unis · source leader
+- Rapide : ACADIA PHARMACEUTICALS INC (ACAD) — pharma · États-Unis · source radar
+- Rapide : WILLIS TOWERS WATSON PLC (WTW) — courtiers-assurance · États-Unis · source leader
 

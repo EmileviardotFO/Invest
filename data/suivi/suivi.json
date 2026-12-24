@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-23 08:52 UTC",
+ "genere": "2026-12-24 01:29 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1383,
-  "todo": 1176,
-  "en_cours": 0,
-  "fait": 207,
+  "todo": 1169,
+  "en_cours": 6,
+  "fait": 208,
   "maj_file": "2026-12-23"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-24 01:13",
-   "utc": "2026-12-24 01:13",
-   "complete": [
-    {
-     "symbol": "BIOMAR.CO",
-     "name": "BIOMAR GROUP A/S",
-     "maillon": "agriculture",
-     "pays": "Danemark",
-     "source": "promotion",
-     "priority": 35,
-     "reason": "Promue par la passe rapide du 2026-12-22 (04 h 47), règle à défaut de comparables : qualité 71 et valorisation 70 ; 13,8 fois le bénéfice de douze mois, dette à 1,4 fois l'EBITDA ; trancher si les marges de 2026 sont un haut de cycle ; Schouw garde 73,8 %"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "SPX.L",
-     "name": "Spirax Group",
-     "maillon": "machines",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 485
-    },
-    {
-     "symbol": "STB.OL",
-     "name": "Storebrand",
-     "maillon": "assurance",
-     "pays": "Norvège",
-     "source": "radar",
-     "priority": 486
-    },
-    {
-     "symbol": "FABG.ST",
-     "name": "Fabege",
-     "maillon": "foncieres",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 487
-    },
-    {
-     "symbol": "VALMT.HE",
-     "name": "Valmet",
-     "maillon": "machines",
-     "pays": "Finlande",
-     "source": "radar",
-     "priority": 495
-    },
-    {
-     "symbol": "SAB.MC",
-     "name": "Banco Sabadell",
-     "maillon": "banques",
-     "pays": "Espagne",
-     "source": "radar",
-     "priority": 496
-    },
-    {
-     "symbol": "UTG.L",
-     "name": "Unite Group",
-     "maillon": "foncieres",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 497
-    }
-   ]
+   "symbol": "BIOMAR.CO",
+   "name": "BIOMAR GROUP A/S",
+   "type": "complete",
+   "started": "2026-12-24T01:14:07Z"
   },
+  {
+   "symbol": "STB.OL",
+   "name": "Storebrand",
+   "type": "rapide",
+   "started": "2026-12-24T01:14:07Z"
+  },
+  {
+   "symbol": "FABG.ST",
+   "name": "Fabege",
+   "type": "rapide",
+   "started": "2026-12-24T01:14:07Z"
+  },
+  {
+   "symbol": "VALMT.HE",
+   "name": "Valmet",
+   "type": "rapide",
+   "started": "2026-12-24T01:14:07Z"
+  },
+  {
+   "symbol": "SAB.MC",
+   "name": "Banco Sabadell",
+   "type": "rapide",
+   "started": "2026-12-24T01:14:07Z"
+  },
+  {
+   "symbol": "UTG.L",
+   "name": "Unite Group",
+   "type": "rapide",
+   "started": "2026-12-24T01:14:07Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-24 04:47",
    "utc": "2026-12-24 04:47",
@@ -919,6 +891,71 @@
      "priority": 750
     }
    ]
+  },
+  {
+   "heure_locale": "2026-12-31 01:13",
+   "utc": "2026-12-31 01:13",
+   "complete": [
+    {
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 527,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "N91.L",
+     "name": "NINETY ONE PLC",
+     "maillon": "gestion-actifs",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 751
+    },
+    {
+     "symbol": "OTIS",
+     "name": "Otis Worldwide Corp",
+     "maillon": "materiaux-batiment-equip",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 752
+    },
+    {
+     "symbol": "ALH",
+     "name": "Alliance Laundry Holdings Inc.",
+     "maillon": "materiaux-batiment-equip",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 753
+    },
+    {
+     "symbol": "INGM",
+     "name": "Ingram Micro Holding Corp",
+     "maillon": "distribution-electronique",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 764
+    },
+    {
+     "symbol": "ACAD",
+     "name": "ACADIA PHARMACEUTICALS INC",
+     "maillon": "pharma",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 765
+    },
+    {
+     "symbol": "WTW",
+     "name": "WILLIS TOWERS WATSON PLC",
+     "maillon": "courtiers-assurance",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 766
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 33,
-  "rapide": 174
+  "rapide": 175
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.7,
+  "rapide": 10.4
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-04",
+  "rapide": "2027-01-06"
  },
  "historique": [
   {
@@ -1043,12 +1080,19 @@
    "rapide": 12,
    "cumul_complete": 33,
    "cumul_rapide": 174
+  },
+  {
+   "date": "2026-12-24",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 33,
+   "cumul_rapide": 175
   }
  ],
  "secteurs": {
   "alimentation": {
    "fait": 9,
-   "todo": 72,
+   "todo": 71,
    "complete_fait": 0
   },
   "defense": {
@@ -1057,8 +1101,8 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 27,
-   "todo": 153,
+   "fait": 28,
+   "todo": 151,
    "complete_fait": 4
   },
   "energie": {
@@ -1068,12 +1112,12 @@
   },
   "finance": {
    "fait": 31,
-   "todo": 121,
+   "todo": 119,
    "complete_fait": 8
   },
   "immobilier": {
    "fait": 18,
-   "todo": 46,
+   "todo": 44,
    "complete_fait": 4
   },
   "logiciels": {
@@ -1520,7 +1564,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 184,
+  "pas encore contrôlée": 185,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2444,6 +2488,11 @@
   {
    "symbole": "SVS.L",
    "date": "2026-12-23",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SPX.L",
+   "date": "2026-12-24",
    "type": "rapide"
   }
  ],
