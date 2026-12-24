@@ -8462,6 +8462,40 @@
     "chg": "Première fiche.",
     "s": "Passe rapide : qualité 59, potentiel 60, valorisation 70, confiance moyenne. Pas de promotion. Petite capitalisation. Kier Group (Londres), entrepreneur d'infrastructures et de construction, 76 % de ventes publiques, HS2 17 %. Exercice décalé au 30 juin. 2026 : chiffre d'affaires 4 393 M£ (+7,5 %), EBIT ajusté 169,8 M£ (3,9 %), BPA ajusté 23,5 p (comptable 14,1 p), cash-flow libre 165 M£, carnet record 11,9 Md£ (95 % de 2027 en commande), dividende 7,8 p couvert 3 fois, rachats de 25 M£. Trésorerie de 232,4 M£ au 30 juin mais seulement 10,7 M£ en moyenne des fins de mois (première moyenne positive en plus de dix ans) : la VE négative de l'étage 1 est fausse (trésorerie brute et point haut saisonnier). À 333 p : PER 14,2 ajusté (23,6 comptable, maillon 18,5), VE / EBIT ajusté 9,5 avec trésorerie moyenne et loyers (maillon 10,5), cash-flow libre 11,3 % publié, ≈ 8,5 % prudent, dividende 2,3 %. Hausse de 126 % en deux ans, structurelle (redressement prouvé, objectifs relevés), mais décote refermée, marge mince et coûts incendie et façades récurrents (≈ 30 M£/an). Espérance ≈ 4,6 % à 12 mois, 4,5 %/an à 5 ans, asymétrie 0,94. Attendre. Hors PEA. Analyse, pas une recommandation."
    }
+  ],
+  "SOI.PA": [
+   {
+    "d": "2026-12-24",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 04 h 47",
+    "type": "rapide",
+    "cours": 106.7,
+    "verdict": "attendre — Soitec a quasiment le monopole des plaques SOI pour la photonique sur silicium des centres de données (part estimée à 95 % par UBS, août 2026 ; ventes visées au-delà de 300 M$ sur l'exercice 2026-27, plus du triple) et une trésorerie nette de 169 M€ ; mais le cours a été multiplié par 4,5 en un an et paie 20,8 fois l'EBITDA de douze mois pour une société encore en perte comptable (−198 M€), dont le cash-flow libre du semestre est gonflé par 86 M€ de dépôts clients et 176 M€ de besoin en fonds de roulement rendu, pendant que le RF-SOI des smartphones reste en déstockage : piège possible si la photonique ralentit, pas une baisse structurelle de l'activité",
+    "n": {
+     "q": 71,
+     "p": 40,
+     "v": 50,
+     "conf": "moyenne",
+     "per": null,
+     "per_base": "non pertinent : résultat net comptable négatif (−198 M€ sur douze mois au 2026-09-30) ; 212 sur le résultat courant de 18 M€",
+     "ev": 20.8,
+     "evk": "EBITDA de douze mois au 2026-09-30 (≈ 14,6 sur 2026-27 estimé, 14,0 sur la moyenne de trois exercices)",
+     "fcf": 1.7,
+     "cap": 3.82,
+     "ev_ca": 5.4,
+     "tres_nette": 169,
+     "capex_ca": 23
+    },
+    "pil": {
+     "02": 4,
+     "04": 3.5,
+     "05": 3,
+     "09": 4,
+     "14": 2.5,
+     "15": 2
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 71, potentiel 40, valorisation 50, confiance moyenne. Soitec (Bernin, Euronext Paris, PEA), plaques SOI par le procédé Smart Cut ; exercice au 31 mars. 2025-26 : ventes 592 M€ (−34 %, déstockage RF-SOI), EBITDA 151 M€, résultat net −220 M€ (105 M€ de dépréciations). 1er semestre 2026-27 : ventes +37 % (317 M€), photonique ≈ 125 M$, marge brute 33,3 %, EBITDA 103 M€, résultat net −45 M€ (courant +30), cash-flow libre 236 M€ dont 86 M€ de dépôts clients ; trésorerie nette 169 M€, ORNANE 500 M€ à 0,5 % jusqu'en 2033 (conversion 206,46 €). Objectif 2026-27 : +40 %, photonique > 300 M$, cash-flow libre ≈ 25 M€ ; réservations de capacité ≈ 1,2 Md$ jusqu'en 2028. À 106,70 € (×4,5 en un an, −45 % depuis mai) : VE 3,65 Md€, 5,4 fois les ventes et 20,8 fois l'EBITDA de douze mois, ≈ 14,6 fois l'EBITDA 2026-27 estimé ; PER non pertinent (perte) ; cash-flow libre normalisé ≈ 1,7 %. Mobile en déstockage (passager), smartphone mûr et SmartSiC abandonné (structurel). Espérance ≈ 0 % à 12 mois, 1,5 %/an à 5 ans, asymétrie 0,90. Attendre : piège possible si la photonique ralentit. Analyse, pas une recommandation."
+   }
   ]
  }
 }

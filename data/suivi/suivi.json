@@ -4,8 +4,8 @@
  "file": {
   "total": 1383,
   "todo": 1162,
-  "en_cours": 2,
-  "fait": 219,
+  "en_cours": 1,
+  "fait": 220,
   "maj_file": "2026-12-23"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "GFC.PA",
    "name": "Gecina",
    "type": "complete",
-   "started": "2026-12-24T04:50Z"
-  },
-  {
-   "symbol": "SOI.PA",
-   "name": "SOITEC",
-   "type": "rapide",
    "started": "2026-12-24T04:50Z"
   }
  ],
@@ -941,11 +935,11 @@
  },
  "realise": {
   "complete": 34,
-  "rapide": 185
+  "rapide": 186
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.9
+  "rapide": 12.0
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1060,9 +1054,9 @@
   {
    "date": "2026-12-24",
    "complete": 1,
-   "rapide": 11,
+   "rapide": 12,
    "cumul_complete": 34,
-   "cumul_rapide": 185
+   "cumul_rapide": 186
   }
  ],
  "secteurs": {
@@ -1122,7 +1116,7 @@
    "complete_fait": 2
   },
   "tech": {
-   "fait": 12,
+   "fait": 13,
    "todo": 88,
    "complete_fait": 2
   },
@@ -1540,7 +1534,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 195,
+  "pas encore contrôlée": 196,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2498,6 +2492,11 @@
   },
   {
    "symbole": "SAB.MC",
+   "date": "2026-12-24",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SOI.PA",
    "date": "2026-12-24",
    "type": "rapide"
   },
