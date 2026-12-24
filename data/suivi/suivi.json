@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-24 01:30 UTC",
+ "genere": "2026-12-24 01:47 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1383,
   "todo": 1169,
-  "en_cours": 1,
-  "fait": 213,
+  "en_cours": 0,
+  "fait": 214,
   "maj_file": "2026-12-23"
  },
- "en_cours": [
-  {
-   "symbol": "BIOMAR.CO",
-   "name": "BIOMAR GROUP A/S",
-   "type": "complete",
-   "started": "2026-12-24T01:14:07Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-24 04:47",
@@ -934,15 +927,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 33,
+  "complete": 34,
   "rapide": 180
  },
  "rythme_7_jours": {
-  "complete": 1.7,
+  "complete": 1.9,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-04",
+  "complete": "2027-01-02",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1053,17 +1046,17 @@
   },
   {
    "date": "2026-12-24",
-   "complete": 0,
+   "complete": 1,
    "rapide": 6,
-   "cumul_complete": 33,
+   "cumul_complete": 34,
    "cumul_rapide": 180
   }
  ],
  "secteurs": {
   "alimentation": {
-   "fait": 9,
+   "fait": 10,
    "todo": 71,
-   "complete_fait": 0
+   "complete_fait": 1
   },
   "defense": {
    "fait": 10,
@@ -2341,11 +2334,6 @@
    "type": "complète"
   },
   {
-   "symbole": "BIOMAR.CO",
-   "date": "2026-12-22",
-   "type": "rapide"
-  },
-  {
    "symbole": "ELE.MC",
    "date": "2026-12-22",
    "type": "rapide"
@@ -2459,6 +2447,11 @@
    "symbole": "SVS.L",
    "date": "2026-12-23",
    "type": "rapide"
+  },
+  {
+   "symbole": "BIOMAR.CO",
+   "date": "2026-12-24",
+   "type": "complète"
   },
   {
    "symbole": "FABG.ST",
