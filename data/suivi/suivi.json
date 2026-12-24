@@ -4,8 +4,8 @@
  "file": {
   "total": 1383,
   "todo": 1162,
-  "en_cours": 3,
-  "fait": 218,
+  "en_cours": 2,
+  "fait": 219,
   "maj_file": "2026-12-23"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "GFC.PA",
    "name": "Gecina",
    "type": "complete",
-   "started": "2026-12-24T04:50Z"
-  },
-  {
-   "symbol": "KIE.L",
-   "name": "Kier",
-   "type": "rapide",
    "started": "2026-12-24T04:50Z"
   },
   {
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 34,
-  "rapide": 184
+  "rapide": 185
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.7
+  "rapide": 11.9
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1066,9 +1060,9 @@
   {
    "date": "2026-12-24",
    "complete": 1,
-   "rapide": 10,
+   "rapide": 11,
    "cumul_complete": 34,
-   "cumul_rapide": 184
+   "cumul_rapide": 185
   }
  ],
  "secteurs": {
@@ -1083,7 +1077,7 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 30,
+   "fait": 31,
    "todo": 149,
    "complete_fait": 4
   },
@@ -1546,7 +1540,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 194,
+  "pas encore contrôlée": 195,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2484,6 +2478,11 @@
   },
   {
    "symbole": "FABG.ST",
+   "date": "2026-12-24",
+   "type": "rapide"
+  },
+  {
+   "symbole": "KIE.L",
    "date": "2026-12-24",
    "type": "rapide"
   },
