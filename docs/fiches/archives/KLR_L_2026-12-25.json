@@ -579,5 +579,30 @@
   "p": 69,
   "v": 73,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "verdict (période de la marge moyenne)",
+    "avant": "marge moyenne de 5,3 % et ROCE de 14,7 % sur 2016-2022",
+    "apres": "marge moyenne de 5,3 % sur dix ans (4,6 % sur 2016-2022) et ROCE de 14,7 % sur 2016-2022",
+    "source": "recalcul à partir des séries de la fiche elle-même (calculs « Marges ajustées sur dix ans » : somme 52,7 / 10 = 5,3 % sur 2016-2025 ; 32,4 / 7 = 4,6 % sur 2016-2022)"
+   },
+   {
+    "champ": "calculs / Cours retenu (bornes des clôtures mensuelles 2016-2023)",
+    "avant": "de 526 à 1 016 p",
+    "apres": "de 494 à 1 078 p (toutes deux en 2018)",
+    "source": "docs/charts/KLR_L.json, champ mx (493,5 p en 2018-12 ; 1 078 p en 2018-07), source citée par la fiche"
+   },
+   {
+    "champ": "faits 2026-09-28 (cours du jour)",
+    "avant": "titre +4,2 % à 3 444 p",
+    "apres": "clôture Yahoo du 2026-09-28 : 3 438 p (+4,0 %) ; 3 444 p est la clôture record du 2026-07-13 — cours de séance de la dépêche non relu",
+    "source": "docs/charts/KLR_L.json (clôtures quotidiennes) ; dépêche AJ Bell du 2026-09-28 non relue"
+   }
+  ],
+  "note": "Relus à la source : communiqué annuel 2025 (keller.com, 2026-03-03) et semestriel 2026 (keller.com, 2026-08-04) — ventes, résultat ajusté et comptable, résultat net, BPA, cash-flow libre, dette nette IFRS 16 et bancaire, trésorerie, loyers, EBITDA douze mois, capitaux propres, segments, carnet : tous exacts. Droits de vote du 2026-11-02 (67 978 742) exacts. Point du 2026-11-12 (Quartr, AJ Bell), journée investisseurs (AJ Bell), conseil du 2026-12-14 confirmés. Tous les calculs refaits concordent. Non relus : rapport annuel 2025, séries 2016-2021, droits de vote de décembre (page lse.co.uk bloquée). Signalé sans réécriture : Scénarios à 5 ans : la dette nette n'est pas déduite (ventes × marge × multiple / actions), alors que les scénarios à 12 mois déduisent 90 M£ ; la passe rapide de la veille la déduisait (5 760 / 4 100 / 1 980 p contre 5 875 / 4 245 / 2 125 p). La hausse de l'espérance à 5 ans (7,6 → 8,5 %/an) vient surtout de ce changement de méthode et des dividendes cumulés, pas d'une information nouvelle : le chg ne le dit pas. ; chg honnête pour l'essentiel (notes déclarées non comparables, six piliers communs inchangés, verdict inchangé), mais il tait deux changements de paramètre : rendement exigé ramené de 9 % à 8 % (conforme à la méthode, croissance implicite ≈ 0 → −1 %/an) et VE/EBIT de milieu de cycle 11,2 (5,5 %) → 11,6 (5,3 %). ; Promotion fondée par la règle mais à la limite : au 2026-12-24, qualité 66 = 2e des 5 notées du maillon (DEME 69, KIE 59, AFRY 57, TRE 51), valorisation 70 à égalité en tête avec DEME et Kier. La note_methode de la fiche rapide archivée se contredit (« pas de promotion proposée » puis « PROMUE »). ; « Pas un piège de haut de cycle » repose sur des séries 2016-2021 et sur la marge de l'I-40, non publiée ; pilier 15 à confiance faible, espérance sous le seuil de 10 %/an : « attendre » cohérent. ; Nombre d'actions : 67,98 M (fin octobre) alors que la tranche de 100 M£ s'est achevée le 2026-11-30 ; le nombre réel est sans doute plus bas d'environ 1 % (estimation, sous la tolérance) ; les multiples sont donc très légèrement prudents. Non relu à la source : Droits de vote après la fin de la tranche de rachat (avis de début décembre 2026 non trouvé ; communiqué du 2026-11-30 : titre seul lisible) ; Rapport annuel 2025 : premier client ≈ 4 %, répartition par débouché, actionnaires, rémunération, échéance du crédit, conversion 108 % ; Séries 2016-2021 (marges, ROCE, BPA 74,8 p, dividendes) et faits 2018-2022 (restructuration"
  }
 }
