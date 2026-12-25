@@ -1531,6 +1531,1085 @@
    "reste": [],
    "notes_sur_100": "Les 14 fiches : les trois notes égalent le calcul des pondérations (fiches rapides : six piliers renormalisés, note_methode présent). Aucune correction ne change une note sur 100 ni un verdict de fond.",
    "limites": "Cours du 2026-12-10 non recoupés (Yahoo inaccessible depuis le shell, pipeline arrêté au 9 décembre) : plausibles, pris dans l'étage 1. Documents lus par WebFetch (extraits). Blocs FICHE du projet claude.ai corrigés pour ADBE, GD, AIR, ABNB, YETI, SFD, KGC, PLAB, CMCSA, CEG ; alignés sans modification pour PAYX, KHC, FSM, BLBD. Séries longues : ADBE 2017-2022 et PAYX 2017 non relues. Rappel d'hier, toujours ouvert : passe santé du 2026-12-08 non contrôlée ni promue ; ORCL « à revoir »."
+  },
+  {
+   "date": "2026-12-25",
+   "fichier": "data/controles/2026-12-25.json",
+   "heure": "07:23 UTC (début) — en cours",
+   "perimetre": "Dernier contrôle enregistré : 2026-12-11. Depuis, 209 fiches n'ont jamais été contrôlées (passes du 2026-12-12 au 2026-12-25, plus les fiches antérieures au double contrôle). Ce passage : balayage automatique des 209 fiches (notes, cohérence entre fichiers, file, sources), puis relecture à la source des fiches des nuits du 2026-12-24 et du 2026-12-25, complètes d'abord. Le reste est listé dans « reste », complètes en tête.",
+   "bilan": {
+    "corrigé": 6,
+    "ok": 2
+   },
+   "taux_erreur": 75.0,
+   "fiches": [
+    {
+     "symbole": "BIOMAR.CO",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 6,
+     "note": "Relu à la source : rapport T3 2026 (2026-11-02, PDF investors.biomar.com : CA, volumes, EBITDA, EBIT, bénéfice, BPA, flux, dette 2 400, fonds propres, actions, objectifs), rapport S1 2026 (biomar.com : dette, crédit 3 500, loyers 453, 231 481 actions propres), prospectus (2025 : 16 534 / 1 516,9 / 1 132 / 755, PwC, 67,5 % saumon), rapport annuel 2025 de Schouw (dette nette 1 833), annonces n° 17, 26 et 28-2026, résultat de l'offre. Tous les chiffres clés concordent. 73,8 % recalculé (74 186 733 / 100 463 000). Non lu : fin du prospectus, rapport annuel 2025 de BioMar, cours Yahoo. Signalé sans réécriture : Pilier 04 (contre) laissé tel quel : « entente entre fabricants de 2003 à 2015 » décrit la procédure dans son ensemble ; la période retenue pour Skretting n'a pas été relue. ; Cash-flow libre : la fiche prend l'objectif d'investissement (450) au lieu du réalisé (≈ 300 sur douze mois) et sous-estime les loyers (≈ 165-170 contre 130) ; le rendement réel de douze mois est plutôt de 8 % que de 7,2 %. Choix prudent défendable, mais la mention « 128 en 2024 » pour les loyers n'est pas vérifiée (128 est aussi le montant de neuf mois 2026). ; Maillon « agriculture » de la file : le métier réel (aliments aquacoles) n'a pas de comparable dans ce maillon ; la fiche le dit, la comparaison de l'étage 1 n'est pas parlante. ; Fin de conservation au 2027-05-27 : suppose un départ au règlement (2026-06-01) ; si elle court du premier jour de cotation (2026-05-28), c'est le 2027-05-23. Sans effet. ; Dette nette de la société : 3 203 de dette − 598 de trésorerie = 2 605 au 2026-09-30 contre 2 400 publié ; la société retranche d'autres actifs portant intérêt (≈ 205). La VE de la fiche suit la définition de la société. Non relu à la source : Cours de clôture du 2026-12-23 (126,0 ou 126,5) : Yahoo inaccessible ; Chiffres tirés de la fin du prospectus (plus de 80 % du volume avec répercussion, top 10 = 57,3 % / 88,0 %, rétention 94 %, parts de marché, AQ1, EBIT par tonne 697) : seul le début du document a été lu ; Séries 2020-2023 (CA 11 649, EBIT 642, EBIT par tonne) et dette nette / EBITDA 2022 de 2,47 : rapport annuel 2024 non relu ; Volumes 2025 par segment (941 / 367 / 253 kt), dividende de 350 M DKK en 2024, prix de 451 M DKK pour l'Équateur ; Date de départ de la conservation de 360 jours ; délai de dix jours ouvrés pour le recours devant la Cour suprême ; montant en dollars de l'amende (≈ 17 M$ selon la presse) ; PDF hébergés par Inderes (storage.googleapis.com) : accès"
+    },
+    {
+     "symbole": "BKT.MC",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu : communiqué Bankinter des neuf mois 2026 (bankinter.com, 2026-10-22) : bénéfice 901 M€ contre 812, marge d'intérêt 1 762, marge brute 2 397, commissions 651, coûts 833,9, efficacité 34,8 %, ROTE 20,4 %, CET1 13,2 % (exigence 8,6 %), douteux 1,84 %, couverture 66,8 %. Page « Acción Bankinter » au 2026-09-30 : 898 866 154 actions, BPA 0,97 €, valeur comptable 7,70 €, tangible 7,19 €. Bénéfice 2025 de 1 090 M€ (titre du communiqué). Calculs refaits (capitalisation 11 896 M€, PER 10,4, 1,84 fois l'actif net tangible, scénarios) : exacts. Identité et maillon corrects. Signalé sans réécriture : Coût des fonds propres pris à 10,5 % pour le multiple justifié (2,16) mais à 10 % pour la croissance implicite (0,4 %/an) : à harmoniser. ; Le communiqué donne un ROE de 19,1 % dans son résumé et 19,2 % dans le texte, et des douteux de 1,82 % / 1,84 % : la fiche retient 19,2 % et 1,84 %. ; Coupons des titres hybrides (38,8 M€/an) déduits du BPA publié : estimation cohérente, non relue. Non relu à la source : Détail des trois dividendes (0,1549 / 0,1609 / 0,3378 €) : seuls 0,32 € versés au 2026-09-30 (page de la société) et la série Yahoo du dépôt ont été vus ; Coût du risque de 33 pb (lu dans un résumé de conférence, pas au communiqué) ; CET1 phasé ou intégral ; Marge d'intérêt 2025 (2 237 M€) et CET1 fin 2025 (12,72 %)"
+    },
+    {
+     "symbole": "CPRT",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu : communiqué du T4 2026 (8-K, pièce 99.1, sec.gov) : CA 4 666,2 M$, exploitation 1 652,6, net 1 484,3, BPA 1,55 $, flux d'exploitation 1 604,5, investissements 337,4 ; communiqué du T1 2027 (8-K du 2026-12-01, copies last10k et finviz) : CA 1 210,9 contre 1 155,0, exploitation 364,4 contre 430,7, net 327,0 contre 403,7, trésorerie 1 478,3 + 773,7, loyers 134,9. Calculs refaits (12 mois, capitalisation, VE, PER 22,9, VE/EBIT 18,2, FCF 3,8 %, ROIC 28,4 %, scénarios) : exacts. 10-Q non lu directement (accès à sec.gov refusé pour ce dépôt). Signalé sans réécriture : Flux d'exploitation du T1 2027 : 372,8 M$ au communiqué, 428,1 M$ au 10-Q (un article et l'étage 1 concordent sur ce second chiffre). La fiche retient le communiqué (FCF 1 123 M$, 3,8 %) ; avec le 10-Q : 1 178 M$, 4,0 %. Déjà dans averifier ; le dépôt fait normalement foi. ; Actions : 901,78 M au 2026-10-31 − 36,78 M rachetées jusqu'au 2026-12-08 = 865,0 M, contre 872,26 M retenues (page de garde, valeur identique à l'étage 1) : écart de 0,8 % non expliqué. ; La VE retire 1 165,8 M$ de rachats postérieurs en gardant le nombre d'actions de la page de garde : cohérent seulement si les deux sont à la même date. Non relu à la source : Page de garde et événements postérieurs du 10-Q T1 2027 (lus via un article et l'étage 1) ; 8-K du 2026-12-18 (prêt de 1 750 M$) ; Unités, ASP, taux de sinistres totaux (conférence du 2026-12-01) ; Amortissements 229,4 M$ (10-K)"
+    },
+    {
+     "symbole": "EUROB.AT",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 7,
+     "note": "Relu (To Vima et Cyprus Mail reprenant le communiqué du 2026-10-29) : bénéfice de neuf mois 1 161 M€, 1 209 ajusté, revenus 2 776, coûts 995 (35,8 %), rentabilité tangible 16,9 %, actif net tangible 2,65 €, CET1 15,5 %, NPE 2,4 % : exacts. Nombre d'actions relu sur eurobank.gr : faux dans la fiche, qui ignorait l'augmentation de capital de 800 M€ et le rachat de Fibank. Changement de nom : annonces de décembre 2025 vues en titres seulement (page Athex bloquée). Site de la société non lu pour les résultats. Signalé sans réécriture : La fiche du 2026-12-25 a manqué deux événements majeurs antérieurs à sa date (Fibank le 2026-11-18, augmentation de capital le 2026-12-09) : une mise à jour complète est justifiée, pas seulement ce correctif. ; Pilier 09 (3,5) : le CET1 visé à la clôture de Fibank est « proche de 14 % », au niveau de la cible, et non 14,3 % ; un passage à 3 se défend. ; Scénarios : BPA 2027 de 0,52 / 0,49 / 0,40 € posés sur 3 580 M d'actions et sans Fibank ; la société annonce ≈ +7 % de BPA après l'opération (presse) : à refaire. ; « changer » : « nouvelle acquisition payée en capital » est déjà survenue. ; Fairfax : 32,67 % daté du 2025-12-23 ; sa part après l'augmentation de capital n'est pas connue. ; CET1 14,3 % pro forma après Eurolife : non retrouvé dans les articles relus. Effet possible sur les notes : Valorisation : PER 11,6 au lieu de 11,1 (maillon 12,3), cours / actif net tangible publié inchangé à 1,75 (≈ 1,68 pro forma, estimation) : la note de 60 reste défendable, la correction seule ne la fait pas passer sous 60. Qualité : si le pilier 09 passait de 3,5 à 3 (CET1 ramené à la cible par Fibank), qualité = 20 × 196 / 56 = 70,0, exactement au seuil ; toute autre baisse la ferait passer sous 70. Ne pas appliquer la promotion de repli avant une mise à jour intégrant Fibank. Non relu à la source : Communiqué de résultats de la société (lu par la presse seulement) ; CET1 pro forma 14,3 % après Eurolife ; prix d'Eurolife (813 M€) ; Bénéfice 2025 ajusté 1 412 M€ ; neuf mois 2025 (1 033 M€ : titre de presse) ; Date d'absorption de la société de tête (2025-12-12) au registre ; Actions propres après le 2026-12-11 ; Effet de Fibank sur le CET1 et le BPA (annonces rapportées par la presse)"
+    },
+    {
+     "symbole": "GFC.PA",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 5,
+     "note": "Relus à la source : communiqué annuel 2025 (2026-02-10, Business Wire), semestriel (2026-07-22) et activité à neuf mois (2026-10-14) ; compte rendu de l'AG du 2026-04-22 (gecina.fr) ; communiqué 2022 pour le NTA. Exacts : loyers, EBITDA, résultat récurrent (M€ et par action), résultat net, NRV/NTA/NDV, actions diluées, dette nette 6 688 et nominale 7 046 M€, trésorerie, LTV, ICR, coût, couverture, obligation verte, occupation, loyers par zone, projets, objectif. Calculs et scénarios refaits : concordants. Non relus : flux de trésorerie, actionnariat, presse de décembre. Signalé sans réécriture : chg / depuis_la_derniere_fiche : honnête sur l'essentiel (notes non comparables, six piliers communs inchangés, verdict inchangé, correction du taux de la dernière obligation : la passe rapide citait l'obligation à 10 ans de 2025 à 3,375 %). Omission mineure : les rendements à 5 ans par scénario ont changé (14,9 / 9,2 / 1,5 → 14,1 / 8,9 / 2,7 %/an) alors que la moyenne affichée reste 8,7 % ; le dividende du scénario défavorable est désormais chiffré (4,5 €). ; Rendements à 5 ans : hypothèses de dividende non écrites ; je retrouve 14,1 % avec un dividende croissant de 0,10 €/an, 8,9 % avec un dividende plat de 5,50 €, 2,7 % avec deux ans à 5,50 € puis 4,50 € : trois hypothèses différentes selon le scénario, à écrire. ; « Environ 400 M€ de travaux à financer à court terme » (pilier 05) : le communiqué donne 520 M€ restant à investir sur les projets engagés, 302 M€ en 2026 (financés) et 274 M€ en 2027 (en partie financés), et l'AG un budget de 500 M€ sur 2026-2027 ; le chiffre de 400 M€ n'est pas retrouvé. ; Coût du capital de 6 % et « rendement implicite ≈ 7,0 % » (taux d'expertise × valeur du parc / VE) : hypothèses à nous, bien signalées ; le 7 % néglige la dette hors bilan et les droits, ordre de grandeur seulement. ; Verdict « coût de la dette appelé à doubler » : cohérent avec 1,6 % → 3,25-3,4 %, mais étalé (96 % couvert sur deux ans, 74 % jusqu'en 2030) ; le texte le dit. Non relu à la source : Flux de trésorerie d'exploitation et cash-flow libre (la fiche les déclare non calculés) ; Actionnariat : Predica 9,75 M et Ivanhoé Cambridge 11,58 M d'actions, 76,7 M d'actions émises (brochure AG 2025 non relue ; l'AG 2026 donne 74 109 276 actions ayant droit de vote) ; Cession de Crédit Agricole (21,8 M€) et dégradation Deutsche Bank du 2026-12-03 : titres de presse seulement, déjà marqués « à relire » ; Date de confirmation des notes S&P / Moody's (2026-07-09) : note"
+    },
+    {
+     "symbole": "HILS.L",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 4,
+     "note": "Relu : annonce des résultats 2025 (PDF hsgroup.com, 2026-03-11) : CA 868,8 M£, résultat sous-jacent 151,3 (17,4 %), comptable 120,1, BPA 132,2 / 102,7 p, FCF 106,9, dette nette 50,8 / 10,9, EBITDA 183,2, ROIC 26,7 %, 80,3 / 81,2 M d'actions : exacts. Semestriels 2026 (DirectorsTalk, AJ Bell) : 606,7 M$, 102,9, 76,5, 90,6 c : exacts. Point du 2026-11-26 (AJ Bell). Actions 78 397 751 au 2026-07-31 (résumé Investegate, pas le RNS lui-même). Calculs et scénarios refaits : exacts. Signalé sans réécriture : PER comptable sur douze mois : 34,4 avec les BPA 60,2 / 76,3 c au lieu de 34,3 : sous la tolérance, non corrigé. ; Rachats : 76 M£ sur 100 M£ réalisés selon le résumé Investegate du point du 2026-11-26 (non confirmé) : il resterait ≈ 24 M£ et non ≈ 41 M£, soit ≈ 77,8 M d'actions (−0,8 %). ; Southwest Galvanizing (77 M$) porte la dette nette pro forma vers 250 M$ loyers compris, ≈ 1 fois l'EBITDA : le pilier 09 (4) reste défendable. Non relu à la source : Résultat sous-jacent 2025 retraité en dollars (199,7 M$) et taux 1,3199 ; Dette nette 170,9 M$, loyers 69,4 M$, EBITDA et FCF du semestre, part américaine 66 % / 84 % (présentation semestrielle non relue) ; Nombre d'actions de décembre 2026 et avancement des rachats ; Cours du 2026-03-11 (2 260 p)"
+    },
+    {
+     "symbole": "KLR.L",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Relus à la source : communiqué annuel 2025 (keller.com, 2026-03-03) et semestriel 2026 (keller.com, 2026-08-04) — ventes, résultat ajusté et comptable, résultat net, BPA, cash-flow libre, dette nette IFRS 16 et bancaire, trésorerie, loyers, EBITDA douze mois, capitaux propres, segments, carnet : tous exacts. Droits de vote du 2026-11-02 (67 978 742) exacts. Point du 2026-11-12 (Quartr, AJ Bell), journée investisseurs (AJ Bell), conseil du 2026-12-14 confirmés. Tous les calculs refaits concordent. Non relus : rapport annuel 2025, séries 2016-2021, droits de vote de décembre (page lse.co.uk bloquée). Signalé sans réécriture : Scénarios à 5 ans : la dette nette n'est pas déduite (ventes × marge × multiple / actions), alors que les scénarios à 12 mois déduisent 90 M£ ; la passe rapide de la veille la déduisait (5 760 / 4 100 / 1 980 p contre 5 875 / 4 245 / 2 125 p). La hausse de l'espérance à 5 ans (7,6 → 8,5 %/an) vient surtout de ce changement de méthode et des dividendes cumulés, pas d'une information nouvelle : le chg ne le dit pas. ; chg honnête pour l'essentiel (notes déclarées non comparables, six piliers communs inchangés, verdict inchangé), mais il tait deux changements de paramètre : rendement exigé ramené de 9 % à 8 % (conforme à la méthode, croissance implicite ≈ 0 → −1 %/an) et VE/EBIT de milieu de cycle 11,2 (5,5 %) → 11,6 (5,3 %). ; Promotion fondée par la règle mais à la limite : au 2026-12-24, qualité 66 = 2e des 5 notées du maillon (DEME 69, KIE 59, AFRY 57, TRE 51), valorisation 70 à égalité en tête avec DEME et Kier. La note_methode de la fiche rapide archivée se contredit (« pas de promotion proposée » puis « PROMUE »). ; « Pas un piège de haut de cycle » repose sur des séries 2016-2021 et sur la marge de l'I-40, non publiée ; pilier 15 à confiance faible, espérance sous le seuil de 10 %/an : « attendre » cohérent. ; Nombre d'actions : 67,98 M (fin octobre) alors que la tranche de 100 M£ s'est achevée le 2026-11-30 ; le nombre réel est sans doute plus bas d'environ 1 % (estimation, sous la tolérance) ; les multiples sont donc très légèrement prudents. Non relu à la source : Droits de vote après la fin de la tranche de rachat (avis de début décembre 2026 non trouvé ; communiqué du 2026-11-30 : titre seul lisible) ; Rapport annuel 2025 : premier client ≈ 4 %, répartition par débouché, actionnaires, rémunération, échéance du crédit, conversion 108 % ; Séries 2016-2021 (marges, ROCE, BPA 74,8 p, dividendes) et faits 2018-2022 (restructuration"
+    },
+    {
+     "symbole": "NFLX",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Relus à la source : lettre du T3 2026 (ir.netflix.net) et 10-Q du T3 2026 (sec.gov, 0001065280-26-000291 : page de garde 4 106 325 903 actions, dette 15 132 M$ au bilan / 15,3 Md$ au nominal, trésorerie 8 194 M$, capitaux propres, flux, régions, engagements de contenus 25,2 Md$, rachats, indemnité Warner 2,8 Md$ en autres produits, Brésil), lettre du T4 2025 (exercice 2025, T4, flux, 2024, division par 10). Tous les chiffres clés exacts ; tous les calculs refaits concordent (capitalisation, VE, PER, VE/EBIT, FCF, ROIC, scénarios, niveaux). Non relus : lettres T1/T2 2026, prospectus, presse. Signalé sans réécriture : Les droits FIFA 2030-2034 (≈ 3,75 à 4 Md$ selon AP, 2026-12-17) alourdissent les engagements de contenus hors bilan (≈ 19,6 → ≈ 23,5 Md$) et illustrent le risque « coût des droits sportifs » : sans effet sur les ratios calculés, mais les piliers 05, 09 et 12 et le résumé de data/analyses.json n'en parlent pas ; à intégrer à la prochaine mise à jour. ; « Le bénéfice a monté de ≈ 35 % » depuis le plus haut de juin 2025 (champ structurel) : base non précisée et non recalculable (BPA 2026 visé contre 2025 : +41 % publié, +21 % hors indemnité). ; Bénéfice hors indemnité Warner : repose sur un impôt supposé de 21 % (ni la lettre ni le 10-Q du T3 ne donnent l'effet d'impôt) ; la fiche le dit. ; Dette nette : 7 143 M$ dans la fiche (nominal − trésorerie) contre 7 114 M$ publiés par la société (qui déduit aussi 29 M$ de placements à court terme) : écart de 0,4 %, sans effet. Non relu à la source : T1 2026 : bénéfice net de 5 280 M$, 4 298 M d'actions diluées, prix moyen de rachat 94,14 $ (lettre et 10-Q du T1 non relus ; cohérents avec les cumuls de neuf mois) ; Notations A2 / A et émission 5,25 % 2036 (prospectus du 2026-07-20 non relu) ; Marge brute 2025 de 48,5 % ; Chiffres de presse (consensus LSEG, Antenna, licenciements ≈ 1 000, réactions du cours) ; Plus haut 133,91 $ du 2025-06-30 et plus bas 56,73 $ du 2026-11-20 (cours Yahoo du dépôt, non recoupés) ; Page de dépôts EDGAR postérieure au 2026-10-20 non consultable (copie datée d'août) : recherche d'événements faite par la presse seulement"
+    }
+   ],
+   "recurrents": [],
+   "reste": [
+    {
+     "symbole": "ABBN.SW",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "ENR.DE",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "ETN",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "GEV",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "LR.PA",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "NEX.PA",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "PRY.MI",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "SIE.DE",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "SU.PA",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "VRT",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "AMKR",
+     "type": "complète",
+     "date": "2026-12-07"
+    },
+    {
+     "symbole": "AVGO",
+     "type": "complète",
+     "date": "2026-12-07"
+    },
+    {
+     "symbole": "TSM",
+     "type": "complète",
+     "date": "2026-12-07"
+    },
+    {
+     "symbole": "ISRG",
+     "type": "complète",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "ASML.AS",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "CENX",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "FG",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "GOOGL",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "HO.PA",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "INFQ",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "IONQ",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "QBTS",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "QNT",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "QUBT",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "REGN",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "RGTI",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "SBET",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "SNDK",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "WFC",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "AMT",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "BTC-EUR",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "CEG",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "ETH-EUR",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "MSTR",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "SECZ",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "SOL-EUR",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "CMI",
+     "type": "complète",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "COR",
+     "type": "complète",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "IT",
+     "type": "complète",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "MFC",
+     "type": "complète",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "ALNY",
+     "type": "complète",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "INTU",
+     "type": "complète",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "FCFS",
+     "type": "complète",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "FTI",
+     "type": "complète",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "ICG.L",
+     "type": "complète",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "KALMAR.HE",
+     "type": "complète",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "III.L",
+     "type": "complète",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "VAIAS.HE",
+     "type": "complète",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "CTPNV.AS",
+     "type": "complète",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "RMV.L",
+     "type": "complète",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "IHP.L",
+     "type": "complète",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "KKR",
+     "type": "complète",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "BBOX.L",
+     "type": "complète",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "HLN.L",
+     "type": "complète",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "COL.MC",
+     "type": "complète",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "HACK.ST",
+     "type": "complète",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "IREN",
+     "type": "mise à jour",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "ABT",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "BDX",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "BSX",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "EL.PA",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "MDT",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "SHL.DE",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "SYK",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "6702.T",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "AMZN",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "AVA",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "GRMN",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "IBM",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "LMAT",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "VSNT",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "CPT",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "CRUS",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "HWM",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "NPB",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "OXY",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "RDDT",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "TGT",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "XZO",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "CTVA",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "CVNA",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "FTAI",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "GLP",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "HESM",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "NOC",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "PKE",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "RBLX",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "TECK",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "ALLFG.AS",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "BIIB",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "BITTI.HE",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "EMEIS.PA",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "ENT.L",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "MYCR.ST",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "MZTI",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "ODC",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "SPG",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "YUBICO.ST",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "ZEAL.CO",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "AAL.L",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "ALO.PA",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "AMBEA.ST",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "CNA.L",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "EPI-A.ST",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "GSK.L",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "MRL.MC",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "PSON.L",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "TYRES.HE",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "WTRG",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "BE",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "CVSG.L",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "ERO",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "HER.MI",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "JBSS",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "LITE",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "MGEE",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "PLX.PA",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "STOR-B.ST",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "SYENS.BR",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "ATEA.OL",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "BBVA.MC",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "CCC.L",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "ENG.MC",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "ENI.MI",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "IPS.PA",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "MING.OL",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "RATO-B.ST",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "SFER.MI",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "TEF.MC",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "UMI.BR",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "CRE.L",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "DEME.BR",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "DOCS.L",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "FORTUM.HE",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "MAU.PA",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "MRP",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "NK.PA",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "TIETO.HE",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "WALL-B.ST",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "WLY",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "WPP.L",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "CHTR",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "CRWD",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "DLN.L",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "DOM.ST",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "IIIN",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "IP.MI",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "LIGHT.AS",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "QQ.L",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "SAAB-B.ST",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "SHAW.L",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "ANTO.L",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "EL",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "EPRO-B.ST",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "FLOW.AS",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "HEIA.AS",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "HMSO.L",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "PUUILO.HE",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "SBNOR.OL",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "TDG",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "TRP",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "TWEKA.AS",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "WEIR.L",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "ELE.MC",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "EPR.OL",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "GLE.PA",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "RAT.L",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "SYSR.ST",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "TELIA.ST",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "TRE.MC",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "VIG.VI",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "AFRY.ST",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "BALL",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "CHEF",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "DNB.OL",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "GDWN.L",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "HUFV-A.ST",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "MF.PA",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "PLNW.PA",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "QLT.L",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "RLIA.MC",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "SVS.L",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "ABDN.L",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "BALD-B.ST",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "FABG.ST",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "KIE.L",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "PSA",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "SAB.MC",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "SOI.PA",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "SPX.L",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "STB.OL",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "UTG.L",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "VALMT.HE",
+     "type": "rapide",
+     "date": "2026-12-24"
+    },
+    {
+     "symbole": "DEMANT.CO",
+     "type": "rapide",
+     "date": "2026-12-25"
+    },
+    {
+     "symbole": "ENO.MC",
+     "type": "rapide",
+     "date": "2026-12-25"
+    },
+    {
+     "symbole": "ENPH",
+     "type": "rapide",
+     "date": "2026-12-25"
+    },
+    {
+     "symbole": "FGP.L",
+     "type": "rapide",
+     "date": "2026-12-25"
+    },
+    {
+     "symbole": "HUM",
+     "type": "rapide",
+     "date": "2026-12-25"
+    },
+    {
+     "symbole": "OSB.L",
+     "type": "rapide",
+     "date": "2026-12-25"
+    },
+    {
+     "symbole": "SAMPO.HE",
+     "type": "rapide",
+     "date": "2026-12-25"
+    },
+    {
+     "symbole": "SKA-B.ST",
+     "type": "rapide",
+     "date": "2026-12-25"
+    }
+   ],
+   "notes_sur_100": null,
+   "limites": null
   }
  ],
  "statut_fiches": {
