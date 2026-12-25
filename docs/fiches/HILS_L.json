@@ -144,7 +144,7 @@
   [
    "Dette nette",
    "170,9 M$ loyers compris (2026-06-30) ; 103,9 M$ hors loyers ; loyers 69,4 M$",
-   "Présentation semestrielle 2026 (ajustement IFRS 9 de −2,4 M$). 2025-12-31 : 50,8 M£ loyers compris, 10,9 M£ hors loyers. Rachats et cash du 2e semestre non intégrés."
+   "Présentation semestrielle 2026 (ajustement IFRS 9 de −2,4 M$). 2025-12-31 : 50,8 M£ loyers compris, 10,9 M£ hors loyers. Rachats, cash du 2e semestre et acquisition de Southwest Galvanizing (77 M$ en numéraire, annoncée le 2026-11-26) non intégrés : avec ces 77 M$, VE / EBIT sous-jacent ≈ 16,7 avant le résultat apporté."
   ],
   [
    "Valeur d'entreprise",
@@ -285,11 +285,11 @@
   },
   {
    "d": "2026-08-12",
-   "t": "Semestriels (en dollars) : chiffre d'affaires 606,7 M$ (+5 % organique, États-Unis +14 %, Royaume-Uni et Inde −13 %), résultat sous-jacent 102,9 M$ (17,0 %), comptable 76,5 M$, BPA ajusté 90,6 c (+9 %), comptable 59,7 c (−21 %), dette nette 170,9 M$, acompte 25,0 c ; objectif annuel relevé « modestement ». Titre −0,3 % à 3 075 p."
+   "t": "Semestriels (en dollars) : chiffre d'affaires 606,7 M$ (+5 % organique, États-Unis +14 %, Royaume-Uni et Inde −13 %), résultat sous-jacent 102,9 M$ (17,0 %), comptable 76,5 M$, BPA ajusté 90,6 c (+9 %), comptable 59,7 c (−21 %), dette nette 170,9 M$, acompte 25,0 c ; objectif annuel relevé « modestement ». Titre −0,3 % à 3 075 p en matinée (AJ Bell), −4,9 % en clôture à 2 935 p (Yahoo)."
   },
   {
    "d": "2026-11-26",
-   "t": "Point d'activité : +12 % organique sur juillet-octobre, +8 % depuis le début de l'année ; résultat 2026 attendu « modestement » au-dessus du consensus de 216,7 M$ (216-219 M$). Titre +2,7 % à 2 830 p."
+   "t": "Point d'activité : +12 % organique sur juillet-octobre, +8 % depuis le début de l'année ; résultat 2026 attendu « modestement » au-dessus du consensus de 216,7 M$ (216-219 M$) ; rachat de Southwest Galvanizing (Houston) pour 77 M$ en numéraire. Titre +2,7 % à 2 830 p en matinée (AJ Bell), +3,6 % en clôture à 2 855 p (Yahoo)."
   }
  ],
  "dates": [
@@ -381,5 +381,36 @@
   "p": 50,
   "v": 60,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "faits 2026-08-12",
+    "avant": "Titre −0,3 % à 3 075 p.",
+    "apres": "−0,3 % à 3 075 p en matinée (AJ Bell), −4,9 % en clôture à 2 935 p",
+    "source": "docs/charts/HILS_L.json (clôtures Yahoo : 3 085 le 2026-08-11, 2 935 le 2026-08-12) ; AJ Bell 2026-08-12"
+   },
+   {
+    "champ": "faits 2026-11-26",
+    "avant": "Titre +2,7 % à 2 830 p. ; aucune mention de l'acquisition",
+    "apres": "rachat de Southwest Galvanizing (Houston) pour 77 M$ en numéraire ; +2,7 % à 2 830 p en matinée, +3,6 % en clôture à 2 855 p",
+    "source": "AJ Bell 2026-11-26, https://www.ajbell.co.uk/news/articles/hill-smith-says-underlying-operating-profit-beat-analyst-view ; docs/charts/HILS_L.json"
+   },
+   {
+    "champ": "calculs / Dette nette (commentaire)",
+    "avant": "Rachats et cash du 2e semestre non intégrés.",
+    "apres": "ajout : acquisition de 77 M$ non intégrée ; VE / EBIT sous-jacent ≈ 16,7 avec elle (16,4 sans)",
+    "source": "recalcul (3 392 + 77) / 207,1"
+   },
+   {
+    "champ": "BPA comptable du 1er semestre 2026",
+    "avant": "59,7 c (75,5 c un an plus tôt)",
+    "apres": "60,2 c (76,3 c) dans le tableau du communiqué ; 59,7 / 75,5 sont sans doute les BPA dilués",
+    "source": "communiqué semestriel du 2026-08-12 repris par DirectorsTalk"
+   }
+  ],
+  "note": "Relu : annonce des résultats 2025 (PDF hsgroup.com, 2026-03-11) : CA 868,8 M£, résultat sous-jacent 151,3 (17,4 %), comptable 120,1, BPA 132,2 / 102,7 p, FCF 106,9, dette nette 50,8 / 10,9, EBITDA 183,2, ROIC 26,7 %, 80,3 / 81,2 M d'actions : exacts. Semestriels 2026 (DirectorsTalk, AJ Bell) : 606,7 M$, 102,9, 76,5, 90,6 c : exacts. Point du 2026-11-26 (AJ Bell). Actions 78 397 751 au 2026-07-31 (résumé Investegate, pas le RNS lui-même). Calculs et scénarios refaits : exacts. Signalé sans réécriture : PER comptable sur douze mois : 34,4 avec les BPA 60,2 / 76,3 c au lieu de 34,3 : sous la tolérance, non corrigé. ; Rachats : 76 M£ sur 100 M£ réalisés selon le résumé Investegate du point du 2026-11-26 (non confirmé) : il resterait ≈ 24 M£ et non ≈ 41 M£, soit ≈ 77,8 M d'actions (−0,8 %). ; Southwest Galvanizing (77 M$) porte la dette nette pro forma vers 250 M$ loyers compris, ≈ 1 fois l'EBITDA : le pilier 09 (4) reste défendable. Non relu à la source : Résultat sous-jacent 2025 retraité en dollars (199,7 M$) et taux 1,3199 ; Dette nette 170,9 M$, loyers 69,4 M$, EBITDA et FCF du semestre, part américaine 66 % / 84 % (présentation semestrielle non relue) ; Nombre d'actions de décembre 2026 et avancement des rachats ; Cours du 2026-03-11 (2 260 p)"
  }
 }
