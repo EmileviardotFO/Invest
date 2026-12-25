@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-25 07:52 UTC",
+ "genere": "2026-12-25 07:53 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1393,
@@ -2613,9 +2613,9 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 194,
+  "pas encore contrôlée": 193,
   "ok": 9,
-  "corrigé": 40,
+  "corrigé": 41,
   "à revoir": 1
  },
  "a_controler": [
@@ -3556,11 +3556,6 @@
   },
   {
    "symbole": "DEMANT.CO",
-   "date": "2026-12-25",
-   "type": "rapide"
-  },
-  {
-   "symbole": "ENO.MC",
    "date": "2026-12-25",
    "type": "rapide"
   },

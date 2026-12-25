@@ -392,5 +392,18 @@
   "p": 40,
   "v": 50,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "niveaux (écart au record)",
+    "avant": "31,05 € … 26 % sous le record de 41,22 €",
+    "apres": "25 % sous le record (24,7 %), 17 % dividendes détachés (2,98 €) réintégrés",
+    "source": "recalcul : 1 − 31,05/41,22 = 24,7 % ; le −26 % vaut pour 30,50 € le 2026-10-29 (avant détachement), laissé tel quel dans structurel et faits"
+   }
+  ],
+  "note": "Relu à la source : informe de resultados 2025 (grupoelecnor.com, 2026-02-26 : CA 4 387,3, EBITDA 267,8, EBIT 160,0 confirmé, bénéfice 110,7, trésorerie nette avec recours 199,0, 87 M d'actions, investissement net 104,4) ; résultats S1 2026 (CA 1 997,0, EBIT 92,1 / 58,5, 194,0 / −9,6, 2 305 636 actions propres, carnet 3 002,5) ; communiqué 9M 2025 (3 150,2 / 185,4 / 80,8) ; 9M 2026 par Demócrata 2026-10-29 (3 143,2 / 215,8 / 102,9, carnet 2 990,5). Tous les calculs et scénarios refaits : conformes. Identité et maillon cohérents. Signalé sans réécriture : Le PER de 19,8 est comparé à une « médiane propre » de 10,4 (étage 1, six exercices) qui couvre la période avec Enerfín et la plus-value de 2024 : périmètres différents, comparaison fragile ; elle figure dans le verdict et porte la note de valorisation. ; Le dividende extraordinaire de 251,6 M€ est compté sur 87 M d'actions ; hors autodétention la sortie de trésorerie serait plutôt ≈ 245 M€ (effet < 7 M€ sur la dette nette estimée). ; « Reflué de 26 % sans dégradation des comptes » : vrai au 2026-10-29 ; au cours actuel une partie de l'écart au record vient du détachement de 2,98 €. Non relu à la source : EBIT des neuf mois 2026 (non publié dans les sources lues) ; 155 M€ de cession de crédits d'impôt (base du cash-flow libre sous-jacent) ; dividende 2,892 € / 251,6 M€ et date de paiement (CNMV n° 44091 non relue) ; participation de Cantiles XXI 52,759 % ; CA international −13,2 %"
  }
 }
