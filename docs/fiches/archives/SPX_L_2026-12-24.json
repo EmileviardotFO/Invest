@@ -353,5 +353,24 @@
   "p": 50,
   "v": 50,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "piliers[14].pour[0]",
+    "avant": "cours de 10 505 p en décembre 2023, 25 % au-dessus d'aujourd'hui",
+    "apres": "33 % au-dessus d'aujourd'hui (10 505 / 7 900 = 1,33 ; « 25 % sous fin 2023 », écrit ailleurs, reste juste)",
+    "source": "calcul refait sur les cours de la fiche"
+   },
+   {
+    "champ": "calculs.Actions (détail)",
+    "avant": "Nombre exact de droits de vote à relire",
+    "apres": "73 926 048 actions au capital après l'admission en bloc de 100 000 actions le 2026-12-21, soit 73 826 048 avant (73,83 M de la fiche confirmé, écart 0,1 %)",
+    "source": "Spirax Group, RNS « Admission to trading » du 2026-12-21, lu en résumé sur investegate.co.uk/announcement/rns/spirax-group-plc--spx/admission-to-trading/9939370"
+   }
+  ],
+  "note": "Relu dans le rapport semestriel 2026 (RNS du 2026-08-11, PDF directorstalkinterviews.com) : CA 863,8 / 822,2 / 1 702,9 M£, résultat ajusté 171,1 / 158,8 / 339,9, comptable 154,2 / 106,8 / 265,4, RN 97,5 / 62,7 / 163,4, BPA, dette nette 618,2 + loyers 89,3, EBITDA 398,6, conversion 54 % : tous exacts. Actions 73,83 M confirmées (RNS du 2026-12-21, résumé). Calculs refaits (capitalisation, VE, PER, VE/EBIT, FCF, scénarios, niveaux) : exacts. Point d'activité du 2026-11-11 (541,6 M£) non relu. Signalé sans réécriture : Le PER retenu (25,6) repose sur un BPA ajusté qui exclut 34,6 M£ d'amortissement des incorporels acquis et la restructuration ; la fiche le dit et donne le comptable à côté. Non relu à la source : Dette nette hors loyers de 541,6 M£ et levier de 1,3 au 2026-10-31 (point d'activité non relu) ; Cash-flow libre ajusté 2025 de 199,0 M£ (absent du rapport semestriel) ; Nombre d'actions lu sur un résumé du RNS, pas sur le RNS lui-même"
  }
 }
