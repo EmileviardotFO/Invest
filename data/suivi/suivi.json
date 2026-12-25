@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-25 07:53 UTC",
+ "genere": "2026-12-25 07:55 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1393,
@@ -1535,14 +1535,28 @@
   {
    "date": "2026-12-25",
    "fichier": "data/controles/2026-12-25.json",
-   "heure": "07:23 UTC (début) — en cours",
-   "perimetre": "Dernier contrôle enregistré : 2026-12-11. Depuis, 209 fiches n'ont jamais été contrôlées (passes du 2026-12-12 au 2026-12-25, plus les fiches antérieures au double contrôle). Ce passage : balayage automatique des 209 fiches (notes, cohérence entre fichiers, file, sources), puis relecture à la source des fiches des nuits du 2026-12-24 et du 2026-12-25, complètes d'abord. Le reste est listé dans « reste », complètes en tête.",
+   "heure": "07:23 UTC (début) – 08:45 UTC environ",
+   "perimetre": "Dernier contrôle enregistré : 2026-12-11 (aucun fichier de contrôle entre le 12 et le 24 décembre ; le passage du 20 n'a rien écrit). Fenêtre théorique : depuis le 2026-12-11 00 h 00 (heure des Féroé), soit 209 fiches jamais contrôlées. Fait à ce passage : (1) balayage automatique des 209 fiches par script (notes sur 100 = pondérations, note_methode, cohérence avec data/analyses.json, résumés < 1 800 caractères, statut dans la file, sources citées) ; (2) relecture à la source primaire des 27 fiches des nuits du 2026-12-24 et du 2026-12-25 : contrôle complet pour les 4 analyses complètes (NFLX, KLR.L, GFC.PA, BIOMAR.CO), contrôle allégé (identité, calculs, cohérence, 3 chiffres à la source) pour les 23 rapides, par neuf relecteurs indépendants. Les 182 fiches antérieures restent dans « reste », complètes en tête.",
    "bilan": {
-    "corrigé": 6,
-    "ok": 2
+    "corrigé": 14,
+    "ok": 13
    },
-   "taux_erreur": 75.0,
+   "taux_erreur": 51.9,
    "fiches": [
+    {
+     "symbole": "ABDN.L",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Relu : résultats 2025 (RNS 2026-03-03, lse.co.uk) : revenu net 1 276 (1 321), charges 1 012, résultat ajusté 264 (255), ii 155 / Adviser 86 / Investments 64, avant impôt 442, Standard Life +236, restructuration 106, BPA 15,7 et 21,2 p, capital net 239, ajusté 323, dividende 261 (1,24), 218 % / 163 %, encours 556,0. Semestre 2026 (aberdeenplc.com, 2026-07-29) : 643, 492, 151, segments 84 / 41 / 38, avant impôt 276, Standard Life +100 (155), capital net 163. Droits de vote : 1 840 746 934 actions au 2026-11-30, aucune propre. Point Standard Life CONFIRMÉ. Calculs et scénarios exacts. Signalé sans réécriture : « La marge de 35 % vient surtout de la plus-value Standard Life » : vrai au sens où, sans les 236 M£, le résultat reconstitué tombe à ≈ 231 M£ (17 %) ; mais l'écart entre 20,7 % (ajusté) et 34,8 % se décompose en 119 M£ de rendement financier, 59 M£ d'éléments d'ajustement nets (236 − 177) et ≈ 25 M£ de charges financières rajoutées. La plus-value est le premier poste, pas le seul ; Résultat des segments sur douze mois : 168 + 85 + 67 = 320 M£ avec ii à 71 M£ au 1er semestre 2025 (chiffre du communiqué de juillet 2026) ; la fiche écrit 169 sur 324 : parts (52 / 26 / 21 %) inchangées Non relu à la source : BPA du 1er semestre 2025 (ajusté 7,5 p ; comptable 13,5 p) et BPA comptable du 1er semestre 2026 (13,2 p) ; Fonds propres (≈ 5,0 Md£) et incorporels (≈ 1,3 Md£) au 2026-06-30 ; capital 229 % / 177 % ; Encours et flux du 3e trimestre (578,9 Md£ ; −3,3 Md£ sur neuf mois), vente Standard Life du 2026-10-08, rachat et AT1 de décembre ; Montant exact des charges financières 2025 (≈ 25 M£ déduit)"
+    },
+    {
+     "symbole": "BALD-B.ST",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu dans le rapport janvier-septembre 2026 (2026-10-23, mb.cision.com/Main/528/4414152/4335100.pdf) et le communiqué (Inderes) : loyers 10 671, résultat de gestion 3,70 SEK (4,03), 5 936 M SEK et 5,04 SEK sur douze mois, capacité 5,27, actif net 97,03, 1 157 M d'actions en circulation (33 M propres), 1 231,66 M diluées, dette 155 079, nette 144 940, 50,2 %, 37,3 %, 2,4, 13,0, 3,0 %, liquidité 24 935, échéances 4 141 et 23 925, parc 246 060, excédent 10 594 : exacts. Calculs et scénarios refaits : exacts. Bases écrites. Signalé sans réécriture : « 33 M d'actions rachetées depuis fin 2025 » (pilier 04) : 29 M sur neuf mois 2026 plus 4 M au 4e trimestre 2025 ; formulation ambiguë, chiffres justes ; VE sans minoritaires de SATO ni retrait des associées : la fiche le dit ; le VE / EBITDA de 19 est donc une approximation basse de qualité ; Cours 57,76 SEK dit « px de l'étage 1 du 2026-12-23 » alors que eu.json porte aujourd'hui 57,98 SEK (0,4 %, sous la tolérance) Non relu à la source : Part de SATO (58,4 %) et d'Entra (40 %) ; Chiffres 2025 (flux d'exploitation 4 039, résultat attribuable 7 621) non relus dans le rapport annuel ; 7 621 concorde avec l'étage 1 ; Convertible de 2023 (montant, échéance)"
+    },
     {
      "symbole": "BIOMAR.CO",
      "type": "complète",
@@ -1565,11 +1579,46 @@
      "note": "Relu : communiqué du T4 2026 (8-K, pièce 99.1, sec.gov) : CA 4 666,2 M$, exploitation 1 652,6, net 1 484,3, BPA 1,55 $, flux d'exploitation 1 604,5, investissements 337,4 ; communiqué du T1 2027 (8-K du 2026-12-01, copies last10k et finviz) : CA 1 210,9 contre 1 155,0, exploitation 364,4 contre 430,7, net 327,0 contre 403,7, trésorerie 1 478,3 + 773,7, loyers 134,9. Calculs refaits (12 mois, capitalisation, VE, PER 22,9, VE/EBIT 18,2, FCF 3,8 %, ROIC 28,4 %, scénarios) : exacts. 10-Q non lu directement (accès à sec.gov refusé pour ce dépôt). Signalé sans réécriture : Flux d'exploitation du T1 2027 : 372,8 M$ au communiqué, 428,1 M$ au 10-Q (un article et l'étage 1 concordent sur ce second chiffre). La fiche retient le communiqué (FCF 1 123 M$, 3,8 %) ; avec le 10-Q : 1 178 M$, 4,0 %. Déjà dans averifier ; le dépôt fait normalement foi. ; Actions : 901,78 M au 2026-10-31 − 36,78 M rachetées jusqu'au 2026-12-08 = 865,0 M, contre 872,26 M retenues (page de garde, valeur identique à l'étage 1) : écart de 0,8 % non expliqué. ; La VE retire 1 165,8 M$ de rachats postérieurs en gardant le nombre d'actions de la page de garde : cohérent seulement si les deux sont à la même date. Non relu à la source : Page de garde et événements postérieurs du 10-Q T1 2027 (lus via un article et l'étage 1) ; 8-K du 2026-12-18 (prêt de 1 750 M$) ; Unités, ASP, taux de sinistres totaux (conférence du 2026-12-01) ; Amortissements 229,4 M$ (10-K)"
     },
     {
+     "symbole": "DEMANT.CO",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu à la source : annonce des résultats 2025 (via.ritzau.dk, 2026-02-03 : CA 22 971, marge brute 17 371 / 75,6 %, EBIT avant éléments spéciaux 3 960, éléments spéciaux −128, EBIT comptable 3 832, BPA 7,31 / 11,20 / 11,74, cash-flow libre 3 094, dette nette 18 742, levier 3,4) ; rapport intermédiaire 2026 (2 134, 77,1 %, 17 950, 3,0, éléments spéciaux 2026 −400) ; T3 2026 (6 624, +11 %, 4 700-5 000) ; réduction de capital du 2025-04-04 (213 794 663 actions). Base de l'EBIT écrite (avant éléments spéciaux). Calculs et scénarios refaits : conformes. Signalé sans réécriture : PER 2026 estimé (27,8 / 30,9) repose sur une hypothèse de frais financiers de −800 M DKK non publiée : déjà signalé dans la fiche. ; Capitalisation calculée sur les actions de fin 2025 ; les rachats repris le 2026-10-09 ne sont pas déduits (effet probable < 1 %). Non relu à la source : Actions autodétenues au 2025-12-31 (2 896 054) : PDF du rapport annuel illisible ; cohérent avec la moyenne pondérée ESEF (211,35 M) ; amortissements 1 519 et fonds propres 9 919 M DKK ; prix de cession d'EPOS (7 M€) et d'Oticon Medical (600 M DKK) ; cours le plus bas du 2026-02-13 (176,2 DKK)"
+    },
+    {
+     "symbole": "ENO.MC",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 1,
+     "note": "Relu à la source : informe de resultados 2025 (grupoelecnor.com, 2026-02-26 : CA 4 387,3, EBITDA 267,8, EBIT 160,0 confirmé, bénéfice 110,7, trésorerie nette avec recours 199,0, 87 M d'actions, investissement net 104,4) ; résultats S1 2026 (CA 1 997,0, EBIT 92,1 / 58,5, 194,0 / −9,6, 2 305 636 actions propres, carnet 3 002,5) ; communiqué 9M 2025 (3 150,2 / 185,4 / 80,8) ; 9M 2026 par Demócrata 2026-10-29 (3 143,2 / 215,8 / 102,9, carnet 2 990,5). Tous les calculs et scénarios refaits : conformes. Identité et maillon cohérents. Signalé sans réécriture : Le PER de 19,8 est comparé à une « médiane propre » de 10,4 (étage 1, six exercices) qui couvre la période avec Enerfín et la plus-value de 2024 : périmètres différents, comparaison fragile ; elle figure dans le verdict et porte la note de valorisation. ; Le dividende extraordinaire de 251,6 M€ est compté sur 87 M d'actions ; hors autodétention la sortie de trésorerie serait plutôt ≈ 245 M€ (effet < 7 M€ sur la dette nette estimée). ; « Reflué de 26 % sans dégradation des comptes » : vrai au 2026-10-29 ; au cours actuel une partie de l'écart au record vient du détachement de 2,98 €. Non relu à la source : EBIT des neuf mois 2026 (non publié dans les sources lues) ; 155 M€ de cession de crédits d'impôt (base du cash-flow libre sous-jacent) ; dividende 2,892 € / 251,6 M€ et date de paiement (CNMV n° 44091 non relue) ; participation de Cantiles XXI 52,759 % ; CA international −13,2 %"
+    },
+    {
+     "symbole": "ENPH",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 1,
+     "note": "Relu au communiqué du T3 2026 (8-K, pièce 99.1, sec.gov) : chiffre d'affaires 293,3 M$ au trimestre et 868,1 M$ sur neuf mois, résultat d'exploitation GAAP 6,5 M$ (66,2 M$ un an plus tôt, −90 %) et 28,3 M$ sur neuf mois, BPA 0,17 $ (0,41 non-GAAP), cash-flow libre −11,4 et 97,5 M$, trésorerie et placements 931,8 M$ (380,4 + 551,4), dette 573,2 M$ entièrement non courante, rémunération en actions 135,6 M$, safe harbor 85,0 M$, prévision T4 225-255 M$. Actions : moyenne de base du T3 132,22 M, cohérente avec 132,31 M. 10-Q sur sec.gov bloqué. Calculs, scénarios, analyses.json : concordent. Signalé sans réécriture : Convertible 2028 : 575 M$ de principal, 573,2 M$ au bilan, aucune dette courante : cohérent avec le remboursement de la convertible 2026 ; prix de conversion (284,87 $), juste valeur (530,4 M$) et date (2028-03-01) non relus au 10-Q. ; BPA GAAP de neuf mois 0,39 $ au communiqué contre 0,38 $ par somme des trimestres dans la fiche : douze mois 0,67 à 0,68 $, PER 31,6 à 32,0. ; « acces » : « Grande valeur (2,8 Md$) » : c'est une capitalisation moyenne, juste au-dessus du seuil de 2 Md$. ; Médianes du maillon sur 3 sociétés, dont Enphase elle-même : comparaison sans valeur. Non relu à la source : Page de garde du 10-Q : 132 314 277 actions au 2026-10-23 (sec.gov/Archives/edgar/data/1463101/000146310126000102/enph-20260930.htm bloqué) ; Convertible 2028 : prix de conversion, juste valeur, bons de souscription ; Résultat d'exploitation du T4 2025 (22,4 M$) et crédits 45X sur douze mois (215,6 M$) ; Client à 39 % du chiffre d'affaires 2025 ; Disponibilité Trade Republic"
+    },
+    {
      "symbole": "EUROB.AT",
      "type": "rapide",
      "statut": "corrigé",
      "ecarts": 7,
      "note": "Relu (To Vima et Cyprus Mail reprenant le communiqué du 2026-10-29) : bénéfice de neuf mois 1 161 M€, 1 209 ajusté, revenus 2 776, coûts 995 (35,8 %), rentabilité tangible 16,9 %, actif net tangible 2,65 €, CET1 15,5 %, NPE 2,4 % : exacts. Nombre d'actions relu sur eurobank.gr : faux dans la fiche, qui ignorait l'augmentation de capital de 800 M€ et le rachat de Fibank. Changement de nom : annonces de décembre 2025 vues en titres seulement (page Athex bloquée). Site de la société non lu pour les résultats. Signalé sans réécriture : La fiche du 2026-12-25 a manqué deux événements majeurs antérieurs à sa date (Fibank le 2026-11-18, augmentation de capital le 2026-12-09) : une mise à jour complète est justifiée, pas seulement ce correctif. ; Pilier 09 (3,5) : le CET1 visé à la clôture de Fibank est « proche de 14 % », au niveau de la cible, et non 14,3 % ; un passage à 3 se défend. ; Scénarios : BPA 2027 de 0,52 / 0,49 / 0,40 € posés sur 3 580 M d'actions et sans Fibank ; la société annonce ≈ +7 % de BPA après l'opération (presse) : à refaire. ; « changer » : « nouvelle acquisition payée en capital » est déjà survenue. ; Fairfax : 32,67 % daté du 2025-12-23 ; sa part après l'augmentation de capital n'est pas connue. ; CET1 14,3 % pro forma après Eurolife : non retrouvé dans les articles relus. Effet possible sur les notes : Valorisation : PER 11,6 au lieu de 11,1 (maillon 12,3), cours / actif net tangible publié inchangé à 1,75 (≈ 1,68 pro forma, estimation) : la note de 60 reste défendable, la correction seule ne la fait pas passer sous 60. Qualité : si le pilier 09 passait de 3,5 à 3 (CET1 ramené à la cible par Fibank), qualité = 20 × 196 / 56 = 70,0, exactement au seuil ; toute autre baisse la ferait passer sous 70. Ne pas appliquer la promotion de repli avant une mise à jour intégrant Fibank. Non relu à la source : Communiqué de résultats de la société (lu par la presse seulement) ; CET1 pro forma 14,3 % après Eurolife ; prix d'Eurolife (813 M€) ; Bénéfice 2025 ajusté 1 412 M€ ; neuf mois 2025 (1 033 M€ : titre de presse) ; Date d'absorption de la société de tête (2025-12-12) au registre ; Actions propres après le 2026-12-11 ; Effet de Fibank sur le CET1 et le BPA (annonces rapportées par la presse)"
+    },
+    {
+     "symbole": "FABG.ST",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 1,
+     "note": "Relu dans le rapport du 2026-10-21 (PDF Cision) : loyers 2 678 / 2 581 / 3 480, résultat d'exploitation net 1 986 / 1 906 / 2 583, résultat de gestion 1 166 / 1 050 / 1 421, résultat net 1 212 et −348, 314 577 096 actions, NRV 147 / NTA 138 / NDV 121, LTV 43 %, ICR 2,7, dette 34 588, trésorerie 181, lignes 5 950, parc 79 677, taux 2,91 %, 1,3 an, 45 % fixe, 3,0 ans, rendement 4,55 %, flux 1 889 / 882 / 1 744 : tous exacts. Calculs et scénarios refaits : exacts. Bases écrites (résultat de gestion avant impôt, NTA). Non relus : investissements 2025, Moody's, cession Hörnan 1. Signalé sans réécriture : Résultat EPRA de douze mois : la fiche l'estime (4,40 SEK, 16,7 fois) alors qu'il est publié : 4,11 (2025) − 3,03 + 3,33 = 4,41 SEK, 16,6 fois ; écart négligeable, non réécrit ; Cours 73,35 SEK dit « étage 1 du 2026-12-23 » alors que eu.json porte aujourd'hui 73,55 SEK à cette date (0,3 %, sous la tolérance ; pas de fichier de cours pour trancher) Non relu à la source : Investissements dans le parc 2025 et neuf mois 2025 (2 024 et 1 481 M SEK) ; Confirmation Moody's Baa2 du 2026-11-18 ; Cours de clôture du 2026-12-23 à une source de cours"
+    },
+    {
+     "symbole": "FGP.L",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu au rapport semestriel du 2026-11-17 (PDF pdf.dfcfw.com) : chiffre d'affaires ajusté 1 010,7 M£ (exercice 2026 : 1 715,7 ; comptable 4 751,9), EBIT ajusté 110,5 M£ (2026 : 221,5 dont cœur 136,3 et contrats de l'État 85,2), BPA 8,4 p (6,0 + 2,4 ; 2026 : 20,7 = 15,0 + 5,7), dette nette ajustée 186,0 M£, loyers 326,5 / 142,6 M£, cash-flow libre 36,0 M£, 518,1 M d'actions hors auto-détenues et fiducie, moyenne 533,7 M, marge du bus 6,7 %. Tout concorde ; calculs, scénarios, mentions petite capitalisation et Trade Republic, analyses.json : cohérents. Signalé sans réécriture : Pilier 04 : « marge du bus faible et en baisse (7,1 % en 2026 contre 8,9 %, 6,7 % au semestre) » ; à semestre comparable elle remonte (6,1 % au 1er semestre 2026, 6,7 % au 1er semestre 2027) : formulation à nuancer. ; EBIT ajusté 2026 cité à 219,4 M£ (annonce annuelle) et à 221,5 M£ (tableau du semestre) : écart de 1 %, signalé par la fiche pour le BPA (20,3 / 20,7 p) mais pas pour l'EBIT. ; Maillon « transport-logistique » acceptable, mais secteur « electrification » et pairs (chemins de fer de fret) sans rapport : la fiche le dit. Non relu à la source : Droits de vote au 2026-11-30 (529,7 M = 570 695 015 − 41 019 160) : annonce du 2026-12-01 non retrouvée ; capital émis de 570 695 015 confirmé (annonce du 2026-02-02) et ordre de grandeur cohérent avec 518,1 M hors fiducie au 2026-09-26 ; Moyenne pondérée diluée 544,1 M (partie non lue du PDF) ; Disponibilité Trade Republic et ISIN (la fiche dit « à vérifier »)"
     },
     {
      "symbole": "GFC.PA",
@@ -1586,6 +1635,20 @@
      "note": "Relu : annonce des résultats 2025 (PDF hsgroup.com, 2026-03-11) : CA 868,8 M£, résultat sous-jacent 151,3 (17,4 %), comptable 120,1, BPA 132,2 / 102,7 p, FCF 106,9, dette nette 50,8 / 10,9, EBITDA 183,2, ROIC 26,7 %, 80,3 / 81,2 M d'actions : exacts. Semestriels 2026 (DirectorsTalk, AJ Bell) : 606,7 M$, 102,9, 76,5, 90,6 c : exacts. Point du 2026-11-26 (AJ Bell). Actions 78 397 751 au 2026-07-31 (résumé Investegate, pas le RNS lui-même). Calculs et scénarios refaits : exacts. Signalé sans réécriture : PER comptable sur douze mois : 34,4 avec les BPA 60,2 / 76,3 c au lieu de 34,3 : sous la tolérance, non corrigé. ; Rachats : 76 M£ sur 100 M£ réalisés selon le résumé Investegate du point du 2026-11-26 (non confirmé) : il resterait ≈ 24 M£ et non ≈ 41 M£, soit ≈ 77,8 M d'actions (−0,8 %). ; Southwest Galvanizing (77 M$) porte la dette nette pro forma vers 250 M$ loyers compris, ≈ 1 fois l'EBITDA : le pilier 09 (4) reste défendable. Non relu à la source : Résultat sous-jacent 2025 retraité en dollars (199,7 M$) et taux 1,3199 ; Dette nette 170,9 M$, loyers 69,4 M$, EBITDA et FCF du semestre, part américaine 66 % / 84 % (présentation semestrielle non relue) ; Nombre d'actions de décembre 2026 et avancement des rachats ; Cours du 2026-03-11 (2 260 p)"
     },
     {
+     "symbole": "HUM",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu au communiqué du 3e trimestre 2026 (8-K du 2026-11-06, copie last10k 0000049071-26-000064) : recettes 41 155 M$ au trimestre et 121 670 M$ sur neuf mois, résultat avant impôt 216 M$ et 2 763 M$, ratio de sinistres de l'assurance 93,7 %, BPA 1,33 / −0,70 $ ajusté, neuf mois 16,84 / 17,17 $, prévision ≥ 15,09 et ≥ 9,50 $. Prévision de ratio 92,75 % ± 0,25 lue au 8-K du 2026-07-29. Actions : 120,10 M recoupées par l'étage 1 (page de garde XBRL). 10-Q sur sec.gov bloqué (hum-20260930.htm). Calculs, scénarios, analyses.json : concordent. Signalé sans réécriture : Ratio de sinistres 2025 cité à 90,2 % (faits, 2026-02-11) et à 90,4 % (assurance) : deux bases (consolidé / segment) à nommer. ; Fierce Healthcare donne 93,9 % au trimestre et 91,5 % sur neuf mois (base consolidée probable) contre 93,7 % et 91,4 % (assurance) dans la fiche : écart de base, non d'erreur. ; Scénario à 5 ans : 61 $ × 13 = 793 $ (fiche 788 $) et 45 $ × 11,5 = 517,5 $ (fiche 522 $) : arrondis du BPA, écarts < 1 %. ; Confiance « faible » justifiée : objectifs 2027-2028 repris de la presse, présentation officielle non relue. Non relu à la source : Adhérents Medicare Advantage individuels au 2026-09-30 (6 456 900) et groupe (0,73 M) : annexe statistique non lue ; Page de garde du 10-Q (nombre d'actions) et actions émises / auto-détenues : 10-Q inaccessible ; Dette 12 504 M$ (recoupée par l'étage 1), trésorerie de la holding 528 M$, fonds propres 18 825 M$, dette / capitaux 40,9 % ; Ratio de sinistres de l'assurance sur neuf mois (91,4 %) ; Objectifs de la journée investisseurs du 2026-12-10 (≥ 20 $ et ≥ 42 $) ; Disponibilité Trade Republic"
+    },
+    {
+     "symbole": "KIE.L",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Relu : chiffre d'affaires 4 393 M£ (comptable 4,35 Md£), EBIT ajusté 169,8 M£ et comptable 118,7 M£, BPA 23,5 p / 14,1 p, dividende 7,8 p, carnet 11,9 Md£, trésorerie 232,4 M£ et moyenne 10,7 M£, 76 % public, 95 % contrats (AJ Bell / Alliance News 2026-09-15, page « Our year in review » de kier.co.uk, résumé Investegate du RNS). Annonce complète non lue (pages réduites à un résumé). Actions : droits de vote du 2026-12-16 relus. Calculs, scénarios et analyses.json refaits : concordent. Identité et maillon cohérents. Signalé sans réécriture : Nombre d'actions daté du 2025-12-31 alors que les rachats ont porté l'auto-détention de 11,0 à 21,0 M : écart de 1,6 % (≈ 2,3 % fiducie déduite), sous ou au seuil ; laissé tel quel, à actualiser à la prochaine fiche (VE / EBIT passerait de 9,5 à 9,4, rendement du cash-flow libre de 11,3 à 11,5 %). ; Cash-flow libre de 165 M£ repris d'un résumé (Quartr), non confirmé par les sources relues. Non relu à la source : Cash-flow libre 2026 (165 M£) ; Loyers 167,4 M£ et nombre d'actions hors fiducie au 2026-06-30 ; EBITDA ajusté 2026 (estimé dans la fiche) ; HS2 17 % des ventes ; Disponibilité Trade Republic (la fiche dit « à vérifier »)"
+    },
+    {
      "symbole": "KLR.L",
      "type": "complète",
      "statut": "corrigé",
@@ -1598,9 +1661,105 @@
      "statut": "corrigé",
      "ecarts": 2,
      "note": "Relus à la source : lettre du T3 2026 (ir.netflix.net) et 10-Q du T3 2026 (sec.gov, 0001065280-26-000291 : page de garde 4 106 325 903 actions, dette 15 132 M$ au bilan / 15,3 Md$ au nominal, trésorerie 8 194 M$, capitaux propres, flux, régions, engagements de contenus 25,2 Md$, rachats, indemnité Warner 2,8 Md$ en autres produits, Brésil), lettre du T4 2025 (exercice 2025, T4, flux, 2024, division par 10). Tous les chiffres clés exacts ; tous les calculs refaits concordent (capitalisation, VE, PER, VE/EBIT, FCF, ROIC, scénarios, niveaux). Non relus : lettres T1/T2 2026, prospectus, presse. Signalé sans réécriture : Les droits FIFA 2030-2034 (≈ 3,75 à 4 Md$ selon AP, 2026-12-17) alourdissent les engagements de contenus hors bilan (≈ 19,6 → ≈ 23,5 Md$) et illustrent le risque « coût des droits sportifs » : sans effet sur les ratios calculés, mais les piliers 05, 09 et 12 et le résumé de data/analyses.json n'en parlent pas ; à intégrer à la prochaine mise à jour. ; « Le bénéfice a monté de ≈ 35 % » depuis le plus haut de juin 2025 (champ structurel) : base non précisée et non recalculable (BPA 2026 visé contre 2025 : +41 % publié, +21 % hors indemnité). ; Bénéfice hors indemnité Warner : repose sur un impôt supposé de 21 % (ni la lettre ni le 10-Q du T3 ne donnent l'effet d'impôt) ; la fiche le dit. ; Dette nette : 7 143 M$ dans la fiche (nominal − trésorerie) contre 7 114 M$ publiés par la société (qui déduit aussi 29 M$ de placements à court terme) : écart de 0,4 %, sans effet. Non relu à la source : T1 2026 : bénéfice net de 5 280 M$, 4 298 M d'actions diluées, prix moyen de rachat 94,14 $ (lettre et 10-Q du T1 non relus ; cohérents avec les cumuls de neuf mois) ; Notations A2 / A et émission 5,25 % 2036 (prospectus du 2026-07-20 non relu) ; Marge brute 2025 de 48,5 % ; Chiffres de presse (consensus LSEG, Antenna, licenciements ≈ 1 000, réactions du cours) ; Plus haut 133,91 $ du 2025-06-30 et plus bas 56,73 $ du 2026-11-20 (cours Yahoo du dépôt, non recoupés) ; Page de dépôts EDGAR postérieure au 2026-10-20 non consultable (copie datée d'août) : recherche d'événements faite par la presse seulement"
+    },
+    {
+     "symbole": "OSB.L",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu à la source : résultats 2025 (GlobeNewswire 2026-03-05 : marge d'intérêt 679,4 M£, produit total 668,0, avant impôt 382,5, BPA 75,6 p, NIM 228, coût/revenus 40,4 %, ROTE 13,7 %, CET1 15,8 %, dividende 11,2 + 24,1, ANT 579 p) ; rapport annuel 2025 (résultat net 285,7 M£, fonds propres totaux 19,1 %, levier 7,4 %) ; S1 2025 (BPA 37,3 p) ; transcription S1 2026 (187 M£, 223 pb, ROTE 13,3 %, ANT 584 p, 12 pb) ; point à neuf mois (26 423 / 24 987 M£, CET1 15,4 %, −1,2 point Bâle 3.1) ; droits de vote au 2026-11-30 : 335 376 839. Calculs et scénarios refaits : conformes. Signalé sans réécriture : BPA du S1 2026 : 38,5 p dans la fiche, 38,4 p dans la transcription (déjà noté ; BPA 12 mois 76,7-76,8 p, sans effet sur le PER de 6,5). ; CET1 de fin de période : la fiche ne cite que 15,4 % (2026-09-30) ; fin 2025 15,8 %, fin juin 2026 15,2 %. ; Scénario défavorable à 5 ans annoncé « ≈ −1 %/an dividendes compris » : le recalcul donne plutôt ≈ 0 à +1 %/an avec 7 % de dividende ; sans effet sur l'espérance arrondie. Non relu à la source : Prêts en défaut 1 061,7 / 26 032,6 M£ et couverture 7,25 % ; fonds propres 2 296,7, AT1 167,1, incorporels 66,9 M£ (ANT refait) ; LCR 203 % ; offre de rachat des obligations seniors du 2026-11-05 (détail des souches)"
+    },
+    {
+     "symbole": "PSA",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu : communiqué du 3e trimestre (8-K pièce 99.1, sec.gov, 2026-10-26) : FFO core 4,34 $, 12,74 $ sur neuf mois (12,71), 822,8 M$, revenus 1 366,2 M$, BPA 1,69 / 6,92 (6,42), périmètre constant +0,5 %, 92,2 %, guidance 16,90-17,10, 4 764 sites, ratios 3,4 / 4,7 / 6,3. 10-Q : 186 843 449 actions au 2026-10-19 (page de garde), dette 11 992,0 + 200,0, trésorerie 560,4, privilégiées 4 719,9, 3,81 %, flux 2 272,1, NSA. Communiqué 2025 (Business Wire, 2026-02-12) : 16,97 $, BPA 9,01. Calculs et scénarios exacts ; base écrite (FFO core). Signalé sans réécriture : Shurgard comptée à sa valeur comptable (349 M$) dans le rendement implicite ; le 10-Q donne une valeur de marché d'environ 0,91 Md$ au 2026-09-30 : le rendement implicite du parc serait ≈ 5,1 % au lieu de 5,0 % ; « marge directe de 78,4 % » : le communiqué 2025 donne 78,2 % sur l'exercice à périmètre constant (78,5 % en 2024) ; écart sous la tolérance ; Les renvois à l'étage 1 (320,59 $ le 2026-12-21, VE 71 654 M$, VE / EBITDA 26,6, PER 31,5) datent d'un passage antérieur : us.json porte aujourd'hui 325,70 $, 72 609 M$, 26,9 et 32,0 ; EBITDA annualisé sur le 3e trimestre (NSA 70 jours, PS Canada 30 jours) : dit dans la fiche Non relu à la source : Décomposition du NOI du 3e trimestre (768,8 / 152,1 / 68,4 M$) et amortissements hors immobilier (11,8 M$) ; Loyers d'entrée du 3e trimestre (déjà dans « à vérifier ») ; Notes A2 / A, liquidité de 4,1 Md$"
+    },
+    {
+     "symbole": "SAB.MC",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu : BORME-C-2026-4428 (2026-07-28) : 119 749 075 actions annulées, capital de 4 768 462 486 actions. Fin du rachat de 331 M€ : 92 359 698 actions, 4 676 102 788 après annulation (CNMV du 2026-11-23, via Finantres). Neuf mois 2026 (Ara, Vozpópuli, 2026-10-29) : bénéfice 1 376 M€, récurrent 1 096, T3 récurrent 405, marge d'intérêt 2 694, commissions 983, rentabilité 14,2 %, CET1 13,12 %, douteux 2,4 %, acompte 0,07 € = 325 M€ : tous exacts. Communiqué officiel et rapport trimestriel non lus. Calculs et scénarios refaits : exacts. Signalé sans réécriture : Le cours / actif net tangible (1,41 à 1,56) repose sur un actif net tangible ESTIMÉ à partir de la rentabilité publiée : ratio central de la valorisation d'une banque non lu à la source ; la fiche le dit (confiance faible). ; Bénéfice récurrent de douze mois (1 401 M€) : le 4e trimestre 2025 hors TSB (305 M€) est estimé ; PER de 11,4 à ±3 % près. ; « +13 % » du 3e trimestre récurrent : sur le trimestre précédent selon Ara, sur un an selon Vozpópuli ; la fiche ne précise pas la base. ; Vozpópuli cite une rentabilité sur fonds propres tangibles de 15 % (publiée, TSB comprise) à côté des 14,2 % récurrents retenus. Non relu à la source : Actif net tangible par action et exigence de CET1 (SREP) ; Marge brute (produit net bancaire), coûts de 1 797 M€, couverture de 70,1 %, coût du risque de 40 points de base ; Plus-value de TSB (322 M€) et prix de 2 863 M£ ; Bénéfice 2025 de 1 775 M€ lu seulement à l'étage 1 (ESEF) et dans la presse ; Bénéfice récurrent du 4e trimestre 2025"
+    },
+    {
+     "symbole": "SAMPO.HE",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 1,
+     "note": "Relu à la source : résultats 2025 (sampo.com 2026-02-05 : revenus nets 9 078, primes émises 10 738, souscription 1 485, ratio combiné 83,6 %, avant impôt 2 436, net 1 998, BPA 0,74, opérationnel 0,50 / 1 343, NOBA 540, solvabilité 174 %, levier 23,6 %) ; neuf mois 2026 (7 303, 1 221, 83,3 %, 687, BPA 0,26 / 0,41, 175 %, 25,1 %) ; Q&R (118 M€, −253 M€) ; annulation du 2026-11-04 : 2 617 847 806 actions (2 655 674 826 avant). Calculs et scénarios refaits : conformes hors rachats. Signalé sans réécriture : Cours / actif net ≈ 3,4 déduit de l'étage 1 (fonds propres ≈ 8 112 M€ non relus au bilan) : il figure dans le verdict ; à relire au rapport annuel. ; « Environ 5 % de distribution » (thèse) : 4,7 % après correction, arrondi encore acceptable. ; Fait « rachat de 350 M€ (mai-octobre 2026) » : fenêtre du programme ; exécuté du 7 mai au 24 septembre. Effet possible sur les notes : Rendement total pour l'actionnaire ramené de 5,2 % à 4,7 % : argument « pour » du pilier 14 un peu affaibli, note 2,5 et verdict inchangés à mon sens. Espérance à 12 mois (dividende seul) non touchée. Non relu à la source : Fonds propres comptables fin 2025 (cours / actif net, ROE) ; objectifs 2027-2029 du 2026-11-17 ; cession NOBA de décembre 2026 (25,55 M d'actions, 217 M€) ; exécution en janvier 2026 du solde du programme de 150 M€"
+    },
+    {
+     "symbole": "SKA-B.ST",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 2,
+     "note": "Rapport complet du 3e trimestre 2026 lu (PDF Cision, que la fiche disait bloqué) : EBIT segment 2 072 M SEK au trimestre, 5 328 M sur neuf mois (4 260 en 2025), chiffre d'affaires neuf mois 131 894 M, construction 2 282 M au trimestre et 5 217 M sur neuf mois (4 617), BPA 4,14 et 10,82 SEK (9,15), 413 754 578 actions en circulation (419 903 072 émises), trésorerie nette ajustée 11 622 M, carnet 328 332 M. EBIT douze mois 8 309 M, BPA 16,76 : fiche exacte. Chiffres au 30 juin de la fiche justes mais dépassés de 3 à 4 %. Calculs, scénarios, analyses.json : concordent. Signalé sans réécriture : La fiche garde le capital employé de la promotion, les fonds propres et les loyers au 2026-06-30 ou au 2025-12-31 (datés, donc pas faux) alors que le rapport du 3e trimestre les donne au 2026-09-30 : à actualiser à la prochaine fiche (63,4 → 65,1 Md SEK ; verdict « 63 Md » → « 65 Md » ; n.pd_ce de analyses.json). Aucun effet sur les notes. ; EBIT de la construction sur douze mois : 7 694 M SEK avec les chiffres exacts (7 094 − 4 617 + 5 217) contre ≈ 7 718 dans la fiche : −0,3 %. Non relu à la source : Chiffres du rapport annuel 2025 (fonds de roulement −31,7 Md SEK, plus-values latentes 8,8 Md, réserve de liquidité) ; Plus-value de l'I-4 (≈ 0,6 Md SEK, estimée) ; Disponibilité Trade Republic, ISIN"
+    },
+    {
+     "symbole": "SOI.PA",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 1,
+     "note": "Période confirmée : exercice clos le 31 mars, semestre clos le 2026-09-30. Communiqué du 2026-11-18 : ventes 317 / 231 M€, marge brute 33,3 %, EBITDA 103 / 79, résultat courant 35 / 11, net −45 / −67, 35 758 022 actions en moyenne, FCF 236 dont 86 de dépôts, trésorerie 1 243, nette 169, objectifs : exacts. Communiqué annuel du 2026-05-27 (soitec.com) : 592, 16,3 %, 151, −8, −220, FCF 63, capex 135, 562 / 620 / 56, dépréciations 105 dont 41 : exacts. Calculs refaits : exacts. Signalé sans réécriture : Scénarios à 12 mois : les cours annoncés (141, 113, 68 €) supposent une trésorerie nette d'environ 150 M€, non écrite, au lieu de 169 M€ ; avec 169 M€ : 141,7, 113,7 et 69,0 € (moins de 1,5 % d'écart). ; Baisses par division 2025-26 (−43 % mobile, −47 % automobile) : le communiqué lu donne −41 % et −44 % à change et périmètre constants ; les chiffres de la fiche sont sans doute en données publiées, non relus. ; Dépréciation SmartSiC de 46 M€ au semestre : compensée en partie par une reprise de 30 M€ sur le bâtiment de Singapour, non citée dans la fiche. Non relu à la source : Nombre d'actions de fin de période (35 772 015 selon la déclaration AMF du 2026-06-22, non relue ; moyenne pondérée 35 758 022 confirmée) ; Chiffres de l'ORNANE autres que 500 M€, 0,5 %, 2033 et 206,46 € (prime, cours de référence) ; EBITDA 2023-24 (déduit de la marge) ; Part de marché de 95 % (UBS, via la presse)"
+    },
+    {
+     "symbole": "SPX.L",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Relu dans le rapport semestriel 2026 (RNS du 2026-08-11, PDF directorstalkinterviews.com) : CA 863,8 / 822,2 / 1 702,9 M£, résultat ajusté 171,1 / 158,8 / 339,9, comptable 154,2 / 106,8 / 265,4, RN 97,5 / 62,7 / 163,4, BPA, dette nette 618,2 + loyers 89,3, EBITDA 398,6, conversion 54 % : tous exacts. Actions 73,83 M confirmées (RNS du 2026-12-21, résumé). Calculs refaits (capitalisation, VE, PER, VE/EBIT, FCF, scénarios, niveaux) : exacts. Point d'activité du 2026-11-11 (541,6 M£) non relu. Signalé sans réécriture : Le PER retenu (25,6) repose sur un BPA ajusté qui exclut 34,6 M£ d'amortissement des incorporels acquis et la restructuration ; la fiche le dit et donne le comptable à côté. Non relu à la source : Dette nette hors loyers de 541,6 M£ et levier de 1,3 au 2026-10-31 (point d'activité non relu) ; Cash-flow libre ajusté 2025 de 199,0 M£ (absent du rapport semestriel) ; Nombre d'actions lu sur un résumé du RNS, pas sur le RNS lui-même"
+    },
+    {
+     "symbole": "STB.OL",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu : communiqué du T3 2026 (2026-10-21, Inderes) : résultat avant amortissement et impôt 1 517 M NOK, neuf mois 4 669, exploitation 1 162, BPA ajusté 2,54, après impôt 996, solvabilité 200 %, ratio combiné 87 %, 1 633 Md NOK, dividende ≈ 6 NOK, rachats 2 Md NOK : exacts. T4 2025 : 5 695, 3 975, 2,88, 194 %, 5,40 NOK : exacts. Actions : 424 763 636 après annulation (2026-06-02), 11 148 596 en propre (2026-12-18) → 413,6 M : exact. Résultat IFRS 5 018 recoupé par l'étage 1. Calculs et scénarios refaits : exacts. Signalé sans réécriture : Le communiqué du 2026-12-18 dit 2,61 % du capital en propre ; 11 148 596 / 424 763 636 = 2,62 % : écart d'arrondi, sans effet. ; Cours / actif net de 2,65 : capitaux propres du 2026-09-30 (33 223) corrigés de l'hybride et des minoritaires de fin 2025 ; approximation signalée par la fiche. Non relu à la source : BPA IFRS 2025 de 11,69 NOK et BPA ajusté 2025 de 11,25 (absents du communiqué lu ; 5 018 / 429,26 = 11,69 recoupe) ; Capitaux propres de 33 223 M NOK au 2026-09-30, hybride et minoritaires ; Résultat avant amortissement et impôt du T3 2025 (base du −4 %) ; BPA ajustés du T1 (2,10) et du T2 2026 (3,43) ; Détail de la solvabilité de fin 2025 (60 928 / 31 406)"
+    },
+    {
+     "symbole": "UTG.L",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu dans les résultats semestriels du 2026-07-28 (unitegroup.com, communiqué et PDF) : bénéfice ajusté 142,0 M£, 27,1 p (29,5 ; 47,5 en 2025), EPRA 26,1 p, perte −417,7 M£, NTA 865 p (955), 514 055 269 actions, dette nette 2 552 M£ (1 744), dette / EBITDA 8,6 réel et 7,5 pro forma, LTV 36 %, ICR 4,8, coût 4,0 %, 3,6 ans, rachats 165 M£ à 505 p, Empiric conclu le 2026-01-28 (56,5 M d'actions), liquidité 394, flux 83,8. Point du 2026-09-17 : 54 % contre 59 %. Calculs et scénarios exacts. Signalé sans réécriture : Empiric : « ≈ 634 M£ » est la valeur de l'offre d'août 2025 (action Unite vers 730 p) ; à la clôture du 2026-01-28 les 56,5 M d'actions valaient nettement moins. Le résumé de analyses.json l'accole à la date de clôture : à préciser « valeur à l'offre » ; Le verdict retient la dette nette / EBITDA réelle (8,6, cinq mois d'Empiric seulement) ; le chiffre mis en avant par la société est 7,5 pro forma : la fiche donne les deux dans les calculs, le verdict gagnerait à le dire ; Hausse de la dette (1 744 → 2 552 M£) : attribuée au numéraire d'Empiric et aux rachats ; la dette propre d'Empiric reprise n'est pas isolée ; Actions au 2026-06-30 : rachats possibles depuis non déduits Non relu à la source : Contrepartie d'Empiric à la clôture (valeur des actions émises, numéraire, dette reprise) ; Note BBB+ après la hausse de l'endettement ; Texte complet du point du 2026-10-08 (lu par un résumé de presse : 95,6 %, 70 500 lits, LTV 35 %, USAF −4 %, LSAV −3,4 %) ; Actions en circulation à fin décembre 2026"
+    },
+    {
+     "symbole": "VALMT.HE",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Relu : communiqué des neuf mois 2026 (2026-10-28, Inderes) : commandes, ventes 3 920 / 3 720, EBITA comparable 434 / 423, EBITA 376 / 343, résultat 179 / 175, BPA 0,97 et 1,21, carnet 4 470, FCF 251 / 310, 1,78, 47 %, segments : exacts. Communiqué 2025 (2026-02-06, PR Newswire) : 5 197, 620, 534, 279, 1,52, 1,82, 581 : exacts. Rapport du T1 2026 (valmet.com) : 184 237 587 actions, dette nette 888, résultat d'exploitation 2025 = 438 (fiche 439). Calculs et scénarios refaits : exacts. Rapport T3 en PDF inaccessible. Signalé sans réécriture : EBITDA de douze mois estimé à 682 M€ ; la dette publiée et le ratio de 1,78 donnent 676 M€ (0,9 % d'écart, sans effet sur les multiples affichés). ; La dette nette publiée (1 204 M€) n'est pas dite « loyers compris » sur la page ; la définition de Valmet inclut les dettes de location : à confirmer au rapport. Non relu à la source : Trésorerie et fonds propres au 2026-09-30 ; Cash-flow libre 2025 de 476 M€ (étage 1, non publié dans le communiqué) ; Résultat net part du groupe 2025 (279 pour la période, 280 à l'étage 1)"
     }
    ],
-   "recurrents": [],
+   "recurrents": [
+    {
+     "erreur": "Dernier dépôt ou communiqué non lu, événements postérieurs non recherchés (EUROB.AT : rachat de Fibank et augmentation de capital de 800 M€ manqués, nombre d'actions faux ; NFLX : droits FIFA du 2026-12-17 ; HILS.L : rachat de Southwest Galvanizing ; VALMT.HE : rapport du 3e trimestre « non lu », dette estimée alors qu'elle est publiée ; SAMPO.HE : rachat de 150 M€ inventé pour novembre 2026)",
+     "occurrences": 3,
+     "consigne": "TROISIÈME OCCURRENCE — à ajouter aux passes de nuit : « Avant d'écrire, ouvrir la page des communiqués de la société (ou la liste des dépôts SEC) et lister tout ce qui est paru depuis le dernier rapport trimestriel : acquisitions, émissions ou annulations d'actions, rachats, amendes. Le nombre d'actions est celui du dernier avis de droits de vote ou de la dernière page de garde, daté. Écrire dans sources la date du dernier document lu ; un événement cité doit avoir sa source primaire, sinon il va dans averifier. »"
+    },
+    {
+     "erreur": "Mélange de dates ou de bases dans un chiffre (HILS.L : cotations de matinée données pour des clôtures ; SPX.L : « 25 % au-dessus » au lieu de 33 % ; ENO.MC : écart au record calculé à une autre date ; KIE.L : cours dit au-dessus d'un objectif qu'il n'atteint pas ; FABG.ST : 13 points au lieu de 8 ; KLR.L : moyenne de dix ans attribuée à 2016-2022)",
+     "occurrences": 3,
+     "consigne": "TROISIÈME OCCURRENCE — à ajouter : « Tout pourcentage du verdict, des niveaux et des faits est recalculé par script à partir du cours de la fiche et des clôtures de docs/charts ; une variation de cours est toujours une variation de clôture à clôture. »"
+    },
+    {
+     "erreur": "Étage 1 Europe : nombre d'actions = moyenne pondérée de l'exercice, sans les rachats, annulations ou émissions récents (SAB.MC +18 % de capitalisation, OSB.L +17 %, BALD-B.ST +12 %, FGP.L +9 %, KLR.L +5,7 %, STB.OL +3,8 %, HILS.L +3,8 %, BKT.MC +3,5 %) ; marges brutes aberrantes aux États-Unis (CPRT 94,6 %, NFLX 2,1 %) ; dilution faussée par les divisions d'actions (NFLX, SAMPO.HE)",
+     "occurrences": 1,
+     "consigne": "Script à corriger (scripts/fundamentals_eu.py) : préférer le nombre d'actions de fin de période au nombre moyen, et signaler dans « alerte » tout écart de plus de 5 % entre les deux ; retraiter les séries d'actions des divisions (fundamentals_us.py et _eu.py). En attendant, les passes doivent toujours prendre le nombre d'actions à la source (elles l'ont fait)."
+    },
+    {
+     "erreur": "Sites de promotion boursière ou agrégateurs cités en source secondaire (Motley Fool, Zacks, GuruFocus, Seeking Alpha, Stocktwits) dans environ 25 fiches ; Investing.com dans 40",
+     "occurrences": 1,
+     "consigne": "À trancher par Emile : soit les transcriptions de conférences reprises par ces sites sont admises (texte de la société), soit la consigne des passes dit « transcription : site de la société, Quartr ou dépôt 8-K ; jamais Motley Fool, Zacks, GuruFocus, Seeking Alpha, Stocktwits »."
+    },
+    {
+     "erreur": "Base du PER de n.per non homogène (ajusté, opérationnel ou comptable selon les fiches)",
+     "occurrences": 3,
+     "consigne": "Le champ n.per_base est maintenant rempli dans les fiches des deux nuits (progrès) ; reste à l'afficher dans le tableau du site."
+    }
+   ],
    "reste": [
     {
      "symbole": "ABBN.SW",
@@ -2511,105 +2670,10 @@
      "symbole": "SVS.L",
      "type": "rapide",
      "date": "2026-12-23"
-    },
-    {
-     "symbole": "ABDN.L",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "BALD-B.ST",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "FABG.ST",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "KIE.L",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "PSA",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "SAB.MC",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "SOI.PA",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "SPX.L",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "STB.OL",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "UTG.L",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "VALMT.HE",
-     "type": "rapide",
-     "date": "2026-12-24"
-    },
-    {
-     "symbole": "DEMANT.CO",
-     "type": "rapide",
-     "date": "2026-12-25"
-    },
-    {
-     "symbole": "ENO.MC",
-     "type": "rapide",
-     "date": "2026-12-25"
-    },
-    {
-     "symbole": "ENPH",
-     "type": "rapide",
-     "date": "2026-12-25"
-    },
-    {
-     "symbole": "FGP.L",
-     "type": "rapide",
-     "date": "2026-12-25"
-    },
-    {
-     "symbole": "HUM",
-     "type": "rapide",
-     "date": "2026-12-25"
-    },
-    {
-     "symbole": "OSB.L",
-     "type": "rapide",
-     "date": "2026-12-25"
-    },
-    {
-     "symbole": "SAMPO.HE",
-     "type": "rapide",
-     "date": "2026-12-25"
-    },
-    {
-     "symbole": "SKA-B.ST",
-     "type": "rapide",
-     "date": "2026-12-25"
     }
    ],
    "notes_sur_100": null,
-   "limites": null
+   "limites": "Contrôle à la source limité aux 27 fiches des deux dernières nuits : au rythme d'un passage tous les 4 jours (56 fiches nouvelles par intervalle), le retard de 182 fiches ne se résorbe pas. Documents lus par WebFetch (extraits) ; plusieurs pages sec.gov, lse.co.uk et Athex refusées (10-Q de HUM et d'ENPH, droits de vote de KLR.L après le 2026-11-30) : voir « Non relu à la source » dans le champ controle de chaque fiche. Rapprochement avec l'étage 1 fait pour chaque fiche (anomalies ci-dessus). Blocs FICHE du projet claude.ai corrigés pour EUROB.AT, SAMPO.HE et BIOMAR.CO ; non réalignés pour les corrections mineures de NFLX, KLR.L, GFC.PA, VALMT.HE, FABG.ST, ABDN.L, HILS.L, SPX.L, SOI.PA, KIE.L, ENO.MC (à faire au prochain passage). Classement : ENPH reste dans « renouvelables » (avec FSLR et NXT, fabricants d'équipements solaires) ; CPRT : secteur « electrification » de l'étage 1 sans rapport avec le métier (maillon services-entreprises juste), à corriger dans data/classification.json. Rappels toujours ouverts : passe santé du 2026-12-08 non contrôlée ; ORCL « à revoir » ; SIE.DE valorisation 62 contre 59 calculée."
   }
  ],
  "statut_fiches": {
