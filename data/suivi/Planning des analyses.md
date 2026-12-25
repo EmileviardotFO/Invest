@@ -8,57 +8,57 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-24 08:52 UTC.
+Généré le 2026-12-25 01:31 UTC.
 
-**File** : 1172 à faire · 0 en cours · 221 faites (file mise à jour le 2026-12-24).
+**File** : 1165 à faire · 6 en cours · 222 faites (file mise à jour le 2026-12-24).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 25/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : Keller (KLR.L) — construction-ingenierie · Royaume-Uni · source promotion
-- Rapide : FirstGroup (FGP.L) — transport-logistique · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Eurobank (EUROB.AT) — banques · Grèce · source radar
-- Rapide : Hill & Smith (HILS.L) — machines · Royaume-Uni · source radar
-- Rapide : Bankinter (BKT.MC) — banques · Espagne · source radar
-- Rapide : Elecnor (ENO.MC) — construction-ingenierie · Espagne · source radar
-- Rapide : OSB Group (OSB.L) — banques · Royaume-Uni · source radar
+- FirstGroup (FGP.L) — rapide, commencée 2026-12-25T01:14:03Z
+- Eurobank (EUROB.AT) — rapide, commencée 2026-12-25T01:14:03Z
+- Hill & Smith (HILS.L) — rapide, commencée 2026-12-25T01:14:03Z
+- Skanska AB (SKA-B.ST) — rapide, commencée 2026-12-25T01:14:03Z
+- HUMANA INC (HUM) — rapide, commencée 2026-12-25T01:14:03Z
+- Enphase Energy, Inc. (ENPH) — rapide, commencée 2026-12-25T01:14:03Z
+
+## Nuit du 25/12/2026
 
 ### Passe de 04:47
 - **Complète** : NETFLIX INC (NFLX) — medias · États-Unis · source leader
+- Rapide : Bankinter (BKT.MC) — banques · Espagne · source radar
+- Rapide : Elecnor (ENO.MC) — construction-ingenierie · Espagne · source radar
+- Rapide : OSB Group (OSB.L) — banques · Royaume-Uni · source radar
 - Rapide : Clarkson (CKN.L) — transport-logistique · Royaume-Uni · source radar · petite capitalisation
 - Rapide : Hiscox (HSX.L) — assurance · Royaume-Uni · source radar
 - Rapide : Peab (PEAB-B.ST) — construction-ingenierie · Suède · source radar
-- Rapide : UNIVERSAL DISPLAY CORP \PA\ (OLED) — composants-instruments · États-Unis · source radar
-- Rapide : Everus Construction Group, Inc. (ECG) — construction-ingenierie · États-Unis · source radar
-- Rapide : Consolidated Water Co. Ltd. (CWCO) — gaz-eau · États-Unis · source radar · petite capitalisation
 
 ## Nuit du 26/12/2026
 
 ### Passe de 01:13
 - **Complète** : CHEVRON CORP (CVX) — integre-raffinage · États-Unis · source leader
+- Rapide : UNIVERSAL DISPLAY CORP \PA\ (OLED) — composants-instruments · États-Unis · source radar
+- Rapide : Everus Construction Group, Inc. (ECG) — construction-ingenierie · États-Unis · source radar
+- Rapide : Consolidated Water Co. Ltd. (CWCO) — gaz-eau · États-Unis · source radar · petite capitalisation
 - Rapide : BORREGAARD ASA (BRG.OL) — chimie · Norvège · source radar · petite capitalisation
 - Rapide : A2A ENERGIA S.P.A. (A2A.MI) — electricite · Italie · source radar
 - Rapide : HELIOS TOWERS PLC (HTWS.L) — telecoms · Royaume-Uni · source radar · petite capitalisation
-- Rapide : GLOBUS MEDICAL INC (GMED) — materiel-medical · États-Unis · source radar
-- Rapide : Hamilton Insurance Group, Ltd. (HG) — assurance · États-Unis · source radar
-- Rapide : Adeia Inc. (ADEA) — telecoms · États-Unis · source radar · petite capitalisation
 
 ### Passe de 04:47
 - **Complète** : GENERAL ELECTRIC CO (GE) — aeronautique-defense · États-Unis · source leader
+- Rapide : GLOBUS MEDICAL INC (GMED) — materiel-medical · États-Unis · source radar
+- Rapide : Hamilton Insurance Group, Ltd. (HG) — assurance · États-Unis · source radar
+- Rapide : Adeia Inc. (ADEA) — telecoms · États-Unis · source radar · petite capitalisation
 - Rapide : Carmila (CARM.PA) — foncieres · France · source radar
 - Rapide : DISCOVERIE GROUP PLC (DSCV.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Skanska AB (SKA-B.ST) — construction-ingenierie · Suède · source leader
 - Rapide : WEBUILD S.P.A. (WBD.MI) — construction-ingenierie · Italie · source radar
-- Rapide : HUMANA INC (HUM) — assurance-sante · États-Unis · source leader
-- Rapide : FAIR ISAAC CORP (FICO) — logiciels · États-Unis · source radar
 
 ## Nuit du 27/12/2026
 
 ### Passe de 01:13
 - **Complète** : Halma (HLMA.L) — composants-instruments · Royaume-Uni · source leader
-- Rapide : Enphase Energy, Inc. (ENPH) — renouvelables · États-Unis · source leader
+- Rapide : FAIR ISAAC CORP (FICO) — logiciels · États-Unis · source radar
 - Rapide : South Bow Corp (SOBO) — transport-hydrocarbures · États-Unis · source radar
 - Rapide : COPART INC (CPRT) — services-entreprises · États-Unis · source leader
 - Rapide : BEL FUSE INC /NJ (BELFA) — composants-instruments · États-Unis · source radar · petite capitalisation
@@ -153,4 +153,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : NINETY ONE PLC (N91.L) — gestion-actifs · Royaume-Uni · source radar · petite capitalisation
 - Rapide : Otis Worldwide Corp (OTIS) — materiaux-batiment-equip · États-Unis · source leader
 - Rapide : Alliance Laundry Holdings Inc. (ALH) — materiaux-batiment-equip · États-Unis · source radar
+
+## Nuit du 01/01/2027
+
+### Passe de 01:13
+- **Complète** : Shell (SHEL.L) — integre-raffinage · Pays-Bas · source leader
+- Rapide : Ingram Micro Holding Corp (INGM) — distribution-electronique · États-Unis · source leader
+- Rapide : ACADIA PHARMACEUTICALS INC (ACAD) — pharma · États-Unis · source radar
+- Rapide : WILLIS TOWERS WATSON PLC (WTW) — courtiers-assurance · États-Unis · source leader
+- Rapide : SANDRIDGE ENERGY INC (SD) — exploration-production · États-Unis · source radar · petite capitalisation
+- Rapide : REPLY S.P.A. (REY.MI) — services-info · Italie · source leader
+- Rapide : Qt Group Oyj (QTCOM.HE) — logiciels · Finlande · source radar · petite capitalisation
 

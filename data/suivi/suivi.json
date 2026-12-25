@@ -1,54 +1,67 @@
 {
- "genere": "2026-12-24 08:52 UTC",
+ "genere": "2026-12-25 01:31 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1393,
-  "todo": 1172,
-  "en_cours": 0,
-  "fait": 221,
+  "todo": 1165,
+  "en_cours": 6,
+  "fait": 222,
   "maj_file": "2026-12-24"
  },
- "en_cours": [],
+ "en_cours": [
+  {
+   "symbol": "FGP.L",
+   "name": "FirstGroup",
+   "type": "rapide",
+   "started": "2026-12-25T01:14:03Z"
+  },
+  {
+   "symbol": "EUROB.AT",
+   "name": "Eurobank",
+   "type": "rapide",
+   "started": "2026-12-25T01:14:03Z"
+  },
+  {
+   "symbol": "HILS.L",
+   "name": "Hill & Smith",
+   "type": "rapide",
+   "started": "2026-12-25T01:14:03Z"
+  },
+  {
+   "symbol": "SKA-B.ST",
+   "name": "Skanska AB",
+   "type": "rapide",
+   "started": "2026-12-25T01:14:03Z"
+  },
+  {
+   "symbol": "HUM",
+   "name": "HUMANA INC",
+   "type": "rapide",
+   "started": "2026-12-25T01:14:03Z"
+  },
+  {
+   "symbol": "ENPH",
+   "name": "Enphase Energy, Inc.",
+   "type": "rapide",
+   "started": "2026-12-25T01:14:03Z"
+  }
+ ],
  "planning": [
   {
-   "heure_locale": "2026-12-25 01:13",
-   "utc": "2026-12-25 01:13",
+   "heure_locale": "2026-12-25 04:47",
+   "utc": "2026-12-25 04:47",
    "complete": [
     {
-     "symbol": "KLR.L",
-     "name": "Keller",
-     "maillon": "construction-ingenierie",
-     "pays": "Royaume-Uni",
-     "source": "promotion",
-     "priority": 37,
-     "reason": "Promue par la passe rapide du 2026-12-24 (04 h 47) : qualité 66 (2e des 5 du maillon construction-ingénierie, seuil du tiers supérieur 66) et valorisation 70 (seuil 70) ; PER ajusté 12,4, VE/EBIT 8,9, cash-flow libre 9,1 %, trésorerie quasi nette, mais marge record (7,3 %) et I-40 ≈ 27 % du carnet : « piège possible » modéré de haut de cycle à trancher"
+     "symbol": "NFLX",
+     "name": "NETFLIX INC",
+     "maillon": "medias",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 273,
+     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
-    {
-     "symbol": "FGP.L",
-     "name": "FirstGroup",
-     "maillon": "transport-logistique",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 510
-    },
-    {
-     "symbol": "EUROB.AT",
-     "name": "Eurobank",
-     "maillon": "banques",
-     "pays": "Grèce",
-     "source": "radar",
-     "priority": 512
-    },
-    {
-     "symbol": "HILS.L",
-     "name": "Hill & Smith",
-     "maillon": "machines",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 514
-    },
     {
      "symbol": "BKT.MC",
      "name": "Bankinter",
@@ -72,24 +85,7 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 527
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-25 04:47",
-   "utc": "2026-12-25 04:47",
-   "complete": [
-    {
-     "symbol": "NFLX",
-     "name": "NETFLIX INC",
-     "maillon": "medias",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 273,
-     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "CKN.L",
      "name": "Clarkson",
@@ -113,7 +109,24 @@
      "pays": "Suède",
      "source": "radar",
      "priority": 555
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-26 01:13",
+   "utc": "2026-12-26 01:13",
+   "complete": [
+    {
+     "symbol": "CVX",
+     "name": "CHEVRON CORP",
+     "maillon": "integre-raffinage",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 280,
+     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "OLED",
      "name": "UNIVERSAL DISPLAY CORP \\PA\\",
@@ -137,24 +150,7 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 597
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-26 01:13",
-   "utc": "2026-12-26 01:13",
-   "complete": [
-    {
-     "symbol": "CVX",
-     "name": "CHEVRON CORP",
-     "maillon": "integre-raffinage",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 280,
-     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "BRG.OL",
      "name": "BORREGAARD ASA",
@@ -178,7 +174,24 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 610
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-26 04:47",
+   "utc": "2026-12-26 04:47",
+   "complete": [
+    {
+     "symbol": "GE",
+     "name": "GENERAL ELECTRIC CO",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 287,
+     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "GMED",
      "name": "GLOBUS MEDICAL INC",
@@ -202,24 +215,7 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 621
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-26 04:47",
-   "utc": "2026-12-26 04:47",
-   "complete": [
-    {
-     "symbol": "GE",
-     "name": "GENERAL ELECTRIC CO",
-     "maillon": "aeronautique-defense",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 287,
-     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "CARM.PA",
      "name": "Carmila",
@@ -237,36 +233,12 @@
      "priority": 624
     },
     {
-     "symbol": "SKA-B.ST",
-     "name": "Skanska AB",
-     "maillon": "construction-ingenierie",
-     "pays": "Suède",
-     "source": "leader",
-     "priority": 625
-    },
-    {
      "symbol": "WBD.MI",
      "name": "WEBUILD S.P.A.",
      "maillon": "construction-ingenierie",
      "pays": "Italie",
      "source": "radar",
      "priority": 626
-    },
-    {
-     "symbol": "HUM",
-     "name": "HUMANA INC",
-     "maillon": "assurance-sante",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 627
-    },
-    {
-     "symbol": "FICO",
-     "name": "FAIR ISAAC CORP",
-     "maillon": "logiciels",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 635
     }
    ]
   },
@@ -286,12 +258,12 @@
    ],
    "rapide": [
     {
-     "symbol": "ENPH",
-     "name": "Enphase Energy, Inc.",
-     "maillon": "renouvelables",
+     "symbol": "FICO",
+     "name": "FAIR ISAAC CORP",
+     "maillon": "logiciels",
      "pays": "États-Unis",
-     "source": "leader",
-     "priority": 637
+     "source": "radar",
+     "priority": 635
     },
     {
      "symbol": "SOBO",
@@ -919,6 +891,71 @@
      "priority": 780
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-01 01:13",
+   "utc": "2027-01-01 01:13",
+   "complete": [
+    {
+     "symbol": "SHEL.L",
+     "name": "Shell",
+     "maillon": "integre-raffinage",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 553,
+     "reason": "Leader européen du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "INGM",
+     "name": "Ingram Micro Holding Corp",
+     "maillon": "distribution-electronique",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 782
+    },
+    {
+     "symbol": "ACAD",
+     "name": "ACADIA PHARMACEUTICALS INC",
+     "maillon": "pharma",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 783
+    },
+    {
+     "symbol": "WTW",
+     "name": "WILLIS TOWERS WATSON PLC",
+     "maillon": "courtiers-assurance",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 785
+    },
+    {
+     "symbol": "SD",
+     "name": "SANDRIDGE ENERGY INC",
+     "maillon": "exploration-production",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 786
+    },
+    {
+     "symbol": "REY.MI",
+     "name": "REPLY S.P.A.",
+     "maillon": "services-info",
+     "pays": "Italie",
+     "source": "leader",
+     "priority": 795
+    },
+    {
+     "symbol": "QTCOM.HE",
+     "name": "Qt Group Oyj",
+     "maillon": "logiciels",
+     "pays": "Finlande",
+     "source": "radar",
+     "priority": 796
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,16 +964,16 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 35,
+  "complete": 36,
   "rapide": 186
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.9,
+  "rapide": 10.3
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-02",
+  "rapide": "2027-01-06"
  },
  "historique": [
   {
@@ -1050,6 +1087,13 @@
    "rapide": 12,
    "cumul_complete": 35,
    "cumul_rapide": 186
+  },
+  {
+   "date": "2026-12-25",
+   "complete": 1,
+   "rapide": 0,
+   "cumul_complete": 36,
+   "cumul_rapide": 186
   }
  ],
  "secteurs": {
@@ -1064,9 +1108,9 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 31,
-   "todo": 155,
-   "complete_fait": 4
+   "fait": 32,
+   "todo": 151,
+   "complete_fait": 5
   },
   "energie": {
    "fait": 11,
@@ -1075,7 +1119,7 @@
   },
   "finance": {
    "fait": 34,
-   "todo": 122,
+   "todo": 121,
    "complete_fait": 8
   },
   "immobilier": {
@@ -1100,12 +1144,12 @@
   },
   "sante": {
    "fait": 14,
-   "todo": 105,
+   "todo": 104,
    "complete_fait": 2
   },
   "services-publics": {
    "fait": 12,
-   "todo": 63,
+   "todo": 62,
    "complete_fait": 2
   },
   "tech": {
@@ -2474,11 +2518,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "KLR.L",
-   "date": "2026-12-24",
-   "type": "rapide"
-  },
-  {
    "symbole": "PSA",
    "date": "2026-12-24",
    "type": "rapide"
@@ -2512,6 +2551,11 @@
    "symbole": "VALMT.HE",
    "date": "2026-12-24",
    "type": "rapide"
+  },
+  {
+   "symbole": "KLR.L",
+   "date": "2026-12-25",
+   "type": "complète"
   }
  ],
  "revues": [
