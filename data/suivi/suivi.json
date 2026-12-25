@@ -1,54 +1,67 @@
 {
- "genere": "2026-12-25 01:32 UTC",
+ "genere": "2026-12-25 05:09 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1393,
-  "todo": 1165,
-  "en_cours": 0,
-  "fait": 228,
+  "todo": 1158,
+  "en_cours": 6,
+  "fait": 229,
   "maj_file": "2026-12-24"
  },
- "en_cours": [],
+ "en_cours": [
+  {
+   "symbol": "BKT.MC",
+   "name": "Bankinter",
+   "type": "rapide",
+   "started": "2026-12-25T04:50:29Z"
+  },
+  {
+   "symbol": "ENO.MC",
+   "name": "Elecnor",
+   "type": "rapide",
+   "started": "2026-12-25T04:50:29Z"
+  },
+  {
+   "symbol": "OSB.L",
+   "name": "OSB Group",
+   "type": "rapide",
+   "started": "2026-12-25T04:50:29Z"
+  },
+  {
+   "symbol": "CPRT",
+   "name": "COPART INC",
+   "type": "rapide",
+   "started": "2026-12-25T04:50:29Z"
+  },
+  {
+   "symbol": "DEMANT.CO",
+   "name": "DEMANT A/S",
+   "type": "rapide",
+   "started": "2026-12-25T04:50:29Z"
+  },
+  {
+   "symbol": "SAMPO.HE",
+   "name": "Sampo Oyj",
+   "type": "rapide",
+   "started": "2026-12-25T04:50:29Z"
+  }
+ ],
  "planning": [
   {
-   "heure_locale": "2026-12-25 04:47",
-   "utc": "2026-12-25 04:47",
+   "heure_locale": "2026-12-26 01:13",
+   "utc": "2026-12-26 01:13",
    "complete": [
     {
-     "symbol": "NFLX",
-     "name": "NETFLIX INC",
-     "maillon": "medias",
+     "symbol": "CVX",
+     "name": "CHEVRON CORP",
+     "maillon": "integre-raffinage",
      "pays": "États-Unis",
      "source": "leader",
-     "priority": 273,
-     "reason": "Leader du maillon Médias, divertissement, édition, publicité (n° 1 par capitalisation)"
+     "priority": 280,
+     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
-    {
-     "symbol": "BKT.MC",
-     "name": "Bankinter",
-     "maillon": "banques",
-     "pays": "Espagne",
-     "source": "radar",
-     "priority": 515
-    },
-    {
-     "symbol": "ENO.MC",
-     "name": "Elecnor",
-     "maillon": "construction-ingenierie",
-     "pays": "Espagne",
-     "source": "radar",
-     "priority": 526
-    },
-    {
-     "symbol": "OSB.L",
-     "name": "OSB Group",
-     "maillon": "banques",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 527
-    },
     {
      "symbol": "CKN.L",
      "name": "Clarkson",
@@ -72,24 +85,7 @@
      "pays": "Suède",
      "source": "radar",
      "priority": 555
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-26 01:13",
-   "utc": "2026-12-26 01:13",
-   "complete": [
-    {
-     "symbol": "CVX",
-     "name": "CHEVRON CORP",
-     "maillon": "integre-raffinage",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 280,
-     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "OLED",
      "name": "UNIVERSAL DISPLAY CORP \\PA\\",
@@ -113,7 +109,24 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 597
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-26 04:47",
+   "utc": "2026-12-26 04:47",
+   "complete": [
+    {
+     "symbol": "GE",
+     "name": "GENERAL ELECTRIC CO",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 287,
+     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "BRG.OL",
      "name": "BORREGAARD ASA",
@@ -137,24 +150,7 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 610
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-26 04:47",
-   "utc": "2026-12-26 04:47",
-   "complete": [
-    {
-     "symbol": "GE",
-     "name": "GENERAL ELECTRIC CO",
-     "maillon": "aeronautique-defense",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 287,
-     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "GMED",
      "name": "GLOBUS MEDICAL INC",
@@ -178,7 +174,24 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 621
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-27 01:13",
+   "utc": "2026-12-27 01:13",
+   "complete": [
+    {
+     "symbol": "HLMA.L",
+     "name": "Halma",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 301,
+     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "CARM.PA",
      "name": "Carmila",
@@ -202,24 +215,7 @@
      "pays": "Italie",
      "source": "radar",
      "priority": 626
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-27 01:13",
-   "utc": "2026-12-27 01:13",
-   "complete": [
-    {
-     "symbol": "HLMA.L",
-     "name": "Halma",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 301,
-     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "FICO",
      "name": "FAIR ISAAC CORP",
@@ -237,36 +233,12 @@
      "priority": 638
     },
     {
-     "symbol": "CPRT",
-     "name": "COPART INC",
-     "maillon": "services-entreprises",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 639
-    },
-    {
      "symbol": "BELFA",
      "name": "BEL FUSE INC /NJ",
      "maillon": "composants-instruments",
      "pays": "États-Unis",
      "source": "radar",
      "priority": 640
-    },
-    {
-     "symbol": "DEMANT.CO",
-     "name": "DEMANT A/S",
-     "maillon": "materiel-medical",
-     "pays": "Danemark",
-     "source": "leader",
-     "priority": 649
-    },
-    {
-     "symbol": "DYVOX.ST",
-     "name": "Dynavox Group AB",
-     "maillon": "materiel-medical",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 650
     }
    ]
   },
@@ -286,12 +258,12 @@
    ],
    "rapide": [
     {
-     "symbol": "SAMPO.HE",
-     "name": "Sampo Oyj",
-     "maillon": "assurance",
-     "pays": "Finlande",
-     "source": "leader",
-     "priority": 651
+     "symbol": "DYVOX.ST",
+     "name": "Dynavox Group AB",
+     "maillon": "materiel-medical",
+     "pays": "Suède",
+     "source": "radar",
+     "priority": 650
     },
     {
      "symbol": "LRE.L",
@@ -919,6 +891,71 @@
      "priority": 796
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-01 04:47",
+   "utc": "2027-01-01 04:47",
+   "complete": [
+    {
+     "symbol": "STLAP.PA",
+     "name": "Stellantis",
+     "maillon": "automobile",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 556,
+     "reason": "Leader européen du maillon Constructeurs automobiles (n° 2 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "RUI.PA",
+     "name": "RUBIS",
+     "maillon": "transport-hydrocarbures",
+     "pays": "France",
+     "source": "leader",
+     "priority": 797
+    },
+    {
+     "symbol": "FII.PA",
+     "name": "LISI",
+     "maillon": "aeronautique-defense",
+     "pays": "France",
+     "source": "radar",
+     "priority": 798
+    },
+    {
+     "symbol": "KOG.OL",
+     "name": "KONGSBERG GRUPPEN ASA",
+     "maillon": "aeronautique-defense",
+     "pays": "Norvège",
+     "source": "leader",
+     "priority": 799
+    },
+    {
+     "symbol": "COLR.BR",
+     "name": "Colruyt Group",
+     "maillon": "grande-distribution",
+     "pays": "Belgique",
+     "source": "radar",
+     "priority": 800
+    },
+    {
+     "symbol": "GDDY",
+     "name": "GoDaddy Inc.",
+     "maillon": "internet",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 808
+    },
+    {
+     "symbol": "SLM",
+     "name": "SLM Corp",
+     "maillon": "credit-conso",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 809
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,15 +964,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 36,
+  "complete": 37,
   "rapide": 192
  },
  "rythme_7_jours": {
-  "complete": 1.9,
+  "complete": 2.0,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-02",
+  "complete": "2027-01-01",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1053,9 +1090,9 @@
   },
   {
    "date": "2026-12-25",
-   "complete": 1,
+   "complete": 2,
    "rapide": 6,
-   "cumul_complete": 36,
+   "cumul_complete": 37,
    "cumul_rapide": 192
   }
  ],
@@ -1072,7 +1109,7 @@
   },
   "electrification": {
    "fait": 35,
-   "todo": 151,
+   "todo": 149,
    "complete_fait": 5
   },
   "energie": {
@@ -1082,7 +1119,7 @@
   },
   "finance": {
    "fait": 35,
-   "todo": 121,
+   "todo": 118,
    "complete_fait": 8
   },
   "immobilier": {
@@ -1107,7 +1144,7 @@
   },
   "sante": {
    "fait": 15,
-   "todo": 104,
+   "todo": 103,
    "complete_fait": 2
   },
   "services-publics": {
@@ -1121,9 +1158,9 @@
    "complete_fait": 2
   },
   "telecoms-medias": {
-   "fait": 11,
-   "todo": 65,
-   "complete_fait": 0
+   "fait": 12,
+   "todo": 64,
+   "complete_fait": 1
   }
  },
  "controles": [
@@ -1534,7 +1571,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 202,
+  "pas encore contrôlée": 203,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2542,6 +2579,11 @@
   },
   {
    "symbole": "KLR.L",
+   "date": "2026-12-25",
+   "type": "complète"
+  },
+  {
+   "symbole": "NFLX",
    "date": "2026-12-25",
    "type": "complète"
   },
