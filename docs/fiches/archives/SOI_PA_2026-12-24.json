@@ -384,5 +384,18 @@
   "p": 40,
   "v": 50,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "eliminatoires ; calculs.Trésorerie et dette",
+    "avant": "dette brute ≈ 1 074 M€ (déduite : 1 243 − 169)",
+    "apres": "précision ajoutée : dettes financières au bilan 1 015 + 82 = 1 097 M€ (+2,1 %) ; la trésorerie nette publiée de 169 M€ et la VE sont inchangées (définition de la société, hors juste valeur du dérivé incorporé)",
+    "source": "Soitec, communiqué des résultats semestriels 2026-27 du 2026-11-18 (GlobeNewswire via morningstar.com/news/globe-newswire/1001304326), bilan et note 3"
+   }
+  ],
+  "note": "Période confirmée : exercice clos le 31 mars, semestre clos le 2026-09-30. Communiqué du 2026-11-18 : ventes 317 / 231 M€, marge brute 33,3 %, EBITDA 103 / 79, résultat courant 35 / 11, net −45 / −67, 35 758 022 actions en moyenne, FCF 236 dont 86 de dépôts, trésorerie 1 243, nette 169, objectifs : exacts. Communiqué annuel du 2026-05-27 (soitec.com) : 592, 16,3 %, 151, −8, −220, FCF 63, capex 135, 562 / 620 / 56, dépréciations 105 dont 41 : exacts. Calculs refaits : exacts. Signalé sans réécriture : Scénarios à 12 mois : les cours annoncés (141, 113, 68 €) supposent une trésorerie nette d'environ 150 M€, non écrite, au lieu de 169 M€ ; avec 169 M€ : 141,7, 113,7 et 69,0 € (moins de 1,5 % d'écart). ; Baisses par division 2025-26 (−43 % mobile, −47 % automobile) : le communiqué lu donne −41 % et −44 % à change et périmètre constants ; les chiffres de la fiche sont sans doute en données publiées, non relus. ; Dépréciation SmartSiC de 46 M€ au semestre : compensée en partie par une reprise de 30 M€ sur le bâtiment de Singapour, non citée dans la fiche. Non relu à la source : Nombre d'actions de fin de période (35 772 015 selon la déclaration AMF du 2026-06-22, non relue ; moyenne pondérée 35 758 022 confirmée) ; Chiffres de l'ORNANE autres que 500 M€, 0,5 %, 2033 et 206,46 € (prime, cours de référence) ; EBITDA 2023-24 (déduit de la marge) ; Part de marché de 95 % (UBS, via la presse)"
  }
 }
