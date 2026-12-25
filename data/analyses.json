@@ -8764,6 +8764,46 @@
     "chg": "Première fiche.",
     "s": "Passe rapide : qualité 75, potentiel 50, valorisation 60, confiance moyenne. Pas de promotion. Hill & Smith (Londres, FTSE 250), produits d'infrastructure et galvanisation ; 66 % des ventes et 84 % du résultat aux États-Unis (1er semestre 2026), publie en dollars depuis 2026. 2025 : chiffre d'affaires 868,8 M£ (+3 % organique), résultat sous-jacent 151,3 M£ (17,4 %), BPA ajusté 132,2 p, comptable 102,7 p, cash-flow libre 106,9 M£, ROIC publié 26,7 %. 1er semestre 2026 : +5 % organique (États-Unis +14 %, Royaume-Uni et Inde −13 %), résultat 102,9 M$ ; +12 % sur juillet-octobre et résultat 2026 « modestement » au-dessus de 216,7 M$. Dette nette 0,68 fois l'EBITDA, crédit jusqu'en 2029. Le PER 31 du radar est le comptable 2025 : il est en ligne avec la médiane comptable du maillon (30,2) ; la « médiane 20 » est l'historique de la société. À 3 220 p : PER ajusté 22,6 sur douze mois (≈ 21 en 2026, notre estimation), 34,3 comptable ; VE / EBIT sous-jacent 16,4 (23,1 comptable, maillon 20,5) ; cash-flow libre 4,2 % ; dividende 1,7 %. Hausse de 48 % en un an, structurelle (réseaux électriques, centres de données) mais faite pour moitié par le multiple. Espérance ≈ 2 % à 12 mois, 5,7 %/an à 5 ans, asymétrie 0,83. Pas de piège évident. Attendre (repère : 18 fois le bénéfice, ≈ 2 750 p). Hors PEA. Analyse, pas une recommandation."
    }
+  ],
+  "ENPH": [
+   {
+    "d": "2026-12-25",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 01 h 13",
+    "type": "rapide",
+    "cours": 21.46,
+    "verdict": "à surveiller — PIÈGE POSSIBLE : bénéfices en chute (résultat d'exploitation du T3 2026 −90 % sur un an, chiffre d'affaires −28,5 %) et résultat qui n'existe que grâce aux crédits de production 45X (215,6 M$ sur 12 mois contre 50,8 M$ de résultat d'exploitation) et aux ventes « safe harbor » anticipées (29 % du T3). Le PER non-GAAP de 10,5 trompe : il exclut 189 M$ de rémunération en actions. Bilan solide (trésorerie nette 357 M$, convertible 2028 couverte 1,6 fois), mais rien ne prouve encore le retour des volumes après la fin du crédit 25D",
+    "n": {
+     "q": 46,
+     "p": 30,
+     "v": 40,
+     "conf": "moyenne",
+     "per": 32.0,
+     "per_base": "BPA GAAP dilué sur 12 mois au 2026-09-30 (0,67 $) ; 10,5 sur le BPA non-GAAP (2,05 $), ≈ 51 non-GAAP hors crédits 45X",
+     "ev": 48.9,
+     "evk": "EBIT GAAP 12 mois (50,8 M$), crédits 45X compris ; VE avec trésorerie nette de 356,8 M$ (42,8 en déduisant les crédits à encaisser) ; résultat hors crédits négatif",
+     "fcf": 4.8,
+     "cap": 2.65,
+     "amptc_12m": 215.6,
+     "ebit_hors_45x": -164.8,
+     "mb_hors_45x": 28.1,
+     "safe_harbor_part_t3": 29.0,
+     "sbc_ca": 15.6,
+     "tres_nette": 356.8,
+     "conv_2028": 575.0,
+     "piege": true,
+     "petite": false
+    },
+    "pil": {
+     "02": 2.5,
+     "04": 2,
+     "05": 2,
+     "09": 3,
+     "14": 2,
+     "15": 1.5
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 46, potentiel 30, valorisation 40, confiance moyenne. Pas de promotion. PIÈGE POSSIBLE. Enphase Energy (Nasdaq), fabricant de micro-onduleurs, batteries et logiciels pour le solaire résidentiel (classé à tort dans « producteurs et renouvelables »). 12 mois au 2026-09-30 : chiffre d'affaires 1 211 M$ (−48 % depuis 2022), résultat d'exploitation 50,8 M$ dont 215,6 M$ de crédits 45X : −165 M$ hors crédits. T3 2026 : ventes −28,5 %, sell-through américain −35 % après la fin du 25D, ventes safe harbor = 29 % du trimestre, prévision T4 225-255 M$. Marge brute GAAP hors crédits ≈ 28 %. Bilan solide : trésorerie nette 357 M$, convertible 2028 de 575 M$ à 0 % (rendement implicite ≈ 5,9 %, conversion à 284,87 $) couverte 1,6 fois. À 21,46 $ (−70 % sur 52 semaines) : PER 32 GAAP, 10,5 non-GAAP mais ≈ 51 hors crédits ; VE / EBIT 48,9 ; cash-flow libre 4,8 %, fait des ventes de crédits ; rémunération en actions 189 M$ (15,6 % des ventes). Baisse structurelle. Espérance ≈ +1,6 % à 12 mois, −2,5 %/an à 5 ans, asymétrie 1,4. À surveiller. Hors PEA, pas de dividende. Analyse, pas une recommandation."
+   }
   ]
  }
 }
