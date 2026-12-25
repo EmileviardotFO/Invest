@@ -404,5 +404,24 @@
   "p": 60,
   "v": 70,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "piliers[15].contre (objectif des analystes)",
+    "avant": "Cours déjà au-dessus de l'objectif moyen des analystes relevé par Yahoo (374 p)",
+    "apres": "Cours à 11 % seulement sous l'objectif moyen des analystes relevé par Yahoo (374 p)",
+    "source": "docs/charts/KIE_L.json (target 374,0) contre cours 333,0 p : 333 < 374, la phrase était contraire à son propre chiffre"
+   },
+   {
+    "champ": "calculs Actions / Capitalisation",
+    "avant": "438,72 M en circulation au 2025-12-31 (hors auto-détenues et fiducie) ; capitalisation 1 461 M£",
+    "apres": "431,89 M droits de vote au 2026-12-16 (452 875 390 émises − 20 983 111 auto-détenues, avant déduction de la fiducie) ; capitalisation ≈ 1 438 M£ (−1,6 %)",
+    "source": "Kier Group, Total Voting Rights, RNS du 2026-12-16 (investments.halifax.co.uk/research-centre/news-centre/article/?id=36423584&type=rns) ; RNS du 2026-10-30 : 433 553 268 (investegate 9851551)"
+   }
+  ],
+  "note": "Relu : chiffre d'affaires 4 393 M£ (comptable 4,35 Md£), EBIT ajusté 169,8 M£ et comptable 118,7 M£, BPA 23,5 p / 14,1 p, dividende 7,8 p, carnet 11,9 Md£, trésorerie 232,4 M£ et moyenne 10,7 M£, 76 % public, 95 % contrats (AJ Bell / Alliance News 2026-09-15, page « Our year in review » de kier.co.uk, résumé Investegate du RNS). Annonce complète non lue (pages réduites à un résumé). Actions : droits de vote du 2026-12-16 relus. Calculs, scénarios et analyses.json refaits : concordent. Identité et maillon cohérents. Signalé sans réécriture : Nombre d'actions daté du 2025-12-31 alors que les rachats ont porté l'auto-détention de 11,0 à 21,0 M : écart de 1,6 % (≈ 2,3 % fiducie déduite), sous ou au seuil ; laissé tel quel, à actualiser à la prochaine fiche (VE / EBIT passerait de 9,5 à 9,4, rendement du cash-flow libre de 11,3 à 11,5 %). ; Cash-flow libre de 165 M£ repris d'un résumé (Quartr), non confirmé par les sources relues. Non relu à la source : Cash-flow libre 2026 (165 M£) ; Loyers 167,4 M£ et nombre d'actions hors fiducie au 2026-06-30 ; EBITDA ajusté 2026 (estimé dans la fiche) ; HS2 17 % des ventes ; Disponibilité Trade Republic (la fiche dit « à vérifier »)"
  }
 }
