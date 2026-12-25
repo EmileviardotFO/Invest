@@ -8,15 +8,14 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-25 01:31 UTC.
+Généré le 2026-12-25 01:32 UTC.
 
-**File** : 1165 à faire · 6 en cours · 222 faites (file mise à jour le 2026-12-24).
+**File** : 1165 à faire · 5 en cours · 223 faites (file mise à jour le 2026-12-24).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
-- FirstGroup (FGP.L) — rapide, commencée 2026-12-25T01:14:03Z
 - Eurobank (EUROB.AT) — rapide, commencée 2026-12-25T01:14:03Z
 - Hill & Smith (HILS.L) — rapide, commencée 2026-12-25T01:14:03Z
 - Skanska AB (SKA-B.ST) — rapide, commencée 2026-12-25T01:14:03Z
