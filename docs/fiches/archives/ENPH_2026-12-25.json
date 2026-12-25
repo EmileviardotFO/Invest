@@ -391,5 +391,18 @@
   "p": 30,
   "v": 40,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "ok",
+  "ecarts": [
+   {
+    "champ": "maillon (data/queue.json, étage 1)",
+    "avant": "renouvelables (producteurs indépendants et renouvelables, secteur services-publics)",
+    "apres": "équipementier : fabricant de micro-onduleurs et de batteries (SIC 3674) ; à reclasser dans data/classification_overrides.json",
+    "source": "Enphase Energy, communiqué du T3 2026 (sec.gov/Archives/edgar/data/0001463101/000146310126000101/a2026q3exx991pressrelease.htm) ; la fiche le signale déjà"
+   }
+  ],
+  "note": "Relu au communiqué du T3 2026 (8-K, pièce 99.1, sec.gov) : chiffre d'affaires 293,3 M$ au trimestre et 868,1 M$ sur neuf mois, résultat d'exploitation GAAP 6,5 M$ (66,2 M$ un an plus tôt, −90 %) et 28,3 M$ sur neuf mois, BPA 0,17 $ (0,41 non-GAAP), cash-flow libre −11,4 et 97,5 M$, trésorerie et placements 931,8 M$ (380,4 + 551,4), dette 573,2 M$ entièrement non courante, rémunération en actions 135,6 M$, safe harbor 85,0 M$, prévision T4 225-255 M$. Actions : moyenne de base du T3 132,22 M, cohérente avec 132,31 M. 10-Q sur sec.gov bloqué. Calculs, scénarios, analyses.json : concordent. Signalé sans réécriture : Convertible 2028 : 575 M$ de principal, 573,2 M$ au bilan, aucune dette courante : cohérent avec le remboursement de la convertible 2026 ; prix de conversion (284,87 $), juste valeur (530,4 M$) et date (2028-03-01) non relus au 10-Q. ; BPA GAAP de neuf mois 0,39 $ au communiqué contre 0,38 $ par somme des trimestres dans la fiche : douze mois 0,67 à 0,68 $, PER 31,6 à 32,0. ; « acces » : « Grande valeur (2,8 Md$) » : c'est une capitalisation moyenne, juste au-dessus du seuil de 2 Md$. ; Médianes du maillon sur 3 sociétés, dont Enphase elle-même : comparaison sans valeur. Non relu à la source : Page de garde du 10-Q : 132 314 277 actions au 2026-10-23 (sec.gov/Archives/edgar/data/1463101/000146310126000102/enph-20260930.htm bloqué) ; Convertible 2028 : prix de conversion, juste valeur, bons de souscription ; Résultat d'exploitation du T4 2025 (22,4 M$) et crédits 45X sur douze mois (215,6 M$) ; Client à 39 % du chiffre d'affaires 2025 ; Disponibilité Trade Republic"
  }
 }
