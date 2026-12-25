@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 200
-- corrigé : 34
+- pas encore contrôlée : 199
+- corrigé : 35
 - ok : 9
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-25**. Fiches pas encore contrôlées : **200** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-25**. Fiches pas encore contrôlées : **199** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -320,7 +320,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - SPX.L — rapide, analyse du 2026-12-24
 - STB.OL — rapide, analyse du 2026-12-24
 - UTG.L — rapide, analyse du 2026-12-24
-- VALMT.HE — rapide, analyse du 2026-12-24
 - DEMANT.CO — rapide, analyse du 2026-12-25
 - ENO.MC — rapide, analyse du 2026-12-25
 - ENPH — rapide, analyse du 2026-12-25

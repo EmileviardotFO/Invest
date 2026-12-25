@@ -379,5 +379,30 @@
   "p": 60,
   "v": 70,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs.Dette nette au 2026-09-30 ; piliers[09].contre[1] ; averifier ; note_methode",
+    "avant": "≈ 1 210 M€ (estimée, loyers compris ; entre 1 200 et 1 310)",
+    "apres": "1 204 M€ (publiée ; dette brute 1 872 M€)",
+    "source": "Valmet, page « Debt and financing », chiffres au 2026-09-30, valmet.com/investors/financials/financing"
+   },
+   {
+    "champ": "calculs.Valeur d'entreprise et diviseurs",
+    "avant": "≈ 6 498 M€ (6 598 borne haute) ; VE/EBITA publié 11,5",
+    "apres": "6 492 M€ ; VE/EBITA comparable 10,3, VE/EBIT 14,8, VE/EBITDA 9,5 inchangés ; VE/EBITA publié 11,4",
+    "source": "5 288 + 1 204"
+   },
+   {
+    "champ": "piliers[09].pour[1]",
+    "avant": "300 M€ de billets de trésorerie inutilisés ; dette à 3,5 % en moyenne (situation du 2026-03-31, non datée)",
+    "apres": "au 2026-09-30 : 450 M€ de crédit renouvelable non tiré, 119 M€ de billets de trésorerie émis sur 300 M€, taux moyen 3,6 %",
+    "source": "même page valmet.com, au 2026-09-30"
+   }
+  ],
+  "note": "Relu : communiqué des neuf mois 2026 (2026-10-28, Inderes) : commandes, ventes 3 920 / 3 720, EBITA comparable 434 / 423, EBITA 376 / 343, résultat 179 / 175, BPA 0,97 et 1,21, carnet 4 470, FCF 251 / 310, 1,78, 47 %, segments : exacts. Communiqué 2025 (2026-02-06, PR Newswire) : 5 197, 620, 534, 279, 1,52, 1,82, 581 : exacts. Rapport du T1 2026 (valmet.com) : 184 237 587 actions, dette nette 888, résultat d'exploitation 2025 = 438 (fiche 439). Calculs et scénarios refaits : exacts. Rapport T3 en PDF inaccessible. Signalé sans réécriture : EBITDA de douze mois estimé à 682 M€ ; la dette publiée et le ratio de 1,78 donnent 676 M€ (0,9 % d'écart, sans effet sur les multiples affichés). ; La dette nette publiée (1 204 M€) n'est pas dite « loyers compris » sur la page ; la définition de Valmet inclut les dettes de location : à confirmer au rapport. Non relu à la source : Trésorerie et fonds propres au 2026-09-30 ; Cash-flow libre 2025 de 476 M€ (étage 1, non publié dans le communiqué) ; Résultat net part du groupe 2025 (279 pour la période, 280 à l'étage 1)"
  }
 }
