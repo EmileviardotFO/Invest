@@ -483,13 +483,17 @@
   },
   {
    "d": "2026-11-20",
-   "t": "Plus bas de l'année à 56,73 $ (−58 % depuis le plus haut du 2025-06-30) ; rebond à 65,59 $ le 2026-12-24 (cause non identifiée dans une source primaire)."
+   "t": "Plus bas de l'année à 56,73 $ (−58 % depuis le plus haut du 2025-06-30) ; rebond à 65,59 $ le 2026-12-24 (entre-temps : droits de la Coupe du monde, voir 2026-12-17 ; lien de cause non établi)."
+  },
+  {
+   "d": "2026-12-17",
+   "t": "La FIFA attribue à Netflix les droits américains (anglais et espagnol) des Coupes du monde masculines 2030 et 2034 ; montant non publié, 3,75 à 4 Md$ selon AP : engagement de contenus supplémentaire, absent des 25,2 Md$ relevés au 2026-09-30."
   }
  ],
  "dates": [
   {
-   "d": "2027-01-19",
-   "t": "Résultats du T4 2026 et prévision 2027 (date Yahoo, à confirmer)"
+   "d": "2027-01-21",
+   "t": "Résultats du T4 2026 et prévision 2027 (date annoncée par la société, vers 13 h 01 heure du Pacifique)"
   },
   {
    "d": "2027-02",
@@ -563,7 +567,7 @@
   "Données Antenna sur les abonnés américains (contestées par Netflix)",
   "Consensus 2027 (BPA, ventes) : non relevé dans une source primaire",
   "Ancienne fourchette d'objectifs à 2030 citée par la presse (doublement des ventes) : non relue à la source",
-  "Cause du rebond de décembre 2026",
+  "Cause du rebond de décembre 2026 (lien avec les droits de la Coupe du monde non établi) ; montant exact et calendrier de paiement de ces droits (non publiés, 3,75 à 4 Md$ selon AP)",
   "Pages de données SEC (companyfacts XBRL, liste EDGAR) inaccessibles pendant la passe : séries reprises de l'étage 1",
   "Disponibilité Trade Republic"
  ],
@@ -577,6 +581,7 @@
   "Reuters (via WSAU et CTV News, 2026-10-20) : réaction du cours, consensus LSEG, licenciements, changements de direction, données Antenna",
   "Bloomberg Law (2026-02-27) et RTTNews (2026-02-27) : résiliation de l'accord Warner, indemnité de 2,8 Md$, offre Paramount de 111 Md$",
   "TheWrap (2026-07-16) : T2 2026, engagement",
+  "Associated Press (2026-12-17) : droits américains des Coupes du monde 2030 et 2034 attribués par la FIFA ; Netflix, communiqué « Netflix to Announce Fourth Quarter 2026 Financial Results » (ir.netflix.net) : publication le 2027-01-21",
   "docs/charts/NFLX.json (cours Yahoo, actionnaires 13F) ; data/fx.json (BCE, 2026-12-24) ; étage 1 (séries XBRL SEC 2015-2025, médianes du maillon médias, data/sectors.json)"
  ],
  "note_methode": "Analyse complète : 14 piliers notés (02 à 15 ; 01 = contexte, dans « histoire »). Qualité = 0,2 × (4,5×12 + 4×16 + 4×16 + 3,5×8 + 3,5×10 + 4,5×12 + 4,5×12 + 3,5×8 + 3,5×6) = 0,2 × 402 = 80,4, arrondi à 80 ; potentiel = 0,2 × (3,5×30 + 3,5×25 + 4×15 + 3,5×30) = 0,2 × 357,5 = 71,5, arrondi à 72 ; valorisation = 0,2 × (3,5×70 + 4×30) = 0,2 × 365 = 73. Pas de couche sectorielle « médias » dans le projet (methode/secteurs/ ne contient que électrification-énergie, semi-conducteurs, santé, assurance, logiciels-IA, mines-matériaux, agroalimentaire, crypto-actifs, informatique quantique) : méthode générale avec les ajouts propres au streaming — foyers payants (dernier chiffre publié fin 2025, plus de publication trimestrielle depuis 2025) et revenu moyen estimé, part de la publicité, dépenses de trésorerie en contenus contre amortissement, engagements de contenus hors bilan, marge d'exploitation visée par la société, rachats, engagement (heures vues). Bases : résultat publié (Netflix ne publie pas de résultat ajusté), douze mois au 2026-09-30, et bénéfice hors indemnité Warner (impôt supposé de 21 %) ; dette nette au nominal, loyers et contenus hors bilan exclus (montant donné à part). EBITDA = EBIT + amortissement des immobilisations seulement : il ne se compare pas aux EBITDA des médias qui réintègrent l'amortissement des programmes. Actions et BPA sur la base après division par 10 (2025-11-14), y compris les séries de dix ans (la série d'actions de l'étage 1 change d'échelle en 2023, d'où une « dilution » de 112,7 % fausse ; marge brute de 2,1 % de l'étage 1 fausse aussi : 48,5 % en 2025). Exercice = année civile. Pas une petite capitalisation. Première fiche du maillon en analyse complète : les fiches du maillon sont rapides et leurs notes ne se comparent pas. Analyse, pas une recommandation.",
@@ -588,5 +593,24 @@
   "p": 72,
   "v": 73,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "dates[0] (résultats du T4 2026)",
+    "avant": "2027-01-19 (date Yahoo, à confirmer)",
+    "apres": "2027-01-21 (date annoncée par la société)",
+    "source": "Netflix, communiqué « Netflix to Announce Fourth Quarter 2026 Financial Results », décembre 2026, https://s22.q4cdn.com/959853165/files/doc_news/Netflix-to-Announce-Fourth-Quarter-2026-Financial-Results-2026.pdf"
+   },
+   {
+    "champ": "faits / averifier / sources (événement postérieur oublié)",
+    "avant": "rebond de décembre : « cause non identifiée » ; aucun fait après le 2026-11-20",
+    "apres": "fait ajouté au 2026-12-17 : la FIFA attribue à Netflix les droits américains des Coupes du monde masculines 2030 et 2034 (montant non publié, 3,75 à 4 Md$ selon AP), engagement de contenus en plus des 25,2 Md$ du 2026-09-30 ; lien avec le rebond non établi",
+    "source": "Associated Press, 2026-12-17, https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/18/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups"
+   }
+  ],
+  "note": "Relus à la source : lettre du T3 2026 (ir.netflix.net) et 10-Q du T3 2026 (sec.gov, 0001065280-26-000291 : page de garde 4 106 325 903 actions, dette 15 132 M$ au bilan / 15,3 Md$ au nominal, trésorerie 8 194 M$, capitaux propres, flux, régions, engagements de contenus 25,2 Md$, rachats, indemnité Warner 2,8 Md$ en autres produits, Brésil), lettre du T4 2025 (exercice 2025, T4, flux, 2024, division par 10). Tous les chiffres clés exacts ; tous les calculs refaits concordent (capitalisation, VE, PER, VE/EBIT, FCF, ROIC, scénarios, niveaux). Non relus : lettres T1/T2 2026, prospectus, presse. Signalé sans réécriture : Les droits FIFA 2030-2034 (≈ 3,75 à 4 Md$ selon AP, 2026-12-17) alourdissent les engagements de contenus hors bilan (≈ 19,6 → ≈ 23,5 Md$) et illustrent le risque « coût des droits sportifs » : sans effet sur les ratios calculés, mais les piliers 05, 09 et 12 et le résumé de data/analyses.json n'en parlent pas ; à intégrer à la prochaine mise à jour. ; « Le bénéfice a monté de ≈ 35 % » depuis le plus haut de juin 2025 (champ structurel) : base non précisée et non recalculable (BPA 2026 visé contre 2025 : +41 % publié, +21 % hors indemnité). ; Bénéfice hors indemnité Warner : repose sur un impôt supposé de 21 % (ni la lettre ni le 10-Q du T3 ne donnent l'effet d'impôt) ; la fiche le dit. ; Dette nette : 7 143 M$ dans la fiche (nominal − trésorerie) contre 7 114 M$ publiés par la société (qui déduit aussi 29 M$ de placements à court terme) : écart de 0,4 %, sans effet. Non relu à la source : T1 2026 : bénéfice net de 5 280 M$, 4 298 M d'actions diluées, prix moyen de rachat 94,14 $ (lettre et 10-Q du T1 non relus ; cohérents avec les cumuls de neuf mois) ; Notations A2 / A et émission 5,25 % 2036 (prospectus du 2026-07-20 non relu) ; Marge brute 2025 de 48,5 % ; Chiffres de presse (consensus LSEG, Antenna, licenciements ≈ 1 000, réactions du cours) ; Plus haut 133,91 $ du 2025-06-30 et plus bas 56,73 $ du 2026-11-20 (cours Yahoo du dépôt, non recoupés) ; Page de dépôts EDGAR postérieure au 2026-10-20 non consultable (copie datée d'août) : recherche d'événements faite par la presse seulement"
  }
 }
