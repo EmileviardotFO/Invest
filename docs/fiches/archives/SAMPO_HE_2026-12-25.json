@@ -80,7 +80,7 @@
    "note": 2.5,
    "conf": "moyenne",
    "pour": [
-    "Rendement total pour l'actionnaire d'environ 5,2 % (dividende 3,4 % + rachats 2026 de 500 M€, 1,8 %)",
+    "Rendement total pour l'actionnaire d'environ 4,7 % (dividende 3,4 % + rachats 2026 de 350 M€, 1,3 %)",
     "PER opérationnel 2027 d'environ 17,5 si l'objectif de croissance > 9 % est tenu",
     "Prime justifiée en partie par une sinistralité meilleure que celle des pairs"
    ],
@@ -114,7 +114,7 @@
   [
    "Actions",
    "2 617,8 M",
-   "2 617 847 806 actions A et B après l'annulation de 37 827 020 actions le 2026-11-04 (communiqué Sampo). Division 1 pour 5 le 2025-02-12 (2 691,2 M ensuite). Étage 1 : 2 700 M (moyenne pondérée 2025), corrigé. Rachats de 150 M€ en cours depuis novembre 2026."
+   "2 617 847 806 actions A et B après l'annulation de 37 827 020 actions le 2026-11-04 (communiqué Sampo). Division 1 pour 5 le 2025-02-12 (2 691,2 M ensuite). Étage 1 : 2 700 M (moyenne pondérée 2025), corrigé. Pas de programme de rachat en cours relevé : celui de 150 M€ date du 2025-11-05 (clos au plus tard le 2026-01-30), pas de novembre 2026."
   ],
   [
    "Capitalisation",
@@ -188,8 +188,8 @@
   ],
   [
    "Dividende et rachats",
-   "0,36 € (3,4 %) + 500 M€ de rachats en 2026 (1,8 %)",
-   "Rachats : 350 M€ (mai-octobre 2026) + 150 M€ (novembre 2026). Distribution 2025 : (0,36 × 2 691 M + 250) / 1 343 = 91 % du résultat opérationnel. Dividende / BPA opérationnel 2025 : 72 %."
+   "0,36 € (3,4 %) + 350 M€ de rachats en 2026 (1,3 %)",
+   "Rachats : 350 M€ (programme du 2026-05-06, exécuté du 7 mai au 24 septembre 2026, 37 827 020 actions à 9,24 € en moyenne) ; 350 / 27 527 = 1,3 %. Le programme de 150 M€ est celui du 2025-11-05, pas de 2026. Distribution 2025 : (0,36 × 2 691 M + 250) / 1 343 = 91 % du résultat opérationnel. Dividende / BPA opérationnel 2025 : 72 %."
   ],
   [
    "Espérance à 12 mois",
@@ -270,7 +270,7 @@
   },
   {
    "d": "2026-11-04",
-   "t": "Neuf mois : revenus nets 7 303 M€ (+8 %), ratio combiné 83,3 %, BPA opérationnel 0,41 € (+8 %), résultat net 687 M€ (−53 %), solvabilité 175 % ; objectifs 2026 relevés ; dépréciation informatique danoise de 118 M€ ; nouveau rachat de 150 M€."
+   "t": "Neuf mois : revenus nets 7 303 M€ (+8 %), ratio combiné 83,3 %, BPA opérationnel 0,41 € (+8 %), résultat net 687 M€ (−53 %), solvabilité 175 % ; objectifs 2026 relevés ; dépréciation informatique danoise de 118 M€."
   },
   {
    "d": "2026-11-04",
@@ -345,7 +345,7 @@
   "Ratios combinés par segment (Private Nordic, Private UK, Commercial, Industrial)",
   "Définition du résultat « core » à partir de 2027 et passage du résultat opérationnel au « core »",
   "Composition et échéances de la dette financière (levier 25,1 %)",
-  "Montant final des rachats de 150 M€ et nombre d'actions à fin 2026",
+  "Nombre d'actions à fin 2026 et éventuel nouveau programme de rachat (aucun annoncé avec les neuf mois 2026)",
   "Date exacte des résultats 2026",
   "ISIN, éligibilité PEA et disponibilité Trade Republic",
   "Taux de retenue finlandaise applicable et procédure",
@@ -371,5 +371,18 @@
   "p": 60,
   "v": 50,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs « Dividende et rachats », pilier 14, faits 2026-11-04, calculs « Actions », averifier",
+    "avant": "500 M€ de rachats en 2026 (1,8 %) = 350 M€ + 150 M€ « novembre 2026 » ; « nouveau rachat de 150 M€ » le 2026-11-04 ; rendement total ≈ 5,2 %",
+    "apres": "350 M€ de rachats en 2026 (1,3 %) ; rendement total ≈ 4,7 % ; le programme de 150 M€ date du 2025-11-05 (fin au plus tard le 2026-01-30) ; aucun rachat annoncé avec les neuf mois 2026",
+    "source": "Sampo, « launches a buyback programme of EUR 150 million », 2025-11-05 (inderes.fi/en/releases/sampo-launches-a-buyback-programme-of-eur-150-million) ; « completes its share buyback programme », 2026-09-25 (350 M€, 37 827 020 actions à 9,24 €) ; communiqué des neuf mois 2026 du 2026-11-04 (inderes.dk, via.ritzau.dk) sans mention de rachat"
+   }
+  ],
+  "note": "Relu à la source : résultats 2025 (sampo.com 2026-02-05 : revenus nets 9 078, primes émises 10 738, souscription 1 485, ratio combiné 83,6 %, avant impôt 2 436, net 1 998, BPA 0,74, opérationnel 0,50 / 1 343, NOBA 540, solvabilité 174 %, levier 23,6 %) ; neuf mois 2026 (7 303, 1 221, 83,3 %, 687, BPA 0,26 / 0,41, 175 %, 25,1 %) ; Q&R (118 M€, −253 M€) ; annulation du 2026-11-04 : 2 617 847 806 actions (2 655 674 826 avant). Calculs et scénarios refaits : conformes hors rachats. Signalé sans réécriture : Cours / actif net ≈ 3,4 déduit de l'étage 1 (fonds propres ≈ 8 112 M€ non relus au bilan) : il figure dans le verdict ; à relire au rapport annuel. ; « Environ 5 % de distribution » (thèse) : 4,7 % après correction, arrondi encore acceptable. ; Fait « rachat de 350 M€ (mai-octobre 2026) » : fenêtre du programme ; exécuté du 7 mai au 24 septembre. Effet possible sur les notes : Rendement total pour l'actionnaire ramené de 5,2 % à 4,7 % : argument « pour » du pilier 14 un peu affaibli, note 2,5 et verdict inchangés à mon sens. Espérance à 12 mois (dividende seul) non touchée. Non relu à la source : Fonds propres comptables fin 2025 (cours / actif net, ROE) ; objectifs 2027-2029 du 2026-11-17 ; cession NOBA de décembre 2026 (25,55 M d'actions, 217 M€) ; exécution en janvier 2026 du solde du programme de 150 M€"
  }
 }

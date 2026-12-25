@@ -63,12 +63,12 @@
    "conf": "moyenne",
    "pour": [
     "Dette nette / EBITDA de 1,78 et taux d'endettement de 47 % au 2026-09-30, sous l'objectif de 50 %, malgré Severn (environ 410 M€ payés en numéraire)",
-    "Liquidités : 450 M€ de crédit renouvelable et 300 M€ de billets de trésorerie inutilisés ; dette à 3,5 % en moyenne",
+    "Liquidités au 2026-09-30 : 450 M€ de crédit renouvelable non tiré ; programme de billets de trésorerie de 300 M€ dont 119 M€ émis ; dette à 3,6 % en moyenne",
     "Cash-flow libre de 183 M€ au 3e trimestre 2026"
    ],
    "contre": [
     "Dividende de 89 % du résultat 2025 (1,35 €) : peu de marge si les résultats baissent",
-    "Dette nette absolue du 2026-09-30 non relue : estimée entre 1 200 et 1 310 M€",
+    "Dette nette de 1 204 M€ au 2026-09-30 (publiée, page « Debt and financing »), contre 888 M€ au 2026-03-31 : +316 M€ avec Severn ; dette brute de 1 872 M€",
     "Résultat net de neuf mois au niveau de 2025 (179 contre 175 M€) ; frais de l'étude de scission (environ 10 M€ au 4e trimestre)"
    ]
   },
@@ -141,28 +141,28 @@
   ],
   [
    "Dette nette au 2026-09-30",
-   "≈ 1 210 M€ (estimée, loyers compris)",
-   "Non relue au bilan (rapport du 3e trimestre inaccessible). Trois recoupements : 1,78 × 682 = 1 214 ; 47 % × fonds propres estimés de 2 551 (2 406 au 2026-03-31 + 75 + 70) = 1 199 ; flux : 888 (2026-03-31) + 125 + 123 de dividendes + 410 de Severn − 50 − 183 de cash-flow libre = 1 313 (borne haute)."
+   "1 204 M€ (publiée)",
+   "Dette nette portant intérêt publiée par la société (valmet.com, page « Debt and financing », au 2026-09-30 ; relue au double contrôle du 2026-12-25) ; dette brute portant intérêt 1 872 M€, taux d'endettement 47 %, dette nette / EBITDA 1,78 (EBITDA de douze mois implicite : 1 204 / 1,78 = 676 M€, contre 682 estimé). L'estimation initiale de la fiche était de 1 210 M€."
   ],
   [
    "Valeur d'entreprise",
-   "≈ 6 498 M€",
-   "5 288 + 1 210 (6 598 avec la borne haute)."
+   "6 492 M€",
+   "5 288 + 1 204."
   ],
   [
    "VE / EBITA comparable",
-   "10,3 (10,5 avec la borne haute)",
-   "6 498 / 631. Sur EBITA publié : 11,5."
+   "10,3",
+   "6 492 / 631. Sur EBITA publié : 11,4."
   ],
   [
    "VE / EBIT",
    "14,8 sur 2025",
-   "6 498 / 439 (résultat d'exploitation 2025 de l'étage 1, ESEF). Étage 1 : 13,9."
+   "6 492 / 439 (résultat d'exploitation 2025 de l'étage 1, ESEF). Étage 1 : 13,9."
   ],
   [
    "VE / EBITDA",
    "≈ 9,5",
-   "6 498 / 682. Étage 1 : 9,4."
+   "6 492 / 682. Étage 1 : 9,4."
   ],
   [
    "Dette nette / EBITDA",
@@ -351,7 +351,7 @@
   ]
  ],
  "averifier": [
-  "Dette nette, trésorerie et fonds propres au 2026-09-30 (rapport du 3e trimestre inaccessible : dette estimée entre 1 200 et 1 310 M€)",
+  "Trésorerie et fonds propres au 2026-09-30 (rapport du 3e trimestre en PDF inaccessible ; dette nette de 1 204 M€ relue sur valmet.com)",
   "Résultat net part du groupe et cash-flow libre de l'exercice 2025 lus dans le rapport annuel (étage 1 utilisé pour le cash-flow)",
   "Part récurrente au sens strict (services et maintenance des automatismes) : non publiée",
   "Répartition du capital (Solidium et autres) ; ISIN",
@@ -365,12 +365,12 @@
   "Valmet, Interim Review Q1 2026 (PDF, valmet.com, 2026-04-28) : bilan, actions, liquidité, ventes par activité",
   "Valmet, Half Year Financial Review 2026 et communiqué d'information privilégiée sur l'étude de scission (2026-07-24, via PR Newswire)",
   "Valmet, Interim Review January-September 2026 (communiqué, 2026-10-28, via Inderes)",
-  "Valmet, page « Strategic evaluation » et calendrier financier 2027 (valmet.com)",
+  "Valmet, pages « Strategic evaluation », « Debt and financing » (dette nette au 2026-09-30) et calendrier financier 2027 (valmet.com)",
   "Valmet, annonce du rachat de Severn (2025-12-22, via Inderes)",
   "Finwire via Placera (2026-10-28) : comparaison au consensus ; Quartr (résumé du 3e trimestre 2026)",
   "docs/charts/VALMT_HE.json (cours Yahoo) ; étage 1 Europe (rapport ESEF 2025)"
  ],
- "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3,5×16 + 3×16 + 3,5×12) / 56 = 20 × 188 / 56 = 67 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche sectorielle « machines » : méthode générale, avec en plus la part des activités stables (services, automatismes, vannes), le carnet, le rapport commandes / ventes et l'EBITA comparable (indicateur de la société, hors amortissement des actifs acquis et éléments non comparables), noté à côté de l'EBITA publié. Douze mois au 2026-09-30. Le rapport du 3e trimestre en PDF n'a pas pu être lu : la dette nette est estimée par trois recoupements (voir calculs). La « décote » du radar (PER 19 contre 15 en médiane) est en réalité une prime sur sa propre histoire ; la décote n'existe que face au maillon, dont les marges sont plus élevées. Promotion : qualité 67, 5e des 8 sociétés du maillon notées (seuil du tiers supérieur : 72) ; valorisation 70, ex aequo en tête : pas de promotion. Analyse, pas une recommandation.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3,5×16 + 3×16 + 3,5×12) / 56 = 20 × 188 / 56 = 67 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche sectorielle « machines » : méthode générale, avec en plus la part des activités stables (services, automatismes, vannes), le carnet, le rapport commandes / ventes et l'EBITA comparable (indicateur de la société, hors amortissement des actifs acquis et éléments non comparables), noté à côté de l'EBITA publié. Douze mois au 2026-09-30. Le rapport du 3e trimestre en PDF n'a pas pu être lu : la dette nette (1 204 M€) est celle publiée sur la page « Debt and financing » de valmet.com (voir calculs). La « décote » du radar (PER 19 contre 15 en médiane) est en réalité une prime sur sa propre histoire ; la décote n'existe que face au maillon, dont les marges sont plus élevées. Promotion : qualité 67, 5e des 8 sociétés du maillon notées (seuil du tiers supérieur : 72) ; valorisation 70, ex aequo en tête : pas de promotion. Analyse, pas une recommandation.",
  "depuis_la_derniere_fiche": "Première fiche.",
  "date": "2026-12-24",
  "type": "rapide",
