@@ -538,5 +538,48 @@
   "p": 57,
   "v": 67,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "eliminatoires, histoire, pilier 06 (contre), faits 2026-12-18, depuis_la_derniere_fiche : période de l'entente retenue contre BioMar Chile",
+    "avant": "entente de 2003 à 2015",
+    "apres": "2004 à 2015 pour BioMar Chile (2003-2015 = période visée par le procureur) ; sentence TDLC n° 220/2026, rôle C 386-19 ; le procureur demandait 30 000 unités",
+    "source": "BioMar Group, annonce n° 28-2026 du 2026-12-18 (inderes.dk/en/releases/first-instance-ruling-issued-in-proceedings-concerning-biomar-chile-sa) ; Fish Farming Expert 2026-12-22 ; tdlc.cl"
+   },
+   {
+    "champ": "pilier 06 (pour) : citation entre guillemets",
+    "avant": "la rentabilité du troisième trimestre 2026 « n'est pas nécessairement appelée à durer »",
+    "apres": "une partie de l'amélioration « ne devrait pas se maintenir au même niveau » (« part of this improvement is not expected to persist at the same level going forward »)",
+    "source": "BioMar Group, rapport du 3e trimestre 2026, 2026-11-02 (investors.biomar.com/files/documents/biomar-group-q3-2026-interim-report.pdf)"
+   },
+   {
+    "champ": "calculs : dette nette au 2026-09-30",
+    "avant": "≈ 2 407 M DKK (1,37 × 1 757)",
+    "apres": "2 400 M DKK publié (écart 0,3 %, VE 15 029 au lieu de 15 036, multiples inchangés)",
+    "source": "rapport du 3e trimestre 2026"
+   },
+   {
+    "champ": "calculs : fonds propres au 2026-09-30 (ROIC)",
+    "avant": "≈ 3 255 M DKK estimé",
+    "apres": "3 299 M DKK publié (écart 1,3 % ; ROIC 18,1 % au lieu de 18,2 %)",
+    "source": "rapport du 3e trimestre 2026"
+   },
+   {
+    "champ": "calculs : cash-flow libre de douze mois (hypothèses)",
+    "avant": "investissements ≈ 450 (objectif) et loyers ≈ 130 « (128 en 2024) » : 906 M DKK, 7,2 %",
+    "apres": "publié : achats d'immobilisations corporelles 227 sur neuf mois 2026 (190 en 2025), soit 297 sur douze mois ; remboursements de loyers 128 sur neuf mois 2026 (107), donc environ 165-170 sur douze mois. Réel ≈ 1 000 M DKK (≈ 8,0 %) ; le chiffre de la fiche est une estimation prudente, les deux écarts se compensent en partie",
+    "source": "rapport du 3e trimestre 2026"
+   },
+   {
+    "champ": "cours",
+    "avant": "126,0 DKK « clôture du 2026-12-23 (étage 1) »",
+    "apres": "eu.json donne aujourd'hui 126,5 au 2026-12-23 (écart 0,4 %) ; Yahoo inaccessible",
+    "source": "data/fundamentals/eu.json"
+   }
+  ],
+  "note": "Relu à la source : rapport T3 2026 (2026-11-02, PDF investors.biomar.com : CA, volumes, EBITDA, EBIT, bénéfice, BPA, flux, dette 2 400, fonds propres, actions, objectifs), rapport S1 2026 (biomar.com : dette, crédit 3 500, loyers 453, 231 481 actions propres), prospectus (2025 : 16 534 / 1 516,9 / 1 132 / 755, PwC, 67,5 % saumon), rapport annuel 2025 de Schouw (dette nette 1 833), annonces n° 17, 26 et 28-2026, résultat de l'offre. Tous les chiffres clés concordent. 73,8 % recalculé (74 186 733 / 100 463 000). Non lu : fin du prospectus, rapport annuel 2025 de BioMar, cours Yahoo. Signalé sans réécriture : Pilier 04 (contre) laissé tel quel : « entente entre fabricants de 2003 à 2015 » décrit la procédure dans son ensemble ; la période retenue pour Skretting n'a pas été relue. ; Cash-flow libre : la fiche prend l'objectif d'investissement (450) au lieu du réalisé (≈ 300 sur douze mois) et sous-estime les loyers (≈ 165-170 contre 130) ; le rendement réel de douze mois est plutôt de 8 % que de 7,2 %. Choix prudent défendable, mais la mention « 128 en 2024 » pour les loyers n'est pas vérifiée (128 est aussi le montant de neuf mois 2026). ; Maillon « agriculture » de la file : le métier réel (aliments aquacoles) n'a pas de comparable dans ce maillon ; la fiche le dit, la comparaison de l'étage 1 n'est pas parlante. ; Fin de conservation au 2027-05-27 : suppose un départ au règlement (2026-06-01) ; si elle court du premier jour de cotation (2026-05-28), c'est le 2027-05-23. Sans effet. ; Dette nette de la société : 3 203 de dette − 598 de trésorerie = 2 605 au 2026-09-30 contre 2 400 publié ; la société retranche d'autres actifs portant intérêt (≈ 205). La VE de la fiche suit la définition de la société. Non relu à la source : Cours de clôture du 2026-12-23 (126,0 ou 126,5) : Yahoo inaccessible ; Chiffres tirés de la fin du prospectus (plus de 80 % du volume avec répercussion, top 10 = 57,3 % / 88,0 %, rétention 94 %, parts de marché, AQ1, EBIT par tonne 697) : seul le début du document a été lu ; Séries 2020-2023 (CA 11 649, EBIT 642, EBIT par tonne) et dette nette / EBITDA 2022 de 2,47 : rapport annuel 2024 non relu ; Volumes 2025 par segment (941 / 367 / 253 kt), dividende de 350 M DKK en 2024, prix de 451 M DKK pour l'Équateur ; Date de départ de la conservation de 360 jours ; délai de dix jours ouvrés pour le recours devant la Cour suprême ; montant en dollars de l'amende (≈ 17 M$ selon la presse) ; PDF hébergés par Inderes (storage.googleapis.com) : accès"
  }
 }
