@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 191
+- pas encore contrôlée : 190
 - corrigé : 41
-- ok : 11
+- ok : 12
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-25**. Fiches pas encore contrôlées : **191** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-25**. Fiches pas encore contrôlées : **190** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -310,7 +310,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - QLT.L — rapide, analyse du 2026-12-23
 - RLIA.MC — rapide, analyse du 2026-12-23
 - SVS.L — rapide, analyse du 2026-12-23
-- BALD-B.ST — rapide, analyse du 2026-12-24
 - PSA — rapide, analyse du 2026-12-24
 - UTG.L — rapide, analyse du 2026-12-24
 - DEMANT.CO — rapide, analyse du 2026-12-25
