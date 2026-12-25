@@ -130,9 +130,9 @@
    "ii +9,3 ; Adviser −2,0 ; Investments −10,4 (dont Insurance Partners −3,3) ; éliminations −0,2. Troisième trimestre : −0,3 Md£ (ii +2,5)."
   ],
   [
-   "Marge sur encours",
+   "Marge sur encours (segment Investments)",
    "19,2 pb en 2025 (21,3 en 2024)",
-   "Publiée (revenu net / encours moyens). Premier semestre 2026 : Investments 18,5 (19,9), Adviser 25,3 (27,4), Insurance Partners 6,4 (7,8)."
+   "Publiée pour Investments, pas pour le groupe (revenu net / encours moyens ; dont I&RW 28,0 et Insurance Partners 7,4). Premier semestre 2026 : Investments 18,5 (19,9), Adviser 25,3 (27,4), Insurance Partners 6,4 (7,8)."
   ],
   [
    "Revenu net de douze mois",
@@ -147,7 +147,7 @@
   [
    "Marge du radar (35 %) expliquée",
    "exceptionnelle pour l'essentiel",
-   "Étage 1 : résultat d'exploitation reconstitué = avant impôt + charges − produits financiers ≈ 0,348 × 1 341 = 467 M£. Il contient la hausse de valeur de la participation Standard Life (+236 M£ en 2025) et le solde des éléments d'ajustement (+59 M£ net). Hors ces éléments, la marge ajustée passe de 19,3 à 20,7 % : la part opérationnelle de l'élargissement est d'environ 1,5 point (3 points de plus au premier semestre 2026, réductions de coûts)."
+   "Étage 1 : résultat d'exploitation reconstitué = avant impôt + charges − produits financiers ≈ 0,348 × 1 341 = 467 M£. Il contient le résultat d'exploitation ajusté (264 M£), le rendement financier ajusté (119 M£) et des éléments d'ajustement nets de +59 M£, eux-mêmes faits de la hausse de valeur de la participation Standard Life (+236 M£ en 2025) moins 106 M£ de restructuration et d'autres charges (264 + 119 + 59 = 442 M£ avant impôt), plus environ 25 M£ de charges financières rajoutées ; sans la plus-value Standard Life, il tomberait à environ 231 M£, soit 17 % du chiffre d'affaires. Hors ces éléments, la marge ajustée passe de 19,3 à 20,7 % : la part opérationnelle de l'élargissement est d'environ 1,5 point (3 points de plus au premier semestre 2026, réductions de coûts)."
   ],
   [
    "Ratio coûts/revenus ajusté",
@@ -391,5 +391,24 @@
   "p": 40,
   "v": 60,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs « Marge du radar (35 %) expliquée »",
+    "avant": "Il contient la hausse de valeur de la participation Standard Life (+236 M£ en 2025) et le solde des éléments d'ajustement (+59 M£ net).",
+    "apres": "Il contient le résultat d'exploitation ajusté (264 M£), le rendement financier ajusté (119 M£) et des éléments d'ajustement nets de +59 M£, eux-mêmes faits de la plus-value Standard Life (+236 M£) moins 106 M£ de restructuration et d'autres charges (264 + 119 + 59 = 442 M£ avant impôt), plus environ 25 M£ de charges financières rajoutées ; sans la plus-value, environ 231 M£, soit 17 %.",
+    "source": "Aberdeen Group, résultats annuels 2025, RNS du 2026-03-03, https://www.lse.co.uk/rns/final-results-y5eyyjazzapds1h.html (éléments d'ajustement nets : gain de 59 M£ ; restructuration 106 M£ ; Standard Life 236 M£ ; rendement financier 119 M£ ; avant impôt 442 M£)"
+   },
+   {
+    "champ": "calculs « Marge sur encours »",
+    "avant": "Marge sur encours — 19,2 pb en 2025 (21,3 en 2024) — Publiée (revenu net / encours moyens)",
+    "apres": "Marge sur encours (segment Investments) — même chiffre — publiée pour Investments, pas pour le groupe (dont I&RW 28,0 et Insurance Partners 7,4)",
+    "source": "même RNS du 2026-03-03 (Investments yield 19,2 pb contre 21,3)"
+   }
+  ],
+  "note": "Relu : résultats 2025 (RNS 2026-03-03, lse.co.uk) : revenu net 1 276 (1 321), charges 1 012, résultat ajusté 264 (255), ii 155 / Adviser 86 / Investments 64, avant impôt 442, Standard Life +236, restructuration 106, BPA 15,7 et 21,2 p, capital net 239, ajusté 323, dividende 261 (1,24), 218 % / 163 %, encours 556,0. Semestre 2026 (aberdeenplc.com, 2026-07-29) : 643, 492, 151, segments 84 / 41 / 38, avant impôt 276, Standard Life +100 (155), capital net 163. Droits de vote : 1 840 746 934 actions au 2026-11-30, aucune propre. Point Standard Life CONFIRMÉ. Calculs et scénarios exacts. Signalé sans réécriture : « La marge de 35 % vient surtout de la plus-value Standard Life » : vrai au sens où, sans les 236 M£, le résultat reconstitué tombe à ≈ 231 M£ (17 %) ; mais l'écart entre 20,7 % (ajusté) et 34,8 % se décompose en 119 M£ de rendement financier, 59 M£ d'éléments d'ajustement nets (236 − 177) et ≈ 25 M£ de charges financières rajoutées. La plus-value est le premier poste, pas le seul ; Résultat des segments sur douze mois : 168 + 85 + 67 = 320 M£ avec ii à 71 M£ au 1er semestre 2025 (chiffre du communiqué de juillet 2026) ; la fiche écrit 169 sur 324 : parts (52 / 26 / 21 %) inchangées Non relu à la source : BPA du 1er semestre 2025 (ajusté 7,5 p ; comptable 13,5 p) et BPA comptable du 1er semestre 2026 (13,2 p) ; Fonds propres (≈ 5,0 Md£) et incorporels (≈ 1,3 Md£) au 2026-06-30 ; capital 229 % / 177 % ; Encours et flux du 3e trimestre (578,9 Md£ ; −3,3 Md£ sur neuf mois), vente Standard Life du 2026-10-08, rachat et AT1 de décembre ; Montant exact des charges financières 2025 (≈ 25 M£ déduit)"
  }
 }
