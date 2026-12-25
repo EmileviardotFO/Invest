@@ -1,0 +1,349 @@
+{
+ "tk": "OSB.L",
+ "name": "OSB Group PLC",
+ "place": "Bourse de Londres",
+ "cur": "GBp",
+ "type": "rapide",
+ "cours": 502.0,
+ "verdict": "attendre — prêteur immobilier spécialisé (bailleurs britanniques) payé 6,5 fois son bénéfice et 0,86 fois son actif net tangible, qui rend environ 13 % de sa capitalisation par an (dividende et rachats). Le prix est bas mais il l'est depuis toujours (PER médian de 7 sur six ans) : la marge d'intérêt se tasse sous la concurrence sur l'épargne (objectif 2026 abaissé de 225 à 215-220 points de base le 2026-08-06), la rentabilité visée recule à 12,5 % et le bénéfice stagne depuis trois ans. Pas de piège au sens du radar (pas de bénéfice au sommet ni en chute), mais pas de catalyseur avant la preuve d'une rentabilité de 15 % en 2027",
+ "eliminatoires": "Aucun critère déclenché. Fonds propres durs (CET1) de 15,4 % au 2026-09-30 (14,2 % pro forma Bâle 3.1 au 2027-01-01, cible 13-13,5 %) ; total des fonds propres 19,1 % et levier 7,4 % fin 2025 ; liquidité (LCR) de 203 % ; 25,0 Md£ de dépôts d'épargne, soit 95 % des 26,4 Md£ de prêts. Refinancement : les obligations seniors de la holding (300 M£ à 9,5 % 2028, 400 M£ à 8,875 % 2030) font l'objet d'une offre de rachat lancée le 2026-11-05 ; financement de la Banque d'Angleterre ramené de 1,5 Md£ à 657 M£. Vigilance comptable : l'ajustement de taux effectif (EIR) de 160 à 180 M£ de juillet 2023 montre que le bénéfice dépend d'une hypothèse de durée de remboursement ; elle est désormais courte (moins de 3 mois au taux de réversion) et sa sensibilité publiée est d'environ 16 M£ pour deux mois.",
+ "structurel": "Mixte, plutôt structurel pour la marge, passager pour le crédit. Structurel : l'épargne se rémunère désormais au prix du marché (SONIA + 30 points au 1er semestre, + 40 supposés au second) et grignote la marge (228 → 223 points de base) ; la rentabilité retombe de 14,9 % (2024) à 12,5 % visé en 2026. Passager : les pertes de crédit restent faibles (12 points de base au semestre, moyenne longue 10) et les impayés de plus de trois mois baissent (1,6 %).",
+ "these": "Une banque d'épargne qui prête aux propriétaires bailleurs professionnels avec très peu de pertes, et qui reverse presque tout ce qu'elle gagne : 550 M£ de rachats depuis 2022 (environ un tiers de sa capitalisation) et un dividende de 7 %. Le marché la paie comme une rente sans croissance ; elle l'est tant que la marge d'intérêt ne remonte pas.",
+ "histoire": "Origines dans la Kent Reliance Building Society (Yahoo indique une fondation en 1840 ; à relire). OneSavings Bank créée vers 2011 avec l'entrée de J.C. Flowers, introduite à Londres en 2014 (dates à relire). Rapprochement par échange d'actions avec Charter Court Financial Services (Precise Mortgages, Charter Savings Bank) en 2019, holding OSB Group PLC ensuite (à relire). 2023-07-07 : ajustement EIR de 160 à 180 M£, titre −20 %. Siège à Chatham (Kent), 2 431 salariés, activité de traitement en Inde (osbIndia). Directeur général Andy Golding sur le départ ; successeur annoncé Enrique Alvarez Labiano, sous réserve d'agrément.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Un des grands prêteurs aux bailleurs professionnels britanniques, marché délaissé par les grandes banques",
+    "26,4 Md£ de prêts, 25,0 Md£ de dépôts au 2026-09-30",
+    "Marques complémentaires : Kent Reliance, Precise, InterBay, Charter Savings Bank"
+   ],
+   "contre": [
+    "68 % des prêts bruts en crédit locatif : dépendance à un seul métier et à la fiscalité des bailleurs",
+    "Croissance des prêts de 1,9 % en neuf mois seulement",
+    "Concurrence de Paragon, Shawbrook et des grandes banques sur les dossiers simples"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Pertes de crédit très faibles sur longue période (10 points de base en moyenne)",
+    "Souscription à la main des dossiers complexes, LTV moyenne de 66 %",
+    "Marge d'intérêt de 223 points de base, 262 hors liquidités"
+   ],
+   "contre": [
+    "Aucun avantage de coût de financement : épargne rémunérée au prix du marché",
+    "Coefficient d'exploitation de 40 %, contre 36 % chez Shawbrook",
+    "Marge en baisse sous la concurrence sur l'épargne"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Revenu d'intérêts récurrent : 339,8 M£ au 1er semestre 2026 (+1 %)",
+    "Prêts garantis par l'immobilier, durée courte, repricing régulier"
+   ],
+   "contre": [
+    "Bénéfice sensible à l'hypothèse EIR (−160 à −180 M£ en 2023)",
+    "Peu de commissions : tout repose sur l'écart entre prêts et épargne",
+    "Bénéfice 2025 −7 % et stable depuis : pas de croissance"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "CET1 15,4 %, 14,2 % pro forma Bâle 3.1, au-dessus de la cible de 13-13,5 %",
+    "LCR 203 %, levier 7,4 %",
+    "Génération organique de capital de 90 points de base au semestre"
+   ],
+   "contre": [
+    "Prêts en défaut (stage 3) de 1 061,7 M£ fin 2025, 4,1 % des prêts bruts, couverts à 7,25 % (garanties immobilières non comptées)",
+    "Dette seniore de holding coûteuse (8,9 à 9,5 %)",
+    "Coût du risque remonté à 12 points de base contre 2 un an plus tôt"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 6,5 sur douze mois, contre 12,3 pour les banques européennes et 10,5 pour l'ensemble",
+    "0,86 fois l'actif net tangible (584 p)",
+    "Environ 13 % de la capitalisation rendue par an"
+   ],
+   "contre": [
+    "PER médian de 7,1 sur six ans : la décote est permanente, pas nouvelle",
+    "Le cours suppose une rentabilité d'environ 10,7 % (coût des fonds propres 12 %) : peu en dessous de l'objectif de 12,5 %"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Espérance d'environ 8,7 % à 12 mois et 9,8 %/an à 5 ans, surtout grâce au dividende",
+    "Rachats sous l'actif net : chaque rachat augmente l'actif par action"
+   ],
+   "contre": [
+    "Asymétrie défavorable hors dividende : 0,78",
+    "Rentabilité de 15 % en 2027 déjà présentée comme fragile par la société"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "502,0 p",
+   "Clôture du 2026-12-24 (docs/charts/OSB_L.json). L'étage 1 indique 507 p le même jour (écart de 1 %)."
+  ],
+  [
+   "Nombre d'actions",
+   "335,4 millions",
+   "335 376 839 droits de vote au 2026-11-30 (RNS « Total Voting Rights »), sans autodétention. L'étage 1 retient 388,2 millions (moyenne pondérée) : trop élevé de 16 %."
+  ],
+  [
+   "Capitalisation",
+   "1 684 M£ ; 2,01 Md€ ; ≈ 2,15 Md$",
+   "5,02 × 335,4 ; 1 £ = 1,1953 € (implicite étage 1, BCE 2026-12-24) ; 1 € = 1,0695 $. Juste au-dessus du seuil de 2 Md$ : pas une petite capitalisation."
+  ],
+  [
+   "BPA 12 mois",
+   "76,8 p",
+   "75,6 (2025) − 37,3 (1er semestre 2025) + 38,5 (1er semestre 2026), BPA de base publiés. La transcription de la conférence donne 38,4."
+  ],
+  [
+   "PER",
+   "6,5 (12 mois) ; 6,6 (2025) ; 6,9 sur l'objectif 2026",
+   "502 / 76,8 ; 502 / 75,6 ; objectif : 12,5 % × 584 = 73,0 p (hypothèse à nous)."
+  ],
+  [
+   "Actif net tangible",
+   "584 p par action au 2026-06-30 (579 p fin 2025)",
+   "Fin 2025 refait : 2 296,7 − 167,1 (AT1) − 66,9 (incorporels) = 2 062,7 M£, soit 356,3 M d'actions à 579 p."
+  ],
+  [
+   "Cours / actif net tangible",
+   "0,86",
+   "502 / 584."
+  ],
+  [
+   "Rentabilité des fonds propres tangibles",
+   "13,3 % (1er semestre 2026) ; 13,7 % (2025) ; 14,9 % (2024) ; objectif 2026 ≈ 12,5 %",
+   "Chiffres publiés."
+  ],
+  [
+   "Rentabilité que le cours suppose",
+   "≈ 10,7 %",
+   "P/ANT = (ROTE − g) / (coût des fonds propres − g) avec coût 12 % et g 3 % : 0,86 × 9 % + 3 %. À 12,5 % de ROTE, le multiple justifié serait 1,06 ; à 15 %, 1,33."
+  ],
+  [
+   "Marge nette d'intérêt",
+   "223 points de base (1er semestre 2026) ; 228 en 2025 ; objectif 2026 215-220",
+   "Publiés. 262 hors liquidités."
+  ],
+  [
+   "Coût du risque",
+   "12 points de base (1er semestre 2026) ; 5 en 2025 ; −4 en 2024",
+   "Publiés. Moyenne longue 10 selon la société."
+  ],
+  [
+   "Prêts en défaut (stage 3)",
+   "4,1 % ; couverture 7,25 %",
+   "1 061,7 / 26 032,6 M£ de prêts bruts fin 2025. Impayés de plus de 3 mois : 1,6 % au 2026-09-30."
+  ],
+  [
+   "CET1",
+   "15,4 % (2026-09-30) ; 14,2 % pro forma Bâle 3.1",
+   "15,4 − 1,2. Excédent sur 13,5 % ≈ 97 M£ (0,7 % × 12 742 M£ × 1,09)."
+  ],
+  [
+   "Distribution",
+   "≈ 13,1 % de la capitalisation",
+   "Dividende versé sur 12 mois 35,9 p (24,1 + 11,8) = 7,15 % ; rachats 2026 de 100 M£ = 5,9 %. Taux de distribution du dividende 2025 : 46,7 % (35,3 / 75,6)."
+  ],
+  [
+   "Baisse du nombre d'actions",
+   "−5,9 % depuis fin 2025",
+   "335,4 / 356,3."
+  ],
+  [
+   "VE, cash-flow libre",
+   "sans objet",
+   "Banque."
+  ],
+  [
+   "Comparaison au maillon",
+   "Europe : PER 12,3, cours / fonds propres 1,5, rentabilité 12,4 % ; ensemble : 10,5 / 1,1 / 11,1 %",
+   "etage1 (data/sectors.json). Notés en rapide : Shawbrook 60 / 80, DNB 81 / 60, Sabadell 62 / 60, SpareBank 1 SMN 72 / 50."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ 8,7 %",
+   "Scénarios pondérés, dividende compris. Hypothèses à nous."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ 9,8 %/an",
+   "Moyenne pondérée des rendements annualisés, dividendes compris."
+  ],
+  [
+   "Asymétrie",
+   "0,78",
+   "+19,5 % contre −24,9 %, hors dividende."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 30,
+   "t": "Marge stabilisée vers 220 points, rentabilité 2027 visée à 14-15 % crédible, nouveau rachat en mars : 1,0 fois 600 p → environ 600 p (+27 % dividende compris)."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Rentabilité de 12 à 13 %, rachat plus petit après Bâle 3.1 : 0,87 fois 600 p → environ 522 p (+11 % dividende compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Épargne toujours plus chère, impayés des bailleurs en hausse avec des taux à 4 % : 0,65 fois 580 p → environ 377 p (−18 % dividende compris)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Rentabilité de 15 % tenue, rachats sous l'actif net : 1,1 fois 750 p → environ 825 p (≈ +17 %/an, dividendes compris)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Rentabilité de 12 à 13 % : 0,9 fois 700 p → environ 630 p (≈ +12 %/an, dividendes compris)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Récession, immobilier locatif en baisse, rentabilité de 8 % : 0,6 fois 600 p → environ 360 p (≈ −1 %/an, dividendes compris)."
+  }
+ ],
+ "risques": [
+  "Crédit : retournement de l'immobilier locatif britannique avec des taux à 4 % et une fiscalité des bailleurs alourdie.",
+  "Marge : concurrence durable sur l'épargne (coût au-dessus de SONIA + 40 points).",
+  "Comptable : nouvelle révision de l'hypothèse EIR (sensibilité ≈ 16 M£ pour deux mois de durée).",
+  "Capital : Bâle 3.1 (−1,2 point) et recalibrage du pilier 2A qui réduiraient les rachats.",
+  "Transition de direction (nouveau directeur général) et migration informatique de Charter Savings Bank."
+ ],
+ "changer": "Plus positif : marge d'intérêt du second semestre 2026 au moins à 215 points ; objectif de rentabilité 2027 confirmé à 15 % en mars 2027 ; nouveau rachat d'au moins 100 M£. Plus négatif : coût du risque au-dessus de 25 points ; prêts en défaut au-dessus de 5 % ; CET1 pro forma sous 13,5 % ; nouvel ajustement EIR négatif.",
+ "faits": [
+  {
+   "d": "2023-07-07",
+   "t": "Ajustement EIR de 160 à 180 M£ : les emprunteurs Precise refinancent plus tôt que prévu ; titre −20 % à 376,8 p."
+  },
+  {
+   "d": "2026-03-05",
+   "t": "Résultats 2025 : bénéfice avant impôt 382,5 M£ (−9 %), BPA 75,6 p, rentabilité 13,7 %, dividende 35,3 p, rachat de 100 M£ ; nouveau directeur général annoncé."
+  },
+  {
+   "d": "2026-08-06",
+   "t": "1er semestre : bénéfice avant impôt 187,2 M£ (−3 %), marge 223 points ; objectif 2026 abaissé à 215-220 points et 12,5 % de rentabilité ; titre −13 % (569 → 507 p en clôture)."
+  },
+  {
+   "d": "2026-11-05",
+   "t": "Point à neuf mois : prêts 26,4 Md£, dépôts 25,0 Md£, CET1 15,4 %, rachat de 100 M£ terminé ; offre de rachat de 700 M£ d'obligations seniors de holding."
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Banque d'Angleterre : taux maintenu à 4 %, quatre membres pour une hausse."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01-01",
+   "t": "Entrée en vigueur de Bâle 3.1 au Royaume-Uni"
+  },
+  {
+   "d": "2027-03",
+   "t": "Résultats 2026, dividende final et éventuel nouveau rachat (début mars, à confirmer)"
+  },
+  {
+   "d": "2027-08",
+   "t": "1er semestre 2027 (à confirmer)"
+  }
+ ],
+ "niveaux": "502 p le 2026-12-24 ; plus haut de clôture de 52 semaines 643 p selon l'étage 1 (début 2026) ; plus bas de la série 473,6 p (2026-10-08). Repères sur 584 p d'actif net tangible : 0,65 fois = 380 p ; 0,86 = 502 p ; 1,0 = 584 p ; 1,1 = 642 p.",
+ "dividende": "35,3 p au titre de 2025 (11,2 + 24,1), 33,6 en 2024 ; acompte 2026 de 11,8 p versé en août ; objectif +5 % par an (≈ 37,1 p pour 2026). Taux de distribution 46,7 %. Rachats : 89,4 M£ en 2025, 100 M£ en 2026, 550 M£ depuis 2022. Versements en avril (final) et en août (acompte).",
+ "acces": "Londres, en pence (GBp : 502 p = 5,02 £). Société britannique : hors PEA. Pas de retenue à la source britannique sur le dividende ; droit de timbre de 0,5 % à l'achat. Échanges d'environ 5 M$ par jour (étage 1). Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "immobilier locatif britannique": 2,
+  "coût de l'épargne (concurrence)": -2,
+  "taux de la Banque d'Angleterre": -1,
+  "coût du risque": -2,
+  "réglementation (Bâle 3.1, fiscalité des bailleurs)": -1,
+  "livre sterling": 0
+ },
+ "liens": [
+  [
+   "SHAW.L",
+   "concurrent (Shawbrook)"
+  ],
+  [
+   "PAG.L",
+   "concurrent (Paragon)"
+  ],
+  [
+   "LLOY.L",
+   "concurrent sur le crédit immobilier"
+  ],
+  [
+   "MING.OL",
+   "valeur notée du maillon"
+  ],
+  [
+   "DNB.OL",
+   "valeur notée du maillon"
+  ]
+ ],
+ "averifier": [
+  "Prêts en défaut (stage 3) et couverture au 2026-06-30 : seuls les chiffres de fin 2025 ont été lus",
+  "Dates de fondation, de création de OneSavings Bank, d'introduction (2014) et de fusion avec CCFS (2019)",
+  "Date de départ d'Andy Golding : fin août 2026 selon la transcription, fin 2026 selon le communiqué de mars",
+  "Issue et coût de refinancement de l'offre de rachat des obligations seniors (novembre 2026)",
+  "Taux de change BCE du 2026-12-24 (page BCE non accessible : taux implicite de l'étage 1)",
+  "Résultat ajusté (« underlying ») 2025 et 2026 : non relu",
+  "Ratio MREL et total des fonds propres au 2026-06-30",
+  "Nombre d'actions de l'étage 1 (388,2 M) : erreur à corriger dans le script",
+  "Trade Republic"
+ ],
+ "sources": [
+  "OSB Group, résultats 2025 (2026-03-05, GlobeNewswire, lu en partie)",
+  "OSB Group, transcription et fact book du 1er semestre 2026 (osb.co.uk, août 2026)",
+  "OSB Group, point à neuf mois (2026-11-05), via Investegate et RTTNews",
+  "OSB Group, Total Voting Rights au 2026-11-30 (GlobeNewswire)",
+  "AJ Bell / Alliance News (2026-08-06) ; Morningstar / Alliance News (2023-07-07)",
+  "Banque d'Angleterre, décision du 2026-12-17",
+  "Cours : docs/charts/OSB_L.json ; étage 1 Europe ; data/sectors.json"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 3×16 + 3×16 + 3,5×12) / 56 = 62 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche sectorielle pour les banques (vérifié dans le projet le 2026-12-25) : méthode générale avec CET1, marge nette d'intérêt, coût du risque, prêts en défaut, rentabilité des fonds propres tangibles, cours / actif net tangible et distribution. Pas de promotion (qualité sous 70). Capitalisation ≈ 2,15 Md$ : pas une petite capitalisation. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-25",
+ "notes": {
+  "q": 62,
+  "p": 60,
+  "v": 70,
+  "conf": "moyenne"
+ }
+}

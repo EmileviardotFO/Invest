@@ -4,17 +4,11 @@
  "file": {
   "total": 1393,
   "todo": 1158,
-  "en_cours": 2,
-  "fait": 233,
+  "en_cours": 1,
+  "fait": 234,
   "maj_file": "2026-12-24"
  },
  "en_cours": [
-  {
-   "symbol": "OSB.L",
-   "name": "OSB Group",
-   "type": "rapide",
-   "started": "2026-12-25T04:50:29Z"
-  },
   {
    "symbol": "SAMPO.HE",
    "name": "Sampo Oyj",
@@ -941,11 +935,11 @@
  },
  "realise": {
   "complete": 37,
-  "rapide": 196
+  "rapide": 197
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.7
+  "rapide": 11.9
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1067,9 +1061,9 @@
   {
    "date": "2026-12-25",
    "complete": 2,
-   "rapide": 10,
+   "rapide": 11,
    "cumul_complete": 37,
-   "cumul_rapide": 196
+   "cumul_rapide": 197
   }
  ],
  "secteurs": {
@@ -1094,7 +1088,7 @@
    "complete_fait": 1
   },
   "finance": {
-   "fait": 36,
+   "fait": 37,
    "todo": 118,
    "complete_fait": 8
   },
@@ -1547,7 +1541,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 207,
+  "pas encore contrôlée": 208,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2582,6 +2576,11 @@
    "symbole": "NFLX",
    "date": "2026-12-25",
    "type": "complète"
+  },
+  {
+   "symbole": "OSB.L",
+   "date": "2026-12-25",
+   "type": "rapide"
   },
   {
    "symbole": "SKA-B.ST",
