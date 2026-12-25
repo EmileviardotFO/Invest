@@ -4,20 +4,14 @@
  "file": {
   "total": 1393,
   "todo": 1165,
-  "en_cours": 3,
-  "fait": 225,
+  "en_cours": 2,
+  "fait": 226,
   "maj_file": "2026-12-24"
  },
  "en_cours": [
   {
    "symbol": "HILS.L",
    "name": "Hill & Smith",
-   "type": "rapide",
-   "started": "2026-12-25T01:14:03Z"
-  },
-  {
-   "symbol": "HUM",
-   "name": "HUMANA INC",
    "type": "rapide",
    "started": "2026-12-25T01:14:03Z"
   },
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 36,
-  "rapide": 189
+  "rapide": 190
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 10.7
+  "rapide": 10.9
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1073,9 +1067,9 @@
   {
    "date": "2026-12-25",
    "complete": 1,
-   "rapide": 3,
+   "rapide": 4,
    "cumul_complete": 36,
-   "cumul_rapide": 189
+   "cumul_rapide": 190
   }
  ],
  "secteurs": {
@@ -1125,7 +1119,7 @@
    "complete_fait": 0
   },
   "sante": {
-   "fait": 14,
+   "fait": 15,
    "todo": 104,
    "complete_fait": 2
   },
@@ -1553,7 +1547,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 199,
+  "pas encore contrôlée": 200,
   "ok": 7,
   "corrigé": 27,
   "à revoir": 1
@@ -2541,6 +2535,11 @@
   },
   {
    "symbole": "FGP.L",
+   "date": "2026-12-25",
+   "type": "rapide"
+  },
+  {
+   "symbole": "HUM",
    "date": "2026-12-25",
    "type": "rapide"
   },
