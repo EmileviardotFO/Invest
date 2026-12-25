@@ -391,5 +391,24 @@
   "p": 40,
   "v": 50,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "ok",
+  "ecarts": [
+   {
+    "champ": "calculs Promotion immobilière / Somme des parties (capital employé)",
+    "avant": "63 375 M SEK au 2026-06-30 (14 792 + 40 419 + 8 164) ; construction ≈ 8,8 fois son EBIT",
+    "apres": "65 062 M SEK au 2026-09-30 (14 662 + 42 232 + 8 168), +2,7 % ; construction ≈ 8,6 fois",
+    "source": "Skanska, rapport du 3e trimestre 2026 (2026-11-05), PDF Cision mb.cision.com/Main/95/4420216/4358208.pdf"
+   },
+   {
+    "champ": "calculs Cours / fonds propres, ROIC, loyers",
+    "avant": "fonds propres 61 699 M SEK (2026-06-30), cours / fonds propres 2,2 ; loyers 6 209 M SEK (2025-12-31) ; ROIC 11,7 %",
+    "apres": "fonds propres 64 257 M SEK (2026-09-30), cours / fonds propres 2,1 ; loyers 6 017 M SEK ; ROIC ≈ 11,2 % ; VE 131 179 M SEK (−0,1 %)",
+    "source": "même rapport du 3e trimestre 2026"
+   }
+  ],
+  "note": "Rapport complet du 3e trimestre 2026 lu (PDF Cision, que la fiche disait bloqué) : EBIT segment 2 072 M SEK au trimestre, 5 328 M sur neuf mois (4 260 en 2025), chiffre d'affaires neuf mois 131 894 M, construction 2 282 M au trimestre et 5 217 M sur neuf mois (4 617), BPA 4,14 et 10,82 SEK (9,15), 413 754 578 actions en circulation (419 903 072 émises), trésorerie nette ajustée 11 622 M, carnet 328 332 M. EBIT douze mois 8 309 M, BPA 16,76 : fiche exacte. Chiffres au 30 juin de la fiche justes mais dépassés de 3 à 4 %. Calculs, scénarios, analyses.json : concordent. Signalé sans réécriture : La fiche garde le capital employé de la promotion, les fonds propres et les loyers au 2026-06-30 ou au 2025-12-31 (datés, donc pas faux) alors que le rapport du 3e trimestre les donne au 2026-09-30 : à actualiser à la prochaine fiche (63,4 → 65,1 Md SEK ; verdict « 63 Md » → « 65 Md » ; n.pd_ce de analyses.json). Aucun effet sur les notes. ; EBIT de la construction sur douze mois : 7 694 M SEK avec les chiffres exacts (7 094 − 4 617 + 5 217) contre ≈ 7 718 dans la fiche : −0,3 %. Non relu à la source : Chiffres du rapport annuel 2025 (fonds de roulement −31,7 Md SEK, plus-values latentes 8,8 Md, réserve de liquidité) ; Plus-value de l'I-4 (≈ 0,6 Md SEK, estimée) ; Disponibilité Trade Republic, ISIN"
  }
 }
