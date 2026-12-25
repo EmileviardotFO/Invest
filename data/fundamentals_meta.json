@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "parametres": {
   "MIN_MCAP": 300000000.0,
   "REF_MCAP": 2000000000.0,
@@ -1864,6 +1864,12 @@
    ]
   ],
   [
+   "CXW",
+   [
+    "PER < 2"
+   ]
+  ],
+  [
    "ONDS",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
@@ -3419,8 +3425,7 @@
   [
    "LAC",
    [
-    "dette introuvable : balise à vérifier",
-    "PER < 2"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -3526,12 +3531,6 @@
    ]
   ],
   [
-   "MRAM",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "SMTI",
    [
     "marge brute > 90 % hors logiciel"
@@ -3545,12 +3544,6 @@
   ],
   [
    "ANNX",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "LRMR",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -3605,18 +3598,18 @@
   ]
  ],
  "par_secteur": {
-  "tech": 173,
-  "logiciels": 195,
-  "luxe": 267,
-  "sante": 409,
+  "tech": 172,
+  "logiciels": 196,
+  "luxe": 268,
+  "sante": 406,
   "finance": 422,
   "energie": 126,
   "alimentation": 63,
   "defense": 44,
   "electrification": 348,
   "telecoms-medias": 67,
-  "mines": 169,
-  "immobilier": 154,
+  "mines": 170,
+  "immobilier": 155,
   "services-publics": 73,
   "null": 30
  },
@@ -3626,8 +3619,8 @@
   "Téléchargé submissions.zip (1588 Mo)",
   "5215 déposants avec 10-K, 10-Q ou 20-F",
   "Téléchargé companyfacts.zip (1433 Mo)",
-  "4808 sociétés avec au moins 3 exercices (363 s)",
-  "Cours trouvés : 4808 sur 4808",
+  "4808 sociétés avec au moins 3 exercices (249 s)",
+  "Cours trouvés : 4807 sur 4808",
   "Univers (capitalisation ≥ 300 M$) : 2540 sociétés"
  ]
 }
