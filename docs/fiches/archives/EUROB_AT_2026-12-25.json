@@ -369,5 +369,54 @@
   "p": 60,
   "v": 60,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs / Actions en circulation",
+    "avant": "≈ 3 580 M (3 631 M émises, chiffre de décembre 2025, − 50,7 M d'actions propres)",
+    "apres": "≈ 3 726 M (3 776,64 M émises au 2026-12-15 − 50,7 M d'actions propres)",
+    "source": "eurobank.gr, Shareholding structure (au 2026-12-15 : 3 776 636 010 actions), https://www.eurobank.gr/en/group/investor-relations/shareholders/shareholding-structure ; Cyprus Mail 2026-07-10 (3 603 413 782 après annulation), 2026-12-10 et 2026-12-14 (166 666 667 actions nouvelles à 4,80 €, 50 707 723 actions propres)"
+   },
+   {
+    "champ": "calculs / Capitalisation",
+    "avant": "16,6 Md€",
+    "apres": "17,3 Md€ (4,64 × 3 726 M = 17 288 M€)",
+    "source": "recalcul"
+   },
+   {
+    "champ": "PER (verdict, thèse, calculs, pilier 14)",
+    "avant": "11,1 (10,6 ajusté)",
+    "apres": "11,6 (11,1 ajusté)",
+    "source": "recalcul : 4,64 / (1 490 / 3 726)"
+   },
+   {
+    "champ": "Rendement distribué (calculs, pilier 14)",
+    "avant": "≈ 4,3 %",
+    "apres": "≈ 4,1 % (717 / 17 288)",
+    "source": "recalcul"
+   },
+   {
+    "champ": "niveaux",
+    "avant": "12 fois le BPA de douze mois = 5,00 €",
+    "apres": "4,80 €",
+    "source": "recalcul (BPA 0,400 €)"
+   },
+   {
+    "champ": "faits, pilier 09 (contre), structurel, averifier, calculs (cours / actif net tangible)",
+    "avant": "aucune mention du rachat de Fibank ni de l'augmentation de capital ; « pas de nouvelle négative identifiée »",
+    "apres": "faits ajoutés au 2026-11-18 (65 % de Fibank pour ≈ 650 M€, ≈ 1 Md€ pour 100 %, ≈ −160 pb de CET1, CET1 proche de 14 % à la clôture au 1er semestre 2027) et au 2026-12-15 (800 M€ levés, 166,67 M d'actions à 4,80 €) ; un argument « contre » ajouté au pilier 09 ; cours / actif net tangible ≈ 1,68 pro forma (estimation) à côté du 1,75 publié",
+    "source": "Cyprus Mail 2026-11-18 https://cyprus-mail.com/2026/11/18/eurobank-agrees-e650-million-deal-for-65-per-cent-of-bulgarias-fibank ; 2026-12-10, 2026-12-11, 2026-12-14"
+   },
+   {
+    "champ": "scen12, scen5, changer, verdict (phrase sur le CET1), eliminatoires",
+    "avant": "scénarios et seuils écrits sans Fibank ; « nouvelle acquisition payée en capital » encore listée comme déclencheur négatif futur ; CET1 pro forma 14,3 % présenté comme le point d'arrivée",
+    "apres": "non réécrit (jugement) : à reprendre dans une mise à jour",
+    "source": "mêmes articles"
+   }
+  ],
+  "note": "Relu (To Vima et Cyprus Mail reprenant le communiqué du 2026-10-29) : bénéfice de neuf mois 1 161 M€, 1 209 ajusté, revenus 2 776, coûts 995 (35,8 %), rentabilité tangible 16,9 %, actif net tangible 2,65 €, CET1 15,5 %, NPE 2,4 % : exacts. Nombre d'actions relu sur eurobank.gr : faux dans la fiche, qui ignorait l'augmentation de capital de 800 M€ et le rachat de Fibank. Changement de nom : annonces de décembre 2025 vues en titres seulement (page Athex bloquée). Site de la société non lu pour les résultats. Signalé sans réécriture : La fiche du 2026-12-25 a manqué deux événements majeurs antérieurs à sa date (Fibank le 2026-11-18, augmentation de capital le 2026-12-09) : une mise à jour complète est justifiée, pas seulement ce correctif. ; Pilier 09 (3,5) : le CET1 visé à la clôture de Fibank est « proche de 14 % », au niveau de la cible, et non 14,3 % ; un passage à 3 se défend. ; Scénarios : BPA 2027 de 0,52 / 0,49 / 0,40 € posés sur 3 580 M d'actions et sans Fibank ; la société annonce ≈ +7 % de BPA après l'opération (presse) : à refaire. ; « changer » : « nouvelle acquisition payée en capital » est déjà survenue. ; Fairfax : 32,67 % daté du 2025-12-23 ; sa part après l'augmentation de capital n'est pas connue. ; CET1 14,3 % pro forma après Eurolife : non retrouvé dans les articles relus. Effet possible sur les notes : Valorisation : PER 11,6 au lieu de 11,1 (maillon 12,3), cours / actif net tangible publié inchangé à 1,75 (≈ 1,68 pro forma, estimation) : la note de 60 reste défendable, la correction seule ne la fait pas passer sous 60. Qualité : si le pilier 09 passait de 3,5 à 3 (CET1 ramené à la cible par Fibank), qualité = 20 × 196 / 56 = 70,0, exactement au seuil ; toute autre baisse la ferait passer sous 70. Ne pas appliquer la promotion de repli avant une mise à jour intégrant Fibank. Non relu à la source : Communiqué de résultats de la société (lu par la presse seulement) ; CET1 pro forma 14,3 % après Eurolife ; prix d'Eurolife (813 M€) ; Bénéfice 2025 ajusté 1 412 M€ ; neuf mois 2025 (1 033 M€ : titre de presse) ; Date d'absorption de la société de tête (2025-12-12) au registre ; Actions propres après le 2026-12-11 ; Effet de Fibank sur le CET1 et le BPA (annonces rapportées par la presse)"
  }
 }
