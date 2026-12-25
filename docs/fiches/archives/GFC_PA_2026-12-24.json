@@ -532,5 +532,42 @@
   "p": 65,
   "v": 77,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-25",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "piliers[08].contre (pic du NTA) et averifier",
+    "avant": "NTA ≈ 172 € au plus haut, à dater ; averifier : « Année du NTA de 172,2 € (vraisemblablement 2021) »",
+    "apres": "NTA de 176,3 € fin 2021 et 172,2 € fin 2022 (172,2 € n'est pas le plus haut et n'est pas 2021) ; ligne retirée de averifier",
+    "source": "Gecina, résultats 2022, communiqué du 2023-02-15, https://www.businesswire.com/news/home/20230215005738/en/Gecina-Robust-Operational-and-Financial-Performances-In-2022"
+   },
+   {
+    "champ": "faits (neuf mois) et piliers[02].pour : date du communiqué",
+    "avant": "2026-10-15",
+    "apres": "2026-10-14 (le 15 est la date des reprises de presse ; le pilier 03, le pilier 07 et les sources disaient déjà le 14)",
+    "source": "Gecina, activité au 30 septembre 2026, communiqué du 2026-10-14 (Business Wire, https://www.finanznachrichten.de/nachrichten-2026-10/69839225-gecina-business-at-september-30-2026-004.htm)"
+   },
+   {
+    "champ": "piliers[14].contre : VE / EBITDA",
+    "avant": "19,5",
+    "apres": "19,6 (11 597 / 593,2 = 19,55 ; aligné sur calculs et data/analyses.json)",
+    "source": "recalcul"
+   },
+   {
+    "champ": "piliers[14].contre : PER comptable",
+    "avant": "PER comptable de l'étage 1 (10,8)",
+    "apres": "PER comptable (11,0 sur 2025 ; étage 1 : 11,1) — 10,8 était le chiffre de la passe rapide au cours de 65,60 €",
+    "source": "recalcul 4 909 / 448,2 ; data/fundamentals/eu.json"
+   },
+   {
+    "champ": "calculs[EBITDA de douze mois] : base",
+    "avant": "base non écrite (elle l'était dans la passe rapide)",
+    "apres": "ajout : EBITDA publié par la société, hors variations de juste valeur et résultats de cession",
+    "source": "Gecina, résultats au 30 juin 2026, communiqué du 2026-07-22 (Business Wire, https://www.finanznachrichten.de/nachrichten-2026-07/69098030-gecina-earnings-at-june-30-2026-keeping-the-pace-004.htm)"
+   }
+  ],
+  "note": "Relus à la source : communiqué annuel 2025 (2026-02-10, Business Wire), semestriel (2026-07-22) et activité à neuf mois (2026-10-14) ; compte rendu de l'AG du 2026-04-22 (gecina.fr) ; communiqué 2022 pour le NTA. Exacts : loyers, EBITDA, résultat récurrent (M€ et par action), résultat net, NRV/NTA/NDV, actions diluées, dette nette 6 688 et nominale 7 046 M€, trésorerie, LTV, ICR, coût, couverture, obligation verte, occupation, loyers par zone, projets, objectif. Calculs et scénarios refaits : concordants. Non relus : flux de trésorerie, actionnariat, presse de décembre. Signalé sans réécriture : chg / depuis_la_derniere_fiche : honnête sur l'essentiel (notes non comparables, six piliers communs inchangés, verdict inchangé, correction du taux de la dernière obligation : la passe rapide citait l'obligation à 10 ans de 2025 à 3,375 %). Omission mineure : les rendements à 5 ans par scénario ont changé (14,9 / 9,2 / 1,5 → 14,1 / 8,9 / 2,7 %/an) alors que la moyenne affichée reste 8,7 % ; le dividende du scénario défavorable est désormais chiffré (4,5 €). ; Rendements à 5 ans : hypothèses de dividende non écrites ; je retrouve 14,1 % avec un dividende croissant de 0,10 €/an, 8,9 % avec un dividende plat de 5,50 €, 2,7 % avec deux ans à 5,50 € puis 4,50 € : trois hypothèses différentes selon le scénario, à écrire. ; « Environ 400 M€ de travaux à financer à court terme » (pilier 05) : le communiqué donne 520 M€ restant à investir sur les projets engagés, 302 M€ en 2026 (financés) et 274 M€ en 2027 (en partie financés), et l'AG un budget de 500 M€ sur 2026-2027 ; le chiffre de 400 M€ n'est pas retrouvé. ; Coût du capital de 6 % et « rendement implicite ≈ 7,0 % » (taux d'expertise × valeur du parc / VE) : hypothèses à nous, bien signalées ; le 7 % néglige la dette hors bilan et les droits, ordre de grandeur seulement. ; Verdict « coût de la dette appelé à doubler » : cohérent avec 1,6 % → 3,25-3,4 %, mais étalé (96 % couvert sur deux ans, 74 % jusqu'en 2030) ; le texte le dit. Non relu à la source : Flux de trésorerie d'exploitation et cash-flow libre (la fiche les déclare non calculés) ; Actionnariat : Predica 9,75 M et Ivanhoé Cambridge 11,58 M d'actions, 76,7 M d'actions émises (brochure AG 2025 non relue ; l'AG 2026 donne 74 109 276 actions ayant droit de vote) ; Cession de Crédit Agricole (21,8 M€) et dégradation Deutsche Bank du 2026-12-03 : titres de presse seulement, déjà marqués « à relire » ; Date de confirmation des notes S&P / Moody's (2026-07-09) : note"
  }
 }

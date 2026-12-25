@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 207
-- corrigé : 29
+- pas encore contrôlée : 206
+- corrigé : 30
 - ok : 7
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **207** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-11**. Fiches pas encore contrôlées : **206** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -296,7 +296,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - BALD-B.ST — rapide, analyse du 2026-12-24
 - BIOMAR.CO — complète, analyse du 2026-12-24
 - FABG.ST — rapide, analyse du 2026-12-24
-- GFC.PA — complète, analyse du 2026-12-24
 - KIE.L — rapide, analyse du 2026-12-24
 - PSA — rapide, analyse du 2026-12-24
 - SAB.MC — rapide, analyse du 2026-12-24
