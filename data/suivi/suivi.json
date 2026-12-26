@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-25 09:03 UTC",
+ "genere": "2026-12-26 01:31 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1399,
-  "todo": 1164,
-  "en_cours": 0,
-  "fait": 235,
+  "todo": 1157,
+  "en_cours": 6,
+  "fait": 236,
   "maj_file": "2026-12-25"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-26 01:13",
-   "utc": "2026-12-26 01:13",
-   "complete": [
-    {
-     "symbol": "CVX",
-     "name": "CHEVRON CORP",
-     "maillon": "integre-raffinage",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 280,
-     "reason": "Leader du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "CKN.L",
-     "name": "Clarkson",
-     "maillon": "transport-logistique",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 528
-    },
-    {
-     "symbol": "VEI.OL",
-     "name": "Veidekke",
-     "maillon": "construction-ingenierie",
-     "pays": "Norvège",
-     "source": "radar",
-     "priority": 538
-    },
-    {
-     "symbol": "KBC.BR",
-     "name": "KBC",
-     "maillon": "banques",
-     "pays": "Belgique",
-     "source": "radar",
-     "priority": 540
-    },
-    {
-     "symbol": "MTRS.ST",
-     "name": "Munters",
-     "maillon": "machines",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 542
-    },
-    {
-     "symbol": "UQA.VI",
-     "name": "Uniqa",
-     "maillon": "assurance",
-     "pays": "Autriche",
-     "source": "radar",
-     "priority": 543
-    },
-    {
-     "symbol": "ROR.L",
-     "name": "Rotork",
-     "maillon": "machines",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 551
-    }
-   ]
+   "symbol": "CVX",
+   "name": "CHEVRON CORP",
+   "type": "complete",
+   "started": "2026-12-26T01:15:00Z"
   },
+  {
+   "symbol": "VEI.OL",
+   "name": "Veidekke",
+   "type": "rapide",
+   "started": "2026-12-26T01:15:00Z"
+  },
+  {
+   "symbol": "KBC.BR",
+   "name": "KBC",
+   "type": "rapide",
+   "started": "2026-12-26T01:15:00Z"
+  },
+  {
+   "symbol": "MTRS.ST",
+   "name": "Munters",
+   "type": "rapide",
+   "started": "2026-12-26T01:15:00Z"
+  },
+  {
+   "symbol": "UQA.VI",
+   "name": "Uniqa",
+   "type": "rapide",
+   "started": "2026-12-26T01:15:00Z"
+  },
+  {
+   "symbol": "ROR.L",
+   "name": "Rotork",
+   "type": "rapide",
+   "started": "2026-12-26T01:15:00Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-26 04:47",
    "utc": "2026-12-26 04:47",
@@ -919,6 +891,71 @@
      "priority": 809
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-02 01:13",
+   "utc": "2027-01-02 01:13",
+   "complete": [
+    {
+     "symbol": "ATCO-A.ST",
+     "name": "ATLAS COPCO AKTIEBOLAG",
+     "maillon": "machines",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 579,
+     "reason": "Leader européen du maillon Machines et équipements industriels (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "RUI.PA",
+     "name": "RUBIS",
+     "maillon": "transport-hydrocarbures",
+     "pays": "France",
+     "source": "leader",
+     "priority": 810
+    },
+    {
+     "symbol": "FII.PA",
+     "name": "LISI",
+     "maillon": "aeronautique-defense",
+     "pays": "France",
+     "source": "radar",
+     "priority": 811
+    },
+    {
+     "symbol": "KOG.OL",
+     "name": "KONGSBERG GRUPPEN ASA",
+     "maillon": "aeronautique-defense",
+     "pays": "Norvège",
+     "source": "leader",
+     "priority": 812
+    },
+    {
+     "symbol": "COLR.BR",
+     "name": "Colruyt Group",
+     "maillon": "grande-distribution",
+     "pays": "Belgique",
+     "source": "radar",
+     "priority": 813
+    },
+    {
+     "symbol": "GDDY",
+     "name": "GoDaddy Inc.",
+     "maillon": "internet",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 814
+    },
+    {
+     "symbol": "SLM",
+     "name": "SLM Corp",
+     "maillon": "credit-conso",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 822
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 37,
-  "rapide": 198
+  "rapide": 199
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.7,
+  "rapide": 10.4
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-03",
+  "rapide": "2027-01-05"
  },
  "historique": [
   {
@@ -1057,6 +1094,13 @@
    "rapide": 12,
    "cumul_complete": 37,
    "cumul_rapide": 198
+  },
+  {
+   "date": "2026-12-26",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 37,
+   "cumul_rapide": 199
   }
  ],
  "secteurs": {
@@ -1071,18 +1115,18 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 37,
-   "todo": 152,
+   "fait": 38,
+   "todo": 148,
    "complete_fait": 5
   },
   "energie": {
    "fait": 11,
-   "todo": 90,
+   "todo": 89,
    "complete_fait": 1
   },
   "finance": {
    "fait": 38,
-   "todo": 121,
+   "todo": 119,
    "complete_fait": 8
   },
   "immobilier": {
@@ -2677,7 +2721,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 182,
+  "pas encore contrôlée": 183,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3591,6 +3635,11 @@
   {
    "symbole": "SVS.L",
    "date": "2026-12-23",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CKN.L",
+   "date": "2026-12-26",
    "type": "rapide"
   }
  ],
