@@ -47,13 +47,13 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | Secteur | Faites | dont complètes | À faire |
 |---|---|---|---|
 | electrification | 43 | 5 | 146 |
-| finance | 42 | 8 | 117 |
+| finance | 42 | 8 | 118 |
 | immobilier | 23 | 5 | 41 |
 | luxe | 21 | 4 | 146 |
 | logiciels | 19 | 6 | 72 |
 | sante | 16 | 2 | 103 |
 | services-publics | 14 | 2 | 61 |
-| tech | 14 | 2 | 87 |
+| tech | 14 | 2 | 88 |
 | energie | 12 | 2 | 89 |
 | mines | 12 | 0 | 114 |
 | telecoms-medias | 12 | 1 | 64 |

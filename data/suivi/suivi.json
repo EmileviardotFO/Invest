@@ -2,8 +2,8 @@
  "genere": "2026-12-26 05:07 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
-  "total": 1399,
-  "todo": 1150,
+  "total": 1401,
+  "todo": 1152,
   "en_cours": 0,
   "fait": 249,
   "maj_file": "2026-12-25"
@@ -15,13 +15,13 @@
    "utc": "2026-12-27 01:13",
    "complete": [
     {
-     "symbol": "HLMA.L",
-     "name": "Halma",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 301,
-     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
+     "symbol": "EBS.VI",
+     "name": "Erste Group",
+     "maillon": "banques",
+     "pays": "Autriche",
+     "source": "promotion",
+     "priority": 38,
+     "reason": "Promue par la passe rapide du 2026-12-26 (04 h 47) : qualité 80 et valorisation 70, tiers supérieur des banques notées (seule DNB a une meilleure qualité, seule GLE une meilleure valorisation) ; RoTE 20,9 % sur neuf mois 2026, PER ≈ 11 sur douze mois contre 12,3 en médiane, mais 2,2 fois l'actif tangible et marge d'intérêt gonflée par la Pologne : haut de cycle à trancher"
     }
    ],
    "rapide": [
@@ -80,13 +80,13 @@
    "utc": "2026-12-27 04:47",
    "complete": [
     {
-     "symbol": "EXO.AS",
-     "name": "Exor",
-     "maillon": "conglomerats",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 305,
-     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
+     "symbol": "OLED",
+     "name": "UNIVERSAL DISPLAY CORP \\PA\\",
+     "maillon": "composants-instruments",
+     "pays": "États-Unis",
+     "source": "promotion",
+     "priority": 39,
+     "reason": "Promue par la passe rapide du 2026-12-26 (04 h 47) : qualité 76 et valorisation 80 (critère de repli ≥ 70 / ≥ 60) ; aucune dette, trésorerie nette 882 M$, VE/EBIT 11,7 contre 21,2 en médiane, cash-flow libre 6,8 %, mais CA plat depuis 2022 et contrat Samsung (≈ 46 % des ventes) à renouveler fin 2027 : à trancher"
     }
    ],
    "rapide": [
@@ -145,13 +145,13 @@
    "utc": "2026-12-28 01:13",
    "complete": [
     {
-     "symbol": "DIE.BR",
-     "name": "D'IETEREN GROUP",
-     "maillon": "distribution-specialisee",
-     "pays": "Belgique",
+     "symbol": "HLMA.L",
+     "name": "Halma",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 315,
-     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
+     "priority": 301,
+     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -210,13 +210,13 @@
    "utc": "2026-12-28 04:47",
    "complete": [
     {
-     "symbol": "NOKIA.HE",
-     "name": "Nokia Oyj",
-     "maillon": "equipement-telecom",
-     "pays": "Finlande",
+     "symbol": "EXO.AS",
+     "name": "Exor",
+     "maillon": "conglomerats",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 316,
-     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
+     "priority": 305,
+     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -275,13 +275,13 @@
    "utc": "2026-12-29 01:13",
    "complete": [
     {
-     "symbol": "DNO.OL",
-     "name": "DNO",
-     "maillon": "exploration-production",
-     "pays": "Norvège",
+     "symbol": "DIE.BR",
+     "name": "D'IETEREN GROUP",
+     "maillon": "distribution-specialisee",
+     "pays": "Belgique",
      "source": "leader",
-     "priority": 553,
-     "reason": "Leader européen du maillon Exploration et production de pétrole et gaz (n° 3 par capitalisation)"
+     "priority": 315,
+     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -340,13 +340,13 @@
    "utc": "2026-12-29 04:47",
    "complete": [
     {
-     "symbol": "COLO-B.CO",
-     "name": "Coloplast",
-     "maillon": "materiel-medical",
-     "pays": "Danemark",
+     "symbol": "NOKIA.HE",
+     "name": "Nokia Oyj",
+     "maillon": "equipement-telecom",
+     "pays": "Finlande",
      "source": "leader",
-     "priority": 554,
-     "reason": "Leader européen du maillon Matériel médical (n° 3 par capitalisation)"
+     "priority": 316,
+     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -405,13 +405,13 @@
    "utc": "2026-12-30 01:13",
    "complete": [
     {
-     "symbol": "CPG.L",
-     "name": "Compass Group",
-     "maillon": "restauration",
-     "pays": "Royaume-Uni",
+     "symbol": "DNO.OL",
+     "name": "DNO",
+     "maillon": "exploration-production",
+     "pays": "Norvège",
      "source": "leader",
-     "priority": 555,
-     "reason": "Leader européen du maillon Restauration (n° 1 par capitalisation)"
+     "priority": 553,
+     "reason": "Leader européen du maillon Exploration et production de pétrole et gaz (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -470,13 +470,13 @@
    "utc": "2026-12-30 04:47",
    "complete": [
     {
-     "symbol": "BIM.PA",
-     "name": "bioMérieux",
-     "maillon": "outils-diagnostic",
-     "pays": "France",
+     "symbol": "COLO-B.CO",
+     "name": "Coloplast",
+     "maillon": "materiel-medical",
+     "pays": "Danemark",
      "source": "leader",
-     "priority": 556,
-     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
+     "priority": 554,
+     "reason": "Leader européen du maillon Matériel médical (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -535,13 +535,13 @@
    "utc": "2026-12-31 01:13",
    "complete": [
     {
-     "symbol": "WKL.AS",
-     "name": "Wolters Kluwer",
-     "maillon": "logiciels",
-     "pays": "Pays-Bas",
+     "symbol": "CPG.L",
+     "name": "Compass Group",
+     "maillon": "restauration",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 557,
-     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
+     "priority": 555,
+     "reason": "Leader européen du maillon Restauration (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -600,13 +600,13 @@
    "utc": "2026-12-31 04:47",
    "complete": [
     {
-     "symbol": "WMT",
-     "name": "Walmart Inc.",
-     "maillon": "grande-distribution",
-     "pays": "États-Unis",
+     "symbol": "BIM.PA",
+     "name": "bioMérieux",
+     "maillon": "outils-diagnostic",
+     "pays": "France",
      "source": "leader",
-     "priority": 565,
-     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+     "priority": 556,
+     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -665,13 +665,13 @@
    "utc": "2027-01-01 01:13",
    "complete": [
     {
-     "symbol": "SHEL.L",
-     "name": "Shell",
-     "maillon": "integre-raffinage",
+     "symbol": "WKL.AS",
+     "name": "Wolters Kluwer",
+     "maillon": "logiciels",
      "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 566,
-     "reason": "Leader européen du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+     "priority": 557,
+     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -730,13 +730,13 @@
    "utc": "2027-01-01 04:47",
    "complete": [
     {
-     "symbol": "STLAP.PA",
-     "name": "Stellantis",
-     "maillon": "automobile",
-     "pays": "Pays-Bas",
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
      "source": "leader",
-     "priority": 571,
-     "reason": "Leader européen du maillon Constructeurs automobiles (n° 2 par capitalisation)"
+     "priority": 565,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -795,13 +795,13 @@
    "utc": "2027-01-02 01:13",
    "complete": [
     {
-     "symbol": "ATCO-A.ST",
-     "name": "ATLAS COPCO AKTIEBOLAG",
-     "maillon": "machines",
-     "pays": "Suède",
+     "symbol": "SHEL.L",
+     "name": "Shell",
+     "maillon": "integre-raffinage",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 579,
-     "reason": "Leader européen du maillon Machines et équipements industriels (n° 1 par capitalisation)"
+     "priority": 566,
+     "reason": "Leader européen du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -860,13 +860,13 @@
    "utc": "2027-01-02 04:47",
    "complete": [
     {
-     "symbol": "FRES.L",
-     "name": "Fresnillo",
-     "maillon": "or-precieux",
-     "pays": "Royaume-Uni",
+     "symbol": "STLAP.PA",
+     "name": "Stellantis",
+     "maillon": "automobile",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 580,
-     "reason": "Leader européen du maillon Or et métaux précieux (n° 1 par capitalisation)"
+     "priority": 571,
+     "reason": "Leader européen du maillon Constructeurs automobiles (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -1089,7 +1089,7 @@
   },
   "finance": {
    "fait": 42,
-   "todo": 117,
+   "todo": 118,
    "complete_fait": 8
   },
   "immobilier": {
@@ -1124,7 +1124,7 @@
   },
   "tech": {
    "fait": 14,
-   "todo": 87,
+   "todo": 88,
    "complete_fait": 2
   },
   "telecoms-medias": {
