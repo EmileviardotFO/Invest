@@ -9346,6 +9346,64 @@
     "chg": "Première fiche.",
     "s": "Passe rapide : qualité 82, potentiel 20, valorisation 30, confiance moyenne. Pas de promotion : la valeur sort de la cote. Rotork (Londres, FTSE 250), actionneurs de vannes et contrôle de débit : pétrole et gaz 45 % des ventes 2025, chimie-procédés-industrie 29 %, eau et électricité 26 %, service 24 %. 2025 : ventes 777,3 M£ (+3,7 % à taux constants), résultat ajusté 191,5 M£ (24,6 %), BPA ajusté 17,0 p, comptable 13,8 p, cash-flow libre 106,8 M£, trésorerie nette 65,3 M£, ROIC (notre calcul) 27,3 %. 1er semestre 2026 : ventes +1,3 %, commandes −4,0 %, marge 22,4 %. ABB rachète Rotork 506 p (503 p en numéraire + acompte de 3 p payé), prime de 73 % ; actionnaires favorables le 2026-09-03, autorisations réglementaires obtenues le 2026-12-08, homologation le 2027-01-28, radiation le 2027-02-02, paiement au plus tard le 2027-02-15. À 498,6 p : PER 28,8 ajusté et 33,7 comptable sur douze mois (le PER 36,4 du radar est le comptable 2025 au prix d'offre), VE / EBIT ajusté 21,0 (24,6 comptable, maillon 20,5), cash-flow libre 2,5 %. Gain restant 0,9 % brut, ≈ 0,4 % après droit de timbre, contre ≈ −38 % en cas d'échec improbable. Verdict : éviter — plus de thèse possible, pas d'horizon de 2 ans ; exposition via ABB (ABBN.SW). Pas de piège. Analyse, pas une recommandation."
    }
+  ],
+  "CVX": [
+   {
+    "d": "2026-12-26",
+    "by": "Claude (passe de nuit, analyse complète) — 01 h 13",
+    "type": "complète",
+    "cours": 209.73,
+    "verdict": "attendre — piège possible de haut de cycle. Deuxième intégré américain (3 970 kbep/j sur neuf mois 2026), bilan très solide (dette nette de 20,7 Md$, 0,32 fois l'EBITDA), point mort sous 50 $ le Brent et 39 ans de hausse du dividende. Mais le bénéfice de douze mois au 2026-09-30 (27,0 Md$, 2,2 fois celui de 2025) vient d'un baril de guerre : détroit d'Ormuz restreint depuis mars 2026, Brent moyen de 94 $ sur neuf mois (69 $ en 2025) et marges de raffinage exceptionnelles (aval : 9,0 Md$ sur neuf mois contre 2,2). À 209,73 $ (11 % sous le plus haut de 235,52 $ du 2026-10-30, +40 % sur un an) : PER de 15,4 sur douze mois, mais 25 à 34 sur un bénéfice ramené à 70 $ le Brent ; VE / EBITDA 6,7 (≈ 10,9 normalisé) ; cash-flow libre 8,3 % (≈ 4,4 % normalisé). L'EIA voit le Brent à 85 $ en 2027 puis 77 $ fin 2027. Espérance ≈ −3 % à 12 mois et ≈ 1 %/an à 5 ans : on attend un cours plus bas (≈ 170 $, 20 fois le bénéfice de mi-cycle) ou un baril durablement plus haut",
+    "n": {
+     "q": 68,
+     "p": 50,
+     "v": 50,
+     "conf": "moyenne",
+     "per": 15.4,
+     "per_base": "BPA dilué comptable de douze mois au 2026-09-30 (13,65 $ ; 14,7 ajusté) ; 25 à 34 sur un bénéfice ramené à 70 $ le Brent",
+     "per_cycle": 25.0,
+     "ev": 6.7,
+     "evk": "VE / EBITDA de douze mois, dette nette au bilan du 2026-09-30 (≈ 10,9 à prix normalisé ; VE / EBIT 10,7)",
+     "fcf": 8.3,
+     "fcf_norm": 4.4,
+     "cap": 382.6,
+     "cap_usd": 409.2,
+     "marge": 17.8,
+     "roic": 13.3,
+     "nd_ebitda": 0.32,
+     "prod_kbepj": 3970,
+     "reserves_mbep": 10591,
+     "annees_reserves": 7.8,
+     "renouvellement_reserves": 158,
+     "point_mort_baril": 50,
+     "sensibilite_1usd_musd": 600,
+     "brent_moyen_ttm": 86.5,
+     "capex_mdusd": 17.3,
+     "rdt_div": 3.4,
+     "annees_hausse_div": 39,
+     "retour_actionnaire_pct_cap": 6.1,
+     "piege": true,
+     "petite": false
+    },
+    "pil": {
+     "02": 4.5,
+     "03": 3,
+     "04": 3.5,
+     "05": 2.5,
+     "06": 3.5,
+     "07": 3,
+     "08": 3,
+     "09": 4.5,
+     "10": 3.5,
+     "11": 2.5,
+     "12": 2.5,
+     "13": 2.5,
+     "14": 2.5,
+     "15": 2
+    },
+    "chg": "Première fiche.",
+    "s": "Analyse complète : qualité 68, potentiel 50, valorisation 50, confiance moyenne. Chevron (NYSE), deuxième intégré américain : 3 723 kbep/j en 2025, ≈ 3 970 en 2026, réserves de 10,6 Md bep (7,8 ans). Hess racheté ≈ 48 Md$ (clôture 2025-07-18 après l'arbitrage gagné contre ExxonMobil : 30 % de Stabroek), 301 M d'actions émises, 8,8 Md$ de dette reprise. Plan 2030 à 70 $ : BPA +10 %/an, production +2 à 3 %/an, 3-4 Md$ d'économies fin 2026, rachats 10-20 Md$/an, point mort sous 50 $. Dette nette 20,7 Md$ (0,32 fois l'EBITDA). 2026 = baril de guerre (Ormuz restreint depuis mars, Brent 94 $ sur neuf mois contre 69 $ en 2025) et raffinage au pic : résultat de douze mois 27,0 Md$, 2,2 fois 2025. À 209,73 $ (−11 % sous le plus haut de 235,52 $) : PER 15,4 sur douze mois mais 25 à 34 à prix de cycle, VE/EBITDA 6,7 (≈ 10,9 normalisé), cash-flow libre 8,3 % (≈ 4,4 % normalisé). Piège possible de haut de cycle. Dividende 3,4 %, 39 ans de hausse. Espérance ≈ −3 % à 12 mois, ≈ 1 %/an à 5 ans, asymétrie 0,55. Attendre (≈ 170 $). Hors PEA. Analyse, pas une recommandation."
+   }
   ]
  }
 }
