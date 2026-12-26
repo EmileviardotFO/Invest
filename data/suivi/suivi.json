@@ -4,8 +4,8 @@
  "file": {
   "total": 1399,
   "todo": 1157,
-  "en_cours": 5,
-  "fait": 237,
+  "en_cours": 4,
+  "fait": 238,
   "maj_file": "2026-12-25"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "CVX",
    "name": "CHEVRON CORP",
    "type": "complete",
-   "started": "2026-12-26T01:15:00Z"
-  },
-  {
-   "symbol": "KBC.BR",
-   "name": "KBC",
-   "type": "rapide",
    "started": "2026-12-26T01:15:00Z"
   },
   {
@@ -959,11 +953,11 @@
  },
  "realise": {
   "complete": 37,
-  "rapide": 200
+  "rapide": 201
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.6
+  "rapide": 10.7
  },
  "projection_objectif": {
   "complete": "2027-01-03",
@@ -1092,9 +1086,9 @@
   {
    "date": "2026-12-26",
    "complete": 0,
-   "rapide": 2,
+   "rapide": 3,
    "cumul_complete": 37,
-   "cumul_rapide": 200
+   "cumul_rapide": 201
   }
  ],
  "secteurs": {
@@ -1119,7 +1113,7 @@
    "complete_fait": 1
   },
   "finance": {
-   "fait": 38,
+   "fait": 39,
    "todo": 119,
    "complete_fait": 8
   },
@@ -2715,7 +2709,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 184,
+  "pas encore contrôlée": 185,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3633,6 +3627,11 @@
   },
   {
    "symbole": "CKN.L",
+   "date": "2026-12-26",
+   "type": "rapide"
+  },
+  {
+   "symbole": "KBC.BR",
    "date": "2026-12-26",
    "type": "rapide"
   },
