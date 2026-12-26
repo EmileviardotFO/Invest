@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-26 01:48 UTC",
+ "genere": "2026-12-26 05:06 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1399,
-  "todo": 1157,
-  "en_cours": 0,
-  "fait": 242,
+  "todo": 1150,
+  "en_cours": 6,
+  "fait": 243,
   "maj_file": "2026-12-25"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-26 04:47",
-   "utc": "2026-12-26 04:47",
-   "complete": [
-    {
-     "symbol": "GE",
-     "name": "GENERAL ELECTRIC CO",
-     "maillon": "aeronautique-defense",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 287,
-     "reason": "Leader du maillon Aéronautique et défense (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "EBS.VI",
-     "name": "Erste Group",
-     "maillon": "banques",
-     "pays": "Autriche",
-     "source": "radar",
-     "priority": 552
-    },
-    {
-     "symbol": "HSX.L",
-     "name": "Hiscox",
-     "maillon": "assurance",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 568
-    },
-    {
-     "symbol": "PEAB-B.ST",
-     "name": "Peab",
-     "maillon": "construction-ingenierie",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 569
-    },
-    {
-     "symbol": "OLED",
-     "name": "UNIVERSAL DISPLAY CORP \\PA\\",
-     "maillon": "composants-instruments",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 609
-    },
-    {
-     "symbol": "ECG",
-     "name": "Everus Construction Group, Inc.",
-     "maillon": "construction-ingenierie",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 611
-    },
-    {
-     "symbol": "CWCO",
-     "name": "Consolidated Water Co. Ltd.",
-     "maillon": "gaz-eau",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 612
-    }
-   ]
+   "symbol": "EBS.VI",
+   "name": "Erste Group",
+   "type": "rapide",
+   "started": "2026-12-26T04:50:21Z"
   },
+  {
+   "symbol": "HSX.L",
+   "name": "Hiscox",
+   "type": "rapide",
+   "started": "2026-12-26T04:50:21Z"
+  },
+  {
+   "symbol": "PEAB-B.ST",
+   "name": "Peab",
+   "type": "rapide",
+   "started": "2026-12-26T04:50:21Z"
+  },
+  {
+   "symbol": "OLED",
+   "name": "UNIVERSAL DISPLAY CORP \\PA\\",
+   "type": "rapide",
+   "started": "2026-12-26T04:50:21Z"
+  },
+  {
+   "symbol": "ECG",
+   "name": "Everus Construction Group, Inc.",
+   "type": "rapide",
+   "started": "2026-12-26T04:50:21Z"
+  },
+  {
+   "symbol": "CWCO",
+   "name": "Consolidated Water Co. Ltd.",
+   "type": "rapide",
+   "started": "2026-12-26T04:50:21Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-27 01:13",
    "utc": "2026-12-27 01:13",
@@ -919,6 +891,71 @@
      "priority": 822
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-02 04:47",
+   "utc": "2027-01-02 04:47",
+   "complete": [
+    {
+     "symbol": "FRES.L",
+     "name": "Fresnillo",
+     "maillon": "or-precieux",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 580,
+     "reason": "Leader européen du maillon Or et métaux précieux (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "ECHO",
+     "name": "EchoStar CORP",
+     "maillon": "telecoms",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 824
+    },
+    {
+     "symbol": "PAYC",
+     "name": "Paycom Software, Inc.",
+     "maillon": "logiciels",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 825
+    },
+    {
+     "symbol": "SU",
+     "name": "SUNCOR ENERGY INC",
+     "maillon": "integre-raffinage",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 826
+    },
+    {
+     "symbol": "SWBI",
+     "name": "SMITH & WESSON BRANDS, INC.",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 827
+    },
+    {
+     "symbol": "NXT.L",
+     "name": "NEXT PLC",
+     "maillon": "luxe-mode",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 836
+    },
+    {
+     "symbol": "RCO.PA",
+     "name": "REMY COINTREAU",
+     "maillon": "boissons",
+     "pays": "France",
+     "source": "radar",
+     "priority": 837
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,15 +964,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 38,
+  "complete": 39,
   "rapide": 204
  },
  "rythme_7_jours": {
-  "complete": 1.9,
+  "complete": 2.0,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-02",
+  "complete": "2027-01-01",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1060,9 +1097,9 @@
   },
   {
    "date": "2026-12-26",
-   "complete": 1,
+   "complete": 2,
    "rapide": 6,
-   "cumul_complete": 38,
+   "cumul_complete": 39,
    "cumul_rapide": 204
   }
  ],
@@ -1073,13 +1110,13 @@
    "complete_fait": 1
   },
   "defense": {
-   "fait": 10,
-   "todo": 40,
-   "complete_fait": 0
+   "fait": 11,
+   "todo": 39,
+   "complete_fait": 1
   },
   "electrification": {
    "fait": 41,
-   "todo": 148,
+   "todo": 146,
    "complete_fait": 5
   },
   "energie": {
@@ -1089,7 +1126,7 @@
   },
   "finance": {
    "fait": 40,
-   "todo": 119,
+   "todo": 117,
    "complete_fait": 8
   },
   "immobilier": {
@@ -1119,12 +1156,12 @@
   },
   "services-publics": {
    "fait": 13,
-   "todo": 62,
+   "todo": 61,
    "complete_fait": 2
   },
   "tech": {
    "fait": 13,
-   "todo": 88,
+   "todo": 87,
    "complete_fait": 2
   },
   "telecoms-medias": {
@@ -2684,7 +2721,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 189,
+  "pas encore contrôlée": 190,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3607,6 +3644,11 @@
   },
   {
    "symbole": "CVX",
+   "date": "2026-12-26",
+   "type": "complète"
+  },
+  {
+   "symbole": "GE",
    "date": "2026-12-26",
    "type": "complète"
   },

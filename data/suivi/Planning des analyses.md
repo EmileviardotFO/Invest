@@ -8,22 +8,20 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-26 01:48 UTC.
+Généré le 2026-12-26 05:06 UTC.
 
-**File** : 1157 à faire · 0 en cours · 242 faites (file mise à jour le 2026-12-25).
+**File** : 1150 à faire · 6 en cours · 243 faites (file mise à jour le 2026-12-25).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 26/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : GENERAL ELECTRIC CO (GE) — aeronautique-defense · États-Unis · source leader
-- Rapide : Erste Group (EBS.VI) — banques · Autriche · source radar
-- Rapide : Hiscox (HSX.L) — assurance · Royaume-Uni · source radar
-- Rapide : Peab (PEAB-B.ST) — construction-ingenierie · Suède · source radar
-- Rapide : UNIVERSAL DISPLAY CORP \PA\ (OLED) — composants-instruments · États-Unis · source radar
-- Rapide : Everus Construction Group, Inc. (ECG) — construction-ingenierie · États-Unis · source radar
-- Rapide : Consolidated Water Co. Ltd. (CWCO) — gaz-eau · États-Unis · source radar · petite capitalisation
+- Erste Group (EBS.VI) — rapide, commencée 2026-12-26T04:50:21Z
+- Hiscox (HSX.L) — rapide, commencée 2026-12-26T04:50:21Z
+- Peab (PEAB-B.ST) — rapide, commencée 2026-12-26T04:50:21Z
+- UNIVERSAL DISPLAY CORP \PA\ (OLED) — rapide, commencée 2026-12-26T04:50:21Z
+- Everus Construction Group, Inc. (ECG) — rapide, commencée 2026-12-26T04:50:21Z
+- Consolidated Water Co. Ltd. (CWCO) — rapide, commencée 2026-12-26T04:50:21Z
 
 ## Nuit du 27/12/2026
 
@@ -155,4 +153,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Colruyt Group (COLR.BR) — grande-distribution · Belgique · source radar
 - Rapide : GoDaddy Inc. (GDDY) — internet · États-Unis · source leader
 - Rapide : SLM Corp (SLM) — credit-conso · États-Unis · source radar
+
+### Passe de 04:47
+- **Complète** : Fresnillo (FRES.L) — or-precieux · Royaume-Uni · source leader
+- Rapide : EchoStar CORP (ECHO) — telecoms · États-Unis · source leader
+- Rapide : Paycom Software, Inc. (PAYC) — logiciels · États-Unis · source radar
+- Rapide : SUNCOR ENERGY INC (SU) — integre-raffinage · États-Unis · source leader
+- Rapide : SMITH & WESSON BRANDS, INC. (SWBI) — aeronautique-defense · États-Unis · source radar · petite capitalisation
+- Rapide : NEXT PLC (NXT.L) — luxe-mode · Royaume-Uni · source leader
+- Rapide : REMY COINTREAU (RCO.PA) — boissons · France · source radar
 
