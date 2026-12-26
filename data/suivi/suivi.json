@@ -4,8 +4,8 @@
  "file": {
   "total": 1399,
   "todo": 1157,
-  "en_cours": 4,
-  "fait": 238,
+  "en_cours": 3,
+  "fait": 239,
   "maj_file": "2026-12-25"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "CVX",
    "name": "CHEVRON CORP",
    "type": "complete",
-   "started": "2026-12-26T01:15:00Z"
-  },
-  {
-   "symbol": "MTRS.ST",
-   "name": "Munters",
-   "type": "rapide",
    "started": "2026-12-26T01:15:00Z"
   },
   {
@@ -953,15 +947,15 @@
  },
  "realise": {
   "complete": 37,
-  "rapide": 201
+  "rapide": 202
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.7
+  "rapide": 10.9
  },
  "projection_objectif": {
   "complete": "2027-01-03",
-  "rapide": "2027-01-05"
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
@@ -1086,9 +1080,9 @@
   {
    "date": "2026-12-26",
    "complete": 0,
-   "rapide": 3,
+   "rapide": 4,
    "cumul_complete": 37,
-   "cumul_rapide": 201
+   "cumul_rapide": 202
   }
  ],
  "secteurs": {
@@ -1103,7 +1097,7 @@
    "complete_fait": 0
   },
   "electrification": {
-   "fait": 39,
+   "fait": 40,
    "todo": 148,
    "complete_fait": 5
   },
@@ -2709,7 +2703,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 185,
+  "pas encore contrôlée": 186,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3632,6 +3626,11 @@
   },
   {
    "symbole": "KBC.BR",
+   "date": "2026-12-26",
+   "type": "rapide"
+  },
+  {
+   "symbole": "MTRS.ST",
    "date": "2026-12-26",
    "type": "rapide"
   },
