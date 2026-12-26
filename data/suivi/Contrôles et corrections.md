@@ -14,12 +14,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 191
+- pas encore contrôlée : 192
 - corrigé : 41
 - ok : 20
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-25**. Fiches pas encore contrôlées : **191** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-25**. Fiches pas encore contrôlées : **192** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -330,6 +330,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - CVX — complète, analyse du 2026-12-26
 - EBS.VI — rapide, analyse du 2026-12-26
 - GE — complète, analyse du 2026-12-26
+- HSX.L — rapide, analyse du 2026-12-26
 - KBC.BR — rapide, analyse du 2026-12-26
 - MTRS.ST — rapide, analyse du 2026-12-26
 - ROR.L — rapide, analyse du 2026-12-26
