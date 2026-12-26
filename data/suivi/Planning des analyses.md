@@ -10,14 +10,13 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-26 01:31 UTC.
 
-**File** : 1157 à faire · 6 en cours · 236 faites (file mise à jour le 2026-12-25).
+**File** : 1157 à faire · 5 en cours · 237 faites (file mise à jour le 2026-12-25).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - CHEVRON CORP (CVX) — complète, commencée 2026-12-26T01:15:00Z
-- Veidekke (VEI.OL) — rapide, commencée 2026-12-26T01:15:00Z
 - KBC (KBC.BR) — rapide, commencée 2026-12-26T01:15:00Z
 - Munters (MTRS.ST) — rapide, commencée 2026-12-26T01:15:00Z
 - Uniqa (UQA.VI) — rapide, commencée 2026-12-26T01:15:00Z
