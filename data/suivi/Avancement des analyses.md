@@ -2,13 +2,14 @@
 type: suivi
 thème: "[[Invest Outlook]]"
 agent: invest-outlook
+maj: 2026-12-27
 source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/Invest/blob/main/data/suivi)"
 ---
 # Avancement des analyses
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-27 08:52 UTC.
+Généré le 2026-12-27 20:04 UTC.
 
 ## Objectif
 

@@ -180,7 +180,7 @@ def main():
         "controles": ctrl, "statut_fiches": dict(statut_fiches), "a_controler": a_controler, "revues": revues,
     }
 
-    fm = lambda titre: ("---\ntype: suivi\nthème: \"[[Invest Outlook]]\"\nagent: invest-outlook\n"
+    fm = lambda titre: (f"---\ntype: suivi\nthème: \"[[Invest Outlook]]\"\nagent: invest-outlook\nmaj: {genere[:10]}\n"
                         f"source: \"Invest Outlook — scripts/suivi.py ({REPO}/data/suivi)\"\n---\n"
                         f"# {titre}\n\n> Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : "
                         "ne pas modifier à la main. Données : `data/suivi/suivi.json`. "
@@ -280,7 +280,7 @@ def main():
                       ("Planning des analyses.md", planning_md), ("Avancement des analyses.md", avancement_md),
                       ("Contrôles et corrections.md", controles_md)]:
         p = OUT / name
-        sans_date = lambda s: re.sub(r'(Généré le |"genere": ")[^\n"]*', "", s)
+        sans_date = lambda s: re.sub(r'(Généré le |^maj: |"genere": ")[^\n"]*', "", s, flags=re.M)
         if p.exists() and sans_date(p.read_text(encoding="utf-8")) == sans_date(txt):
             continue
         p.write_text(txt, encoding="utf-8"); ecrits += 1
