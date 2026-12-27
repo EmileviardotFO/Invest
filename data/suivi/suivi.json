@@ -1,11 +1,11 @@
 {
- "genere": "2026-12-27 05:05 UTC",
+ "genere": "2026-12-27 05:08 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1411,
   "todo": 1148,
-  "en_cours": 4,
-  "fait": 259,
+  "en_cours": 3,
+  "fait": 260,
   "maj_file": "2026-12-26"
  },
  "en_cours": [
@@ -18,12 +18,6 @@
   {
    "symbol": "RF.PA",
    "name": "Eurazeo",
-   "type": "rapide",
-   "started": "2026-12-27T04:53:00Z"
-  },
-  {
-   "symbol": "CRL.MI",
-   "name": "Carel",
    "type": "rapide",
    "started": "2026-12-27T04:53:00Z"
   },
@@ -953,15 +947,15 @@
  },
  "realise": {
   "complete": 41,
-  "rapide": 218
+  "rapide": 219
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.4
+  "rapide": 11.6
  },
  "projection_objectif": {
   "complete": "2027-01-01",
-  "rapide": "2027-01-04"
+  "rapide": "2027-01-03"
  },
  "historique": [
   {
@@ -1093,9 +1087,9 @@
   {
    "date": "2026-12-27",
    "complete": 2,
-   "rapide": 8,
+   "rapide": 9,
    "cumul_complete": 41,
-   "cumul_rapide": 218
+   "cumul_rapide": 219
   }
  ],
  "secteurs": {
@@ -1110,7 +1104,7 @@
    "complete_fait": 1
   },
   "electrification": {
-   "fait": 46,
+   "fait": 47,
    "todo": 146,
    "complete_fait": 5
   },
@@ -2716,7 +2710,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 204,
+  "pas encore contrôlée": 205,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3694,6 +3688,11 @@
   },
   {
    "symbole": "AALB.AS",
+   "date": "2026-12-27",
+   "type": "rapide"
+  },
+  {
+   "symbole": "CRL.MI",
    "date": "2026-12-27",
    "type": "rapide"
   },
