@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-27 08:52 UTC",
+ "genere": "2026-12-27 16:45 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1420,
@@ -2973,11 +2973,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "SECZ",
-   "date": "2026-12-13",
-   "type": "complète"
-  },
-  {
    "symbole": "SOL-EUR",
    "date": "2026-12-13",
    "type": "complète"
@@ -3716,6 +3711,11 @@
    "symbole": "SECT-B.ST",
    "date": "2026-12-27",
    "type": "rapide"
+  },
+  {
+   "symbole": "SECZ",
+   "date": "2026-12-27",
+   "type": "mise à jour"
   },
   {
    "symbole": "TER",
