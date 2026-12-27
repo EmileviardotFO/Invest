@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-27 01:29 UTC",
+ "genere": "2026-12-27 01:44 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1410,
   "todo": 1154,
-  "en_cours": 1,
-  "fait": 255,
+  "en_cours": 0,
+  "fait": 256,
   "maj_file": "2026-12-26"
  },
- "en_cours": [
-  {
-   "symbol": "EBS.VI",
-   "name": "Erste Group",
-   "type": "complete",
-   "started": "2026-12-27T01:14:07Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-27 04:47",
@@ -934,15 +927,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 39,
+  "complete": 40,
   "rapide": 216
  },
  "rythme_7_jours": {
-  "complete": 1.7,
+  "complete": 1.9,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-03",
+  "complete": "2027-01-02",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1074,9 +1067,9 @@
   },
   {
    "date": "2026-12-27",
-   "complete": 0,
+   "complete": 1,
    "rapide": 6,
-   "cumul_complete": 39,
+   "cumul_complete": 40,
    "cumul_rapide": 216
   }
  ],
@@ -1102,9 +1095,9 @@
    "complete_fait": 2
   },
   "finance": {
-   "fait": 45,
+   "fait": 46,
    "todo": 118,
-   "complete_fait": 8
+   "complete_fait": 9
   },
   "immobilier": {
    "fait": 23,
@@ -3630,11 +3623,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "EBS.VI",
-   "date": "2026-12-26",
-   "type": "rapide"
-  },
-  {
    "symbole": "ECG",
    "date": "2026-12-26",
    "type": "rapide"
@@ -3693,6 +3681,11 @@
    "symbole": "DANSKE.CO",
    "date": "2026-12-27",
    "type": "rapide"
+  },
+  {
+   "symbole": "EBS.VI",
+   "date": "2026-12-27",
+   "type": "complète"
   },
   {
    "symbole": "JYSK.CO",
