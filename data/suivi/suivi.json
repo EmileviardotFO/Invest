@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-26 08:40 UTC",
+ "genere": "2026-12-27 01:28 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1410,
-  "todo": 1161,
-  "en_cours": 0,
-  "fait": 249,
+  "todo": 1154,
+  "en_cours": 6,
+  "fait": 250,
   "maj_file": "2026-12-26"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-27 01:13",
-   "utc": "2026-12-27 01:13",
-   "complete": [
-    {
-     "symbol": "EBS.VI",
-     "name": "Erste Group",
-     "maillon": "banques",
-     "pays": "Autriche",
-     "source": "promotion",
-     "priority": 38,
-     "reason": "Promue par la passe rapide du 2026-12-26 (04 h 47) : qualité 80 et valorisation 70, tiers supérieur des banques notées (seule DNB a une meilleure qualité, seule GLE une meilleure valorisation) ; RoTE 20,9 % sur neuf mois 2026, PER ≈ 11 sur douze mois contre 12,3 en médiane, mais 2,2 fois l'actif tangible et marge d'intérêt gonflée par la Pologne : haut de cycle à trancher"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "OEM-B.ST",
-     "name": "OEM International",
-     "maillon": "distribution-industrielle",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 556
-    },
-    {
-     "symbol": "VLK.AS",
-     "name": "Van Lanschot Kempen",
-     "maillon": "gestion-actifs",
-     "pays": "Pays-Bas",
-     "source": "radar",
-     "priority": 557
-    },
-    {
-     "symbol": "ZIG.L",
-     "name": "Zigup",
-     "maillon": "transport-logistique",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 565
-    },
-    {
-     "symbol": "DANSKE.CO",
-     "name": "Danske Bank",
-     "maillon": "banques",
-     "pays": "Danemark",
-     "source": "radar",
-     "priority": 566
-    },
-    {
-     "symbol": "AALB.AS",
-     "name": "Aalberts",
-     "maillon": "machines",
-     "pays": "Pays-Bas",
-     "source": "radar",
-     "priority": 571
-    },
-    {
-     "symbol": "JYSK.CO",
-     "name": "Jyske Bank",
-     "maillon": "banques",
-     "pays": "Danemark",
-     "source": "radar",
-     "priority": 579
-    }
-   ]
+   "symbol": "EBS.VI",
+   "name": "Erste Group",
+   "type": "complete",
+   "started": "2026-12-27T01:14:07Z"
   },
+  {
+   "symbol": "VLK.AS",
+   "name": "Van Lanschot Kempen",
+   "type": "rapide",
+   "started": "2026-12-27T01:14:07Z"
+  },
+  {
+   "symbol": "ZIG.L",
+   "name": "Zigup",
+   "type": "rapide",
+   "started": "2026-12-27T01:14:07Z"
+  },
+  {
+   "symbol": "DANSKE.CO",
+   "name": "Danske Bank",
+   "type": "rapide",
+   "started": "2026-12-27T01:14:07Z"
+  },
+  {
+   "symbol": "AALB.AS",
+   "name": "Aalberts",
+   "type": "rapide",
+   "started": "2026-12-27T01:14:07Z"
+  },
+  {
+   "symbol": "JYSK.CO",
+   "name": "Jyske Bank",
+   "type": "rapide",
+   "started": "2026-12-27T01:14:07Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-27 04:47",
    "utc": "2026-12-27 04:47",
@@ -919,6 +891,71 @@
      "priority": 828
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-03 01:13",
+   "utc": "2027-01-03 01:13",
+   "complete": [
+    {
+     "symbol": "ATCO-A.ST",
+     "name": "ATLAS COPCO AKTIEBOLAG",
+     "maillon": "machines",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 593,
+     "reason": "Leader européen du maillon Machines et équipements industriels (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "COLR.BR",
+     "name": "Colruyt Group",
+     "maillon": "grande-distribution",
+     "pays": "Belgique",
+     "source": "radar",
+     "priority": 836
+    },
+    {
+     "symbol": "GDDY",
+     "name": "GoDaddy Inc.",
+     "maillon": "internet",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 837
+    },
+    {
+     "symbol": "SLM",
+     "name": "SLM Corp",
+     "maillon": "credit-conso",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 838
+    },
+    {
+     "symbol": "ECHO",
+     "name": "EchoStar CORP",
+     "maillon": "telecoms",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 840
+    },
+    {
+     "symbol": "PAYC",
+     "name": "Paycom Software, Inc.",
+     "maillon": "logiciels",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 841
+    },
+    {
+     "symbol": "SU",
+     "name": "SUNCOR ENERGY INC",
+     "maillon": "integre-raffinage",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 842
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 39,
-  "rapide": 210
+  "rapide": 211
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.7,
+  "rapide": 10.4
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-03",
+  "rapide": "2027-01-05"
  },
  "historique": [
   {
@@ -1064,6 +1101,13 @@
    "rapide": 12,
    "cumul_complete": 39,
    "cumul_rapide": 210
+  },
+  {
+   "date": "2026-12-27",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 39,
+   "cumul_rapide": 211
   }
  ],
  "secteurs": {
@@ -1078,8 +1122,8 @@
    "complete_fait": 1
   },
   "electrification": {
-   "fait": 43,
-   "todo": 151,
+   "fait": 44,
+   "todo": 148,
    "complete_fait": 5
   },
   "energie": {
@@ -1089,7 +1133,7 @@
   },
   "finance": {
    "fait": 42,
-   "todo": 122,
+   "todo": 118,
    "complete_fait": 8
   },
   "immobilier": {
@@ -2684,7 +2728,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 196,
+  "pas encore contrôlée": 197,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3668,6 +3712,11 @@
   {
    "symbole": "VEI.OL",
    "date": "2026-12-26",
+   "type": "rapide"
+  },
+  {
+   "symbole": "OEM-B.ST",
+   "date": "2026-12-27",
    "type": "rapide"
   }
  ],
