@@ -10310,6 +10310,40 @@
     "chg": "Première fiche.",
     "s": "Passe rapide : qualité 85, potentiel 40, valorisation 20, confiance moyenne. Verdict : attendre. Sectra (Stockholm : SECT B), logiciels d'imagerie médicale, exercice mai-avril. Douze mois au 2026-10-31 : chiffre d'affaires 4 107 MSEK, résultat d'exploitation 857 MSEK (20,9 %), BPA 3,56 SEK ; récurrent 71 % ; trésorerie nette ≈ 1,26 Md SEK ; semestre +35 %, mais prises de commandes −58 %. À 420,60 SEK : PER 118, VE / EBIT 93 (maillon européen 29,7 et 21,9), cash-flow ≈ 1,2 %. Erreur d'unité de l'étage 1 corrigée. Analyse, pas une recommandation."
    }
+  ],
+  "RF.PA": [
+   {
+    "d": "2026-12-27",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 04 h 47",
+    "type": "rapide",
+    "cours": 48.84,
+    "verdict": "à surveiller — société d'investissement et gérant d'actifs non cotés (40,1 Md€ d'actifs sous gestion) qui cote environ la moitié de sa valeur comptable : à 48,84 € (2026-12-24), 0,53 fois les fonds propres par action (91,7 €) et 42 % sous la valeur du portefeuille nette de la dette de la holding (≈ 84,2 €), avec un dividende de 2,92 € (6,0 %) et des rachats de 4 % du capital en 2026, 9 % visés en 2027. Mais la décote est ancienne et en partie méritée : résultats nets négatifs en 2024 et 2025, gestion d'actifs encore petite face aux grands du maillon, dette de la holding de 1 389 M€ (≈ 20 % du portefeuille) qui finance une partie des distributions. Note de valorisation élevée, qualité moyenne.",
+    "n": {
+     "q": 57,
+     "p": 60,
+     "v": 80,
+     "conf": "faible",
+     "per": null,
+     "pb": 0.53,
+     "per_base": "Résultat net négatif : PER non calculé ; cours / fonds propres 0,53 (91,7 € par action au 2026-06-30)",
+     "decote_anr": 42,
+     "dividende_rdt": 6.0,
+     "cap": 3.2,
+     "cap_unit": "Md€",
+     "piege": false,
+     "petite": false
+    },
+    "pil": {
+     "02": 3,
+     "04": 2.5,
+     "05": 3,
+     "09": 3,
+     "14": 4,
+     "15": 3
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 57, potentiel 60, valorisation 80, confiance faible. Eurazeo (Paris : RF), holding et gérant de non coté (40,1 Md€ d'actifs, FRE 78 M€ au 1er semestre 2026, marge 36,6 %). À 48,84 € : 0,53 fois les fonds propres (91,7 €), décote ≈ 42 % sur la valeur nette du portefeuille (≈ 84,2 €), dividende 6,0 %, rachats de 4 % du capital en 2026 et 9 % visés en 2027. Mais résultats nets négatifs en 2024-2025 et dette de la holding de 1 389 M€ qui finance une partie des distributions. Éligible au PEA. Analyse, pas une recommandation."
+   }
   ]
  }
 }
