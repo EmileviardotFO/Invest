@@ -10,14 +10,13 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-27 01:29 UTC.
 
-**File** : 1154 à faire · 5 en cours · 251 faites (file mise à jour le 2026-12-26).
+**File** : 1154 à faire · 4 en cours · 252 faites (file mise à jour le 2026-12-26).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - Erste Group (EBS.VI) — complète, commencée 2026-12-27T01:14:07Z
-- Zigup (ZIG.L) — rapide, commencée 2026-12-27T01:14:07Z
 - Danske Bank (DANSKE.CO) — rapide, commencée 2026-12-27T01:14:07Z
 - Aalberts (AALB.AS) — rapide, commencée 2026-12-27T01:14:07Z
 - Jyske Bank (JYSK.CO) — rapide, commencée 2026-12-27T01:14:07Z
