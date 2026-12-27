@@ -1,11 +1,11 @@
 {
- "genere": "2026-12-27 05:03 UTC",
+ "genere": "2026-12-27 05:05 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1411,
   "todo": 1148,
-  "en_cours": 5,
-  "fait": 258,
+  "en_cours": 4,
+  "fait": 259,
   "maj_file": "2026-12-26"
  },
  "en_cours": [
@@ -30,12 +30,6 @@
   {
    "symbol": "SECT-B.ST",
    "name": "SECTRA Aktiebolag",
-   "type": "rapide",
-   "started": "2026-12-27T04:53:00Z"
-  },
-  {
-   "symbol": "XYZ",
-   "name": "Block, Inc.",
    "type": "rapide",
    "started": "2026-12-27T04:53:00Z"
   }
@@ -959,11 +953,11 @@
  },
  "realise": {
   "complete": 41,
-  "rapide": 217
+  "rapide": 218
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.3
+  "rapide": 11.4
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1099,9 +1093,9 @@
   {
    "date": "2026-12-27",
    "complete": 2,
-   "rapide": 7,
+   "rapide": 8,
    "cumul_complete": 41,
-   "cumul_rapide": 217
+   "cumul_rapide": 218
   }
  ],
  "secteurs": {
@@ -1126,7 +1120,7 @@
    "complete_fait": 2
   },
   "finance": {
-   "fait": 46,
+   "fait": 47,
    "todo": 116,
    "complete_fait": 9
   },
@@ -2722,7 +2716,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 203,
+  "pas encore contrôlée": 204,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3735,6 +3729,11 @@
   },
   {
    "symbole": "VLK.AS",
+   "date": "2026-12-27",
+   "type": "rapide"
+  },
+  {
+   "symbole": "XYZ",
    "date": "2026-12-27",
    "type": "rapide"
   },
