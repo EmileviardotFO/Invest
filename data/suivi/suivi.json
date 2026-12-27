@@ -1,9 +1,9 @@
 {
- "genere": "2026-12-27 16:45 UTC",
+ "genere": "2026-12-27 21:24 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
-  "total": 1420,
-  "todo": 1157,
+  "total": 1640,
+  "todo": 1377,
   "en_cours": 0,
   "fait": 263,
   "maj_file": "2026-12-27"
@@ -1076,7 +1076,7 @@
  "secteurs": {
   "alimentation": {
    "fait": 10,
-   "todo": 71,
+   "todo": 75,
    "complete_fait": 1
   },
   "defense": {
@@ -1086,7 +1086,7 @@
   },
   "electrification": {
    "fait": 48,
-   "todo": 151,
+   "todo": 198,
    "complete_fait": 5
   },
   "energie": {
@@ -1096,7 +1096,7 @@
   },
   "finance": {
    "fait": 48,
-   "todo": 120,
+   "todo": 194,
    "complete_fait": 9
   },
   "immobilier": {
@@ -1106,22 +1106,22 @@
   },
   "logiciels": {
    "fait": 20,
-   "todo": 71,
+   "todo": 75,
    "complete_fait": 6
   },
   "luxe": {
    "fait": 21,
-   "todo": 146,
+   "todo": 204,
    "complete_fait": 4
   },
   "mines": {
    "fait": 12,
-   "todo": 114,
+   "todo": 130,
    "complete_fait": 0
   },
   "sante": {
    "fait": 16,
-   "todo": 103,
+   "todo": 113,
    "complete_fait": 2
   },
   "services-publics": {
@@ -1131,7 +1131,7 @@
   },
   "tech": {
    "fait": 16,
-   "todo": 87,
+   "todo": 94,
    "complete_fait": 3
   },
   "telecoms-medias": {
@@ -3746,6 +3746,10 @@
   {
    "date": "2026-12-20",
    "fichier": "data/revues/2026-12-20.md"
+  },
+  {
+   "date": "2026-12-27",
+   "fichier": "data/revues/2026-12-27.md"
   }
  ]
 }
