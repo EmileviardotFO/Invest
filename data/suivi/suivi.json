@@ -4,20 +4,14 @@
  "file": {
   "total": 1640,
   "todo": 1370,
-  "en_cours": 3,
-  "fait": 267,
+  "en_cours": 2,
+  "fait": 268,
   "maj_file": "2026-12-27"
  },
  "en_cours": [
   {
    "symbol": "COST.L",
    "name": "COSTAIN GROUP PLC",
-   "type": "rapide",
-   "started": "2026-12-28T01:25:00Z"
-  },
-  {
-   "symbol": "SBMO.AS",
-   "name": "SBM OFFSHORE N.V.",
    "type": "rapide",
    "started": "2026-12-28T01:25:00Z"
   },
@@ -947,15 +941,15 @@
  },
  "realise": {
   "complete": 42,
-  "rapide": 225
+  "rapide": 226
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 10.7
+  "rapide": 10.9
  },
  "projection_objectif": {
   "complete": "2027-01-02",
-  "rapide": "2027-01-05"
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
@@ -1094,9 +1088,9 @@
   {
    "date": "2026-12-28",
    "complete": 1,
-   "rapide": 3,
+   "rapide": 4,
    "cumul_complete": 42,
-   "cumul_rapide": 225
+   "cumul_rapide": 226
   }
  ],
  "secteurs": {
@@ -1116,7 +1110,7 @@
    "complete_fait": 5
   },
   "energie": {
-   "fait": 12,
+   "fait": 13,
    "todo": 88,
    "complete_fait": 2
   },
@@ -2717,7 +2711,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 211,
+  "pas encore contrôlée": 212,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3760,6 +3754,11 @@
   },
   {
    "symbole": "COFA.PA",
+   "date": "2026-12-28",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SBMO.AS",
    "date": "2026-12-28",
    "type": "rapide"
   },
