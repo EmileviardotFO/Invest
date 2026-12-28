@@ -2,21 +2,21 @@
 type: suivi
 thème: "[[Invest Outlook]]"
 agent: invest-outlook
-maj: 2026-12-27
+maj: 2026-12-28
 source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/Invest/blob/main/data/suivi)"
 ---
 # Avancement des analyses
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-27 21:24 UTC.
+Généré le 2026-12-28 01:21 UTC.
 
 ## Objectif
 
 | | Objectif au 07/01/2027 | Réalisé | Reste | Rythme (moyenne 7 derniers jours actifs) | Atteint vers |
 |---|---|---|---|---|---|
-| Complètes | 50 | 41 | 9 | 2,0 / jour | 2027-01-01 |
-| Rapides | 300 | 222 | 78 | 12,0 / jour | 2027-01-03 |
+| Complètes | 50 | 42 | 8 | 1,9 / jour | 2027-01-02 |
+| Rapides | 300 | 222 | 78 | 10,3 / jour | 2027-01-05 |
 
 Décompte : éléments passés à « fait » dans `data/queue.json` (les analyses faites hors de la file, comme les passes sectorielles d'avant le 8/12, ne sont pas comptées ici).
 
@@ -43,23 +43,24 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | 2026-12-25 | 2 | 12 | 37 | 198 |
 | 2026-12-26 | 2 | 12 | 39 | 210 |
 | 2026-12-27 | 2 | 12 | 41 | 222 |
+| 2026-12-28 | 1 | 0 | 42 | 222 |
 
 ## Couverture par secteur
 
 | Secteur | Faites | dont complètes | À faire |
 |---|---|---|---|
-| electrification | 48 | 5 | 198 |
-| finance | 48 | 9 | 194 |
+| electrification | 48 | 5 | 196 |
+| finance | 48 | 9 | 193 |
 | immobilier | 23 | 5 | 41 |
 | luxe | 21 | 4 | 204 |
-| logiciels | 20 | 6 | 75 |
+| logiciels | 20 | 6 | 74 |
+| tech | 17 | 4 | 93 |
 | sante | 16 | 2 | 113 |
-| tech | 16 | 3 | 94 |
 | services-publics | 14 | 2 | 61 |
-| energie | 12 | 2 | 89 |
+| energie | 12 | 2 | 88 |
 | mines | 12 | 0 | 130 |
 | telecoms-medias | 12 | 1 | 64 |
-| defense | 11 | 1 | 39 |
+| defense | 11 | 1 | 38 |
 | alimentation | 10 | 1 | 75 |
 
 ## Revues du dimanche

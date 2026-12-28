@@ -4,7 +4,7 @@
  "place": "Nasdaq Global Select Market",
  "cur": "USD",
  "cours": 220.35,
- "verdict": "à surveiller — leader du test de semi-conducteurs, en duopole avec Advantest, porté par la vague de l'intelligence artificielle : chiffre d'affaires du 3e trimestre 2026 +70 % sur un an, marge d'exploitation de 32 % sur douze mois, aucune dette. À 220,35 $ (2026-12-24, −54 % depuis le plus haut de 483,84 $ du 2026-06-30), PER 25,3 sur douze mois (24,2 sur l'exercice 2026 visé), VE / EBIT 21,1, rendement du cash-flow libre 3,0 %, proches des médianes du maillon (28,4 ; 23,2 ; 2,7 %). Le prix n'est plus excessif, mais il porte sur un bénéfice de haut de cycle (marge d'exploitation moyenne de 21,6 % sur dix ans) et sur quelques gros clients (19 %, 12 % et 10 % du chiffre d'affaires 2025). PROMOTION en analyse complète (qualité 76, valorisation 60, premier tiers du maillon) pour trancher la durée du cycle.",
+ "verdict": "à surveiller — leader du test de semi-conducteurs, en duopole avec Advantest, porté par l'IA (plus de 60 % du chiffre d'affaires) : douze mois à 5 000,7 M$ (+57 %), marge d'exploitation 32,1 %, ROIC ≈ 45 %, aucune dette. À 220,35 $ (2026-12-24, −54 % depuis le plus haut), PER 25,3 sur douze mois (24,2 sur 2026 visé), VE / EBIT 21,1, rendement du cash-flow libre 3,0 %, proches des médianes du maillon. L'analyse complète confirme la qualité (73) mais le prix porte sur un bénéfice de haut de cycle (marge moyenne 21,6 % sur dix ans) et sur des clients concentrés (cinq premiers = 44 %, Taïwan 36 % des ventes). La société a déjà presque atteint son modèle de moyen terme : la question n'est plus la croissance mais sa durée. Pas de critère éliminatoire.",
  "eliminatoires": "Aucun critère déclenché. Aucune dette au 2026-09-27 (ligne de crédit tirée de 200 M$ fin 2025, remboursée ; 350 M$ tirés et 550 M$ remboursés sur neuf mois ; frais d'émission de dette de 2,7 M$ au 3e trimestre, ligne vraisemblablement renouvelée avant son échéance du 2026-12-10 — à vérifier). Identité vérifiée : Teradyne, Inc., Massachusetts, siège à North Reading, CIK SEC 97210, Nasdaq : TER ; 156 555 950 actions au 2026-02-16 (page de garde du 10-K 2025). Pas une petite capitalisation (34,4 Md$). Homonyme à écarter : aucun connu.",
  "structurel": "Baisse surtout passagère côté société, mais le bénéfice est cyclique. Le cours a doublé au 1er semestre 2026 (plus haut 483,84 $ le 2026-06-30) puis a perdu 54 % : chute de 17,4 % la semaine des résultats du 1er trimestre (prévision du 2e trimestre en retrait séquentiel), −15 % le 2026-11-05, ≈ −32 % dans le mois suivant les résultats du 3e trimestre alors même qu'ils dépassaient la prévision, −8,3 % le 2026-12-22 avec tout le secteur (projet de loi limitant les exportations de puces). Les fondamentaux n'ont pas reculé : chiffre d'affaires du 3e trimestre 1 306,0 M$ (+70 %), prévision du 4e de 1 250 à 1 350 M$. Ce qui a changé, c'est le multiple : PER prévu passé d'environ 48 (mai 2026, presse) à 24. Avis : passager tant que les commandes liées à l'IA tiennent ; le risque structurel est un retournement du cycle des équipements, pas une perte de position.",
  "these": "Teradyne fabrique des testeurs de puces (Semiconductor Test : 1 072 M$ au 3e trimestre 2026, 82 %), des équipements de test de produits et de liaisons (Product Test : 138 M$) et des robots collaboratifs (Universal Robots, MiR : 96 M$). Avec Advantest, elle se partage l'essentiel du test des processeurs et mémoires. Douze mois au 2026-09-27 : chiffre d'affaires 5 000,7 M$, résultat d'exploitation 1 606,0 M$ (32,1 %), résultat net 1 373,0 M$, BPA 8,70 $, cash-flow libre 1 024,8 M$. Le cours suppose environ 5 % de croissance par an : raisonnable si l'IA soutient le test, cher si le cycle se retourne comme en 2023 (chiffre d'affaires −15 %).",
@@ -23,6 +23,21 @@
    "contre": [
     "Débouché concentré sur quelques fabricants asiatiques ; 89 % des ventes hors des États-Unis (2025)",
     "Robotique (≈ 7 % des ventes) sans rôle stratégique démontré"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2.5,
+   "conf": "élevée",
+   "pour": [
+    "Plus de 60 % du chiffre d'affaires lié à l'IA (direction, appel du 2026-10-28) : processeurs de calcul, mémoire à large bande (HBM), liaisons à haut débit",
+    "Marché du test (ATE) estimé à ≈ 9 Md$ en 2025 par la société, visé à 12-14 Md$ à moyen terme (lettre aux actionnaires, mars 2026)"
+   ],
+   "contre": [
+    "Concentration : premier client direct 19 % des ventes 2025, deux clients prescripteurs 12 % et 10 %, cinq premiers clients 44 % (32 % en 2023) (10-K 2025)",
+    "Ventes 2025 par pays : Taïwan 36 % (21 % en 2024), Chine 14 %, Corée 14 %, États-Unis 11 % ; 89 % hors des États-Unis (10-K 2025)",
+    "Dépendance indirecte au capex des hyperscalers et à quelques fabricants de puces (TSMC, SK Hynix probables, non nommés)"
    ]
   },
   {
@@ -55,6 +70,50 @@
    ]
   },
   {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Modèle de résultat moyen terme (≈ 6 Md$ de chiffre d'affaires, BPA ajusté 9,50-11,00 $) presque atteint dès 2026 : douze mois à 5 000,7 M$ et BPA comptable 2026 visé ≈ 9,11 $ (notre calcul)",
+    "Résultat du 3e trimestre 2026 au-dessus de la prévision ; restructuration de la robotique engagée dès 2025 (≈ 400 postes)",
+    "Comptes certifiés, aucune anomalie relevée ; rémunération en actions modérée (64,0 M$ en 2025, 2,0 % du chiffre d'affaires)"
+   ],
+   "contre": [
+    "Prévision du 2e trimestre 2026 en retrait séquentiel mal reçue (−17,4 % sur la semaine) : visibilité courte, prévision à un trimestre seulement",
+    "Rémunération des dirigeants et date d'arrivée du directeur général (Greg Smith) non relues dans la circulaire (à vérifier)"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Croissance essentiellement organique : acquisitions récentes petites (AET 18,3 M$ et Quantifi Photonics 127,2 M$ en 2025, 75 % de MultiLane Test Products ≈ 157 M$ en 2026) face à 1,5 Md$ de chiffre d'affaires additionnel",
+    "BPA comptable +13,6 %/an de 2015 à 2025 contre +6,9 %/an pour le chiffre d'affaires (rachats : actions diluées −2,9 %/an)"
+   ],
+   "contre": [
+    "Croissance très irrégulière : 2023 −15 %, 2026 ≈ +57 % ; la moyenne sur dix ans (+6,9 %/an) est modeste",
+    "Décomposition prix / volume non publiée ; robotique en recul (308,3 M$ en 2025 contre 364,8 en 2024)"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Marge brute stable de 54,7 % à 59,6 % sur dix ans, 57,4 % même au creux de 2023 (étage 1, comptes SEC) : pouvoir de prix réel",
+    "ROIC 44,8 % (étage 1) contre 12,8 % en médiane du maillon ; marge d'exploitation 32,1 % sur douze mois contre 16,0 % au maillon",
+    "Conversion du résultat en cash ≈ 101 % cumulée sur 2015-2025 (cash-flow libre 5 446 M$ / résultat net 5 400 M$)"
+   ],
+   "contre": [
+    "Marge d'exploitation cyclique : −3,6 % en 2016, 18,7 % en 2023, moyenne 21,6 % (écart type 9,3 points)",
+    "Robotique en perte : −99,4 M$ avant impôt en 2025 (−77,6 en 2024)"
+   ]
+  },
+  {
    "id": "09",
    "nom": "Santé financière et comptable",
    "note": 4.5,
@@ -66,6 +125,65 @@
    "contre": [
     "Conversion du résultat en cash de 75 % seulement (investissements en hausse)",
     "Charges de restructuration récurrentes (38,6 M$ en 2025)"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Rachats réguliers : 702,1 M$ en 2025 (prix moyen 156,42 $ au 4e trimestre 2025, sous le cours actuel), 691,4 M$ restants sur le programme de 2 Md$",
+    "Participation de 10 % dans Technoprobe (2024) : valeur comptable 537,1 M$, valeur de marché 935,7 M$ fin 2025",
+    "Dividende faible et prudent (0,48 $ en 2025, 0,52 $ en 2026), ≈ 6 % du BPA"
+   ],
+   "contre": [
+    "Robotique (Universal Robots 2015, MiR 2018) : diversification qui perd de l'argent dix ans plus tard",
+    "Rachats concentrés quand le cours est haut ? Prix moyen 2026 non relu (10-Q, partie II, à vérifier)"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Recherche et développement 504,6 M$ en 2025, 15,8 % du chiffre d'affaires (460,9 M$ en 2024)",
+    "Achats ciblés pour le test optique et photonique (Quantifi Photonics) et les liaisons à haut débit (MultiLane), là où vont les centres de données",
+    "Le test croît avec la complexité : puces empilées, mémoire HBM, assemblage avancé"
+   ],
+   "contre": [
+    "Advantest réputée en avance sur le test des processeurs graphiques (à vérifier sur des parts publiées)",
+    "Risque qu'un test plus intégré en amont (au niveau de la plaque ou du boîtier) change le partage de valeur"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Aucune dette ; production en partie externalisée et sites en Asie (Cebu, Philippines, acheté en 2025)",
+    "Aucun contentieux majeur relevé dans le 10-K 2025"
+   ],
+   "contre": [
+    "Taïwan : 36 % des ventes 2025 ; clients qui gravent à Taïwan (risque géopolitique indirect)",
+    "Contrôles à l'export américains : Chine 14 % des ventes 2025 ; projet de loi de décembre 2026 limitant les exportations de puces (−8,3 % le 2026-12-22)",
+    "Droits de douane et change ; ligne de crédit de 750 M$ arrivée à échéance le 2026-12-10 (renouvellement à vérifier, sans dette tirée)"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Attentes devenues modestes : PER prévu passé d'environ 48 (mai 2026) à 24 ; croissance implicite ≈ 5 %/an",
+    "Cours −54,5 % sous le plus haut du 2026-06-30 sans baisse des comptes"
+   ],
+   "contre": [
+    "Le secteur anticipe le cycle de six à douze mois : le cours a chuté alors que les résultats dépassaient la prévision",
+    "Forte volatilité (−7,5 % le 2026-12-10, +6,8 % le 2026-12-11) liée aux autres équipementiers, pas à la société"
    ]
   },
   {
@@ -86,7 +204,7 @@
    "id": "15",
    "nom": "Scénarios et décision",
    "note": 3,
-   "conf": "faible",
+   "conf": "moyenne",
    "pour": [
     "Espérance à 12 mois ≈ +7,9 % (notre calcul) ; asymétrie 1,1"
    ],
@@ -186,6 +304,51 @@
    "Asymétrie",
    "1,1",
    "+52 % contre −47 %."
+  ],
+  [
+   "Moyennes sur dix ans (2015-2025)",
+   "CA +6,9 %/an ; BPA +13,6 %/an",
+   "1 640 → 3 190 M$ ; BPA 0,97 → 3,47 $ (résultat net / actions diluées, étage 1, comptes SEC) ; actions diluées 213,3 → 159,7 M (−2,9 %/an)."
+  ],
+  [
+   "Marge brute sur dix ans",
+   "54,7 % à 59,6 %",
+   "Minimum 2016, maximum 2021 ; 57,4 % au creux de 2023 (étage 1)."
+  ],
+  [
+   "Conversion en cash sur dix ans",
+   "≈ 101 %",
+   "Somme des cash-flows libres 5 446 M$ / somme des résultats nets 5 400 M$, 2015-2025."
+  ],
+  [
+   "R&D / chiffre d'affaires",
+   "15,8 %",
+   "504,6 / 3 190,0 (2025, 10-K)."
+  ],
+  [
+   "Part des services",
+   "16,6 %",
+   "529,8 / 3 190,0 (2025, 10-K ; 580,0 M$ en 2023)."
+  ],
+  [
+   "Capex / chiffre d'affaires",
+   "6,1 % (douze mois) ; 7,0 % (2025)",
+   "304,7 / 5 000,7 ; 224,0 / 3 190,0."
+  ],
+  [
+   "Écart au modèle de moyen terme",
+   "CA 83 % de la cible ; BPA visé 2026 au niveau de la cible",
+   "5 000,7 / ≈ 6 000 M$ ; BPA comptable 2026 visé 9,11 $ contre 9,50-11,00 $ ajusté (lettre aux actionnaires, mars 2026)."
+  ],
+  [
+   "Rendement attendu à 5 ans",
+   "≈ +2,9 %/an",
+   "30 % × 15 % + 45 % × 3 % + 25 % × −12 % (scénarios ci-dessous)."
+  ],
+  [
+   "Notes",
+   "qualité 73, potentiel 64, valorisation 63",
+   "Qualité = 0,2 × (4×12 + 4×16 + 3×16 + 4×8 + 3×10 + 4×12 + 4,5×12 + 3×8 + 3×6) = 0,2 × 366 = 73,2 ; potentiel = 0,2 × (2,5×30 + 4×25 + 3,5×15 + 3×30) = 63,5 → 64 ; valorisation = 0,2 × (3×70 + 3,5×30) = 63."
   ]
  ],
  "scen12": [
@@ -232,6 +395,14 @@
  "changer": "Plus positif : prévision du 1er trimestre 2027 (fin janvier 2027) en hausse séquentielle ; cours sous 20 fois le BPA visé 2026 (182 $). Plus négatif : prévision en recul de plus de 15 % ; part d'un client au-dessus de 25 % ; restrictions d'exportation visant la Corée ou Taïwan.",
  "faits": [
   {
+   "d": "2025-05-31",
+   "t": "Rachat de Quantifi Photonics (test optique) pour 127,2 M$ ; AET (Infineon) le 2025-01-31 pour 18,3 M$ (10-K 2025)."
+  },
+  {
+   "d": "2026-01-29",
+   "t": "Accord pour prendre 75 % de MultiLane Test Products (liaisons à haut débit) pour ≈ 157 M$, clôture visée au 1er semestre 2026 (10-K 2025)."
+  },
+  {
    "d": "2026-02-02",
    "t": "Exercice 2025 : chiffre d'affaires 3 190,0 M$, résultat d'exploitation 650,1 M$, BPA 3,47 $ (3,96 ajusté), rachats 702,1 M$."
   },
@@ -252,6 +423,10 @@
    "t": "Cours −15 % en une séance (cause non publiée par la société)."
   },
   {
+   "d": "2026-12-10",
+   "t": "Cours −7,5 % puis +6,8 % le 2026-12-11 (225,77 $), avec les autres équipementiers (Trefis, 2026-12-14)."
+  },
+  {
    "d": "2026-12-22",
    "t": "Cours −8,3 % (223,92 $) avec tout le secteur, après un projet de loi limitant les exportations de puces (presse)."
   }
@@ -263,16 +438,21 @@
   }
  ],
  "niveaux": "220,35 $ le 2026-12-24 ; plus haut 483,84 $ (2026-06-30). Repères calculés par nous : 20 fois le BPA visé 2026 (9,11 $) = 182 $ ; 25 fois = 228 $ ; 15 fois le BPA moyen d'un cycle (≈ 6,5 $) = 98 $.",
- "dividende": "0,13 $ par trimestre (0,52 $ par an), rendement 0,2 % ; distribution 6 % du BPA. Rachats : 702,1 M$ en 2025, 173,5 M$ sur neuf mois 2026.",
+ "dividende": "0,13 $ par trimestre depuis janvier 2026 (0,52 $ par an) ; 0,48 $ en 2024 et 2025, 0,44 $ en 2023 (10-K 2025). Rendement 0,2 % ; distribution ≈ 6 % du BPA. Dividendes 76,3 M$ et rachats 702,1 M$ en 2025 (24 % et 156 % du cash-flow libre).",
  "acces": "Nasdaq, en dollars, symbole TER, ISIN US8807701029 (à vérifier). Société américaine : NON éligible au PEA, compte-titres. Retenue à la source américaine de 15 % avec le formulaire W-8BEN. Disponibilité Trade Republic : à vérifier.",
  "sensibilites": {
-  "investissements en IA des centres de données": 2,
-  "mémoire (HBM)": 2,
-  "cycle des semi-conducteurs": -2,
-  "restrictions d'exportation": -2,
-  "Corée et Taïwan": -1,
+  "intelligence artificielle": 2,
+  "centres de données": 2,
+  "smartphone": 1,
+  "automobile": 0,
+  "taux d'intérêt": 0,
   "dollar": 0,
-  "taux": 0
+  "droits de douane": -1,
+  "Chine": -1,
+  "Taïwan": -2,
+  "réglementation": -2,
+  "mémoire (HBM)": 2,
+  "cycle des semi-conducteurs": -2
  },
  "liens": [
   [
@@ -299,23 +479,125 @@
   "Ventes par pays de l'exercice 2025",
   "Part du service récurrent (non publiée dans ce que nous avons lu)",
   "Disponibilité Trade Republic",
-  "Date de fondation (1960)"
+  "Date de fondation (1960) et date d'arrivée du directeur général",
+  "Rémunération des dirigeants (circulaire 2026)",
+  "Prix moyen des rachats d'actions de 2026 (10-Q)",
+  "Parts de marché face à Advantest (non publiées par Teradyne)",
+  "Clôture de l'achat de MultiLane Test Products"
  ],
  "sources": [
   "Teradyne, communiqué des résultats 2025 (2026-02-02, investors.teradyne.com)",
   "Teradyne, communiqué du 3e trimestre 2026 (8-K, pièce 99.1, 2026-10-27, sec.gov)",
   "Teradyne, 10-K 2025 (sec.gov) : clients de plus de 10 %, actions, ligne de crédit, concurrents",
   "Presse financière : baisses du 2026-05-03, du 2026-11-05 et du 2026-12-22",
-  "Cours : étage 1 (Yahoo, 2026-12-24) ; data/sectors.json (maillon semi-equipement)"
+  "Cours : étage 1 (Yahoo, 2026-12-24) ; data/sectors.json (maillon semi-equipement)",
+  "Teradyne, rapport annuel 2025 et lettre aux actionnaires (mars 2026, investors.teradyne.com) : modèle de résultat moyen terme",
+  "Teradyne, 10-K 2025 (déposé le 2026-02-19) : segments, R&D, services, ventes par pays, Technoprobe, rachats, dividendes",
+  "Trefis (2026-12-14) : séances du 2026-12-10 et du 2026-12-11, part de l'IA citée de l'appel du 2026-10-28",
+  "Étage 1 : data/fundamentals/us_series.json (séries 2015-2025, comptes SEC)"
  ],
- "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 3×16 + 4,5×12) / 56 = 20 × 214 / 56 = 76 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3 = 60. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche « équipements de semi-conducteurs » distincte : couche semi-conducteurs du projet appliquée (concentration clients et exposition Asie chiffrées). Comparaison au maillon semi-equipement (14 sociétés américaines de référence). Exercice = année civile ; douze mois glissants au 2026-09-27. Promotion : qualité 76 (1re ex aequo des 5 sociétés notées du maillon) et valorisation 60 (2e ex aequo) : premier tiers, PROMUE en analyse complète. Analyse, pas une recommandation.",
- "depuis_la_derniere_fiche": "Première fiche.",
- "date": "2026-12-27",
- "type": "rapide",
+ "note_methode": "Analyse complète du 2026-12-28 (promotion de la passe rapide du 2026-12-27) : 14 piliers notés (02 à 15 ; 01 = contexte, dans « histoire »). Qualité = 0,2 × (4×12 + 4×16 + 3×16 + 4×8 + 3×10 + 4×12 + 4,5×12 + 3×8 + 3×6) = 73,2 → 73 ; potentiel = 0,2 × (2,5×30 + 4×25 + 3,5×15 + 3×30) = 63,5 → 64 ; valorisation = 0,2 × (3×70 + 3,5×30) = 63. Couche semi-conducteurs du projet appliquée (maillon équipements ; concentration clients et exposition à Taïwan chiffrées). Comparaison au maillon semi-equipement de data/sectors.json (14 sociétés américaines de référence). Exercice = année civile ; douze mois glissants au 2026-09-27. Analyse, pas une recommandation.",
+ "depuis_la_derniere_fiche": "Passe rapide du 2026-12-27 (76/60/60) → analyse complète (73/64/63) : notes non comparables. Cours inchangé (220,35 $, 2026-12-24). Huit piliers ajoutés : 03 2,5 (cinq premiers clients 44 %, Taïwan 36 % des ventes 2025), 06 4 (modèle de moyen terme presque atteint dès 2026), 07 3, 08 4 (marge brute 57,4 % même au creux de 2023), 10 3 (robotique en perte, Technoprobe en plus-value), 11 4 (R&D 15,8 %), 12 3, 13 3,5. 02, 04, 05, 09, 14 inchangés ; 15 inchangé (3), confiance relevée à moyenne. Espérance à 5 ans calculée : ≈ +2,9 %/an. Verdict inchangé : à surveiller.",
+ "date": "2026-12-28",
+ "type": "complète",
  "notes": {
-  "q": 76,
-  "p": 60,
-  "v": 60,
+  "q": 73,
+  "p": 64,
+  "v": 63,
   "conf": "moyenne"
+ },
+ "series10": {
+  "unit": "M$",
+  "note": "Exercices civils 2015-2025, en millions de dollars, comptes publiés à la SEC (10-K) lus par l'étage 1 (data/fundamentals/us_series.json). Marge opérationnelle = résultat d'exploitation / chiffre d'affaires. Cash-flow libre = flux d'exploitation − investissements corporels. Dividende par action : 10-K 2025 pour 2023-2025, non relevé avant.",
+  "rows": [
+   {
+    "y": 2015,
+    "ca": 1640.0,
+    "mop": 14.8,
+    "rn": 206.0,
+    "fcf": 333.0,
+    "div": null
+   },
+   {
+    "y": 2016,
+    "ca": 1753.0,
+    "mop": -3.6,
+    "rn": -43.0,
+    "fcf": 370.0,
+    "div": null
+   },
+   {
+    "y": 2017,
+    "ca": 2137.0,
+    "mop": 24.6,
+    "rn": 258.0,
+    "fcf": 521.0,
+    "div": null
+   },
+   {
+    "y": 2018,
+    "ca": 2101.0,
+    "mop": 22.6,
+    "rn": 452.0,
+    "fcf": 363.0,
+    "div": null
+   },
+   {
+    "y": 2019,
+    "ca": 2295.0,
+    "mop": 24.1,
+    "rn": 467.0,
+    "fcf": 444.0,
+    "div": null
+   },
+   {
+    "y": 2020,
+    "ca": 3121.0,
+    "mop": 29.7,
+    "rn": 784.0,
+    "fcf": 684.0,
+    "div": null
+   },
+   {
+    "y": 2021,
+    "ca": 3703.0,
+    "mop": 32.4,
+    "rn": 1015.0,
+    "fcf": 966.0,
+    "div": null
+   },
+   {
+    "y": 2022,
+    "ca": 3155.0,
+    "mop": 26.4,
+    "rn": 716.0,
+    "fcf": 415.0,
+    "div": null
+   },
+   {
+    "y": 2023,
+    "ca": 2676.0,
+    "mop": 18.7,
+    "rn": 449.0,
+    "fcf": 426.0,
+    "div": 0.44
+   },
+   {
+    "y": 2024,
+    "ca": 2820.0,
+    "mop": 21.1,
+    "rn": 542.0,
+    "fcf": 474.0,
+    "div": 0.48
+   },
+   {
+    "y": 2025,
+    "ca": 3190.0,
+    "mop": 20.4,
+    "rn": 554.0,
+    "fcf": 450.0,
+    "div": 0.48
+   }
+  ]
  }
 }

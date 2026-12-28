@@ -1,54 +1,67 @@
 {
- "genere": "2026-12-27 21:24 UTC",
+ "genere": "2026-12-28 01:21 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1640,
-  "todo": 1377,
-  "en_cours": 0,
-  "fait": 263,
+  "todo": 1370,
+  "en_cours": 6,
+  "fait": 264,
   "maj_file": "2026-12-27"
  },
- "en_cours": [],
+ "en_cours": [
+  {
+   "symbol": "SCYR.MC",
+   "name": "Sacyr",
+   "type": "rapide",
+   "started": "2026-12-28T01:25:00Z"
+  },
+  {
+   "symbol": "COFA.PA",
+   "name": "Coface",
+   "type": "rapide",
+   "started": "2026-12-28T01:25:00Z"
+  },
+  {
+   "symbol": "COST.L",
+   "name": "COSTAIN GROUP PLC",
+   "type": "rapide",
+   "started": "2026-12-28T01:25:00Z"
+  },
+  {
+   "symbol": "VRSN",
+   "name": "VERISIGN INC/CA",
+   "type": "rapide",
+   "started": "2026-12-28T01:25:00Z"
+  },
+  {
+   "symbol": "SBMO.AS",
+   "name": "SBM OFFSHORE N.V.",
+   "type": "rapide",
+   "started": "2026-12-28T01:25:00Z"
+  },
+  {
+   "symbol": "LDO.MI",
+   "name": "LEONARDO - SOCIETA' PER AZIONI",
+   "type": "rapide",
+   "started": "2026-12-28T01:25:00Z"
+  }
+ ],
  "planning": [
   {
-   "heure_locale": "2026-12-28 01:13",
-   "utc": "2026-12-28 01:13",
+   "heure_locale": "2026-12-28 04:47",
+   "utc": "2026-12-28 04:47",
    "complete": [
     {
-     "symbol": "TER",
-     "name": "TERADYNE, INC",
-     "maillon": "semi-equipement",
-     "pays": "États-Unis",
-     "source": "promotion",
-     "priority": 40,
-     "reason": "Promue par la passe rapide du 2026-12-27 (04 h 47) : qualité 76 (1re ex aequo des 5 du maillon) et valorisation 60 (2e ex aequo) ; aucune dette, marge 32 %, PER 25 contre 28 au maillon après −54 % depuis juin, mais bénéfice de haut de cycle et trois clients à 41 % des ventes : à trancher"
+     "symbol": "HLMA.L",
+     "name": "Halma",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 301,
+     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
-    {
-     "symbol": "SCYR.MC",
-     "name": "Sacyr",
-     "maillon": "construction-ingenierie",
-     "pays": "Espagne",
-     "source": "radar",
-     "priority": 581
-    },
-    {
-     "symbol": "COFA.PA",
-     "name": "Coface",
-     "maillon": "assurance",
-     "pays": "France",
-     "source": "radar",
-     "priority": 582
-    },
-    {
-     "symbol": "COST.L",
-     "name": "COSTAIN GROUP PLC",
-     "maillon": "construction-ingenierie",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 583
-    },
     {
      "symbol": "ACA.PA",
      "name": "Crédit Agricole",
@@ -72,24 +85,7 @@
      "pays": "Suède",
      "source": "radar",
      "priority": 593
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-28 04:47",
-   "utc": "2026-12-28 04:47",
-   "complete": [
-    {
-     "symbol": "HLMA.L",
-     "name": "Halma",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 301,
-     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "AUTO.OL",
      "name": "AutoStore",
@@ -113,7 +109,24 @@
      "pays": "Suède",
      "source": "radar",
      "priority": 626
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-29 01:13",
+   "utc": "2026-12-29 01:13",
+   "complete": [
+    {
+     "symbol": "EXO.AS",
+     "name": "Exor",
+     "maillon": "conglomerats",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 305,
+     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "BRG.OL",
      "name": "BORREGAARD ASA",
@@ -137,24 +150,7 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 668
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-29 01:13",
-   "utc": "2026-12-29 01:13",
-   "complete": [
-    {
-     "symbol": "EXO.AS",
-     "name": "Exor",
-     "maillon": "conglomerats",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 305,
-     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "GMED",
      "name": "GLOBUS MEDICAL INC",
@@ -178,7 +174,24 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 679
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-29 04:47",
+   "utc": "2026-12-29 04:47",
+   "complete": [
+    {
+     "symbol": "DIE.BR",
+     "name": "D'IETEREN GROUP",
+     "maillon": "distribution-specialisee",
+     "pays": "Belgique",
+     "source": "leader",
+     "priority": 315,
+     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "CARM.PA",
      "name": "Carmila",
@@ -202,24 +215,7 @@
      "pays": "Italie",
      "source": "radar",
      "priority": 692
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-29 04:47",
-   "utc": "2026-12-29 04:47",
-   "complete": [
-    {
-     "symbol": "DIE.BR",
-     "name": "D'IETEREN GROUP",
-     "maillon": "distribution-specialisee",
-     "pays": "Belgique",
-     "source": "leader",
-     "priority": 315,
-     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "FICO",
      "name": "FAIR ISAAC CORP",
@@ -243,7 +239,24 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 697
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-30 01:13",
+   "utc": "2026-12-30 01:13",
+   "complete": [
+    {
+     "symbol": "NOKIA.HE",
+     "name": "Nokia Oyj",
+     "maillon": "equipement-telecom",
+     "pays": "Finlande",
+     "source": "leader",
+     "priority": 316,
+     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "DYVOX.ST",
      "name": "Dynavox Group AB",
@@ -267,24 +280,7 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 708
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-30 01:13",
-   "utc": "2026-12-30 01:13",
-   "complete": [
-    {
-     "symbol": "NOKIA.HE",
-     "name": "Nokia Oyj",
-     "maillon": "equipement-telecom",
-     "pays": "Finlande",
-     "source": "leader",
-     "priority": 316,
-     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "DRS",
      "name": "Leonardo DRS, Inc.",
@@ -302,36 +298,12 @@
      "priority": 711
     },
     {
-     "symbol": "VRSN",
-     "name": "VERISIGN INC/CA",
-     "maillon": "services-info",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 719
-    },
-    {
      "symbol": "CSV",
      "name": "CARRIAGE SERVICES INC",
      "maillon": "services-entreprises",
      "pays": "États-Unis",
      "source": "radar",
      "priority": 720
-    },
-    {
-     "symbol": "SBMO.AS",
-     "name": "SBM OFFSHORE N.V.",
-     "maillon": "services-petroliers",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 722
-    },
-    {
-     "symbol": "AKSO.OL",
-     "name": "AKER SOLUTIONS ASA",
-     "maillon": "services-petroliers",
-     "pays": "Norvège",
-     "source": "radar",
-     "priority": 723
     }
    ]
   },
@@ -351,12 +323,12 @@
    ],
    "rapide": [
     {
-     "symbol": "LDO.MI",
-     "name": "LEONARDO - SOCIETA' PER AZIONI",
-     "maillon": "aeronautique-defense",
-     "pays": "Italie",
-     "source": "leader",
-     "priority": 724
+     "symbol": "AKSO.OL",
+     "name": "AKER SOLUTIONS ASA",
+     "maillon": "services-petroliers",
+     "pays": "Norvège",
+     "source": "radar",
+     "priority": 723
     },
     {
      "symbol": "FCT.MI",
@@ -919,6 +891,71 @@
      "priority": 854
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-04 01:13",
+   "utc": "2027-01-04 01:13",
+   "complete": [
+    {
+     "symbol": "FRES.L",
+     "name": "Fresnillo",
+     "maillon": "or-precieux",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 623,
+     "reason": "Leader européen du maillon Or et métaux précieux (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "ECHO",
+     "name": "EchoStar CORP",
+     "maillon": "telecoms",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 856
+    },
+    {
+     "symbol": "PAYC",
+     "name": "Paycom Software, Inc.",
+     "maillon": "logiciels",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 864
+    },
+    {
+     "symbol": "SU",
+     "name": "SUNCOR ENERGY INC",
+     "maillon": "integre-raffinage",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 865
+    },
+    {
+     "symbol": "SWBI",
+     "name": "SMITH & WESSON BRANDS, INC.",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 866
+    },
+    {
+     "symbol": "NXT.L",
+     "name": "NEXT PLC",
+     "maillon": "luxe-mode",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 868
+    },
+    {
+     "symbol": "RCO.PA",
+     "name": "REMY COINTREAU",
+     "maillon": "boissons",
+     "pays": "France",
+     "source": "radar",
+     "priority": 869
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,16 +964,16 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 41,
+  "complete": 42,
   "rapide": 222
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.9,
+  "rapide": 10.3
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-02",
+  "rapide": "2027-01-05"
  },
  "historique": [
   {
@@ -1071,6 +1108,13 @@
    "rapide": 12,
    "cumul_complete": 41,
    "cumul_rapide": 222
+  },
+  {
+   "date": "2026-12-28",
+   "complete": 1,
+   "rapide": 0,
+   "cumul_complete": 42,
+   "cumul_rapide": 222
   }
  ],
  "secteurs": {
@@ -1081,22 +1125,22 @@
   },
   "defense": {
    "fait": 11,
-   "todo": 39,
+   "todo": 38,
    "complete_fait": 1
   },
   "electrification": {
    "fait": 48,
-   "todo": 198,
+   "todo": 196,
    "complete_fait": 5
   },
   "energie": {
    "fait": 12,
-   "todo": 89,
+   "todo": 88,
    "complete_fait": 2
   },
   "finance": {
    "fait": 48,
-   "todo": 194,
+   "todo": 193,
    "complete_fait": 9
   },
   "immobilier": {
@@ -1106,7 +1150,7 @@
   },
   "logiciels": {
    "fait": 20,
-   "todo": 75,
+   "todo": 74,
    "complete_fait": 6
   },
   "luxe": {
@@ -1130,9 +1174,9 @@
    "complete_fait": 2
   },
   "tech": {
-   "fait": 16,
-   "todo": 94,
-   "complete_fait": 3
+   "fait": 17,
+   "todo": 93,
+   "complete_fait": 4
   },
   "telecoms-medias": {
    "fait": 12,
@@ -3718,11 +3762,6 @@
    "type": "mise à jour"
   },
   {
-   "symbole": "TER",
-   "date": "2026-12-27",
-   "type": "rapide"
-  },
-  {
    "symbole": "VLK.AS",
    "date": "2026-12-27",
    "type": "rapide"
@@ -3736,6 +3775,11 @@
    "symbole": "ZIG.L",
    "date": "2026-12-27",
    "type": "rapide"
+  },
+  {
+   "symbole": "TER",
+   "date": "2026-12-28",
+   "type": "complète"
   }
  ],
  "revues": [

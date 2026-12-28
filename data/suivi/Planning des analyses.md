@@ -2,73 +2,73 @@
 type: suivi
 thème: "[[Invest Outlook]]"
 agent: invest-outlook
-maj: 2026-12-27
+maj: 2026-12-28
 source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/Invest/blob/main/data/suivi)"
 ---
 # Planning des analyses
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-27 21:24 UTC.
+Généré le 2026-12-28 01:21 UTC.
 
-**File** : 1377 à faire · 0 en cours · 263 faites (file mise à jour le 2026-12-27).
+**File** : 1370 à faire · 6 en cours · 264 faites (file mise à jour le 2026-12-27).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 28/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : TERADYNE, INC (TER) — semi-equipement · États-Unis · source promotion
-- Rapide : Sacyr (SCYR.MC) — construction-ingenierie · Espagne · source radar
-- Rapide : Coface (COFA.PA) — assurance · France · source radar
-- Rapide : COSTAIN GROUP PLC (COST.L) — construction-ingenierie · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Crédit Agricole (ACA.PA) — banques · France · source radar
-- Rapide : Bodycote (BOY.L) — machines · Royaume-Uni · source radar
-- Rapide : SEB (SEB-A.ST) — banques · Suède · source radar
+- Sacyr (SCYR.MC) — rapide, commencée 2026-12-28T01:25:00Z
+- Coface (COFA.PA) — rapide, commencée 2026-12-28T01:25:00Z
+- COSTAIN GROUP PLC (COST.L) — rapide, commencée 2026-12-28T01:25:00Z
+- VERISIGN INC/CA (VRSN) — rapide, commencée 2026-12-28T01:25:00Z
+- SBM OFFSHORE N.V. (SBMO.AS) — rapide, commencée 2026-12-28T01:25:00Z
+- LEONARDO - SOCIETA' PER AZIONI (LDO.MI) — rapide, commencée 2026-12-28T01:25:00Z
+
+## Nuit du 28/12/2026
 
 ### Passe de 04:47
 - **Complète** : Halma (HLMA.L) — composants-instruments · Royaume-Uni · source leader
+- Rapide : Crédit Agricole (ACA.PA) — banques · France · source radar
+- Rapide : Bodycote (BOY.L) — machines · Royaume-Uni · source radar
+- Rapide : SEB (SEB-A.ST) — banques · Suède · source radar
 - Rapide : AutoStore (AUTO.OL) — machines · Norvège · source radar
 - Rapide : Tikehau Capital (TKO.PA) — gestion-actifs · France · source radar
 - Rapide : Bravida (BRAV.ST) — construction-ingenierie · Suède · source radar
-- Rapide : BORREGAARD ASA (BRG.OL) — chimie · Norvège · source radar · petite capitalisation
-- Rapide : A2A ENERGIA S.P.A. (A2A.MI) — electricite · Italie · source radar
-- Rapide : HELIOS TOWERS PLC (HTWS.L) — telecoms · Royaume-Uni · source radar · petite capitalisation
 
 ## Nuit du 29/12/2026
 
 ### Passe de 01:13
 - **Complète** : Exor (EXO.AS) — conglomerats · Pays-Bas · source leader
+- Rapide : BORREGAARD ASA (BRG.OL) — chimie · Norvège · source radar · petite capitalisation
+- Rapide : A2A ENERGIA S.P.A. (A2A.MI) — electricite · Italie · source radar
+- Rapide : HELIOS TOWERS PLC (HTWS.L) — telecoms · Royaume-Uni · source radar · petite capitalisation
 - Rapide : GLOBUS MEDICAL INC (GMED) — materiel-medical · États-Unis · source radar
 - Rapide : Hamilton Insurance Group, Ltd. (HG) — assurance · États-Unis · source radar
 - Rapide : Adeia Inc. (ADEA) — telecoms · États-Unis · source radar · petite capitalisation
-- Rapide : Carmila (CARM.PA) — foncieres · France · source radar
-- Rapide : DISCOVERIE GROUP PLC (DSCV.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
-- Rapide : WEBUILD S.P.A. (WBD.MI) — construction-ingenierie · Italie · source radar
 
 ### Passe de 04:47
 - **Complète** : D'IETEREN GROUP (DIE.BR) — distribution-specialisee · Belgique · source leader
+- Rapide : Carmila (CARM.PA) — foncieres · France · source radar
+- Rapide : DISCOVERIE GROUP PLC (DSCV.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
+- Rapide : WEBUILD S.P.A. (WBD.MI) — construction-ingenierie · Italie · source radar
 - Rapide : FAIR ISAAC CORP (FICO) — logiciels · États-Unis · source radar
 - Rapide : South Bow Corp (SOBO) — transport-hydrocarbures · États-Unis · source radar
 - Rapide : BEL FUSE INC /NJ (BELFA) — composants-instruments · États-Unis · source radar · petite capitalisation
-- Rapide : Dynavox Group AB (DYVOX.ST) — materiel-medical · Suède · source radar · petite capitalisation
-- Rapide : LANCASHIRE HOLDINGS LIMITED (LRE.L) — assurance · Royaume-Uni · source radar
-- Rapide : MONY GROUP PLC (MONY.L) — internet · Royaume-Uni · source radar · petite capitalisation
 
 ## Nuit du 30/12/2026
 
 ### Passe de 01:13
 - **Complète** : Nokia Oyj (NOKIA.HE) — equipement-telecom · Finlande · source leader
+- Rapide : Dynavox Group AB (DYVOX.ST) — materiel-medical · Suède · source radar · petite capitalisation
+- Rapide : LANCASHIRE HOLDINGS LIMITED (LRE.L) — assurance · Royaume-Uni · source radar
+- Rapide : MONY GROUP PLC (MONY.L) — internet · Royaume-Uni · source radar · petite capitalisation
 - Rapide : Leonardo DRS, Inc. (DRS) — aeronautique-defense · États-Unis · source radar
 - Rapide : BUCKLE INC (BKE) — luxe-mode · États-Unis · source radar
-- Rapide : VERISIGN INC/CA (VRSN) — services-info · États-Unis · source leader
 - Rapide : CARRIAGE SERVICES INC (CSV) — services-entreprises · États-Unis · source radar · petite capitalisation
-- Rapide : SBM OFFSHORE N.V. (SBMO.AS) — services-petroliers · Pays-Bas · source leader
-- Rapide : AKER SOLUTIONS ASA (AKSO.OL) — services-petroliers · Norvège · source radar · petite capitalisation
 
 ### Passe de 04:47
 - **Complète** : DNO (DNO.OL) — exploration-production · Norvège · source leader
-- Rapide : LEONARDO - SOCIETA' PER AZIONI (LDO.MI) — aeronautique-defense · Italie · source leader
+- Rapide : AKER SOLUTIONS ASA (AKSO.OL) — services-petroliers · Norvège · source radar · petite capitalisation
 - Rapide : FINCANTIERI S.P.A. (FCT.MI) — aeronautique-defense · Italie · source radar
 - Rapide : MARKS AND SPENCER GROUP P.L.C. (MKS.L) — grande-distribution · Royaume-Uni · source leader
 - Rapide : Cairn Homes Public Limited Company (CRN.L) — construction-residentielle · Royaume-Uni · source radar · petite capitalisation
@@ -154,4 +154,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Colruyt Group (COLR.BR) — grande-distribution · Belgique · source radar
 - Rapide : GoDaddy Inc. (GDDY) — internet · États-Unis · source leader
 - Rapide : SLM Corp (SLM) — credit-conso · États-Unis · source radar
+
+## Nuit du 04/01/2027
+
+### Passe de 01:13
+- **Complète** : Fresnillo (FRES.L) — or-precieux · Royaume-Uni · source leader
+- Rapide : EchoStar CORP (ECHO) — telecoms · États-Unis · source leader
+- Rapide : Paycom Software, Inc. (PAYC) — logiciels · États-Unis · source radar
+- Rapide : SUNCOR ENERGY INC (SU) — integre-raffinage · États-Unis · source leader
+- Rapide : SMITH & WESSON BRANDS, INC. (SWBI) — aeronautique-defense · États-Unis · source radar · petite capitalisation
+- Rapide : NEXT PLC (NXT.L) — luxe-mode · Royaume-Uni · source leader
+- Rapide : REMY COINTREAU (RCO.PA) — boissons · France · source radar
 
