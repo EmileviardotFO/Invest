@@ -11,13 +11,12 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-28 05:07 UTC.
 
-**File** : 1366 à faire · 2 en cours · 275 faites (file mise à jour le 2026-12-27).
+**File** : 1366 à faire · 1 en cours · 276 faites (file mise à jour le 2026-12-27).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
-- SEB (SEB-A.ST) — rapide, commencée 2026-12-28T04:55:00Z
 - CENOVUS ENERGY INC. (CVE) — rapide, commencée 2026-12-28T04:55:00Z
 
 ## Nuit du 29/12/2026
