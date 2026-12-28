@@ -1,0 +1,264 @@
+{
+ "tk": "VRSN",
+ "name": "VeriSign, Inc.",
+ "place": "Nasdaq Global Select Market",
+ "cur": "USD",
+ "cours": 342.37,
+ "verdict": "à surveiller — VeriSign tient le registre des noms en .com et .net (182,5 M de noms au 2026-09-30, +6,1 % sur un an) : monopole contractuel, marge d'exploitation de 67,6 %, revenus payés d'avance. Qualité exceptionnelle (94 en passe rapide), mais à 342,37 $ (2026-12-24, plus haut de 52 semaines) le prix est plein : PER 36,1, VE / EBIT 27,4 (dette obligataire de 1 786 M$ réintégrée : l'étage 1 l'avait omise), rendement du cash-flow libre 3,3 %, contre 21,5 ; 20,6 et 5,8 % en médiane du maillon. Le cours suppose que les hausses de prix autorisées du .com continuent.",
+ "eliminatoires": "Aucun critère déclenché. Obligations de premier rang de 1 785,9 M$ et trésorerie de 476 M$ au 2026-09-30 (communiqué du 3e trimestre) : dette nette ≈ 1,1 fois l'EBITDA. Capitaux propres négatifs (−2 284,7 M$) par l'effet des rachats, pas par des pertes. Identité : VeriSign, Inc., Reston (Virginie), CIK 1014473, Nasdaq : VRSN. Pas une petite capitalisation (30,7 Md$). CORRECTION de l'étage 1 : dette lue à 0 (balise non reconnue), VE réelle ≈ 32,0 Md$.",
+ "structurel": "Sans objet pour une baisse : le cours est à son plus haut de 52 semaines (342,37 $). L'activité accélère légèrement : 13,1 M de nouveaux noms au 3e trimestre 2026 contre 10,6 M un an plus tôt, chiffre d'affaires +5,7 %. Le risque structurel est réglementaire (prix du .com encadrés par le contrat avec l'ICANN et l'accord avec le département du Commerce américain), pas concurrentiel.",
+ "these": "Registre exclusif du .com et du .net : chaque nom enregistré ou renouvelé paie un tarif fixe à VeriSign par l'intermédiaire des bureaux d'enregistrement. Douze mois : chiffre d'affaires 1 732 M$, résultat d'exploitation ≈ 1 171 M$, résultat net 850 M$, cash-flow libre ≈ 1 013 M$, presque tout rendu (620 M$ de rachats sur neuf mois, dividende de 0,81 $ par trimestre). Le prix paie déjà cette machine : peu de marge de sécurité.",
+ "histoire": "Créée en 1995 (filiale de RSA Data Security, date à relire), registre du .com depuis le rachat de Network Solutions (2000) ; cession des activités de certificats (2010) pour se recentrer sur les registres. Accord de registre .com avec l'ICANN prolongé (échéance 2030, à vérifier) ; hausses de prix plafonnées à 7 % sur quatre des six ans (avenant de 2020, à vérifier). Berkshire Hathaway parmi les grands actionnaires (13F, part à vérifier).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Seul registre du .com et du .net, et opérateur de deux des treize serveurs racine de l'internet",
+    "182,5 M de noms en .com et .net au 2026-09-30 (+6,1 % sur un an)"
+   ],
+   "contre": [
+    "Dépend d'un contrat avec l'ICANN et d'un accord avec le département du Commerce américain",
+    "Concurrence indirecte des extensions nationales et nouvelles"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Monopole contractuel et coût de changement de nom très élevé pour les entreprises",
+    "Taux de renouvellement définitif de 75,2 % (2e trimestre 2026), stable"
+   ],
+   "contre": [
+    "Avantage accordé par contrat, donc révisable",
+    "Croissance du nombre de noms modeste sur longue période"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 5,
+   "conf": "élevée",
+   "pour": [
+    "Revenus entièrement récurrents et payés d'avance : 1 463,3 M$ de revenus différés au 2026-09-30",
+    "Marge d'exploitation de 67,6 % sur douze mois, 64,9 % en moyenne sur dix ans (écart type 2,6 points, étage 1)"
+   ],
+   "contre": [
+    "Pouvoir de prix plafonné par contrat",
+    "Peu de relais de croissance hors .com"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3.5,
+   "conf": "élevée",
+   "pour": [
+    "Cash-flow libre ≈ 1 013 M$ sur douze mois, 119 % du résultat net (étage 1)",
+    "Dette nette ≈ 1 310 M$, ≈ 1,1 fois l'EBITDA ; actions −4,6 %/an (rachats)"
+   ],
+   "contre": [
+    "Capitaux propres négatifs (−2 284,7 M$) : rachats financés en partie par la dette",
+    "Trésorerie en baisse de 104 M$ depuis fin 2025"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Qualité rare qui justifie une prime"
+   ],
+   "contre": [
+    "PER 36,1 contre 21,5 au maillon et 31,0 pour la société sur dix ans",
+    "VE / EBIT 27,4 contre 20,6 ; rendement du cash-flow libre 3,3 % contre 5,8 %",
+    "Cours au plus haut de 52 semaines"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Bénéfice très prévisible, rachats réguliers"
+   ],
+   "contre": [
+    "Espérance à 12 mois ≈ −1,3 % plus 0,9 % de dividende (notre calcul)",
+    "Asymétrie défavorable : le risque réglementaire ne se voit qu'en cas de choc"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "342,37 $",
+   "Clôture du 2026-12-24 (étage 1, Yahoo), plus haut de 52 semaines."
+  ],
+  [
+   "Actions",
+   "≈ 89,7 M",
+   "89,8 M au 2026-09-30 (communiqué du 3e trimestre) ; 91,9 M fin 2025."
+  ],
+  [
+   "Capitalisation",
+   "30 711 M$",
+   "342,37 × 89,7 (étage 1, page de garde)."
+  ],
+  [
+   "Chiffre d'affaires et résultat (douze mois)",
+   "1 732 M$ ; résultat net 850 M$",
+   "Étage 1 (dernier exercice + neuf mois 2026 − neuf mois 2025) ; neuf mois 2026 : 1 306,5 M$ et 643,6 M$ contre 1 231,3 et 619,5 (communiqué du 2026-10-22)."
+  ],
+  [
+   "PER",
+   "36,1",
+   "30 711 / 850 ; comptable. Maillon 21,5 ; société sur dix ans 31,0."
+  ],
+  [
+   "Dette nette",
+   "≈ 1 315 M$",
+   "1 785,9 d'obligations − 476 de trésorerie et titres + 5 de loyers (2026-09-30)."
+  ],
+  [
+   "VE / EBIT",
+   "27,4",
+   "(30 711 + 1 315) / 1 171 (EBIT douze mois = 67,6 % × 1 732). L'étage 1 donnait 25,8 sans la dette."
+  ],
+  [
+   "Cash-flow libre (douze mois)",
+   "≈ 1 013 M$",
+   "Étage 1 (rendement 3,3 %). Neuf mois 2026 : 772,3 − 33,6 = 738,7 M$."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "3,3 %",
+   "1 013 / 30 711 (maillon 5,8 %)."
+  ],
+  [
+   "Conversion en cash",
+   "≈ 119 %",
+   "1 013 / 850 (revenus payés d'avance)."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "≈ 1,1",
+   "1 310 / ≈ 1 203 (EBIT + ≈ 32 M$ d'amortissements, hypothèse)."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 4,7 %/an",
+   "8 % − 3,3 %."
+  ],
+  [
+   "Espérance à 12 mois",
+   "≈ −1,3 % (hors dividende)",
+   "25 % × +14 % + 50 % × +1 % + 25 % × −21 %."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Croissance des noms au-dessus de 5 % et hausse de prix du .com appliquée en 2027 : BPA ≈ 10,4 $, 37 fois = 390 $ (+14 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Croissance de 5 à 6 %, rachats : BPA ≈ 10 $, 34,5 fois = 345 $ (+1 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Signal réglementaire défavorable sur les prix du .com ou recul des enregistrements : multiple ramené vers 28 : 270 $ (−21 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "BPA +9 %/an (prix, volume, rachats), PER 32 : ≈ +8 %/an dividende compris."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "BPA +7 %/an, PER ramené vers 28 : ≈ +3 %/an."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Prix gelés au renouvellement du contrat, PER 22 : ≈ −4 %/an."
+  }
+ ],
+ "risques": [
+  "Réglementaire : prix du .com fixés par contrat (ICANN, département du Commerce) ; un gel ou un abaissement toucherait directement le bénéfice.",
+  "Prix payé : 36 fois le bénéfice, au plus haut de 52 semaines.",
+  "Croissance des noms dépendante de la conjoncture chinoise et des bureaux d'enregistrement.",
+  "Bilan : capitaux propres négatifs, rachats en partie financés par la dette.",
+  "Sécurité : infrastructure critique de l'internet (attaques, panne)."
+ ],
+ "changer": "Plus positif : cours vers 270-290 $ (≈ 28-30 fois le bénéfice) sans changement réglementaire ; croissance des noms au-dessus de 6 % durable. Plus négatif : remise en cause des hausses de prix du .com ; taux de renouvellement sous 73 % ; base de noms en recul deux trimestres de suite.",
+ "faits": [
+  {
+   "d": "2026-10-19",
+   "t": "Dividende trimestriel de 0,81 $ déclaré (payé le 2026-11-24)."
+  },
+  {
+   "d": "2026-10-22",
+   "t": "3e trimestre : chiffre d'affaires 443,0 M$ (+5,7 %), résultat d'exploitation 296,5 M$, BPA 2,35 $ ; 13,1 M de nouveaux noms ; base 182,5 M (+6,1 %) ; rachats de 189 M$, 1,36 Md$ d'autorisation restante."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026 (fin février habituellement, date à confirmer)"
+  }
+ ],
+ "niveaux": "342,37 $ le 2026-12-24 (plus haut de 52 semaines). Repères calculés par nous : 30 fois le BPA de douze mois (≈ 9,47 $) = 284 $ ; 25 fois = 237 $.",
+ "dividende": "0,81 $ par trimestre (3,24 $ par an), rendement ≈ 0,9 % ; distribution ≈ 34 % du bénéfice. Rachats : 620,0 M$ sur neuf mois 2026.",
+ "acces": "Nasdaq, en dollars, symbole VRSN. Société américaine : NON éligible au PEA, compte-titres. Retenue à la source américaine de 15 % avec le formulaire W-8BEN. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "réglementation (prix du .com)": -2,
+  "conjoncture numérique mondiale": 1,
+  "Chine (enregistrements)": -1,
+  "taux d'intérêt": -1,
+  "dollar": 0
+ },
+ "liens": [
+  [
+   "GDDY",
+   "client (GoDaddy, bureau d'enregistrement)"
+  ],
+  [
+   "BRK-B",
+   "actionnaire (Berkshire Hathaway, part à vérifier)"
+  ]
+ ],
+ "averifier": [
+  "Échéance de l'accord de registre .com et calendrier des hausses de prix autorisées",
+  "Part de Berkshire Hathaway",
+  "Cash-flow libre de l'exercice 2025 (lu par l'étage 1, non relu au 10-K)",
+  "Amortissements exacts (EBITDA)",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "VeriSign, communiqué du 3e trimestre 2026 (2026-10-22, Business Wire via Morningstar)",
+  "Étage 1 : data/fundamentals/us.json (comptes SEC, cours Yahoo du 2026-12-24)",
+  "data/sectors.json (maillon services-info)"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (5×12 + 5×16 + 5×16 + 3,5×12) / 56 = 93,6 → 94 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 2 = 40. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche « services informatiques » : méthode générale. Comparaison au maillon services-info (34 sociétés américaines de référence). Dette obligataire réintégrée dans la valeur d'entreprise (omise par l'étage 1). Exercice = année civile ; douze mois au 2026-09-30.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-28",
+ "type": "rapide",
+ "notes": {
+  "q": 94,
+  "p": 50,
+  "v": 40,
+  "conf": "moyenne"
+ }
+}

@@ -1,11 +1,11 @@
 {
- "genere": "2026-12-28 01:27 UTC",
+ "genere": "2026-12-28 01:31 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1640,
   "todo": 1370,
-  "en_cours": 5,
-  "fait": 265,
+  "en_cours": 4,
+  "fait": 266,
   "maj_file": "2026-12-27"
  },
  "en_cours": [
@@ -18,12 +18,6 @@
   {
    "symbol": "COST.L",
    "name": "COSTAIN GROUP PLC",
-   "type": "rapide",
-   "started": "2026-12-28T01:25:00Z"
-  },
-  {
-   "symbol": "VRSN",
-   "name": "VERISIGN INC/CA",
    "type": "rapide",
    "started": "2026-12-28T01:25:00Z"
   },
@@ -959,11 +953,11 @@
  },
  "realise": {
   "complete": 42,
-  "rapide": 223
+  "rapide": 224
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 10.4
+  "rapide": 10.6
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1106,9 +1100,9 @@
   {
    "date": "2026-12-28",
    "complete": 1,
-   "rapide": 1,
+   "rapide": 2,
    "cumul_complete": 42,
-   "cumul_rapide": 223
+   "cumul_rapide": 224
   }
  ],
  "secteurs": {
@@ -1143,7 +1137,7 @@
    "complete_fait": 5
   },
   "logiciels": {
-   "fait": 20,
+   "fait": 21,
    "todo": 74,
    "complete_fait": 6
   },
@@ -2729,7 +2723,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 209,
+  "pas encore contrôlée": 210,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3779,6 +3773,11 @@
    "symbole": "TER",
    "date": "2026-12-28",
    "type": "complète"
+  },
+  {
+   "symbole": "VRSN",
+   "date": "2026-12-28",
+   "type": "rapide"
   }
  ],
  "revues": [
