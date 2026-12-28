@@ -9,15 +9,14 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-28 01:21 UTC.
+Généré le 2026-12-28 01:27 UTC.
 
-**File** : 1370 à faire · 6 en cours · 264 faites (file mise à jour le 2026-12-27).
+**File** : 1370 à faire · 5 en cours · 265 faites (file mise à jour le 2026-12-27).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
-- Sacyr (SCYR.MC) — rapide, commencée 2026-12-28T01:25:00Z
 - Coface (COFA.PA) — rapide, commencée 2026-12-28T01:25:00Z
 - COSTAIN GROUP PLC (COST.L) — rapide, commencée 2026-12-28T01:25:00Z
 - VERISIGN INC/CA (VRSN) — rapide, commencée 2026-12-28T01:25:00Z
