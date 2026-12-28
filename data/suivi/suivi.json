@@ -1,20 +1,14 @@
 {
- "genere": "2026-12-28 05:06 UTC",
+ "genere": "2026-12-28 05:07 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1642,
   "todo": 1365,
-  "en_cours": 6,
-  "fait": 271,
+  "en_cours": 5,
+  "fait": 272,
   "maj_file": "2026-12-27"
  },
  "en_cours": [
-  {
-   "symbol": "ACA.PA",
-   "name": "Crédit Agricole",
-   "type": "rapide",
-   "started": "2026-12-28T04:55:00Z"
-  },
   {
    "symbol": "BOY.L",
    "name": "Bodycote",
@@ -965,11 +959,11 @@
  },
  "realise": {
   "complete": 43,
-  "rapide": 228
+  "rapide": 229
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.1
+  "rapide": 11.3
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1112,9 +1106,9 @@
   {
    "date": "2026-12-28",
    "complete": 2,
-   "rapide": 6,
+   "rapide": 7,
    "cumul_complete": 43,
-   "cumul_rapide": 228
+   "cumul_rapide": 229
   }
  ],
  "secteurs": {
@@ -1139,7 +1133,7 @@
    "complete_fait": 3
   },
   "finance": {
-   "fait": 49,
+   "fait": 50,
    "todo": 191,
    "complete_fait": 9
   },
@@ -2735,7 +2729,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 214,
+  "pas encore contrôlée": 215,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3774,6 +3768,11 @@
   {
    "symbole": "ZIG.L",
    "date": "2026-12-27",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ACA.PA",
+   "date": "2026-12-28",
    "type": "rapide"
   },
   {
