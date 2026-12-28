@@ -57,8 +57,8 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | tech | 17 | 4 | 93 |
 | sante | 16 | 2 | 113 |
 | services-publics | 14 | 2 | 61 |
-| energie | 13 | 2 | 88 |
-| defense | 12 | 1 | 38 |
+| energie | 13 | 2 | 89 |
+| defense | 12 | 1 | 39 |
 | mines | 12 | 0 | 130 |
 | telecoms-medias | 12 | 1 | 64 |
 | alimentation | 10 | 1 | 75 |
