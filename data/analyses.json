@@ -10896,6 +10896,47 @@
     "chg": "Première fiche.",
     "s": "Passe rapide : qualité 72, potentiel 50, valorisation 50, confiance moyenne. SEB (Stockholm, action A ; à ne pas confondre avec le groupe SEB français), banque nordique des grandes entreprises, sphère Wallenberg (Investor AB). 2025 : bénéfice 31 063 M SEK, BPA 15,60, rentabilité 13,8 %, dividende 8,50 + 2,50 SEK. Neuf mois 2026 : bénéfice 23 659 M SEK (stable), rentabilité 13,9 % (13,0 % au 3e trimestre, ambition 15 %), coefficient 41,7 %, coût du risque 0,05 %, revenus d'intérêts −0,6 % (+3,2 % au 3e trimestre), résultat de marché −17 %, prêts 2 500 Md SEK. CET1 17,1 % pour 14,6 % exigés ; majoration de l'autorité suédoise (≈ 10 Md SEK au 2026-12-31) qui ramène la marge vers 130 pb ; rachats suspendus ; directeur général démissionnaire (intérim). 1 944,6 M d'actions en circulation (1 961,3 M A + 24,2 M C émises, 40,9 M A propres). À 206,40 SEK : capitalisation ≈ 35,7 Md€, PER 13,0 (maillon 12,3, médiane propre 9,6), 1,71 fois les fonds propres, ≈ 1,76 fois l'actif net tangible (justifié ≈ 1,6), dividende 5,3 % (4,1 % ordinaire). Espérance à 12 mois ≈ +3,2 %, asymétrie 0,55. Verdict : attendre. Analyse, pas une recommandation."
    }
+  ],
+  "CVE": [
+   {
+    "d": "2026-12-28",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 04 h 47",
+    "type": "rapide",
+    "cours": 26.35,
+    "verdict": "à surveiller — premier producteur canadien de bitume par vapeur (1 024 kbep/j au T3 2026, plus 45 avec Athabasca), intégré dans le raffinage américain (Lima, Toledo, Superior), avec 9,6 Md bep de réserves 2P (≈ 28 ans) et une dette nette ramenée de 8,3 Md C$ fin 2025 à 3,0 Md C$ au 2026-09-30 (≈ 5,25 Md C$ visés fin 2026 après Athabasca). À 26,35 $ (37,85 C$, 2026-12-24) : PER 8,1, VE / EBITDA 3,7 et rendement du flux libre 15,6 % sur douze mois, mais ce bénéfice vient d'un baril de guerre (WTI 83,50 $ sur neuf mois) et de marges de raffinage doublées ; ramené à un WTI ≈ 66 $ : PER ≈ 14,5, VE / EBITDA ≈ 5,9, flux libre ≈ 7,9 % (notre estimation). Qualité élevée, prix normal à prix de cycle. PROMOTION en analyse complète (qualité 79, valorisation 60, moins de trois comparables).",
+    "n": {
+     "q": 79,
+     "p": 50,
+     "v": 60,
+     "conf": "faible",
+     "per": 8.1,
+     "per_base": "comptable, douze mois au 2026-09-30 (≈ 14,5 normalisé à WTI ≈ 66 $)",
+     "ev": 3.7,
+     "evk": "EBITDA approché (≈ 5,9 normalisé)",
+     "fcf": 15.6,
+     "cap": 45.3,
+     "cap_unit": "Md€",
+     "nd_ebitda": 0.26,
+     "piege": true,
+     "petite": false,
+     "prod_kbepj": 1024,
+     "reserves_2p_ans": 28,
+     "fcf_norm": 7.9,
+     "per_norm": 14.5,
+     "ev_norm": 5.9,
+     "div": 2.3
+    },
+    "pil": {
+     "02": 4,
+     "04": 4,
+     "05": 3.5,
+     "09": 4.5,
+     "14": 3,
+     "15": 2.5
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 79, potentiel 50, valorisation 60, confiance faible. 26,35 $ sur le NYSE le 2026-12-24 (37,85 C$ au taux BCE, −22 % sous le plus haut de 52 semaines). Premier producteur canadien de bitume par vapeur (Christina Lake 381 kb/j, Foster Creek 248, Sunrise 70) : 1 024 kbep/j au T3 2026, plus 45 avec Athabasca (rachetée le 2026-12-03 pour 4,3 Md C$ et 31,7 M d'actions) après MEG (2025, 30 C$ par action). Raffinage aux États-Unis (Lima, Toledo, Superior) et au Canada, réduit par la vente de WRB. Réserves 2P 9,6 Md bep (≈ 28 ans). Dette nette 3,0 Md C$ au 2026-09-30, ≈ 5,25 Md C$ fin 2026 : 0,26 fois l'EBITDA ; ≈ 75 % du flux excédentaire rendu entre 4 et 6 Md C$ de dette. Au WTI de 2026 (83,50 $ sur neuf mois) et aux marges de raffinage doublées : PER 8,1, VE / EBITDA 3,7, flux libre 15,6 % (maillon 9,2 / 5,0 / 10,8 %). Ramené à un WTI ≈ 66 $ : PER ≈ 14,5, VE / EBITDA ≈ 5,9, flux libre ≈ 7,9 % (notre estimation, sensibilité non publiée lue). Scénarios 12 mois 33 / 27 / 20 $ (25/45/30 %), espérance ≈ +0,4 % plus 2,3 % de dividende. Piège possible : PER bas sur un bénéfice de pic. Non éligible au PEA. Promotion en analyse complète. Analyse, pas une recommandation."
+   }
   ]
  }
 }
