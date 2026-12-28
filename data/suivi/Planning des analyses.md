@@ -9,68 +9,66 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-28 01:32 UTC.
+Généré le 2026-12-28 05:06 UTC.
 
-**File** : 1372 à faire · 0 en cours · 270 faites (file mise à jour le 2026-12-27).
+**File** : 1365 à faire · 6 en cours · 271 faites (file mise à jour le 2026-12-27).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 28/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : SBM OFFSHORE N.V. (SBMO.AS) — services-petroliers · Pays-Bas · source promotion
-- Rapide : Crédit Agricole (ACA.PA) — banques · France · source radar
-- Rapide : Bodycote (BOY.L) — machines · Royaume-Uni · source radar
-- Rapide : SEB (SEB-A.ST) — banques · Suède · source radar
-- Rapide : AutoStore (AUTO.OL) — machines · Norvège · source radar
-- Rapide : Tikehau Capital (TKO.PA) — gestion-actifs · France · source radar
-- Rapide : Bravida (BRAV.ST) — construction-ingenierie · Suède · source radar
+- Crédit Agricole (ACA.PA) — rapide, commencée 2026-12-28T04:55:00Z
+- Bodycote (BOY.L) — rapide, commencée 2026-12-28T04:55:00Z
+- SEB (SEB-A.ST) — rapide, commencée 2026-12-28T04:55:00Z
+- MARKS AND SPENCER GROUP P.L.C. (MKS.L) — rapide, commencée 2026-12-28T04:55:00Z
+- TAKE TWO INTERACTIVE SOFTWARE INC (TTWO) — rapide, commencée 2026-12-28T04:55:00Z
+- CENOVUS ENERGY INC. (CVE) — rapide, commencée 2026-12-28T04:55:00Z
 
 ## Nuit du 29/12/2026
 
 ### Passe de 01:13
 - **Complète** : LEONARDO - SOCIETA' PER AZIONI (LDO.MI) — aeronautique-defense · Italie · source promotion
+- Rapide : AutoStore (AUTO.OL) — machines · Norvège · source radar
+- Rapide : Tikehau Capital (TKO.PA) — gestion-actifs · France · source radar
+- Rapide : Bravida (BRAV.ST) — construction-ingenierie · Suède · source radar
 - Rapide : BORREGAARD ASA (BRG.OL) — chimie · Norvège · source radar · petite capitalisation
 - Rapide : A2A ENERGIA S.P.A. (A2A.MI) — electricite · Italie · source radar
 - Rapide : HELIOS TOWERS PLC (HTWS.L) — telecoms · Royaume-Uni · source radar · petite capitalisation
-- Rapide : GLOBUS MEDICAL INC (GMED) — materiel-medical · États-Unis · source radar
-- Rapide : Hamilton Insurance Group, Ltd. (HG) — assurance · États-Unis · source radar
-- Rapide : Adeia Inc. (ADEA) — telecoms · États-Unis · source radar · petite capitalisation
 
 ### Passe de 04:47
 - **Complète** : Halma (HLMA.L) — composants-instruments · Royaume-Uni · source leader
+- Rapide : GLOBUS MEDICAL INC (GMED) — materiel-medical · États-Unis · source radar
+- Rapide : Hamilton Insurance Group, Ltd. (HG) — assurance · États-Unis · source radar
+- Rapide : Adeia Inc. (ADEA) — telecoms · États-Unis · source radar · petite capitalisation
 - Rapide : Carmila (CARM.PA) — foncieres · France · source radar
 - Rapide : DISCOVERIE GROUP PLC (DSCV.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
 - Rapide : WEBUILD S.P.A. (WBD.MI) — construction-ingenierie · Italie · source radar
-- Rapide : FAIR ISAAC CORP (FICO) — logiciels · États-Unis · source radar
-- Rapide : South Bow Corp (SOBO) — transport-hydrocarbures · États-Unis · source radar
-- Rapide : BEL FUSE INC /NJ (BELFA) — composants-instruments · États-Unis · source radar · petite capitalisation
 
 ## Nuit du 30/12/2026
 
 ### Passe de 01:13
 - **Complète** : Exor (EXO.AS) — conglomerats · Pays-Bas · source leader
+- Rapide : FAIR ISAAC CORP (FICO) — logiciels · États-Unis · source radar
+- Rapide : South Bow Corp (SOBO) — transport-hydrocarbures · États-Unis · source radar
+- Rapide : BEL FUSE INC /NJ (BELFA) — composants-instruments · États-Unis · source radar · petite capitalisation
 - Rapide : Dynavox Group AB (DYVOX.ST) — materiel-medical · Suède · source radar · petite capitalisation
 - Rapide : LANCASHIRE HOLDINGS LIMITED (LRE.L) — assurance · Royaume-Uni · source radar
 - Rapide : MONY GROUP PLC (MONY.L) — internet · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Leonardo DRS, Inc. (DRS) — aeronautique-defense · États-Unis · source radar
-- Rapide : BUCKLE INC (BKE) — luxe-mode · États-Unis · source radar
-- Rapide : CARRIAGE SERVICES INC (CSV) — services-entreprises · États-Unis · source radar · petite capitalisation
 
 ### Passe de 04:47
 - **Complète** : D'IETEREN GROUP (DIE.BR) — distribution-specialisee · Belgique · source leader
+- Rapide : Leonardo DRS, Inc. (DRS) — aeronautique-defense · États-Unis · source radar
+- Rapide : BUCKLE INC (BKE) — luxe-mode · États-Unis · source radar
+- Rapide : CARRIAGE SERVICES INC (CSV) — services-entreprises · États-Unis · source radar · petite capitalisation
 - Rapide : AKER SOLUTIONS ASA (AKSO.OL) — services-petroliers · Norvège · source radar · petite capitalisation
 - Rapide : FINCANTIERI S.P.A. (FCT.MI) — aeronautique-defense · Italie · source radar
-- Rapide : MARKS AND SPENCER GROUP P.L.C. (MKS.L) — grande-distribution · Royaume-Uni · source leader
 - Rapide : Cairn Homes Public Limited Company (CRN.L) — construction-residentielle · Royaume-Uni · source radar · petite capitalisation
-- Rapide : TAKE TWO INTERACTIVE SOFTWARE INC (TTWO) — medias · États-Unis · source leader
-- Rapide : Post Holdings, Inc. (POST) — agroalimentaire · États-Unis · source radar
 
 ## Nuit du 31/12/2026
 
 ### Passe de 01:13
 - **Complète** : Nokia Oyj (NOKIA.HE) — equipement-telecom · Finlande · source leader
-- Rapide : CENOVUS ENERGY INC. (CVE) — exploration-production · États-Unis · source leader
+- Rapide : Post Holdings, Inc. (POST) — agroalimentaire · États-Unis · source radar
 - Rapide : BALCHEM CORP (BCPC) — chimie · États-Unis · source radar
 - Rapide : HEICO CORP (HEI) — aeronautique-defense · États-Unis · source leader
 - Rapide : USANA HEALTH SCIENCES INC (USNA) — pharma · États-Unis · source radar · petite capitalisation
@@ -156,4 +154,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : SMITH & WESSON BRANDS, INC. (SWBI) — aeronautique-defense · États-Unis · source radar · petite capitalisation
 - Rapide : NEXT PLC (NXT.L) — luxe-mode · Royaume-Uni · source leader
 - Rapide : REMY COINTREAU (RCO.PA) — boissons · France · source radar
+
+### Passe de 04:47
+- **Complète** : ATLAS COPCO AKTIEBOLAG (ATCO-A.ST) — machines · Suède · source leader
+- Rapide : LERØY SEAFOOD GROUP ASA (LSG.OL) — agriculture · Norvège · source leader
+- Rapide : Mayr-Melnhof Karton Aktiengesellschaft (MMK.VI) — emballage · Autriche · source radar · petite capitalisation
+- Rapide : voestalpine AG (VOE.VI) — acier-aluminium · Autriche · source leader
+- Rapide : REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A. (RENE.LS) — electricite · Portugal · source radar
+- Rapide : L3HARRIS TECHNOLOGIES, INC. /DE/ (LHX) — aeronautique-defense · États-Unis · source leader
+- Rapide : OCEANEERING INTERNATIONAL INC (OII) — services-petroliers · États-Unis · source radar
 

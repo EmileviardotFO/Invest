@@ -1,54 +1,67 @@
 {
- "genere": "2026-12-28 01:32 UTC",
+ "genere": "2026-12-28 05:06 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1642,
-  "todo": 1372,
-  "en_cours": 0,
-  "fait": 270,
+  "todo": 1365,
+  "en_cours": 6,
+  "fait": 271,
   "maj_file": "2026-12-27"
  },
- "en_cours": [],
+ "en_cours": [
+  {
+   "symbol": "ACA.PA",
+   "name": "Crédit Agricole",
+   "type": "rapide",
+   "started": "2026-12-28T04:55:00Z"
+  },
+  {
+   "symbol": "BOY.L",
+   "name": "Bodycote",
+   "type": "rapide",
+   "started": "2026-12-28T04:55:00Z"
+  },
+  {
+   "symbol": "SEB-A.ST",
+   "name": "SEB",
+   "type": "rapide",
+   "started": "2026-12-28T04:55:00Z"
+  },
+  {
+   "symbol": "MKS.L",
+   "name": "MARKS AND SPENCER GROUP P.L.C.",
+   "type": "rapide",
+   "started": "2026-12-28T04:55:00Z"
+  },
+  {
+   "symbol": "TTWO",
+   "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
+   "type": "rapide",
+   "started": "2026-12-28T04:55:00Z"
+  },
+  {
+   "symbol": "CVE",
+   "name": "CENOVUS ENERGY INC.",
+   "type": "rapide",
+   "started": "2026-12-28T04:55:00Z"
+  }
+ ],
  "planning": [
   {
-   "heure_locale": "2026-12-28 04:47",
-   "utc": "2026-12-28 04:47",
+   "heure_locale": "2026-12-29 01:13",
+   "utc": "2026-12-29 01:13",
    "complete": [
     {
-     "symbol": "SBMO.AS",
-     "name": "SBM OFFSHORE N.V.",
-     "maillon": "services-petroliers",
-     "pays": "Pays-Bas",
+     "symbol": "LDO.MI",
+     "name": "LEONARDO - SOCIETA' PER AZIONI",
+     "maillon": "aeronautique-defense",
+     "pays": "Italie",
      "source": "promotion",
-     "priority": 41,
-     "reason": "Promue par la passe rapide du 2026-12-28 (01 h 13) : qualité 76 et valorisation 80 (critère de repli ≥ 70 / ≥ 60, aucune autre société du maillon européen analysée) ; PER 10,1 sur le bénéfice directionnel 2025, VE / EBITDA ≈ 5,4, carnet de 31,1 Md$, mais dette IFRS de 8,1 Md$ et dépendance aux grands projets pétroliers en mer : à trancher"
+     "priority": 42,
+     "reason": "Promue par la passe rapide du 2026-12-28 (01 h 13) : qualité 78 (3e ex aequo des 11 passes rapides du maillon) et valorisation 70 (1re ex aequo) ; carnet record de 60,4 Md€, PER ajusté 25,9 contre 31,8 au maillon, mais multiple quadruplé depuis 2023 et dette remontée à 3,33 Md€ : à trancher"
     }
    ],
    "rapide": [
-    {
-     "symbol": "ACA.PA",
-     "name": "Crédit Agricole",
-     "maillon": "banques",
-     "pays": "France",
-     "source": "radar",
-     "priority": 584
-    },
-    {
-     "symbol": "BOY.L",
-     "name": "Bodycote",
-     "maillon": "machines",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 585
-    },
-    {
-     "symbol": "SEB-A.ST",
-     "name": "SEB",
-     "maillon": "banques",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 593
-    },
     {
      "symbol": "AUTO.OL",
      "name": "AutoStore",
@@ -72,24 +85,7 @@
      "pays": "Suède",
      "source": "radar",
      "priority": 626
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-29 01:13",
-   "utc": "2026-12-29 01:13",
-   "complete": [
-    {
-     "symbol": "LDO.MI",
-     "name": "LEONARDO - SOCIETA' PER AZIONI",
-     "maillon": "aeronautique-defense",
-     "pays": "Italie",
-     "source": "promotion",
-     "priority": 42,
-     "reason": "Promue par la passe rapide du 2026-12-28 (01 h 13) : qualité 78 (3e ex aequo des 11 passes rapides du maillon) et valorisation 70 (1re ex aequo) ; carnet record de 60,4 Md€, PER ajusté 25,9 contre 31,8 au maillon, mais multiple quadruplé depuis 2023 et dette remontée à 3,33 Md€ : à trancher"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "BRG.OL",
      "name": "BORREGAARD ASA",
@@ -113,7 +109,24 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 668
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-29 04:47",
+   "utc": "2026-12-29 04:47",
+   "complete": [
+    {
+     "symbol": "HLMA.L",
+     "name": "Halma",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 301,
+     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "GMED",
      "name": "GLOBUS MEDICAL INC",
@@ -137,24 +150,7 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 679
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-29 04:47",
-   "utc": "2026-12-29 04:47",
-   "complete": [
-    {
-     "symbol": "HLMA.L",
-     "name": "Halma",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 301,
-     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "CARM.PA",
      "name": "Carmila",
@@ -178,7 +174,24 @@
      "pays": "Italie",
      "source": "radar",
      "priority": 692
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-30 01:13",
+   "utc": "2026-12-30 01:13",
+   "complete": [
+    {
+     "symbol": "EXO.AS",
+     "name": "Exor",
+     "maillon": "conglomerats",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 305,
+     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "FICO",
      "name": "FAIR ISAAC CORP",
@@ -202,24 +215,7 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 697
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-30 01:13",
-   "utc": "2026-12-30 01:13",
-   "complete": [
-    {
-     "symbol": "EXO.AS",
-     "name": "Exor",
-     "maillon": "conglomerats",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 305,
-     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "DYVOX.ST",
      "name": "Dynavox Group AB",
@@ -243,7 +239,24 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 708
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-30 04:47",
+   "utc": "2026-12-30 04:47",
+   "complete": [
+    {
+     "symbol": "DIE.BR",
+     "name": "D'IETEREN GROUP",
+     "maillon": "distribution-specialisee",
+     "pays": "Belgique",
+     "source": "leader",
+     "priority": 315,
+     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "DRS",
      "name": "Leonardo DRS, Inc.",
@@ -267,24 +280,7 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 720
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-30 04:47",
-   "utc": "2026-12-30 04:47",
-   "complete": [
-    {
-     "symbol": "DIE.BR",
-     "name": "D'IETEREN GROUP",
-     "maillon": "distribution-specialisee",
-     "pays": "Belgique",
-     "source": "leader",
-     "priority": 315,
-     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "AKSO.OL",
      "name": "AKER SOLUTIONS ASA",
@@ -302,36 +298,12 @@
      "priority": 725
     },
     {
-     "symbol": "MKS.L",
-     "name": "MARKS AND SPENCER GROUP P.L.C.",
-     "maillon": "grande-distribution",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 733
-    },
-    {
      "symbol": "CRN.L",
      "name": "Cairn Homes Public Limited Company",
      "maillon": "construction-residentielle",
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 734
-    },
-    {
-     "symbol": "TTWO",
-     "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
-     "maillon": "medias",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 735
-    },
-    {
-     "symbol": "POST",
-     "name": "Post Holdings, Inc.",
-     "maillon": "agroalimentaire",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 736
     }
    ]
   },
@@ -351,12 +323,12 @@
    ],
    "rapide": [
     {
-     "symbol": "CVE",
-     "name": "CENOVUS ENERGY INC.",
-     "maillon": "exploration-production",
+     "symbol": "POST",
+     "name": "Post Holdings, Inc.",
+     "maillon": "agroalimentaire",
      "pays": "États-Unis",
-     "source": "leader",
-     "priority": 738
+     "source": "radar",
+     "priority": 736
     },
     {
      "symbol": "BCPC",
@@ -919,6 +891,71 @@
      "priority": 869
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-04 04:47",
+   "utc": "2027-01-04 04:47",
+   "complete": [
+    {
+     "symbol": "ATCO-A.ST",
+     "name": "ATLAS COPCO AKTIEBOLAG",
+     "maillon": "machines",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 622,
+     "reason": "Leader européen du maillon Machines et équipements industriels (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "LSG.OL",
+     "name": "LERØY SEAFOOD GROUP ASA",
+     "maillon": "agriculture",
+     "pays": "Norvège",
+     "source": "leader",
+     "priority": 870
+    },
+    {
+     "symbol": "MMK.VI",
+     "name": "Mayr-Melnhof Karton Aktiengesellschaft",
+     "maillon": "emballage",
+     "pays": "Autriche",
+     "source": "radar",
+     "priority": 878
+    },
+    {
+     "symbol": "VOE.VI",
+     "name": "voestalpine AG",
+     "maillon": "acier-aluminium",
+     "pays": "Autriche",
+     "source": "leader",
+     "priority": 879
+    },
+    {
+     "symbol": "RENE.LS",
+     "name": "REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A.",
+     "maillon": "electricite",
+     "pays": "Portugal",
+     "source": "radar",
+     "priority": 880
+    },
+    {
+     "symbol": "LHX",
+     "name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 881
+    },
+    {
+     "symbol": "OII",
+     "name": "OCEANEERING INTERNATIONAL INC",
+     "maillon": "services-petroliers",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 882
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,15 +964,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 42,
+  "complete": 43,
   "rapide": 228
  },
  "rythme_7_jours": {
-  "complete": 1.9,
+  "complete": 2.0,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-02",
+  "complete": "2027-01-01",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1074,9 +1111,9 @@
   },
   {
    "date": "2026-12-28",
-   "complete": 1,
+   "complete": 2,
    "rapide": 6,
-   "cumul_complete": 42,
+   "cumul_complete": 43,
    "cumul_rapide": 228
   }
  ],
@@ -1093,17 +1130,17 @@
   },
   "electrification": {
    "fait": 50,
-   "todo": 196,
+   "todo": 195,
    "complete_fait": 5
   },
   "energie": {
-   "fait": 13,
-   "todo": 89,
-   "complete_fait": 2
+   "fait": 14,
+   "todo": 87,
+   "complete_fait": 3
   },
   "finance": {
    "fait": 49,
-   "todo": 193,
+   "todo": 191,
    "complete_fait": 9
   },
   "immobilier": {
@@ -1118,7 +1155,7 @@
   },
   "luxe": {
    "fait": 21,
-   "todo": 204,
+   "todo": 203,
    "complete_fait": 4
   },
   "mines": {
@@ -1143,7 +1180,7 @@
   },
   "telecoms-medias": {
    "fait": 12,
-   "todo": 64,
+   "todo": 63,
    "complete_fait": 1
   }
  },
@@ -3757,7 +3794,7 @@
   {
    "symbole": "SBMO.AS",
    "date": "2026-12-28",
-   "type": "rapide"
+   "type": "complète"
   },
   {
    "symbole": "SCYR.MC",
