@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "parametres": {
   "MIN_MCAP": 300000000.0,
   "REF_MCAP": 2000000000.0,
@@ -55,17 +55,17 @@
   },
   "IT": {
    "societes": 223,
-   "couvertes": 36,
+   "couvertes": 35,
    "reliees": 125
   },
   "ES": {
    "societes": 139,
-   "couvertes": 48,
+   "couvertes": 47,
    "reliees": 93
   },
   "PT": {
    "societes": 47,
-   "couvertes": 9,
+   "couvertes": 10,
    "reliees": 19
   },
   "FI": {
@@ -84,8 +84,8 @@
    "reliees": 79
   },
   "NO": {
-   "societes": 290,
-   "couvertes": 47,
+   "societes": 278,
+   "couvertes": 46,
    "reliees": 161
   },
   "AT": {
@@ -293,27 +293,26 @@
  },
  "balises_retenues": {
   "ca": {
-   "ifrs-full:Revenue": 1391,
-   "ifrs-full:RevenueFromContractsWithCustomers": 264,
-   "ifrs-full:RevenueAndOperatingIncome": 90,
+   "ifrs-full:Revenue": 1378,
+   "ifrs-full:RevenueFromContractsWithCustomers": 256,
+   "ifrs-full:RevenueAndOperatingIncome": 87,
    "CASAP3_2021_FR:NetBankingIncome": 1,
    "ifrs-full:InsuranceRevenue": 36,
-   "ifrs-full:RevenueFromSaleOfGoods": 47,
+   "ifrs-full:RevenueFromSaleOfGoods": 45,
    "bill:NetSales": 1,
    "socgen:NetBankingIncome": 1,
    "evli:NetRevenue": 1,
    "BOU:NetBankingIncome": 1,
    "know:NetSales": 1,
-   "c:Revenue": 1,
-   "panoro:TotalRevenues": 1
+   "c:Revenue": 1
   },
   "rn": {
-   "ifrs-full:ProfitLossAttributableToOwnersOfParent": 1521,
-   "ifrs-full:ProfitLoss": 532
+   "ifrs-full:ProfitLossAttributableToOwnersOfParent": 1512,
+   "ifrs-full:ProfitLoss": 519
   },
   "ebit": {
-   "ifrs-full:ProfitLossFromOperatingActivities": 1696,
-   "calcul : avant impôt + charges − produits financiers": 124,
+   "ifrs-full:ProfitLossFromOperatingActivities": 1681,
+   "calcul : avant impôt + charges − produits financiers": 122,
    "bcs:OperatingIncome": 1,
    "fnacdarty:OperatingIncome": 1,
    "vicat:EBIT": 1,
@@ -331,42 +330,42 @@
    "ifrs-full:AmortisationExpense": 29
   },
   "cfo": {
-   "ifrs-full:CashFlowsFromUsedInOperatingActivities": 1859,
-   "ifrs-full:CashFlowsFromUsedInOperations": 62
+   "ifrs-full:CashFlowsFromUsedInOperatingActivities": 1844,
+   "ifrs-full:CashFlowsFromUsedInOperations": 61
   },
   "capex": {
-   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": 1198,
-   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets": 344
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": 1180,
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets": 342
   },
   "epsd": {
-   "ifrs-full:DilutedEarningsLossPerShare": 1629,
-   "ifrs-full:BasicAndDilutedEarningsLossPerShare": 193,
+   "ifrs-full:DilutedEarningsLossPerShare": 1614,
+   "ifrs-full:BasicAndDilutedEarningsLossPerShare": 166,
    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations": 133
   },
   "div": {
-   "ifrs-full:DividendsPaid": 121,
-   "ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities": 464,
-   "ifrs-full:DividendsPaidClassifiedAsFinancingActivities": 1036
+   "ifrs-full:DividendsPaid": 124,
+   "ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities": 458,
+   "ifrs-full:DividendsPaidClassifiedAsFinancingActivities": 1025
   },
   "da": {
-   "ifrs-full:DepreciationAndAmortisationExpense": 542,
-   "ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 249,
-   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense": 421,
-   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpenseAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 176
+   "ifrs-full:DepreciationAndAmortisationExpense": 530,
+   "ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 239,
+   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense": 417,
+   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpenseAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 172
   },
   "rachats": {
-   "ifrs-full:PaymentsToAcquireOrRedeemEntitysShares": 651
+   "ifrs-full:PaymentsToAcquireOrRedeemEntitysShares": 648
   },
   "tax": {
-   "ifrs-full:IncomeTaxExpenseContinuingOperations": 1830
+   "ifrs-full:IncomeTaxExpenseContinuingOperations": 1814
   },
   "pretax": {
-   "ifrs-full:ProfitLossBeforeTax": 1794
+   "ifrs-full:ProfitLossBeforeTax": 1779
   },
   "epsb": {
-   "ifrs-full:BasicEarningsLossPerShare": 1683,
+   "ifrs-full:BasicEarningsLossPerShare": 1667,
    "ifrs-full:BasicAndDilutedEarningsLossPerShare": 11,
-   "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations": 118,
+   "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations": 119,
    "cem:BasicAndDilutedEarningsLossPerShare": 1,
    "gjensidigeforsikring:BasicAndDilutedEarningsLossPerShare": 1,
    "czn:BasicAndDilutedEarningsLossPerShare": 1,
@@ -383,20 +382,20 @@
    "wpb:BasicAndDilutedEarningsLossPerShare": 1
   },
   "sbc": {
-   "ifrs-full:AdjustmentsForSharebasedPayments": 530,
+   "ifrs-full:AdjustmentsForSharebasedPayments": 526,
    "ifrs-full:ExpenseFromSharebasedPaymentTransactionsWithEmployees": 26
   },
   "fcost": {
-   "ifrs-full:FinanceCosts": 105
+   "ifrs-full:FinanceCosts": 103
   },
   "cogs": {
-   "ifrs-full:CostOfSales": 118
+   "ifrs-full:CostOfSales": 112
   },
   "mb": {
    "ifrs-full:GrossProfit": 716
   },
   "fincome": {
-   "ifrs-full:FinanceIncome": 81
+   "ifrs-full:FinanceIncome": 79
   },
   "fnet": {
    "ifrs-full:FinanceIncomeCost": 39
@@ -844,7 +843,9 @@
   },
   "AKSO.OL": {
    "dette": [
-    "ifrs-full:CurrentDerivativeFinancialLiabilities=56"
+    "ifrs-full:CurrentDerivativeFinancialLiabilities=17",
+    "ifrs-full:CurrentLoansAndReceivables=142",
+    "ifrs-full:NoncurrentLoansAndReceivables=193"
    ]
   },
   "ALFEN.AS": {
@@ -1490,11 +1491,11 @@
   },
   "BWLPGO.OL": {
    "ca": [
-    "bwlpg:RevenueFromProductServices=2566",
-    "ifrs-full:OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities=0",
-    "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=125",
-    "ifrs-full:RevenueFromInterest=9",
-    "ifrs-full:RevenueFromRenderingOfTransportServices=1016"
+    "bwlpg:RevenueFromProductServices=2601",
+    "ifrs-full:OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities=2",
+    "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=0",
+    "ifrs-full:RevenueFromInterest=16",
+    "ifrs-full:RevenueFromRenderingOfTransportServices=963"
    ]
   },
   "BYIT.L": {
@@ -1731,26 +1732,32 @@
   },
   "DNB.OL": {
    "dette": [
-    "dnbbankasa:SeniorNon-PreferredBonds=112476",
-    "ifrs-full:DebtInstrumentsHeld=529301",
-    "ifrs-full:DebtSecurities=787164",
-    "ifrs-full:DerivativeFinancialLiabilities=102035",
-    "ifrs-full:LoansAndAdvancesToBanks=111809",
-    "ifrs-full:LoansAndAdvancesToCustomers=2403340"
+    "dnbbankasa:SeniorNon-PreferredBonds=119484",
+    "ifrs-full:DebtInstrumentsHeld=574896",
+    "ifrs-full:DebtSecurities=854765",
+    "ifrs-full:DerivativeFinancialLiabilities=163112",
+    "ifrs-full:LoansAndAdvancesToBanks=165563",
+    "ifrs-full:LoansAndAdvancesToCustomers=2251513"
    ],
    "ebit": [
-    "dnbbankasa:PreTaxOperatingProfitBeforeImpairment=56173",
-    "dnbbankasa:ReclassifiedToTheIncomeStatementOnTheLiquidiationOfForeignOperations=-1",
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=72590",
-    "ifrs-full:CashFlowsFromUsedInOperations=-30797",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=9894",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=3498",
-    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=108578",
-    "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=177450",
-    "ifrs-full:OperatingExpense=34476",
-    "ifrs-full:OtherComprehensiveIncomeBeforeTaxHedgesOfNetInvestmentsInForeignOperations=2474",
-    "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=13230",
-    "ifrs-full:OtherOperatingIncomeExpense=25918"
+    "dnbbankasa:PreTaxOperatingProfitBeforeImpairment=56089",
+    "dnbbankasa:ReclassifiedToTheIncomeStatementOnTheLiquidiationOfForeignOperations=-29",
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=-156444",
+    "ifrs-full:CashFlowsFromUsedInOperations=-26560",
+    "ifrs-full:IncomeTaxExpenseContinuingOperations=9074",
+    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=10122",
+    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=118200",
+    "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=192969",
+    "ifrs-full:OperatingExpense=30448",
+    "ifrs-full:OtherComprehensiveIncomeBeforeTaxHedgesOfNetInvestmentsInForeignOperations=-5686",
+    "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=-2609",
+    "ifrs-full:OtherOperatingIncomeExpense=22347"
+   ]
+  },
+  "DNO.OL": {
+   "ca": [
+    "ifrs-full:CostOfSales=407",
+    "ifrs-full:RevenueFromSaleOfOilAndGasProducts=667"
    ]
   },
   "DSV.CO": {
@@ -1889,8 +1896,8 @@
   },
   "ENTRA.OL": {
    "ca": [
-    "ENT:ProceedsFromSalesOrMaturityOfFinancialInstrumentsAndPurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities=2",
-    "ifrs-full:ProceedsFromSalesOfInvestmentProperty=852"
+    "ENT:ProceedsFromSalesOrMaturityOfFinancialInstrumentsAndPurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities=486",
+    "ifrs-full:ProceedsFromSalesOfInvestmentProperty=7738"
    ]
   },
   "ERG.MI": {
@@ -2154,13 +2161,14 @@
   },
   "HAFNI.OL": {
    "ca": [
-    "hafn:CharterRevenueFromExternalShips=860",
-    "hafn:CharterRevenueFromHafniaShips=1422",
-    "hafn:TimeCharterEquivalentRevenue=956",
+    "hafn:CharterRevenueFromExternalShips=933",
+    "hafn:CharterRevenueFromHafniaShips=1936",
+    "hafn:ProceedsFromSalesOfShipsClassifiedAsInvestingActivities=0",
+    "hafn:TimeCharterEquivalentRevenue=1391",
     "ifrs-full:OtherCashReceiptsFromSalesOfInterestsInJointVenturesClassifiedAsInvestingActivities=1",
-    "ifrs-full:ProceedsFromSalesOfInvestmentsOtherThanInvestmentsAccountedForUsingEquityMethod=0",
-    "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=76",
-    "ifrs-full:RevenueFromInterest=13"
+    "ifrs-full:ProceedsFromSalesOfInvestmentsOtherThanInvestmentsAccountedForUsingEquityMethod=2",
+    "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=57",
+    "ifrs-full:RevenueFromInterest=16"
    ]
   },
   "HBR.L": {
@@ -2806,12 +2814,12 @@
   },
   "MOWI.OL": {
    "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=871",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=126",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=221",
-    "ifrs-full:MiscellaneousOtherOperatingExpense=950",
-    "ifrs-full:RevenueAndOperatingIncome=5720",
-    "mowi:OtherNonOperatingIncomeExpense=-29"
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=917",
+    "ifrs-full:IncomeTaxExpenseContinuingOperations=157",
+    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=295",
+    "ifrs-full:MiscellaneousOtherOperatingExpense=845",
+    "ifrs-full:RevenueAndOperatingIncome=5604",
+    "mowi:OtherNonOperatingIncomeExpense=-18"
    ]
   },
   "MTO.L": {
@@ -2985,8 +2993,8 @@
   },
   "ORK.OL": {
    "dette": [
-    "ORK:LongTermBorrowingsAndNonCurrentLeaseLiabilities=14965",
-    "ORK:ShortTermBorrowingsAndCurrentLeaseLiabilities=1777"
+    "ORK:LongTermBorrowingsAndNonCurrentLeaseLiabilities=17084",
+    "ORK:ShortTermBorrowingsAndCurrentLeaseLiabilities=1452"
    ]
   },
   "OSB.L": {
@@ -3379,29 +3387,28 @@
   },
   "SBNOR.OL": {
    "dette": [
-    "SBNOR:CertificatesAndBonds=69915",
-    "SBNOR:SubordinatedSeniorLoanCapital=21451",
-    "ifrs-full:DebtSecurities=257880",
-    "ifrs-full:DerivativeFinancialLiabilities=965",
-    "ifrs-full:LoansAndAdvancesToBanks=5412",
-    "ifrs-full:LoansAndAdvancesToCustomers=485743"
+    "SPA:CertificatesAndBonds=39563",
+    "ifrs-full:DebtSecurities=163415",
+    "ifrs-full:DerivativeFinancialLiabilities=869",
+    "ifrs-full:LoansAndAdvancesToBanks=2631",
+    "ifrs-full:LoansAndAdvancesToCustomers=282289"
    ],
    "ebit": [
-    "SBNOR:PaymentsForInterestOnOtherDepositsClassifiedAsOperatingActivities=12021",
-    "SBNOR:PaymentsForRoyaltiesFeesCommissionsAndOtherRevenueClassifiedAsOperatingActivities=6643",
-    "SBNOR:ReceiptsFromInterestOnOtherInvestmentsClassifiedAsOperatingActivities=3129",
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=6948",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=1536",
-    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=900",
-    "ifrs-full:MiscellaneousOtherOperatingIncome=19",
-    "ifrs-full:OperatingExpense=3582",
-    "ifrs-full:RevenueAndOperatingIncome=12004"
+    "SPA:PaymentsForInterestOnOtherDepositsClassifiedAsOperatingActivities=8176",
+    "SPA:PaymentsForRoyaltiesFeesCommissionsAndOtherRevenueClassifiedAsOperatingActivities=4675",
+    "SPA:ReceiptsFromInterestOnOtherInvestmentsClassifiedAsOperatingActivities=2091",
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=4427",
+    "ifrs-full:IncomeTaxExpenseContinuingOperations=988",
+    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=1037",
+    "ifrs-full:MiscellaneousOtherOperatingIncome=290",
+    "ifrs-full:OperatingExpense=1890",
+    "ifrs-full:RevenueAndOperatingIncome=7628"
    ]
   },
   "SCATC.OL": {
    "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=159",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=226"
+    "ifrs-full:OtherCurrentFinancialLiabilities=64",
+    "ifrs-full:OtherNoncurrentFinancialLiabilities=423"
    ]
   },
   "SCR.PA": {
@@ -4088,6 +4095,12 @@
     "ifrs-full:OtherNoncurrentFinancialLiabilities=105"
    ]
   },
+  "ABTEC.OL": {
+   "actions": [
+    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=4.96",
+    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=4.96"
+   ]
+  },
   "AC8.L": {
    "dette": [
     "acceler8venturesplc:ConvertibleLoanNotes=0"
@@ -4377,9 +4390,6 @@
   "APN.L": {
    "dette": []
   },
-  "APR.OL": {
-   "dette": []
-  },
   "ARAMI.PA": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=44",
@@ -4521,11 +4531,11 @@
   },
   "AUSSO.OL": {
    "ebit": [
-    "ifrs-full:AdjustmentsForIncreaseDecreaseInOtherOperatingPayables=52",
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=4830",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=163",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=-442",
-    "ifrs-full:MiscellaneousOtherOperatingExpense=6127"
+    "ifrs-full:AdjustmentsForIncreaseDecreaseInOtherOperatingPayables=600",
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=2903",
+    "ifrs-full:IncomeTaxExpenseContinuingOperations=133",
+    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=-1337",
+    "ifrs-full:MiscellaneousOtherOperatingExpense=5754"
    ]
   },
   "AVT.PA": {
@@ -4749,12 +4759,12 @@
   },
   "BNORO.OL": {
    "dette": [
-    "bluenordasa:ConvertibleBondLoan=202",
-    "ifrs-full:BondsIssued=169",
-    "ifrs-full:CurrentDerivativeFinancialLiabilities=36",
-    "ifrs-full:NoncurrentDerivativeFinancialLiabilities=56",
-    "ifrs-full:OtherCurrentFinancialLiabilities=125",
-    "ifrs-full:SecuredBankLoansReceived=696"
+    "bluenordasa:CurrentConvertibleBondLoan=233",
+    "ifrs-full:BondsIssued=304",
+    "ifrs-full:CurrentDerivativeFinancialLiabilities=150",
+    "ifrs-full:NoncurrentDerivativeFinancialLiabilities=23",
+    "ifrs-full:OtherCurrentFinancialLiabilities=0",
+    "ifrs-full:SecuredBankLoansReceived=834"
    ]
   },
   "BO.CO": {
@@ -4951,8 +4961,8 @@
   },
   "CAPSL.OL": {
    "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=24",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=34"
+    "ifrs-full:OtherCurrentFinancialLiabilities=19",
+    "ifrs-full:OtherNoncurrentFinancialLiabilities=28"
    ]
   },
   "CARA.ST": {
@@ -5128,10 +5138,10 @@
   },
   "CRNAO.OL": {
    "actions": [
-    "circio:BasicAndDilutiveEarningsLoss[iso4217:NOK/xbrli:shares]=-0.44"
+    "circio:BasicAndDilutiveEarningsLoss[iso4217:NOK/xbrli:shares]=279"
    ],
    "dette": [
-    "ifrs-full:BondsIssued=0"
+    "ifrs-full:BondsIssued=17"
    ]
   },
   "CSN.L": {
@@ -5865,34 +5875,34 @@
   },
   "HELG.OL": {
    "dette": [
-    "ifrs-full:DebtInstrumentsHeld=6445",
-    "ifrs-full:DebtSecurities=8227",
-    "ifrs-full:LoansAndAdvancesToBanks=1250",
-    "ifrs-full:LoansAndAdvancesToCustomers=32169",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=65"
+    "ifrs-full:DebtInstrumentsHeld=5541",
+    "ifrs-full:DebtSecurities=7879",
+    "ifrs-full:LoansAndAdvancesToBanks=1340",
+    "ifrs-full:LoansAndAdvancesToCustomers=31343",
+    "ifrs-full:OtherNoncurrentFinancialLiabilities=92"
    ],
    "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=501",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=146",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=-162",
-    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=-20",
-    "ifrs-full:OperatingExpense=456",
-    "ifrs-full:OtherCashPaymentsFromOperatingActivities=403",
-    "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=8",
-    "sparebank1helgeland:InterestPaidOnDepositsFromBanksClassifiedAsOperatingActivities=10",
-    "sparebank1helgeland:InterestPaidOnDepositsFromCustomersClassifiedAsOperatingActivities=-864",
-    "sparebank1helgeland:InterestReceivedOnFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities=242",
-    "sparebank1helgeland:InterestReceivedOnLoansAndAdvancesToCustomersClassifiedAsOperatingActivities=1973",
-    "sparebank1helgeland:ProceedsFromSalesOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities=2022"
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=-163",
+    "ifrs-full:IncomeTaxExpenseContinuingOperations=172",
+    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=-131",
+    "ifrs-full:OperatingExpense=427",
+    "ifrs-full:OtherCashPaymentsFromOperatingActivities=389",
+    "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=9",
+    "spar:InterestPaidOnDepositsFromBanksClassifiedAsOperatingActivities=-29",
+    "spar:InterestPaidOnDepositsFromCustomersClassifiedAsOperatingActivities=-875",
+    "spar:InterestReceivedOnFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities=242",
+    "spar:InterestReceivedOnLoansAndAdvancesToCustomersClassifiedAsOperatingActivities=2014",
+    "spar:ProceedsFromSalesOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities=2087",
+    "spar:PurchaseOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities=-1485"
    ],
    "ca": [
-    "ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod=2025",
-    "ifrs-full:InterestRevenueExpense=932",
-    "ifrs-full:OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities=49",
+    "ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod=2026",
+    "ifrs-full:InterestRevenueExpense=1012",
+    "ifrs-full:OtherCashReceiptsFromSalesOfEquityOrDebtInstrumentsOfOtherEntitiesClassifiedAsInvestingActivities=34",
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=0",
-    "ifrs-full:ReceiptsFromRoyaltiesFeesCommissionsAndOtherRevenue=183",
-    "ifrs-full:RevenueFromDividends=53",
-    "sparebank1helgeland:ProceedsFromSalesOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities=2022"
+    "ifrs-full:ReceiptsFromRoyaltiesFeesCommissionsAndOtherRevenue=176",
+    "ifrs-full:RevenueFromDividends=43",
+    "spar:ProceedsFromSalesOfFinancialAssetsAtFairValueThroughProfitOrLossClassifiedAsOperatingActivities=2087"
    ]
   },
   "HEMO.L": {
@@ -5949,10 +5959,6 @@
    "dette": []
   },
   "HYPROO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:NOK/xbrli:shares]=2.64",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:NOK/xbrli:shares]=2.64"
-   ],
    "dette": []
   },
   "IBG.MC": {
@@ -6179,12 +6185,6 @@
     "ifrs-full:DebtInstrumentsHeldAtFairValueThroughProfitOrLossMandatorilyMeasuredAtFairValueOtherThanThoseClassifiedAsHeldForTrading=55",
     "ifrs-full:OtherCurrentFinancialLiabilities=151",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=608"
-   ]
-  },
-  "KOAO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0"
    ]
   },
   "KOSKI.HE": {
@@ -6588,11 +6588,6 @@
     "ifrs-full:RevenueAndOperatingIncome=789"
    ]
   },
-  "NKRO.OL": {
-   "dette": [
-    "ifrs-full:CurrentDerivativeFinancialLiabilities=0"
-   ]
-  },
   "NOG.L": {
    "ebit": [
     "ifrs-full:CashFlowsFromUsedInOperatingActivities=14",
@@ -6608,22 +6603,27 @@
     "ifrs-full:OtherNoncurrentFinancialLiabilities=1069"
    ]
   },
+  "NOMO.OL": {
+   "ca": [
+    "ifrs-full:ProceedsFromSalesOfInvestmentsOtherThanInvestmentsAccountedForUsingEquityMethod=474",
+    "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=0"
+   ]
+  },
   "NONG.OL": {
    "dette": [
-    "ifrs-full:DebtInstrumentsHeld=22362",
-    "ifrs-full:DebtSecurities=13776",
-    "ifrs-full:DerivativeFinancialLiabilities=894",
-    "ifrs-full:LoansAndAdvancesToBanks=1397",
-    "ifrs-full:LoansAndAdvancesToCustomers=107768"
+    "ifrs-full:DebtInstrumentsHeld=18073",
+    "ifrs-full:DebtSecurities=15336",
+    "ifrs-full:DerivativeFinancialLiabilities=1259",
+    "ifrs-full:LoansAndAdvancesToBanks=1787",
+    "ifrs-full:LoansAndAdvancesToCustomers=92850"
    ],
    "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=2161",
-    "ifrs-full:CashFlowsFromUsedInOperationsBeforeChangesInWorkingCapital=3723",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=822",
-    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=-741",
-    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=3908",
-    "ifrs-full:OperatingExpense=2100",
-    "ifrs-full:RevenueAndOperatingIncome=6460"
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=3590",
+    "ifrs-full:CashFlowsFromUsedInOperationsBeforeChangesInWorkingCapital=2006",
+    "ifrs-full:IncomeTaxExpenseContinuingOperations=513",
+    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=-513",
+    "ifrs-full:OperatingExpense=1637",
+    "ifrs-full:RevenueAndOperatingIncome=4064"
    ]
   },
   "NORB-B.ST": {
@@ -6814,20 +6814,20 @@
    ]
   },
   "OTEC.OL": {
-   "dette": [
-    "ifrs-full:NoncurrentDerivativeFinancialLiabilities=0"
-   ]
+   "dette": []
   },
   "OTL.OL": {
    "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=311",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=2",
-    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=2",
-    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=70",
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=289",
+    "ifrs-full:IncomeTaxExpenseContinuingOperations=3",
+    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=4",
+    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=81",
     "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=5",
-    "odf:GrossProfitIncludingOperatingExpenses=454",
-    "odf:ProfitLossFromOperatingActivitiesBeforeDepreciationAmortizationAndCapitalGainsLosses=378",
-    "odf:ProfitLossFromOperatingActivitiesIncludingShareOfProfitFromAssociatesAndJointVentures=225"
+    "ifrs-full:MiscellaneousOtherOperatingExpense=2",
+    "odf:GrossProfitIncludingOperatingExpenses=444",
+    "odf:OtherOperatingExpense=187",
+    "odf:ProfitLossFromOperatingActivitiesBeforeDepreciationAmortizationAndCapitalGainsLosses=381",
+    "odf:ProfitLossFromOperatingActivitiesIncludingShareOfProfitFromAssociatesAndJointVentures=224"
    ]
   },
   "OVZON.ST": {
@@ -6934,7 +6934,7 @@
   },
   "PHO.OL": {
    "dette": [
-    "ifrs-full:CurrentPortionOfLongtermBorrowings=15"
+    "ifrs-full:CurrentPortionOfLongtermBorrowings=16"
    ]
   },
   "PHR.LS": {
@@ -7003,11 +7003,10 @@
    ]
   },
   "PPGO.OL": {
-   "actions": [],
    "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=197",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=1691",
-    "ppgasa:LoanToAssociatedCompanies=152"
+    "PPG:LoanToAssociatedCompanies=57",
+    "ifrs-full:OtherCurrentFinancialLiabilities=137",
+    "ifrs-full:OtherNoncurrentFinancialLiabilities=835"
    ]
   },
   "PRD.L": {
@@ -7089,17 +7088,19 @@
    ]
   },
   "QGAS.OL": {
+   "dette": [
+    "ifrs-full:CurrentPortionOfLongtermBorrowings=0"
+   ],
    "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=13",
-    "ifrs-full:CashFlowsFromUsedInOperationsBeforeChangesInWorkingCapital=12",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=-2",
-    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=0",
-    "ifrs-full:OtherOperatingIncomeExpense=2",
-    "qec:Operating=47"
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=29",
+    "ifrs-full:CashFlowsFromUsedInOperationsBeforeChangesInWorkingCapital=26",
+    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=0",
+    "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=1",
+    "qec:DirectOperatingExpenses=15"
    ],
    "ca": [
-    "qec:PetroleumAndNaturalGasRevenueNetOfRoyalties=71",
-    "qec:PetroleumAndNaturalGasRevenues=77"
+    "qec:PetroleumAndNaturalGasRevenueNetOfRoyalties=47",
+    "qec:PetroleumAndNaturalGasRevenues=52"
    ]
   },
   "QLCO.AT": {
@@ -7211,22 +7212,22 @@
   },
   "RING.OL": {
    "dette": [
-    "ifrs-full:DebtInstrumentsHeld=2839",
-    "ifrs-full:DerivativeFinancialLiabilities=77",
-    "ifrs-full:LoansAndAdvancesToBanks=822",
-    "ifrs-full:LoansAndAdvancesToCustomers=26689",
-    "ifrs-full:NoncurrentDebtInstrumentsIssued=3989"
+    "ifrs-full:DebtInstrumentsHeld=2041",
+    "ifrs-full:DerivativeFinancialLiabilities=94",
+    "ifrs-full:LoansAndAdvancesToBanks=1143",
+    "ifrs-full:LoansAndAdvancesToCustomers=24477",
+    "ifrs-full:NoncurrentDebtInstrumentsIssued=5549"
    ],
    "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=1056",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=171",
-    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=143",
-    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=714",
-    "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=1591",
-    "ifrs-full:OtherCashPaymentsFromOperatingActivities=183",
-    "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=19",
-    "ring:InterestReceivedOnDepositsFromBanksClassifiedAsOperatingActivities=-49",
-    "ring:SumOperatingExpenses=-545"
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=157",
+    "ifrs-full:IncomeTaxExpenseContinuingOperations=114",
+    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=-115",
+    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=-202",
+    "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=804",
+    "ifrs-full:OtherCashPaymentsFromOperatingActivities=-225",
+    "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=4",
+    "sb1rh:InterestReceivedOnDepositsFromBanksClassifiedAsOperatingActivities=16",
+    "sb1rh:SumOperatingExpenses=395"
    ]
   },
   "ROBIT.HE": {
@@ -7237,32 +7238,32 @@
   },
   "ROGS.OL": {
    "dette": [
-    "ROG:CertificatesAndBonds=4787",
-    "ROG:LoansAndAdvancesToCustomersAtFairValueThroughProfitOrLoss=1503",
-    "ifrs-full:DebtSecurities=19815",
-    "ifrs-full:DerivativeFinancialLiabilities=78",
-    "ifrs-full:LoansAndAdvancesToBanks=121",
-    "ifrs-full:LoansAndAdvancesToCustomersAtAmortisedCost=35874"
+    "SAN:CertificatesAndBonds=3633",
+    "SAN:LoansAndAdvancesToCustomersAtAmortisedCost=25677",
+    "SAN:LoansAndAdvancesToCustomersAtFairValueThroughProfitOrLoss=1287",
+    "ifrs-full:DebtSecurities=14564",
+    "ifrs-full:DerivativeFinancialLiabilities=147",
+    "ifrs-full:LoansAndAdvancesToBanks=114"
    ],
    "ebit": [
-    "ROG:DecreaseIncreaseInLoansAndAdvancesToBanksAndIncreaseDecreaseInDepositsFromBanksClassifiedAsOperatingActivities=39",
-    "ROG:IncreaseDecreaseInDepositsFromCustomersClassifiedAsOperatingActivities=1536",
-    "ROG:IncreaseDecreaseInFinancialAssetsClassifiedAsOperatingActivities=6",
-    "ROG:IncreaseDecreaseInInterestBearingSecuritiesClassifiedAsOperatingActivities=1110",
-    "ROG:IncreaseDecreaseInRepaymentLoansOverdraftsClassifiedAsOperatingActivities=-3341",
-    "ROG:InterestPaidOnDepositsFromCustomersClassifiedAsOperatingActivities=642",
-    "ROG:InterestReceivedOnLoansAndAdvancesToCustomersClassifiedAsOperatingActivities=2145",
-    "ROG:InterestReceivedOnSecuritiesClassifiedAsOperatingActivities=197",
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=-1629",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=73",
-    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=88",
-    "ifrs-full:MiscellaneousOtherOperatingIncome=1"
+    "SAN:DecreaseIncreaseInLoansAndAdvancesToBanksAndIncreaseDecreaseInDepositsFromBanksClassifiedAsOperatingActivities=5",
+    "SAN:IncreaseDecreaseInDepositsFromCustomersClassifiedAsOperatingActivities=518",
+    "SAN:IncreaseDecreaseInFinancialAssetsClassifiedAsOperatingActivities=-109",
+    "SAN:IncreaseDecreaseInInterestBearingSecuritiesClassifiedAsOperatingActivities=850",
+    "SAN:IncreaseDecreaseInRepaymentLoansOverdraftsClassifiedAsOperatingActivities=-1651",
+    "SAN:InterestPaidOnDepositsFromCustomersClassifiedAsOperatingActivities=149",
+    "SAN:InterestReceivedOnLoansAndAdvancesToCustomersClassifiedAsOperatingActivities=910",
+    "SAN:InterestReceivedOnSecuritiesClassifiedAsOperatingActivities=79",
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=-1351",
+    "ifrs-full:IncomeTaxExpenseContinuingOperations=48",
+    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=54",
+    "ifrs-full:MiscellaneousOtherOperatingIncome=4"
    ],
    "ca": [
-    "ROG:ProceedsFromSalesOrMaturityOfFinancialInstrumentsAndPurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities=-53",
-    "ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod=2079",
-    "ifrs-full:InterestRevenueExpense=784",
-    "ifrs-full:RevenueFromDividends=83"
+    "SAN:ProceedsFromSalesOfPropertyPlantAndEquipmentAndPurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=0",
+    "SAN:RevenueFromDividendsAndShareOfProfitLossOfAssociatesAccountedForUsingEquityMethod=66",
+    "ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod=879",
+    "ifrs-full:InterestRevenueExpense=496"
    ]
   },
   "ROM.OL": {
@@ -7367,15 +7368,15 @@
   },
   "SATS.OL": {
    "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=2082",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=141",
-    "satsasa:OperatingProfitExcludingImpairment=892",
-    "satsasa:TotalOperatingExpensesExcludingImpairment=4617"
+    "ifrs-full:CashFlowsFromUsedInOperatingActivities=1953",
+    "ifrs-full:IncomeTaxExpenseContinuingOperations=108",
+    "satsasa:OperatingProfitExcludingImpairment=744",
+    "satsasa:TotalOperatingExpensesExcludingImpairment=4320"
    ]
   },
   "SBOO.OL": {
    "actions": [
-    "selvaagboligasa:ResultatPerAksjeOrdinaertOgUtvannetIKroner[iso4217:NOK/xbrli:shares]=1.42"
+    "selvaagboligasa:ResultatPerAksjeOrdinaertOgUtvannetIKroner[iso4217:NOK/xbrli:shares]=1.9"
    ]
   },
   "SBRE.L": {
@@ -7565,15 +7566,15 @@
   "STORB82-PRO.OL": {
    "actions": [],
    "dette": [
-    "ifrs-full:BondsIssued=48381",
-    "ifrs-full:SecuredBankLoansReceived=2052"
+    "ifrs-full:BondsIssued=38173",
+    "ifrs-full:SecuredBankLoansReceived=3415"
    ],
    "ca": [
-    "ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod=4698",
-    "ifrs-full:InterestRevenueExpense=1276",
-    "ifrs-full:OtherRevenue=85",
-    "ifrs-full:RevenueFromDividends=3",
-    "ifrs-full:RevenueFromInterest=4815"
+    "ifrs-full:InterestRevenueCalculatedUsingEffectiveInterestMethod=4168",
+    "ifrs-full:InterestRevenueExpense=1174",
+    "ifrs-full:OtherRevenue=7",
+    "ifrs-full:RevenueFromDividends=4",
+    "ifrs-full:RevenueFromInterest=4320"
    ]
   },
   "STRINV.CO": {
@@ -7615,19 +7616,6 @@
    "actions": [
     "ifrs-full:BasicEarningsLossPerShare[iso4217:GBP/xbrli:shares]=0.0124",
     "ifrs-full:DilutedEarningsLossPerShare[iso4217:GBP/xbrli:shares]=-0.0152"
-   ]
-  },
-  "SWONO.OL": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:CHF/xbrli:shares]=0",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:CHF/xbrli:shares]=0",
-    "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:CHF/xbrli:shares]=0.15",
-    "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:CHF/xbrli:shares]=0.3"
-   ],
-   "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=269",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=28",
-    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=33"
    ]
   },
   "SWP.PA": {
@@ -7776,7 +7764,8 @@
    ]
   },
   "TRMEDO.OL": {
-   "dette": []
+   "dette": [],
+   "ca": []
   },
   "TRST.L": {
    "dette": []
@@ -7993,9 +7982,6 @@
     "wpb:RevenuesFromProperties=5"
    ]
   },
-  "WSTEPO.OL": {
-   "dette": []
-  },
   "WTW-A.ST": {
    "ca": [
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=8",
@@ -8143,6 +8129,10 @@
    "2023-12-31"
   ],
   [
+   "KIT.OL",
+   "2022-12-31"
+  ],
+  [
    "KRU.WA",
    "2022-12-31"
   ],
@@ -8204,7 +8194,7 @@
   ],
   [
    "TOM.OL",
-   "2023-12-31"
+   "2022-12-31"
   ],
   [
    "TPE.WA",
@@ -8323,10 +8313,6 @@
    "2023-12-31"
   ],
   [
-   "BNORO.OL",
-   "2023-12-31"
-  ],
-  [
    "BOI.PA",
    "2022-12-31"
   ],
@@ -8415,6 +8401,10 @@
    "2023-12-31"
   ],
   [
+   "ELOO.OL",
+   "2022-12-31"
+  ],
+  [
    "ENE.WA",
    "2023-12-31"
   ],
@@ -8428,7 +8418,7 @@
   ],
   [
    "EQVAO.OL",
-   "2021-12-31"
+   "2022-12-31"
   ],
   [
    "ESNT.L",
@@ -8583,6 +8573,10 @@
    "2022-03-31"
   ],
   [
+   "MEDI.OL",
+   "2022-12-31"
+  ],
+  [
    "MON.WA",
    "2023-12-31"
   ],
@@ -8603,8 +8597,16 @@
    "2022-12-31"
   ],
   [
+   "MULTI.OL",
+   "2022-12-31"
+  ],
+  [
    "NANO.L",
    "2024-07-31"
+  ],
+  [
+   "NASO.OL",
+   "2022-12-31"
   ],
   [
    "NEU.WA",
@@ -8615,8 +8617,24 @@
    "2022-12-31"
   ],
   [
+   "NOMO.OL",
+   "2022-12-31"
+  ],
+  [
+   "NONG.OL",
+   "2022-12-31"
+  ],
+  [
+   "NORTH.OL",
+   "2022-12-31"
+  ],
+  [
    "NRG.PA",
    "2023-12-31"
+  ],
+  [
+   "NSKOGO.OL",
+   "2022-12-31"
   ],
   [
    "NTT.WA",
@@ -8627,8 +8645,24 @@
    "2023-12-31"
   ],
   [
+   "OBSRV.OL",
+   "2022-12-31"
+  ],
+  [
+   "ONCIN.OL",
+   "2022-12-31"
+  ],
+  [
    "ORTI-B.ST",
    "2023-12-31"
+  ],
+  [
+   "OTL.OL",
+   "2022-12-31"
+  ],
+  [
+   "OTOVO.OL",
+   "2022-12-31"
   ],
   [
    "OTS.WA",
@@ -8653,6 +8687,10 @@
   [
    "PCGH.L",
    "2023-09-30"
+  ],
+  [
+   "PENO.OL",
+   "2022-12-31"
   ],
   [
    "PEO.WA",
@@ -8683,6 +8721,10 @@
    "2023-12-31"
   ],
   [
+   "PPGO.OL",
+   "2022-12-31"
+  ],
+  [
    "PQ.MI",
    "2022-03-31"
   ],
@@ -8695,12 +8737,24 @@
    "2023-12-31"
   ],
   [
+   "PRSO.OL",
+   "2022-12-31"
+  ],
+  [
    "PRT.WA",
    "2023-12-31"
   ],
   [
+   "PSE.OL",
+   "2022-12-31"
+  ],
+  [
    "PXM.WA",
    "2023-12-31"
+  ],
+  [
+   "QGAS.OL",
+   "2022-12-31"
   ],
   [
    "RAF.WA",
@@ -8715,6 +8769,22 @@
    "2023-12-31"
   ],
   [
+   "REACHO.OL",
+   "2022-12-31"
+  ],
+  [
+   "RING.OL",
+   "2022-12-31"
+  ],
+  [
+   "ROGS.OL",
+   "2022-12-31"
+  ],
+  [
+   "ROM.OL",
+   "2022-12-31"
+  ],
+  [
    "ROU.BR",
    "2023-12-31"
   ],
@@ -8724,6 +8794,14 @@
   ],
   [
    "RWL.WA",
+   "2022-12-31"
+  ],
+  [
+   "SALMEO.OL",
+   "2022-12-31"
+  ],
+  [
+   "SCANAO.OL",
    "2022-12-31"
   ],
   [
@@ -8764,7 +8842,7 @@
   ],
   [
    "SOFF.OL",
-   "2023-12-31"
+   "2022-12-31"
   ],
   [
    "SOLV.BR",
@@ -8853,56 +8931,56 @@
    "GVS S.P.A.",
    "Italie",
    "",
-   124409.0
+   124501.0
   ],
   [
    "CABKA.AS",
    "Cabka N.V.",
    "Pays-Bas",
    "",
-   52251.0
+   52744.0
   ],
   [
    "JAR.L",
    "JARDINE MATHESON HOLDINGS LIMITED",
    "Royaume-Uni",
    "",
-   17191.0
+   17220.0
   ],
   [
    "HKLD.L",
    "HONGKONG LAND HOLDINGS LIMITED",
    "Royaume-Uni",
    "",
-   15173.0
+   15199.0
   ],
   [
    "HLUN-B.CO",
    "H. LUNDBECK A/S",
    "Danemark",
    "",
-   10134.0
+   10280.0
   ],
   [
    "SDLF.L",
    "STANDARD LIFE PLC",
    "Royaume-Uni",
    "",
-   9853.0
+   9863.0
   ],
   [
    "AMP.MC",
    "AMPER, S.A.",
    "Espagne",
    "",
-   7822.0
+   8278.0
   ],
   [
    "AI.MC",
    "AIRTIFICIAL INTELLIGENCE STRUCTURES SA",
    "Espagne",
    "",
-   7350.0
+   6987.0
   ],
   [
    "0NWQ.L",
@@ -8916,294 +8994,294 @@
    "JOHNSON MATTHEY PLC",
    "Royaume-Uni",
    "",
-   5316.0
+   5360.0
   ],
   [
    "VENDO.OL",
    "VEND MARKETPLACES ASA",
    "Norvège",
    "",
-   4815.0
+   5095.0
   ],
   [
    "ITH.L",
    "ITHACA ENERGY PLC",
    "Royaume-Uni",
    "",
-   4790.0
+   4959.0
   ],
   [
    "GLB.L",
    "Glanbia plc",
    "Royaume-Uni",
    "",
-   4656.0
+   4684.0
   ],
   [
    "FLU.VI",
    "Flughafen Wien Aktiengesellschaft",
    "Autriche",
    "",
-   4170.0
+   4186.0
   ],
   [
    "MCOV-B.ST",
    "Medicover AB",
    "Suède",
    "",
-   3623.0
+   3631.0
   ],
   [
    "HIAB.HE",
    "Hiab Oyj",
    "Finlande",
    "",
-   3458.0
-  ],
-  [
-   "EZE.MC",
-   "GRUPO EZENTIS SA",
-   "Espagne",
-   "",
-   3395.0
+   3499.0
   ],
   [
    "VID.MC",
    "VIDRALA SA",
    "Espagne",
    "",
-   3349.0
+   3374.0
+  ],
+  [
+   "EZE.MC",
+   "GRUPO EZENTIS SA",
+   "Espagne",
+   "",
+   3324.0
   ],
   [
    "UKW.L",
    "GREENCOAT UK WIND PLC",
    "Royaume-Uni",
    "",
-   3133.0
+   3145.0
   ],
   [
    "HOC.L",
    "HOCHSCHILD MINING PLC",
    "Royaume-Uni",
    "",
-   2586.0
+   2577.0
   ],
   [
    "VOLCAR-B.ST",
    "Volvo Car AB",
    "Suède",
    "",
-   2393.0
+   2379.0
   ],
   [
    "ENRO.ST",
    "Eniro Group AB",
    "Suède",
    "",
-   2231.0
+   2184.0
   ],
   [
    "VIMIAN.ST",
    "Vimian Group AB",
    "Suède",
    "",
-   2103.0
-  ],
-  [
-   "EKTA-B.ST",
-   "Elekta AB (publ)",
-   "Suède",
-   "",
-   2056.0
+   2113.0
   ],
   [
    "BDB.MI",
    "BANCO DI DESIO E DELLA BRIANZA SOCIETA' PER AZIONI",
    "Italie",
    "",
-   2016.0
+   2055.0
+  ],
+  [
+   "EKTA-B.ST",
+   "Elekta AB (publ)",
+   "Suède",
+   "",
+   2055.0
   ],
   [
    "BEIA-B.ST",
    "Beijer Alma AB",
    "Suède",
    "",
-   1956.0
+   1962.0
   ],
   [
    "HBX.MC",
    "HBX GROUP INTERNATIONAL PLC",
    "Espagne",
    "",
-   1766.0
+   1784.0
   ],
   [
    "GRE.MC",
    "GRENERGY RENOVABLES SA",
    "Espagne",
    "",
-   1620.0
+   1664.0
   ],
   [
    "GRI.L",
    "GRAINGER PLC",
    "Royaume-Uni",
    "",
-   1560.0
+   1572.0
   ],
   [
    "GIMB.BR",
    "Gimv",
    "Belgique",
    "",
-   1539.0
+   1571.0
   ],
   [
    "ENOG.L",
    "ENERGEAN PLC",
    "Royaume-Uni",
    "",
-   1463.0
+   1522.0
   ],
   [
    "ICOS.MI",
    "INTERCOS S.P.A.",
    "Italie",
    "",
-   1454.0
+   1450.0
   ],
   [
    "RPI.L",
    "RASPBERRY PI HOLDINGS PLC",
    "Royaume-Uni",
    "",
-   1368.0
+   1431.0
   ],
   [
    "PTEC.L",
    "PLAYTECH PLC",
    "Royaume-Uni",
    "",
-   1365.0
+   1379.0
   ],
   [
    "ELM.L",
    "ELEMENTIS PLC",
    "Royaume-Uni",
    "",
-   1359.0
+   1360.0
   ],
   [
    "NOLA-B.ST",
    "Nolato Aktiebolag",
    "Suède",
    "",
-   1323.0
+   1331.0
   ],
   [
    "BWE.OL",
    "BW ENERGY LIMITED",
    "Norvège",
    "",
-   1304.0
+   1323.0
   ],
   [
    "BETS-B.ST",
    "Betsson AB",
    "Suède",
    "",
-   1290.0
+   1303.0
   ],
   [
    "MILDEF.ST",
    "MilDef Group AB",
    "Suède",
    "",
-   1257.0
-  ],
-  [
-   "ACAD.ST",
-   "AcadeMedia AB",
-   "Suède",
-   "",
-   1254.0
-  ],
-  [
-   "GAMA.L",
-   "GAMMA COMMUNICATIONS PLC",
-   "Royaume-Uni",
-   "",
-   1247.0
-  ],
-  [
-   "ALIG.ST",
-   "Alimak Group AB (publ)",
-   "Suède",
-   "",
-   1246.0
+   1281.0
   ],
   [
    "NCAB.ST",
    "NCAB Group AB (publ)",
    "Suède",
    "",
-   1238.0
+   1277.0
+  ],
+  [
+   "ACAD.ST",
+   "AcadeMedia AB",
+   "Suède",
+   "",
+   1256.0
+  ],
+  [
+   "GAMA.L",
+   "GAMMA COMMUNICATIONS PLC",
+   "Royaume-Uni",
+   "",
+   1249.0
+  ],
+  [
+   "ALIG.ST",
+   "Alimak Group AB (publ)",
+   "Suède",
+   "",
+   1247.0
   ],
   [
    "NEWA-B.ST",
    "New Wave Group AB",
    "Suède",
    "",
-   1184.0
+   1196.0
   ],
   [
    "MIPS.ST",
    "Mips AB",
    "Suède",
    "",
-   1158.0
+   1163.0
   ],
   [
    "RUSTA.ST",
    "Rusta AB (publ)",
    "Suède",
    "",
-   1147.0
-  ],
-  [
-   "NORBT.OL",
-   "NORBIT ASA",
-   "Norvège",
-   "",
-   1135.0
-  ],
-  [
-   "BOOZT.ST",
-   "Boozt AB",
-   "Suède",
-   "",
-   1123.0
+   1153.0
   ],
   [
    "WAVE.PA",
    "WAVESTONE",
    "France",
    "",
-   1120.0
+   1127.0
+  ],
+  [
+   "BOOZT.ST",
+   "Boozt AB",
+   "Suède",
+   "",
+   1119.0
   ],
   [
    "INSTAL.ST",
    "Instalco AB",
    "Suède",
    "",
-   1106.0
+   1111.0
   ],
   [
    "VCT.L",
    "VICTREX PLC",
    "Royaume-Uni",
    "",
-   1082.0
+   1093.0
+  ],
+  [
+   "PTVAIAOM0003.LS",
+   "CUF, SA",
+   "Portugal",
+   "",
+   1084.0
   ],
   [
    "VIT-B.ST",
@@ -9217,68 +9295,75 @@
    "Apotea AB (publ)",
    "Suède",
    "",
-   1031.0
-  ],
-  [
-   "OCI.L",
-   "OAKLEY CAPITAL INVESTMENTS LIMITED",
-   "Royaume-Uni",
-   "",
-   1029.0
-  ],
-  [
-   "ARIS.MI",
-   "Ariston Holding N.V.",
-   "Pays-Bas",
-   "",
-   1022.0
-  ],
-  [
-   "STG.CO",
-   "SCANDINAVIAN TOBACCO GROUP A/S",
-   "Danemark",
-   "",
-   1015.0
-  ],
-  [
-   "AUB.PA",
-   "AUBAY",
-   "France",
-   "",
-   1008.0
+   1036.0
   ],
   [
    "MEDCL.PA",
    "MEDINCELL S.A.",
    "France",
    "",
-   1005.0
+   1036.0
+  ],
+  [
+   "ARIS.MI",
+   "Ariston Holding N.V.",
+   "Pays-Bas",
+   "",
+   1025.0
   ],
   [
    "MRN.PA",
    "MERSEN",
    "France",
    "",
-   1005.0
+   1020.0
   ],
   [
    "NANO.PA",
    "NANOBIOTIX",
    "France",
    "",
-   989.0
+   1017.0
   ],
   [
-   "WIZZ.L",
-   "WIZZ AIR HOLDINGS PLC",
+   "OCI.L",
+   "OAKLEY CAPITAL INVESTMENTS LIMITED",
    "Royaume-Uni",
    "",
-   984.0
+   1015.0
+  ],
+  [
+   "STG.CO",
+   "SCANDINAVIAN TOBACCO GROUP A/S",
+   "Danemark",
+   "",
+   1013.0
+  ],
+  [
+   "AUB.PA",
+   "AUBAY",
+   "France",
+   "",
+   1010.0
   ],
   [
    "SCST.ST",
    "Scandi Standard AB (publ)",
    "Suède",
+   "",
+   978.0
+  ],
+  [
+   "MPCC.OL",
+   "MPC CONTAINER SHIPS ASA",
+   "Norvège",
+   "",
+   976.0
+  ],
+  [
+   "WIZZ.L",
+   "WIZZ AIR HOLDINGS PLC",
+   "Royaume-Uni",
    "",
    968.0
   ],
@@ -9287,124 +9372,131 @@
    "MORGAN ADVANCED MATERIALS PLC",
    "Royaume-Uni",
    "",
-   961.0
+   967.0
   ],
   [
-   "MPCC.OL",
-   "MPC CONTAINER SHIPS ASA",
+   "SATS.OL",
+   "SATS ASA",
    "Norvège",
    "",
-   958.0
-  ],
-  [
-   "FCH.L",
-   "FUNDING CIRCLE HOLDINGS PLC",
-   "Royaume-Uni",
-   "",
-   952.0
-  ],
-  [
-   "ARJO-B.ST",
-   "Arjo AB (publ)",
-   "Suède",
-   "",
-   943.0
-  ],
-  [
-   "INWI.ST",
-   "Inwido AB (publ)",
-   "Suède",
-   "",
-   939.0
-  ],
-  [
-   "PHM.MC",
-   "PHARMA MAR, S.A.",
-   "Espagne",
-   "",
-   933.0
-  ],
-  [
-   "APN.L",
-   "APPLIED NUTRITION PLC",
-   "Royaume-Uni",
-   "",
-   927.0
-  ],
-  [
-   "SLP-B.ST",
-   "Swedish Logistic Property AB",
-   "Suède",
-   "",
-   925.0
-  ],
-  [
-   "SDIP-B.ST",
-   "Sdiptech AB (publ)",
-   "Suède",
-   "",
-   922.0
-  ],
-  [
-   "AVON.L",
-   "AVON TECHNOLOGIES PLC",
-   "Royaume-Uni",
-   "",
-   915.0
-  ],
-  [
-   "GFRD.L",
-   "GALLIFORD TRY HOLDINGS PLC",
-   "Royaume-Uni",
-   "",
-   903.0
+   957.0
   ],
   [
    "BYLOT.AT",
    "BALLY'S INTRALOT Α.Ε.",
    "Grèce",
    "",
-   899.0
+   944.0
+  ],
+  [
+   "INWI.ST",
+   "Inwido AB (publ)",
+   "Suède",
+   "",
+   944.0
+  ],
+  [
+   "ARJO-B.ST",
+   "Arjo AB (publ)",
+   "Suède",
+   "",
+   939.0
+  ],
+  [
+   "APN.L",
+   "APPLIED NUTRITION PLC",
+   "Royaume-Uni",
+   "",
+   929.0
+  ],
+  [
+   "SLP-B.ST",
+   "Swedish Logistic Property AB",
+   "Suède",
+   "",
+   929.0
+  ],
+  [
+   "PHM.MC",
+   "PHARMA MAR, S.A.",
+   "Espagne",
+   "",
+   925.0
+  ],
+  [
+   "AVON.L",
+   "AVON TECHNOLOGIES PLC",
+   "Royaume-Uni",
+   "",
+   924.0
+  ],
+  [
+   "FCH.L",
+   "FUNDING CIRCLE HOLDINGS PLC",
+   "Royaume-Uni",
+   "",
+   924.0
+  ],
+  [
+   "SDIP-B.ST",
+   "Sdiptech AB (publ)",
+   "Suède",
+   "",
+   921.0
+  ],
+  [
+   "GFRD.L",
+   "GALLIFORD TRY HOLDINGS PLC",
+   "Royaume-Uni",
+   "",
+   909.0
   ],
   [
    "XPS.L",
    "XPS PENSIONS GROUP PLC",
    "Royaume-Uni",
    "",
-   889.0
-  ],
-  [
-   "IVSO.ST",
-   "INVISIO AB",
-   "Suède",
-   "",
-   882.0
-  ],
-  [
-   "THRL.L",
-   "TARGET HEALTHCARE REIT PLC",
-   "Royaume-Uni",
-   "",
-   871.0
+   897.0
   ],
   [
    "LIAB.ST",
    "Lindab International AB",
    "Suède",
    "",
-   867.0
+   878.0
+  ],
+  [
+   "IVSO.ST",
+   "INVISIO AB",
+   "Suède",
+   "",
+   877.0
+  ],
+  [
+   "THRL.L",
+   "TARGET HEALTHCARE REIT PLC",
+   "Royaume-Uni",
+   "",
+   872.0
+  ],
+  [
+   "SFL.MI",
+   "SAFILO GROUP S.P.A.",
+   "Italie",
+   "",
+   864.0
   ],
   [
    "LAMDA.AT",
    "LAMDA Development - Ανώνυμη Εταιρεία Συμμετοχών και Αξιοποίησης Ακινήτων",
    "Grèce",
    "",
-   859.0
+   861.0
   ],
   [
-   "SFL.MI",
-   "SAFILO GROUP S.P.A.",
-   "Italie",
+   "GRK.HE",
+   "GRK Infra Oyj",
+   "Finlande",
    "",
    855.0
   ],
@@ -9413,21 +9505,14 @@
    "MOONPIG GROUP PLC",
    "Royaume-Uni",
    "",
-   850.0
+   851.0
   ],
   [
    "TRN.L",
    "TRAINLINE PLC",
    "Royaume-Uni",
    "",
-   843.0
-  ],
-  [
-   "GRK.HE",
-   "GRK Infra Oyj",
-   "Finlande",
-   "",
-   839.0
+   840.0
   ],
   [
    "PIA.MI",
@@ -9437,214 +9522,214 @@
    808.0
   ],
   [
-   "SYNSAM.ST",
-   "Synsam AB (publ)",
-   "Suède",
-   "",
-   789.0
-  ],
-  [
    "TEP.L",
    "TELECOM PLUS PLC",
    "Royaume-Uni",
    "",
-   782.0
+   793.0
+  ],
+  [
+   "SYNSAM.ST",
+   "Synsam AB (publ)",
+   "Suède",
+   "",
+   788.0
   ],
   [
    "GEN.L",
    "Genuit Group plc",
    "Royaume-Uni",
    "",
-   769.0
+   776.0
   ],
   [
    "HFG.L",
    "HILTON FOOD GROUP PLC",
    "Royaume-Uni",
    "",
-   768.0
-  ],
-  [
-   "ENDUR.OL",
-   "ENDÚR ASA",
-   "Norvège",
-   "",
-   767.0
+   771.0
   ],
   [
    "LOGI-B.ST",
    "Logistea AB",
    "Suède",
    "",
-   763.0
+   766.0
   ],
   [
    "TTALO.HE",
    "Terveystalo Oyj",
    "Finlande",
    "",
-   745.0
-  ],
-  [
-   "PLAZ-B.ST",
-   "Platzer Fastigheter Holding AB (publ)",
-   "Suède",
-   "",
-   740.0
+   759.0
   ],
   [
    "HTRO.ST",
    "HEXATRONIC GROUP AB",
    "Suède",
    "",
-   729.0
+   757.0
   ],
   [
-   "ANOD-B.ST",
-   "Addnode Group Aktiebolag (publ)",
+   "PLAZ-B.ST",
+   "Platzer Fastigheter Holding AB (publ)",
    "Suède",
    "",
-   707.0
-  ],
-  [
-   "ENGCON-B.ST",
-   "engcon AB",
-   "Suède",
-   "",
-   701.0
+   742.0
   ],
   [
    "HANZA.ST",
    "HANZA AB",
    "Suède",
    "",
-   701.0
+   709.0
+  ],
+  [
+   "ENGCON-B.ST",
+   "engcon AB",
+   "Suède",
+   "",
+   706.0
+  ],
+  [
+   "ANOD-B.ST",
+   "Addnode Group Aktiebolag (publ)",
+   "Suède",
+   "",
+   705.0
   ],
   [
    "GUBRA.CO",
    "Gubra A/S",
    "Danemark",
    "",
-   698.0
+   702.0
   ],
   [
    "HARVIA.HE",
    "Harvia Oyj",
    "Finlande",
    "",
-   686.0
-  ],
-  [
-   "HFD.L",
-   "HALFORDS GROUP PLC",
-   "Royaume-Uni",
-   "",
-   673.0
-  ],
-  [
-   "ATG.L",
-   "AUCTION TECHNOLOGY GROUP PLC",
-   "Royaume-Uni",
-   "",
-   668.0
+   697.0
   ],
   [
    "OXB.L",
    "OXFORD BIOMEDICA PLC",
    "Royaume-Uni",
    "",
-   667.0
+   689.0
+  ],
+  [
+   "HFD.L",
+   "HALFORDS GROUP PLC",
+   "Royaume-Uni",
+   "",
+   680.0
   ],
   [
    "SVEAF-B.ST",
    "Sveafastigheter AB (publ)",
    "Suède",
    "",
-   665.0
+   667.0
   ],
   [
-   "ZAP.OL",
-   "ZAPTEC ASA",
-   "Norvège",
+   "ATG.L",
+   "AUCTION TECHNOLOGY GROUP PLC",
+   "Royaume-Uni",
    "",
-   651.0
+   664.0
   ],
   [
    "XFAB.PA",
    "X-Fab Silicon Foundries",
    "Belgique",
    "",
-   647.0
-  ],
-  [
-   "THG.L",
-   "THG PLC",
-   "Royaume-Uni",
-   "",
-   641.0
+   653.0
   ],
   [
    "BMY.L",
    "BLOOMSBURY PUBLISHING PLC",
    "Royaume-Uni",
    "",
-   631.0
+   641.0
   ],
   [
-   "SVOL-B.ST",
-   "Svolder Aktiebolag",
-   "Suède",
+   "ZAP.OL",
+   "ZAPTEC ASA",
+   "Norvège",
    "",
-   625.0
+   639.0
+  ],
+  [
+   "THG.L",
+   "THG PLC",
+   "Royaume-Uni",
+   "",
+   633.0
   ],
   [
    "JSG.L",
    "JOHNSON SERVICE GROUP PLC",
    "Royaume-Uni",
    "",
-   624.0
+   629.0
   ],
   [
    "LBIRD.PA",
    "LUMIBIRD",
    "France",
    "",
+   625.0
+  ],
+  [
+   "SVOL-B.ST",
+   "Svolder Aktiebolag",
+   "Suède",
+   "",
    624.0
-  ],
-  [
-   "AT.L",
-   "ASHTEAD TECHNOLOGY HOLDINGS PLC",
-   "Royaume-Uni",
-   "",
-   597.0
-  ],
-  [
-   "ALFA.L",
-   "ALFA FINANCIAL SOFTWARE HOLDINGS PLC",
-   "Royaume-Uni",
-   "",
-   596.0
   ],
   [
    "YIT.HE",
    "YIT Oyj",
    "Finlande",
    "",
-   595.0
+   606.0
   ],
   [
-   "KID.OL",
-   "KID ASA",
-   "Norvège",
+   "ALFA.L",
+   "ALFA FINANCIAL SOFTWARE HOLDINGS PLC",
+   "Royaume-Uni",
    "",
-   592.0
+   605.0
+  ],
+  [
+   "AT.L",
+   "ASHTEAD TECHNOLOGY HOLDINGS PLC",
+   "Royaume-Uni",
+   "",
+   598.0
+  ],
+  [
+   "FSG.L",
+   "FORESIGHT GROUP HOLDINGS LIMITED",
+   "Royaume-Uni",
+   "",
+   598.0
   ],
   [
    "WKP.L",
    "WORKSPACE GROUP PLC",
    "Royaume-Uni",
    "",
-   592.0
+   596.0
+  ],
+  [
+   "ENDUR.OL",
+   "ENDÚR ASA",
+   "Norvège",
+   "",
+   588.0
   ],
   [
    "WIX.L",
@@ -9658,154 +9743,154 @@
    "ASOS PLC",
    "Royaume-Uni",
    "",
-   583.0
+   585.0
   ],
   [
-   "FSG.L",
-   "FORESIGHT GROUP HOLDINGS LIMITED",
-   "Royaume-Uni",
+   "KID.OL",
+   "KID ASA",
+   "Norvège",
    "",
-   583.0
+   585.0
   ],
   [
    "RVRC.ST",
    "RVRC Holding AB",
    "Suède",
    "",
-   578.0
-  ],
-  [
-   "XVIVO.ST",
-   "Xvivo Perfusion Aktiebolag",
-   "Suède",
-   "",
-   537.0
+   572.0
   ],
   [
    "TBTG.L",
    "THE BEAUTY TECH GROUP PLC",
    "Royaume-Uni",
    "",
-   525.0
+   531.0
+  ],
+  [
+   "XVIVO.ST",
+   "Xvivo Perfusion Aktiebolag",
+   "Suède",
+   "",
+   529.0
   ],
   [
    "GNFT.PA",
    "SA GENFIT",
    "France",
    "",
-   523.0
+   527.0
   ],
   [
    "AO.L",
    "AO WORLD PLC",
    "Royaume-Uni",
    "",
-   521.0
+   526.0
   ],
   [
    "GKP.L",
    "GULF KEYSTONE PETROLEUM LIMITED",
    "Royaume-Uni",
    "",
-   515.0
-  ],
-  [
-   "ENC.MC",
-   "ENCE ENERGIA Y CELULOSA S.A.",
-   "Espagne",
-   "",
-   511.0
-  ],
-  [
-   "BOWL.L",
-   "HOLLYWOOD BOWL GROUP PLC",
-   "Royaume-Uni",
-   "",
-   504.0
-  ],
-  [
-   "TTG.L",
-   "TT ELECTRONICS PLC",
-   "Royaume-Uni",
-   "",
-   504.0
+   526.0
   ],
   [
    "ATO.PA",
    "ATOS SE",
    "France",
    "",
-   500.0
+   525.0
   ],
   [
-   "RAY-B.ST",
-   "RaySearch Laboratories AB (publ)",
-   "Suède",
+   "ENC.MC",
+   "ENCE ENERGIA Y CELULOSA S.A.",
+   "Espagne",
    "",
-   500.0
+   518.0
   ],
   [
-   "MSLH.L",
-   "MARSHALLS PLC",
+   "BOWL.L",
+   "HOLLYWOOD BOWL GROUP PLC",
    "Royaume-Uni",
    "",
-   496.0
+   507.0
   ],
   [
-   "SMWH.L",
-   "WH SMITH PLC",
+   "TTG.L",
+   "TT ELECTRONICS PLC",
    "Royaume-Uni",
    "",
-   493.0
+   505.0
   ],
   [
    "ENQ.L",
    "ENQUEST PLC",
    "Royaume-Uni",
    "",
-   486.0
+   498.0
+  ],
+  [
+   "RAY-B.ST",
+   "RaySearch Laboratories AB (publ)",
+   "Suède",
+   "",
+   496.0
+  ],
+  [
+   "MSLH.L",
+   "MARSHALLS PLC",
+   "Royaume-Uni",
+   "",
+   495.0
+  ],
+  [
+   "SMWH.L",
+   "WH SMITH PLC",
+   "Royaume-Uni",
+   "",
+   495.0
   ],
   [
    "ACAST.ST",
    "Acast AB (publ)",
    "Suède",
    "",
-   479.0
+   477.0
   ],
   [
    "PAY.L",
    "PAYPOINT PLC",
    "Royaume-Uni",
    "",
-   459.0
+   464.0
   ],
   [
    "MN.MI",
    "ARNOLDO MONDADORI EDITORE SPA",
    "Italie",
    "",
-   456.0
+   461.0
   ],
   [
    "RNK.L",
    "THE RANK GROUP PLC",
    "Royaume-Uni",
    "",
-   456.0
+   459.0
   ],
   [
    "BUFAB.ST",
    "Bufab AB (publ)",
    "Suède",
    "",
-   438.0
+   441.0
   ],
   [
    "HUNT.OL",
    "HUNTER GROUP ASA",
    "Norvège",
    "",
-   419.0
+   430.0
   ],
   [
    "ENITY.ST",
@@ -9819,14 +9904,14 @@
    "Hemnet Group AB (publ)",
    "Suède",
    "",
-   404.0
+   402.0
   ],
   [
    "MARS.L",
    "MARSTON'S PLC",
    "Royaume-Uni",
    "",
-   396.0
+   402.0
   ],
   [
    "EGTX.ST",
@@ -9840,35 +9925,35 @@
    "Ovzon AB (publ)",
    "Suède",
    "",
-   386.0
+   383.0
   ],
   [
    "FORT.L",
    "FORTERRA PLC",
    "Royaume-Uni",
    "",
-   367.0
+   365.0
   ],
   [
    "TOKMAN.HE",
    "Tokmanni Group Oyj",
    "Finlande",
    "",
-   354.0
+   360.0
   ],
   [
    "BMAX.ST",
    "Byggmax Group AB",
    "Suède",
    "",
-   345.0
+   346.0
   ],
   [
    "CARD.L",
    "CARD FACTORY PLC",
    "Royaume-Uni",
    "",
-   334.0
+   336.0
   ],
   [
    "IBST.L",
@@ -9882,14 +9967,21 @@
    "Sivers Semiconductors AB",
    "Suède",
    "",
-   320.0
+   323.0
   ],
   [
    "MCG.L",
    "MOBICO GROUP PLC",
    "Royaume-Uni",
    "",
-   315.0
+   319.0
+  ],
+  [
+   "SFOR.L",
+   "S4 CAPITAL PLC",
+   "Royaume-Uni",
+   "",
+   312.0
   ],
   [
    "STB.L",
@@ -9899,18 +9991,11 @@
    311.0
   ],
   [
-   "SFOR.L",
-   "S4 CAPITAL PLC",
-   "Royaume-Uni",
-   "",
-   309.0
-  ],
-  [
    "PRT.MI",
    "ESPRINET S.P.A.",
    "Italie",
    "",
-   288.0
+   294.0
   ]
  ],
  "alertes": [
@@ -9984,6 +10069,7 @@
   [
    "AKRBP.OL",
    [
+    "marge brute > 90 % hors logiciel",
     "dette lue par composantes : à vérifier"
    ]
   ],
@@ -10067,12 +10153,6 @@
   ],
   [
    "ATCO-A.ST",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "AVIO.MI",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -10280,6 +10360,12 @@
    ]
   ],
   [
+   "DNO.OL",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
    "ECMPA.AS",
    [
     "marge opérationnelle > 80 %"
@@ -10337,6 +10423,12 @@
    "ENO.MC",
    [
     "dette lue par composantes : à vérifier"
+   ]
+  ],
+  [
+   "ENTRA.OL",
+   [
+    "PER > 500 : résultat quasi nul ou nombre d'actions à vérifier"
    ]
   ],
   [
@@ -10733,6 +10825,12 @@
    "NIBE-B.ST",
    [
     "dette lue par composantes : à vérifier"
+   ]
+  ],
+  [
+   "NOD.OL",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -11210,6 +11308,12 @@
    ]
   ],
   [
+   "YAR.OL",
+   [
+    "PER > 500 : résultat quasi nul ou nombre d'actions à vérifier"
+   ]
+  ],
+  [
    "YUBICO.ST",
    [
     "dette introuvable : balise à vérifier"
@@ -11524,6 +11628,12 @@
    ]
   ],
   [
+   "SATS.OL",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
    "SDIP-B.ST",
    [
     "dette lue par passifs financiers : à vérifier"
@@ -11569,6 +11679,7 @@
   [
    "VENDO.OL",
    [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier",
     "marge brute > 90 % hors logiciel"
    ]
   ],
@@ -11604,17 +11715,64 @@
   ]
  ],
  "journal": [
-  "BCE : 45 devises ; EUR/USD 1.0695",
-  "Rapports listés : 16123 (FR 1191, NL 658, BE 709, IT 874, ES 734, PT 275, FI 1169, SE 1841, DK 2267, NO 1199, AT 603, LU 266, GB 3008, PL 876, GR 711, IE 0, DE 0)",
+  "BCE : 45 devises ; EUR/USD 1.0677",
+  "Échec https://filings.xbrl.org/api/filings?filter%5Bcountry%5D=NO&include=entity&page%5Bsize%5D=1000&page%5Bnumber%5D=2&sort=p (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Rapports listés : 15924 (FR 1191, NL 658, BE 709, IT 874, ES 734, PT 275, FI 1169, SE 1841, DK 2267, NO 1000, AT 603, LU 266, GB 3008, PL 876, GR 711, IE 0, DE 0)",
   "Correspondances par le classement à la main : 721",
   "Recherche Yahoo : 0 sociétés cherchées, 0 trouvées (0 s) ; 0 reportées au prochain passage",
-  "Rapports à lire : 4800 (4800 déjà en cache, 0 à télécharger)",
-  "Rapports illisibles ou non téléchargés : 32",
-  "Téléchargés : 0 ; reportés au prochain passage (temps écoulé) : 0 (849 s)",
-  "Sociétés avec au moins 2 exercices lisibles : 1900",
-  "Cours trouvés : 1891 sur 1900",
-  "Fiches Yahoo lues : 709",
-  "Univers (capitalisation ≥ 300 M$) : 808 sociétés",
+  "Rapports à lire : 4687 (4447 déjà en cache, 240 à télécharger)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXKC2G83/2024-12-31/ESEF/NO/0/Aquila Holdings ASA-2024-12-31-en.json (URL can't contain control characters. '/5967007LIEEXZXKC2G83/2024-12-31/ESEF/NO/0/Aquila Holdings ASA-2024-12-31-en.json' (found at least ' '))",
+  "Échec https://filings.xbrl.org/529900BIDQN2AOKV6N08/2024-12-31/ESEF/NO/0/Annual Report 2024 Elopak ASA ESEF-2024-12-31--en.jso (URL can't contain control characters. '/529900BIDQN2AOKV6N08/2024-12-31/ESEF/NO/0/Annual Report 2024 Elopak ASA ESEF-2024-12-31--en.json' (found at least ' '))",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXH9Q807/2024-12-31/ESEF/NO/0/Eqva ASA-2024-12-31-en.json (URL can't contain control characters. '/5967007LIEEXZXH9Q807/2024-12-31/ESEF/NO/0/Eqva ASA-2024-12-31-en.json' (found at least ' '))",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXG9GO07/2024-12-31/ESEF/NO/0/5967007LIEEXZXG9GO07-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXJOX483/2024-12-31/ESEF/NO/0/5967007LIEEXZXJOX483-2024-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/549300IEUH2FEM2Y6B51/2024-12-31/ESEF/NO/0/nasasa-2024-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/529900LKVQOR2SRUJU71/2024-12-31/ESEF/NO/0/NavamedicASA-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXGCJS95/2024-12-31/ESEF/NO/0/Nordic Financials-2024-12-31-en.json (URL can't contain control characters. '/5967007LIEEXZXGCJS95/2024-12-31/ESEF/NO/0/Nordic Financials-2024-12-31-en.json' (found at least ' '))",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXIFE872/2024-12-31/ESEF/NO/0/5967007LIEEXZXIFE872-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXFVKO54/2024-12-31/ESEF/NO/0/5967007LIEEXZXFVKO54-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/549300SXM92LQ05OJQ76/2024-12-31/ESEF/NO/0/549300SXM92LQ05OJQ76-2024-12-31-0-no.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/254900C08RCMXVZYFY97/2024-12-31/ESEF/NO/0/254900C08RCMXVZYFY97-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/635400VFBLRSFRXLGQ03/2024-12-31/ESEF/NO/0/Norconsult-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/2549008P77XR4V5Z8N86/2024-12-31/ESEF/NO/0/2549008P77XR4V5Z8N86-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXFWCG26/2024-12-31/ESEF/NO/0/NORTHASA-2024-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/529900MYY60WXHHY3039/2024-12-31/ESEF/NO/0/529900MYY60WXHHY3039-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/9845005F38B74FFJ1B65/2024-12-31/ESEF/NO/0/Observemedicalasa-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/213800TYYFXKYF3V2A23/2024-12-31/ESEF/NO/0/213800TYYFXKYF3V2A23-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/529900J8VSH14TP5VD23/2024-12-31/ESEF/NO/0/odf-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/213800GFRKV96MLT9G04/2024-12-31/ESEF/NO/0/Otovo-ASA-2024-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXGWM030/2024-12-31/ESEF/NO/0/5967007LIEEXZXGWM030-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXJ3BC22/2024-12-31/ESEF/NO/0/5967007LIEEXZXJ3BC22-2024-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/2138001LK2Z2HSER4U15/2024-12-31/ESEF/NO/0/2138001LK2Z2HSER4U15-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/213800314VQ2TXFPB471/2024-12-31/ESEF/NO/0/213800314VQ2TXFPB471-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/549300TM45EIWBPD7W54/2024-12-31/ESEF/NO/0/549300TM45EIWBPD7W54-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXK7FS45/2024-12-31/ESEF/NO/0/REACH-2024-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZX73ZK25/2024-12-31/ESEF/NO/0/RING-2024-12-31-0-no.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/549300G2EWXR3BRFKQ37/2024-12-31/ESEF/NO/0/549300G2EWXR3BRFKQ37-2024-12-31-0-no.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/549300P2OB7L255PF765/2024-12-31/ESEF/NO/0/salme-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/529900E9W21TGMWZ7430/2024-12-31/ESEF/NO/0/Soiltech ASA-2024-12-31-en.json (URL can't contain control characters. '/529900E9W21TGMWZ7430/2024-12-31/ESEF/NO/0/Soiltech ASA-2024-12-31-en.json' (found at least ' '))",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXI6WO83/2024-12-31/ESEF/NO/0/5967007LIEEXZXI6WO83-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXHGO849/2024-12-31/ESEF/NO/0/5967007LIEEXZXHGO849-2024-12-31-0-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/549300NBN0URT3RA3Y54/2022-12-31/ESEF/NO/0/549300NBN0URT3RA3Y54-2022-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/213800WKOUWXWFJ5Z514/2022-12-31/ESEF/NO/0/yarainternationalasa-20221231.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXIEMG82/2022-12-31/ESEF/NO/0/abgsundalcollier-2022-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/529900RG33DF0N88RJ88/2022-12-31/ESEF/NO/0/529900RG33DF0N88RJ88-2022-12-31-no.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/549300P5VT8OMA17TJ33/2022-12-31/ESEF/NO/0/549300P5VT8OMA17TJ33-2022-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5493000E25PBC2PXV881/2022-12-31/ESEF/NO/0/5493000E25PBC2PXV881-2022-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXIX5468/2022-12-31/ESEF/NO/0/AKASTORASA_ESEF_2022-12-31.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/549300VUALPJQLAH7B56/2022-12-31/ESEF/NO/0/Cloudberry-2022-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXKC2G83/2022-12-31/ESEF/NO/0/Carbon TransitionASA-2022-12-31-en.json (URL can't contain control characters. '/5967007LIEEXZXKC2G83/2022-12-31/ESEF/NO/0/Carbon TransitionASA-2022-12-31-en.json' (found at least ' '))",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXFZFK03/2022-12-31/ESEF/NO/0/Itera ASA ESEF-2022-12-31-en.json (URL can't contain control characters. '/5967007LIEEXZXFZFK03/2022-12-31/ESEF/NO/0/Itera ASA ESEF-2022-12-31-en.json' (found at least ' '))",
+  "Échec https://filings.xbrl.org/529900LKVQOR2SRUJU71/2022-12-31/ESEF/NO/0/NavamedicASA-2022-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/5967007LIEEXZXIFE872/2022-12-31/ESEF/NO/0/5967007LIEEXZXIFE872-2022-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/254900C08RCMXVZYFY97/2022-12-31/ESEF/NO/0/254900C08RCMXVZYFY97-2022-12-31-en.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/549300B8BGP6YLHH0K80/2022-12-31/ESEF/NO/0/549300B8BGP6YLHH0K80-2022-12-31.json (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Rapports illisibles ou non téléchargés : 68",
+  "Téléchargés : 240 ; reportés au prochain passage (temps écoulé) : 0 (2596 s)",
+  "Sociétés avec au moins 2 exercices lisibles : 1885",
+  "Cours trouvés : 1875 sur 1885",
+  "Fiches Yahoo lues : 708",
+  "Univers (capitalisation ≥ 300 M$) : 806 sociétés",
   "BGEO.L : pas de taux BCE pour GBP -> GEL",
   "SEPL.L : pas de taux BCE pour GBP -> NGN"
  ]
