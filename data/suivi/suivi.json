@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-28 10:10 UTC",
+ "genere": "2026-12-29 01:21 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1651,
@@ -11,8 +11,8 @@
  "en_cours": [],
  "planning": [
   {
-   "heure_locale": "2026-12-29 01:13",
-   "utc": "2026-12-29 01:13",
+   "heure_locale": "2026-12-29 04:47",
+   "utc": "2026-12-29 04:47",
    "complete": [
     {
      "symbol": "LDO.MI",
@@ -76,8 +76,8 @@
    ]
   },
   {
-   "heure_locale": "2026-12-29 04:47",
-   "utc": "2026-12-29 04:47",
+   "heure_locale": "2026-12-30 01:13",
+   "utc": "2026-12-30 01:13",
    "complete": [
     {
      "symbol": "MKS.L",
@@ -141,8 +141,8 @@
    ]
   },
   {
-   "heure_locale": "2026-12-30 01:13",
-   "utc": "2026-12-30 01:13",
+   "heure_locale": "2026-12-30 04:47",
+   "utc": "2026-12-30 04:47",
    "complete": [
     {
      "symbol": "CVE",
@@ -206,8 +206,8 @@
    ]
   },
   {
-   "heure_locale": "2026-12-30 04:47",
-   "utc": "2026-12-30 04:47",
+   "heure_locale": "2026-12-31 01:13",
+   "utc": "2026-12-31 01:13",
    "complete": [
     {
      "symbol": "HLMA.L",
@@ -271,8 +271,8 @@
    ]
   },
   {
-   "heure_locale": "2026-12-31 01:13",
-   "utc": "2026-12-31 01:13",
+   "heure_locale": "2026-12-31 04:47",
+   "utc": "2026-12-31 04:47",
    "complete": [
     {
      "symbol": "EXO.AS",
@@ -336,8 +336,8 @@
    ]
   },
   {
-   "heure_locale": "2026-12-31 04:47",
-   "utc": "2026-12-31 04:47",
+   "heure_locale": "2027-01-01 01:13",
+   "utc": "2027-01-01 01:13",
    "complete": [
     {
      "symbol": "DIE.BR",
@@ -401,8 +401,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-01 01:13",
-   "utc": "2027-01-01 01:13",
+   "heure_locale": "2027-01-01 04:47",
+   "utc": "2027-01-01 04:47",
    "complete": [
     {
      "symbol": "NOKIA.HE",
@@ -466,8 +466,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-01 04:47",
-   "utc": "2027-01-01 04:47",
+   "heure_locale": "2027-01-02 01:13",
+   "utc": "2027-01-02 01:13",
    "complete": [
     {
      "symbol": "DNO.OL",
@@ -531,8 +531,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-02 01:13",
-   "utc": "2027-01-02 01:13",
+   "heure_locale": "2027-01-02 04:47",
+   "utc": "2027-01-02 04:47",
    "complete": [
     {
      "symbol": "COLO-B.CO",
@@ -596,8 +596,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-02 04:47",
-   "utc": "2027-01-02 04:47",
+   "heure_locale": "2027-01-03 01:13",
+   "utc": "2027-01-03 01:13",
    "complete": [
     {
      "symbol": "CPG.L",
@@ -661,8 +661,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-03 01:13",
-   "utc": "2027-01-03 01:13",
+   "heure_locale": "2027-01-03 04:47",
+   "utc": "2027-01-03 04:47",
    "complete": [
     {
      "symbol": "BIM.PA",
@@ -726,8 +726,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-03 04:47",
-   "utc": "2027-01-03 04:47",
+   "heure_locale": "2027-01-04 01:13",
+   "utc": "2027-01-04 01:13",
    "complete": [
     {
      "symbol": "WKL.AS",
@@ -791,8 +791,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-04 01:13",
-   "utc": "2027-01-04 01:13",
+   "heure_locale": "2027-01-04 04:47",
+   "utc": "2027-01-04 04:47",
    "complete": [
     {
      "symbol": "WMT",
@@ -856,8 +856,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-04 04:47",
-   "utc": "2027-01-04 04:47",
+   "heure_locale": "2027-01-05 01:13",
+   "utc": "2027-01-05 01:13",
    "complete": [
     {
      "symbol": "SHEL.L",
@@ -935,8 +935,8 @@
   "rapide": 12.0
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-02",
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
