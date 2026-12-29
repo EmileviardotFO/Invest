@@ -9,22 +9,20 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-29 01:41 UTC.
+Généré le 2026-12-29 04:59 UTC.
 
-**File** : 1367 à faire · 0 en cours · 284 faites (file mise à jour le 2026-12-28).
+**File** : 1360 à faire · 6 en cours · 285 faites (file mise à jour le 2026-12-28).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 29/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : MARKS AND SPENCER GROUP P.L.C. (MKS.L) — grande-distribution · Royaume-Uni · source promotion
-- Rapide : Kinnevik (KINV-B.ST) — gestion-actifs · Suède · source radar
-- Rapide : PageGroup (PAGE.L) — services-entreprises · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Swedbank (SWED-A.ST) — banques · Suède · source radar
-- Rapide : AutoStore (AUTO.OL) — machines · Norvège · source radar
-- Rapide : Tikehau Capital (TKO.PA) — gestion-actifs · France · source radar
-- Rapide : Bravida (BRAV.ST) — construction-ingenierie · Suède · source radar
+- Kinnevik (KINV-B.ST) — rapide, commencée 2026-12-29T04:52Z
+- PageGroup (PAGE.L) — rapide, commencée 2026-12-29T04:52Z
+- Swedbank (SWED-A.ST) — rapide, commencée 2026-12-29T04:52Z
+- AutoStore (AUTO.OL) — rapide, commencée 2026-12-29T04:52Z
+- Tikehau Capital (TKO.PA) — rapide, commencée 2026-12-29T04:52Z
+- Bravida (BRAV.ST) — rapide, commencée 2026-12-29T04:52Z
 
 ## Nuit du 30/12/2026
 
@@ -156,4 +154,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : voestalpine AG (VOE.VI) — acier-aluminium · Autriche · source leader
 - Rapide : REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A. (RENE.LS) — electricite · Portugal · source radar
 - Rapide : L3HARRIS TECHNOLOGIES, INC. /DE/ (LHX) — aeronautique-defense · États-Unis · source leader
+
+### Passe de 04:47
+- **Complète** : ATLAS COPCO AKTIEBOLAG (ATCO-A.ST) — machines · Suède · source leader
+- Rapide : OCEANEERING INTERNATIONAL INC (OII) — services-petroliers · États-Unis · source radar
+- Rapide : DECKERS OUTDOOR CORP (DECK) — luxe-mode · États-Unis · source leader
+- Rapide : StandardAero, Inc. (SARO) — aeronautique-defense · États-Unis · source radar
+- Rapide : BROWN FORMAN CORP (BF-B) — boissons · États-Unis · source leader
+- Rapide : CARTERS INC (CRI) — luxe-mode · États-Unis · source radar · petite capitalisation
+- Rapide : SSE PLC (SSE.L) — electricite · Royaume-Uni · source leader
 

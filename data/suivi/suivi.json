@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-29 01:41 UTC",
+ "genere": "2026-12-29 04:59 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1651,
-  "todo": 1367,
-  "en_cours": 0,
-  "fait": 284,
+  "todo": 1360,
+  "en_cours": 6,
+  "fait": 285,
   "maj_file": "2026-12-28"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-29 04:47",
-   "utc": "2026-12-29 04:47",
-   "complete": [
-    {
-     "symbol": "MKS.L",
-     "name": "MARKS AND SPENCER GROUP P.L.C.",
-     "maillon": "grande-distribution",
-     "pays": "Royaume-Uni",
-     "source": "promotion",
-     "priority": 43,
-     "reason": "Promue par la passe rapide du 2026-12-28 (04 h 47) : qualité 72 et valorisation 70 (règle de repli ≥ 70 / ≥ 60, seul Target analysé dans le maillon) ; PER glissant 13,4 ajusté (17,0 comptable) contre 23,8 au maillon européen, reprise après la cyberattaque de 2025 et éléments d'ajustement récurrents : à trancher"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "KINV-B.ST",
-     "name": "Kinnevik",
-     "maillon": "gestion-actifs",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 613
-    },
-    {
-     "symbol": "PAGE.L",
-     "name": "PageGroup",
-     "maillon": "services-entreprises",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 621
-    },
-    {
-     "symbol": "SWED-A.ST",
-     "name": "Swedbank",
-     "maillon": "banques",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 622
-    },
-    {
-     "symbol": "AUTO.OL",
-     "name": "AutoStore",
-     "maillon": "machines",
-     "pays": "Norvège",
-     "source": "radar",
-     "priority": 623
-    },
-    {
-     "symbol": "TKO.PA",
-     "name": "Tikehau Capital",
-     "maillon": "gestion-actifs",
-     "pays": "France",
-     "source": "radar",
-     "priority": 650
-    },
-    {
-     "symbol": "BRAV.ST",
-     "name": "Bravida",
-     "maillon": "construction-ingenierie",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 652
-    }
-   ]
+   "symbol": "KINV-B.ST",
+   "name": "Kinnevik",
+   "type": "rapide",
+   "started": "2026-12-29T04:52Z"
   },
+  {
+   "symbol": "PAGE.L",
+   "name": "PageGroup",
+   "type": "rapide",
+   "started": "2026-12-29T04:52Z"
+  },
+  {
+   "symbol": "SWED-A.ST",
+   "name": "Swedbank",
+   "type": "rapide",
+   "started": "2026-12-29T04:52Z"
+  },
+  {
+   "symbol": "AUTO.OL",
+   "name": "AutoStore",
+   "type": "rapide",
+   "started": "2026-12-29T04:52Z"
+  },
+  {
+   "symbol": "TKO.PA",
+   "name": "Tikehau Capital",
+   "type": "rapide",
+   "started": "2026-12-29T04:52Z"
+  },
+  {
+   "symbol": "BRAV.ST",
+   "name": "Bravida",
+   "type": "rapide",
+   "started": "2026-12-29T04:52Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-30 01:13",
    "utc": "2026-12-30 01:13",
@@ -919,6 +891,71 @@
      "priority": 895
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-05 04:47",
+   "utc": "2027-01-05 04:47",
+   "complete": [
+    {
+     "symbol": "ATCO-A.ST",
+     "name": "ATLAS COPCO AKTIEBOLAG",
+     "maillon": "machines",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 640,
+     "reason": "Leader européen du maillon Machines et équipements industriels (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "OII",
+     "name": "OCEANEERING INTERNATIONAL INC",
+     "maillon": "services-petroliers",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 896
+    },
+    {
+     "symbol": "DECK",
+     "name": "DECKERS OUTDOOR CORP",
+     "maillon": "luxe-mode",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 898
+    },
+    {
+     "symbol": "SARO",
+     "name": "StandardAero, Inc.",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 906
+    },
+    {
+     "symbol": "BF-B",
+     "name": "BROWN FORMAN CORP",
+     "maillon": "boissons",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 907
+    },
+    {
+     "symbol": "CRI",
+     "name": "CARTERS INC",
+     "maillon": "luxe-mode",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 908
+    },
+    {
+     "symbol": "SSE.L",
+     "name": "SSE PLC",
+     "maillon": "electricite",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 910
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,15 +964,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 44,
+  "complete": 45,
   "rapide": 240
  },
  "rythme_7_jours": {
-  "complete": 1.9,
+  "complete": 2.0,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-02",
+  "complete": "2027-01-01",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1081,9 +1118,9 @@
   },
   {
    "date": "2026-12-29",
-   "complete": 1,
+   "complete": 2,
    "rapide": 6,
-   "cumul_complete": 44,
+   "cumul_complete": 45,
    "cumul_rapide": 240
   }
  ],
@@ -1100,7 +1137,7 @@
   },
   "electrification": {
    "fait": 53,
-   "todo": 196,
+   "todo": 193,
    "complete_fait": 5
   },
   "energie": {
@@ -1110,7 +1147,7 @@
   },
   "finance": {
    "fait": 52,
-   "todo": 193,
+   "todo": 190,
    "complete_fait": 9
   },
   "immobilier": {
@@ -1124,9 +1161,9 @@
    "complete_fait": 6
   },
   "luxe": {
-   "fait": 23,
-   "todo": 204,
-   "complete_fait": 4
+   "fait": 24,
+   "todo": 203,
+   "complete_fait": 5
   },
   "mines": {
    "fait": 12,
@@ -3772,11 +3809,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "MKS.L",
-   "date": "2026-12-28",
-   "type": "rapide"
-  },
-  {
    "symbole": "SBMO.AS",
    "date": "2026-12-28",
    "type": "complète"
@@ -3825,6 +3857,11 @@
    "symbole": "MICC.AS",
    "date": "2026-12-29",
    "type": "rapide"
+  },
+  {
+   "symbole": "MKS.L",
+   "date": "2026-12-29",
+   "type": "complète"
   },
   {
    "symbole": "NCC-B.ST",
