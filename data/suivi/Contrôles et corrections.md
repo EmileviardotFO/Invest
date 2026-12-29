@@ -15,12 +15,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 221
+- pas encore contrôlée : 222
 - corrigé : 41
 - ok : 20
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-25**. Fiches pas encore contrôlées : **221** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-25**. Fiches pas encore contrôlées : **222** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -366,4 +366,5 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - TTWO — rapide, analyse du 2026-12-28
 - VRSN — rapide, analyse du 2026-12-28
 - GEST.MC — rapide, analyse du 2026-12-29
+- VSVS.L — rapide, analyse du 2026-12-29
 
