@@ -1,62 +1,67 @@
 {
- "genere": "2026-12-29 01:21 UTC",
+ "genere": "2026-12-29 01:30 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1651,
-  "todo": 1374,
-  "en_cours": 0,
-  "fait": 277,
+  "todo": 1367,
+  "en_cours": 6,
+  "fait": 278,
   "maj_file": "2026-12-28"
  },
- "en_cours": [],
+ "en_cours": [
+  {
+   "symbol": "LDO.MI",
+   "name": "LEONARDO - SOCIETA' PER AZIONI",
+   "type": "complete",
+   "started": "2026-12-29T01:14Z"
+  },
+  {
+   "symbol": "VSVS.L",
+   "name": "Vesuvius",
+   "type": "rapide",
+   "started": "2026-12-29T01:14Z"
+  },
+  {
+   "symbol": "SHB-A.ST",
+   "name": "Handelsbanken",
+   "type": "rapide",
+   "started": "2026-12-29T01:14Z"
+  },
+  {
+   "symbol": "NCC-B.ST",
+   "name": "NCC",
+   "type": "rapide",
+   "started": "2026-12-29T01:14Z"
+  },
+  {
+   "symbol": "HEI",
+   "name": "HEICO CORP",
+   "type": "rapide",
+   "started": "2026-12-29T01:14Z"
+  },
+  {
+   "symbol": "MICC.AS",
+   "name": "The Magnum Ice Cream Company N.V.",
+   "type": "rapide",
+   "started": "2026-12-29T01:14Z"
+  }
+ ],
  "planning": [
   {
    "heure_locale": "2026-12-29 04:47",
    "utc": "2026-12-29 04:47",
    "complete": [
     {
-     "symbol": "LDO.MI",
-     "name": "LEONARDO - SOCIETA' PER AZIONI",
-     "maillon": "aeronautique-defense",
-     "pays": "Italie",
+     "symbol": "MKS.L",
+     "name": "MARKS AND SPENCER GROUP P.L.C.",
+     "maillon": "grande-distribution",
+     "pays": "Royaume-Uni",
      "source": "promotion",
-     "priority": 42,
-     "reason": "Promue par la passe rapide du 2026-12-28 (01 h 13) : qualité 78 (3e ex aequo des 11 passes rapides du maillon) et valorisation 70 (1re ex aequo) ; carnet record de 60,4 Md€, PER ajusté 25,9 contre 31,8 au maillon, mais multiple quadruplé depuis 2023 et dette remontée à 3,33 Md€ : à trancher"
+     "priority": 43,
+     "reason": "Promue par la passe rapide du 2026-12-28 (04 h 47) : qualité 72 et valorisation 70 (règle de repli ≥ 70 / ≥ 60, seul Target analysé dans le maillon) ; PER glissant 13,4 ajusté (17,0 comptable) contre 23,8 au maillon européen, reprise après la cyberattaque de 2025 et éléments d'ajustement récurrents : à trancher"
     }
    ],
    "rapide": [
-    {
-     "symbol": "GEST.MC",
-     "name": "Gestamp",
-     "maillon": "equipementiers-auto",
-     "pays": "Espagne",
-     "source": "leader",
-     "priority": 594
-    },
-    {
-     "symbol": "VSVS.L",
-     "name": "Vesuvius",
-     "maillon": "machines",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 599
-    },
-    {
-     "symbol": "SHB-A.ST",
-     "name": "Handelsbanken",
-     "maillon": "banques",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 608
-    },
-    {
-     "symbol": "NCC-B.ST",
-     "name": "NCC",
-     "maillon": "construction-ingenierie",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 610
-    },
     {
      "symbol": "KINV-B.ST",
      "name": "Kinnevik",
@@ -72,24 +77,7 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 621
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-30 01:13",
-   "utc": "2026-12-30 01:13",
-   "complete": [
-    {
-     "symbol": "MKS.L",
-     "name": "MARKS AND SPENCER GROUP P.L.C.",
-     "maillon": "grande-distribution",
-     "pays": "Royaume-Uni",
-     "source": "promotion",
-     "priority": 43,
-     "reason": "Promue par la passe rapide du 2026-12-28 (04 h 47) : qualité 72 et valorisation 70 (règle de repli ≥ 70 / ≥ 60, seul Target analysé dans le maillon) ; PER glissant 13,4 ajusté (17,0 comptable) contre 23,8 au maillon européen, reprise après la cyberattaque de 2025 et éléments d'ajustement récurrents : à trancher"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "SWED-A.ST",
      "name": "Swedbank",
@@ -121,7 +109,24 @@
      "pays": "Suède",
      "source": "radar",
      "priority": 652
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-30 01:13",
+   "utc": "2026-12-30 01:13",
+   "complete": [
+    {
+     "symbol": "CVE",
+     "name": "CENOVUS ENERGY INC.",
+     "maillon": "exploration-production",
+     "pays": "États-Unis",
+     "source": "promotion",
+     "priority": 44,
+     "reason": "Promue par la passe rapide du 2026-12-28 (04 h 47) : qualité 79 et valorisation 60 tout juste au seuil (règle de repli, deux comparables seulement dans le maillon) ; PIÈGE POSSIBLE : PER 8,1 sur le baril de 2026 (WTI 83,50 $) contre ≈ 14,5 à un WTI de cycle ; dette nette au plus bas mais remontée par le rachat d'Athabasca : à trancher"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "BRG.OL",
      "name": "BORREGAARD ASA",
@@ -137,24 +142,7 @@
      "pays": "Italie",
      "source": "radar",
      "priority": 681
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-30 04:47",
-   "utc": "2026-12-30 04:47",
-   "complete": [
-    {
-     "symbol": "CVE",
-     "name": "CENOVUS ENERGY INC.",
-     "maillon": "exploration-production",
-     "pays": "États-Unis",
-     "source": "promotion",
-     "priority": 44,
-     "reason": "Promue par la passe rapide du 2026-12-28 (04 h 47) : qualité 79 et valorisation 60 tout juste au seuil (règle de repli, deux comparables seulement dans le maillon) ; PIÈGE POSSIBLE : PER 8,1 sur le baril de 2026 (WTI 83,50 $) contre ≈ 14,5 à un WTI de cycle ; dette nette au plus bas mais remontée par le rachat d'Athabasca : à trancher"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "HTWS.L",
      "name": "HELIOS TOWERS PLC",
@@ -186,7 +174,24 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 696
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-30 04:47",
+   "utc": "2026-12-30 04:47",
+   "complete": [
+    {
+     "symbol": "HLMA.L",
+     "name": "Halma",
+     "maillon": "composants-instruments",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 301,
+     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "CARM.PA",
      "name": "Carmila",
@@ -202,24 +207,7 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 706
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-31 01:13",
-   "utc": "2026-12-31 01:13",
-   "complete": [
-    {
-     "symbol": "HLMA.L",
-     "name": "Halma",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 301,
-     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "WBD.MI",
      "name": "WEBUILD S.P.A.",
@@ -251,7 +239,24 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 711
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-31 01:13",
+   "utc": "2026-12-31 01:13",
+   "complete": [
+    {
+     "symbol": "EXO.AS",
+     "name": "Exor",
+     "maillon": "conglomerats",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 305,
+     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "DYVOX.ST",
      "name": "Dynavox Group AB",
@@ -267,24 +272,7 @@
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 723
-    }
-   ]
-  },
-  {
-   "heure_locale": "2026-12-31 04:47",
-   "utc": "2026-12-31 04:47",
-   "complete": [
-    {
-     "symbol": "EXO.AS",
-     "name": "Exor",
-     "maillon": "conglomerats",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 305,
-     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "MONY.L",
      "name": "MONY GROUP PLC",
@@ -316,7 +304,24 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 747
-    },
+    }
+   ]
+  },
+  {
+   "heure_locale": "2026-12-31 04:47",
+   "utc": "2026-12-31 04:47",
+   "complete": [
+    {
+     "symbol": "DIE.BR",
+     "name": "D'IETEREN GROUP",
+     "maillon": "distribution-specialisee",
+     "pays": "Belgique",
+     "source": "leader",
+     "priority": 315,
+     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
     {
      "symbol": "AKSO.OL",
      "name": "AKER SOLUTIONS ASA",
@@ -332,24 +337,7 @@
      "pays": "Italie",
      "source": "radar",
      "priority": 750
-    }
-   ]
-  },
-  {
-   "heure_locale": "2027-01-01 01:13",
-   "utc": "2027-01-01 01:13",
-   "complete": [
-    {
-     "symbol": "DIE.BR",
-     "name": "D'IETEREN GROUP",
-     "maillon": "distribution-specialisee",
-     "pays": "Belgique",
-     "source": "leader",
-     "priority": 315,
-     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "CRN.L",
      "name": "Cairn Homes Public Limited Company",
@@ -375,34 +363,18 @@
      "priority": 762
     },
     {
-     "symbol": "HEI",
-     "name": "HEICO CORP",
-     "maillon": "aeronautique-defense",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 764
-    },
-    {
      "symbol": "USNA",
      "name": "USANA HEALTH SCIENCES INC",
      "maillon": "pharma",
      "pays": "États-Unis",
      "source": "radar",
      "priority": 765
-    },
-    {
-     "symbol": "MICC.AS",
-     "name": "The Magnum Ice Cream Company N.V.",
-     "maillon": "agroalimentaire",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 767
     }
    ]
   },
   {
-   "heure_locale": "2027-01-01 04:47",
-   "utc": "2027-01-01 04:47",
+   "heure_locale": "2027-01-01 01:13",
+   "utc": "2027-01-01 01:13",
    "complete": [
     {
      "symbol": "NOKIA.HE",
@@ -466,8 +438,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-02 01:13",
-   "utc": "2027-01-02 01:13",
+   "heure_locale": "2027-01-01 04:47",
+   "utc": "2027-01-01 04:47",
    "complete": [
     {
      "symbol": "DNO.OL",
@@ -531,8 +503,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-02 04:47",
-   "utc": "2027-01-02 04:47",
+   "heure_locale": "2027-01-02 01:13",
+   "utc": "2027-01-02 01:13",
    "complete": [
     {
      "symbol": "COLO-B.CO",
@@ -596,8 +568,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-03 01:13",
-   "utc": "2027-01-03 01:13",
+   "heure_locale": "2027-01-02 04:47",
+   "utc": "2027-01-02 04:47",
    "complete": [
     {
      "symbol": "CPG.L",
@@ -661,8 +633,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-03 04:47",
-   "utc": "2027-01-03 04:47",
+   "heure_locale": "2027-01-03 01:13",
+   "utc": "2027-01-03 01:13",
    "complete": [
     {
      "symbol": "BIM.PA",
@@ -726,8 +698,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-04 01:13",
-   "utc": "2027-01-04 01:13",
+   "heure_locale": "2027-01-03 04:47",
+   "utc": "2027-01-03 04:47",
    "complete": [
     {
      "symbol": "WKL.AS",
@@ -791,8 +763,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-04 04:47",
-   "utc": "2027-01-04 04:47",
+   "heure_locale": "2027-01-04 01:13",
+   "utc": "2027-01-04 01:13",
    "complete": [
     {
      "symbol": "WMT",
@@ -856,8 +828,8 @@
    ]
   },
   {
-   "heure_locale": "2027-01-05 01:13",
-   "utc": "2027-01-05 01:13",
+   "heure_locale": "2027-01-04 04:47",
+   "utc": "2027-01-04 04:47",
    "complete": [
     {
      "symbol": "SHEL.L",
@@ -919,6 +891,71 @@
      "priority": 882
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-05 01:13",
+   "utc": "2027-01-05 01:13",
+   "complete": [
+    {
+     "symbol": "STLAP.PA",
+     "name": "Stellantis",
+     "maillon": "automobile",
+     "pays": "Pays-Bas",
+     "source": "leader",
+     "priority": 638,
+     "reason": "Leader européen du maillon Constructeurs automobiles (n° 2 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "RCO.PA",
+     "name": "REMY COINTREAU",
+     "maillon": "boissons",
+     "pays": "France",
+     "source": "radar",
+     "priority": 883
+    },
+    {
+     "symbol": "LSG.OL",
+     "name": "LERØY SEAFOOD GROUP ASA",
+     "maillon": "agriculture",
+     "pays": "Norvège",
+     "source": "leader",
+     "priority": 884
+    },
+    {
+     "symbol": "MMK.VI",
+     "name": "Mayr-Melnhof Karton Aktiengesellschaft",
+     "maillon": "emballage",
+     "pays": "Autriche",
+     "source": "radar",
+     "priority": 892
+    },
+    {
+     "symbol": "VOE.VI",
+     "name": "voestalpine AG",
+     "maillon": "acier-aluminium",
+     "pays": "Autriche",
+     "source": "leader",
+     "priority": 893
+    },
+    {
+     "symbol": "RENE.LS",
+     "name": "REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A.",
+     "maillon": "electricite",
+     "pays": "Portugal",
+     "source": "radar",
+     "priority": 894
+    },
+    {
+     "symbol": "LHX",
+     "name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 895
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 43,
-  "rapide": 234
+  "rapide": 235
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.7,
+  "rapide": 10.4
  },
  "projection_objectif": {
-  "complete": "2027-01-02",
-  "rapide": "2027-01-04"
+  "complete": "2027-01-03",
+  "rapide": "2027-01-05"
  },
  "historique": [
   {
@@ -1078,22 +1115,29 @@
    "rapide": 12,
    "cumul_complete": 43,
    "cumul_rapide": 234
+  },
+  {
+   "date": "2026-12-29",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 43,
+   "cumul_rapide": 235
   }
  ],
  "secteurs": {
   "alimentation": {
    "fait": 10,
-   "todo": 75,
+   "todo": 74,
    "complete_fait": 1
   },
   "defense": {
    "fait": 12,
-   "todo": 39,
+   "todo": 37,
    "complete_fait": 1
   },
   "electrification": {
    "fait": 51,
-   "todo": 198,
+   "todo": 196,
    "complete_fait": 5
   },
   "energie": {
@@ -1103,7 +1147,7 @@
   },
   "finance": {
    "fait": 51,
-   "todo": 194,
+   "todo": 193,
    "complete_fait": 9
   },
   "immobilier": {
@@ -1117,8 +1161,8 @@
    "complete_fait": 6
   },
   "luxe": {
-   "fait": 22,
-   "todo": 205,
+   "fait": 23,
+   "todo": 204,
    "complete_fait": 4
   },
   "mines": {
@@ -2698,7 +2742,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 220,
+  "pas encore contrôlée": 221,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3802,6 +3846,11 @@
   {
    "symbole": "VRSN",
    "date": "2026-12-28",
+   "type": "rapide"
+  },
+  {
+   "symbole": "GEST.MC",
+   "date": "2026-12-29",
    "type": "rapide"
   }
  ],
