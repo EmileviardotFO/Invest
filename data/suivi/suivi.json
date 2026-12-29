@@ -4,8 +4,8 @@
  "file": {
   "total": 1651,
   "todo": 1367,
-  "en_cours": 3,
-  "fait": 281,
+  "en_cours": 2,
+  "fait": 282,
   "maj_file": "2026-12-28"
  },
  "en_cours": [
@@ -18,12 +18,6 @@
   {
    "symbol": "NCC-B.ST",
    "name": "NCC",
-   "type": "rapide",
-   "started": "2026-12-29T01:14Z"
-  },
-  {
-   "symbol": "MICC.AS",
-   "name": "The Magnum Ice Cream Company N.V.",
    "type": "rapide",
    "started": "2026-12-29T01:14Z"
   }
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 43,
-  "rapide": 238
+  "rapide": 239
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.9
+  "rapide": 11.0
  },
  "projection_objectif": {
   "complete": "2027-01-03",
@@ -1101,14 +1095,14 @@
   {
    "date": "2026-12-29",
    "complete": 0,
-   "rapide": 4,
+   "rapide": 5,
    "cumul_complete": 43,
-   "cumul_rapide": 238
+   "cumul_rapide": 239
   }
  ],
  "secteurs": {
   "alimentation": {
-   "fait": 10,
+   "fait": 11,
    "todo": 74,
    "complete_fait": 1
   },
@@ -2724,7 +2718,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 224,
+  "pas encore contrôlée": 225,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3837,6 +3831,11 @@
   },
   {
    "symbole": "HEI",
+   "date": "2026-12-29",
+   "type": "rapide"
+  },
+  {
+   "symbole": "MICC.AS",
    "date": "2026-12-29",
    "type": "rapide"
   },
