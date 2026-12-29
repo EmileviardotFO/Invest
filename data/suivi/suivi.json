@@ -1,20 +1,14 @@
 {
- "genere": "2026-12-29 04:59 UTC",
+ "genere": "2026-12-29 05:12 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1651,
   "todo": 1360,
-  "en_cours": 6,
-  "fait": 285,
+  "en_cours": 5,
+  "fait": 286,
   "maj_file": "2026-12-28"
  },
  "en_cours": [
-  {
-   "symbol": "KINV-B.ST",
-   "name": "Kinnevik",
-   "type": "rapide",
-   "started": "2026-12-29T04:52Z"
-  },
   {
    "symbol": "PAGE.L",
    "name": "PageGroup",
@@ -965,11 +959,11 @@
  },
  "realise": {
   "complete": 45,
-  "rapide": 240
+  "rapide": 241
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.1
+  "rapide": 11.3
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1119,9 +1113,9 @@
   {
    "date": "2026-12-29",
    "complete": 2,
-   "rapide": 6,
+   "rapide": 7,
    "cumul_complete": 45,
-   "cumul_rapide": 240
+   "cumul_rapide": 241
   }
  ],
  "secteurs": {
@@ -1146,7 +1140,7 @@
    "complete_fait": 3
   },
   "finance": {
-   "fait": 52,
+   "fait": 53,
    "todo": 190,
    "complete_fait": 9
   },
@@ -2742,7 +2736,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 226,
+  "pas encore contrôlée": 227,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3845,6 +3839,11 @@
   },
   {
    "symbole": "HEI",
+   "date": "2026-12-29",
+   "type": "rapide"
+  },
+  {
+   "symbole": "KINV-B.ST",
    "date": "2026-12-29",
    "type": "rapide"
   },

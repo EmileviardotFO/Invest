@@ -1,0 +1,249 @@
+{
+ "tk": "KINV-B.ST",
+ "name": "Kinnevik AB (action B)",
+ "place": "Nasdaq Stockholm",
+ "cur": "SEK",
+ "cours": 77.0,
+ "verdict": "à surveiller — Kinnevik AB (Stockholm : KINV B), société d'investissement suédoise, détient surtout des participations minoritaires dans des sociétés de croissance NON cotées (96 % du portefeuille au 2026-06-30 : Spring Health 16,4 % de l'actif net, Perk, Mews, Betterment, Enveda…). À 77 SEK (2026-12-28), l'action cote 28,7 % sous l'actif net réévalué publié (108 SEK au 2026-09-30) ; trésorerie nette ≈ 26,8 SEK par action (7 421 M SEK au 2026-06-30). Mais l'actif net a perdu 17 % en neuf mois 2026, il repose sur des valorisations internes (multiples de marge brute ou de chiffre d'affaires prévus) et aucun dividende ni rachat n'est annoncé : la décote peut durer.",
+ "eliminatoires": "Aucun critère déclenché. Pas de dette nette : trésorerie nette de 7 421 M SEK au 2026-06-30 (25 % de l'actif net). Pas d'anomalie comptable relevée ; risque d'évaluation des actifs non cotés (méthodes internes), signalé au pilier 09. Identité : Kinnevik AB, Suède (LEI 2138006PZH76JOS6MN27), Nasdaq Stockholm, actions A (KINV A, 10 voix) et B (KINV B) ; fiche sur l'action B. Exercice calendaire. Pas une petite capitalisation (≈ 21,3 Md SEK ≈ 1,9 Md€ ≈ 2,0 Md$).",
+ "structurel": "Mixte. Le recul de l'actif net (−17 % sur neuf mois 2026, 35,8 → 29,8 Md SEK) vient de multiples de pairs cotés plus bas, de dilution et du change, alors que les sociétés du portefeuille croissent (+33 % de chiffre d'affaires pondéré en santé, +30 % en logiciels, marges en hausse : rapport du 2026-10-15). La décote de 29 % est, elle, structurelle depuis plusieurs années : actifs non cotés, peu de sorties, coûts de gestion.",
+ "these": "Kinnevik est un portefeuille de sociétés de croissance non cotées (logiciel vertical, santé numérique, biotechnologie), plus une trésorerie nette d'environ 7,4 Md SEK. À 77 SEK, le marché paie environ 63 % de la valeur publiée du portefeuille (notre calcul). Le pari : des sorties (introductions en Bourse, cessions) au-dessus des valorisations publiées, qui prouveraient les chiffres et réduiraient la décote ; le risque : de nouvelles dépréciations et une consommation de trésorerie sans retour aux actionnaires.",
+ "histoire": "Société d'investissement suédoise ; historique (fondation, familles fondatrices, sortie de Tele2 et de Zalando) non relu dans les documents de la société : à vérifier sur kinnevik.com. 2026 : stratégie d'un portefeuille « plus concentré et orienté vers des sociétés de croissance rentables à un stade avancé » (directeur général Georgi Ganev, 2026-10-15) ; objectif de coûts de gestion ≈ 200 M SEK à partir de 2027 (313 M SEK décaissés en 2025).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Accès coté à des sociétés de croissance non cotées, positions importantes dans quelques leaders de niche (Spring Health 4 865 M SEK, Perk 2 524 M SEK, Mews 1 962 M SEK au 2026-06-30)",
+    "Portefeuille recentré sur logiciel vertical et santé : les dix premières lignes = 74 % du portefeuille"
+   ],
+   "contre": [
+    "Actionnaire minoritaire : pas de contrôle des sociétés, de leurs levées de fonds ni de leurs sorties",
+    "Portefeuille concentré : Spring Health seule pèse 16,4 % de l'actif net"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Capital permanent (pas de fonds à rembourser), réseau et image de marque dans le capital-risque nordique"
+   ],
+   "contre": [
+    "Aucun avantage économique propre : le rendement dépend des sociétés détenues et des marchés du capital-risque",
+    "Concurrence des grands fonds de croissance américains et européens sur les mêmes tours de table"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie nette de 7 421 M SEK (25 % de l'actif net) : finance les tours de table sans emprunter",
+    "Sociétés du portefeuille en forte croissance et en amélioration de marge (rapport du 2026-10-15)"
+   ],
+   "contre": [
+    "Pas de revenu récurrent : ni dividendes des participations ni honoraires ; valeur créée seulement à la sortie",
+    "Coûts de gestion : 341 M SEK de frais d'administration en 2025 ≈ 1,15 % de l'actif net (notre calcul : 341 / 29 624)"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Trésorerie nette 7 421 M SEK au 2026-06-30, aucun engagement d'investissement en attente",
+    "Bilan simple : l'actif net (29,8 Md SEK au 2026-09-30) est surtout du portefeuille et de la trésorerie"
+   ],
+   "contre": [
+    "Actifs non cotés évalués par Kinnevik : 68 % par multiple de marge brute prévue, 20 % de chiffre d'affaires prévu, 13 % autres méthodes (2026-06-30)",
+    "L'étage 1 relève une perte nette de 3 346 M SEK en 2025 (variation de juste valeur) ; rapprochement des flux d'investissement non fait (deux chiffres différents au 1er semestre 2026)"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3.5,
+   "conf": "moyenne",
+   "pour": [
+    "Décote de 28,7 % sur l'actif net publié (77 contre 108 SEK) ; 37 % sur le seul portefeuille une fois la trésorerie retirée (notre calcul)",
+    "Cours / fonds propres ≈ 0,7 contre 1,4 en médiane européenne du maillon gestion d'actifs"
+   ],
+   "contre": [
+    "Décote ancienne : la référence est une valeur interne, non un prix de marché",
+    "Actif net en baisse de 17 % sur neuf mois : une partie de la « décote » peut être une avance sur de futures dépréciations"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Sorties au-dessus des valorisations (Oda, YouScan, Recursion en 2026, montants modestes) : réduiraient la décote",
+    "Plan de réduction des coûts à ≈ 200 M SEK par an dès 2027"
+   ],
+   "contre": [
+    "Pas de dividende ni de rachat annoncé : rien ne force la décote à se refermer",
+    "Asymétrie faible à 12 mois : multiples du capital-risque et du logiciel encore sous pression"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "77,00 SEK (action B)",
+   "Clôture du 2026-12-28 (étage 1, Yahoo). Plus haut de 52 semaines 84,06 SEK (−8,4 %)."
+  ],
+  [
+   "Actions",
+   "276,97 M",
+   "Hors actions d'incitation (281,60 M enregistrées au total), rapport du 2026-06-30."
+  ],
+  [
+   "Capitalisation",
+   "≈ 21 327 M SEK ≈ 1,90 Md€",
+   "77 × 276,97 ; change implicite de l'étage 1 ≈ 11,24 SEK/€ (BCE, 2026-12-28)."
+  ],
+  [
+   "Actif net réévalué",
+   "29,8 Md SEK ; 108 SEK par action",
+   "Rapport du 2026-10-15 (au 2026-09-30) ; 29 624 M SEK et 106,96 SEK au 2026-06-30."
+  ],
+  [
+   "Décote sur l'actif net",
+   "28,7 %",
+   "1 − 77 / 108."
+  ],
+  [
+   "Trésorerie nette par action",
+   "≈ 26,8 SEK",
+   "7 421 / 276,97 (au 2026-06-30 ; chiffre au 2026-09-30 non relu)."
+  ],
+  [
+   "Décote sur le seul portefeuille",
+   "≈ 37 %",
+   "Portefeuille 22 221 M SEK = 80,2 SEK par action ; payé par le cours : 77 − 26,8 = 50,2 SEK ; 1 − 50,2 / 80,2."
+  ],
+  [
+   "Coûts de gestion / actif net",
+   "≈ 1,15 %",
+   "Frais d'administration 2025 341 M SEK / 29 624 M SEK."
+  ],
+  [
+   "Variation de l'actif net 2026",
+   "−17 %",
+   "−6,0 Md SEK sur neuf mois (rapport du 2026-10-15)."
+  ],
+  [
+   "PER, VE / EBIT",
+   "sans objet",
+   "Société d'investissement : résultat = variation de juste valeur ; on juge sur l'actif net."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Une ou deux sorties (introduction en Bourse ou cession) au-dessus des valeurs publiées, actif net stable à 110 SEK, décote ramenée à 20 % : ≈ 88 SEK (+14 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Actif net stable, décote inchangée vers 29 % : ≈ 77 SEK (0 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Nouvelles baisses des multiples, actif net −15 % (≈ 92 SEK) et décote à 35 % : ≈ 60 SEK (−22 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Sorties réussies, actif net +10 %/an, décote réduite : ≈ +13 %/an."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Actif net +5 %/an, décote stable : ≈ +5 %/an."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Dépréciations répétées et décote qui s'élargit : ≈ −6 %/an."
+  }
+ ],
+ "risques": [
+  "Valorisations internes des sociétés non cotées trop élevées : dépréciations futures.",
+  "Concentration : Spring Health 16,4 % de l'actif net.",
+  "Décote durable faute de sorties et de retour aux actionnaires.",
+  "Coûts de gestion (≈ 1,15 % de l'actif net) qui rongent le rendement.",
+  "Change (participations en dollars et en euros) et marché du capital-risque."
+ ],
+ "changer": "Plus positif : sortie importante au-dessus de la valeur publiée, programme de rachat d'actions ou distribution, actif net trimestriel en hausse deux fois de suite. Plus négatif : actif net sous 100 SEK par action, trésorerie nette sous 5 Md SEK sans sortie, nouvelle dépréciation de Spring Health.",
+ "faits": [
+  {
+   "d": "2026-06-30",
+   "t": "Actif net 29 624 M SEK (106,96 SEK par action), trésorerie nette 7 421 M SEK ; portefeuille 22 221 M SEK dont 96 % non coté."
+  },
+  {
+   "d": "2026-10-15",
+   "t": "Troisième trimestre : actif net 29,8 Md SEK (108 SEK), +1 % sur le trimestre, −17 % sur neuf mois ; cessions d'Oda (103 M SEK) et YouScan (30 M SEK), vente de titres Recursion (50 M SEK) ; tours de table de Tandem Health et Enveda au-dessus des valeurs précédentes."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Rapport annuel 2026 et actif net au 2026-12-31 (date à confirmer)"
+  }
+ ],
+ "niveaux": "77 SEK le 2026-12-28 ; plus haut de 52 semaines 84,06 SEK. Repères calculés par nous sur l'actif net de 108 SEK : décote 20 % = 86 SEK ; 30 % = 76 SEK ; 40 % = 65 SEK ; trésorerie nette seule ≈ 27 SEK.",
+ "dividende": "Aucun dividende ordinaire versé (dividende 2026 : 0). Retenue à la source suédoise de 30 % en principe, réductible par convention fiscale (à vérifier selon la résidence).",
+ "acces": "Nasdaq Stockholm, en couronnes suédoises (SEK), symbole KINV B. Société suédoise : éligible au PEA en principe (siège dans l'Union européenne, à vérifier selon le statut fiscal de société d'investissement) ; compte-titres. Disponibilité Trade Republic : à vérifier.",
+ "sensibilites": {
+  "multiples du logiciel et de la santé cotés": 2,
+  "marché des introductions en Bourse": 2,
+  "taux d'intérêt": -1,
+  "dollar contre couronne": 1,
+  "coûts de gestion": -1
+ },
+ "liens": [
+  [
+   "SHB-A.ST",
+   "pair suédois coté (secteur financier, non comparable)"
+  ],
+  [
+   "INVE-B.ST",
+   "autre société d'investissement suédoise (à analyser)"
+  ]
+ ],
+ "averifier": [
+  "Trésorerie nette au 2026-09-30",
+  "Écart entre deux chiffres d'investissement du 1er semestre 2026 (271 contre 1 190 M SEK)",
+  "Historique de la société et actionnaire de référence (familles fondatrices)",
+  "Éligibilité au PEA et retenue à la source",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "Kinnevik, rapport intermédiaire au 2026-06-30 (kinnevik.com, PDF)",
+  "Kinnevik, rapport intermédiaire au 2026-09-30 (communiqué du 2026-10-15, repris par Placera)",
+  "Étage 1 : rapport ESEF 2025 (filings.xbrl.org), cours Yahoo ; data/sectors.json (maillon gestion-actifs, Europe)"
+ ],
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (2,5×12 + 2×16 + 2×16 + 4×12) / 56 = 50,7 → 51 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Méthode générale (pas de couche « sociétés d'investissement » dans le projet) : jugement sur l'actif net réévalué publié, la décote, la trésorerie nette et les coûts ; PER et VE sans objet. Maillon gestion-actifs européen de data/sectors.json (21 sociétés) : comparaison sur cours / fonds propres uniquement.",
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "date": "2026-12-29",
+ "type": "rapide",
+ "notes": {
+  "q": 51,
+  "p": 50,
+  "v": 70,
+  "conf": "moyenne"
+ }
+}
