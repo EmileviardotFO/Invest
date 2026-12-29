@@ -163,7 +163,7 @@
   [
    "Reprises de réserves",
    "292,7 M$ en 2025 (145,5 M$ en 2024) = 40 % du résultat avant impôt",
-   "292,7 / 732,7. 174 M$ au 1er semestre 2026 (appel de résultats, MarketBeat). Marge pour risque 344,9 M$, confiance 86 %."
+   "292,7 / 732,7. 174 M$ au 1er semestre 2026 (propos du directeur financier, transcription de l'appel de résultats du 2026-08-05 (Investing.com)). Marge pour risque 344,9 M$, confiance 86 %."
   ],
   [
    "Solvabilité (BSCR)",
@@ -260,7 +260,7 @@
    "t": "AM Best réaffirme A (Excellent) et « a+ » pour les filiales, « bbb+ » pour la holding, perspectives stables (article Barchart du 6 novembre ; année à confirmer, une précédente affirmation date du 2025-11-13)."
   },
   {
-   "d": "2026-02-24",
+   "d": "2026-02-25",
    "t": "Résultats 2025 : primes émises 4 979,0 M$ (+5,9 %), résultat avant impôt 732,7 M$, RN 604,1 M$, BPA 180,7 ¢, ratio combiné 87,8 %, ROE 17,1 %, actif net par action 1 220,0 ¢, BSCR 233 %, dividende 50,3 ¢ (final +20 %), rachat de 300 M$."
   },
   {
@@ -340,7 +340,7 @@
  ],
  "averifier": [
   "Documents complets non lus : PDF du communiqué 2025 sur hiscoxgroup.com et rapport semestriel 2026 (accès refusé) ; communiqué 2025 lu dans sa copie lsegissuerservices.com, semestre 2026 lu sur la page hiscoxgroup.com (chiffres clés) et dans la presse.",
-  "Actif d'impôt différé de 64,5 M$ et BSCR de 224 % au 2026-06-30 : lus dans des comptes rendus (MarketBeat, blog Josh Thompson), pas dans le communiqué ; MarketBeat écrit à tort « £ » pour des dollars.",
+  "Actif d'impôt différé de 64,5 M$ et BSCR de 224 % au 2026-06-30 : confirmés le 2026-12-29 dans la transcription de l'appel de résultats du 2026-08-05 (Investing.com) : propos du directeur financier (64,5 M d'actifs d'impôt différé = 2,2 points de ROTE ; BSCR estimé 224 %, 210 % après distributions ; 174 M de reprises ; 60 M de perte nette Moyen-Orient ; confiance au 86e centile) ; la transcription automatique écrit « GBP » pour des dollars ; toujours pas relus dans le communiqué complet (texte intégral inaccessible).",
   "Nombre d'actions au 2026-12-24 : estimé (323,6 M − 10,3 M rachetées, chiffre d'un résumé Investegate) ; date exacte de l'affirmation AM Best (2025 ou 2026).",
   "Actif net tangible au 2026-06-30 non publié dans ce que nous avons lu ; résultat net part du groupe du semestre non lu.",
   "Ratios combinés actualisés (IFRS 17) et charge des catastrophes naturelles en montant (non trouvés).",
@@ -349,12 +349,12 @@
   "Disponibilité Trade Republic."
  ],
  "sources": [
-  "Hiscox Ltd, résultats annuels 2025 (annonce du 2026-02-24, copie PDF assets.lsegissuerservices.com) et page hiscoxgroup.com/node/53841",
+  "Hiscox Ltd, résultats annuels 2025 (annonce du 2026-02-25, copie PDF assets.lsegissuerservices.com) et page hiscoxgroup.com/node/53841",
   "Hiscox, résultats semestriels 2026 (hiscoxgroup.com/node/53936, 2026-08-05 ; tableau repris par TradingView / Reuters)",
   "Hiscox, point des neuf mois 2026 (2026-11-03) : AJ Bell / Alliance News et résumé Investegate",
   "Reinsurance News (résultats 2025 par métier) ; Argenta (résultats 2025) ; Insurance Times (rachat 2025) ; Kalkine (semestre 2026)",
   "AM Best, affirmation des notes de Hiscox (Barchart / Webull, 6 novembre)",
-  "MarketBeat et Josh Thompson (comptes rendus de l'appel du 2026-08-05 : actif d'impôt, BSCR, réserves, Moyen-Orient)",
+  "Appel de résultats du 2026-08-05, transcription de l'appel de résultats du 2026-08-05 (Investing.com) : actif d'impôt différé, BSCR, reprises de réserves, Moyen-Orient (source relue au contrôle du 2026-12-29, à la place d'un compte rendu d'agrégateur)",
   "BCE, taux de référence du 2026-12-24 (GBP et USD)",
   "docs/charts/HSX_L.json (cours Yahoo) ; étage 1 Europe (data/fundamentals/eu.json, data/radar.json)"
  ],
@@ -367,5 +367,26 @@
   "p": 40,
   "v": 50,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "sources, calculs (reprises de réserves), averifier",
+    "avant": "MarketBeat (agrégateur, source interdite pour un chiffre) cité pour l'actif d'impôt différé de 64,5 M$, le BSCR de 224 %, les 174 M$ de reprises et la perte de 60 M$ au Moyen-Orient",
+    "apres": "mêmes chiffres, confirmés dans les propos du directeur financier (transcription de l'appel du 2026-08-05, Investing.com) ; aucun chiffre modifié",
+    "source": "Investing.com, transcription de l'appel de résultats Hiscox du 1er semestre 2026",
+    "type": "source"
+   },
+   {
+    "champ": "faits, sources (date des résultats 2025)",
+    "avant": "2026-02-24",
+    "apres": "2026-02-25",
+    "source": "Hiscox, point du 3e trimestre 2026 (hiscoxgroup.com, 2026-11-03 : rachat « annoncé le 25 février 2026 ») ; dépêche RNS datée du 2026-02-25 ; le 24 février est la date d'arrêté des comptes",
+    "type": "cohérence"
+   }
+  ],
+  "note": "Relu à la source : communiqué des résultats annuels 2025 (copie PDF lsegissuerservices.com), page des résultats semestriels 2026 (hiscoxgroup.com/node/53936) et tableau de l'annonce RNS (TradingView / Reuters), point du 3e trimestre 2026 (hiscoxgroup.com, 2026-11-03), transcription de l'appel du 2026-08-05. Comptes en dollars, cours en pence : conversion 2 074 p × 1,2775 = 26,50 $ correcte. Confirmés sans écart : primes 2025 4 979,0 M$ ; revenus d'assurance 4 883,7 M$ ; résultat avant impôt 732,7 M$ ; RN 604,1 M$ ; BPA 180,7 ¢ (dilué 175,0 ¢) ; ratio combiné 87,8 % ; ROE 17,1 % ; actif net 1 220,0 ¢, tangible 1 102,2 ¢ ; BSCR 233 % ; reprises 292,7 M$ ; levier 17,4 % ; emprunts 832,3 M$ ; fonds propres 3 947,9 M$ ; 323 603 134 actions ; S1 2026 : primes 3 238,4 M$, avant impôt 240,5 M$, BPA 82,3 ¢, 90,4 %, actif net 1 234,9 ¢ ; neuf mois : 4 437,2 M$, 10,3 M d'actions rachetées pour 241,9 M$ au 2026-10-30. Calculs refaits (capitalisation 6,50 Md£ = 8,30 Md$, PER 13,5 / 15,1 / 14,7, cours / actif net 2,15, tangible 2,40, levier 17,4 %) : exacts. Source interdite remplacée (MarketBeat) : les quatre chiffres concernés sont confirmés par les propos de la direction, aucun ne change. Date des résultats 2025 corrigée (25 et non 24 février). Détail : le fichier de l'étage 1 donne aujourd'hui 9 146 M$ et un PER de 15,1 (la fiche cite 9 181 M$ et 15,2) : écart inférieur à 1 %, laissé. Non relu : texte intégral du communiqué semestriel (actif net tangible et résultat net du semestre), nombre d'actions à fin décembre, année de l'affirmation AM Best du 6 novembre (la fiche le signale déjà), page hiscoxgroup.com/node/53841 (accès non accordé)."
  }
 }
