@@ -14,7 +14,7 @@
   "conf": "moyenne"
  },
  "eliminatoires": "aucun",
- "structurel": "Passager pour l'essentiel : le titre a perdu 38 % depuis son record d'avril, entraîné par les valeurs liées à l'IA, alors que la société publiait une année record. Deux points à surveiller sont propres à la société : le ralentissement des commandes de turbines au dernier trimestre et la sortie annoncée de Siemens du capital.",
+ "structurel": "Passager pour l'essentiel : le titre a perdu 32 % depuis son record d'avril (jusqu'à 38 % au creux du 20 novembre), entraîné par les valeurs liées à l'IA, alors que la société publiait une année record. Deux points à surveiller sont propres à la société : le ralentissement des commandes de turbines au dernier trimestre et la sortie annoncée de Siemens du capital.",
  "these": "Un redressement devenu une histoire de croissance : près de quatre ans de carnet, une marge doublée en un an (12,4 %) et attendue à 20-22 % en 2030, une trésorerie abondante rendue aux actionnaires. Seuls 15 Md€ du carnet viennent des centres de données : le titre baisse avec l'IA plus qu'il n'en dépend.",
  "histoire": "Scindée de Siemens en septembre 2020 (turbines, réseaux, éolien). Rachat complet de Siemens Gamesa en 2022-2023, puis crise de qualité des éoliennes et garanties publiques fin 2023. Retour au dividende en 2025. En 2026 : nouveau nom commercial (Omterra), séparation annoncée de la division Transformation de l'industrie. Siemens ne détient plus que 5,5 % et prévoit de sortir. Directeur général : Christian Bruch.",
  "piliers": [
@@ -173,12 +173,12 @@
    "note": 3,
    "conf": "moyenne",
    "pour": [
-    "38 % sous son record du 24 avril (191,66 €)",
-    "Environ 20 fois le bénéfice visé pour 2027 (5 Md€), pour une croissance attendue de plus de 20 %"
+    "32 % sous son record du 24 avril (191,66 €) au cours de 130,04 € ; 38 % au creux du 20 novembre",
+    "Environ 22 fois le bénéfice visé pour 2027 (111 / 5 Md€ ; 23,6 fois sur la part du groupe), pour une croissance attendue de plus de 20 %"
    ],
    "contre": [
-    "PER d'environ 27 sur le bénéfice publié",
-    "Capitalisation de 100 à 110 Md€ pour 4,1 Md€ de bénéfice : la hausse des marges est déjà attendue"
+    "PER de 29,3 sur le bénéfice publié (BPA 4,44 €)",
+    "Capitalisation de 111 Md€ pour 4,1 Md€ de bénéfice : la hausse des marges est déjà attendue"
    ]
   },
   {
@@ -257,8 +257,8 @@
   ],
   [
    "PER sur le bénéfice visé en 2027",
-   "environ 20 fois",
-   "capitalisation d'environ 101 à 111 Md€ / résultat net visé d'environ 5 Md€"
+   "environ 22 fois",
+   "capitalisation de 111,0 Md€ / résultat net visé d'environ 5 Md€ (minoritaires compris) ; 23,6 fois sur la part du groupe (≈ 5,5 € par action), base comparable au PER calculé de 29,3"
   ]
  ],
  "scen12": [
@@ -309,7 +309,7 @@
   },
   {
    "d": "2026-11-11",
-   "t": "Exercice 2026 : CA 44,2 Md€ (+15,5 %), commandes 68,1 Md€, carnet 164 Md€, marge 12,4 % (6,0 %), résultat net 4,1 Md€, cash-flow libre avant impôt 8,8 Md€ ; dividende 2,30 € ; rachats jusqu'à 9 Md€ ; prévision 2027 : croissance 14-16 %, marge 14-16 %, résultat net d'environ 5 Md€ ; titre +10 %"
+   "t": "Exercice 2026 : CA 44,2 Md€ (+15,5 %), commandes 68,1 Md€, carnet 164 Md€, marge 12,4 % (6,0 %), résultat net 4,13 Md€ (part du groupe 3,78 Md€, BPA 4,44 €), cash-flow libre avant impôt 8,8 Md€ ; dividende 2,30 € ; rachats jusqu'à 9 Md€ ; prévision 2027 : croissance 14-16 %, marge 14-16 %, résultat net d'environ 5 Md€ ; titre +10 %"
   },
   {
    "d": "2026-08-15",
@@ -368,7 +368,9 @@
   "Calendrier de sortie de Siemens du capital",
   "Devenir de la division Transformation de l'industrie",
   "Société créée en 2020 : pas d'historique sur 10 ans",
-  "Confiance encore faible sur les piliers 11, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+  "Confiance encore faible sur les piliers 11, 15 (innovation, risques, scénarios) : peu de sources dédiées",
+  "Plus haut sur 52 semaines de 187,62 € incompatible avec le record de clôture de 191,66 € du 24 avril 2026 : l'un des deux est faux (non relu, Yahoo inaccessible)",
+  "Marges par segment (services gaz 16,4 %, réseaux 18,9 %), part de Siemens (5,5 %), trésorerie nette ajustée de 7,8 Md€ : à relire dans le communiqué de la société (sources actuelles : sites boursiers)"
  ],
  "sources": [
   "Siemens Energy (Omterra) : communiqué des résultats de l'exercice 2026 (11 nov. 2026)",
@@ -380,7 +382,7 @@
  ],
  "series10": {
   "unit": "Md€",
-  "note": "Sept exercices 2020-2026, en milliards d'euros. EXERCICE DÉCALÉ, clos le 30 SEPTEMBRE : l'exercice 2026 couvre octobre 2025 à septembre 2026 et a été publié le 13 novembre 2026. Société jeune : scindée de Siemens en septembre 2020, l'exercice 2020 est le premier publié en propre, l'exercice 2021 le premier exercice complet en tant que société indépendante ; les exercices antérieurs n'existent qu'en comptes combinés du document de scission et ne sont pas repris. Marge = MARGE AVANT ÉLÉMENTS EXCEPTIONNELS, la mesure publiée et suivie par la société, jamais le résultat d'exploitation comptable. Réserve de définition : la société a renommé et redéfini cet indicateur à l'exercice 2024 — marge d'EBITA ajusté avant éléments exceptionnels pour 2020-2022, marge de résultat avant éléments exceptionnels pour 2023-2026 (l'exercice 2023 ayant été retraité sur la nouvelle base) ; aucun retraitement des exercices 2020-2022 n'est publié, les deux bases ne sont donc pas rigoureusement homogènes. Résultat net part du groupe : les pertes lourdes de 2020 à 2023, dont les 4,5 Md€ de l'exercice 2023, viennent de Siemens Gamesa — rien n'est corrigé, c'est l'histoire du dossier. Cash-flow libre AVANT IMPÔTS, la mesure que la société publie et commente, même base sur toute la série. Dividende par action de l'exercice, à null quand rien n'a été versé : exercices 2020, 2022, 2023 et 2024 (dividende suspendu, restriction liée à la garantie publique levée pour l'exercice 2025).",
+  "note": "Sept exercices 2020-2026, en milliards d'euros. EXERCICE DÉCALÉ, clos le 30 SEPTEMBRE : l'exercice 2026 couvre octobre 2025 à septembre 2026 et a été publié le 11 novembre 2026. Société jeune : scindée de Siemens en septembre 2020, l'exercice 2020 est le premier publié en propre, l'exercice 2021 le premier exercice complet en tant que société indépendante ; les exercices antérieurs n'existent qu'en comptes combinés du document de scission et ne sont pas repris. Marge = MARGE AVANT ÉLÉMENTS EXCEPTIONNELS, la mesure publiée et suivie par la société, jamais le résultat d'exploitation comptable. Réserve de définition : la société a renommé et redéfini cet indicateur à l'exercice 2024 — marge d'EBITA ajusté avant éléments exceptionnels pour 2020-2022, marge de résultat avant éléments exceptionnels pour 2023-2026 (l'exercice 2023 ayant été retraité sur la nouvelle base) ; aucun retraitement des exercices 2020-2022 n'est publié, les deux bases ne sont donc pas rigoureusement homogènes. Résultat net part du groupe : les pertes lourdes de 2020 à 2023, dont les 4,5 Md€ de l'exercice 2023, viennent de Siemens Gamesa — rien n'est corrigé, c'est l'histoire du dossier. Cash-flow libre AVANT IMPÔTS, la mesure que la société publie et commente, même base sur toute la série. Dividende par action de l'exercice, à null quand rien n'a été versé : exercices 2020, 2022, 2023 et 2024 (dividende suspendu, restriction liée à la garantie publique levée pour l'exercice 2025).",
   "rows": [
    {
     "y": 2020,
@@ -514,5 +516,47 @@
     "conc": null
    }
   ]
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "structurel / pilier 14",
+    "avant": "38 % sous le record de 191,66 €",
+    "apres": "32 % au cours de la fiche (130,04 €) ; 38 % seulement au creux du 20 novembre (118,32 €)",
+    "source": "recalcul sur les cours de la fiche",
+    "type": "cohérence"
+   },
+   {
+    "champ": "pilier 14 (arguments)",
+    "avant": "PER d'environ 27 ; capitalisation de 100 à 110 Md€ (chiffres au cours de 118 €)",
+    "apres": "PER 29,3 ; capitalisation 111 Md€ (ceux du bloc calculs)",
+    "source": "recalcul : 130,04 € / 4,44 € ; 852 M d'actions",
+    "type": "cohérence"
+   },
+   {
+    "champ": "calculs : PER sur le bénéfice visé en 2027",
+    "avant": "environ 20 fois",
+    "apres": "environ 22 fois (111,0 / 5 Md€) ; 23,6 fois sur la part du groupe",
+    "source": "recalcul ; objectif 2027 d'environ 5 Md€ (RTTNews et Quartr, 11 nov. 2026)",
+    "type": "calcul"
+   },
+   {
+    "champ": "series10.note",
+    "avant": "exercice 2026 publié le 13 novembre 2026",
+    "apres": "11 novembre 2026",
+    "source": "RTTNews et Börsen-Zeitung, 11 nov. 2026",
+    "type": "chiffre"
+   },
+   {
+    "champ": "sources",
+    "avant": "Aktiencheck, Börse Express, Trading-Treff (sites boursiers) pour les marges par segment, la part de Siemens et les avis d'analystes",
+    "apres": "non remplacées : communiqué de la société inaccessible ; chiffres concernés portés dans « à vérifier »",
+    "source": "—",
+    "type": "source"
+   }
+  ],
+  "note": "Le communiqué de la société n'a PAS pu être relu : siemens-energy.com renvoie vers omterra.com, dont la lecture a été refusée. Chiffres de l'exercice 2026 recoupés dans la presse (RTTNews et Börsen-Zeitung du 11 nov. 2026) et dans la synthèse Quartr de la conférence : CA 44 243 M€ (+15,5 % comparable), commandes 68 102 M€, ratio 1,54, carnet 164 Md€ (138), résultat avant éléments exceptionnels 5 486 M€ (12,4 %), résultat net 4 129 M€, BPA 4,44 €, cash-flow libre avant impôt 8 799 M€, commandes du 4e trimestre 14 818 M€, dividende 2,30 € (0,70), rachats jusqu'à 9 Md€ d'ici 2030, objectifs 2027 (14-16 %, 14-16 %, environ 5 Md€, environ 10 Md€) et 2030 (20-22 %) : tous concordants. Calculs refaits : 852 M d'actions (3 783 / 4,44), capitalisation 110,8 Md€, PER 29,3, VE/résultat 18,8, rendement du cash-flow 7,9 %, carnet 3,7 ans, dividende 1,8 %, asymétrie 2,6 : exacts. Corrigé : chiffres restés au cours de 118 € dans le pilier 14 et le champ structurel, PER 2027, date de publication. Non relu : trésorerie nette ajustée 7 800 M€ et bilan (11 156 / 2 975), marges par segment, part de Siemens 5,5 %, 15 Md€ de carnet liés aux centres de données, cours et plus haut/plus bas. Jugements signalés : (1) le rendement du cash-flow de 7,9 % est avant impôt et gonflé par les acomptes, donc non comparable aux neuf autres fiches du maillon — la fiche le dit, la carte du secteur non ; (2) rendement attendu à 5 ans calculé avec un PER de départ de 21 alors que le PER 2027 recalculé est de 22 à 23,6 ; (3) objectif moyen des analystes 194 € (pilier 13) contre 191 € (scénarios, niveaux) ; (4) hausse des capacités « 30 à 50 % d'ici 2028 » (pilier 10) contre « plus de 50 % entre 2026 et 2030 » (bloc demande). Hors étage 1 (Allemagne absente de filings.xbrl.org)."
  }
 }
