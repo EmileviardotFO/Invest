@@ -4,8 +4,8 @@
  "file": {
   "total": 1651,
   "todo": 1367,
-  "en_cours": 4,
-  "fait": 280,
+  "en_cours": 3,
+  "fait": 281,
   "maj_file": "2026-12-28"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "LDO.MI",
    "name": "LEONARDO - SOCIETA' PER AZIONI",
    "type": "complete",
-   "started": "2026-12-29T01:14Z"
-  },
-  {
-   "symbol": "SHB-A.ST",
-   "name": "Handelsbanken",
-   "type": "rapide",
    "started": "2026-12-29T01:14Z"
   },
   {
@@ -953,11 +947,11 @@
  },
  "realise": {
   "complete": 43,
-  "rapide": 237
+  "rapide": 238
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.7
+  "rapide": 10.9
  },
  "projection_objectif": {
   "complete": "2027-01-03",
@@ -1107,9 +1101,9 @@
   {
    "date": "2026-12-29",
    "complete": 0,
-   "rapide": 3,
+   "rapide": 4,
    "cumul_complete": 43,
-   "cumul_rapide": 237
+   "cumul_rapide": 238
   }
  ],
  "secteurs": {
@@ -1134,7 +1128,7 @@
    "complete_fait": 3
   },
   "finance": {
-   "fait": 51,
+   "fait": 52,
    "todo": 193,
    "complete_fait": 9
   },
@@ -2730,7 +2724,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 223,
+  "pas encore contrôlée": 224,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3843,6 +3837,11 @@
   },
   {
    "symbole": "HEI",
+   "date": "2026-12-29",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SHB-A.ST",
    "date": "2026-12-29",
    "type": "rapide"
   },
