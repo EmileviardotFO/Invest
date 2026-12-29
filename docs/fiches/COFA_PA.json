@@ -7,7 +7,7 @@
  "verdict": "à surveiller — assureur-crédit, l'un des trois mondiaux avec Allianz Trade et Atradius, bien capitalisé (solvabilité ≈ 197 % fin 2025, au-dessus de la cible de 155-175 %) et très distributeur (1,25 € pour 2025, 84 % du bénéfice). Le bénéfice baisse (155,5 M€ sur neuf mois 2026, −12 %) : la sinistralité se normalise et les coûts montent (ratio de coûts net 34,7 %, +2,4 points). À 16,66 € (2026-12-24) : PER 12,3 sur douze mois, rendement du dividende 7,5 %, cours ≈ 1,1 fois les fonds propres, contre 16,8 et 2,2 en médiane du maillon, pour une rentabilité des fonds propres tangibles de 10,7 % contre 15,1 %.",
  "eliminatoires": "Aucun critère déclenché. Solvabilité ≈ 197 % (estimation préliminaire au 2025-12-31). Actionnaire de référence : Arch Capital Group (≈ 30 %, depuis 2022, à vérifier). Identité : Coface SA, Bois-Colombes, LEI 96950025N07LTJYFSN57, Euronext Paris : COFA. Pas une petite capitalisation (≈ 2,5 Md€, 2,7 Md$).",
  "structurel": "Mixte. Le bénéfice recule depuis deux ans (222,0 M€ en 2025, −15 % ; −12 % sur neuf mois 2026) parce que la sinistralité revient vers sa moyenne après des années exceptionnelles et que les coûts augmentent ; c'est un retour à la normale du cycle du crédit, pas une perte de position. Le cours, lui, reste proche de son plus haut de 52 semaines (17,49 €).",
- "these": "Coface assure les créances commerciales des entreprises et vend de l'information (166,2 M€ en 2025, +7,8 %). Ratio combiné net de 72,4 % sur neuf mois 2026 : métier très rentable tant que les défaillances restent contenues. Le titre se paie 12 fois le bénéfice et rend 7,5 % en dividende ; le risque est une récession qui ferait bondir les sinistres.",
+ "these": "Coface assure les créances commerciales des entreprises et vend des services hors assurance (affacturage, information, recouvrement : 166,2 M€ en 2025, +7,8 % à change et périmètre constants ; information seule 80,0 M€, +16,2 %). Ratio combiné net de 72,4 % sur neuf mois 2026 : métier très rentable tant que les défaillances restent contenues. Le titre se paie 12 fois le bénéfice et rend 7,5 % en dividende ; le risque est une récession qui ferait bondir les sinistres.",
  "histoire": "Créée en 1946 pour assurer le crédit à l'exportation français ; filiale de Natixis jusqu'en 2022, cotée en 2014 ; Arch Capital Group rachète la participation de Natixis (≈ 29,9 %) en 2022. Plan stratégique « Power the Core » (2024-2027). Directeur général : Xavier Durand (à vérifier).",
  "piliers": [
   {
@@ -45,7 +45,7 @@
    "conf": "moyenne",
    "pour": [
     "Polices annuelles renouvelées, chiffre d'affaires stable (1 847 M€ en 2025, +1,3 % à périmètre constant)",
-    "Services d'information en croissance (+7,8 %)"
+    "Services d'information en croissance (80,0 M€ en 2025, +16,2 % à change constant ; ensemble des activités hors assurance 166,2 M€, +7,8 %)"
    ],
    "contre": [
     "Bénéfice cyclique, lié aux défaillances d'entreprises",
@@ -252,5 +252,26 @@
   "p": 60,
   "v": 70,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "these",
+    "avant": "vend de l'information (166,2 M€ en 2025, +7,8 %)",
+    "apres": "166,2 M€ (+7,8 %) = activités hors assurance (affacturage 71,9 + information 80,0 + recouvrement 14,3) ; information seule 80,0 M€, +16,2 %",
+    "source": "Coface, communiqué des résultats 2025 du 2026-02-19 (tableau du chiffre d'affaires)",
+    "type": "chiffre"
+   },
+   {
+    "champ": "piliers[05].pour",
+    "avant": "Services d'information en croissance (+7,8 %)",
+    "apres": "+16,2 % à change constant (80,0 M€) ; +7,8 % est la croissance de l'ensemble hors assurance",
+    "source": "Coface, communiqué des résultats 2025 du 2026-02-19 (tableau du chiffre d'affaires)",
+    "type": "chiffre"
+   }
+  ],
+  "note": "Relu sur coface.com : communiqué 2025 (2026-02-19) — chiffre d'affaires 1 847,3 M€ (+1,3 % constant), produits d'assurance 1 498,7 M€, résultat net 222,0 M€ (−15,0 %), BPA 1,49 €, ratio combiné net 73,1 %, solvabilité ≈ 197 % (cible 155-175 %), dividende 1,25 € (84 %), fonds propres part du groupe 2 213,0 M€ ; communiqué des neuf mois 2026 (2026-11-02) — 1 413,3 M€ (+1,7 %), résultat net 155,5 M€ dont 47,7 au T3, sinistralité nette 37,7 % (−1,9 pt), coûts nets 34,7 % (+2,4 pts), ratio combiné 72,4 %, RoATE 10,7 % ; Xavier Durand confirmé directeur général. Calculs refaits : résultat douze mois 201,2 M€, BPA 1,35 €, PER 12,3, cours / fonds propres 2 482 / 2 213 = 1,12, rendement 7,5 %, espérance −2,5 % : exacts. Nombre d'actions (≈ 149 M) confirmé seulement par déduction (222,0 / 1,49) : le nombre hors autocontrôle n'a pas été lu. Seule erreur : 166,2 M€ et +7,8 % attribués à l'information alors qu'ils couvrent toutes les activités hors assurance ; sans effet sur les notes. Non relus : part d'Arch Capital, notations, solvabilité au 2026-09-30."
  }
 }
