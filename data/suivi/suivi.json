@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-29 05:16 UTC",
+ "genere": "2026-12-29 05:17 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1651,
   "todo": 1360,
-  "en_cours": 1,
-  "fait": 290,
+  "en_cours": 0,
+  "fait": 291,
   "maj_file": "2026-12-28"
  },
- "en_cours": [
-  {
-   "symbol": "BRAV.ST",
-   "name": "Bravida",
-   "type": "rapide",
-   "started": "2026-12-29T04:52Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-30 01:13",
@@ -935,11 +928,11 @@
  },
  "realise": {
   "complete": 45,
-  "rapide": 245
+  "rapide": 246
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.9
+  "rapide": 12.0
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1089,9 +1082,9 @@
   {
    "date": "2026-12-29",
    "complete": 2,
-   "rapide": 11,
+   "rapide": 12,
    "cumul_complete": 45,
-   "cumul_rapide": 245
+   "cumul_rapide": 246
   }
  ],
  "secteurs": {
@@ -1106,7 +1099,7 @@
    "complete_fait": 2
   },
   "electrification": {
-   "fait": 55,
+   "fait": 56,
    "todo": 193,
    "complete_fait": 5
   },
@@ -2712,7 +2705,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 231,
+  "pas encore contrôlée": 232,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3810,6 +3803,11 @@
   },
   {
    "symbole": "AUTO.OL",
+   "date": "2026-12-29",
+   "type": "rapide"
+  },
+  {
+   "symbole": "BRAV.ST",
    "date": "2026-12-29",
    "type": "rapide"
   },
