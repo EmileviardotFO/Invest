@@ -4,8 +4,8 @@
  "file": {
   "total": 1651,
   "todo": 1367,
-  "en_cours": 2,
-  "fait": 282,
+  "en_cours": 1,
+  "fait": 283,
   "maj_file": "2026-12-28"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "LDO.MI",
    "name": "LEONARDO - SOCIETA' PER AZIONI",
    "type": "complete",
-   "started": "2026-12-29T01:14Z"
-  },
-  {
-   "symbol": "NCC-B.ST",
-   "name": "NCC",
-   "type": "rapide",
    "started": "2026-12-29T01:14Z"
   }
  ],
@@ -941,11 +935,11 @@
  },
  "realise": {
   "complete": 43,
-  "rapide": 239
+  "rapide": 240
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 11.0
+  "rapide": 11.1
  },
  "projection_objectif": {
   "complete": "2027-01-03",
@@ -1095,9 +1089,9 @@
   {
    "date": "2026-12-29",
    "complete": 0,
-   "rapide": 5,
+   "rapide": 6,
    "cumul_complete": 43,
-   "cumul_rapide": 239
+   "cumul_rapide": 240
   }
  ],
  "secteurs": {
@@ -1112,7 +1106,7 @@
    "complete_fait": 1
   },
   "electrification": {
-   "fait": 52,
+   "fait": 53,
    "todo": 196,
    "complete_fait": 5
   },
@@ -2718,7 +2712,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 225,
+  "pas encore contrôlée": 226,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3836,6 +3830,11 @@
   },
   {
    "symbole": "MICC.AS",
+   "date": "2026-12-29",
+   "type": "rapide"
+  },
+  {
+   "symbole": "NCC-B.ST",
    "date": "2026-12-29",
    "type": "rapide"
   },
