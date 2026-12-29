@@ -114,7 +114,7 @@
   [
    "Dette nette",
    "3 264 M€ au 2026-06-30",
-   "Passifs financiers 3 845 − trésorerie 577 − autres actifs financiers courants 3 (rapport semestriel 2026). Loyers IFRS 16 (226 M€) vraisemblablement inclus dans les passifs financiers : à vérifier. 2 967 M€ fin 2025. Pic saisonnier de besoin en fonds de roulement en juin : la dette de fin d'année est en principe plus basse. L'étage 1 (« dette introuvable », trésorerie nette 441 M€) est faux."
+   "Passifs financiers 3 845 − trésorerie 577 − autres actifs financiers courants 3 (rapport semestriel 2026). Loyers IFRS 16 (226 M€) inclus dans les passifs financiers (confirmé au contrôle du 2026-12-29, 6-K du 2026-07-30). 2 967 M€ fin 2025. Pic saisonnier de besoin en fonds de roulement en juin : la dette de fin d'année est en principe plus basse. L'étage 1 (« dette introuvable », trésorerie nette 441 M€) est faux."
   ],
   [
    "Valeur d'entreprise",
@@ -331,5 +331,19 @@
   "p": 60,
   "v": 50,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "ok",
+  "ecarts": [
+   {
+    "champ": "calculs.Dette nette",
+    "avant": "Loyers IFRS 16 (226 M€) vraisemblablement inclus dans les passifs financiers : à vérifier",
+    "apres": "Loyers IFRS 16 (226 M€) inclus dans les passifs financiers (confirmé)",
+    "source": "TMICC, résultats semestriels 2026, 6-K du 2026-07-30 (sec.gov), tableau de la dette nette",
+    "type": "source"
+   }
+  ],
+  "note": "Identité vérifiée : The Magnum Ice Cream Company N.V., société néerlandaise issue de la scission d'Unilever (2025-12-06), cotation principale Euronext Amsterdam (MICC), aussi Londres et New York ; déposant SEC (CIK 2071668, 6-K et 20-F). Relu à la source : résultats annuels 2025 (2026-02-12) — chiffre d'affaires 7 910 M€ (−0,5 %, organique +4,2 % dont volume +1,5 % et prix +2,6 %), résultat d'exploitation 599 M€, EBIT ajusté 917 M€ (11,6 %), EBITDA ajusté 1 255 M€ (15,9 %), résultat net part du groupe 293 M€, BPA dilué 0,48 € (ajusté 0,93 €), cash-flow libre 38 M€, dette nette 2 967 M€, 564 M€ de sorties liées à la scission ; 6-K semestriel du 2026-07-30 (sec.gov) — chiffre d'affaires 4 691 M€ (4 503), organique +4,7 % (volume +2,5 %, prix +2,2 %), résultat d'exploitation 587 M€ (569), EBIT ajusté 716 M€ (666), EBITDA ajusté 880 M€ (853), BPA 0,56 € (ajusté dilué 0,72 €), cash-flow libre 273 M€ (138), dette nette 3 264 M€ = 3 845 − 577 − 3, moyenne pondérée 612 M d'actions (617 M diluées), nombre d'actions inchangé depuis fin 2025 : tous confirmés. Les loyers (226 M€) sont bien dans les passifs financiers : point « à vérifier » levé. Calculs refaits : capitalisation 11 639 M€, VE 14 903 M€, VE / EBIT 15,4 (ajusté) et 24,2 (comptable), VE / EBITDA 11,6, dette nette / EBITDA 2,5 : exacts. Non relu : page de garde du 20-F (612 259 739 actions, cohérent avec la moyenne de 612 M), point du 3e trimestre 2026, registre AFM (Unilever 19,85 %). Le PER de douze mois (≈ 21,2) reste une estimation, dite comme telle."
  }
 }

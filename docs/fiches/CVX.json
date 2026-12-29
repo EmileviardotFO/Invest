@@ -244,7 +244,7 @@
   [
    "Actions",
    "1 951 M",
-   "Au 2026-09-30, hors 14 M détenues par la fiducie des avantages du personnel (communiqué du T3 2026). Page de garde du 10-K 2025 : 1 995,4 M au 2026-02-06 ; page de garde du 10-Q du T3 2026 non relue (EDGAR inaccessible pendant la passe). Étage 1 : 412 208 / 209,73 = 1 965 M (page de garde, fiducie probablement comprise)."
+   "Au 2026-09-30, hors 14 M détenues par la fiducie des avantages du personnel (communiqué du T3 2026). Page de garde du 10-K 2025 : 1 995,4 M au 2026-02-06 ; page de garde du 10-Q du T3 2026 relue au contrôle du 2026-12-29 : 1 965 421 686 actions au 2026-09-30, fiducie comprise (1 951 + 14). Étage 1 : 412 208 / 209,73 = 1 965 M (page de garde) ; sur cette base la capitalisation serait de 412,2 Md$ (+0,7 %)."
   ],
   [
    "Capitalisation",
@@ -324,7 +324,7 @@
   [
    "ROIC moins coût du capital",
    "+4,3 points sur douze mois ; ≈ −2,4 points en 2025",
-   "ROIC = 40 216 × (1 − 29,5 %, taux d'impôt de douze mois) / (186 450 de capitaux propres fin 2025 + 5 726 de minoritaires + 20 730 de dette nette) = 13,3 % ; moins 9 % (grande valeur). Rentabilité des capitaux employés publiée : 6,6 % en 2025, 10,1 % en 2024, 14,5 % sur neuf mois 2026."
+   "ROIC = 40 216 × (1 − 29,5 %, taux d'impôt de douze mois) / (186 450 de capitaux propres fin 2025 + 5 726 de minoritaires + 20 730 de dette nette) = 13,3 % ; moins 9 % (grande valeur). Rentabilité des capitaux employés publiée : 6,6 % en 2025, 10,1 % en 2024, 14,5 % sur neuf mois 2026. Contrôle du 2026-12-29 : avec les capitaux propres au 2026-09-30 (194 327 + 5 650 de minoritaires, communiqué du T3 2026), le ROIC ressort à 12,8 % (+3,8 points)."
   ],
   [
    "Production",
@@ -576,8 +576,6 @@
   ]
  ],
  "averifier": [
-  "Page de garde du 10-Q du T3 2026 (nombre d'actions au 2026-10) : EDGAR inaccessible pendant la passe ; retenu 1 951 M du communiqué",
-  "Capitaux propres au 2026-09-30 (ROIC calculé sur ceux de fin 2025)",
   "Marge de raffinage par baril et taux d'utilisation des raffineries en 2026",
   "Intensité carbone de la production (objectif de 24 kg CO₂e par bep en 2028 : rapport climat non relu)",
   "Taux de renouvellement des réserves hors acquisitions et sur trois ans",
@@ -612,5 +610,11 @@
   "p": 50,
   "v": 50,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "ok",
+  "ecarts": [],
+  "note": "Relu à la source le 2026-12-29 : communiqué du T3 2026 (pièce 99.1 du 8-K, sec.gov), communiqué du T4 2025 (Business Wire), pages de garde du 10-Q du T3 2026 et du 10-K 2025 (sec.gov). Confirmés sans écart : résultat net 2025 12 299 M$ (6,63 $), neuf mois 2026 24 206 M$ (12,26 $) contre 9 529 ; ajusté 13 521 / 25 131 M$ ; ventes 184 432 / 179 992 / 138 645 ; résultat avant impôt, intérêts et amortissements ; aval 3 022 (2025), 8 982 contre 2 199 ; production 3 723 (2025), 3 970 sur neuf mois, 3 980 au T3 ; flux d'exploitation, investissements, cash-flow libre (16 592 ; 28 549 contre 11 067) ; dividendes et rachats ; dette 33 534, trésorerie 12 804, dette nette 20 730 (9,6 %) ; 1 951 M d'actions hors fiducie ; réserves 10 591 Mbep, renouvellement 158 %, aucune réserve au Venezuela ; ROCE ; éléments exceptionnels et effets de calendrier ; dividende 1,78 $ (39e hausse) ; siège à Houston, Delaware. Prévision EIA (Brent 85 $ en 2027) confirmée par le titre d'Oil & Gas Journal. Calculs refaits par script : capitalisation, VE, résultat et BPA de douze mois, PER (15,4 ; 14,7 ; 31,6), EBIT 40 216, EBITDA 64 262, VE / EBITDA 6,7, cash-flow libre 8,3 %, dette nette / EBITDA 0,32, normalisation (12 083 M$, PER 34,0), scénarios, espérance et asymétrie : tous exacts. Compléments apportés (pas des erreurs) : nombre d'actions de la page de garde (1 965,4 M, fiducie comprise ; la fiche garde 1 951 M, base du BPA de la société, écart 0,7 %) ; ROIC recalculé avec les capitaux propres du 2026-09-30 : 12,8 % au lieu de 13,3 % (écart de 4 %, base mixte déclarée, chiffre de tête laissé). Étage 1 : dette (40 772) et trésorerie (4 008) de fin 2025 au lieu de 33 534 et 12 804 ; chiffre d'affaires = produits totaux. Non relu : corps du 10-K 2025 (aval 2023-2024, loyers 5 985, 34 procès climatiques, Plaquemines, note 29 sur Hess, capital employé), journée investisseurs du 2025-11-12 et document de sensibilités du 2026-04-09 (600 M$ par dollar), Brent moyens, presse de 2026 (Ormuz, Venezuela, Ouest-Qournah 2), multiples d'ExxonMobil. Jugements signalés : la normalisation retranche 600 M$ par dollar de Brent sans retraiter le gaz ni les effets de calendrier (−2,98 Md$) : la borne haute du PER de cycle (34) est prudente ; la file dit « n° 1 du maillon par capitalisation » alors qu'ExxonMobil est plus grand."
  }
 }

@@ -139,7 +139,7 @@
   [
    "Pourquoi le PER du radar est 36,4",
    "PER COMPTABLE 2025 au prix d'offre",
-   "Étage 1 : 4,98 £ / (115 M£ / 842,3 M = 13,65 p). Avec le BPA publié 2025 de 13,8 p : 36,1. Le nombre d'actions surestimé (842 contre 817 M) joue peu (≈ 3 %) ; l'écart avec l'ajusté vient des 34,4 M£ d'éléments ajustés (dont 25,6 M£ de transformation). Résultat net ESEF 115 M£ contre 116,9 M£ dans le communiqué : à vérifier (minoritaires ou dividende des actions de préférence ?)."
+   "Étage 1 : 4,98 £ / (115 M£ / 842,3 M = 13,65 p). Avec le BPA publié 2025 de 13,8 p : 36,1. Le nombre d'actions surestimé (842 contre 817 M) joue peu (≈ 3 %) ; l'écart avec l'ajusté vient des 34,4 M£ d'éléments ajustés (dont 25,6 M£ de transformation). Résultat net ESEF 115 M£ = part du groupe (115,4 M£) ; les 116,9 M£ du communiqué comprennent 1,5 M£ de minoritaires (relu le 2026-12-29)."
   ],
   [
    "BPA",
@@ -370,7 +370,7 @@
   ]
  ],
  "averifier": [
-  "Résultat net ESEF de 115 M£ contre 116,9 M£ dans le communiqué 2025 (part des minoritaires ou des actions de préférence ?)",
+  "Point levé le 2026-12-29 : résultat net 2025 de 116,9 M£, dont 115,4 M£ part du groupe et 1,5 M£ de minoritaires (l'étage 1 lit la part du groupe)",
   "Détail des votes du 2026-09-03 (taux d'approbation)",
   "Liste des juridictions de concurrence et d'investissement étranger (annexe 1 de l'annonce Rule 2.7, non relue en entier)",
   "Carnet de commandes en valeur et part de la Chine dans les ventes (non trouvées)",
@@ -396,5 +396,11 @@
   "p": 20,
   "v": 30,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "ok",
+  "ecarts": [],
+  "note": "Relu à la source : communiqué des résultats annuels 2025 (PDF media.rotork.com, 2026-03-10), annonce « Offer Update — Satisfaction of Regulatory Conditions » (RNS du 2026-12-08, copie Halifax), annonce de l'offre d'ABB (résumé Investegate de l'annonce Rule 2.7). Confirmés sans écart : ventes 2025 777,3 M£ ; commandes 782,6 M£ ; résultat ajusté 191,5 M£ (24,6 %), comptable 157,1 M£ ; avant impôt 157,9 M£ ; résultat net 116,9 M£ ; BPA 13,8 p / 17,0 p ; cash-flow libre 106,8 M£ ; trésorerie nette 65,3 M£ (110,0 − 22,0 − 22,7) ; dividende 8,30 p ; ROCE 38,4 % ; fonds propres 584,4 M£ ; 828,8 M d'actions fin 2025 ; éléments ajustés 34,4 M£ dont 25,6 M£ de transformation ; service 24 % ; pétrole et gaz 351,2 M£ (45 %). Offre : 506 p = 503 p en numéraire + 3 p de dividende autorisé, prime de 73,0 % sur le cours du 2026-07-15, fonds propres ≈ 4 136 M£. Calendrier du 2026-12-08 exact : homologation 2027-01-28, dernier jour de cotation 2027-01-29, effet 2027-02-01, radiation 2027-02-02, paiement au plus tard 2027-02-15, date limite 2027-07-16. Calculs refaits (capitalisation 4 074 M£, VE 4 049 M£, PER 28,8 / 29,3 / 36,1, VE/EBIT 21,0 / 24,6, écart à l'offre 0,88 %, rendement du cash-flow libre 2,6 %) : exacts. Point à vérifier levé (pas une erreur) : l'écart entre 115 M£ (ESEF) et 116,9 M£ vient de 1,5 M£ de minoritaires ; moyenne pondérée 2025 publiée : 835,8 M d'actions (la fiche l'estimait à ≈ 835 M). Non relu : semestriels 2026 (82,2 M£ ajusté, 72,0 M£ comptable, trésorerie nette 25,3 M£, 817,1 M d'actions), annexes de l'annonce Rule 2.7 (valeur d'entreprise, engagements irrévocables), vote du 2026-09-03."
  }
 }
