@@ -9,18 +9,18 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-29 05:17 UTC.
+Généré le 2026-12-29 07:42 UTC.
 
 Brief du double contrôle (relecture indépendante, à la source, des analyses de la semaine ; tous les dimanches à 07 h 23 depuis le 14/12/2026, quotidien avant).
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 232
-- corrigé : 41
-- ok : 20
+- pas encore contrôlée : 179
+- corrigé : 65
+- ok : 49
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-25**. Fiches pas encore contrôlées : **232** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-25**. Fiches pas encore contrôlées : **179** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -145,8 +145,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 
 ## À contrôler au prochain passage
 
-- ABBN.SW — complète, analyse du 2026-12-06
-- ENR.DE — complète, analyse du 2026-12-06
 - ETN — complète, analyse du 2026-12-06
 - GEV — complète, analyse du 2026-12-06
 - LR.PA — complète, analyse du 2026-12-06
@@ -326,55 +324,4 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - QLT.L — rapide, analyse du 2026-12-23
 - RLIA.MC — rapide, analyse du 2026-12-23
 - SVS.L — rapide, analyse du 2026-12-23
-- CKN.L — rapide, analyse du 2026-12-26
-- CVX — complète, analyse du 2026-12-26
-- CWCO — rapide, analyse du 2026-12-26
-- ECG — rapide, analyse du 2026-12-26
-- GE — complète, analyse du 2026-12-26
-- HSX.L — rapide, analyse du 2026-12-26
-- KBC.BR — rapide, analyse du 2026-12-26
-- MTRS.ST — rapide, analyse du 2026-12-26
-- PEAB-B.ST — rapide, analyse du 2026-12-26
-- ROR.L — rapide, analyse du 2026-12-26
-- UQA.VI — rapide, analyse du 2026-12-26
-- VEI.OL — rapide, analyse du 2026-12-26
-- AALB.AS — rapide, analyse du 2026-12-27
-- BAMNB.AS — rapide, analyse du 2026-12-27
-- CRL.MI — rapide, analyse du 2026-12-27
-- DANSKE.CO — rapide, analyse du 2026-12-27
-- EBS.VI — complète, analyse du 2026-12-27
-- JYSK.CO — rapide, analyse du 2026-12-27
-- OEM-B.ST — rapide, analyse du 2026-12-27
-- OLED — complète, analyse du 2026-12-27
-- RF.PA — rapide, analyse du 2026-12-27
-- SECT-B.ST — rapide, analyse du 2026-12-27
-- SECZ — mise à jour, analyse du 2026-12-27
-- VLK.AS — rapide, analyse du 2026-12-27
-- XYZ — rapide, analyse du 2026-12-27
-- ZIG.L — rapide, analyse du 2026-12-27
-- ACA.PA — rapide, analyse du 2026-12-28
-- BOY.L — rapide, analyse du 2026-12-28
-- COFA.PA — rapide, analyse du 2026-12-28
-- COST.L — rapide, analyse du 2026-12-28
-- CVE — rapide, analyse du 2026-12-28
-- SBMO.AS — complète, analyse du 2026-12-28
-- SCYR.MC — rapide, analyse du 2026-12-28
-- SEB-A.ST — rapide, analyse du 2026-12-28
-- TER — complète, analyse du 2026-12-28
-- TTWO — rapide, analyse du 2026-12-28
-- VRSN — rapide, analyse du 2026-12-28
-- AUTO.OL — rapide, analyse du 2026-12-29
-- BRAV.ST — rapide, analyse du 2026-12-29
-- GEST.MC — rapide, analyse du 2026-12-29
-- HEI — rapide, analyse du 2026-12-29
-- KINV-B.ST — rapide, analyse du 2026-12-29
-- LDO.MI — complète, analyse du 2026-12-29
-- MICC.AS — rapide, analyse du 2026-12-29
-- MKS.L — complète, analyse du 2026-12-29
-- NCC-B.ST — rapide, analyse du 2026-12-29
-- PAGE.L — rapide, analyse du 2026-12-29
-- SHB-A.ST — rapide, analyse du 2026-12-29
-- SWED-A.ST — rapide, analyse du 2026-12-29
-- TKO.PA — rapide, analyse du 2026-12-29
-- VSVS.L — rapide, analyse du 2026-12-29
 
