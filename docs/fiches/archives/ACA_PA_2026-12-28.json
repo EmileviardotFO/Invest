@@ -127,7 +127,7 @@
   [
    "PER",
    "7,6",
-   "15,72 / 2,07. Le rapport capitalisation / résultat net (7 074 + 5 718 − 5 662 = 7 130 M€) donne 6,7 mais ignore les coupons des titres super-subordonnés."
+   "15,72 / 2,07. Le rapport capitalisation / résultat net (7 074 + 5 718 − 6 050 = 6 742 M€, sur la même base non retraitée que les BPA) donne 7,1 mais ignore les coupons des titres super-subordonnés."
   ],
   [
    "Chiffre d'affaires de l'étage 1",
@@ -346,7 +346,7 @@
  ],
  "averifier": [
   "Part exacte détenue par SAS Rue La Boétie et mécanismes internes au Groupe (document d'enregistrement universel 2025)",
-  "Résultat net des neuf mois 2025 : 5 662 M€ dans le tableau du communiqué, 6 050 M€ ailleurs dans le même texte (retraitement Banco BPM ?) ; le BPA publié a été retenu",
+  "Résultat net des neuf mois 2025 : 5 662 M€ en comparatif (retraité) dans le tableau du communiqué, 6 050 M€ dans le tableau des données par action (base du BPA de 1,88 € : 7 074 − 1 025 du 4e trimestre = 6 049) ; nature exacte du retraitement à lire au rapport financier",
   "Effet de la fusion italienne sur le CET1 de S.A.",
   "Surtaxe française sur les grandes entreprises en 2026",
   "Date d'introduction en Bourse et dirigeants actuels",
@@ -370,5 +370,19 @@
   "p": 60,
   "v": 80,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs › PER (contrôle par le résultat net de douze mois)",
+    "avant": "7 074 + 5 718 − 5 662 = 7 130 M€, soit 6,7 fois",
+    "apres": "7 074 + 5 718 − 6 050 = 6 742 M€, soit 7,1 fois (47 553 / 6 742)",
+    "source": "Crédit Agricole S.A., communiqué des résultats du 3e trimestre et des neuf mois 2026 (2026-10-30, mfn.se), tableau des données par action",
+    "type": "calcul"
+   }
+  ],
+  "note": "Relu au communiqué du 2026-10-30 (mfn.se) et à celui du 2026-02-04 (mfn.se) : produit net bancaire 28 079 M€ (2025) et 21 449 M€ (neuf mois 2026), charges 11 779 M€, coefficient 54,9 %, résultat net 7 074 M€ (2025), 5 718 M€ (neuf mois), 1 991 M€ (3e trimestre), BPA 2,18 / 1,77 / 1,88 / 0,62 €, 3 025 M d'actions en fin de période, actif net 24,6 € et tangible 17,7 € par action (53 671 M€), CET1 11,2 % (S.A.) contre 8,8 % exigés, 17,3 % (Groupe) contre 10,4 %, 244 points de base au seuil de distribution, rentabilité tangible 14,2 %, coût du risque 39 points de base et 1 598 M€, liquidité 141 %, dividende 1,13 € : tous exacts. Calculs refaits (capitalisation 47 553 M€, PER 7,6, 0,89 fois l'actif net tangible, rendement 7,2 %, scénarios) : exacts. Seul écart : le contrôle du PER par le résultat net mélangeait le comparatif retraité des neuf mois 2025 (5 662 M€) avec des chiffres non retraités ; sur une base homogène il donne 7,1 et non 6,7. Le PER retenu (7,6 sur BPA) et le verdict ne changent pas. Non relu : plan ACT 2028, proposition de fusion Banco BPM (presse), part de SAS Rue La Boétie. Étage 1 : chiffre d'affaires lu sur le revenu d'assurance et nombre d'actions trop élevé de 7 %, déjà signalés dans la fiche."
  }
 }

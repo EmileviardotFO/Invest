@@ -9,7 +9,7 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-29 05:17 UTC.
+Généré le 2026-12-29 07:44 UTC.
 
 **File** : 1360 à faire · 0 en cours · 291 faites (file mise à jour le 2026-12-28).
 
@@ -18,7 +18,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 30/12/2026
 
 ### Passe de 01:13
-- **Complète** : CENOVUS ENERGY INC. (CVE) — exploration-production · États-Unis · source promotion
+- **Complète** : CENOVUS ENERGY INC. (CVE) — exploration-production · Canada · source promotion
 - Rapide : BORREGAARD ASA (BRG.OL) — chimie · Norvège · source radar · petite capitalisation
 - Rapide : A2A ENERGIA S.P.A. (A2A.MI) — electricite · Italie · source radar
 - Rapide : HELIOS TOWERS PLC (HTWS.L) — telecoms · Royaume-Uni · source radar · petite capitalisation

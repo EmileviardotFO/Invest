@@ -221,7 +221,7 @@
   [
    "Actions",
    "2 041,4 M (moyenne pondérée de base 2025-26) ; 2 115,3 M diluées",
-   "Rapport annuel 2026, p. 22. Nombre émis au 2026-03-28 non relevé (à vérifier). L'étage 1 retient 2 108,9 M."
+   "Rapport annuel 2026, p. 22. Actions émises : 2 066,4 M fin mai 2026, aucune en autocontrôle (annonce « Total Voting Rights », relue au contrôle du 2026-12-29) ; sur cette base la capitalisation serait de 8 865 M£ (+1,2 %), le VE / résultat d'exploitation ajusté de 10,8 et le rendement du cash-flow libre de 4,8 % : écart sous la tolérance, calculs laissés sur la moyenne pondérée. L'étage 1 retient 2 108,9 M."
   ],
   [
    "Capitalisation",
@@ -311,7 +311,7 @@
   [
    "Ventes par activité 2025-26",
    "Alimentation 56,0 % ; mode-maison 22,5 % ; international ≈ 3,1 % ; Ocado Retail ≈ 18,4 %",
-   "9 719,3 / 17 371,5 ; 3 915,5 / 17 371,5 ; international ≈ 543 M£ (39,1 M£ de résultat / 7,2 % de marge) ; Ocado ≈ 3 193,6 M£ par différence (notre calcul, à vérifier dans le rapport)."
+   "9 719,3 / 17 371,5 ; 3 915,5 / 17 371,5 ; international 543,3 M£ ; Ocado Retail 3 193,4 M£ (51 semaines consolidées ; 3 252,2 M£ sur 52 semaines) : lus au rapport annuel 2026 (contrôle du 2026-12-29)."
   ],
   [
    "Croissance 2024-25",
@@ -454,7 +454,7 @@
   ]
  ],
  "averifier": [
-  "Nombre d'actions émises et actions détenues par les fiducies au 2026-03-28",
+  "Actions détenues par les fiducies de salariés (écart entre 2 066,4 M émises et 2 041,4 M en moyenne pondérée)",
   "Valeur de la part des minoritaires d'Ocado Retail à ajouter à la valeur d'entreprise",
   "Définition exacte du « free cash flow from operations » (loyers, intérêts, impôts)",
   "Effet de la cyberattaque sur les ventes : 310,0 M£ (annuel) ou 324,2 M£ (semestriel)",
@@ -462,7 +462,6 @@
   "Plafond et solde de l'assurance cyber",
   "Nom de l'auditeur",
   "Disponibilité Trade Republic",
-  "Ventes exactes de l'international et d'Ocado Retail en 2025-26 (calculées par différence)",
   "Rendement des capitaux employés recalculé par nous (base de la société reprise)",
   "Dépenses informatiques et cybersécurité depuis l'attaque",
   "Positions courtes et révisions des analystes"
@@ -490,5 +489,26 @@
   "p": 65,
   "v": 70,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs / Actions",
+    "avant": "Nombre émis au 2026-03-28 non relevé (à vérifier)",
+    "apres": "2 066,4 M d'actions émises fin mai 2026, aucune en autocontrôle ; capitalisation +1,2 % sur cette base (8 865 M£), multiples laissés",
+    "source": "Marks and Spencer, annonce « Issue of Shares and Total Voting Rights » (mai 2026, Investegate) ; 2 057,1 M au 2026-01-02",
+    "type": "chiffre"
+   },
+   {
+    "champ": "calculs / Ventes par activité 2025-26",
+    "avant": "international ≈ 543 M£, Ocado ≈ 3 193,6 M£ par différence (à vérifier)",
+    "apres": "international 543,3 M£, Ocado Retail 3 193,4 M£ (51 semaines consolidées)",
+    "source": "Marks and Spencer, rapport annuel et états financiers 2026",
+    "type": "chiffre"
+   }
+  ],
+  "note": "Relu à la source le 2026-12-29 : communiqué annuel 2025-26 (corporate.marksandspencer.com) — chiffre d'affaires 17 273,6, ventes 17 371,5 (14 178,1 hors Ocado), résultat d'exploitation ajusté 818,4, comptable 536,7, bénéfice ajusté 671,4 (881,1 retraité un an plus tôt), éléments d'ajustement 292,1 dont 131,3 de cyberattaque, 100,0 d'assurance, bénéfice avant impôt 364,6, résultat net 236,2 dont −23,2 aux minoritaires (part du groupe 259,4 = étage 1), BPA 23,8 p et 12,7 p, dividende 4,2 p, cash-flow libre d'exploitation 131,3, dette nette 2 411,8, trésorerie nette hors loyers 338,2, ROCE ajusté 12,7 % : exacts. Rapport annuel 2026 : moyennes pondérées 2 041,4 M et 2 115,3 M, loyers 2 750,0, liquidités 997,2, obligations 579,4, emprunts Ocado Retail 90,0, cash-flow libre −8,1, ventes par activité : exacts. Premier semestre 2026-27 (comptes rendus AJ Bell et Stockopedia du 2026-11-04 ; le communiqué lui-même n'a pas pu être ouvert) : ventes 9 255,0, chiffre d'affaires 9,17 Md£, résultat d'exploitation ajusté 486,5 (251,4), bénéfice ajusté 403,2 (184,1), comptable 355,1 (3,4), BPA ajusté 14,8 p (6,6 p), dividende 1,4 p payé le 2027-01-08, dette nette 2 466,7, trésorerie nette hors loyers 374,7, marges 5,6 % et 7,5 % : exacts. Journée investisseurs (AJ Bell) : dividende 2026-27 doublé à 8,4 p, objectifs : exacts. Calculs refaits par script (capitalisation, BPA glissant 32,0 p, PER 13,4 / 17,0 / 33,8, résultat d'exploitation glissant 1 053,5, VE 11 224, VE / EBIT 10,7, dette nette / EBITDA 1,4, cash-flow libre 426,5 et 4,9 %, coût de la cyberattaque 341, hypothèse 905 M£, scénarios, dilution) : tous retrouvés. Étage 1 : VE / EBIT 15,0 (EBIT comptable 2025-26, dette non trouvée donc ni obligations ni 2 750 M£ de loyers) et rendement du cash-flow libre 6,6 % (avant loyers) : écarts expliqués par les bases ; médianes du maillon régénérées depuis (23,7 et 11,4 au lieu de 23,8 et 11,5). Promotion conforme par la règle de repli (72 / 70 en passe rapide, un seul comparable analysé, Target) ; la complète (70 / 70) la respecte encore, à la limite pour la qualité. Jugements signalés, non réécrits : (1) l'hypothèse centrale de 905 M£ de bénéfice ajusté 2026-27 est sous le consensus (≈ 941 M£ selon ESM Magazine, 2026-11-04) alors que la société vise un résultat conforme aux attentes : le scénario « favorable » (au-dessus de 905 M£) est en réalité le scénario attendu par le marché ; (2) la fiche ne cite pas ce consensus ; (3) les minoritaires d'Ocado Retail (en perte : −23,2 M£ en 2025-26) ne sont pas ajoutés à la VE. Non relu : BPA comptable des deux semestres (12,9 p et 0,3 p), cash-flow libre d'exploitation des semestres (102,2 et −193,0), 35 M£ de vents contraires, 324,2 M£ du pont semestriel, abandon de la créance Ocado (2026-12-10), auditeur."
  }
 }

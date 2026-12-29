@@ -100,7 +100,7 @@
   [
    "Actions",
    "192 667 489 en circulation",
-   "195 120 895 (13 103 460 A et 182 017 435 B) − 2 453 406 B propres (rapport semestriel du 2026-11-25). L'étage 1 retenait 192,42 M et une capitalisation de 7 201 « MSEK » (en réalité M€) : erreur d'unité de l'étage 1."
+   "195 120 895 (13 103 460 A et 182 017 435 B) − 2 453 406 B propres (rapport semestriel du 2026-11-25). L'étage 1 retient 192,42 M (moyenne pondérée) et une capitalisation de ≈ 7,2 Md€ (champ mc en M€ par convention, 80,9 Md SEK en devise locale) : cohérent."
   ],
   [
    "Capitalisation",
@@ -276,7 +276,7 @@
   "Sectra, chiffres de l'exercice 2025/2026 repris dans ce rapport",
   "Étage 1 : rapports ESEF, data/sectors.json (maillon logiciels) ; cours Yahoo (2026-12-23)"
  ],
- "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 4,5×16 + 4,5×12) / 56 = 20 × 238 / 56 = 85 ; potentiel = 20 × 2 = 40 ; valorisation = 20 × 1 = 20. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche « logiciels » dans le projet : méthode générale (part récurrente, prises de commandes, marge). Exercice décalé (1er mai - 30 avril) : douze mois glissants publiés au 2026-10-31. Comparaison au maillon logiciels en Europe (7 sociétés de référence) et aux États-Unis (85). Erreur d'unité de l'étage 1 relevée (capitalisation en M€ notée comme devise locale, d'où un PER de 143,5 au lieu de 118). Promotion : qualité 85 (1re ex aequo des 8 sociétés notées du maillon) mais valorisation 20 (dernier tiers) : pas de promotion. Analyse, pas une recommandation.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 4,5×16 + 4,5×12) / 56 = 20 × 238 / 56 = 85 ; potentiel = 20 × 2 = 40 ; valorisation = 20 × 1 = 20. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche « logiciels » dans le projet : méthode générale (part récurrente, prises de commandes, marge). Exercice décalé (1er mai - 30 avril) : douze mois glissants publiés au 2026-10-31. Comparaison au maillon logiciels en Europe (7 sociétés de référence) et aux États-Unis (85). Le PER de 143,5 de l'étage 1 porte sur le BPA de l'exercice clos le 2026-04-30 (2,93 SEK), celui de 118 sur les douze mois au 2026-10-31 (3,56 SEK) : différence de période, pas d'erreur d'unité (corrigé au contrôle du 2026-12-29). Promotion : qualité 85 (1re ex aequo des 8 sociétés notées du maillon) mais valorisation 20 (dernier tiers) : pas de promotion. Analyse, pas une recommandation.",
  "depuis_la_derniere_fiche": "Première fiche.",
  "date": "2026-12-27",
  "type": "rapide",
@@ -285,5 +285,19 @@
   "p": 40,
   "v": 20,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs.Actions, note_methode",
+    "avant": "Erreur d'unité de l'étage 1 (capitalisation de 7 201 « MSEK » en réalité M€, d'où un PER de 143,5 au lieu de 118)",
+    "apres": "Pas d'erreur d'unité : le champ mc de l'étage 1 est en M€ par convention (mc_lc = 80 892 MSEK) ; le PER de 143,5 est calculé sur le BPA de l'exercice clos le 2026-04-30 (2,93 SEK), celui de 118 sur les douze mois au 2026-10-31 (3,56 SEK)",
+    "source": "data/fundamentals/eu.json (mc 7 198 M€, mc_lc 80 892 MSEK, rn 564 MSEK, 192,42 M d'actions : 420,4 / 2,93 = 143,5) ; CLAUDE.md, section étage 1 Europe",
+    "type": "cohérence"
+   }
+  ],
+  "note": "Relu à la source : rapport semestriel 2026/2027 (2026-11-25, communiqué de Sectra) — chiffre d'affaires de mai à octobre 2 182 MSEK (1 616, +35,0 %), résultat d'exploitation 454 MSEK (307, marge 20,8 %), résultat 374 MSEK (251), flux d'exploitation 141 MSEK (160), prises de commandes 2 000 MSEK (4 741, −57,8 %), revenus récurrents 1 549 MSEK (71,0 % des ventes), chiffre d'affaires de douze mois 4 107 MSEK : confirmés. Exercice décalé (1er mai - 30 avril) bien traité. Recalculs : résultat d'exploitation de douze mois 711 − 307 + 454 = 858 MSEK (fiche 857) ; BPA du semestre 374 / 192,67 = 1,94 SEK et de douze mois ≈ 3,57 SEK (fiche 3,56) ; capitalisation 81 036 MSEK, VE 79 780 MSEK, VE / EBIT 93,1, PER 118 : exacts. Écart corrigé (cohérence) : la fiche attribuait à l'étage 1 une erreur d'unité qui n'existe pas — son champ mc est en M€ par convention et son PER de 143,5 porte sur l'exercice clos le 2026-04-30 ; texte corrigé dans calculs et note_methode, aucun chiffre ni note ne change. Le résumé de data/analyses.json contient la même phrase (« Erreur d'unité de l'étage 1 corrigée ») à retirer. Non relu à la source : nombre d'actions (195 120 895 dont 2 453 406 propres ; cohérent avec l'étage 1, 192,42 M), trésorerie 1 381 MSEK et dettes 125 MSEK au 2026-10-31, comptes de l'exercice 2025/2026 (cohérents avec l'ESEF de l'étage 1 : 3 542 MSEK, marge 20,1 %, résultat 564 MSEK)."
  }
 }

@@ -107,7 +107,7 @@
    "conf": "élevée",
    "pour": [
     "Cash-flow libre de 3,7 Md$ sur neuf mois (+22 %), 4,6 Md$ en 2025 ; dette très faible",
-    "Environ 4,8 Md$ de trésorerie attendus de la vente de la robotique à SoftBank"
+    "Environ 4,8 Md$ de trésorerie attendus de la vente de la robotique à SoftBank (devenue incertaine : la Chine a interdit le volet chinois le 5 novembre 2026)"
    ],
    "contre": []
   },
@@ -195,7 +195,7 @@
   [
    "Rendement du cash-flow libre",
    "3,5 %",
-   "5,26 / 149,8 Md$ ; 12 derniers mois : 4,6 − 3,05 + 3,71 Md$"
+   "5,22 / 149,8 Md$ ; 12 derniers mois : 4 566 (2025) − 3 049 (neuf mois 2025) + 3 707 (neuf mois 2026) = 5 224 M$"
   ],
   [
    "Croissance que le cours suppose",
@@ -276,10 +276,15 @@
   "Multiple élevé : toute déception sur les commandes serait sanctionnée",
   "Cycle des centres de données",
   "Intégration de Rotork",
-  "Franc suisse et droits de douane"
+  "Franc suisse et droits de douane",
+  "Vente de la robotique à SoftBank : volet chinois interdit par Pékin le 5 novembre 2026 ; les 4,8 Md$ attendus, qui devaient financer Rotork, ne sont plus assurés ni datés"
  ],
  "changer": "Vers le haut : repli du cours vers un PER de 20 sans dégradation des commandes. Vers le bas : ratio commandes sur facturation sous 1, marge sous 19 %.",
  "faits": [
+  {
+   "d": "2026-11-05",
+   "t": "La Chine interdit à SoftBank l'achat des activités chinoises d'ABB Robotics (contrôle de sécurité des investissements étrangers) ; ABB et SoftBank discutent de la suite, la vente (valeur d'entreprise 5,375 Md$) reste soumise aux autorisations, sans date de clôture."
+  },
   {
    "d": "2026-10-20",
    "t": "T3 2026 : commandes 12,1 Md$ (+40 %), CA 9,7 Md$ (+14 %), EBITA opérationnel 2,03 Md$ (20,8 %), carnet 32,3 Md$ ; coentreprise d'électrification avec Mitsubishi Electric"
@@ -333,14 +338,16 @@
   "Date de finalisation de Rotork et de la vente de la robotique",
   "Capitalisation en dollars (cours du franc)",
   "Marges sur 10 ans",
-  "Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées"
+  "Confiance encore faible sur les piliers 11, 12, 15 (innovation, risques, scénarios) : peu de sources dédiées",
+  "Suite de la vente de la robotique après l'interdiction chinoise du 5 novembre 2026 (périmètre, prix, date) et financement de Rotork (clôture attendue au 1er semestre 2027)"
  ],
  "sources": [
   "ABB : résultats du T3 2026 (20 oct. 2026), annonce Rotork (16 juil. 2026)",
   "Quartr, Reuters via Euronext",
   "ABB : résultats du T3 2026 (20 oct. 2026)",
   "Quartr (synthèse de la conférence)",
-  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
+  "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)",
+  "ABB : point sur la cession de la robotique (5 nov. 2026) ; rapport financier du T3 2026 (bilan au 30 sept. 2026) ; résultats 2025 (communiqué du T4 2025)"
  ],
  "series10": {
   "unit": "Md$",
@@ -532,5 +539,26 @@
     "conc": 52
    }
   ]
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "faits / risques / pilier 09",
+    "avant": "vente de la robotique à SoftBank présentée comme acquise (4,8 Md$ attendus)",
+    "apres": "ajout : la Chine a interdit le volet chinois le 5 novembre 2026, clôture sans date",
+    "source": "ABB, « Update on divestment of ABB Robotics », 5 nov. 2026",
+    "type": "cohérence"
+   },
+   {
+    "champ": "calculs : rendement du cash-flow libre (détail)",
+    "avant": "5,26 Md$ sur douze mois (4,6 − 3,05 + 3,71)",
+    "apres": "5,22 Md$ (4 566 − 3 049 + 3 707) ; rendement inchangé à 3,5 %",
+    "source": "ABB, communiqués du T4 2025 et du T3 2026",
+    "type": "calcul"
+   }
+  ],
+  "note": "Relu aux communiqués d'ABB du T3 2026 (20 oct. 2026) et du T4 2025, et au rapport du T3 (version suédoise diffusée par Cision) : commandes 12 055 M$ (+40 %), CA 9 701 M$ (+14 %), marge brute 40,6 %, EBITA opérationnel 2 026 M$ (20,8 %) et 6 000 M$ sur neuf mois, BPA de base 0,65 et 2,06 $, cash-flow libre 1 576 et 3 707 M$, carnet 32 256 M$, ratio 1,24, rentabilité des capitaux employés 29,9 %, dette 7 620 M$, trésorerie et placements 6 288 M$, dette nette 1 332 M$ ; exercice 2025 : CA 33 220 M$, marge 19,0 %, résultat net 4 734 M$, cash-flow libre 4 566 M$, dividende 0,94 CHF ; 2024 : 30 583 M$, 18,2 %, 3 935, 3 937 : tout exact. Rotork : 503 pence, valeur d'entreprise 5,5 Md$, prime de 60 % sur la moyenne de trois mois, exacts. Calculs refaits : capitalisation 149,8 Md$ (1 814 M d'actions moyennes ; 1 808 M en circulation au 30 sept., écart 0,3 %), PER 30,0, VE/EBITA 18,7, rendement du cash-flow 3,5 %, dividende 1,3 % et 42 % du bénéfice : exacts. Événement manqué par la fiche du 6 décembre et ajouté : interdiction chinoise du volet chinois de la vente de la robotique (5 nov. 2026). note_a_revoir : piliers 09 (5) et 10 (3,5) à réexaminer si la vente échoue (Rotork alors financé par la trésorerie et la dette). Non relu : cours, plus haut et plus bas (Yahoo), taux de change BCE du 4 déc., objectifs d'analystes, calendrier de livraison du carnet (26 % / 41 %), séries 2016-2023, bloc demande. Hors étage 1 (Suisse, hors ESEF)."
  }
 }

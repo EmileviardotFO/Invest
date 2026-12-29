@@ -271,7 +271,7 @@
   }
  ],
  "niveaux": "201,2 SEK le 2026-12-28 ; plus haut de 52 semaines 235,2 SEK. Repères : 139 SEK = 10 fois le BPA ajusté (histoire de NCC) ; 167 SEK = 12 fois ; 261 SEK = 18,7 fois (médiane du maillon). Zone d'intérêt à reconsidérer : 165-175 SEK si les fondamentaux tiennent, ou une distribution annoncée.",
- "dividende": "11 SEK au titre de 2025 (9 ordinaire + 2 extra ; même montant pour 2024), payés 6,50 SEK le 2026-05-12 et 4,50 SEK le 2026-11-10. Politique ≈ 60 % du BPA avant éléments non courants (65 % en 2025). Rendement 5,5 % (4,5 % hors extra). ≈ 1,08 Md SEK versés, ≈ 64 % du flux avant financement des douze derniers mois. Après la cession, la part d'Industry (≈ 55 % du BPA) ne financera plus le dividende ordinaire.",
+ "dividende": "11 SEK au titre de 2025 (9 ordinaire + 2 extra ; même montant pour 2024), payés 6,50 SEK le 2026-05-12 et 4,50 SEK le 2026-11-11. Politique ≈ 60 % du BPA avant éléments non courants (65 % en 2025). Rendement 5,5 % (4,5 % hors extra). ≈ 1,08 Md SEK versés, ≈ 64 % du flux avant financement des douze derniers mois. Après la cession, la part d'Industry (≈ 55 % du BPA) ne financera plus le dividende ordinaire.",
  "acces": "Nasdaq Stockholm, en couronnes suédoises (SEK), symbole NCC B (Yahoo NCC-B.ST), ISIN SE0000117970 ; aussi cotée en Allemagne (Stuttgart, gettex). Société suédoise, siège dans l'UE : éligible au PEA en principe (à confirmer auprès du courtier). Retenue à la source suédoise de 30 %, ramenée à 15 % par la convention franco-suédoise (crédit d'impôt sur compte-titres, perte sèche en PEA). Risque de change SEK/EUR. Disponibilité Trade Republic : à vérifier (page de recherche traderepublic.com non accessible).",
  "sensibilites": {
   "investissement public en infrastructures (Suède, Norvège)": 2,
@@ -341,5 +341,19 @@
   "p": 40,
   "v": 60,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "ok",
+  "ecarts": [
+   {
+    "champ": "dividende · date du second versement",
+    "avant": "4,50 SEK le 2026-11-10",
+    "apres": "4,50 SEK le 2026-11-11 (date d'enregistrement 2026-11-05)",
+    "source": "NCC, rapport du 4e trimestre 2025",
+    "type": "chiffre"
+   }
+  ],
+  "note": "Relu à la source : rapport du 4e trimestre 2025 (ventes 55 717 M SEK, EBIT 768 M publié et 1 938 M avant éléments non courants, éléments −1 170 M, résultat 142 M, BPA 1,45 et 13,89 SEK, carnet 46 079 M, dette corporate 373 M, loyers 1 514 M, flux avant financement 1 151 M, 99,8 M d'actions émises dont 2,0 M autodétenues, dividende 9 + 2 SEK ; Industry 12 608 M et 879 M, 3 557 M et 359 M au 4e trimestre) et communiqué du 3e trimestre 2026 (activités poursuivies : ventes 10 066 M, EBIT ajusté 290 M, BPA 0,47 et 2,07 SEK, commandes 10 832 M ; groupe sur neuf mois : ventes 38 210 M, EBIT ajusté 1 229 M, BPA 7,25 et 8,86 SEK ; cession à 8,2 Md SEK, 198 M de coûts de siège). Tous les chiffres clés et les calculs refaits concordent (capitalisation 19 744 M SEK, PER 14,5, VE / EBIT 10,9 hors loyers et 11,2 loyers compris, flux 8,6 %, espérance 4,8 %). Seule correction : date du second versement du dividende. Mentions « petite capitalisation » et « disponibilité Trade Republic : à vérifier » présentes. Non relu : carnet et dette au 2026-09-30 (absents du communiqué ; la dette de 1 251 M SEK reste une estimation, déjà signalée), communiqué de conversion d'août 2026 (98,13 M d'actions ; cohérent avec 97,8 M fin 2025), part d'OBOS. Jugement signalé : le PER de 14,5 retenu en tête inclut Industry, vendue ; la fiche le dit et donne ≈ 32 sur les activités poursuivies : c'est ce second chiffre qui compte après la clôture. Bases du maillon (contrôle du 2026-12-29) : les sept fiches de construction relues ensemble n'emploient pas la même base — VE loyers compris pour BAM, Costain, Bravida, Veidekke ; VE hors loyers en tête pour NCC (10,9 ; 11,2 loyers compris) et Peab (12,1 ; 12,6) ; dette de la société hors loyers pour Sacyr ; EBITA pour Bravida, EBITDA ajusté pour BAM, EBIT ajusté pour NCC, EBIT sectoriel pour Peab. La base est écrite dans chaque fiche ; pour comparer : VE / EBIT loyers compris = BAM 14,1 (EBIT 2025), Veidekke 13,1, Costain 12,7, Peab 12,6, NCC 11,2, Sacyr 9,3 ; Bravida 17,8 (EBITA)."
  }
 }

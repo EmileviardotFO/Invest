@@ -247,7 +247,7 @@
   "Disponibilité Trade Republic"
  ],
  "sources": [
-  "VeriSign, communiqué du 3e trimestre 2026 (2026-10-22, Business Wire via Morningstar)",
+  "VeriSign, communiqué du 3e trimestre 2026, 8-K du 2026-10-22 : https://www.sec.gov/Archives/edgar/data/0001014473/000101447326000038/q32026earningsrelease.htm (relu le 2026-12-29)",
   "Étage 1 : data/fundamentals/us.json (comptes SEC, cours Yahoo du 2026-12-24)",
   "data/sectors.json (maillon services-info)"
  ],
@@ -260,5 +260,11 @@
   "p": 50,
   "v": 40,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "ok",
+  "ecarts": [],
+  "note": "Relu à la source (8-K du 2026-10-22, sec.gov) : chiffre d'affaires du T3 443,0 M$ et des neuf mois 1 306,5 M$ contre 1 231,3 ; résultat d'exploitation 296,5 M$ au T3 et 886,4 M$ sur neuf mois contre 836,2 (marge 67,9 %) ; résultat net 643,6 M$ contre 619,5 ; flux d'exploitation 772,3 M$, investissements 33,6 M$ ; obligations 1 785,9 M$, trésorerie et titres 476,1 M$, capitaux propres −2 284,7 M$ ; 89,8 M d'actions au 2026-09-30 ; 182,5 M de noms (+6,1 %). Les trois chiffres clés et les autres chiffres relus concordent. Identité : VeriSign, Inc., Reston (Virginie), Nasdaq : VRSN, CIK 1014473. Calculs refaits : capitalisation 30 711 M$ (89,7 M d'actions de la page de garde ; 30 745 M$ avec 89,8 M, écart 0,1 %), dette nette ≈ 1 315 M$, VE 32 026 M$, EBIT douze mois ≈ 1 171 M$ (67,6 % × 1 732), VE / EBIT 27,4, PER 36,1, rendement du cash-flow libre 3,3 % : conformes. La correction de l'étage 1 faite par la fiche (dette obligataire de 1 785,9 M$ lue à 0) est confirmée. Détails sans portée : dette nette écrite 1 315 puis 1 310 M$ ; amortissements supposés ≈ 32 M$ contre 19,8 M$ sur neuf mois (≈ 27 M$ sur douze mois), le ratio dette nette / EBITDA reste 1,1. Source du communiqué remplacée par l'adresse du 8-K. Non relu : exercice 2025 complet (le chiffre d'affaires et le résultat de douze mois viennent de l'étage 1 ; implicitement 1 656,8 M$ et 825,9 M$ en 2025), cash-flow libre de douze mois (étage 1), hausses de prix du .com (non mentionnées dans le communiqué)."
  }
 }

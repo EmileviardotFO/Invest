@@ -86,7 +86,7 @@
    "note": 3.5,
    "conf": "moyenne",
    "pour": [
-    "Chiffre d'affaires IFRS 3 496 → 5 903 M$ de 2020 à 2025 (+11,0 %/an) ; actions diluées 189,8 → 173,1 M (−1,8 %/an) : croissance par action supérieure",
+    "Chiffre d'affaires IFRS 3 496 → 5 903 M$ de 2020 à 2025 (+11,0 %/an) ; nombre moyen pondéré d'actions 189,8 → 173,1 M (−1,8 %/an) : croissance par action supérieure",
     "Location et exploitation +10 % sur neuf mois 2026 (1 772 M$) : la base récurrente progresse"
    ],
    "contre": [
@@ -321,7 +321,7 @@
   [
    "Moyennes 2020-2025 (IFRS, étage 1)",
    "CA +11,0 %/an ; marge d'exploitation 17,3 % à 30,5 %",
-   "3 496 → 5 903 M$ ; actions diluées 189,8 → 173,1 M (−1,8 %/an). Résultat net 150 à 922 M$ : très irrégulier en IFRS."
+   "3 496 → 5 903 M$ ; nombre moyen pondéré d'actions 189,8 → 173,1 M (173 122 168 en 2025, de base ; BPA dilué 5,25 $) (−1,8 %/an). Résultat net 150 à 922 M$ : très irrégulier en IFRS."
   ]
  ],
  "scen12": [
@@ -570,5 +570,19 @@
     "div": 0.5
    }
   ]
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs « Moyennes 2020-2025 », pilier 07",
+    "avant": "actions diluées 189,8 → 173,1 M",
+    "apres": "nombre moyen pondéré d'actions (de base) : 173 122 168 en 2025 ; le BPA dilué (5,25 $ contre 5,33 $ de base) correspond à ≈ 175,6 M d'actions diluées. Tendance (−1,8 %/an) inchangée",
+    "source": "Rapport annuel 2025 (ESEF, filings.xbrl.org), compte de résultat consolidé",
+    "type": "cohérence"
+   }
+  ],
+  "note": "Relu à la source : communiqué annuel 2025 (2026-02-26, GlobeNewswire), résultats semestriels 2026 (2026-08-06), point du 3e trimestre 2026 (2026-11-12), rapport annuel 2025 (rapport ESEF sur filings.xbrl.org, sections 4.1 et 4.2 ; pages « Operating Segments and Directional Reporting » et « Reliance on Major Customers » du site du rapport), relevé hebdomadaire des rachats du 2026-12-23. Confirmés : directionnel 2025 CA 5 066, EBITDA 1 709 (1 235 / 561 / −87), EBIT 1 206, bénéfice 677 M$ (3,91 $) ; IFRS CA 5 903, EBITDA 1 852, EBIT 1 801, bénéfice 922 M$ (5,33 $), avant impôt 1 226, impôt 117 ; dette nette directionnelle 5 651 (fin 2025), 3 680 (2026-06-30), 3,6 Md$ (2026-09-30) ; IFRS : emprunts et loyers 9 155, trésorerie 1 086, intérêts minoritaires 2 076, 5,9 Md$ de dette nette au 2026-06-30 ; fonds propres directionnels 2 536 / 2 002 ; flux directionnels 1 166 / −487 / −276 (2025) et 2 492 / −937 / −327 (2024) ; loyers 112 et 115 M$ ; carnet 31,1 puis 35,6 Md$ (25,2 + 10,4), carnet net 8,0 Md$ ; liquidités et lignes 2 369 M$ ; clients 2 567 / 1 289 / 620 M$ (IFRS 2 685 / 1 807 / 620) ; retours 440 M$ (2,57 $ par action), plancher 2,1 Md$ ; dividendes 0,5009 et 0,5075 € ; 6 000 000 d'actions annulées le 2026-11-05 ; rachats 5 532 178 actions, 189,4 M€, 34,24 €, 83,58 % ; neuf mois 6 337 M$ (+77 %), location et exploitation 1 772 M$ (+10 %), objectifs ≈ 7,9 Md$ et plus de 1,95 Md$ ; calendrier 2027. Calculs refaits (capitalisation, PER, VE directionnelle et IFRS, VE / EBITDA, VE / EBIT, dette nette / EBITDA, cash-flow libre et rendement, ROIC, concentration, retours, espérances, repères de cours) : tous exacts. Recoupement du nombre d'actions : l'acompte de 84,3 M€ à 0,5075 € donne ≈ 166,1 M d'actions ayant droit en août 2026, cohérent avec ≈ 163,8 M fin décembre après les rachats de l'automne. Étage 1 : VE sans dette (3,3 fois l'EBITDA, ROIC 49 %, rendement du cash-flow 16,3 %) erronée, déjà écartée par la fiche ; capitalisation sur 173,1 M d'actions moyennes (+6 %). Aucune note modifiée. Non relu : échéancier de la dette et lignes non tirées de 2 039 M$ (note des emprunts), chiffre d'affaires par pays, actif d'impôt suisse, déclarations AFM, historique de l'affaire de corruption, attribution de Longtail du 2026-11-17, cours du Brent. Jugement signalé : l'EBITDA normalisé de 1 750 M$ et le bénéfice normalisé de 750 M$ sont des hypothèses de l'analyste, sur lesquelles repose la note de valorisation ; la comparaison VE / EBITDA directionnel (quote-part, hors minoritaires) à la médiane du maillon calculée en IFRS n'est pas strictement homogène. Promotion conforme (règle de repli : 76 / 80 dans la passe rapide ; seul pair noté du maillon, TechnipFMC, 76 / 60)."
  }
 }

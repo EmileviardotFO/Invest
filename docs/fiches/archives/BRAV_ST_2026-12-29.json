@@ -5,7 +5,7 @@
  "cur": "SEK",
  "cours": 161.1,
  "verdict": "à surveiller — Bravida Holding AB (Stockholm : BRAV), grand installateur nordique (électricité, chauffage-ventilation, sprinklers, sécurité ; installation et maintenance), accélère : au troisième trimestre 2026, ventes 7 027 M SEK (+9 %, tout organique), EBITA 460 M SEK (+34 %, marge 6,5 %), commandes 10 317 M SEK (+72 %), carnet record de 24 216 M SEK (+48 %, ≈ 9,8 mois de ventes), conversion en cash 110 % sur douze mois, dette nette ≈ 1,0 fois l'EBITDA. Mais le cours a suivi : à 161,1 SEK (2026-12-28, 0,9 % sous son plus haut de 52 semaines), PER glissant ≈ 21,8 (≈ 24,4 hors plus-value de cession d'ABEKA) et VE / EBITA ≈ 18 contre 18,7 et 10,5 en médianes européennes du maillon ; sa propre médiane de PER est 17,9.",
- "eliminatoires": "Aucun critère déclenché. Dette nette 2 499 M SEK loyers compris au 2026-03-31 (hors loyers : trésorerie nette ou dette faible, à vérifier au 2026-09-30), dette nette / EBITDA 1,0 au 2026-09-30 (société) ; rachats d'actions en cours. Pas d'anomalie comptable relevée ; éléments non courants signalés par la société (+118 M SEK au deuxième trimestre 2026 : plus-value ABEKA 158 M SEK, restructuration −40 M SEK). Identité : Bravida Holding AB, Suède (LEI 549300H88IJGPNNL3T61), Nasdaq Stockholm : BRAV. Exercice calendaire. Pas une petite capitalisation (≈ 33,0 Md SEK ≈ 2,9 Md€ ≈ 3,1 Md$).",
+ "eliminatoires": "Aucun critère déclenché. Dette nette 2 499 M SEK loyers compris au 2026-03-31 (fin 2025 : 2 637 M SEK loyers compris, 1 177 M SEK hors loyers ; montant du 2026-09-30 non relu), dette nette / EBITDA 1,0 au 2026-09-30 (société) ; rachats d'actions en cours. Pas d'anomalie comptable relevée ; éléments non courants signalés par la société (+118 M SEK au deuxième trimestre 2026 : plus-value ABEKA 158 M SEK, restructuration −40 M SEK). Identité : Bravida Holding AB, Suède (LEI 549300H88IJGPNNL3T61), Nasdaq Stockholm : BRAV. Exercice calendaire. Pas une petite capitalisation (≈ 33,0 Md SEK ≈ 2,9 Md€ ≈ 3,1 Md$).",
  "structurel": "Sans objet pour une baisse : le cours est à son plus haut. Amélioration structurelle et cyclique mêlées : la croissance organique repasse de −3 % (troisième trimestre 2025) à +9 %, portée par de grands projets (commandes +72 %), et la marge remonte (6,7 % hors éléments non courants au troisième trimestre). La part du cycle (construction nordique, grands projets) est à surveiller.",
  "these": "Bravida vend un service de proximité (installation et surtout maintenance des bâtiments) peu capitalistique, avec une conversion en cash d'environ 100 %, un dividende d'au moins 50 % du bénéfice et des rachats. Le carnet record donne de la visibilité sur 2027. À ≈ 22-24 fois le bénéfice, le prix suppose que la marge continue de monter vers 7 % et que la croissance des grands projets se prolonge.",
  "histoire": "Installateur nordique coté à Stockholm (introduction en Bourse et historique : à vérifier sur bravida.se). 2026 : cession d'ABEKA (plus-value de 158 M SEK au deuxième trimestre), acquisition d'Åslunds El (Stockholm et Uppsala) au troisième trimestre ; premier programme de rachat de 100 M SEK achevé, second jusqu'à 100 M SEK.",
@@ -148,8 +148,8 @@
   ],
   [
    "Dividende sur 2025",
-   "≈ 3,8 SEK (estimation)",
-   "63 % × 6,02 SEK de BPA 2025 ; montant exact à vérifier. Rendement ≈ 2,3 % (étage 1 : 2,3 %)."
+   "3,80 SEK",
+   "Proposé au titre de 2025, 63 % du BPA de 6,02 SEK (présentation du 4e trimestre 2025). Rendement 2,4 % à 161,1 SEK (étage 1 : 2,3 %)."
   ]
  ],
  "scen12": [
@@ -219,7 +219,7 @@
   }
  ],
  "niveaux": "161,1 SEK le 2026-12-28 ; plus haut de 52 semaines 162,6 SEK. Repères calculés par nous sur un BPA hors ABEKA de 6,61 SEK : 15 fois = 99 SEK ; 18,7 fois (médiane du maillon) = 124 SEK ; 22 fois = 145 SEK.",
- "dividende": "Politique : au moins 50 % du bénéfice ; 63 % sur 2025 (73 % sur 2024), soit ≈ 3,8 SEK par action (estimation, à vérifier). Rendement ≈ 2,3 %. Rachats d'actions en cours (100 M SEK achevés, jusqu'à 100 M SEK de plus). Retenue à la source suédoise de 30 %, réductible par convention (à vérifier).",
+ "dividende": "Politique : au moins 50 % du bénéfice ; 63 % sur 2025 (73 % sur 2024), soit 3,80 SEK par action (proposé au titre de 2025). Rendement ≈ 2,3 %. Rachats d'actions en cours (100 M SEK achevés, jusqu'à 100 M SEK de plus). Retenue à la source suédoise de 30 %, réductible par convention (à vérifier).",
  "acces": "Nasdaq Stockholm, en couronnes suédoises (SEK), symbole BRAV. Société suédoise : éligible au PEA en principe (siège dans l'Union européenne) ; compte-titres. Disponibilité Trade Republic : à vérifier.",
  "sensibilites": {
   "construction neuve nordique": -1,
@@ -249,7 +249,6 @@
  "averifier": [
   "Dette nette au 2026-09-30, avec et sans loyers",
   "Part de la maintenance et du service",
-  "Montant exact du dividende sur 2025",
   "Origine des grandes commandes de 2026 (secteurs, clients)",
   "Traitement fiscal de la plus-value d'ABEKA",
   "Historique de la société et de son introduction en Bourse"
@@ -267,5 +266,11 @@
   "p": 60,
   "v": 50,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "ok",
+  "ecarts": [],
+  "note": "Relu à la source : rapport du 4e trimestre 2025 (ventes 7 913 M SEK, EBITA 641 M, 8,1 %, résultat 493 M, BPA 2,41 SEK, carnet 15 325 M, dette nette 2 637 M loyers compris et 1 177 M hors loyers, dette nette / EBITDA 1,1 ; marge EBITA 2025 de 5,9 %, dividende proposé 3,80 SEK = 63 % du BPA) et communiqué du 3e trimestre 2026 (ventes 7 027 M, +9 % organique, EBITA 460 M dont −8 M non courants, 6,5 %, résultat 347 M, BPA 1,70 SEK, commandes 10 317 M, carnet 24 216 M, conversion 110 %, dette nette / EBITDA 1,0, acquisition d'Åslunds El). Calculs refaits : BPA glissant 7,38 SEK, PER 21,8, EBITA glissant 1 996 M, VE 35 497 M, VE / EBITA 17,8, carnet 9,8 mois : concordants. Précisé sans changer de chiffre de tête : dividende 2025 de 3,80 SEK confirmé (il était donné comme estimation) ; dette nette hors loyers de 1 177 M SEK fin 2025 (la fiche supposait une trésorerie nette ou une dette faible). Non relu : 1er et 2e trimestres 2026 (BPA 1,17 et 2,10, plus-value ABEKA de 158 M), dette nette au 2026-03-31 (2 499 M) et au 2026-09-30, nombre d'actions (204,83 M de l'étage 1, cohérent avec résultat / BPA ≈ 204,1 à 204,6 M). Jugement signalé : VE / EBITA comparé à une médiane de VE / EBIT ; la fiche le dit, l'écart est faible (marge d'exploitation de l'étage 1 5,9 %, égale à la marge EBITA publiée). Bases du maillon (contrôle du 2026-12-29) : les sept fiches de construction relues ensemble n'emploient pas la même base — VE loyers compris pour BAM, Costain, Bravida, Veidekke ; VE hors loyers en tête pour NCC (10,9 ; 11,2 loyers compris) et Peab (12,1 ; 12,6) ; dette de la société hors loyers pour Sacyr ; EBITA pour Bravida, EBITDA ajusté pour BAM, EBIT ajusté pour NCC, EBIT sectoriel pour Peab. La base est écrite dans chaque fiche ; pour comparer : VE / EBIT loyers compris = BAM 14,1 (EBIT 2025), Veidekke 13,1, Costain 12,7, Peab 12,6, NCC 11,2, Sacyr 9,3 ; Bravida 17,8 (EBITA)."
  }
 }

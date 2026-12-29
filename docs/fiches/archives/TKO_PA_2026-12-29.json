@@ -76,7 +76,7 @@
     "PER glissant ≈ 12,1 sur le bénéfice IFRS (≈ 13,2 sur le résultat de gestion) contre 17,8 en médiane ; dividende ≈ 5,0 %"
    ],
    "contre": [
-    "Bénéfice glissant gonflé par des plus-values du premier semestre 2026 (revenus du portefeuille 237,5 M€ IFRS contre 4,1 M€)",
+    "Bénéfice glissant gonflé par des plus-values du premier semestre 2026 (résultat IFRS de l'activité d'investissement 237,5 M€ contre 4,1 M€, dont variation de juste valeur +142,9 M€ contre −114,1 M€ ; revenus du portefeuille seuls 94,7 M€ contre 118,2 M€)",
     "Le PER sur 2025 (IFRS) est de ≈ 66 (étage 1 : 68,4)"
    ]
   },
@@ -86,7 +86,7 @@
    "note": 2.5,
    "conf": "faible",
    "pour": [
-    "Rotation du bilan qui réduit la dette et peut financer des rachats",
+    "Rotation du bilan qui réduit la dette et finance des rachats (programme en cours : 7 342 339 actions rachetées au 2026-07-29, communiqué semestriel)",
     "Décote sur fonds propres : marge de sécurité si le portefeuille est bien évalué"
    ],
    "contre": [
@@ -193,7 +193,7 @@
   "Dette privée : hausse des défauts dans un ralentissement.",
   "Gouvernance de commandite : actionnaires minoritaires sans contrôle."
  ],
- "changer": "Plus positif : résultats 2026 (2027-02) avec FRE au-dessus de 150 M€ et nouveaux objectifs crédibles ; rachats d'actions ; collecte annuelle au-dessus de 5 Md€. Plus négatif : dividende réduit, nouvelle baisse de juste valeur de plus de 5 % du portefeuille, notation abaissée sous BBB-.",
+ "changer": "Plus positif : résultats 2026 (2027-02) avec FRE au-dessus de 150 M€ et nouveaux objectifs crédibles ; accélération des rachats d'actions (programme déjà en cours) ; collecte annuelle au-dessus de 5 Md€. Plus négatif : dividende réduit, nouvelle baisse de juste valeur de plus de 5 % du portefeuille, notation abaissée sous BBB-.",
  "faits": [
   {
    "d": "2026-02-18",
@@ -268,5 +268,26 @@
   "p": 50,
   "v": 70,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "piliers[14].contre",
+    "avant": "revenus du portefeuille 237,5 M€ IFRS contre 4,1 M€",
+    "apres": "237,5 et 4,1 M€ = résultat de l'activité d'investissement (revenus 94,7 + variation de juste valeur 142,9) ; les revenus du portefeuille IFRS sont de 94,7 M€ contre 118,2 M€",
+    "source": "Tikehau Capital, rapport financier semestriel 2026 (dépôt AMF du 2026-07-30, DILA), compte de résultat IFRS",
+    "type": "chiffre"
+   },
+   {
+    "champ": "piliers[15].pour, changer",
+    "avant": "rachats d'actions présentés comme une possibilité future",
+    "apres": "programme de rachat déjà en cours : 7 342 339 actions rachetées au 2026-07-29",
+    "source": "Tikehau Capital, communiqué des résultats semestriels du 2026-07-29 (Business Wire)",
+    "type": "cohérence"
+   }
+  ],
+  "note": "Relu à la source : rapport financier semestriel 2026 (DILA, 2026-07-30) — résultat net IFRS part du groupe 186,0 M€ (−5,9), résultat de gestion 164,7 M€ (86,5), fonds propres part du groupe 3 195,7 M€ (3 147,6 fin 2025), 176 528 611 actions au 2026-03-24, moyenne pondérée 175 941 099 (182 342 543 diluée), BPA 1,06 €, dette brute 1 759,3 M€ (1 923,5), dette nette 1 255,5 M€ (1 714,2), liquidités 503,8 M€, dividende versé 139,0 M€, commissions 190,4 M€ (168,5) ; communiqué du 2026-07-29 — FRE 70 M€ (marge 37 %), FRE de base 80 M€ (42 %), encours 53,5 Md€, endettement 55 %, remboursement obligataire du 2026-08-07 ; presse du 2026-10-23 — encours 51,7 Md€ (+3 %), rémunérés 42,5 Md€ (+6 %), collecte et distributions 2,2 Md€, portefeuille 4,0 Md€, 846 M€ de cessions, ressources 1,5 Md€, objectif 52 à 52,5 Md€. Calculs refaits : capitalisation 2 839 M€, bénéfice glissant 234,6 M€, PER 12,1 / 13,2 / 66, cours / fonds propres 0,89, ROE 7,4 %, dividende / FRE 109 % : exacts. Deux retouches de texte, sans effet sur les multiples ni les notes. Précision : la « marge de FRE de 41,7 % hors éléments non courants » correspond dans le communiqué au FRE de base, c'est-à-dire hors charges de paiement en actions (IFRS 2), pas hors éléments non courants. Jugement signalé : le PER glissant de 12 repose sur +142,9 M€ de variation de juste valeur (plus-value Schroders) ; la note de valorisation de 3,5 tient surtout à la décote sur fonds propres. Non relus : comptes 2025 (FRE 128 M€, résultat 42,7 M€ confirmé seulement par l'étage 1), citation exacte sur les objectifs 2026, variation de juste valeur de −97 M€ sur neuf mois, notations."
  }
 }
