@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-29 01:31 UTC",
+ "genere": "2026-12-29 01:41 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1651,
   "todo": 1367,
-  "en_cours": 1,
-  "fait": 283,
+  "en_cours": 0,
+  "fait": 284,
   "maj_file": "2026-12-28"
  },
- "en_cours": [
-  {
-   "symbol": "LDO.MI",
-   "name": "LEONARDO - SOCIETA' PER AZIONI",
-   "type": "complete",
-   "started": "2026-12-29T01:14Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-29 04:47",
@@ -934,15 +927,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 43,
+  "complete": 44,
   "rapide": 240
  },
  "rythme_7_jours": {
-  "complete": 1.7,
+  "complete": 1.9,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-03",
+  "complete": "2027-01-02",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1088,9 +1081,9 @@
   },
   {
    "date": "2026-12-29",
-   "complete": 0,
+   "complete": 1,
    "rapide": 6,
-   "cumul_complete": 43,
+   "cumul_complete": 44,
    "cumul_rapide": 240
   }
  ],
@@ -1101,9 +1094,9 @@
    "complete_fait": 1
   },
   "defense": {
-   "fait": 13,
+   "fait": 14,
    "todo": 37,
-   "complete_fait": 1
+   "complete_fait": 2
   },
   "electrification": {
    "fait": 53,
@@ -3779,11 +3772,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "LDO.MI",
-   "date": "2026-12-28",
-   "type": "rapide"
-  },
-  {
    "symbole": "MKS.L",
    "date": "2026-12-28",
    "type": "rapide"
@@ -3827,6 +3815,11 @@
    "symbole": "HEI",
    "date": "2026-12-29",
    "type": "rapide"
+  },
+  {
+   "symbole": "LDO.MI",
+   "date": "2026-12-29",
+   "type": "complète"
   },
   {
    "symbole": "MICC.AS",

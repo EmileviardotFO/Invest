@@ -9,13 +9,13 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-29 01:31 UTC.
+Généré le 2026-12-29 01:41 UTC.
 
 ## Objectif
 
 | | Objectif au 07/01/2027 | Réalisé | Reste | Rythme (moyenne 7 derniers jours actifs) | Atteint vers |
 |---|---|---|---|---|---|
-| Complètes | 50 | 43 | 7 | 1,7 / jour | 2027-01-03 |
+| Complètes | 50 | 44 | 6 | 1,9 / jour | 2027-01-02 |
 | Rapides | 300 | 240 | 60 | 11,1 / jour | 2027-01-04 |
 
 Décompte : éléments passés à « fait » dans `data/queue.json` (les analyses faites hors de la file, comme les passes sectorielles d'avant le 8/12, ne sont pas comptées ici).
@@ -44,7 +44,7 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | 2026-12-26 | 2 | 12 | 39 | 210 |
 | 2026-12-27 | 2 | 12 | 41 | 222 |
 | 2026-12-28 | 2 | 12 | 43 | 234 |
-| 2026-12-29 | 0 | 6 | 43 | 240 |
+| 2026-12-29 | 1 | 6 | 44 | 240 |
 
 ## Couverture par secteur
 
@@ -58,8 +58,8 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | tech | 17 | 4 | 93 |
 | sante | 16 | 2 | 113 |
 | energie | 15 | 3 | 88 |
+| defense | 14 | 2 | 37 |
 | services-publics | 14 | 2 | 61 |
-| defense | 13 | 1 | 37 |
 | telecoms-medias | 13 | 1 | 63 |
 | mines | 12 | 0 | 130 |
 | alimentation | 11 | 1 | 74 |
