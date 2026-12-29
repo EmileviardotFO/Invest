@@ -6,7 +6,7 @@
  "cours": 22.4,
  "verdict": "attendre — n° 1 de l'assurance en Autriche (plus de 20 % du marché, 43 % de la santé) avec 11 pays d'Europe centrale et orientale, bénéfice en forte hausse (+18,6 % sur neuf mois 2026, objectif 2026 relevé à 590-610 M€ avant impôt) et solvabilité de 268 %, mais le titre a gagné environ 45 % en 2026 et touche son plus haut (22,40 €) : 14 fois le bénéfice des douze derniers mois contre 7,9 en médiane historique, 2,2 fois l'actif net, sur deux années presque sans catastrophe naturelle ; achat de Hepiyi (Turquie, 734 M€) à digérer",
  "eliminatoires": "Aucun critère déclenché. Solvabilité II 268 % (cible 180-230 %), notation S&P A / A+ stable, comptes certifiés, bénéfice en hausse. Actionnaire de contrôle : groupe de l'UNIQA Versicherungsverein Privatstiftung (49,0 %) lié par des engagements de vote à Raiffeisen (10,9 %) et Collegialität (≈ 4 %) ; flottant ≈ 35 % : signalé, pas éliminatoire.",
- "structurel": "Mixte. Structurel et favorable : croissance de l'Est et de la santé, CSM en hausse, ratio combiné qui s'améliore. Passager : une part du bond du bénéfice 2025-2026 tient à deux années presque sans catastrophe et à un résultat financier en forte hausse (+64,6 %) ; le multiple est passé d'environ 8 à 14 fois.",
+ "structurel": "Mixte. Structurel et favorable : croissance de l'Est et de la santé, CSM en hausse, ratio combiné amélioré de 2024 à 2025 puis stable (91,0 % sur neuf mois 2026 comme sur neuf mois 2025). Passager : une part du bond du bénéfice 2025-2026 tient à deux années presque sans catastrophe et à un résultat financier en forte hausse (+64,6 %) ; le multiple est passé d'environ 8 à 14 fois.",
  "these": "N° 1 autrichien de l'assurance (dommages, santé, vie) avec 11 pays d'Europe centrale et orientale, bientôt la Turquie. Bénéfice en hausse de 19 % sur neuf mois, solvabilité large, dividende progressif (50-60 %). Le marché l'a vu : +45 % en 2026, 14 fois le bénéfice et 2,2 fois l'actif net, plus cher que VIG ; la suite dépend de la météo et de l'intégration de Hepiyi.",
  "histoire": "UNIQA naît en 1999 du rapprochement de la Bundesländer-Versicherung et de l'Austria-Collegialität (date et détails à relire au rapport annuel). Achat des filiales d'AXA en Pologne, Tchéquie et Slovaquie (2020, à relire). Activité russe sortie : comptabilisée en activité abandonnée dans les comptes 2024 (IFRS 5). Cession du groupe SIGAL (Albanie, Kosovo, Macédoine du Nord) au T2 2025. Accord du 2026-12-14 pour 75,66 % de Hepiyi Sigorta (Turquie), clôture attendue au premier semestre 2027. Actionnaires (fin 2025) : UNIQA Versicherungsverein Privatstiftung 49,0 % (dont 41,3 % via Austria Versicherungsverein Beteiligungs-Verwaltungs GmbH), Raiffeisen Bank International via RZB Versicherungsbeteiligung 10,9 %, Collegialität Versicherungsverein Privatstiftung 3,8 % (4,0 % sur le site au 2026), autodétention 0,7 %, flottant 35,6 %. ISIN AT0000821103.",
  "piliers": [
@@ -34,7 +34,7 @@
    "pour": [
     "Franchise santé privée autrichienne (≈ 43 % du marché), activité récurrente et peu cyclique : primes santé +8,0 % sur neuf mois 2026, bénéfice 54 M€ (38 M€)",
     "Distribution par le réseau Raiffeisen (actionnaire à 10,9 %) en Autriche et à l'Est",
-    "Ratio combiné net en amélioration : 93,1 % (2024), 91,7 % (2025), 91,0 % (neuf mois 2026)"
+    "Ratio combiné net : 93,1 % (2024), 91,7 % (2025), 91,0 % sur neuf mois 2026 — inchangé par rapport aux neuf mois 2025 (91,0 %) : l'amélioration s'est arrêtée à périmètre de période comparable"
    ],
    "contre": [
     "Sinistralité moins bonne que les meilleurs (Sampo 83,3 %) et seulement comparable à VIG (92,0 %) ; objectif 2028 « sous 93 % » peu exigeant",
@@ -169,7 +169,7 @@
   [
    "Ratio combiné net (dommages)",
    "91,0 % (neuf mois 2026) ; 91,7 % (2025) ; 93,1 % (2024) ; 92,8 % (2023)",
-   "Après réassurance, publié. Objectif 2028 : sous 93 %. Sous-jacent et charge des catastrophes non publiés dans les pages relues."
+   "Après réassurance, publié. Neuf mois 2025 : 91,0 % aussi (stable sur un an, communiqué du 2026-11-19). Objectif 2028 : sous 93 %. Sous-jacent et charge des catastrophes non publiés dans les pages relues."
   ],
   [
    "Solvabilité II",
@@ -379,5 +379,19 @@
   "p": 50,
   "v": 60,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "piliers[04].pour, calculs (ratio combiné net), structurel",
+    "avant": "ratio combiné « en amélioration » : 91,7 % (2025) → 91,0 % (neuf mois 2026)",
+    "apres": "91,0 % sur neuf mois 2026, inchangé par rapport aux neuf mois 2025 (91,0 %) ; la comparaison avec l'exercice 2025 entier mélangeait les périodes",
+    "source": "UNIQA, communiqué des neuf mois 2026 du 2026-11-19 (press-news.uniqagroup.com) : « 91.0 %, unchanged from prior year »",
+    "type": "cohérence"
+   }
+  ],
+  "note": "Relu à la source : chiffres clés consolidés du rapport annuel 2025 (reports.uniqagroup.com) — primes 8 354,7 M€ (7 719,9), revenus d'assurance 7 115,5 M€, avant impôt 516,4 M€, bénéfice 424,8 M€, ratio combiné net 91,7 % (93,1 %), ROE 14,3 % (12,4 %), fonds propres 3 063,8 M€ (2 889,7) ; communiqué des neuf mois 2026 (2026-11-19) — primes 7,0 Md€ (+9,2 %), dommages 4 382 M€ (+11,5 %), santé 1 311 M€, vie 1 307 M€, résultat d'assurance 619 M€ (+7,3 %), résultat financier 223 M€ (+64,6 %), avant impôt 495 M€ (+16,9 %), bénéfice 395 M€ (+18,6 %), BPA 1,29 € (1,09 €), ROE 16,6 %, solvabilité 268 % (275 %), CSM 6 423 M€, objectif 590-610 M€ ; liste des communiqués (Hepiyi 75,66 % pour 734 M€ le 2026-12-14, S&P le 2026-12-21, Capital Markets Update le 2026-11-25). Neuf mois 2025 recoupés par la presse (bénéfice 333 M€, BPA 1,09 €). Calculs refaits : capitalisation 6 876 M€, PER 14,2, cours / actif net 2,24, actif net + CSM après impôt 0,92, ROE 14,3 %, payout 52 %, espérance ≈ 5 % : exacts (le scénario central vaut +3,1 % et non +3,3 %, sans effet). Nombre d'actions (306,97 M) non lu directement mais cohérent avec 424,8 / 1,38 € et avec l'étage 1. Seul écart : le ratio combiné des neuf mois 2026 est stable sur un an, pas en amélioration ; cela n'appelle pas de changement de note (pilier 04 déjà à 3). Non relus : détail de l'actionnariat, BPA 2025 de 1,38 € au compte de résultat, dividendes historiques, cours à la Wiener Börse."
  }
 }
