@@ -8,7 +8,7 @@
  "eliminatoires": "Aucun critère déclenché. Pas de dette nette : trésorerie nette de 7 421 M SEK au 2026-06-30 (25 % de l'actif net). Pas d'anomalie comptable relevée ; risque d'évaluation des actifs non cotés (méthodes internes), signalé au pilier 09. Identité : Kinnevik AB, Suède (LEI 2138006PZH76JOS6MN27), Nasdaq Stockholm, actions A (KINV A, 10 voix) et B (KINV B) ; fiche sur l'action B. Exercice calendaire. Pas une petite capitalisation (≈ 21,3 Md SEK ≈ 1,9 Md€ ≈ 2,0 Md$).",
  "structurel": "Mixte. Le recul de l'actif net (−17 % sur neuf mois 2026, 35,8 → 29,8 Md SEK) vient de multiples de pairs cotés plus bas, de dilution et du change, alors que les sociétés du portefeuille croissent (+33 % de chiffre d'affaires pondéré en santé, +30 % en logiciels, marges en hausse : rapport du 2026-10-15). La décote de 29 % est, elle, structurelle depuis plusieurs années : actifs non cotés, peu de sorties, coûts de gestion.",
  "these": "Kinnevik est un portefeuille de sociétés de croissance non cotées (logiciel vertical, santé numérique, biotechnologie), plus une trésorerie nette d'environ 7,4 Md SEK. À 77 SEK, le marché paie environ 63 % de la valeur publiée du portefeuille (notre calcul). Le pari : des sorties (introductions en Bourse, cessions) au-dessus des valorisations publiées, qui prouveraient les chiffres et réduiraient la décote ; le risque : de nouvelles dépréciations et une consommation de trésorerie sans retour aux actionnaires.",
- "histoire": "Société d'investissement suédoise ; historique (fondation, familles fondatrices, sortie de Tele2 et de Zalando) non relu dans les documents de la société : à vérifier sur kinnevik.com. 2026 : stratégie d'un portefeuille « plus concentré et orienté vers des sociétés de croissance rentables à un stade avancé » (directeur général Georgi Ganev, 2026-10-15) ; objectif de coûts de gestion ≈ 200 M SEK à partir de 2027 (313 M SEK décaissés en 2025).",
+ "histoire": "Société d'investissement suédoise ; historique (fondation, familles fondatrices, sortie de Tele2 et de Zalando) non relu dans les documents de la société : à vérifier sur kinnevik.com. 2026 : stratégie d'un portefeuille « plus concentré et orienté vers des sociétés de croissance rentables à un stade avancé » (directrice générale Helena Saxon, en poste depuis le 2026-08-01 après l'intérim de Rubin Ritter ; communiqué du 2026-10-15) ; objectif de coûts de gestion ≈ 200 M SEK à partir de 2027 (313 M SEK décaissés en 2025).",
  "piliers": [
   {
    "id": "02",
@@ -57,12 +57,12 @@
    "note": 4,
    "conf": "moyenne",
    "pour": [
-    "Trésorerie nette 7 421 M SEK au 2026-06-30, aucun engagement d'investissement en attente",
+    "Trésorerie nette 7 421 M SEK au 2026-06-30, aucun engagement d'investissement en attente au 2026-06-30 (922 M SEK fin 2025, Oviva) ; 212 M SEK prévus pour Mews sur 2026",
     "Bilan simple : l'actif net (29,8 Md SEK au 2026-09-30) est surtout du portefeuille et de la trésorerie"
    ],
    "contre": [
     "Actifs non cotés évalués par Kinnevik : 68 % par multiple de marge brute prévue, 20 % de chiffre d'affaires prévu, 13 % autres méthodes (2026-06-30)",
-    "L'étage 1 relève une perte nette de 3 346 M SEK en 2025 (variation de juste valeur) ; rapprochement des flux d'investissement non fait (deux chiffres différents au 1er semestre 2026)"
+    "L'étage 1 relève une perte nette de 3 346 M SEK en 2025 (variation de juste valeur) ; deux chiffres d'investissement au 1er semestre 2026 (271 et 1 190 M SEK) rapprochés au contrôle du 2026-12-29 : l'écart de 919 M SEK est Oviva, engagé au 4e trimestre 2025 et réglé au 1er trimestre 2026"
    ]
   },
   {
@@ -226,7 +226,6 @@
  ],
  "averifier": [
   "Trésorerie nette au 2026-09-30",
-  "Écart entre deux chiffres d'investissement du 1er semestre 2026 (271 contre 1 190 M SEK)",
   "Historique de la société et actionnaire de référence (familles fondatrices)",
   "Éligibilité au PEA et retenue à la source",
   "Disponibilité Trade Republic"
@@ -245,5 +244,33 @@
   "p": 50,
   "v": 70,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2026-12-29",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "histoire",
+    "avant": "directeur général Georgi Ganev (2026-10-15)",
+    "apres": "directrice générale Helena Saxon (en poste depuis le 2026-08-01 ; Rubin Ritter par intérim avant)",
+    "source": "Kinnevik, communiqué du rapport au 2026-09-30 (2026-10-15, Placera et Inderes) : citation signée « Helena Saxon, CEO » ; rapport au 2026-06-30 (kinnevik.com) : Rubin Ritter directeur général par intérim, Helena Saxon en poste le 2026-08-01",
+    "type": "identité"
+   },
+   {
+    "champ": "piliers[09].contre, averifier",
+    "avant": "rapprochement des flux d'investissement non fait (271 contre 1 190 M SEK)",
+    "apres": "écart de 919 M SEK = Oviva (engagé fin 2025, réglé au 1er trimestre 2026) : 271 hors Oviva, 1 190 au tableau de flux",
+    "source": "Kinnevik, rapport intermédiaire au 2026-06-30 (kinnevik.com, PDF), tableau d'allocation du capital, flux de trésorerie et note 4",
+    "type": "cohérence"
+   },
+   {
+    "champ": "piliers[09].pour",
+    "avant": "aucun engagement d'investissement en attente",
+    "apres": "aucun engagement au 2026-06-30 ; 212 M SEK prévus pour Mews sur 2026",
+    "source": "Kinnevik, rapport intermédiaire au 2026-06-30 (kinnevik.com, PDF), tableau d'allocation du capital, flux de trésorerie et note 4",
+    "type": "cohérence"
+   }
+  ],
+  "note": "Relu à la source : rapport au 2026-06-30 (kinnevik.com, PDF) — actif net 29 624 M SEK (106,96 SEK par action), trésorerie nette 7 421 M SEK, portefeuille 22 221 M SEK dont 21 332 non coté (96 %), Spring Health 4 865 (16,4 % de l'actif net), Perk 2 524, Mews 1 962, dix premières lignes 74 %, méthodes 68 / 20 / 13 %, 276 972 664 actions hors actions d'incitation (281 602 031 enregistrées), coûts de gestion 313 M SEK en 2025 et cible ≈ 200 M SEK dès 2027 ; communiqué du 2026-10-15 — actif net 29,8 Md SEK (108 SEK), +1 % au trimestre, −6,0 Md SEK (−17 %) sur neuf mois, Oda 103, YouScan 30, Recursion 50 M SEK, croissance pondérée +33 % (santé) et +30 % (logiciel). Calculs refaits : capitalisation 21 327 M SEK, décote 28,7 %, trésorerie nette 26,8 SEK par action, décote sur le seul portefeuille 37 % : exacts (actif net du 2026-09-30 et trésorerie du 2026-06-30 mélangés, déjà dit dans la fiche). Corrigé : le directeur général cité n'est pas Georgi Ganev mais Helena Saxon ; l'écart 271 / 1 190 M SEK est expliqué (Oviva). Sans effet sur les notes. Non relus : frais d'administration 2025 de 341 M SEK (le rapport donne 313 M SEK de coûts décaissés), trésorerie nette au 2026-09-30, perte 2025 (étage 1 seulement), absence de dividende 2026."
  }
 }
