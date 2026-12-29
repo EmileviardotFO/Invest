@@ -9,14 +9,14 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-29 05:15 UTC.
+Généré le 2026-12-29 05:16 UTC.
 
 ## Objectif
 
 | | Objectif au 07/01/2027 | Réalisé | Reste | Rythme (moyenne 7 derniers jours actifs) | Atteint vers |
 |---|---|---|---|---|---|
 | Complètes | 50 | 45 | 5 | 2,0 / jour | 2027-01-01 |
-| Rapides | 300 | 244 | 56 | 11,7 / jour | 2027-01-03 |
+| Rapides | 300 | 245 | 55 | 11,9 / jour | 2027-01-03 |
 
 Décompte : éléments passés à « fait » dans `data/queue.json` (les analyses faites hors de la file, comme les passes sectorielles d'avant le 8/12, ne sont pas comptées ici).
 
@@ -44,14 +44,14 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | 2026-12-26 | 2 | 12 | 39 | 210 |
 | 2026-12-27 | 2 | 12 | 41 | 222 |
 | 2026-12-28 | 2 | 12 | 43 | 234 |
-| 2026-12-29 | 2 | 10 | 45 | 244 |
+| 2026-12-29 | 2 | 11 | 45 | 245 |
 
 ## Couverture par secteur
 
 | Secteur | Faites | dont complètes | À faire |
 |---|---|---|---|
 | electrification | 55 | 5 | 193 |
-| finance | 54 | 9 | 190 |
+| finance | 55 | 9 | 190 |
 | luxe | 24 | 5 | 203 |
 | immobilier | 23 | 5 | 41 |
 | logiciels | 21 | 6 | 74 |

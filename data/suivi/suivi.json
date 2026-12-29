@@ -1,20 +1,14 @@
 {
- "genere": "2026-12-29 05:15 UTC",
+ "genere": "2026-12-29 05:16 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1651,
   "todo": 1360,
-  "en_cours": 2,
-  "fait": 289,
+  "en_cours": 1,
+  "fait": 290,
   "maj_file": "2026-12-28"
  },
  "en_cours": [
-  {
-   "symbol": "TKO.PA",
-   "name": "Tikehau Capital",
-   "type": "rapide",
-   "started": "2026-12-29T04:52Z"
-  },
   {
    "symbol": "BRAV.ST",
    "name": "Bravida",
@@ -941,11 +935,11 @@
  },
  "realise": {
   "complete": 45,
-  "rapide": 244
+  "rapide": 245
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.7
+  "rapide": 11.9
  },
  "projection_objectif": {
   "complete": "2027-01-01",
@@ -1095,9 +1089,9 @@
   {
    "date": "2026-12-29",
    "complete": 2,
-   "rapide": 10,
+   "rapide": 11,
    "cumul_complete": 45,
-   "cumul_rapide": 244
+   "cumul_rapide": 245
   }
  ],
  "secteurs": {
@@ -1122,7 +1116,7 @@
    "complete_fait": 3
   },
   "finance": {
-   "fait": 54,
+   "fait": 55,
    "todo": 190,
    "complete_fait": 9
   },
@@ -2718,7 +2712,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 230,
+  "pas encore contrôlée": 231,
   "ok": 20,
   "corrigé": 41,
   "à revoir": 1
@@ -3866,6 +3860,11 @@
   },
   {
    "symbole": "SWED-A.ST",
+   "date": "2026-12-29",
+   "type": "rapide"
+  },
+  {
+   "symbole": "TKO.PA",
    "date": "2026-12-29",
    "type": "rapide"
   },
