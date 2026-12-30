@@ -1,21 +1,14 @@
 {
- "genere": "2026-12-30 01:26 UTC",
+ "genere": "2026-12-30 01:43 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1658,
   "todo": 1360,
-  "en_cours": 1,
-  "fait": 297,
+  "en_cours": 0,
+  "fait": 298,
   "maj_file": "2026-12-29"
  },
- "en_cours": [
-  {
-   "symbol": "CVE",
-   "name": "CENOVUS ENERGY INC.",
-   "type": "complete",
-   "started": "2026-12-30T01:20:00Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2026-12-30 04:47",
@@ -934,11 +927,11 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 45,
+  "complete": 46,
   "rapide": 252
  },
  "rythme_7_jours": {
-  "complete": 1.7,
+  "complete": 1.9,
   "rapide": 11.1
  },
  "projection_objectif": {
@@ -1095,9 +1088,9 @@
   },
   {
    "date": "2026-12-30",
-   "complete": 0,
+   "complete": 1,
    "rapide": 6,
-   "cumul_complete": 45,
+   "cumul_complete": 46,
    "cumul_rapide": 252
   }
  ],
@@ -1118,9 +1111,9 @@
    "complete_fait": 5
   },
   "energie": {
-   "fait": 15,
+   "fait": 16,
    "todo": 87,
-   "complete_fait": 3
+   "complete_fait": 4
   },
   "finance": {
    "fait": 61,
@@ -4029,8 +4022,8 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 185,
-  "ok": 49,
+  "pas encore contrôlée": 186,
+  "ok": 48,
   "corrigé": 65,
   "à revoir": 1
  },
@@ -4944,6 +4937,11 @@
    "symbole": "BPT.L",
    "date": "2026-12-30",
    "type": "rapide"
+  },
+  {
+   "symbole": "CVE",
+   "date": "2026-12-30",
+   "type": "complète"
   },
   {
    "symbole": "RBI.VI",
