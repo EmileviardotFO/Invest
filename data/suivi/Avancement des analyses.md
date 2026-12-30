@@ -9,7 +9,7 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-30 01:43 UTC.
+Généré le 2026-12-30 04:50 UTC.
 
 ## Objectif
 
@@ -51,18 +51,18 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 
 | Secteur | Faites | dont complètes | À faire |
 |---|---|---|---|
-| finance | 61 | 9 | 191 |
+| finance | 61 | 9 | 189 |
 | electrification | 56 | 5 | 193 |
 | luxe | 24 | 5 | 203 |
 | immobilier | 23 | 5 | 41 |
 | logiciels | 21 | 6 | 74 |
-| tech | 17 | 4 | 93 |
+| tech | 17 | 4 | 92 |
 | energie | 16 | 4 | 87 |
-| sante | 16 | 2 | 113 |
+| sante | 16 | 2 | 112 |
 | defense | 14 | 2 | 37 |
-| services-publics | 14 | 2 | 61 |
-| telecoms-medias | 13 | 1 | 63 |
-| mines | 12 | 0 | 130 |
+| services-publics | 14 | 2 | 60 |
+| telecoms-medias | 13 | 1 | 62 |
+| mines | 12 | 0 | 129 |
 | alimentation | 11 | 1 | 74 |
 
 ## Revues du dimanche

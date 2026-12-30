@@ -1,80 +1,58 @@
 {
- "genere": "2026-12-30 01:43 UTC",
+ "genere": "2026-12-30 04:50 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1658,
-  "todo": 1360,
-  "en_cours": 0,
+  "todo": 1353,
+  "en_cours": 7,
   "fait": 298,
   "maj_file": "2026-12-29"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-30 04:47",
-   "utc": "2026-12-30 04:47",
-   "complete": [
-    {
-     "symbol": "HLMA.L",
-     "name": "Halma",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 301,
-     "reason": "Leader européen du maillon Composants et instruments électroniques (n° 2 par capitalisation)"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "BURE.ST",
-     "name": "Bure Equity",
-     "maillon": "gestion-actifs",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 641
-    },
-    {
-     "symbol": "BRG.OL",
-     "name": "BORREGAARD ASA",
-     "maillon": "chimie",
-     "pays": "Norvège",
-     "source": "radar",
-     "priority": 697
-    },
-    {
-     "symbol": "A2A.MI",
-     "name": "A2A ENERGIA S.P.A.",
-     "maillon": "electricite",
-     "pays": "Italie",
-     "source": "radar",
-     "priority": 705
-    },
-    {
-     "symbol": "HTWS.L",
-     "name": "HELIOS TOWERS PLC",
-     "maillon": "telecoms",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 706
-    },
-    {
-     "symbol": "GMED",
-     "name": "GLOBUS MEDICAL INC",
-     "maillon": "materiel-medical",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 707
-    },
-    {
-     "symbol": "HG",
-     "name": "Hamilton Insurance Group, Ltd.",
-     "maillon": "assurance",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 709
-    }
-   ]
+   "symbol": "HLMA.L",
+   "name": "Halma",
+   "type": "complete",
+   "started": "2026-12-30T04:55Z"
   },
+  {
+   "symbol": "BURE.ST",
+   "name": "Bure Equity",
+   "type": "rapide",
+   "started": "2026-12-30T04:55Z"
+  },
+  {
+   "symbol": "BRG.OL",
+   "name": "BORREGAARD ASA",
+   "type": "rapide",
+   "started": "2026-12-30T04:55Z"
+  },
+  {
+   "symbol": "A2A.MI",
+   "name": "A2A ENERGIA S.P.A.",
+   "type": "rapide",
+   "started": "2026-12-30T04:55Z"
+  },
+  {
+   "symbol": "HTWS.L",
+   "name": "HELIOS TOWERS PLC",
+   "type": "rapide",
+   "started": "2026-12-30T04:55Z"
+  },
+  {
+   "symbol": "GMED",
+   "name": "GLOBUS MEDICAL INC",
+   "type": "rapide",
+   "started": "2026-12-30T04:55Z"
+  },
+  {
+   "symbol": "HG",
+   "name": "Hamilton Insurance Group, Ltd.",
+   "type": "rapide",
+   "started": "2026-12-30T04:55Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-31 01:13",
    "utc": "2026-12-31 01:13",
@@ -919,6 +897,71 @@
      "priority": 922
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-06 04:47",
+   "utc": "2027-01-06 04:47",
+   "complete": [
+    {
+     "symbol": "IBE.MC",
+     "name": "Iberdrola",
+     "maillon": "electricite",
+     "pays": "Espagne",
+     "source": "leader",
+     "priority": 667,
+     "reason": "Leader européen du maillon Électricité (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "SSE.L",
+     "name": "SSE PLC",
+     "maillon": "electricite",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 924
+    },
+    {
+     "symbol": "PROX.BR",
+     "name": "PROXIMUS",
+     "maillon": "telecoms",
+     "pays": "Belgique",
+     "source": "radar",
+     "priority": 925
+    },
+    {
+     "symbol": "TEL.OL",
+     "name": "TELENOR ASA",
+     "maillon": "telecoms",
+     "pays": "Norvège",
+     "source": "leader",
+     "priority": 926
+    },
+    {
+     "symbol": "SHC.L",
+     "name": "SHAFTESBURY CAPITAL PLC",
+     "maillon": "foncieres",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 934
+    },
+    {
+     "symbol": "CAST.ST",
+     "name": "Castellum Aktiebolag",
+     "maillon": "foncieres",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 935
+    },
+    {
+     "symbol": "KIT.OL",
+     "name": "KITRON ASA",
+     "maillon": "composants-instruments",
+     "pays": "Norvège",
+     "source": "radar",
+     "priority": 936
+    }
+   ]
   }
  ],
  "objectif": {
@@ -1117,7 +1160,7 @@
   },
   "finance": {
    "fait": 61,
-   "todo": 191,
+   "todo": 189,
    "complete_fait": 9
   },
   "immobilier": {
@@ -1137,27 +1180,27 @@
   },
   "mines": {
    "fait": 12,
-   "todo": 130,
+   "todo": 129,
    "complete_fait": 0
   },
   "sante": {
    "fait": 16,
-   "todo": 113,
+   "todo": 112,
    "complete_fait": 2
   },
   "services-publics": {
    "fait": 14,
-   "todo": 61,
+   "todo": 60,
    "complete_fait": 2
   },
   "tech": {
    "fait": 17,
-   "todo": 93,
+   "todo": 92,
    "complete_fait": 4
   },
   "telecoms-medias": {
    "fait": 13,
-   "todo": 63,
+   "todo": 62,
    "complete_fait": 1
   }
  },
