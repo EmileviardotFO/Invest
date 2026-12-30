@@ -15,12 +15,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 187
+- pas encore contrôlée : 188
 - corrigé : 65
 - ok : 48
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-29**. Fiches pas encore contrôlées : **187** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-29**. Fiches pas encore contrôlées : **188** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -371,6 +371,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - ABN.AS — rapide, analyse du 2026-12-30
 - ALMB.CO — rapide, analyse du 2026-12-30
 - BPT.L — rapide, analyse du 2026-12-30
+- BRG.OL — rapide, analyse du 2026-12-30
 - BURE.ST — rapide, analyse du 2026-12-30
 - CVE — complète, analyse du 2026-12-30
 - RBI.VI — rapide, analyse du 2026-12-30
