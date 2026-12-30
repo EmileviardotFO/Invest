@@ -4,8 +4,8 @@
  "file": {
   "total": 1658,
   "todo": 1353,
-  "en_cours": 4,
-  "fait": 301,
+  "en_cours": 3,
+  "fait": 302,
   "maj_file": "2026-12-29"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "HLMA.L",
    "name": "Halma",
    "type": "complete",
-   "started": "2026-12-30T04:55Z"
-  },
-  {
-   "symbol": "HTWS.L",
-   "name": "HELIOS TOWERS PLC",
-   "type": "rapide",
    "started": "2026-12-30T04:55Z"
   },
   {
@@ -953,11 +947,11 @@
  },
  "realise": {
   "complete": 46,
-  "rapide": 255
+  "rapide": 256
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.6
+  "rapide": 11.7
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1114,9 +1108,9 @@
   {
    "date": "2026-12-30",
    "complete": 1,
-   "rapide": 9,
+   "rapide": 10,
    "cumul_complete": 46,
-   "cumul_rapide": 255
+   "cumul_rapide": 256
   }
  ],
  "secteurs": {
@@ -1181,7 +1175,7 @@
    "complete_fait": 4
   },
   "telecoms-medias": {
-   "fait": 13,
+   "fait": 14,
    "todo": 62,
    "complete_fait": 1
   }
@@ -4047,7 +4041,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 189,
+  "pas encore contrôlée": 190,
   "ok": 48,
   "corrigé": 65,
   "à revoir": 1
@@ -4982,6 +4976,11 @@
    "symbole": "CVE",
    "date": "2026-12-30",
    "type": "complète"
+  },
+  {
+   "symbole": "HTWS.L",
+   "date": "2026-12-30",
+   "type": "rapide"
   },
   {
    "symbole": "RBI.VI",
