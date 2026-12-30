@@ -1,11 +1,11 @@
 {
- "genere": "2026-12-30 04:50 UTC",
+ "genere": "2026-12-30 05:05 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1658,
   "todo": 1353,
-  "en_cours": 7,
-  "fait": 298,
+  "en_cours": 6,
+  "fait": 299,
   "maj_file": "2026-12-29"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "HLMA.L",
    "name": "Halma",
    "type": "complete",
-   "started": "2026-12-30T04:55Z"
-  },
-  {
-   "symbol": "BURE.ST",
-   "name": "Bure Equity",
-   "type": "rapide",
    "started": "2026-12-30T04:55Z"
   },
   {
@@ -971,11 +965,11 @@
  },
  "realise": {
   "complete": 46,
-  "rapide": 252
+  "rapide": 253
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 11.1
+  "rapide": 11.3
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1132,9 +1126,9 @@
   {
    "date": "2026-12-30",
    "complete": 1,
-   "rapide": 6,
+   "rapide": 7,
    "cumul_complete": 46,
-   "cumul_rapide": 252
+   "cumul_rapide": 253
   }
  ],
  "secteurs": {
@@ -1159,7 +1153,7 @@
    "complete_fait": 4
   },
   "finance": {
-   "fait": 61,
+   "fait": 62,
    "todo": 189,
    "complete_fait": 9
   },
@@ -4065,7 +4059,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 186,
+  "pas encore contrôlée": 187,
   "ok": 48,
   "corrigé": 65,
   "à revoir": 1
@@ -4978,6 +4972,11 @@
   },
   {
    "symbole": "BPT.L",
+   "date": "2026-12-30",
+   "type": "rapide"
+  },
+  {
+   "symbole": "BURE.ST",
    "date": "2026-12-30",
    "type": "rapide"
   },
