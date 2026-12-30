@@ -1,80 +1,22 @@
 {
- "genere": "2026-12-29 09:34 UTC",
+ "genere": "2026-12-30 01:26 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1658,
-  "todo": 1367,
-  "en_cours": 0,
-  "fait": 291,
+  "todo": 1360,
+  "en_cours": 1,
+  "fait": 297,
   "maj_file": "2026-12-29"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-30 01:13",
-   "utc": "2026-12-30 01:13",
-   "complete": [
-    {
-     "symbol": "CVE",
-     "name": "CENOVUS ENERGY INC.",
-     "maillon": "exploration-production",
-     "pays": "Canada",
-     "source": "promotion",
-     "priority": 44,
-     "reason": "Promue par la passe rapide du 2026-12-28 (04 h 47) : qualité 79 et valorisation 60 tout juste au seuil (règle de repli, deux comparables seulement dans le maillon) ; PIÈGE POSSIBLE : PER 8,1 sur le baril de 2026 (WTI 83,50 $) contre ≈ 14,5 à un WTI de cycle ; dette nette au plus bas mais remontée par le rachat d'Athabasca : à trancher"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "UNI.MC",
-     "name": "Unicaja",
-     "maillon": "banques",
-     "pays": "Espagne",
-     "source": "radar",
-     "priority": 624
-    },
-    {
-     "symbol": "ALMB.CO",
-     "name": "Alm. Brand",
-     "maillon": "assurance",
-     "pays": "Danemark",
-     "source": "radar",
-     "priority": 626
-    },
-    {
-     "symbol": "BPT.L",
-     "name": "Bridgepoint",
-     "maillon": "gestion-actifs",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 635
-    },
-    {
-     "symbol": "ABN.AS",
-     "name": "ABN AMRO",
-     "maillon": "banques",
-     "pays": "Pays-Bas",
-     "source": "radar",
-     "priority": 636
-    },
-    {
-     "symbol": "RBI.VI",
-     "name": "Raiffeisen Bank International",
-     "maillon": "banques",
-     "pays": "Autriche",
-     "source": "radar",
-     "priority": 638
-    },
-    {
-     "symbol": "SCR.PA",
-     "name": "SCOR",
-     "maillon": "assurance",
-     "pays": "France",
-     "source": "radar",
-     "priority": 640
-    }
-   ]
-  },
+   "symbol": "CVE",
+   "name": "CENOVUS ENERGY INC.",
+   "type": "complete",
+   "started": "2026-12-30T01:20:00Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-30 04:47",
    "utc": "2026-12-30 04:47",
@@ -919,6 +861,71 @@
      "priority": 908
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-06 01:13",
+   "utc": "2027-01-06 01:13",
+   "complete": [
+    {
+     "symbol": "FRES.L",
+     "name": "Fresnillo",
+     "maillon": "or-precieux",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 666,
+     "reason": "Leader européen du maillon Or et métaux précieux (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "LHX",
+     "name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 909
+    },
+    {
+     "symbol": "OII",
+     "name": "OCEANEERING INTERNATIONAL INC",
+     "maillon": "services-petroliers",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 910
+    },
+    {
+     "symbol": "DECK",
+     "name": "DECKERS OUTDOOR CORP",
+     "maillon": "luxe-mode",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 912
+    },
+    {
+     "symbol": "SARO",
+     "name": "StandardAero, Inc.",
+     "maillon": "aeronautique-defense",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 920
+    },
+    {
+     "symbol": "BF-B",
+     "name": "BROWN FORMAN CORP",
+     "maillon": "boissons",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 921
+    },
+    {
+     "symbol": "CRI",
+     "name": "CARTERS INC",
+     "maillon": "luxe-mode",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 922
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +935,15 @@
  },
  "realise": {
   "complete": 45,
-  "rapide": 246
+  "rapide": 252
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.7,
+  "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-02",
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
@@ -1085,6 +1092,13 @@
    "rapide": 12,
    "cumul_complete": 45,
    "cumul_rapide": 246
+  },
+  {
+   "date": "2026-12-30",
+   "complete": 0,
+   "rapide": 6,
+   "cumul_complete": 45,
+   "cumul_rapide": 252
   }
  ],
  "secteurs": {
@@ -1105,12 +1119,12 @@
   },
   "energie": {
    "fait": 15,
-   "todo": 88,
+   "todo": 87,
    "complete_fait": 3
   },
   "finance": {
-   "fait": 55,
-   "todo": 197,
+   "fait": 61,
+   "todo": 191,
    "complete_fait": 9
   },
   "immobilier": {
@@ -4015,7 +4029,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 179,
+  "pas encore contrôlée": 185,
   "ok": 49,
   "corrigé": 65,
   "à revoir": 1
@@ -4914,6 +4928,36 @@
   {
    "symbole": "SVS.L",
    "date": "2026-12-23",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ABN.AS",
+   "date": "2026-12-30",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ALMB.CO",
+   "date": "2026-12-30",
+   "type": "rapide"
+  },
+  {
+   "symbole": "BPT.L",
+   "date": "2026-12-30",
+   "type": "rapide"
+  },
+  {
+   "symbole": "RBI.VI",
+   "date": "2026-12-30",
+   "type": "rapide"
+  },
+  {
+   "symbole": "SCR.PA",
+   "date": "2026-12-30",
+   "type": "rapide"
+  },
+  {
+   "symbole": "UNI.MC",
+   "date": "2026-12-30",
    "type": "rapide"
   }
  ],

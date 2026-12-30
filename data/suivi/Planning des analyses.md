@@ -2,29 +2,24 @@
 type: suivi
 thème: "[[Invest Outlook]]"
 agent: invest-outlook
-maj: 2026-12-29
+maj: 2026-12-30
 source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/Invest/blob/main/data/suivi)"
 ---
 # Planning des analyses
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-29 09:34 UTC.
+Généré le 2026-12-30 01:26 UTC.
 
-**File** : 1367 à faire · 0 en cours · 291 faites (file mise à jour le 2026-12-29).
+**File** : 1360 à faire · 1 en cours · 297 faites (file mise à jour le 2026-12-29).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 30/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : CENOVUS ENERGY INC. (CVE) — exploration-production · Canada · source promotion
-- Rapide : Unicaja (UNI.MC) — banques · Espagne · source radar
-- Rapide : Alm. Brand (ALMB.CO) — assurance · Danemark · source radar
-- Rapide : Bridgepoint (BPT.L) — gestion-actifs · Royaume-Uni · source radar
-- Rapide : ABN AMRO (ABN.AS) — banques · Pays-Bas · source radar
-- Rapide : Raiffeisen Bank International (RBI.VI) — banques · Autriche · source radar
-- Rapide : SCOR (SCR.PA) — assurance · France · source radar
+- CENOVUS ENERGY INC. (CVE) — complète, commencée 2026-12-30T01:20:00Z
+
+## Nuit du 30/12/2026
 
 ### Passe de 04:47
 - **Complète** : Halma (HLMA.L) — composants-instruments · Royaume-Uni · source leader
@@ -154,4 +149,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Mayr-Melnhof Karton Aktiengesellschaft (MMK.VI) — emballage · Autriche · source radar · petite capitalisation
 - Rapide : voestalpine AG (VOE.VI) — acier-aluminium · Autriche · source leader
 - Rapide : REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A. (RENE.LS) — electricite · Portugal · source radar
+
+## Nuit du 06/01/2027
+
+### Passe de 01:13
+- **Complète** : Fresnillo (FRES.L) — or-precieux · Royaume-Uni · source leader
+- Rapide : L3HARRIS TECHNOLOGIES, INC. /DE/ (LHX) — aeronautique-defense · États-Unis · source leader
+- Rapide : OCEANEERING INTERNATIONAL INC (OII) — services-petroliers · États-Unis · source radar
+- Rapide : DECKERS OUTDOOR CORP (DECK) — luxe-mode · États-Unis · source leader
+- Rapide : StandardAero, Inc. (SARO) — aeronautique-defense · États-Unis · source radar
+- Rapide : BROWN FORMAN CORP (BF-B) — boissons · États-Unis · source leader
+- Rapide : CARTERS INC (CRI) — luxe-mode · États-Unis · source radar · petite capitalisation
 
