@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-31 01:34 UTC",
+ "genere": "2026-12-31 05:19 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1658,
-  "todo": 1346,
-  "en_cours": 0,
-  "fait": 312,
+  "todo": 1339,
+  "en_cours": 6,
+  "fait": 313,
   "maj_file": "2026-12-29"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-31 04:47",
-   "utc": "2026-12-31 04:47",
-   "complete": [
-    {
-     "symbol": "DIE.BR",
-     "name": "D'IETEREN GROUP",
-     "maillon": "distribution-specialisee",
-     "pays": "Belgique",
-     "source": "leader",
-     "priority": 315,
-     "reason": "Leader européen du maillon Distribution spécialisée (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "BELFA",
-     "name": "BEL FUSE INC /NJ",
-     "maillon": "composants-instruments",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 737
-    },
-    {
-     "symbol": "DYVOX.ST",
-     "name": "Dynavox Group AB",
-     "maillon": "materiel-medical",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 748
-    },
-    {
-     "symbol": "LRE.L",
-     "name": "LANCASHIRE HOLDINGS LIMITED",
-     "maillon": "assurance",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 749
-    },
-    {
-     "symbol": "MONY.L",
-     "name": "MONY GROUP PLC",
-     "maillon": "internet",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 750
-    },
-    {
-     "symbol": "DRS",
-     "name": "Leonardo DRS, Inc.",
-     "maillon": "aeronautique-defense",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 751
-    },
-    {
-     "symbol": "BKE",
-     "name": "BUCKLE INC",
-     "maillon": "luxe-mode",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 753
-    }
-   ]
+   "symbol": "BELFA",
+   "name": "BEL FUSE INC /NJ",
+   "type": "rapide",
+   "started": "2026-12-31T04:52Z"
   },
+  {
+   "symbol": "DYVOX.ST",
+   "name": "Dynavox Group AB",
+   "type": "rapide",
+   "started": "2026-12-31T04:52Z"
+  },
+  {
+   "symbol": "LRE.L",
+   "name": "LANCASHIRE HOLDINGS LIMITED",
+   "type": "rapide",
+   "started": "2026-12-31T04:52Z"
+  },
+  {
+   "symbol": "MONY.L",
+   "name": "MONY GROUP PLC",
+   "type": "rapide",
+   "started": "2026-12-31T04:52Z"
+  },
+  {
+   "symbol": "DRS",
+   "name": "Leonardo DRS, Inc.",
+   "type": "rapide",
+   "started": "2026-12-31T04:52Z"
+  },
+  {
+   "symbol": "BKE",
+   "name": "BUCKLE INC",
+   "type": "rapide",
+   "started": "2026-12-31T04:52Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2027-01-01 01:13",
    "utc": "2027-01-01 01:13",
@@ -919,6 +891,71 @@
      "priority": 950
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-07 04:47",
+   "utc": "2027-01-07 04:47",
+   "complete": [
+    {
+     "symbol": "KO",
+     "name": "COCA COLA CO",
+     "maillon": "boissons",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 669,
+     "reason": "Leader du maillon Boissons (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "ISS.CO",
+     "name": "ISS A/S",
+     "maillon": "services-entreprises",
+     "pays": "Danemark",
+     "source": "leader",
+     "priority": 952
+    },
+    {
+     "symbol": "MGNS.L",
+     "name": "MORGAN SINDALL GROUP PLC",
+     "maillon": "construction-ingenierie",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 953
+    },
+    {
+     "symbol": "BAVA.CO",
+     "name": "BAVARIAN NORDIC A/S",
+     "maillon": "biotech",
+     "pays": "Danemark",
+     "source": "leader",
+     "priority": 954
+    },
+    {
+     "symbol": "JUP.L",
+     "name": "JUPITER FUND MANAGEMENT PLC",
+     "maillon": "gestion-actifs",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 962
+    },
+    {
+     "symbol": "BCG.L",
+     "name": "BALTIC CLASSIFIEDS GROUP PLC",
+     "maillon": "internet",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 963
+    },
+    {
+     "symbol": "D",
+     "name": "DOMINION ENERGY, INC",
+     "maillon": "electricite",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 964
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,15 +964,15 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 48,
+  "complete": 49,
   "rapide": 264
  },
  "rythme_7_jours": {
-  "complete": 1.9,
+  "complete": 2.0,
   "rapide": 11.1
  },
  "projection_objectif": {
-  "complete": "2027-01-02",
+  "complete": "2027-01-01",
   "rapide": "2027-01-04"
  },
  "historique": [
@@ -1095,9 +1132,9 @@
   },
   {
    "date": "2026-12-31",
-   "complete": 1,
+   "complete": 2,
    "rapide": 6,
-   "cumul_complete": 48,
+   "cumul_complete": 49,
    "cumul_rapide": 264
   }
  ],
@@ -1109,7 +1146,7 @@
   },
   "defense": {
    "fait": 14,
-   "todo": 37,
+   "todo": 36,
    "complete_fait": 2
   },
   "electrification": {
@@ -1124,7 +1161,7 @@
   },
   "finance": {
    "fait": 63,
-   "todo": 189,
+   "todo": 188,
    "complete_fait": 9
   },
   "immobilier": {
@@ -1134,13 +1171,13 @@
   },
   "logiciels": {
    "fait": 22,
-   "todo": 73,
+   "todo": 72,
    "complete_fait": 6
   },
   "luxe": {
-   "fait": 24,
-   "todo": 203,
-   "complete_fait": 5
+   "fait": 25,
+   "todo": 201,
+   "complete_fait": 6
   },
   "mines": {
    "fait": 13,
@@ -1149,7 +1186,7 @@
   },
   "sante": {
    "fait": 17,
-   "todo": 112,
+   "todo": 111,
    "complete_fait": 2
   },
   "services-publics": {
@@ -1159,7 +1196,7 @@
   },
   "tech": {
    "fait": 19,
-   "todo": 91,
+   "todo": 90,
    "complete_fait": 5
   },
   "telecoms-medias": {
@@ -4029,7 +4066,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 200,
+  "pas encore contrôlée": 201,
   "ok": 48,
   "corrigé": 65,
   "à revoir": 1
@@ -5009,6 +5046,11 @@
    "symbole": "CARM.PA",
    "date": "2026-12-31",
    "type": "rapide"
+  },
+  {
+   "symbole": "DIE.BR",
+   "date": "2026-12-31",
+   "type": "complète"
   },
   {
    "symbole": "DSCV.L",

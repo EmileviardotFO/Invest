@@ -9,22 +9,20 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-31 01:34 UTC.
+Généré le 2026-12-31 05:19 UTC.
 
-**File** : 1346 à faire · 0 en cours · 312 faites (file mise à jour le 2026-12-29).
+**File** : 1339 à faire · 6 en cours · 313 faites (file mise à jour le 2026-12-29).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 31/12/2026
+## En cours
 
-### Passe de 04:47
-- **Complète** : D'IETEREN GROUP (DIE.BR) — distribution-specialisee · Belgique · source leader
-- Rapide : BEL FUSE INC /NJ (BELFA) — composants-instruments · États-Unis · source radar · petite capitalisation
-- Rapide : Dynavox Group AB (DYVOX.ST) — materiel-medical · Suède · source radar · petite capitalisation
-- Rapide : LANCASHIRE HOLDINGS LIMITED (LRE.L) — assurance · Royaume-Uni · source radar
-- Rapide : MONY GROUP PLC (MONY.L) — internet · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Leonardo DRS, Inc. (DRS) — aeronautique-defense · États-Unis · source radar
-- Rapide : BUCKLE INC (BKE) — luxe-mode · États-Unis · source radar
+- BEL FUSE INC /NJ (BELFA) — rapide, commencée 2026-12-31T04:52Z
+- Dynavox Group AB (DYVOX.ST) — rapide, commencée 2026-12-31T04:52Z
+- LANCASHIRE HOLDINGS LIMITED (LRE.L) — rapide, commencée 2026-12-31T04:52Z
+- MONY GROUP PLC (MONY.L) — rapide, commencée 2026-12-31T04:52Z
+- Leonardo DRS, Inc. (DRS) — rapide, commencée 2026-12-31T04:52Z
+- BUCKLE INC (BKE) — rapide, commencée 2026-12-31T04:52Z
 
 ## Nuit du 01/01/2027
 
@@ -156,4 +154,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Ingredion Inc (INGR) — agroalimentaire · États-Unis · source radar
 - Rapide : WATERS CORP /DE/ (WAT) — outils-diagnostic · États-Unis · source leader
 - Rapide : BELLRING BRANDS, INC. (BRBR) — agroalimentaire · États-Unis · source radar · petite capitalisation
+
+### Passe de 04:47
+- **Complète** : COCA COLA CO (KO) — boissons · États-Unis · source leader
+- Rapide : ISS A/S (ISS.CO) — services-entreprises · Danemark · source leader
+- Rapide : MORGAN SINDALL GROUP PLC (MGNS.L) — construction-ingenierie · Royaume-Uni · source radar
+- Rapide : BAVARIAN NORDIC A/S (BAVA.CO) — biotech · Danemark · source leader
+- Rapide : JUPITER FUND MANAGEMENT PLC (JUP.L) — gestion-actifs · Royaume-Uni · source radar · petite capitalisation
+- Rapide : BALTIC CLASSIFIEDS GROUP PLC (BCG.L) — internet · Royaume-Uni · source radar · petite capitalisation
+- Rapide : DOMINION ENERGY, INC (D) — electricite · États-Unis · source leader
 
