@@ -15,12 +15,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 198
+- pas encore contrôlée : 199
 - corrigé : 65
 - ok : 48
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-29**. Fiches pas encore contrôlées : **198** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-29**. Fiches pas encore contrôlées : **199** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -386,5 +386,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - CARM.PA — rapide, analyse du 2026-12-31
 - DSCV.L — rapide, analyse du 2026-12-31
 - FICO — rapide, analyse du 2026-12-31
+- SOBO — rapide, analyse du 2026-12-31
 - WBD.MI — rapide, analyse du 2026-12-31
 
