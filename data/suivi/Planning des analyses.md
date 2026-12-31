@@ -11,13 +11,12 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-31 05:20 UTC.
 
-**File** : 1340 à faire · 2 en cours · 317 faites (file mise à jour le 2026-12-29).
+**File** : 1340 à faire · 1 en cours · 318 faites (file mise à jour le 2026-12-29).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
-- Leonardo DRS, Inc. (DRS) — rapide, commencée 2026-12-31T04:52Z
 - BUCKLE INC (BKE) — rapide, commencée 2026-12-31T04:52Z
 
 ## Nuit du 01/01/2027
