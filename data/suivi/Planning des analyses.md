@@ -11,14 +11,13 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2026-12-31 01:34 UTC.
 
-**File** : 1346 à faire · 4 en cours · 308 faites (file mise à jour le 2026-12-29).
+**File** : 1346 à faire · 3 en cours · 309 faites (file mise à jour le 2026-12-29).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - Exor (EXO.AS) — complète, commencée 2026-12-31T01:20Z
-- WEBUILD S.P.A. (WBD.MI) — rapide, commencée 2026-12-31T01:20Z
 - FAIR ISAAC CORP (FICO) — rapide, commencée 2026-12-31T01:20Z
 - South Bow Corp (SOBO) — rapide, commencée 2026-12-31T01:20Z
 
