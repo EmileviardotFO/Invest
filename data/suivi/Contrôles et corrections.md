@@ -15,12 +15,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 206
+- pas encore contrôlée : 207
 - corrigé : 65
 - ok : 48
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-29**. Fiches pas encore contrôlées : **206** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-29**. Fiches pas encore contrôlées : **207** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -384,6 +384,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - UNI.MC — rapide, analyse du 2026-12-30
 - ADEA — rapide, analyse du 2026-12-31
 - BELFA — rapide, analyse du 2026-12-31
+- BKE — rapide, analyse du 2026-12-31
 - CARM.PA — rapide, analyse du 2026-12-31
 - DIE.BR — complète, analyse du 2026-12-31
 - DRS — rapide, analyse du 2026-12-31
