@@ -15,12 +15,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 204
+- pas encore contrôlée : 205
 - corrigé : 65
 - ok : 48
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-29**. Fiches pas encore contrôlées : **204** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-29**. Fiches pas encore contrôlées : **205** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -391,6 +391,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - EXO.AS — complète, analyse du 2026-12-31
 - FICO — rapide, analyse du 2026-12-31
 - LRE.L — rapide, analyse du 2026-12-31
+- MONY.L — rapide, analyse du 2026-12-31
 - SOBO — rapide, analyse du 2026-12-31
 - WBD.MI — rapide, analyse du 2026-12-31
 
