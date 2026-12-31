@@ -12326,6 +12326,49 @@
     "chg": "Première fiche.",
     "s": "Passe rapide : qualité 57, potentiel 60, valorisation 70, confiance moyenne. Webuild (Milan : WBD, ex-Salini Impregilo), premier constructeur italien de grands travaux (ferroviaire, tunnels, barrages, pont de Messine via Eurolink). Douze mois au 2026-06-30 : CA 13 576 M€, EBITDA 1 244 M€ (9,2 %), résultat ajusté 262 M€. Carnet 53,7 Md€ (4,0 ans de CA), commandes 11,1 Md€ sur 2026. À 2,486 € (2026-12-30, −32 % sous le plus haut du 2026-02-10) : capitalisation 2,45 Md€, PER ajusté 9,4 (maillon 18,4), VE/EBITDA 2,0 (7,7 fois l'EBIT sans compter la trésorerie), dividende 3,3 %. Piège possible : le bénéfice ne devient pas trésorerie (trésorerie nette 1 445 M€ fin 2024, 363 M€ fin 2025, 110 M€ en juin 2026), 8,8 Md€ d'actifs sur contrats et de créances (5,2 fois les fonds propres), 22 Md€ de réclamations et 800 M€ de créances échues sur RFI rendues publiques le 2026-09-09 (−8 %), plus bas à 1,806 € le 2026-10-15. Baisse de mars : objectif 2026 flou et résiliation de Trojena (NEOM). Messine : visa refusé le 2025-10-29, nouvelle délibération CIPESS en attente. Salini 39,4 % (49 % des voix), CDP 16,5 %. Trevi racheté à 100 %. Éligible PEA. Espérance ≈ +8,6 % à 12 mois, 5,8 %/an à 5 ans, asymétrie 1,04. À surveiller. Analyse, pas une recommandation."
    }
+  ],
+  "FICO": [
+   {
+    "d": "2026-12-31",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 01 h 13",
+    "type": "rapide",
+    "cours": 604.73,
+    "verdict": "attendre — piège possible : le score FICO reste la référence du crédit américain et l'exercice clos le 2026-09-30 est record (CA 2 535 M$, +27 % ; résultat net 835 M$ ; cash-flow libre 1 034 M$), et le titre se paie 16,7 fois le bénéfice comptable et 14,2 fois le résultat d'exploitation (médianes du maillon logiciels : 42 et 34). Mais la chute de 64 % depuis le 1er janvier vient d'une décision de régulateur, pas du cycle : la FHFA a ouvert le crédit hypothécaire de Fannie Mae et Freddie Mac à VantageScore 4.0 (approuvés en avril, tous prêteurs le 2026-09-03, grille de prix unique le 2026-09-28), vendu 0,99 $ contre environ 10 $ pour FICO. Or l'hypothécaire pèse 58 % du CA Scores au T4 (≈ 37 % du CA total, bien plus du résultat) et c'est le prix unitaire, pas le volume, qui a porté la croissance. Le multiple bas repose sur un prix que le régulateur attaque ; pas de prévision 2027, dette de 5,3 Md$ et fonds propres négatifs.",
+    "n": {
+     "q": 63,
+     "p": 40,
+     "v": 60,
+     "conf": "moyenne",
+     "per": 16.7,
+     "per_base": "BPA dilué comptable de l'exercice clos le 2026-09-30 (36,32 $) = douze derniers mois ; 14,1 sur le BPA ajusté de 42,99 $",
+     "ev": 14.2,
+     "evk": "VE / EBIT comptable 2026 (17 971 / 1 265,7 M$)",
+     "fcf": 8.0,
+     "cap": 12.93,
+     "cap_unit": "Md$",
+     "nd_ebitda": 3.9,
+     "mop": 49.9,
+     "marge_fcf": 40.8,
+     "r40": 68,
+     "part_hypo_scores": 58,
+     "part_agences_ca": 60,
+     "nrr": 112,
+     "arr_g": 14,
+     "fcf_sbc": 6.6,
+     "piege": true,
+     "petite": false
+    },
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 3.5,
+     "09": 2.5,
+     "14": 3,
+     "15": 2
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 63, potentiel 40, valorisation 60, confiance moyenne. Fair Isaac (NYSE : FICO, États-Unis), score FICO et logiciels de décision ; exercice clos le 30 septembre. Exercice 2026 record : CA 2 535 M$ (+27 %), Scores 1 652 M$ (+41 %, marge de segment 90 %), résultat net 835 M$ (BPA 36,32 $, ajusté 42,99 $), cash-flow libre 1 034 M$. Mais −64 % depuis le 1er janvier (604,73 $ le 2026-12-30) : la FHFA a mis fin au monopole de FICO sur l'hypothécaire de Fannie et Freddie (VantageScore 4.0 pour les prêteurs agréés en avril, tous prêteurs le 2026-09-03, grille de prix unique le 2026-09-28, −26,5 % le 2026-09-29), les agences vendent VantageScore 0,99 $ (mars) et Rocket l'a adopté. L'hypothécaire fait 58 % du CA Scores au T4 (≈ 37 % du CA) et le prix unitaire a porté la croissance : baisse structurelle. Pas de prévision 2027, prix gelé à 10 $ pour le Preferred Program. À 604,73 $ : capitalisation 12,9 Md$, PER 16,7 (14,1 ajusté ; maillon 42), VE / EBIT 14,2 (maillon 33,9), cash-flow libre 8,0 %. Dette 5,3 Md$, dette nette / EBITDA 3,9, fonds propres −3,9 Md$ après 3,0 Md$ de rachats à 1 204 $ en moyenne. Si le CA hypothécaire baisse de 50 %, BPA ajusté ≈ 29,6 $ et PER ≈ 20. Espérance ≈ −0,9 % à 12 mois, 3,2 %/an à 5 ans, asymétrie 1,14. Attendre, piège possible. Analyse, pas une recommandation."
+   }
   ]
  }
 }
