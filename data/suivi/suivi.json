@@ -4,8 +4,8 @@
  "file": {
   "total": 1658,
   "todo": 1346,
-  "en_cours": 5,
-  "fait": 307,
+  "en_cours": 4,
+  "fait": 308,
   "maj_file": "2026-12-29"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "EXO.AS",
    "name": "Exor",
    "type": "complete",
-   "started": "2026-12-31T01:20Z"
-  },
-  {
-   "symbol": "DSCV.L",
-   "name": "DISCOVERIE GROUP PLC",
-   "type": "rapide",
    "started": "2026-12-31T01:20Z"
   },
   {
@@ -959,11 +953,11 @@
  },
  "realise": {
   "complete": 47,
-  "rapide": 260
+  "rapide": 261
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.6
+  "rapide": 10.7
  },
  "projection_objectif": {
   "complete": "2027-01-02",
@@ -1127,9 +1121,9 @@
   {
    "date": "2026-12-31",
    "complete": 0,
-   "rapide": 2,
+   "rapide": 3,
    "cumul_complete": 47,
-   "cumul_rapide": 260
+   "cumul_rapide": 261
   }
  ],
  "secteurs": {
@@ -1189,7 +1183,7 @@
    "complete_fait": 2
   },
   "tech": {
-   "fait": 18,
+   "fait": 19,
    "todo": 91,
    "complete_fait": 5
   },
@@ -4060,7 +4054,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 195,
+  "pas encore contrôlée": 196,
   "ok": 48,
   "corrigé": 65,
   "à revoir": 1
@@ -5038,6 +5032,11 @@
   },
   {
    "symbole": "CARM.PA",
+   "date": "2026-12-31",
+   "type": "rapide"
+  },
+  {
+   "symbole": "DSCV.L",
    "date": "2026-12-31",
    "type": "rapide"
   }
