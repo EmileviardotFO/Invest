@@ -1,80 +1,52 @@
 {
- "genere": "2026-12-30 05:23 UTC",
+ "genere": "2026-12-31 01:34 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1658,
-  "todo": 1353,
-  "en_cours": 0,
-  "fait": 305,
+  "todo": 1346,
+  "en_cours": 6,
+  "fait": 306,
   "maj_file": "2026-12-29"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2026-12-31 01:13",
-   "utc": "2026-12-31 01:13",
-   "complete": [
-    {
-     "symbol": "EXO.AS",
-     "name": "Exor",
-     "maillon": "conglomerats",
-     "pays": "Pays-Bas",
-     "source": "leader",
-     "priority": 305,
-     "reason": "Leader européen du maillon Conglomérats industriels (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "ADEA",
-     "name": "Adeia Inc.",
-     "maillon": "telecoms",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 710
-    },
-    {
-     "symbol": "CARM.PA",
-     "name": "Carmila",
-     "maillon": "foncieres",
-     "pays": "France",
-     "source": "radar",
-     "priority": 720
-    },
-    {
-     "symbol": "DSCV.L",
-     "name": "DISCOVERIE GROUP PLC",
-     "maillon": "composants-instruments",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 721
-    },
-    {
-     "symbol": "WBD.MI",
-     "name": "WEBUILD S.P.A.",
-     "maillon": "construction-ingenierie",
-     "pays": "Italie",
-     "source": "radar",
-     "priority": 723
-    },
-    {
-     "symbol": "FICO",
-     "name": "FAIR ISAAC CORP",
-     "maillon": "logiciels",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 725
-    },
-    {
-     "symbol": "SOBO",
-     "name": "South Bow Corp",
-     "maillon": "transport-hydrocarbures",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 736
-    }
-   ]
+   "symbol": "EXO.AS",
+   "name": "Exor",
+   "type": "complete",
+   "started": "2026-12-31T01:20Z"
   },
+  {
+   "symbol": "CARM.PA",
+   "name": "Carmila",
+   "type": "rapide",
+   "started": "2026-12-31T01:20Z"
+  },
+  {
+   "symbol": "DSCV.L",
+   "name": "DISCOVERIE GROUP PLC",
+   "type": "rapide",
+   "started": "2026-12-31T01:20Z"
+  },
+  {
+   "symbol": "WBD.MI",
+   "name": "WEBUILD S.P.A.",
+   "type": "rapide",
+   "started": "2026-12-31T01:20Z"
+  },
+  {
+   "symbol": "FICO",
+   "name": "FAIR ISAAC CORP",
+   "type": "rapide",
+   "started": "2026-12-31T01:20Z"
+  },
+  {
+   "symbol": "SOBO",
+   "name": "South Bow Corp",
+   "type": "rapide",
+   "started": "2026-12-31T01:20Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2026-12-31 04:47",
    "utc": "2026-12-31 04:47",
@@ -919,6 +891,71 @@
      "priority": 936
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-07 01:13",
+   "utc": "2027-01-07 01:13",
+   "complete": [
+    {
+     "symbol": "VOD.L",
+     "name": "Vodafone",
+     "maillon": "telecoms",
+     "pays": "Royaume-Uni",
+     "source": "leader",
+     "priority": 668,
+     "reason": "Leader européen du maillon Opérateurs télécoms et câble (n° 2 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "RS",
+     "name": "RELIANCE, INC.",
+     "maillon": "acier-aluminium",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 937
+    },
+    {
+     "symbol": "WING",
+     "name": "Wingstop Inc.",
+     "maillon": "restauration",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 938
+    },
+    {
+     "symbol": "O",
+     "name": "REALTY INCOME CORP",
+     "maillon": "foncieres",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 940
+    },
+    {
+     "symbol": "INGR",
+     "name": "Ingredion Inc",
+     "maillon": "agroalimentaire",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 948
+    },
+    {
+     "symbol": "WAT",
+     "name": "WATERS CORP /DE/",
+     "maillon": "outils-diagnostic",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 949
+    },
+    {
+     "symbol": "BRBR",
+     "name": "BELLRING BRANDS, INC.",
+     "maillon": "agroalimentaire",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 950
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 47,
-  "rapide": 258
+  "rapide": 259
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.7,
+  "rapide": 10.4
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "2027-01-02",
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
@@ -1092,6 +1129,13 @@
    "rapide": 12,
    "cumul_complete": 47,
    "cumul_rapide": 258
+  },
+  {
+   "date": "2026-12-31",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 47,
+   "cumul_rapide": 259
   }
  ],
  "secteurs": {
@@ -1107,12 +1151,12 @@
   },
   "electrification": {
    "fait": 56,
-   "todo": 193,
+   "todo": 191,
    "complete_fait": 5
   },
   "energie": {
    "fait": 16,
-   "todo": 87,
+   "todo": 86,
    "complete_fait": 4
   },
   "finance": {
@@ -1122,12 +1166,12 @@
   },
   "immobilier": {
    "fait": 23,
-   "todo": 41,
+   "todo": 40,
    "complete_fait": 5
   },
   "logiciels": {
    "fait": 21,
-   "todo": 74,
+   "todo": 73,
    "complete_fait": 6
   },
   "luxe": {
@@ -1152,12 +1196,12 @@
   },
   "tech": {
    "fait": 18,
-   "todo": 92,
+   "todo": 91,
    "complete_fait": 5
   },
   "telecoms-medias": {
-   "fait": 14,
-   "todo": 62,
+   "fait": 15,
+   "todo": 61,
    "complete_fait": 1
   }
  },
@@ -4022,7 +4066,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 193,
+  "pas encore contrôlée": 194,
   "ok": 48,
   "corrigé": 65,
   "à revoir": 1
@@ -4991,6 +5035,11 @@
   {
    "symbole": "UNI.MC",
    "date": "2026-12-30",
+   "type": "rapide"
+  },
+  {
+   "symbole": "ADEA",
+   "date": "2026-12-31",
    "type": "rapide"
   }
  ],

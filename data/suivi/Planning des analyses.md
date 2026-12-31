@@ -2,29 +2,29 @@
 type: suivi
 thème: "[[Invest Outlook]]"
 agent: invest-outlook
-maj: 2026-12-30
+maj: 2026-12-31
 source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/Invest/blob/main/data/suivi)"
 ---
 # Planning des analyses
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-30 05:23 UTC.
+Généré le 2026-12-31 01:34 UTC.
 
-**File** : 1353 à faire · 0 en cours · 305 faites (file mise à jour le 2026-12-29).
+**File** : 1346 à faire · 6 en cours · 306 faites (file mise à jour le 2026-12-29).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 31/12/2026
+## En cours
 
-### Passe de 01:13
-- **Complète** : Exor (EXO.AS) — conglomerats · Pays-Bas · source leader
-- Rapide : Adeia Inc. (ADEA) — telecoms · États-Unis · source radar · petite capitalisation
-- Rapide : Carmila (CARM.PA) — foncieres · France · source radar
-- Rapide : DISCOVERIE GROUP PLC (DSCV.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
-- Rapide : WEBUILD S.P.A. (WBD.MI) — construction-ingenierie · Italie · source radar
-- Rapide : FAIR ISAAC CORP (FICO) — logiciels · États-Unis · source radar
-- Rapide : South Bow Corp (SOBO) — transport-hydrocarbures · États-Unis · source radar
+- Exor (EXO.AS) — complète, commencée 2026-12-31T01:20Z
+- Carmila (CARM.PA) — rapide, commencée 2026-12-31T01:20Z
+- DISCOVERIE GROUP PLC (DSCV.L) — rapide, commencée 2026-12-31T01:20Z
+- WEBUILD S.P.A. (WBD.MI) — rapide, commencée 2026-12-31T01:20Z
+- FAIR ISAAC CORP (FICO) — rapide, commencée 2026-12-31T01:20Z
+- South Bow Corp (SOBO) — rapide, commencée 2026-12-31T01:20Z
+
+## Nuit du 31/12/2026
 
 ### Passe de 04:47
 - **Complète** : D'IETEREN GROUP (DIE.BR) — distribution-specialisee · Belgique · source leader
@@ -154,4 +154,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : SHAFTESBURY CAPITAL PLC (SHC.L) — foncieres · Royaume-Uni · source radar
 - Rapide : Castellum Aktiebolag (CAST.ST) — foncieres · Suède · source leader
 - Rapide : KITRON ASA (KIT.OL) — composants-instruments · Norvège · source radar · petite capitalisation
+
+## Nuit du 07/01/2027
+
+### Passe de 01:13
+- **Complète** : Vodafone (VOD.L) — telecoms · Royaume-Uni · source leader
+- Rapide : RELIANCE, INC. (RS) — acier-aluminium · États-Unis · source leader
+- Rapide : Wingstop Inc. (WING) — restauration · États-Unis · source radar
+- Rapide : REALTY INCOME CORP (O) — foncieres · États-Unis · source leader
+- Rapide : Ingredion Inc (INGR) — agroalimentaire · États-Unis · source radar
+- Rapide : WATERS CORP /DE/ (WAT) — outils-diagnostic · États-Unis · source leader
+- Rapide : BELLRING BRANDS, INC. (BRBR) — agroalimentaire · États-Unis · source radar · petite capitalisation
 
