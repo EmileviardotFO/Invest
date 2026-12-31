@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "parametres": {
   "MIN_MCAP": 300000000.0,
   "REF_MCAP": 2000000000.0,
@@ -475,9 +475,9 @@
    ]
   ],
   [
-   "SNDK",
+   "MRNA",
    [
-    "PER < 2"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -487,15 +487,15 @@
    ]
   ],
   [
-   "AMT",
+   "SNDK",
    [
-    "marge brute > 90 % hors logiciel"
+    "PER < 2"
    ]
   ],
   [
-   "MRNA",
+   "AMT",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -609,15 +609,15 @@
    ]
   ],
   [
-   "RVMD",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "CCI",
    [
     "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "RVMD",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -627,19 +627,25 @@
    ]
   ],
   [
-   "ALAB",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "DHI",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
+   "ALAB",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "CPNG",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "RBRK",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -654,12 +660,6 @@
    "DXCM",
    [
     "ROIC > 150 %"
-   ]
-  ],
-  [
-   "RBRK",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -705,12 +705,6 @@
    ]
   ],
   [
-   "UTHR",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "U",
    [
     "dette introuvable : balise à vérifier"
@@ -723,9 +717,21 @@
    ]
   ],
   [
+   "UTHR",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "MDB",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "L",
+   [
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -733,12 +739,6 @@
    [
     "dette introuvable : balise à vérifier",
     "ROIC > 150 %"
-   ]
-  ],
-  [
-   "L",
-   [
-    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -779,13 +779,13 @@
    ]
   ],
   [
-   "SMMT",
+   "AKAM",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "CRDO",
+   "SMMT",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -797,15 +797,15 @@
    ]
   ],
   [
-   "CHRW",
+   "NTSK",
    [
-    "marge brute > 90 % hors logiciel"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "AKAM",
+   "CHRW",
    [
-    "dette introuvable : balise à vérifier"
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -815,13 +815,13 @@
    ]
   ],
   [
-   "NBIX",
+   "CRDO",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "NTSK",
+   "NBIX",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -839,9 +839,9 @@
    ]
   ],
   [
-   "WPC",
+   "DT",
    [
-    "marge brute > 90 % hors logiciel"
+    "ROIC > 150 %"
    ]
   ],
   [
@@ -851,9 +851,15 @@
    ]
   ],
   [
-   "DT",
+   "WPC",
    [
-    "ROIC > 150 %"
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "FROG",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -863,13 +869,13 @@
    ]
   ],
   [
-   "MAA",
+   "IONQ",
    [
-    "dette introuvable : balise à vérifier"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "FROG",
+   "MAA",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -884,12 +890,6 @@
    "TXT",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "IONQ",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -918,19 +918,7 @@
    ]
   ],
   [
-   "FRHC",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
    "TOL",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "PINS",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -942,9 +930,21 @@
    ]
   ],
   [
+   "FRHC",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
    "GSAT",
    [
     "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "PINS",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -966,7 +966,7 @@
    ]
   ],
   [
-   "GMED",
+   "HNGE",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -978,7 +978,7 @@
    ]
   ],
   [
-   "HNGE",
+   "GMED",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -987,6 +987,12 @@
    "MDGL",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "KNTK",
+   [
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -1002,19 +1008,7 @@
    ]
   ],
   [
-   "CTRE",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
-   "CPT",
-   [
-    "marge brute impossible"
-   ]
-  ],
-  [
-   "KNTK",
+   "UHAL",
    [
     "marge brute > 90 % hors logiciel"
    ]
@@ -1026,9 +1020,15 @@
    ]
   ],
   [
-   "UHAL",
+   "CTRE",
    [
     "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "CPT",
+   [
+    "marge brute impossible"
    ]
   ],
   [
@@ -1074,13 +1074,7 @@
    ]
   ],
   [
-   "RYTM",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "DKNG",
+   "YOU",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1092,13 +1086,19 @@
    ]
   ],
   [
-   "GTLB",
+   "DKNG",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "YOU",
+   "RYTM",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "GTLB",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1111,9 +1111,21 @@
    ]
   ],
   [
+   "TWST",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
    "NAVN",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "KNSA",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -1129,13 +1141,7 @@
    ]
   ],
   [
-   "KNSA",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "TWST",
+   "MSGK",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -1144,12 +1150,6 @@
    "DUOL",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "MSGK",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -1171,7 +1171,7 @@
    ]
   ],
   [
-   "DBX",
+   "SOBO",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1183,7 +1183,7 @@
    ]
   ],
   [
-   "SOBO",
+   "DBX",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1207,46 +1207,21 @@
    ]
   ],
   [
-   "IMVT",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "AXSM",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "TTD",
+   "IMVT",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "ERAS",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "AUR",
-   [
-    "dette introuvable : balise à vérifier",
-    "marge brute impossible"
    ]
   ],
   [
    "SM",
    [
     "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
-   "PCVX",
-   [
-    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -1262,7 +1237,38 @@
    ]
   ],
   [
+   "ERAS",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "TTD",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "AUR",
+   [
+    "dette introuvable : balise à vérifier",
+    "marge brute impossible"
+   ]
+  ],
+  [
+   "PCVX",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "XMTR",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "CGON",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -1274,12 +1280,6 @@
    ]
   ],
   [
-   "CGON",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "TTAN",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
@@ -1287,6 +1287,12 @@
   ],
   [
    "CAVA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "TENB",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1304,25 +1310,7 @@
    ]
   ],
   [
-   "LYFT",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "TENB",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "DNTH",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "VICR",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1334,21 +1322,15 @@
    ]
   ],
   [
-   "VRNS",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "MMED",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "LQDA",
+   "LYFT",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "VICR",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -1358,7 +1340,7 @@
    ]
   ],
   [
-   "TVTX",
+   "LQDA",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -1370,13 +1352,13 @@
    ]
   ],
   [
-   "CRUS",
+   "MMED",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "SRRK",
+   "TVTX",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -1385,6 +1367,12 @@
    "KVYO",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "SRRK",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -1400,9 +1388,9 @@
    ]
   ],
   [
-   "XENE",
+   "CRUS",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -1412,15 +1400,15 @@
    ]
   ],
   [
-   "HRI",
+   "XENE",
    [
-    "marge brute > 90 % hors logiciel"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "AGX",
+   "HRI",
    [
-    "dette introuvable : balise à vérifier"
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -1436,19 +1424,7 @@
    ]
   ],
   [
-   "WTM",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
-   "TNL",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
-   "PATH",
+   "AGX",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1461,15 +1437,33 @@
    ]
   ],
   [
-   "RDN",
+   "TNL",
    [
     "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "WTM",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "PATH",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
    "SEZL",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "RDN",
+   [
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -1485,15 +1479,15 @@
    ]
   ],
   [
-   "DLB",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "VRDN",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "EXTR",
+   [
+    "ROIC > 150 %"
    ]
   ],
   [
@@ -1503,7 +1497,7 @@
    ]
   ],
   [
-   "PAY",
+   "DLB",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1521,25 +1515,13 @@
    ]
   ],
   [
+   "PAY",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "PL",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "TNGX",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "EXTR",
-   [
-    "ROIC > 150 %"
-   ]
-  ],
-  [
-   "VAC",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1551,13 +1533,19 @@
    ]
   ],
   [
-   "GRAL",
+   "VAC",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "MBLY",
+   "TNGX",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "GRAL",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1569,7 +1557,25 @@
    ]
   ],
   [
+   "AVPT",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "MBLY",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "IRTC",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "IBRX",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -1581,39 +1587,9 @@
    ]
   ],
   [
-   "AVPT",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "IBRX",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "OKLO",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "MRP",
-   [
-    "marge opérationnelle > 80 %"
-   ]
-  ],
-  [
-   "HTFL",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "IRT",
-   [
-    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -1623,25 +1599,7 @@
    ]
   ],
   [
-   "MBX",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "TARS",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "IRON",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "PTRN",
+   "HTFL",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1653,25 +1611,31 @@
    ]
   ],
   [
-   "BETA",
+   "IRT",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "MRP",
+   [
+    "marge opérationnelle > 80 %"
+   ]
+  ],
+  [
+   "TARS",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "JOBY",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "ELVN",
+   "MBX",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "ABCL",
+   "IRON",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -1683,7 +1647,7 @@
    ]
   ],
   [
-   "SKE",
+   "PTRN",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1695,15 +1659,39 @@
    ]
   ],
   [
+   "ABCL",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
    "VKTX",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
+   "ELVN",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "BETA",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
    "APLD",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "SKE",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -1719,9 +1707,9 @@
    ]
   ],
   [
-   "OLED",
+   "JOBY",
    [
-    "dette introuvable : balise à vérifier"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -1731,13 +1719,19 @@
    ]
   ],
   [
-   "DYN",
+   "QBTS",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "QBTS",
+   "OLED",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "DYN",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -1755,25 +1749,25 @@
    ]
   ],
   [
-   "AD",
-   [
-    "marge opérationnelle > 80 %"
-   ]
-  ],
-  [
-   "PLSE",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "COCO",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
+   "AD",
+   [
+    "marge opérationnelle > 80 %"
+   ]
+  ],
+  [
    "RSI",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "PLSE",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1791,13 +1785,7 @@
    ]
   ],
   [
-   "UEC",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "ENPH",
+   "ONDS",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -1809,19 +1797,13 @@
    ]
   ],
   [
-   "ONDS",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "IOVA",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "AAOI",
+   "ENPH",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -1833,7 +1815,55 @@
    ]
   ],
   [
+   "UEC",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
    "FRSH",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "CXW",
+   [
+    "PER < 2"
+   ]
+  ],
+  [
+   "AAOI",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "BEAM",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "BTE",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "WT",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "NAMS",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "SPSC",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1846,63 +1876,9 @@
    ]
   ],
   [
-   "CXW",
-   [
-    "PER < 2"
-   ]
-  ],
-  [
-   "NAMS",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "BTE",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "SPSC",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "WT",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
    "XNCR",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "BEAM",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "PTON",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "IDYA",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "SEPN",
-   [
-    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -1912,13 +1888,19 @@
    ]
   ],
   [
-   "CLDX",
+   "IDYA",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "DMRA",
+   "PTON",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "SEPN",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1930,7 +1912,31 @@
    ]
   ],
   [
+   "AMPL",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "CLDX",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "KBH",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "DMRA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "PVLA",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -1942,15 +1948,15 @@
    ]
   ],
   [
-   "AMPL",
+   "WRBY",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "PVLA",
+   "REPL",
    [
-    "dette introuvable : balise à vérifier"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -1966,37 +1972,7 @@
    ]
   ],
   [
-   "WRBY",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "RCUS",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "REPL",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "VERA",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "STOK",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "SAM",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -2008,7 +1984,13 @@
    ]
   ],
   [
-   "AZTA",
+   "RCUS",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "SAM",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -2020,13 +2002,19 @@
    ]
   ],
   [
-   "CSR",
+   "AZTA",
    [
-    "marge brute > 90 % hors logiciel"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "PPTA",
+   "STOK",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "ATEX",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -2035,6 +2023,18 @@
    "TRVI",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "RUN",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "CSR",
+   [
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -2051,19 +2051,7 @@
    ]
   ],
   [
-   "ATEX",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "RUN",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
-   "IEP",
+   "PPTA",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -2075,15 +2063,21 @@
    ]
   ],
   [
-   "RARE",
+   "RXRX",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "IEP",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "KRSA",
+   "RARE",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -2093,9 +2087,9 @@
    ]
   ],
   [
-   "COHU",
+   "SDGR",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -2105,43 +2099,25 @@
    ]
   ],
   [
-   "TBBK",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
    "AGIO",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "SDGR",
+   "COHU",
    [
-    "dette introuvable : balise à vérifier"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "RXRX",
+   "TBBK",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
    "HCSG",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "PRCT",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "TYRA",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -2153,9 +2129,21 @@
    ]
   ],
   [
-   "LMAT",
+   "PRCT",
    [
-    "dette introuvable : balise à vérifier"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "KRSA",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "ASAN",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -2166,21 +2154,27 @@
    ]
   ],
   [
-   "ASAN",
+   "LMAT",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "LUNR",
+   "TYRA",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
    "MQ",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "LUNR",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -2196,18 +2190,6 @@
    ]
   ],
   [
-   "QS",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "RUM",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "VIR",
    [
     "dette introuvable : balise à vérifier"
@@ -2220,13 +2202,37 @@
    ]
   ],
   [
-   "ZBIO",
+   "QS",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "ARLO",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "RUM",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "ZD",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "ZD",
+   "AGL",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "ZBIO",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -2238,21 +2244,15 @@
    ]
   ],
   [
-   "ARLO",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "RDW",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "PLUG",
+   "SG",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -2268,15 +2268,15 @@
    ]
   ],
   [
-   "SG",
+   "PLUG",
    [
-    "dette introuvable : balise à vérifier"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "AGL",
+   "BL",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -2298,18 +2298,6 @@
    ]
   ],
   [
-   "BL",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "AMBA",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "ANAB",
    [
     "dette introuvable : balise à vérifier",
@@ -2323,31 +2311,19 @@
    ]
   ],
   [
+   "AMBA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "RVLV",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "ABSI",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "VOYG",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "KMTS",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "GPCR",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "ANRO",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -2359,13 +2335,37 @@
    ]
   ],
   [
+   "KMTS",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "BFLY",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "VOYG",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "GPCR",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "GNL",
    [
     "marge brute > 90 % hors logiciel"
    ]
   ],
   [
-   "TSHA",
+   "ANRO",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -2378,9 +2378,10 @@
    ]
   ],
   [
-   "BFLY",
+   "NTLA",
    [
-    "dette introuvable : balise à vérifier"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier",
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -2390,15 +2391,21 @@
    ]
   ],
   [
-   "RVLV",
+   "TSHA",
    [
-    "dette introuvable : balise à vérifier"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
    "PD",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "DMLP",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -2410,19 +2417,6 @@
   [
    "PRSU",
    [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
-   "DMLP",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "NTLA",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier",
     "marge brute > 90 % hors logiciel"
    ]
   ],
@@ -2445,27 +2439,9 @@
    ]
   ],
   [
-   "STAA",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "SLN",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "SMR",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "UMH",
-   [
-    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -2475,9 +2451,15 @@
    ]
   ],
   [
-   "AMPX",
+   "NVAX",
    [
-    "dette introuvable : balise à vérifier"
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "UMH",
+   [
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -2488,9 +2470,9 @@
    ]
   ],
   [
-   "NVAX",
+   "CBLL",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -2500,7 +2482,7 @@
    ]
   ],
   [
-   "LSPD",
+   "SMR",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -2512,21 +2494,15 @@
    ]
   ],
   [
-   "OCUL",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "CBLL",
+   "LSPD",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "MLYS",
+   "STAA",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -2536,9 +2512,63 @@
    ]
   ],
   [
+   "AMPX",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "OCUL",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "MLYS",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "JBIO",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "IRMD",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "PUBM",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "CBIO",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "NPK",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "SIBN",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "ATLC",
+   [
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -2554,54 +2584,6 @@
    ]
   ],
   [
-   "IRMD",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "ATLC",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
-   "NPK",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "JBIO",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "PUBM",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "SIBN",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "OPEN",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "ANGX",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "LQDT",
    [
     "dette introuvable : balise à vérifier"
@@ -2614,13 +2596,7 @@
    ]
   ],
   [
-   "INOD",
-   [
-    "ROIC > 150 %"
-   ]
-  ],
-  [
-   "CSTL",
+   "OPEN",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -2632,15 +2608,51 @@
    ]
   ],
   [
+   "CSTL",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "ANGX",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "INOD",
+   [
+    "ROIC > 150 %"
+   ]
+  ],
+  [
    "NXDR",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
+   "OSPN",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "CYRX",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
    "COUR",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "DCBO",
+   [
+    "ROIC > 150 %"
    ]
   ],
   [
@@ -2662,25 +2674,13 @@
    ]
   ],
   [
-   "OSPN",
+   "VISN",
    [
-    "dette introuvable : balise à vérifier"
+    "PER < 2"
    ]
   ],
   [
    "EVER",
-   [
-    "ROIC > 150 %"
-   ]
-  ],
-  [
-   "CYRX",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "DCBO",
    [
     "ROIC > 150 %"
    ]
@@ -2692,22 +2692,16 @@
    ]
   ],
   [
-   "VISN",
-   [
-    "PER < 2"
-   ]
-  ],
-  [
-   "KEEL",
-   [
-    "marge brute impossible"
-   ]
-  ],
-  [
    "SVRA",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier",
     "marge brute impossible"
+   ]
+  ],
+  [
+   "PRME",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -2717,13 +2711,25 @@
    ]
   ],
   [
+   "TLS",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
    "AIP",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "CNL",
+   "ORIC",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "SWBI",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -2736,9 +2742,9 @@
    ]
   ],
   [
-   "ORIC",
+   "KEEL",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "marge brute impossible"
    ]
   ],
   [
@@ -2748,25 +2754,13 @@
    ]
   ],
   [
-   "SWBI",
+   "CNL",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "TLS",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "PRME",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "TRIP",
+   "SGHT",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -2790,7 +2784,7 @@
    ]
   ],
   [
-   "SGHT",
+   "TRIP",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -2802,15 +2796,15 @@
    ]
   ],
   [
-   "ARDX",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "KBDC",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "BBAI",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -2820,7 +2814,13 @@
    ]
   ],
   [
-   "BBAI",
+   "AI",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "ARDX",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -2838,19 +2838,7 @@
    ]
   ],
   [
-   "AI",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "NUAI",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "SANA",
+   "SLDB",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -2862,7 +2850,13 @@
    ]
   ],
   [
-   "SLDB",
+   "TBN",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "SANA",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -2874,9 +2868,21 @@
    ]
   ],
   [
-   "TBN",
+   "NUAI",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "AURA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "FLGT",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -2892,12 +2898,6 @@
    ]
   ],
   [
-   "AURA",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "SGMT",
    [
     "dette introuvable : balise à vérifier"
@@ -2910,21 +2910,15 @@
    ]
   ],
   [
-   "FLGT",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "ACDC",
    [
     "marge brute impossible"
    ]
   ],
   [
-   "EOSE",
+   "MFA",
    [
-    "marge brute impossible"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -2934,7 +2928,7 @@
    ]
   ],
   [
-   "MFA",
+   "LEGH",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -2947,9 +2941,15 @@
    ]
   ],
   [
-   "LEGH",
+   "TIPT",
    [
-    "dette introuvable : balise à vérifier"
+    "PER < 2"
+   ]
+  ],
+  [
+   "EOSE",
+   [
+    "marge brute impossible"
    ]
   ],
   [
@@ -2965,24 +2965,6 @@
    ]
   ],
   [
-   "UMAC",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "FENC",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "TIPT",
-   [
-    "PER < 2"
-   ]
-  ],
-  [
    "CNNE",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
@@ -2990,6 +2972,12 @@
   ],
   [
    "GERN",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "FENC",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -3007,25 +2995,13 @@
    ]
   ],
   [
-   "SAFE",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
    "NVCT",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "BCAX",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "JANX",
+   "UMAC",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -3037,19 +3013,19 @@
    ]
   ],
   [
-   "ABUS",
+   "SAFE",
    [
-    "marge opérationnelle > 80 %"
+    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
-   "ACRS",
+   "JANX",
    [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "DC",
+   "BCAX",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -3067,15 +3043,9 @@
    ]
   ],
   [
-   "ENTX",
+   "ACRS",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "GRPN",
-   [
-    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -3085,19 +3055,19 @@
    ]
   ],
   [
-   "DMAC",
+   "GRPN",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "DC",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "PKE",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "PACB",
+   "ENTX",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -3115,7 +3085,25 @@
    ]
   ],
   [
-   "AVBP",
+   "PKE",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "TKNO",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "DMAC",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "DSGN",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -3127,15 +3115,33 @@
    ]
   ],
   [
-   "DSGN",
+   "WVE",
    [
     "dette introuvable : balise à vérifier"
    ]
   ],
   [
-   "TKNO",
+   "AVBP",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "PACB",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "FDMT",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "MNPR",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -3145,21 +3151,9 @@
    ]
   ],
   [
-   "KOPN",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "IMMX",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "FDMT",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -3175,44 +3169,19 @@
    ]
   ],
   [
-   "LPTH",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "WVE",
+   "KOPN",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "MNPR",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "FCEL",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "HNST",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "CRMD",
-   [
-    "dette introuvable : balise à vérifier",
-    "marge brute impossible"
    ]
   ],
   [
    "LYEL",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "HNST",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -3224,7 +3193,26 @@
    ]
   ],
   [
-   "ASMB",
+   "CRMD",
+   [
+    "dette introuvable : balise à vérifier",
+    "marge brute impossible"
+   ]
+  ],
+  [
+   "FCEL",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "ABUS",
+   [
+    "marge opérationnelle > 80 %"
+   ]
+  ],
+  [
+   "LPTH",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -3236,15 +3224,9 @@
    ]
   ],
   [
-   "UAMY",
+   "ASMB",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "OVID",
-   [
-    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -3254,9 +3236,33 @@
    ]
   ],
   [
+   "OVID",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "SFIX",
    [
     "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "OLP",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "DNA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "UAMY",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
@@ -3272,7 +3278,31 @@
    ]
   ],
   [
-   "OLP",
+   "RGNX",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "CTMX",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "RZLT",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "ALMS",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "PEPG",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -3285,76 +3315,15 @@
    ]
   ],
   [
-   "TECX",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "RGNX",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "ALMS",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "CTMX",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
    "EVEX",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "DNA",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "NNE",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "ASPN",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "PEPG",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "STTK",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "RZLT",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "AVTX",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier",
-    "marge brute impossible"
    ]
   ],
   [
@@ -3370,21 +3339,15 @@
    ]
   ],
   [
-   "GLAD",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "SATL",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
-   "MASS",
+   "TECX",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "NNE",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -3394,19 +3357,20 @@
    ]
   ],
   [
-   "ARVN",
+   "AVTX",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier",
+    "marge brute impossible"
+   ]
+  ],
+  [
+   "ASPN",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "AGNT",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "NVEC",
+   "GLAD",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -3418,43 +3382,19 @@
    ]
   ],
   [
-   "BXC",
+   "MASS",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
   ],
   [
-   "NGNE",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "XMAX",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "ASPI",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "PRLD",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "PNRG",
+   "SATL",
    [
     "marge brute > 90 % hors logiciel"
    ]
   ],
   [
-   "SPRY",
+   "BXC",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -3466,9 +3406,27 @@
    ]
   ],
   [
-   "RCAT",
+   "NVEC",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "ARVN",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "PNRG",
+   [
+    "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "NGNE",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -3478,7 +3436,43 @@
    ]
   ],
   [
+   "AGNT",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "XMAX",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "SPRY",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
    "IPSC",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "PRLD",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
+   "ASPI",
+   [
+    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
+   ]
+  ],
+  [
+   "RCAT",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -3496,9 +3490,21 @@
    ]
   ],
   [
+   "USNA",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "GOGO",
    [
     "marge brute > 90 % hors logiciel"
+   ]
+  ],
+  [
+   "FRD",
+   [
+    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -3508,7 +3514,7 @@
    ]
   ],
   [
-   "USNA",
+   "NAUT",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -3520,31 +3526,7 @@
    ]
   ],
   [
-   "QTTB",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "FRD",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "NAUT",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "VNDA",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "AVIR",
    [
     "dette introuvable : balise à vérifier"
    ]
@@ -3557,12 +3539,6 @@
   ],
   [
    "SES",
-   [
-    "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
-   ]
-  ],
-  [
-   "HOWL",
    [
     "trésorerie nette alors que dette > 3 fois l'EBITDA : balise trésorerie à vérifier"
    ]
@@ -3599,6 +3575,12 @@
    ]
   ],
   [
+   "VRNS",
+   [
+    "dette introuvable : balise à vérifier"
+   ]
+  ],
+  [
    "TRTN-PA",
    [
     "marge opérationnelle > 80 %"
@@ -3609,26 +3591,26 @@
   "tech": 173,
   "logiciels": 196,
   "luxe": 270,
-  "sante": 405,
-  "finance": 420,
+  "sante": 402,
+  "finance": 419,
   "energie": 126,
   "alimentation": 64,
   "defense": 44,
-  "electrification": 349,
+  "electrification": 348,
   "telecoms-medias": 66,
   "mines": 169,
-  "immobilier": 156,
+  "immobilier": 154,
   "services-publics": 73,
   "null": 30
  },
  "journal": [
   "Téléchargé company_tickers_exchange.json (1 Mo)",
-  "6009 déposants cotés sur CBOE, NYSE, Nasdaq",
-  "Téléchargé submissions.zip (1588 Mo)",
+  "6011 déposants cotés sur CBOE, NYSE, Nasdaq",
+  "Téléchargé submissions.zip (1589 Mo)",
   "5210 déposants avec 10-K, 10-Q ou 20-F",
   "Téléchargé companyfacts.zip (1433 Mo)",
-  "4803 sociétés avec au moins 3 exercices (252 s)",
+  "4803 sociétés avec au moins 3 exercices (287 s)",
   "Cours trouvés : 4803 sur 4803",
-  "Univers (capitalisation ≥ 300 M$) : 2541 sociétés"
+  "Univers (capitalisation ≥ 300 M$) : 2534 sociétés"
  ]
 }
