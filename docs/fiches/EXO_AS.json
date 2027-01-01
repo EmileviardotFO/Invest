@@ -61,7 +61,7 @@
    "conf": "moyenne",
    "pour": [
     "Coûts de structure faibles : frais généraux 30 M€ au S1 2026 (33 M€ au S1 2025), soit ≈ 0,17 % de la VNA annualisés (calcul par nous) ; coûts de gestion 11 M€ = 3,1 points de base de l'actif brut (Exor, rapport semestriel 2026 (2026-09-22))",
-    "Revenus réguliers de dividendes des participations ; cash-flow libre de la holding 5,9 fois le dividende versé en 2025 (présentation des résultats 2025, investing.com 2026-03-23)"
+    "Revenus réguliers de dividendes des participations ; cash-flow libre de la holding 5,9 fois le dividende versé en 2025 (Exor, présentation des résultats 2025 du 2026-03-24, exor.com ; 4,4 fois au S1 2026 hors dividende exceptionnel d'Iveco, rapport semestriel 2026)"
    ],
    "contre": [
     "Résultat comptable = variation de juste valeur : perte consolidée −1 122 M€ au S1 2026 (BPA −5,54 €) : PER sans objet",
@@ -492,7 +492,7 @@
  "averifier": [
   "Rapport annuel 2025 (PDF exor.com) et communiqué du semestre 2026 : accès refusé pendant la passe ; chiffres lus dans le rapport semestriel 2026, le communiqué des résultats 2025 et la presse.",
   "Cours de CNH, Clarivate (étage 1, 2026-12-29) et Juventus (1,72 €, 2026-12-29, soldionline) : API Yahoo inaccessible pendant la passe.",
-  "Via Transportation laissée à 225 M€ (valeur du 2026-06-30) : à 43 $ (étage 1) la ligne vaudrait ≈ 573 M€ (+1,7 € par action) ; cours de juin non relu.",
+  "Via Transportation laissée à 225 M€ (valeur du 2026-06-30) : à 43 $ (étage 1) la ligne vaudrait ≈ 573 M€ (+1,7 € par action) ; cours du 2026-06-30 relu au contrôle : 18,14 $ (rapport semestriel 2026).",
   "bioMérieux et Institut Mérieux gardés à la valeur de juin (échange du 2026-11-19, nombre d'actions bioMérieux non publié).",
   "Juventus : nombre exact d'actions souscrites par Exor (rapport 1 pour 2 supposé) et éventuelles actions non souscrites prises par Exor.",
   "Achats éventuels d'actions Philips après le relèvement du plafond à 22 % (2026-08-11) : non relus.",
@@ -500,7 +500,8 @@
   "Fiscalité d'une cession des participations (exemption néerlandaise des participations) : non vérifiée ; la VNA d'Exor n'en déduit pas.",
   "Grandes étapes historiques d'avant 2025 et procédure fiscale italienne visant la succession Agnelli : non relues à la source.",
   "Éligibilité au PEA et disponibilité Trade Republic.",
-  "VNA par action de fin d'année avant 2022 : seules les variations annuelles sont publiées dans les documents lus."
+  "VNA par action de fin d'année avant 2022 : seules les variations annuelles sont publiées dans les documents lus.",
+  "Droits de vote de Giovanni Agnelli B.V. : 83,97 % est la situation au 2025-12-31 (exor.com). La presse fait état, mi-décembre 2026, du passage au second palier des droits de vote de fidélité (dix ans de détention), qui porterait la famille à environ 92 % des droits de vote pour ≈ 57 % des actions en circulation : non relu à la source primaire (registre de l'AFM, exor.com) lors du contrôle du 2027-01-01."
  ],
  "sources": [
   "Exor, rapport semestriel 2026 (2026-09-22), exor.com/system/files/2026/document-documents/EXOR 2026 First-Half Report.pdf",
@@ -511,7 +512,7 @@
   "Exor, changements de direction (2026-06-18, GlobeNewswire) ; renforcement dans bioMérieux (2026-11-19)",
   "Exor, lancement du placement Ferrari (2025-02-26, GlobeNewswire) ; Bloomberg via Yahoo Finance (2025-02-26)",
   "Tata Motors, règlement de l'offre sur Iveco (2026-10-30, GlobeNewswire)",
-  "Il Sole 24 Ore (2026-09-22) ; investing.com (présentations 2025 et S1 2026) ; Reuters via Euronext (2026-12-08, Stellantis) ; Teleborsa (2026-12-01, Juventus)",
+  "Il Sole 24 Ore (2026-09-22) ; Exor, présentations des résultats 2025 (2026-03-24) et du S1 2026 (2026-09-23), exor.com ; Reuters via Euronext (2026-12-08, Stellantis) ; Teleborsa (2026-12-01, Juventus)",
   "Pairs : Investor (rapport du 2026-10-16), GBL (Idéal Investisseur, VNA au 2026-09-30), Sofina (sofinagroup.com, chiffres clés au 2026-06-30), docs/fiches/KINV_B_ST.json",
   "Cours : data/market.json (2026-12-30), data/fundamentals/us.json (CNH, CLVT, VIA, 2026-12-29), data/fx.json (BCE, 2026-12-30), docs/charts/EXO_AS.json"
  ],
@@ -640,5 +641,36 @@
   "p": 64,
   "v": 87,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "piliers[05].pour[1] (source)",
+    "avant": "(présentation des résultats 2025, investing.com 2026-03-23)",
+    "apres": "(Exor, présentation des résultats 2025 du 2026-03-24, exor.com ; 4,4 fois au S1 2026 hors dividende exceptionnel d'Iveco, rapport semestriel 2026)",
+    "source": "Exor, présentation « Investor and Analyst call FY2025 » (exor.com, 2026-03-24) : 5,9 fois ; rapport semestriel 2026 : 4,4 fois"
+   },
+   {
+    "champ": "sources",
+    "avant": "investing.com (présentations 2025 et S1 2026)",
+    "apres": "Exor, présentations des résultats 2025 (2026-03-24) et du S1 2026 (2026-09-23), exor.com",
+    "source": "les chiffres repris (5,9 fois, +4,7 € par action, Iveco 1,7 fois, total 1,4 fois, −18 % contre 8 %, Lingotto +40 %) relus dans les présentations d'Exor (exor.com)"
+   },
+   {
+    "champ": "averifier (Via)",
+    "avant": "cours de juin non relu",
+    "apres": "cours du 2026-06-30 relu au contrôle : 18,14 $ (rapport semestriel 2026)",
+    "source": "Exor, rapport semestriel 2026"
+   },
+   {
+    "champ": "averifier (ajout)",
+    "avant": "(absent)",
+    "apres": "Droits de vote de Giovanni Agnelli B.V. : 83,97 % est la situation au 2025-12-31 (exor.com). La presse fait état, mi-décembre 2026, du passage au second palier des droits de vote de fidélité (dix ans de détention), qui porterait la famille à environ 92 % des droits de vote pour ≈ 57 % des actions en circulation : non relu à la source primaire (registre de l'AFM, exor.com) lors du contrôle du 2027-01-01.",
+    "source": "presse (2026-12-17) citant un dépôt au régulateur néerlandais ; non confirmé à la source primaire"
+   }
+  ],
+  "note": "Relus à la source (rapport semestriel 2026, présentations 2025 et S1 2026, lettre aux actionnaires, structure du capital sur exor.com, communiqué de rachat du 2026-12-14, presse pour Iveco et Juventus, VNA de GBL et d'Investor) : VNA, actif brut, dette, trésorerie, lignes et nombres d'actions détenues, actions propres, perte et BPA, variations annuelles de la VNA ; tous les calculs refaits par script sans écart. Aucun chiffre faux : seules la source investing.com (remplacée par les présentations d'Exor, chiffres confirmés) et deux points à vérifier ont été touchés ; aucune note modifiée. Non relus : rapport annuel 2025 (PDF inaccessible), droits de vote après le palier de fidélité de décembre 2026, cours de CNH, Clarivate et Juventus (le CNH retenu, 12,04 $, est du 2026-12-29 ; 11,73 $ le 30, soit ≈ −0,5 € de VNA par action)."
  }
 }
