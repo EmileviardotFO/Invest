@@ -1,20 +1,14 @@
 {
- "genere": "2027-01-01 05:09 UTC",
+ "genere": "2027-01-01 05:10 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1659,
   "todo": 1326,
-  "en_cours": 3,
-  "fait": 330,
+  "en_cours": 2,
+  "fait": 331,
   "maj_file": "2026-12-29"
  },
  "en_cours": [
-  {
-   "symbol": "USNA",
-   "name": "USANA HEALTH SCIENCES INC",
-   "type": "rapide",
-   "started": "2027-01-01T04:55:00Z"
-  },
   {
    "symbol": "CLA-B.ST",
    "name": "Cloetta AB",
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 51,
-  "rapide": 279
+  "rapide": 280
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.6
+  "rapide": 11.7
  },
  "projection_objectif": {
   "complete": "atteint",
@@ -1122,9 +1116,9 @@
   {
    "date": "2027-01-01",
    "complete": 2,
-   "rapide": 9,
+   "rapide": 10,
    "cumul_complete": 51,
-   "cumul_rapide": 279
+   "cumul_rapide": 280
   }
  ],
  "secteurs": {
@@ -1174,7 +1168,7 @@
    "complete_fait": 0
   },
   "sante": {
-   "fait": 18,
+   "fait": 19,
    "todo": 110,
    "complete_fait": 2
   },
@@ -4055,7 +4049,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 217,
+  "pas encore contrôlée": 218,
   "ok": 48,
   "corrigé": 65,
   "à revoir": 1
@@ -5143,6 +5137,11 @@
   },
   {
    "symbole": "SVT.L",
+   "date": "2027-01-01",
+   "type": "rapide"
+  },
+  {
+   "symbole": "USNA",
    "date": "2027-01-01",
    "type": "rapide"
   }
