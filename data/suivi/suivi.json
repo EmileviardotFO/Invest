@@ -1,54 +1,67 @@
 {
- "genere": "2026-12-31 05:20 UTC",
+ "genere": "2027-01-01 01:30 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1659,
-  "todo": 1340,
-  "en_cours": 0,
-  "fait": 319,
+  "todo": 1333,
+  "en_cours": 6,
+  "fait": 320,
   "maj_file": "2026-12-29"
  },
- "en_cours": [],
+ "en_cours": [
+  {
+   "symbol": "CSV",
+   "name": "CARRIAGE SERVICES INC",
+   "type": "rapide",
+   "started": "2027-01-01T01:20Z"
+  },
+  {
+   "symbol": "AKSO.OL",
+   "name": "AKER SOLUTIONS ASA",
+   "type": "rapide",
+   "started": "2027-01-01T01:20Z"
+  },
+  {
+   "symbol": "FCT.MI",
+   "name": "FINCANTIERI S.P.A.",
+   "type": "rapide",
+   "started": "2027-01-01T01:20Z"
+  },
+  {
+   "symbol": "AKE.PA",
+   "name": "ARKEMA",
+   "type": "rapide",
+   "started": "2027-01-01T01:20Z"
+  },
+  {
+   "symbol": "SVT.L",
+   "name": "SEVERN TRENT PLC",
+   "type": "rapide",
+   "started": "2027-01-01T01:20Z"
+  },
+  {
+   "symbol": "DRI",
+   "name": "DARDEN RESTAURANTS INC",
+   "type": "rapide",
+   "started": "2027-01-01T01:20Z"
+  }
+ ],
  "planning": [
   {
-   "heure_locale": "2027-01-01 01:13",
-   "utc": "2027-01-01 01:13",
+   "heure_locale": "2027-01-01 04:47",
+   "utc": "2027-01-01 04:47",
    "complete": [
     {
-     "symbol": "BKE",
-     "name": "BUCKLE INC",
-     "maillon": "luxe-mode",
-     "pays": "États-Unis",
-     "source": "promotion",
-     "priority": 45,
-     "reason": "Promue par la passe rapide du 2026-12-31 (04 h 47) : qualité 67 et valorisation 80, toutes deux 1res des trois passes rapides du maillon luxe-mode (SFER.MI 46/30, DOCS.L 47/70) ; PER 9,2 sur douze mois, VE / EBIT 6,3, trésorerie nette, dividende total 9,9 % ; mais maillon mal adapté (distributeur de jeans en centres commerciaux), ventes comparables qui ralentissent (+0,6 % au T3) et marge au-dessus de son niveau d'avant 2020 : à trancher"
+     "symbol": "NOKIA.HE",
+     "name": "Nokia Oyj",
+     "maillon": "equipement-telecom",
+     "pays": "Finlande",
+     "source": "leader",
+     "priority": 316,
+     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
-    {
-     "symbol": "CSV",
-     "name": "CARRIAGE SERVICES INC",
-     "maillon": "services-entreprises",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 762
-    },
-    {
-     "symbol": "AKSO.OL",
-     "name": "AKER SOLUTIONS ASA",
-     "maillon": "services-petroliers",
-     "pays": "Norvège",
-     "source": "radar",
-     "priority": 766
-    },
-    {
-     "symbol": "FCT.MI",
-     "name": "FINCANTIERI S.P.A.",
-     "maillon": "aeronautique-defense",
-     "pays": "Italie",
-     "source": "radar",
-     "priority": 768
-    },
     {
      "symbol": "CRN.L",
      "name": "Cairn Homes Public Limited Company",
@@ -72,24 +85,7 @@
      "pays": "États-Unis",
      "source": "radar",
      "priority": 781
-    }
-   ]
-  },
-  {
-   "heure_locale": "2027-01-01 04:47",
-   "utc": "2027-01-01 04:47",
-   "complete": [
-    {
-     "symbol": "NOKIA.HE",
-     "name": "Nokia Oyj",
-     "maillon": "equipement-telecom",
-     "pays": "Finlande",
-     "source": "leader",
-     "priority": 316,
-     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
+    },
     {
      "symbol": "USNA",
      "name": "USANA HEALTH SCIENCES INC",
@@ -107,36 +103,12 @@
      "priority": 785
     },
     {
-     "symbol": "AKE.PA",
-     "name": "ARKEMA",
-     "maillon": "chimie",
-     "pays": "France",
-     "source": "leader",
-     "priority": 786
-    },
-    {
      "symbol": "BREE.L",
      "name": "BREEDON GROUP PLC",
      "maillon": "materiaux-construction",
      "pays": "Royaume-Uni",
      "source": "radar",
      "priority": 794
-    },
-    {
-     "symbol": "SVT.L",
-     "name": "SEVERN TRENT PLC",
-     "maillon": "gaz-eau",
-     "pays": "Royaume-Uni",
-     "source": "leader",
-     "priority": 795
-    },
-    {
-     "symbol": "EVN.VI",
-     "name": "EVN AG",
-     "maillon": "electricite",
-     "pays": "Autriche",
-     "source": "radar",
-     "priority": 796
     }
    ]
   },
@@ -156,12 +128,12 @@
    ],
    "rapide": [
     {
-     "symbol": "DRI",
-     "name": "DARDEN RESTAURANTS INC",
-     "maillon": "restauration",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 797
+     "symbol": "EVN.VI",
+     "name": "EVN AG",
+     "maillon": "electricite",
+     "pays": "Autriche",
+     "source": "radar",
+     "priority": 796
     },
     {
      "symbol": "AWR",
@@ -919,6 +891,71 @@
      "priority": 964
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-08 01:13",
+   "utc": "2027-01-08 01:13",
+   "complete": [
+    {
+     "symbol": "KO",
+     "name": "COCA COLA CO",
+     "maillon": "boissons",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 669,
+     "reason": "Leader du maillon Boissons (n° 1 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "NEU",
+     "name": "NEWMARKET CORP",
+     "maillon": "chimie",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 965
+    },
+    {
+     "symbol": "WAB",
+     "name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+     "maillon": "engins",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 967
+    },
+    {
+     "symbol": "AEE",
+     "name": "AMEREN CORP",
+     "maillon": "electricite",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 968
+    },
+    {
+     "symbol": "INTC",
+     "name": "INTEL CORP",
+     "maillon": "semi-conducteurs",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 976
+    },
+    {
+     "symbol": "NWPX",
+     "name": "NWPX Infrastructure, Inc.",
+     "maillon": "acier-aluminium",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 977
+    },
+    {
+     "symbol": "SINCH.ST",
+     "name": "Sinch AB (publ)",
+     "maillon": "logiciels",
+     "pays": "Suède",
+     "source": "leader",
+     "priority": 979
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,16 +964,16 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 49,
+  "complete": 50,
   "rapide": 270
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.9,
+  "rapide": 10.3
  },
  "projection_objectif": {
-  "complete": "2027-01-01",
-  "rapide": "2027-01-03"
+  "complete": "atteint",
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
@@ -1099,6 +1136,13 @@
    "rapide": 12,
    "cumul_complete": 49,
    "cumul_rapide": 270
+  },
+  {
+   "date": "2027-01-01",
+   "complete": 1,
+   "rapide": 0,
+   "cumul_complete": 50,
+   "cumul_rapide": 270
   }
  ],
  "secteurs": {
@@ -1109,17 +1153,17 @@
   },
   "defense": {
    "fait": 15,
-   "todo": 36,
+   "todo": 35,
    "complete_fait": 2
   },
   "electrification": {
    "fait": 58,
-   "todo": 191,
+   "todo": 190,
    "complete_fait": 6
   },
   "energie": {
    "fait": 17,
-   "todo": 86,
+   "todo": 85,
    "complete_fait": 4
   },
   "finance": {
@@ -1138,13 +1182,13 @@
    "complete_fait": 6
   },
   "luxe": {
-   "fait": 26,
-   "todo": 202,
-   "complete_fait": 6
+   "fait": 27,
+   "todo": 200,
+   "complete_fait": 7
   },
   "mines": {
    "fait": 13,
-   "todo": 129,
+   "todo": 128,
    "complete_fait": 0
   },
   "sante": {
@@ -1154,7 +1198,7 @@
   },
   "services-publics": {
    "fait": 15,
-   "todo": 60,
+   "todo": 59,
    "complete_fait": 2
   },
   "tech": {
@@ -5011,11 +5055,6 @@
    "type": "rapide"
   },
   {
-   "symbole": "BKE",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
    "symbole": "CARM.PA",
    "date": "2026-12-31",
    "type": "rapide"
@@ -5069,6 +5108,11 @@
    "symbole": "WBD.MI",
    "date": "2026-12-31",
    "type": "rapide"
+  },
+  {
+   "symbole": "BKE",
+   "date": "2027-01-01",
+   "type": "complète"
   }
  ],
  "revues": [

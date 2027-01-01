@@ -2,44 +2,44 @@
 type: suivi
 thème: "[[Invest Outlook]]"
 agent: invest-outlook
-maj: 2026-12-31
+maj: 2027-01-01
 source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/Invest/blob/main/data/suivi)"
 ---
 # Planning des analyses
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-31 05:20 UTC.
+Généré le 2027-01-01 01:30 UTC.
 
-**File** : 1340 à faire · 0 en cours · 319 faites (file mise à jour le 2026-12-29).
+**File** : 1333 à faire · 6 en cours · 320 faites (file mise à jour le 2026-12-29).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 01/01/2027
+## En cours
 
-### Passe de 01:13
-- **Complète** : BUCKLE INC (BKE) — luxe-mode · États-Unis · source promotion
-- Rapide : CARRIAGE SERVICES INC (CSV) — services-entreprises · États-Unis · source radar · petite capitalisation
-- Rapide : AKER SOLUTIONS ASA (AKSO.OL) — services-petroliers · Norvège · source radar · petite capitalisation
-- Rapide : FINCANTIERI S.P.A. (FCT.MI) — aeronautique-defense · Italie · source radar
-- Rapide : Cairn Homes Public Limited Company (CRN.L) — construction-residentielle · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Post Holdings, Inc. (POST) — agroalimentaire · États-Unis · source radar
-- Rapide : BALCHEM CORP (BCPC) — chimie · États-Unis · source radar
+- CARRIAGE SERVICES INC (CSV) — rapide, commencée 2027-01-01T01:20Z
+- AKER SOLUTIONS ASA (AKSO.OL) — rapide, commencée 2027-01-01T01:20Z
+- FINCANTIERI S.P.A. (FCT.MI) — rapide, commencée 2027-01-01T01:20Z
+- ARKEMA (AKE.PA) — rapide, commencée 2027-01-01T01:20Z
+- SEVERN TRENT PLC (SVT.L) — rapide, commencée 2027-01-01T01:20Z
+- DARDEN RESTAURANTS INC (DRI) — rapide, commencée 2027-01-01T01:20Z
+
+## Nuit du 01/01/2027
 
 ### Passe de 04:47
 - **Complète** : Nokia Oyj (NOKIA.HE) — equipement-telecom · Finlande · source leader
+- Rapide : Cairn Homes Public Limited Company (CRN.L) — construction-residentielle · Royaume-Uni · source radar · petite capitalisation
+- Rapide : Post Holdings, Inc. (POST) — agroalimentaire · États-Unis · source radar
+- Rapide : BALCHEM CORP (BCPC) — chimie · États-Unis · source radar
 - Rapide : USANA HEALTH SCIENCES INC (USNA) — pharma · États-Unis · source radar · petite capitalisation
 - Rapide : Cloetta AB (CLA-B.ST) — agroalimentaire · Suède · source radar · petite capitalisation
-- Rapide : ARKEMA (AKE.PA) — chimie · France · source leader
 - Rapide : BREEDON GROUP PLC (BREE.L) — materiaux-construction · Royaume-Uni · source radar · petite capitalisation
-- Rapide : SEVERN TRENT PLC (SVT.L) — gaz-eau · Royaume-Uni · source leader
-- Rapide : EVN AG (EVN.VI) — electricite · Autriche · source radar
 
 ## Nuit du 02/01/2027
 
 ### Passe de 01:13
 - **Complète** : DNO (DNO.OL) — exploration-production · Norvège · source leader
-- Rapide : DARDEN RESTAURANTS INC (DRI) — restauration · États-Unis · source leader
+- Rapide : EVN AG (EVN.VI) — electricite · Autriche · source radar
 - Rapide : AMERICAN STATES WATER CO (AWR) — gaz-eau · États-Unis · source radar
 - Rapide : TYSON FOODS, INC. (TSN) — agroalimentaire · États-Unis · source leader
 - Rapide : SIRIUS XM HOLDINGS INC. (SIRI) — medias · États-Unis · source radar
@@ -154,4 +154,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : JUPITER FUND MANAGEMENT PLC (JUP.L) — gestion-actifs · Royaume-Uni · source radar · petite capitalisation
 - Rapide : BALTIC CLASSIFIEDS GROUP PLC (BCG.L) — internet · Royaume-Uni · source radar · petite capitalisation
 - Rapide : DOMINION ENERGY, INC (D) — electricite · États-Unis · source leader
+
+## Nuit du 08/01/2027
+
+### Passe de 01:13
+- **Complète** : COCA COLA CO (KO) — boissons · États-Unis · source leader
+- Rapide : NEWMARKET CORP (NEU) — chimie · États-Unis · source radar
+- Rapide : WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP (WAB) — engins · États-Unis · source leader
+- Rapide : AMEREN CORP (AEE) — electricite · États-Unis · source radar
+- Rapide : INTEL CORP (INTC) — semi-conducteurs · États-Unis · source leader
+- Rapide : NWPX Infrastructure, Inc. (NWPX) — acier-aluminium · États-Unis · source radar · petite capitalisation
+- Rapide : Sinch AB (publ) (SINCH.ST) — logiciels · Suède · source leader
 

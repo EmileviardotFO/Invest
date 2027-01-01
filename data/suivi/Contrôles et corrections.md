@@ -2,14 +2,14 @@
 type: suivi
 thème: "[[Invest Outlook]]"
 agent: invest-outlook
-maj: 2026-12-31
+maj: 2027-01-01
 source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/Invest/blob/main/data/suivi)"
 ---
 # Contrôles et corrections
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2026-12-31 05:20 UTC.
+Généré le 2027-01-01 01:30 UTC.
 
 Brief du double contrôle (relecture indépendante, à la source, des analyses de la semaine ; tous les dimanches à 07 h 23 depuis le 14/12/2026, quotidien avant).
 
@@ -384,7 +384,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - UNI.MC — rapide, analyse du 2026-12-30
 - ADEA — rapide, analyse du 2026-12-31
 - BELFA — rapide, analyse du 2026-12-31
-- BKE — rapide, analyse du 2026-12-31
 - CARM.PA — rapide, analyse du 2026-12-31
 - DIE.BR — complète, analyse du 2026-12-31
 - DRS — rapide, analyse du 2026-12-31
@@ -396,4 +395,5 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - MONY.L — rapide, analyse du 2026-12-31
 - SOBO — rapide, analyse du 2026-12-31
 - WBD.MI — rapide, analyse du 2026-12-31
+- BKE — complète, analyse du 2027-01-01
 
