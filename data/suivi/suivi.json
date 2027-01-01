@@ -1,21 +1,14 @@
 {
- "genere": "2027-01-01 05:11 UTC",
+ "genere": "2027-01-01 05:12 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1659,
   "todo": 1326,
-  "en_cours": 1,
-  "fait": 332,
+  "en_cours": 0,
+  "fait": 333,
   "maj_file": "2026-12-29"
  },
- "en_cours": [
-  {
-   "symbol": "BREE.L",
-   "name": "BREEDON GROUP PLC",
-   "type": "rapide",
-   "started": "2027-01-01T04:55:00Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2027-01-02 01:13",
@@ -935,11 +928,11 @@
  },
  "realise": {
   "complete": 51,
-  "rapide": 281
+  "rapide": 282
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.9
+  "rapide": 12.0
  },
  "projection_objectif": {
   "complete": "atteint",
@@ -1110,9 +1103,9 @@
   {
    "date": "2027-01-01",
    "complete": 2,
-   "rapide": 11,
+   "rapide": 12,
    "cumul_complete": 51,
-   "cumul_rapide": 281
+   "cumul_rapide": 282
   }
  ],
  "secteurs": {
@@ -1157,7 +1150,7 @@
    "complete_fait": 7
   },
   "mines": {
-   "fait": 15,
+   "fait": 16,
    "todo": 126,
    "complete_fait": 0
   },
@@ -4043,7 +4036,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 219,
+  "pas encore contrôlée": 220,
   "ok": 48,
   "corrigé": 65,
   "à revoir": 1
@@ -5098,6 +5091,11 @@
    "symbole": "BKE",
    "date": "2027-01-01",
    "type": "complète"
+  },
+  {
+   "symbole": "BREE.L",
+   "date": "2027-01-01",
+   "type": "rapide"
   },
   {
    "symbole": "CLA-B.ST",
