@@ -17,7 +17,7 @@
    "conf": "élevée",
    "pour": [
     "Belron, leader mondial du vitrage automobile : chiffre d'affaires 6 722 M€ en 2025 (+5,9 % organique), dont Amérique du Nord 54 % au T1 2026 (D'Ieteren, communiqué annuel 2025 (2026-03-10) ; point du T1 2026 (2026-05-28))",
-    "D'Ieteren Automotive : 21,9 % du marché belge des voitures neuves au T1 2026 ; PHE leader de la distribution indépendante de pièces en France, 2 937 M€ de ventes en 2025 (+3,9 %) (communiqué annuel 2025)",
+    "D'Ieteren Automotive : 21,9 % du marché belge des voitures neuves au T1 2026 ; PHE leader de la distribution indépendante de pièces en France, 2 937 M€ de ventes en 2025 (+6,3 %, dont +3,9 % organique) (communiqué annuel 2025)",
     "Actionnaire de contrôle stable : Nayarit Participations 53,80 % des droits de vote (FSMA, notification du 2024-12-17)"
    ],
    "contre": [
@@ -443,7 +443,7 @@
  ],
  "averifier": [
   "Rapport annuel 2025 et communiqué semestriel 2026 sur dieterengroup.com : accès refusé pendant la passe ; chiffres 2025 lus dans le communiqué annuel (version néerlandaise, copie vfb.be), S1 2026 via la presse (Saxo, Idéal Investisseur, newmobility.news).",
-  "Nombre d'actions propres après le 2026-01-06 (rachats de 2026) et état d'avancement du programme de 100 M€.",
+  "Nombre d'actions propres après le 2026-01-06 (rachats de 2026) et état d'avancement du programme de 100 M€ : au 2026-01-06, seuls 14 730 titres (2,25 M€) avaient été rachetés à ce titre ; si le solde a été exécuté en 2026 (≈ 0,57 M de titres vers 170 €), les actions en circulation seraient plus proches de 52,0 M (≈ −1,1 %), non relu au contrôle du 2027-01-01.",
   "Écart entre 53 690 082 actions et 58 708 999 droits de vote (FSMA) : parts bénéficiaires ou autres titres votants à identifier.",
   "EBITDA exact de Belron (arrondi à 1,8 Md€), traitement des loyers IFRS 16 dans les dettes nettes, couverture de taux.",
   "Valeur de l'immobilier D'Ieteren Immo (segment Corporate) et dette nette des segments au 2026-06-30 (PHE, Automotive, TVH).",
@@ -455,9 +455,9 @@
  "sources": [
   "D'Ieteren Group, communiqué des résultats annuels 2025 (2026-03-10), version néerlandaise : vfb.be/Media/Default/pdf/20260310_FY-2025-Results_NL_FV-1.pdf",
   "D'Ieteren Group, communiqué des résultats annuels 2024 (2025-03-10) : vfb.be/Media/Default/pdf/Press-Release-FY-2024_EN_VF.pdf",
-  "D'Ieteren Group, point d'activité du T1 2026 (2026-05-28), repris par MarketScreener",
+  "D'Ieteren Group, point d'activité du T1 2026 (2026-05-28), communiqué de la société (dieterengroup.com/press-releases/q1-2026-sales-trading-update/), lu par la passe dans sa reprise intégrale par un diffuseur ; site de la société inaccessible au contrôle du 2027-01-01 (non relu)",
   "D'Ieteren Group, communiqué de rachat d'actions (2026-01-07) : cdn.financialreports.eu (filings 3937, POS 2026-01-07) ; relance du rachat (2025-12-22, RTTNews / Nasdaq)",
-  "D'Ieteren Group, renégociation des prêts de Belron (2026-01-16, MarketScreener) ; Belron, communiqué du prêt de 800 M€ (2023-04-07, belron.com)",
+  "D'Ieteren Group, renégociation des prêts de Belron (2026-01-16 ; relue dans les événements postérieurs à la clôture du communiqué annuel 2025 : 4 655 M$ de SOFR + 225 à + 200 points, 2 050 M€ d'Euribor + 275 à + 225 points) ; Belron, communiqué du prêt de 800 M€ (2023-04-07, belron.com)",
   "FSMA, déclarations de transparence de D'Ieteren Group (fsma.be, fichier 0403448140)",
   "Presse : Saxo (2026-09-10), Idéal Investisseur (2026-09-10, 2026-12-03), newmobility.news (2026-09-10), Option Finance (FT 2026-04-17 ; ING 2026-09-28 ; 2026-12-04), Boursorama / Reuters (FT, 2026-01-16), Bolero (2026-03), Nasdaq / RTTNews (2026-03-10)",
   "Cours et pairs : data/market.json (2026-12-30), data/fundamentals/eu.json et data/sectors.json (étage 1), data/fx.json (BCE), docs/charts/DIE_BR.json"
@@ -537,5 +537,36 @@
   "p": 68,
   "v": 77,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "piliers[02].pour[1]",
+    "avant": "2 937 M€ de ventes en 2025 (+3,9 %)",
+    "apres": "2 937 M€ de ventes en 2025 (+6,3 %, dont +3,9 % organique)",
+    "source": "D'Ieteren Group, communiqué annuel 2025 (2026-03-10) : PHE 2 937,1 M€, +6,3 % dont 3,9 % organique"
+   },
+   {
+    "champ": "sources (T1 2026)",
+    "avant": "point d'activité du T1 2026 (2026-05-28), repris par MarketScreener",
+    "apres": "point d'activité du T1 2026 (2026-05-28), communiqué de la société (dieterengroup.com/press-releases/q1-2026-sales-trading-update/), lu par la passe dans sa reprise intégrale par un diffuseur ; site de la société inaccessible au contrôle du 2027-01-01 (non relu)",
+    "source": "communiqué de la société ; non relu à la source au contrôle"
+   },
+   {
+    "champ": "sources (prêts de Belron)",
+    "avant": "renégociation des prêts de Belron (2026-01-16, MarketScreener)",
+    "apres": "renégociation des prêts de Belron (2026-01-16 ; relue dans les événements postérieurs à la clôture du communiqué annuel 2025 : 4 655 M$ de SOFR + 225 à + 200 points, 2 050 M€ d'Euribor + 275 à + 225 points)",
+    "source": "D'Ieteren Group, communiqué annuel 2025 (2026-03-10), événements postérieurs à la clôture"
+   },
+   {
+    "champ": "averifier (actions propres)",
+    "avant": "état d'avancement du programme de 100 M€.",
+    "apres": "état d'avancement du programme de 100 M€ : au 2026-01-06, seuls 14 730 titres (2,25 M€) avaient été rachetés à ce titre ; si le solde a été exécuté en 2026 (≈ 0,57 M de titres vers 170 €), les actions en circulation seraient plus proches de 52,0 M (≈ −1,1 %), non relu au contrôle du 2027-01-01.",
+    "source": "D'Ieteren Group, communiqué de rachat du 2026-01-07 ; calcul par nous"
+   }
+  ],
+  "note": "Relus à la source (communiqué annuel 2025, rapport semestriel 2025, communiqué de rachat du 2026-01-07) : résultats ajustés et IFRS 2025, BPA, cash-flow libre, ventes, résultats et dettes nettes par segment, part de Belron, dividende, prêts de Belron ; semestre 2026, avertissement du 2026-12-03 et changement de directeur général recoupés par la presse (Belga, newmobility.news) ; tous les calculs refaits par script sans écart. Corrigé : croissance de PHE précisée, deux mentions de MarketScreener remplacées par le communiqué de la société ; aucune note modifiée. Non relus (site de la société inaccessible) : communiqués du S1 et du T1 2026, actions propres après le 2026-01-06 (écart possible ≈ −1 % sur le nombre d'actions), notification FSMA."
  }
 }

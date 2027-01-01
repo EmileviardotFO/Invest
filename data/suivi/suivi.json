@@ -1,5 +1,5 @@
 {
- "genere": "2027-01-01 07:25 UTC",
+ "genere": "2027-01-01 07:46 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1659,
@@ -4037,33 +4037,359 @@
   {
    "date": "2027-01-01",
    "fichier": "data/controles/2027-01-01.json",
-   "heure": "07:23 UTC (début) – en cours",
-   "perimetre": "Fiches écrites depuis le contrôle du 2026-12-29 : 41 fiches des nuits du 30 et du 31 décembre 2026 et du 1er janvier 2027 (6 analyses complètes : CVE, HLMA.L, EXO.AS, DIE.BR, BKE, NOKIA.HE ; 35 rapides ; les fiches de la nuit du 29 portent déjà un contrôle postérieur à leur écriture) + le retard (179 fiches du « reste » précédent). Contrôle en cours : ce fichier est mis à jour au fil du travail.",
-   "bilan": {},
-   "taux_erreur": null,
-   "fiches": [],
-   "recurrents": [],
-   "reste": [
+   "heure": "07:23 UTC (début) – 08:20 UTC environ",
+   "perimetre": "Fiches écrites depuis le contrôle du 2026-12-29 : 41 fiches des nuits du 30 et du 31 décembre 2026 et du 1er janvier 2027 (6 analyses complètes : CVE, HLMA.L, EXO.AS, DIE.BR, BKE, NOKIA.HE ; 35 rapides ; les fiches de la nuit du 29 portaient déjà un contrôle postérieur à leur écriture) + quatre fiches du retard (ETN, GEV, LR.PA, NEX.PA, complètes du 2026-12-06). Balayage automatique des 41 fiches par script, puis relecture à la source primaire par onze relecteurs indépendants : contrôle complet (a à g) pour les complètes, les promotions et le retard ; contrôle allégé (identité, calculs, cohérence, 3 chiffres à la source, événements postérieurs) pour les rapides.",
+   "bilan": {
+    "ok": 14,
+    "corrigé": 26,
+    "à revoir": 5
+   },
+   "taux_erreur": 57.8,
+   "fiches": [
+    {
+     "symbole": "A2A.MI",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu à la source : communiqué des neuf mois 2026 (CA 13 720, EBITDA ajusté 1 673 contre 1 729, EBIT 852 contre 945, bénéfice 476 / 473 ajusté contre 572 / 550, dette nette 6 063 M€ contre 5 474 fin 2025, 2,8 fois, cash-flow libre −656 contre +594, objectif 2026) : tout concorde ; CA et résultat 2025 confirmés par l'ESEF (étage 1). Calculs refaits par script sans écart (PER 10,6, VE 12 987, VE/EBITDA 5,9, VE/EBIT 11,8, dette nette/EBITDA 2,77). Non relu : communiqué des résultats 2025 (accès non accordé), donc EBITDA et EBIT ajustés 2025 et répartition par métier."
+    },
+    {
+     "symbole": "ABN.AS",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 1,
+     "note": "Relus au communiqué du 3e trimestre 2026 et à ses tableaux : bénéfice 940 M€ et 2 413 M€ sur neuf mois, BPA 1,09 et 2,77 €, rentabilité 14,5 % et 12,5 %, coefficient 53,2 %, revenus 2 641 M€ (intérêts 1 822, commissions 601), CET1 15,3 %, fonds propres 29,99 € par action ; 814 935 713 actions après annulation (communiqué du 2026-08-12) ; calculs refaits, conformes. Investing.com servait de source à deux chiffres de consensus (confirmés ailleurs, source remplacée) et à une affirmation sur les dépôts (non confirmée, mise au conditionnel). Non relus : BPA du 4e trimestre 2025 (0,43 €), BPA 2025 (2,45 €), actifs pondérés (143,1 Md€), perte sur Alfam."
+    },
+    {
+     "symbole": "ADEA",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 7,
+     "note": "Relu au communiqué T3 2026 : chiffre d'affaires, résultat d'exploitation, résultat net, BPA, EBITDA ajusté, trésorerie, dette, fonds propres, prévision 2026 : exacts ; tous les ratios recalculés par script sont conformes. Corrigé : rachats et retenues pour impôts inversés (34,4 et 20,0 M$), date de nomination de la directrice générale, autorisation de rachat périmée, trois communiqués postérieurs ajoutés, transcription fool.com retirée des sources. Non relu : page de garde du 10-Q (nombre d'actions), 10-K 2025."
+    },
+    {
+     "symbole": "AKE.PA",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Relus à la source : exercice 2025 (CA 9 068, REBIT 564, résultat d'exploitation 288, bilan, actions : Business Wire 2026-02-25) et neuf mois 2026 (Business Wire du 2026-11-05) ; tous les calculs refaits par script, exacts. Événements postérieurs manqués ajoutés (augmentation de capital salariés du 2026-10-27, nouvelle directrice financière, PVDF Chine) : effet de +1,1 % sur la capitalisation, notes et verdict inchangés. Non relus : nombre exact d'actions fin 2026, dettes de loyers, cours Yahoo."
+    },
+    {
+     "symbole": "AKSO.OL",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relus à la source : communiqué du 3T 2026 (CA 13,5 Md NOK, EBITDA ajusté 1,3 Md soit 9,6 %, commandes 5,4 Md, carnet 69,3 Md, trésorerie nette 5,8 Md, prévisions 2026 et 2027) et communiqué de l'exercice 2025 (produits 63,2 Md, EBITDA ajusté 8,4 %, BPA ajusté 6,10, dividende 3,60) : exacts ; calculs refaits par script, exacts ; aucun événement manqué relevé (contrat Brunei du 2026-12-11 déjà dans la fiche). Non relus : EBIT 2025 (3 565 M, cohérent avec la marge de 5,7 % du rapport ESEF), nombre d'actions propres après 2025, chiffres arrondis des 1T et 2T 2026."
+    },
+    {
+     "symbole": "ALMB.CO",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Relus au rapport annuel 2025 : revenus 11 790 M DKK, résultat de souscription 1 913 M, ratio combiné 83,7 %, bénéfice 1 353 M (1 172 + 181), fonds propres 12 368 M dont Tier 1, 1 453 M d'actions fin 2025, 47,3 % pour Foreningen ; T3 2026 et actions propres (59 579 476 au 2026-12-22, 4,24 %) relus aux annonces ; calculs refaits, conformes. Corrigé : la dette subordonnée a été refinancée en juin 2026 (nouvelle échéance 2056) ; directeur financier et calendrier 2027 ajoutés. Non relus : bénéfice des neuf mois 2026 (653 M DKK, résumé Quartr) et incorporels (9 181 M)."
+    },
+    {
+     "symbole": "BCPC",
+     "type": "rapide",
+     "statut": "à revoir",
+     "ecarts": 2,
+     "note": "Chiffres du 3e trimestre 2026 relus au communiqué et au 10-Q (ventes, résultat d'exploitation, bilan, 31 777 324 actions au 2026-10-15) : conformes, calculs refaits par script conformes. Mais un événement majeur postérieur a été manqué : 925 M$ d'acquisitions annoncées le 2026-11-30, financées par la dette, qui portent l'endettement d'environ 0,2 à 2,7 fois l'EBITDA ; texte corrigé, notes non touchées : le pilier 09 (5, confiance élevée) et donc la qualité de 81 sont à rejuger. Mention « Seeking Alpha » : argument qualitatif sans chiffre, remplacée par le communiqué."
+    },
+    {
+     "symbole": "BELFA",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 1,
+     "note": "Relu à la source : communiqué du T3 2026 (GlobeNewswire, 2026-10-28 : CA, résultat d'exploitation, résultats nets, BPA, EBITDA ajusté, trésorerie, dette, loyers, flux, prévision du T4, tous exacts), communiqué du rachat d'Enercon (117 M$, 2026-12-16), page de garde du 10-Q du T2 (2 115 263 actions A et 12 324 187 actions B au 2026-07-31, contre 12,369 M retenus : écart de 0,4 %, capitalisation 2 792 M$ au lieu de 2 800, dans la tolérance, non modifié). Capitalisation bien calculée sur les deux classes, chacune à son cours ; calculs et scénarios refaits par script, conformes. Non relu : 10-K 2025 et page de garde du 10-Q du T3 (sec.gov inaccessible), circulaire, détail de l'émission de mai ; amortissements de neuf mois publiés dans le communiqué (20,8 M$ contre 19,9 M$) : EBITDA comptable de douze mois 154,9 M$, conforme à l'approximation de 154."
+    },
+    {
+     "symbole": "BKE",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 4,
+     "note": "Tous les chiffres de tête sont exacts à la source (SEC) et les calculs refaits par script tombent sur ceux de la fiche (capitalisation 1 993 M$, VE 1 688,6 M$, PER 9,6 / 9,0, VE/EBIT 6,6 / 6,1, FCF 8,1 %, marge 19,2 %). Corrections de détail seulement (magasins, prix moyen, prévision d'investissement) et nettoyage des sources ; aucune note ni conclusion changée. Aucun événement manqué depuis le 10-Q (ventes de décembre pas encore publiées)."
+    },
+    {
+     "symbole": "BPT.L",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relus au rapport semestriel 2026 de la société : commissions 254,4 M£, FRE 108,0 (86,3 hors rattrapage), PRE 120,7, EBITDA sous-jacent 227,3, résultat sous-jacent 169,2, BPA sous-jacent 16,3 / 15,5 p, IFRS 2,6 / 2,4 p, fonds propres 1 079,3, incorporels 708,4, dette nette 289,9 M£ ; 904 180 926 actions au 2026-10-31 sans autodétention (RNS du 2026-11-02) ; calculs refaits, conformes. Non relus : droits de vote au 2026-11-30 (RNS du 2026-12-01, corps illisible) et chiffres annuels 2025 (seuls les comparatifs semestriels ont été relus)."
+    },
+    {
+     "symbole": "BREE.L",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 4,
+     "note": "Relus à la source : communiqué semestriel du 2026-07-29 (qui reprend les chiffres 2025 : ventes 1 713,8 M£, EBIT sous-jacent 165,6 M£, dette nette 527,3 M£), avis de droits de vote du 2026-10-30 (347 106 800 actions, aucune action propre), point d'activité du 2026-11-19 (presse). Corrigé : la dette nette du 2026-06-30 était estimée (653 M£ avec loyers) alors qu'elle est publiée (690,5 M£) ; VE au dernier bilan 1 766 M£, soit 6,3 fois l'EBITDA et 11,1 fois l'EBIT de douze mois, contre 5,7 et 9,7 affichés sur la dette de fin 2025. Notes et verdict inchangés."
+    },
+    {
+     "symbole": "BRG.OL",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Relu à la source : communiqués du T3 2026 et du T3 2025 (CA 1 894 / 1 799, EBITDA 557 / 440, résultat avant impôt 394 / 247, BPA 2,96 / 1,96 NOK) ; calculs refaits par script sans écart (capitalisation, VE, VE/EBITDA 9,7, VE/EBIT ≈ 14,7, PER 18,7, cash-flow libre 2,6 %). Événement manqué, sans effet sur les multiples : rachat de 300 000 actions en mai 2026 (355 404 actions propres), ajouté. Non relu : rapport PDF du T3 2026 (accès non accordé), donc dette nette au 2026-09-30, résultat d'exploitation de neuf mois (estimé dans la fiche) et cumuls de neuf mois, qui ne viennent que du résumé Quartr."
+    },
+    {
+     "symbole": "BURE.ST",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu à la source : rapport du T3 2026 (actif net 26 713 M SEK, 360,0 SEK par action, résultat 7 101 M SEK, BPA 94,9, 334,0 SEK le 2026-11-04) et rapport semestriel (74 195 294 actions ordinaires, 451 023 actions C détenues, tableau de l'actif net par participation, trésorerie 487 et dettes 3 M SEK) : tout concorde ; calculs refaits par script (capitalisation, décote, actif net estimé 397 SEK, espérances) sans écart. La hausse de Yubico qui porte l'actif net estimé est confirmée par la presse (EFN, 2026-12-17 : 15 041 943 actions détenues par Bure). Non relu : rapport annuel 2025 (PDF), cours de Silex et de Cavotec, liquidités au 2026-09-30."
+    },
+    {
+     "symbole": "CARM.PA",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Relu au communiqué S1 2026 (Business Wire) : loyers nets, EBITDA, résultat récurrent total et par action, résultat net, EPRA NTA et NDV, patrimoine, dette nette, LTV, dette nette / EBITDA, taux de rendement, objectif 2026 : tous exacts ; nombre d'actions relu aux déclarations mensuelles (autodétention au 2026-06-30 corrigée, sans effet sur la capitalisation). Calculs refaits par script : conformes. Non relus : comptes 2025, neuf mois 2026, plan 2027-2031 et termes d'IGD."
+    },
+    {
+     "symbole": "CLA-B.ST",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relus au rapport intermédiaire du 2026-11-04 : ventes (2 233 MSEK au trimestre, 8 663 MSEK sur douze mois), résultat d'exploitation ajusté (1 175 MSEK, 13,6 %), bénéfice 906 MSEK, cash-flow libre 884 MSEK, dette nette 957 MSEK, 287 502 298 actions en circulation (288 619 299 émises − 1 117 001 propres) : tout concorde, calculs refaits par script conformes ; aucun communiqué depuis le 2026-11-04. Non relus : page Actionnaires (Malfors Promotor), médianes du maillon."
+    },
+    {
+     "symbole": "CRN.L",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relus à la source : résultats semestriels 2026 de la société (chiffre d'affaires 455,5 M€, résultat d'exploitation 74,8 M€, dette nette 194,5 M€, carnet, prévisions, lignes de crédit), avis de rachat du 2026-12-23 (619 793 630 actions, aucune action propre), chiffres 2025 (944,6 M€ et 168,6 M€, presse). Calculs refaits par script : conformes. Non relus : bénéfice net et cash-flow libre 2025 (étage 1), ISIN, actionnaires."
+    },
+    {
+     "symbole": "CSV",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 5,
+     "note": "Relus à la SEC : 8-K et 10-Q du T3 2026 (CA, résultat d'exploitation, bilan, 15 877 049 actions au 2026-11-02) et 10-K 2025 (CA 417,4, résultat d'exploitation 97,7, résultat 51,5 M$) : exacts ; calculs refaits par script, exacts. Corrigé : le BPA ajusté prévu n'a été abaissé qu'une fois (novembre), le chiffre d'affaires deux fois ; deux chiffres venus d'un agrégateur retirés ; acquisition Trahan (2026-12-09) et nominations (2026-12-14) ajoutées. Non relus : circulaire (copie tierce), chiffres de SCI, variations de cours (AAII)."
+    },
+    {
+     "symbole": "CVE",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 6,
+     "note": "Relus à la source (6-K du T3 2026 : communiqué et rapport de gestion ; communiqués de l'exercice 2025, du T1 2026, budget 2026, annonce et clôture d'Athabasca) : production, résultat net et BPA des quatre trimestres, flux libre, fonds ajustés, investissements, dette, trésorerie, dette nette, actions, réserves, engagements, prix de référence — tous exacts ; calculs refaits par script, conformes. Corrigés : espérance à 12 mois du pilier 15 (+0,4 → +0,2 %), décompte des reports de West White Rose (quatre → deux), précision sur les rachats d'octobre, moyenne sur onze exercices, deux sources (StockTitan, copie Morningstar) remplacées par le 6-K. Non relus : loyers, rachats de novembre-décembre, détention de CK Hutchison, baisse de 8,6 % du 2026-11-04 (source AAII), prix payé pour MEG."
+    },
+    {
+     "symbole": "DIE.BR",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 4,
+     "note": "Chiffres 2025 relus dans le communiqué annuel de la société (résultat ajusté avant impôt 955,6 M€, net ajusté 698,4 M€, BPA 13,07 € de base, IFRS 424,5 M€ et 7,94 €, cash-flow libre 373,9 M€, ventes 8 033,5 M€, Belron 6 722 M€ / 1 536 M€ / 22,9 % / dette nette 8 412,9 M€ / 4,5 fois, dettes nettes par segment, 50,3 %, dividende 2,00 €) : conformes. Tous les calculs refaits par script (capitalisation 9 134 M€, dette par transparence 6 509 M€, VE/EBIT 11,7, somme des parties 290 €, Belron implicite 11,3 Md€, scénarios) : aucun écart. MarketScreener ne servait qu'à relayer deux communiqués de la société (T1 2026, prêts de Belron), pas à fournir un ratio : mentions remplacées. Aucune note ni conclusion modifiée."
+    },
+    {
+     "symbole": "DRI",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relus à la source : 8-K du T2 2027 (SEC : ventes, résultat d'exploitation, bilan au 2026-11-29, 2 233 restaurants, prévision), communiqué de l'exercice 2026 (darden.com : CA 13 210,9, résultat d'exploitation 1 582,8 M$, BPA, flux) et page de garde du 10-Q T1 2027 (113 143 224 actions au 2026-09-21) : exacts ; tous les calculs refaits par script, exacts ; accord Uber confirmé par la presse (RTTNews, 2026-12-18). Non relus : 10-Q du T2 2027 (actions au 2026-11-29, environ −0,7 % après 0,8 M de rachats), 10-K (lu par la passe sur une copie tierce)."
+    },
+    {
+     "symbole": "DRS",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu à la source : communiqué du T3 2026 (8-K, sec.gov : CA 1 066 et 2 825 M$, résultat d'exploitation 116 et 295 M$, résultat net 263 M$, BPA 0,98 $, EBITDA ajusté 382 M$, commandes, objectifs relevés), 10-Q du T3 (266 621 085 actions au 2026-10-28, trésorerie 294 M$, dette 175 M$, loyers 111 M$, prix fixe 2 419 M$, carnet 9 381 M$), communiqué de l'exercice 2025 (Business Wire : 3 648 / 348 / 278 M$, licence de 73 M$, cash-flow libre 227 M$) et clôture de Raft (450 M$, annoncée le 2026-12-01), tous conformes ; calculs et scénarios refaits par script, conformes. « Morningstar » n'est que le relais du communiqué GlobeNewswire de réorganisation du 2026-12-16 (un fait d'organisation, aucun chiffre). Non relu : 10-K 2025 (connu par un résumé de last10k.com seulement, agrégateur : aucun chiffre de tête n'en dépend), 10-K 2024 (parts Navy / Army, sous-traitance 63 %), part de Leonardo 71,38 %."
+    },
+    {
+     "symbole": "DSCV.L",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu au communiqué semestriel 2026/27 (2026-12-02, site de la société) : chiffre d'affaires, résultat d'exploitation ajusté et comptable, résultat net, BPA, flux libre, dette nette avec et sans loyers, carnet, actions émises (97 356 109) et fiducie des salariés (895 362), 3G toujours en attente : tout est exact. Calculs refaits par script : conformes. Non relus : chiffres de l'exercice 2025/26 et absence d'émission d'actions depuis le 2026-09-30."
+    },
+    {
+     "symbole": "DYVOX.ST",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 10,
+     "note": "Relu à la source : rapport du T3 2026 (communiqué mfn.se : ventes, EBIT, marge, BPA, cash-flow), rapport annuel 2025 (communiqué : 2 467 / 254 MSEK, BPA 1,56), avis du 2026-06-30 sur le nombre d'actions (106 065 270 ordinaires), tous conformes ; calculs et scénarios refaits par script, conformes. Événement manqué : le 2026-11-16 la société a recalculé ses croissances à change constant (neuf mois 13 % au lieu de 15 %, T3 12 % au lieu de 15 %) ; texte corrigé partout, aucune note modifiée. Non relu (PDF complet du rapport T3 inaccessible) : dette nette 829 MSEK, EBITDA 621, résultat net de douze mois 276, part Amérique du Nord."
+    },
     {
      "symbole": "ETN",
      "type": "complète",
-     "date": "2026-12-06"
+     "statut": "corrigé",
+     "ecarts": 6,
+     "note": "Relus à la source (communiqué et 10-Q du 3e trimestre 2026, conférence du 3 nov. 2026, communiqué Dana du 11 juin 2026) : ventes, résultat des segments, BPA, prévisions, bilan, flux, carnet par segment, 388,5 M d'actions, Boyd, Ultra PCS, COL Group, Dana ; tout concorde sauf la ligne « Dette nette 20,1 Md$ » (dette brute) corrigée à 19,3 Md$, déjà retenue dans la VE : aucun multiple de tête ni note ne change. Sources interdites retirées. Non relus : comptes 2016-2025 de la série longue, objectifs des analystes et PER prévu (Yahoo). La VE ne compte pas les dettes de loyers."
+    },
+    {
+     "symbole": "EXO.AS",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 4,
+     "note": "Tous les chiffres clés relus à la source primaire (rapport semestriel 2026 : VNA 32 009 M€ et 157,9 € par action, actif brut 35 768, dette brute 3 691, trésorerie 2 179, autres passifs 68, lignes et nombres d'actions, 202 735 001 actions en circulation ; 8 524 347 actions propres au 2026-12-14 ; Iveco réglé à 14,4 € ; Juventus 0,96 € et 1 pour 2) et tous les calculs refaits par script : aucun écart (VNA estimée 172,6 €, décote 56,6 %, capitalisation 14 934 M€). investing.com servait de source au ratio cash-flow libre / dividende (5,9 fois) : chiffre confirmé dans la présentation d'Exor, source remplacée. Aucune note ni conclusion modifiée."
+    },
+    {
+     "symbole": "FCT.MI",
+     "type": "rapide",
+     "statut": "à revoir",
+     "ecarts": 3,
+     "note": "Relus à la source : neuf mois 2026 (CA 6 605, EBITDA 511, dette ajustée 730 M€, carnet 44,7 Md€ ; Affaritaliani), S1 2026 (EBIT 207, résultat 102, affacturage 891 M€ ; communiqué), avis de capital du 2026-09-09 (361 128 223 actions) : exacts, calculs refaits par script exacts. Mais deux manques de tête : le nombre d'actions est très probablement périmé (jusqu'à +5,3 % avec l'exercice final des warrants fin septembre, avis d'octobre non retrouvé) et la fiche ignorait les quatre acquisitions sous-marines du 2026-07-06 (≈ 600 M€ + offre publique), qui changent la lecture du désendettement ; le contrat LSM attendu par le verdict a été signé le 2026-12-18. À revoir dès lecture de l'avis d'octobre et de l'état des acquisitions."
+    },
+    {
+     "symbole": "FICO",
+     "type": "rapide",
+     "statut": "à revoir",
+     "ecarts": 5,
+     "note": "Relu au communiqué 8-K du 2026-11-04 (sec.gov) : chiffre d'affaires, Scores, résultat d'exploitation, résultat net, BPA, cash-flow libre, dette, trésorerie, fonds propres, rachats, ARR : tous exacts ; calculs refaits par script : conformes ; plan de réduction d'effectifs confirmé au 8-K du 2026-10-06. Sources Motley Fool retirées. À revoir : la part hypothécaire de 58 % du CA Scores, chiffre central du verdict, ne repose que sur une transcription fool.com (absente du communiqué) ; page de garde du 10-K (nombre d'actions) non relue."
     },
     {
      "symbole": "GEV",
      "type": "complète",
-     "date": "2026-12-06"
+     "statut": "corrigé",
+     "ecarts": 6,
+     "note": "Relus à la source (communiqué, 10-Q et conférence du 3e trimestre 2026) : ventes, commandes, carnet, GW, EBITDA ajusté, BPA, cash-flow libre, prévisions, rachats, Trench, et la trésorerie nette de 13,9 Md$ (16 764 − 31 − 2 795 M$), alignée sur le relevé du 2026-12-07 dans la fiche comme dans analyses.json. Corrigés : hausse des prix des turbines redatée (neuf mois, pas un an), rendements à 5 ans des scénarios central et défavorable, source interdite retirée ; aucun multiple de tête ni note ne change. La capitalisation repose sur environ 269 M d'actions diluées ; la page de garde du 10-Q en donne 264,7 M (écart 1,6 %, sous la tolérance : VE/EBITDA 29,5 au lieu de 30,0). Non relus : comptes 2021-2025 de la série longue, objectifs des analystes (Yahoo)."
+    },
+    {
+     "symbole": "GMED",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 6,
+     "note": "Relu à la source : communiqué 8-K du T3 2026 (CA 763,7 et 2 313,2 M$, résultat d'exploitation 510,4 contre 310,5, résultat net 417,0 contre 397,3, BPA 3,04 / 3,69 ajusté, cash-flow libre 564,2, trésorerie et placements 871,2 M$, objectif de CA abaissé à 3,09 Md$, 500 M$ de rachats) et communiqués du T1 et du T2 : tout concorde ; calculs refaits par script sans écart. Finviz et StockStory servaient de source à la croissance du rachis américain (1,8 % / 9,6 % / 7,3 %) : remplacés par les arrondis de la direction lus dans les 8-K (≈ 2 % / ≈ 10 % / 7 %), sources interdites retirées. Non relu : 10-Q du T3 2026 (page de garde : 132,47 M d'actions ; seule la classe B, 22 430 097, est recoupée par le 10-Q 2025), 10-K 2025, retards de lancement (appel) et cours du 2026-11-06."
+    },
+    {
+     "symbole": "HG",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu à la source : communiqué 8-K du T3 2026 (résultat part du groupe 358,8 contre 404,5 M$, BPA 3,54 / 4,98 opérationnel, ratio combiné 94,1 % et 97,3 % au T3, primes brutes +14,9 %, résultat technique 102,2, fonds Two Sigma 353,2 M$ et 1 873,9 M$ à la juste valeur, fonds propres 2 935,9 M$, 29,80 $ par action, actions A 17 320 078 + B 66 278 404 + C 14 923 649, prêt 149,8 M$, Ukraine 47,1 M$) : tout concorde ; calculs refaits par script sans écart (capitalisation 3 572 M$ sur les trois classes, PER 7,0 / 5,5 / 8,3, cours / actif net 1,22, ROE 18,4 %, part de Two Sigma 77 %). Non relu : communiqué et rapport annuel 2025, rapport sur la situation financière (ECR), transcription de la conférence, page de garde du 10-Q. Depuis le T3 : obligation catastrophe Easton Re 2027 (2026-12-17) et une nomination, sans effet sur les chiffres."
+    },
+    {
+     "symbole": "HLMA.L",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Relus à la source (rapport semestriel 2026/27 sur halma.com, RNS complet des résultats 2025/26) : CA, EBIT comptable et ajusté, résultat avant intérêts et impôt, résultat net, BPA, EBITDA ajusté, actions (377,8 M de base, 379,0 M diluées), dette nette 966,1 M£ loyers compris, trésorerie, emprunts, capitaux propres, flux, client à 22 %, acquisitions (E2S, Brownline, 516 M£ au S1), facilités — tous exacts ; calculs refaits par script, conformes. Corrigés : flux libre de douze mois 415 → 411 M£ (loyers et intérêts lus au lieu d'estimés, rendement inchangé à 3,0 %), croissance organique 2025/26 +16 → +16,6 %. Non relus : cours de 3 665 p (le fichier de graphique du dépôt donne 3 634 p le 2026-12-29), dernier avis de droits de vote, prix des acquisitions 2021/22-2024/25, citations de presse (Reuters, Citi, interactive investor)."
+    },
+    {
+     "symbole": "HTWS.L",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu à la source (RNS sur Investegate) : résultats du T3 2026 (CA 718,8 M$, EBITDA ajusté 392,2 M$, résultat d'exploitation 259,1 M$, dette nette 1 818,4 M$, 3,4 fois, 35 379 locations, ratio 2,26, cash-flow libre −5,2 M$, objectifs 2026) et « Transaction in own shares » du 2026-12-29 (1 027 088 986 actions après annulation) : tout concorde ; CA et résultat 2025 confirmés par l'ESEF. Calculs refaits par script sans écart (capitalisation 3 358 M$, VE 5 176 M$, VE/EBITDA 10,0, VE/EBIT 15,5, dette nette/EBITDA 3,51, rendements 6,6 % et 0,4 %). Non relu : texte intégral du T3 (résumé seulement), comparatifs de neuf mois 2025, taux GBP/USD de 1,277 (étage 1 du 2026-12-30 : ≈ 1,270, −0,6 %), « Block admission application » du 2026-12-15."
     },
     {
      "symbole": "LR.PA",
      "type": "complète",
-     "date": "2026-12-06"
+     "statut": "corrigé",
+     "ecarts": 12,
+     "note": "Chiffres de tête exacts à la source (exercice 2025, neuf mois 2026, 262,25 M d'actions dont 0,17 M sans droit de vote) ; PER 24,5, VE/résultat ajusté 2026e 17,0, rendement du cash-flow 4,2 %, capitalisation 34,7 Md€ refaits par script : exacts. Douze corrections de détail : nombre de relèvements d'objectifs, réactions boursières, incohérence 3,8 / 4,2 % sur le cash-flow, source de la dette nette, taux de distribution, date du 29 juillet. Aucune note ni multiple de tête ne change."
+    },
+    {
+     "symbole": "LRE.L",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu à la source : communiqué des résultats 2025 (primes 2 259,3 M$, revenus d'assurance 1 860,4 M$, résultat net 293,4 M$, BPA dilué 1,17 $, ratio combiné 83,7 % / 93,1 %, reprises 122,8 M$, 242,56 M d'actions fin 2025), résumé des semestriels 2026 (141,7 M$, 0,56 $, 80,7 %), point du T3 (primes 1 806,0 M$, indice 93 %, spécial 0,75 $ ≈ 182 M$), tous conformes. Nombre d'actions : 243,2 M retenus, 244,0 M déduits de la déclaration de seuil de JPMorgan du 2026-12-09 (écart 0,3 %) ; calculs et scénarios refaits par script, conformes. « Morningstar » = l'agence de notation Morningstar DBRS citée par la presse pour le marché de la réassurance, pas l'agrégateur ; aucun chiffre de la société n'en vient. Non relu : comptes semestriels complets (actif net par action 5,92 $, incorporels, levier, trésorerie), FCR 2025 (BSCR 254 %). Précision : les 101 % distribués sont les dividendes payés en 2025 (296,5 M$) ; le communiqué annonce 357,0 M$ de dividendes au titre de 2025 (122 % du résultat)."
+    },
+    {
+     "symbole": "MONY.L",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relu à la source : résultats annuels 2025 (RNS du 2026-02-23 : CA 446,3 M£ et ses segments, EBITDA ajusté 145,1 M£, résultat opérationnel 117,4 M£, résultat 80,7 M£, BPA 15,3 / 17,9 p, dividende 12,63 p, flux d'exploitation 107,7 M£, investissements 9,6 M£, loyers 2,9 M£, trésorerie nette 4,1 M£), droits de vote au 2026-11-30 (511 733 721 actions, aucune auto-détention) et point de marché du 2026-12-03 (haut de la fourchette 142-148 M£, 3,1 M de membres), tous conformes ; aucun événement postérieur relevé. Calculs et scénarios refaits par script, conformes. Non relu : résultats semestriels 2026 (EBIT 62,4 M£, dette nette 31,8 M£), écart d'acquisition 202,8 M£, actionnariat."
     },
     {
      "symbole": "NEX.PA",
      "type": "complète",
-     "date": "2026-12-06"
+     "statut": "corrigé",
+     "ecarts": 10,
+     "note": "À la date de la fiche, chiffres de tête exacts à la source (S1 et neuf mois 2026, exercice 2025, 43,57 M d'actions hors autodétention) et multiples de tête exacts sur leur base (PER 22,4 sur S1 annualisé, VE/EBITDA 2026 visé 8,0, rendement du cash-flow visé 5,2 %, capitalisation 5,4 Md€). Faits corrigés : Quiñenco n'est plus actionnaire de référence (4,1 %), levier publié 1,4 fois et non 1,2, −9,3 % le 13 oct. 2025, obligation du 9 sept. La fiche est en revanche PÉRIMÉE par le rachat de Viakable annoncé trois jours après (9 déc. 2026)."
     },
+    {
+     "symbole": "NOKIA.HE",
+     "type": "complète",
+     "statut": "corrigé",
+     "ecarts": 7,
+     "note": "Chiffres de tête exacts à la source (ventes 2025 19 889 M€, résultat comparable 2 024 M€ et 1 340 M€ sur neuf mois, publié 885 M€, trésorerie nette 2 584 M€, 5 664,5 M d'actions) et calculs confirmés par script (capitalisation 44 580 M€, VE 41 996 M€, PER 21,3 / 52,5, VE/EBIT 17,9 / 59,1, FCF 2,4 %). Corrigés : échéancier du dividende, cash-flow libre de neuf mois négatif (−205 M€) absent de la fiche, date du relèvement de l'objectif, réactions du cours, sources secondaires remplacées par les 6-K. Aucune note ni conclusion changée."
+    },
+    {
+     "symbole": "POST",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 1,
+     "note": "Relus à la source : communiqué de l'exercice 2026 (ventes 8 120,0 M$, résultat d'exploitation 837,6 M$, BPA, EBITDA ajusté, bilan, rachats, prévision 2027) et page de garde du 10-K (43 005 958 actions au 2026-11-16) : tout concorde, calculs refaits par script conformes. Événement manqué ajouté aux faits : changement de directeur général le 2026-10-01 et décès du président exécutif le 2026-12-18 ; aucune note ni conclusion modifiée. Non relus : notes de dette du 10-K (convertibles, échéancier)."
+    },
+    {
+     "symbole": "RBI.VI",
+     "type": "rapide",
+     "statut": "à revoir",
+     "ecarts": 1,
+     "note": "Relus : bénéfice des neuf mois 2026 hors Russie (≈ 1,13 Md€, +10 %), Russie 512 M€, 3e trimestre du groupe 382 M€ après 300 M€ de provision, CET1 15,4 % hors Russie, prêts 109 Md€, créance de 3,15 Md€, résultats 2025 (1,44 Md€, 1,60 €) dans la presse financière (Börsen-Zeitung, Trend) ; calculs refaits, conformes. Événement manqué : annonce ad hoc du 2026-12-21 (avoirs de Rasperia libérés), suivie le 2026-12-30 d'un gain ponctuel d'environ 2,57 Md€ (≈ 7,8 € par action, 12,5 % de la capitalisation) : ajoutés, mais le cours / actif net hors Russie (1,43), le CET1 de fin 2026 et les scénarios sont périmés et doivent être refaits. Non relus : actif net par action (61,89 €), fonds propres russes (6 022 M€), nombre d'actions au rapport."
+    },
+    {
+     "symbole": "SCR.PA",
+     "type": "rapide",
+     "statut": "ok",
+     "ecarts": 0,
+     "note": "Relus : résultat net des neuf mois 2026 (603 M€), revenus d'assurance 11 196 M€, ratio combiné 81,3 % (T3 84,1 %), résultat L&H 276 M€, solvabilité 221 %, valeur économique 8 864 M€ (presse spécialisée reprenant le communiqué du 2026-10-30) ; 179 444 510 actions au 2026-11-30 (déclaration réglementaire du 2026-12-03) ; calculs refaits, conformes. Non relus à la source : capitaux propres (4 303 M€) et actif net par action (24,16 €), BPA publiés, chiffres 2025 ; le communiqué de la société n'a pas pu être ouvert. Aucun événement manqué relevé depuis le plan du 2026-12-03."
+    },
+    {
+     "symbole": "SOBO",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Relu au communiqué T3 2026 : chiffre d'affaires, résultat net, BPA, EBITDA normalisé, cash-flow distribuable, composantes de la dette nette, actions (208,7 M), prévisions 2026 et 2027 : exacts ; calculs refaits par script : conformes. Événement postérieur manqué et ajouté : rachat des 50 % restants de Grand Rapids annoncé le 2026-12-17 (≈ 640 M$ par dette, +75 M$ d'EBITDA), qui relève le levier et rend caduque l'idée d'un EBITDA plat ; notes et scénarios non modifiés. Non relus : rapport de gestion et notice annuelle 2025."
+    },
+    {
+     "symbole": "SVT.L",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 3,
+     "note": "Relus à la source : rapport semestriel au 2026-09-30 (RNS : CA 1 537, PBIT 528, dette nette 10 812 M£, 304,1 M d'actions dont 2,0 M autodétenues), résumé du RNS annuel et présentation FY26 (CA 2 831, PBIT 861, EBITDA 1 371, RCV 15 367 M£, endettement 63,6 %), droits de vote (302,04 M) : exacts ; calculs refaits par script, exacts. Corrigé : RCV attendue de 17,6 Md£ tirée d'un agrégateur retirée, décision d'Ofwat du 2026-12-15 ajoutée. Non relus : tableau des flux 2025-2026, RCV au 2026-09-30 (estimée)."
+    },
+    {
+     "symbole": "UNI.MC",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 2,
+     "note": "Relus : bénéfice 2025 (632 M€), marge d'intérêt, commissions, coefficient, bénéfice et marge brute des neuf mois 2026 (543 et 1 629 M€), acomptes, CET1 15,53 % (Renta 4) ; nombre d'actions recoupé par les dividendes (274 M€ / 0,10656 € et 217 M€ / 0,0844 € = 2 571 M). Corrigé : le taux de douteux de 1,8 % est celui de juin 2026 (couverture 82,7 %), pas de fin 2025 (2,1 %, 77,1 %) ; départ annoncé du président ajouté. Les tableaux 4T25 donnent un CET1 intégral de 15,9 % et un coût du risque de 27 points (16,0 % et 26 dans la fiche, d'après le communiqué) : écart d'arrondi laissé."
+    },
+    {
+     "symbole": "USNA",
+     "type": "rapide",
+     "statut": "à revoir",
+     "ecarts": 3,
+     "note": "Chiffres du 3e trimestre 2026 relus au communiqué et au 10-Q/A (ventes 205,9 M$, perte d'exploitation 1,4 M$, trésorerie 178,9 M$, 18 488 751 actions au 2026-11-06) : conformes, calculs refaits par script conformes. Événement majeur manqué : le 2026-12-07, USANA a annoncé attendre environ 159 M$ nets d'impôt (46 % de la capitalisation) de la vente de sa participation dans Built Brands à Hershey ; texte complété, notes et verdict non touchés : valorisation, scénarios et verdict « éviter — piège possible » sont à rejuger."
+    },
+    {
+     "symbole": "WBD.MI",
+     "type": "rapide",
+     "statut": "corrigé",
+     "ecarts": 6,
+     "note": "Relu au communiqué du 1er semestre 2026 : chiffre d'affaires, EBITDA, EBIT ajusté, résultat ajusté, trésorerie nette, dette brute, ratio 2,67, carnet, objectifs : exacts ; capital ordinaire (1 017 688 425) et actions propres relus sur le site de la société. Calculs refaits par script : conformes. Agrégateur (investing.com) retiré des sources du cours, du nombre d'actions et de la conférence. Non relus : communiqué des comptes 2025, EBIT et résultat publiés du semestre, information du 2026-11-12, lettres à RFI."
+    }
+   ],
+   "recurrents": [
+    {
+     "erreur": "Dernier dépôt ou communiqué non lu, événement postérieur au dernier trimestriel manqué, nombre d'actions périmé (BCPC : 925 M$ d'acquisitions du 2026-11-30 ; USNA : vente de Built Brands du 2026-12-07, 46 % de la capitalisation ; RBI.VI : libération des avoirs Rasperia du 2026-12-21 ; SOBO : rachat de Grand Rapids du 2026-12-17 ; FCT.MI : quatre acquisitions du 2026-07-06, warrants exercés, contrat LSM déjà signé ; ADEA : trois communiqués ; DYVOX.ST : croissances recalculées le 2026-11-16 ; POST : changement de dirigeants ; AKE.PA, CSV, SVT.L, UNI.MC, ALMB.CO, BRG.OL ; retard : NEX.PA actionnaire de référence sorti depuis février 2026)",
+     "occurrences": 5,
+     "consigne": "CINQUIÈME OCCURRENCE, première cause d'écart de ce passage (14 fiches sur 41) — consigne proposée depuis le 2026-12-25, toujours absente des passes de nuit : « Avant d'écrire, ouvrir la page des communiqués de la société (ou la liste des dépôts SEC, 8-K compris) et lister tout ce qui est paru depuis le dernier rapport trimestriel jusqu'à la veille : acquisitions, cessions, émissions ou annulations d'actions, rachats, changement de nom ou de dirigeant, avertissement. Le nombre d'actions est celui du dernier avis de droits de vote ou de la dernière page de garde, daté, net des actions propres. Écrire dans sources la date du dernier document lu. »"
+    },
+    {
+     "erreur": "Mélange de dates, de bases ou de périmètres (BREE.L : dette nette du semestre estimée au lieu du chiffre publié, VE / EBIT 9,7 au lieu de 11,1 ; SOBO : rendement du cash-flow distribuable présenté comme cash-flow libre ; NOKIA.HE : multiples comparables rapprochés de médianes sur résultat publié, réactions de cours de New York au lieu d'Helsinki ; ADEA : rachats et retenues inversés ; UNI.MC : taux de douteux de juin daté de fin 2025 ; GEV et scénarios à 5 ans de LR.PA, NEX.PA, ETN, PRY.MI, ABBN.SW : cours cibles partant du BPA prévu de Yahoo que la fiche déclare « non retenu »)",
+     "occurrences": 5,
+     "consigne": "CINQUIÈME OCCURRENCE — à ajouter aux passes : « (1) Dette, trésorerie et nombre d'actions viennent du dernier bilan publié, lu dans le document lui-même, jamais d'un résumé ni de l'étage 1. (2) Les cours cibles des scénarios partent du bénéfice calculé par nous, jamais du BPA prévu de Yahoo ; ils sont recalculés par script. (3) Un rendement de cash-flow distribuable ou ajusté n'est pas écrit dans n.fcf. » Nouveau : les scénarios à 5 ans des fiches d'électrification du 2026-12-06 sont à refaire sur le bénéfice calculé (Legrand 12 % → environ 6 % par an, Nexans 9 % → environ −2 %)."
+    },
+    {
+     "erreur": "Sites de promotion boursière ou agrégateurs cités pour un chiffre (14 fiches de ce passage, voir balayage_automatique.sources) ; transcriptions de conférences lues chez Motley Fool, Benzinga, Investing.com",
+     "occurrences": 3,
+     "consigne": "TROISIÈME OCCURRENCE — consigne proposée pour les passes de nuit : « Aucun chiffre ne vient d'un agrégateur ou d'un site de promotion (Motley Fool, MarketBeat, Finviz, StockTitan, Investing.com, Benzinga, Zacks, StockStory, Earnings Whispers…), y compris pour une transcription de conférence : un chiffre dit en conférence et absent du communiqué, du 10-Q ou de la présentation est écrit dans averifier, pas dans le verdict. Le cours vient de docs/charts/ ou de Yahoo. » Question toujours ouverte pour Emile : admettre ou non les transcriptions reprises par ces sites."
+    },
+    {
+     "erreur": "Étage 1 : nombre d'actions moyen ou périmé (ABN.AS +12,8 %, SCR.PA +11,5 %, ALMB.CO +16,5 %, AKE.PA +63 %, EXO.AS et DIE.BR +2,5 %), classes d'actions (BELFA : classe A seule, capitalisation 357 M$ au lieu de 2,8 Md$, drapeau « petite » et décote 100/100 à tort ; HG : classe B seule), dette introuvable ou périmée (SVT.L 366 M£ au lieu de 10,8 Md£, WBD.MI 484 au lieu de 3 327 M€, A2A.MI, HTWS.L, SOBO, ETN 10,3 au lieu de 20,1 Md$, NEX.PA), exercice 2024 encore lu (ALMB.CO, SCR.PA, CARM.PA)",
+     "occurrences": 3,
+     "consigne": "TROISIÈME OCCURRENCE — scripts à corriger (fundamentals_eu.py, fundamentals_us.py) : nombre d'actions de fin de période ; sociétés à plusieurs classes : somme des classes (BELFA, HG, HEI) ; pas de VE quand la dette est introuvable ; dette du dernier 10-Q et non du dernier exercice. Tant que ce n'est pas fait, le radar classe à tort des sociétés comme BELFA et SVT.L, et la file en hérite."
+    },
+    {
+     "erreur": "Bases de calcul non homogènes dans un maillon (CRN.L et AKSO.OL : n.ev sur un EBIT prévu ou ajusté ; NOKIA.HE : n.per et n.ev en comparable alors que Bittium et Lumentum sont en publié ; BKE : médianes du maillon luxe-mode sans rapport avec un distributeur de jeans ; BURE.ST, EXO.AS, DIE.BR : holdings comparées à des gérants ou à des distributeurs)",
+     "occurrences": 5,
+     "consigne": "CINQUIÈME OCCURRENCE — à ajouter à la méthode : « Le champ n.ev est toujours VE (dette nette publiée + loyers) / EBIT comptable des douze derniers mois ; un multiple ajusté ou prévisionnel va dans un champ à part (n.ev_aj) et dans le texte. » Et créer les maillons qui manquent : holdings, distribution d'habillement, tours télécoms."
+    }
+   ],
+   "reste": [
     {
      "symbole": "PRY.MI",
      "type": "complète",
@@ -4938,244 +5264,19 @@
      "symbole": "SVS.L",
      "type": "rapide",
      "date": "2026-12-23"
-    },
-    {
-     "symbole": "CVE",
-     "type": "complète",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "HLMA.L",
-     "type": "complète",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "EXO.AS",
-     "type": "complète",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "DIE.BR",
-     "type": "complète",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "BKE",
-     "type": "complète",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "NOKIA.HE",
-     "type": "complète",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "UNI.MC",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "ALMB.CO",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "BPT.L",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "ABN.AS",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "RBI.VI",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "SCR.PA",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "BURE.ST",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "BRG.OL",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "A2A.MI",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "HTWS.L",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "GMED",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "HG",
-     "type": "rapide",
-     "date": "2026-12-30"
-    },
-    {
-     "symbole": "ADEA",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "CARM.PA",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "DSCV.L",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "WBD.MI",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "FICO",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "SOBO",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "BELFA",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "DYVOX.ST",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "LRE.L",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "MONY.L",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "DRS",
-     "type": "rapide",
-     "date": "2026-12-31"
-    },
-    {
-     "symbole": "AKE.PA",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "CSV",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "SVT.L",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "AKSO.OL",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "DRI",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "FCT.MI",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "CRN.L",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "POST",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "BCPC",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "USNA",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "CLA-B.ST",
-     "type": "rapide",
-     "date": "2027-01-01"
-    },
-    {
-     "symbole": "BREE.L",
-     "type": "rapide",
-     "date": "2027-01-01"
     }
    ],
    "notes_sur_100": null,
-   "limites": null
+   "limites": "Retard : 175 fiches antérieures au 2026-12-24 restent sans contrôle à la source ; quatre seulement ont été reprises à ce passage (ETN, GEV, LR.PA, NEX.PA) ; à une quarantaine de fiches nouvelles par intervalle, le retard ne se résorbe pas sans passage dédié. Documents lus par WebFetch (extraits) ; plusieurs adresses refusées (sec.gov par endroits, echanges.dila.gouv.fr, PDF Cision de Dynavox, rapport T3 de Borregaard, dieterengroup.com, gruppoa2a.it) : voir « non_relu » de chaque fiche. NEX.PA : exacte à sa date mais périmée par le rachat de Viakable annoncé le 2026-12-09 (4,4 Md$, environ 1,8 Md€ d'augmentations de capital, titre −21 %), lu dans la presse seulement : mise à jour complète à prévoir après l'assemblée du 2027-01-28 (non remise dans la file : décision d'Emile). GEV : dividende trimestriel doublé le 2026-12-15, la mention « dividende symbolique » est périmée. RBI.VI, USNA, BCPC, FCT.MI, FICO : « à revoir », texte complété mais piliers et scénarios non rejugés. Blocs FICHE du projet claude.ai : non réalignés à ce passage (lignes à ajouter dans le champ « projet » de chaque fiche de ce journal). Reclassements proposés et non appliqués : voir « classement.propose ». Rappels toujours ouverts du 2026-12-29 : passe santé du 2026-12-08 non contrôlée ; ORCL « à revoir » ; SIE.DE valorisation 62 contre 59 calculée ; PAGE.L renommée Michael Page plc ; mention « résident des Féroé » dans des champs dividende."
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 220,
-  "ok": 48,
-  "corrigé": 65,
-  "à revoir": 1
+  "pas encore contrôlée": 175,
+  "ok": 62,
+  "corrigé": 91,
+  "à revoir": 6
  },
  "a_controler": [
-  {
-   "symbole": "ETN",
-   "date": "2026-12-06",
-   "type": "complète"
-  },
-  {
-   "symbole": "GEV",
-   "date": "2026-12-06",
-   "type": "complète"
-  },
-  {
-   "symbole": "LR.PA",
-   "date": "2026-12-06",
-   "type": "complète"
-  },
-  {
-   "symbole": "NEX.PA",
-   "date": "2026-12-06",
-   "type": "complète"
-  },
   {
    "symbole": "PRY.MI",
    "date": "2026-12-06",
@@ -6049,211 +6150,6 @@
   {
    "symbole": "SVS.L",
    "date": "2026-12-23",
-   "type": "rapide"
-  },
-  {
-   "symbole": "A2A.MI",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "ABN.AS",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "ALMB.CO",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "BPT.L",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "BRG.OL",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "BURE.ST",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "CVE",
-   "date": "2026-12-30",
-   "type": "complète"
-  },
-  {
-   "symbole": "GMED",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "HG",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "HLMA.L",
-   "date": "2026-12-30",
-   "type": "complète"
-  },
-  {
-   "symbole": "HTWS.L",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "RBI.VI",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "SCR.PA",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "UNI.MC",
-   "date": "2026-12-30",
-   "type": "rapide"
-  },
-  {
-   "symbole": "ADEA",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "BELFA",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "CARM.PA",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "DIE.BR",
-   "date": "2026-12-31",
-   "type": "complète"
-  },
-  {
-   "symbole": "DRS",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "DSCV.L",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "DYVOX.ST",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "EXO.AS",
-   "date": "2026-12-31",
-   "type": "complète"
-  },
-  {
-   "symbole": "FICO",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "LRE.L",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "MONY.L",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "SOBO",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "WBD.MI",
-   "date": "2026-12-31",
-   "type": "rapide"
-  },
-  {
-   "symbole": "AKE.PA",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "AKSO.OL",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "BCPC",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "BKE",
-   "date": "2027-01-01",
-   "type": "complète"
-  },
-  {
-   "symbole": "BREE.L",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "CLA-B.ST",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "CRN.L",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "CSV",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "DRI",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "FCT.MI",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "NOKIA.HE",
-   "date": "2027-01-01",
-   "type": "complète"
-  },
-  {
-   "symbole": "POST",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "SVT.L",
-   "date": "2027-01-01",
-   "type": "rapide"
-  },
-  {
-   "symbole": "USNA",
-   "date": "2027-01-01",
    "type": "rapide"
   }
  ],

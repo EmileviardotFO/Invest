@@ -5,7 +5,7 @@
  "cur": "NOK",
  "cours": 163.8,
  "verdict": "attendre — petite capitalisation de qualité (EBITDA record de 557 M NOK au T3 2026, 1 905 M NOK sur douze mois, marge d'EBITDA de 24 % contre une marge d'exploitation médiane de 8,4 % pour la chimie européenne, dette nette 1,1 fois l'EBITDA) mais payée à son prix habituel : 18,7 fois le bénéfice ajusté de douze mois (8,77 NOK) pour une médiane historique propre de 19,7, VE / EBIT d'environ 14,7 (maillon 16,2, historique 14,7) et rendement du cash-flow libre de 2,6 % seulement, car les investissements (environ 1 000 M NOK en 2026 et 900 M NOK en 2027) absorbent le flux ; les dépréciations sur Alginor (225 M NOK fin 2025, 337 M NOK au T2 2026) ramènent le bénéfice comptable à 2,70 NOK par action sur douze mois. Pas de piège de cycle : l'EBITDA tient entre 1 874 et 1 905 M NOK depuis 2024",
- "eliminatoires": "Aucun critère déclenché. Petite capitalisation (≈ 1,64 Md$). Pas d'actionnaire de contrôle : Folketrygdfondet 12,55 %, Must Invest 7,32 %, Goldman Sachs Asset Management 5,72 % (registre au 2025-12-31). Financement à 24 mois : levier 1,20 contre une clause de 3,5, crédits à long terme refinancés le 2026-09-28. Pas d'émission d'actions récente (rachats de 30 M NOK en 2025). Point de gouvernance à suivre : deux remarques de Finanstilsynet sur la comptabilisation et l'information relatives à Alginor (comptes 2024, rapport du T4 2025), closes sans retraitement. Auditeur non relu ; pas de retard de publication relevé.",
+ "eliminatoires": "Aucun critère déclenché. Petite capitalisation (≈ 1,64 Md$). Pas d'actionnaire de contrôle : Folketrygdfondet 12,55 %, Must Invest 7,32 %, Goldman Sachs Asset Management 5,72 % (registre au 2025-12-31). Financement à 24 mois : levier 1,20 contre une clause de 3,5, crédits à long terme refinancés le 2026-09-28. Pas d'émission d'actions récente (rachats de 30 M NOK en 2025, puis 300 000 actions rachetées pour 43,8 M NOK du 2026-05-08 au 2026-05-27 : 355 404 actions propres, 0,36 % du capital, à cette date). Point de gouvernance à suivre : deux remarques de Finanstilsynet sur la comptabilisation et l'information relatives à Alginor (comptes 2024, rapport du T4 2025), closes sans retraitement. Auditeur non relu ; pas de retard de publication relevé.",
  "structurel": "Structurel et plutôt favorable : un EBITDA stable autour de 1 880-1 905 M NOK depuis 2024 et des marges très supérieures à la chimie européenne. Passager : la baisse du bénéfice comptable (dépréciations Alginor de 562 M NOK en deux trimestres) et le repli du cours de 18 % depuis le plus haut. Les coûts de l'énergie et le change restent des vents variables.",
  "these": "Borregaard est une bioraffinerie de niche dont la rentabilité ne suit pas le cycle de la chimie de base. Le marché le sait : le titre se paie environ 19 fois le bénéfice ajusté, son niveau habituel. Le cash-flow libre est faible tant que durent les investissements de capacité. L'échec d'Alginor est une perte de capital, pas une atteinte au métier.",
  "histoire": "Société norvégienne cotée à Oslo (ISIN NO0010657505, LEI 5967007LIEEXZXGYXC05), siège et bioraffinerie à Sarpsborg. Ancienne filiale d'Orkla, cotée séparément depuis 2012 (date exacte et année de fondation à relire au rapport annuel). Trois métiers : BioSolutions, BioMaterials, Fine Chemicals. Participations dans des jeunes pousses biosourcées (Alginor, Kaffe Bueno, Lignovations), dépréciées en 2025-2026.",
@@ -114,7 +114,7 @@
   [
    "Actions",
    "99,94 M",
-   "100 000 000 actions émises dont 55 867 autodétenues au 2026-03-31 (rapport du T1 2026). Étage 1 : 99,76 M (moyenne pondérée), proche."
+   "100 000 000 actions émises dont 55 867 autodétenues au 2026-03-31 (rapport du T1 2026). Étage 1 : 99,76 M (moyenne pondérée), proche. Depuis : 355 404 actions propres au 2026-05-27 après le rachat de 300 000 actions (communiqué du 2026-05-27), soit 99,64 M en circulation à cette date (−0,3 % : capitalisation 16 322 M NOK, multiples affichés inchangés ; remises ultérieures aux salariés non relues)."
   ],
   [
    "Capitalisation",
@@ -354,5 +354,24 @@
   "p": 50,
   "v": 60,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "eliminatoires (émissions et rachats d'actions)",
+    "avant": "Pas d'émission d'actions récente (rachats de 30 M NOK en 2025).",
+    "apres": "Pas d'émission d'actions récente (rachats de 30 M NOK en 2025, puis 300 000 actions rachetées pour 43,8 M NOK du 2026-05-08 au 2026-05-27 : 355 404 actions propres, 0,36 % du capital, à cette date).",
+    "source": "Borregaard, communiqué « Share buy-back programme completed » du 2026-05-27 (repris par Inderes)"
+   },
+   {
+    "champ": "calculs / Actions (détail)",
+    "avant": "100 000 000 actions émises dont 55 867 autodétenues au 2026-03-31",
+    "apres": "ajout : 355 404 actions propres au 2026-05-27 (99,64 M en circulation, −0,3 %) ; chiffre de tête 99,94 M et capitalisation laissés tels quels (écart sous la tolérance)",
+    "source": "idem"
+   }
+  ],
+  "note": "Relu à la source : communiqués du T3 2026 et du T3 2025 (CA 1 894 / 1 799, EBITDA 557 / 440, résultat avant impôt 394 / 247, BPA 2,96 / 1,96 NOK) ; calculs refaits par script sans écart (capitalisation, VE, VE/EBITDA 9,7, VE/EBIT ≈ 14,7, PER 18,7, cash-flow libre 2,6 %). Événement manqué, sans effet sur les multiples : rachat de 300 000 actions en mai 2026 (355 404 actions propres), ajouté. Non relu : rapport PDF du T3 2026 (accès non accordé), donc dette nette au 2026-09-30, résultat d'exploitation de neuf mois (estimé dans la fiche) et cumuls de neuf mois, qui ne viennent que du résumé Quartr."
  }
 }

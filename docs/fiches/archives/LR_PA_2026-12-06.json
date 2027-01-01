@@ -75,7 +75,7 @@
    "note": 4,
    "conf": "élevée",
    "pour": [
-    "Objectifs 2025 atteints, objectifs 2026 relevés trois fois ; ambition 2030 portée de 12-15 Md€ à 16-18 Md€",
+    "Objectifs 2025 atteints, objectifs 2026 relevés deux fois (29 juillet et 5 novembre 2026) ; ambition 2030 portée de 12-15 Md€ à 16-18 Md€",
     "Règles d'allocation du capital publiées et stables"
    ],
    "contre": [
@@ -161,7 +161,7 @@
    "conf": "élevée",
    "pour": [
     "Citi, Jefferies et JP Morgan saluent les objectifs 2030 ; UBS passe à l'achat avec 170 € (9 nov.)",
-    "+7,5 % le 29 septembre, +5 % le 5 novembre"
+    "+6,1 % en clôture le 29 septembre (plus de 7 % en séance) ; en revanche −4,6 % le 4 novembre, veille des neuf mois, et −0,1 % le 5"
    ],
    "contre": [
     "Titre retombé à 132,55 €, sous son niveau d'avant la journée investisseurs"
@@ -173,7 +173,7 @@
    "note": 3,
    "conf": "élevée",
    "pour": [
-    "Rendement du cash-flow libre d'environ 3,8 %, converti à 107 % du résultat",
+    "Rendement du cash-flow libre d'environ 4,2 % sur douze mois glissants (3,8 % sur l'exercice 2025, converti à 107 % du résultat)",
     "Retombé sous 135 € alors que les objectifs ont été relevés"
    ],
    "contre": [
@@ -211,7 +211,7 @@
   ],
   [
    "Croissance que le cours suppose",
-   "environ 4,2 % par an",
+   "environ 3,8 % par an",
    "rendement exigé 8 % − rendement du cash-flow ; le plan vise 6 à 8 % en organique, plus les acquisitions"
   ],
   [
@@ -227,7 +227,7 @@
   [
    "Rendement attendu à 5 ans",
    "environ 12 % par an",
-   "moyenne pondérée des trois scénarios (jugement)"
+   "moyenne pondérée des trois scénarios (jugement). Base à connaître : les cours à 5 ans partent d'un bénéfice par action de 7,13 € (prévision d'analystes reprise de Yahoo, celle du PER prévu de 18,6 fois non retenu plus haut), pas du bénéfice calculé de 5,41 €. Avec 5,41 €, les mêmes hypothèses donnent environ 229, 166 et 94 €, soit environ 6 % par an en moyenne pondérée, dividende compris"
   ],
   [
    "Asymétrie à 12 mois",
@@ -241,8 +241,8 @@
   ],
   [
    "Dette nette",
-   "5,4 Md €",
-   "Yahoo, dernier bilan publié"
+   "5,37 Md€",
+   "publiée par Legrand au 30 sept. 2026 (5 373,2 M€, contre 3 121,7 M€ un an plus tôt)"
   ],
   [
    "Conversion du résultat en cash",
@@ -252,7 +252,7 @@
   [
    "Dette nette / EBITDA",
    "environ 1,9 fois",
-   "4,2 Md€ fin 2025 pour 2,2 Md€ d'EBITDA"
+   "4 222,6 M€ fin 2025 pour 2 217,6 M€ d'EBITDA ; non recalculé au 30 sept. 2026 (dette nette 5 373 M€, EBITDA sur douze mois non relevé : ratio vraisemblablement au-dessus de 2)"
   ]
  ],
  "scen12": [
@@ -303,18 +303,18 @@
   },
   {
    "d": "2026-11-05",
-   "t": "Neuf mois 2026 : CA 8,33 Md€ (+19,5 %, +12,7 % en organique), résultat opérationnel ajusté 1,73 Md€ ; objectif annuel de croissance encore relevé ; titre +5 %"
+   "t": "Neuf mois 2026 : CA 8,33 Md€ (+19,5 %, +12,7 % en organique), résultat opérationnel ajusté 1,73 Md€ ; objectif annuel de croissance encore relevé ; titre −0,1 % en clôture, après −4,6 % la veille"
   },
   {
    "d": "2026-09-29",
-   "t": "Journée investisseurs : pour 2027-2030, croissance organique de 6 à 8 % par an, marge de 21 à 22 %, cash-flow libre de 13 à 15 % du CA ; titre +7,5 % à 144,95 €"
+   "t": "Journée investisseurs : pour 2027-2030, croissance organique de 6 à 8 % par an, marge de 21 à 22 %, cash-flow libre de 13 à 15 % du CA ; titre +6,1 % en clôture à 143,05 € (plus de 7 % en séance)"
   },
   {
    "d": "2026-09-28",
    "t": "Journée investisseurs : ambition 2030 portée à 16-18 Md€ de CA ; centres de données attendus à plus de 3 Md€ en 2026"
   },
   {
-   "d": "2026-07-30",
+   "d": "2026-07-29",
    "t": "Objectifs 2026 relevés une première fois après le semestre"
   },
   {
@@ -329,7 +329,7 @@
   }
  ],
  "niveaux": "121,25 € (plus bas sur 52 semaines) ; 160,10 € (plus haut) ; objectif moyen des analystes 170 € (fourchette 120 à 200).",
- "dividende": "Rendement de 1,8 %, environ 45 % du bénéfice distribué, dividende en hausse régulière. Éligible au PEA.",
+ "dividende": "Rendement de 1,8 %, 50 % du bénéfice 2025 distribué (2,38 € par action ; 44 % du bénéfice des douze derniers mois), dividende en hausse régulière. Éligible au PEA.",
  "acces": "Euronext Paris, en euros, éligible au PEA.",
  "sensibilites": {
   "Cuivre": -1,
@@ -569,5 +569,84 @@
     "conc": 26
    }
   ]
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "pilier 06",
+    "avant": "objectifs 2026 relevés trois fois",
+    "apres": "objectifs 2026 relevés deux fois (29 juillet et 5 novembre 2026)",
+    "source": "AFP des 29 juil. et 5 nov. 2026 (objectifs 2026 : +4 à 7 % en organique en février, +8 à 10 % le 29 juillet, +11 à 13 % le 5 novembre)"
+   },
+   {
+    "champ": "pilier 13",
+    "avant": "+7,5 % le 29 septembre, +5 % le 5 novembre",
+    "apres": "+6,1 % en clôture le 29 septembre (plus de 7 % en séance) ; en revanche −4,6 % le 4 novembre, veille des neuf mois, et −0,1 % le 5",
+    "source": "clôtures Yahoo (docs/charts/LR_PA.json) ; Option Finance du 29 sept. 2026 (« plus de 7 % » en séance)"
+   },
+   {
+    "champ": "pilier 14",
+    "avant": "Rendement du cash-flow libre d'environ 3,8 %, converti à 107 % du résultat",
+    "apres": "Rendement du cash-flow libre d'environ 4,2 % sur douze mois glissants (3,8 % sur l'exercice 2025, converti à 107 % du résultat)",
+    "source": "recalcul : 1 469,3 M€ (1 330,8 − 871,0 + 1 009,5) / 34,7 Md€ ; communiqués de Legrand du 12 fév. et du 5 nov. 2026"
+   },
+   {
+    "champ": "calculs : croissance que le cours suppose",
+    "avant": "environ 4,2 % par an",
+    "apres": "environ 3,8 % par an",
+    "source": "recalcul : 8 % − 4,2 % de rendement du cash-flow (l'ancien chiffre retranchait 3,8 %)"
+   },
+   {
+    "champ": "calculs : dette nette",
+    "avant": "5,4 Md €",
+    "apres": "5,37 Md€",
+    "source": "Legrand, comptes au 30 sept. 2026 : 5 373,2 M€"
+   },
+   {
+    "champ": "calculs : dette nette (source)",
+    "avant": "Yahoo, dernier bilan publié",
+    "apres": "publiée par Legrand au 30 sept. 2026 (5 373,2 M€, contre 3 121,7 M€ un an plus tôt)",
+    "source": "Legrand, comptes au 30 sept. 2026 (repris par Agefi-Dow Jones / ABC Bourse, 5 nov. 2026)"
+   },
+   {
+    "champ": "calculs : dette nette / EBITDA",
+    "avant": "4,2 Md€ fin 2025 pour 2,2 Md€ d'EBITDA",
+    "apres": "4 222,6 M€ fin 2025 pour 2 217,6 M€ d'EBITDA ; non recalculé au 30 sept. 2026 (dette nette 5 373 M€, EBITDA sur douze mois non relevé : ratio vraisemblablement au-dessus de 2)",
+    "source": "Legrand, résultats 2025 (12 fév. 2026) et comptes au 30 sept. 2026"
+   },
+   {
+    "champ": "calculs : rendement attendu à 5 ans (base des scénarios)",
+    "avant": "moyenne pondérée des trois scénarios (jugement)",
+    "apres": "moyenne pondérée des trois scénarios (jugement). Base à connaître : les cours à 5 ans partent d'un bénéfice par action de 7,13 € (prévision d'analystes reprise de Yahoo, celle du PER prévu de 18,6 fois non retenu plus haut), pas du bénéfice calculé de 5,41 €. Avec 5,41 €, les mêmes hypothèses donnent environ 229, 166 et 94 €, soit environ 6 % par an en moyenne pondérée, dividende compris",
+    "source": "recalcul par script : 302 / 23 / 1,13^5 = 219 / 20 / 1,09^5 = 124 / 15 / 1,03^5 = 7,13 € = 132,55 / 18,6"
+   },
+   {
+    "champ": "faits 2026-11-05",
+    "avant": "titre +5 %",
+    "apres": "titre −0,1 % en clôture, après −4,6 % la veille",
+    "source": "clôtures Yahoo (docs/charts/LR_PA.json) ; Option Finance du 29 sept. 2026 (« plus de 7 % » en séance)"
+   },
+   {
+    "champ": "faits 2026-09-29",
+    "avant": "titre +7,5 % à 144,95 €",
+    "apres": "titre +6,1 % en clôture à 143,05 € (plus de 7 % en séance)",
+    "source": "clôtures Yahoo (docs/charts/LR_PA.json) ; Option Finance du 29 sept. 2026 (« plus de 7 % » en séance)"
+   },
+   {
+    "champ": "faits : date du relèvement d'objectifs du semestre",
+    "avant": "2026-07-30",
+    "apres": "2026-07-29",
+    "source": "AFP du 29 juil. 2026 ; dépôt AMF du 29 juil. 2026"
+   },
+   {
+    "champ": "dividende",
+    "avant": "environ 45 % du bénéfice distribué",
+    "apres": "50 % du bénéfice 2025 distribué (2,38 € par action ; 44 % du bénéfice des douze derniers mois)",
+    "source": "Legrand, résultats 2025 (12 fév. 2026) : 2,38 €, taux de distribution de 50 %"
+   }
+  ],
+  "note": "Relu aux communiqués de Legrand (exercice 2025, 12 fév. 2026 ; neuf mois 2026 par Agefi-Dow Jones et l'AFP ; avis d'actions du 30 nov. 2026) : CA 9 480,6 M€, marge ajustée 20,7 %, résultat net 1 244,6 M€, cash-flow libre 1 330,8 M€, EBITDA 2 217,6 M€, dette nette 4 222,6 M€, dividende 2,38 € ; neuf mois 2026 : CA 8 329,4 M€, résultat opérationnel ajusté 1 732,0 M€ (20,8 %), résultat net 1 067,0 M€, cash-flow libre 1 009,5 M€, dette nette 5 373,2 M€ ; 262,25 M d'actions : exacts. PER 24,5, VE / résultat ajusté 2026 estimé 17,0 et rendement du cash-flow 4,2 % refaits par script : exacts. Corrigé : objectifs 2026 relevés deux fois et non trois, réactions du titre des 29 sept. et 5 nov., rendement du cash-flow du pilier 14 et croissance implicite (3,8 %), source de la dette nette, taux de distribution ; base des scénarios à 5 ans explicitée (bénéfice prévu de Yahoo, 7,13 €, et non 5,41 € calculé). Non relu : rentabilité des fonds propres (Yahoo), objectifs d'analystes, séries 2016-2024, bloc demande."
  }
 }

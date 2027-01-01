@@ -22,7 +22,7 @@
    ],
    "contre": [
     "Marché domestique mûr et concentré : croissance liée à l'immobilier et à l'économie néerlandaise",
-    "Hors NIBC, les dépôts des clients ont légèrement baissé au 3e trimestre 2026 (Investing.com, 2026-11-11)",
+    "Hors NIBC, les dépôts des clients auraient légèrement baissé au 3e trimestre 2026 (presse ; non retrouvé dans le communiqué de la société, à relire dans le rapport trimestriel)",
     "Actionnaire public encore à 20,7 % (annonce du 2026-10-07) : ventes programmées jusqu'à 10,5 %"
    ]
   },
@@ -335,6 +335,7 @@
  ],
  "averifier": [
   "CET1 « pleinement chargé » Bâle IV et actif net tangible par action dans le rapport trimestriel complet du 3e trimestre 2026",
+  "Évolution des dépôts des clients hors NIBC au 3e trimestre 2026 (affirmation de presse non confirmée par le communiqué)",
   "Montant des prêts aux clients et effet d'un coût du risque normalisé (10 à 15 points de base) sur le bénéfice",
   "Date des résultats 2026 et de l'assemblée 2027 (calendrier financier)",
   "Avancement du programme de vente de l'État (part au 2026-12-31)",
@@ -352,7 +353,7 @@
   "ABN AMRO, annulation des actions rachetées (abnamro.com, 2026-08-12)",
   "ABN AMRO, exigences de capital 2027 (abnamro.com, 2026-10-28)",
   "ABN AMRO, publication du rapport annuel 2025 (abnamro.com, 2026-03-11)",
-  "Investing.com / Reuters : résultats du 3e trimestre contre consensus (2026-11-11) ; Hargreaves Lansdown : 4e trimestre 2025 sous le consensus (2026-02-11)",
+  "Placera / Finwire (2026-11-11) et Banken.nl citant le FD (2026-11-11) : résultats du 3e trimestre contre consensus (bénéfice 940 contre 782 M€, commissions 601 contre 614 M€) ; Hargreaves Lansdown : 4e trimestre 2025 sous le consensus (2026-02-11)",
   "Idéal Investisseur : vente de la part de l'État (2026-10-07) et résultats du 3e trimestre (2026-11-11)",
   "Quartr : résumé du 3e trimestre 2026",
   "Cours : docs/charts/ABN_AS.json (Yahoo, clôtures) ; étage 1 Europe (data/fundamentals/eu.json, data/sectors.json)"
@@ -366,5 +367,18 @@
   "p": 60,
   "v": 60,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "sources ; pilier 02 (contre)",
+    "avant": "Investing.com / Reuters cité pour le consensus du 3e trimestre (782 M€, commissions 614 M€) et pour la baisse des dépôts hors NIBC",
+    "apres": "consensus relu chez Placera / Finwire et Banken.nl (FD) : 782 M€ et 614 M€ confirmés ; la phrase sur les dépôts, non confirmée par le communiqué, est mise au conditionnel et ajoutée aux points à vérifier",
+    "source": "placera.se (2026-11-11), banken.nl (2026-11-11), communiqué ABN AMRO du 2026-11-11"
+   }
+  ],
+  "note": "Relus au communiqué du 3e trimestre 2026 et à ses tableaux : bénéfice 940 M€ et 2 413 M€ sur neuf mois, BPA 1,09 et 2,77 €, rentabilité 14,5 % et 12,5 %, coefficient 53,2 %, revenus 2 641 M€ (intérêts 1 822, commissions 601), CET1 15,3 %, fonds propres 29,99 € par action ; 814 935 713 actions après annulation (communiqué du 2026-08-12) ; calculs refaits, conformes. Investing.com servait de source à deux chiffres de consensus (confirmés ailleurs, source remplacée) et à une affirmation sur les dépôts (non confirmée, mise au conditionnel). Non relus : BPA du 4e trimestre 2025 (0,43 €), BPA 2025 (2,45 €), actifs pondérés (143,1 Md€), perte sur Alfam."
  }
 }

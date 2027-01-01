@@ -229,8 +229,16 @@
    "t": "Ventes du trimestre sous les attentes ; titre −12,9 % à 79,11 $ (StockStory)."
   },
   {
+   "d": "2026-10-01",
+   "t": "Nicolas Catoggio devient directeur général ; Robert Vitale passe président exécutif (10-K de l'exercice 2026)."
+  },
+  {
    "d": "2026-11-19",
    "t": "Exercice 2026 : ventes 8 120,0 M$, résultat d'exploitation 837,6 M$, résultat net 316,6 M$, BPA 6,09 $ (ajusté 7,52 $), EBITDA ajusté 1 568,9 M$ ; 10,3 M d'actions rachetées pour 1 009 M$ ; prévision 2027 : EBITDA ajusté 1 450 à 1 500 M$."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Décès de Robert Vitale, président exécutif, dirigeant du groupe depuis 2014 ; Jeff Zadoks nommé président du conseil, Nicolas Catoggio reste directeur général (communiqué, 8-K)."
   }
  ],
  "dates": [
@@ -282,5 +290,18 @@
   "Étage 1 États-Unis (SEC), data/sectors.json (maillon agroalimentaire), couche methode/secteurs/agroalimentaire.md"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 2,5×16 + 3×16 + 2×12) / 56 = 52,9 → 53 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 4 = 80. Notes renormalisées : NE se comparent PAS à celles d'une analyse complète. Couche agroalimentaire appliquée (volumes et prix séparés, marge brute, dette nette / EBITDA, PER ajusté et publié). Exercice décalé clos le 30 septembre."
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 2,5×16 + 3×16 + 2×12) / 56 = 52,9 → 53 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 4 = 80. Notes renormalisées : NE se comparent PAS à celles d'une analyse complète. Couche agroalimentaire appliquée (volumes et prix séparés, marge brute, dette nette / EBITDA, PER ajusté et publié). Exercice décalé clos le 30 septembre.",
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "faits",
+    "avant": "aucune mention du changement de dirigeants",
+    "apres": "ajout de deux faits : 2026-10-01 (Nicolas Catoggio directeur général, Robert Vitale président exécutif) et 2026-12-18 (décès de Robert Vitale, Jeff Zadoks président du conseil)",
+    "source": "10-K de l'exercice 2026 et communiqué du 2026-12-18 (pièce 99.1 du 8-K, sec.gov)"
+   }
+  ],
+  "note": "Relus à la source : communiqué de l'exercice 2026 (ventes 8 120,0 M$, résultat d'exploitation 837,6 M$, BPA, EBITDA ajusté, bilan, rachats, prévision 2027) et page de garde du 10-K (43 005 958 actions au 2026-11-16) : tout concorde, calculs refaits par script conformes. Événement manqué ajouté aux faits : changement de directeur général le 2026-10-01 et décès du président exécutif le 2026-12-18 ; aucune note ni conclusion modifiée. Non relus : notes de dette du 10-K (convertibles, échéancier)."
+ }
 }

@@ -260,5 +260,11 @@
   "Étage 1 Europe (rapport ESEF 2025), data/sectors.json, couche methode/secteurs/agroalimentaire.md"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3,5×16 + 3×16 + 4,5×12) / 56 = 71,4 → 71 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3 = 60. Notes renormalisées : NE se comparent PAS à celles d'une analyse complète. Couche agroalimentaire appliquée. Promotion examinée : qualité dans le tiers supérieur du maillon (71, deuxième des sept notés derrière Marzetti 74), valorisation (60) hors du tiers supérieur (80 pour Smithfield, John B. Sanfilippo, Post) : pas de promotion."
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3,5×16 + 3×16 + 4,5×12) / 56 = 71,4 → 71 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3 = 60. Notes renormalisées : NE se comparent PAS à celles d'une analyse complète. Couche agroalimentaire appliquée. Promotion examinée : qualité dans le tiers supérieur du maillon (71, deuxième des sept notés derrière Marzetti 74), valorisation (60) hors du tiers supérieur (80 pour Smithfield, John B. Sanfilippo, Post) : pas de promotion.",
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "ok",
+  "ecarts": [],
+  "note": "Relus au rapport intermédiaire du 2026-11-04 : ventes (2 233 MSEK au trimestre, 8 663 MSEK sur douze mois), résultat d'exploitation ajusté (1 175 MSEK, 13,6 %), bénéfice 906 MSEK, cash-flow libre 884 MSEK, dette nette 957 MSEK, 287 502 298 actions en circulation (288 619 299 émises − 1 117 001 propres) : tout concorde, calculs refaits par script conformes ; aucun communiqué depuis le 2026-11-04. Non relus : page Actionnaires (Malfors Promotor), médianes du maillon."
+ }
 }

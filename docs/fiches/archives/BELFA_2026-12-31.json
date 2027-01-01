@@ -360,7 +360,7 @@
   "Bel Fuse, 10-K de l'exercice 2025 (déposé le 2026-02-24, ir.belfuse.com/static-files/792d2435-7f08-44bc-b599-8db4fd762101 ; index SEC 0001437749-26-005354)",
   "Bel Fuse, circulaire de sollicitation 2026 (DEF 14A, 2026-04-10, ir.belfuse.com/static-files/82d43668-3c72-46b8-883e-53b14cf66afe)",
   "Bel Fuse, prix de l'émission d'actions B (8-K, ex. 99.2, 2026-05-13) : sec.gov/Archives/edgar/data/0000729580/000121390026056732/ea029004701ex99-2.htm ; montant total 458,9 M$ (Robert W. Baird, fiche de transaction)",
-  "Bel Fuse, communiqué du rachat des 20 % d'Enercon (2026-12-16, repris par Finviz)",
+  "Bel Fuse, communiqué du rachat des 20 % d'Enercon (2026-12-16, GlobeNewswire) : globenewswire.com/news-release/2026/12/16/3422599/0/en/bel-fuse-completes-acquisition-of-remaining-20-stake-in-enercon.html",
   "Yahoo Finance : clôtures du 2026-12-30 et plus hauts de 52 semaines (cours seulement)",
   "Yahoo Finance : cours et dates des baisses (2026-05-17, 2026-09-14) ; causes des baisses lues dans des articles de seconde main, à relire dans Reuters ou les dépôts 8-K",
   "Invest Outlook : data/sectors.json (maillon composants-instruments), data/fundamentals/us.json, data/radar.json"
@@ -374,5 +374,18 @@
   "p": 50,
   "v": 60,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "sources",
+    "avant": "Bel Fuse, communiqué du rachat des 20 % d'Enercon (2026-12-16, repris par Finviz)",
+    "apres": "Bel Fuse, communiqué du rachat des 20 % d'Enercon (2026-12-16, GlobeNewswire) : globenewswire.com/news-release/2026/12/16/3422599/0/en/bel-fuse-completes-acquisition-of-remaining-20-stake-in-enercon.html",
+    "source": "communiqué lu sur GlobeNewswire (diffuseur officiel) ; Finviz, agrégateur, retiré"
+   }
+  ],
+  "note": "Relu à la source : communiqué du T3 2026 (GlobeNewswire, 2026-10-28 : CA, résultat d'exploitation, résultats nets, BPA, EBITDA ajusté, trésorerie, dette, loyers, flux, prévision du T4, tous exacts), communiqué du rachat d'Enercon (117 M$, 2026-12-16), page de garde du 10-Q du T2 (2 115 263 actions A et 12 324 187 actions B au 2026-07-31, contre 12,369 M retenus : écart de 0,4 %, capitalisation 2 792 M$ au lieu de 2 800, dans la tolérance, non modifié). Capitalisation bien calculée sur les deux classes, chacune à son cours ; calculs et scénarios refaits par script, conformes. Non relu : 10-K 2025 et page de garde du 10-Q du T3 (sec.gov inaccessible), circulaire, détail de l'émission de mai ; amortissements de neuf mois publiés dans le communiqué (20,8 M$ contre 19,9 M$) : EBITDA comptable de douze mois 154,9 M$, conforme à l'approximation de 154."
  }
 }

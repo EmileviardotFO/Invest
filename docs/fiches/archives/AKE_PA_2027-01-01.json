@@ -114,7 +114,7 @@
   [
    "Actions",
    "75,64 M",
-   "76 060 831 actions au capital − 424 073 autodétenues au 2025-12-31 (communiqué annuel 2025) ; moyenne pondérée 2025 : 75,52 M. Étage 1 : 123,53 M, erreur (capitalisation surestimée de 63 %)."
+   "76 060 831 actions au capital − 424 073 autodétenues au 2025-12-31 (communiqué annuel 2025) ; moyenne pondérée 2025 : 75,52 M. Depuis (contrôle du 2027-01-01) : augmentation de capital réservée aux salariés finalisée le 2026-10-27 (45,3 M€, 1,3 % du capital, soit environ 1,0 M d'actions nouvelles ; nombre exact non relu) et 577 670 actions autodétenues au 2026-09-30 : environ 76,5 M d'actions nettes, capitalisation d'environ 4 230 M€ (+1,1 %, dans la tolérance) ; multiples inchangés à 0,1 près. Étage 1 : 123,53 M, erreur (capitalisation surestimée de 63 %)."
   ],
   [
    "Capitalisation",
@@ -309,12 +309,24 @@
    "t": "S1 2026 : CA 4 609,6 M€ (−3,5 %), EBITDA 673,5 M€ (−2,7 %), BPA ajusté 2,56 € (2,89) ; dette nette et hybrides 3 605 M€ ; 46 M€ de charges exceptionnelles au T2 ; Europe difficile, Asie dynamique."
   },
   {
+   "d": "2026-10-27",
+   "t": "Augmentation de capital réservée aux salariés finalisée : 45,3 M€, actions nouvelles = 1,3 % du capital ; salariés et anciens salariés à environ 11 % du capital (communiqué repris par ABC Bourse, 2026-10-28)."
+  },
+  {
    "d": "2026-11-05",
    "t": "T3 2026 : CA 2 364 M€ (+8,1 %, prix +6,0 %), EBITDA 332 M€ (+7,0 %, marge 14,1 %), BPA ajusté 1,23 € (1,00) ; neuf mois : BPA ajusté 3,79 € (3,89) ; levier 2,8 ; objectif 2026 confirmé (EBITDA en légère hausse à change constant, investissements sous 600 M€)."
   },
   {
+   "d": "2026-11-09",
+   "t": "Anneli Carlot nommée directrice financière et membre du comité exécutif (communiqué, liste Euronext)."
+  },
+  {
    "d": "2026-11-16",
    "t": "Obligation senior de 500 M€ à deux ans, coupon 3,875 % ; Baa1 perspective négative (Moody's), BBB+ stable (S&P)."
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Annonce d'une hausse de 35 % des capacités de PVDF en Chine pour 2028 (communiqué, liste Euronext ; montant non lu)."
   },
   {
    "d": "2026-12-16",
@@ -386,12 +398,12 @@
  ],
  "averifier": [
   "Cours du 2026-12-31 (page Yahoo non lue pendant la passe : cours de l'étage 1)",
-  "Nombre d'actions en circulation fin 2026 (augmentation de capital réservée aux salariés éventuelle)",
+  "Nombre exact d'actions en circulation fin 2026 : augmentation de capital réservée aux salariés finalisée le 2026-10-27 (1,3 % du capital) et rachats d'actions de novembre-décembre 2026, déclaration de droits de vote du 2026-12-03 non lue",
   "Inclusion des dettes de loyers dans la dette nette publiée et coupons exacts des hybrides",
   "Objectifs de moyen terme (journée investisseurs de septembre 2023) : maintenus ou abandonnés",
   "Date de création, date d'introduction, actionnaires de référence et direction : à relire dans le document d'enregistrement universel 2025",
   "Avancement et montants de l'action civile PFAS de Lyon ; exposition à la restriction européenne des PFAS",
-  "Annonce d'extension de capacités en Chine de décembre 2026 (citée par la presse, non lue)",
+  "Extension de 35 % des capacités de PVDF en Chine pour 2028 (communiqué du 2026-12-10, titre relu, montant non lu)",
   "Éligibilité PEA confirmée par le courtier, ISIN et disponibilité Trade Republic",
   "Annonces de décembre 2026 non relues dans les dépôts AMF"
  ],
@@ -404,7 +416,8 @@
   "Arkema, résultats annuels 2022 et 2023 (dépôts AMF FCBWR147890_20230223 et FCBWR155372_20240229) et 2020 (Business Wire, 2021-02-24)",
   "Chemical Processing, 2024-12-03 : rachat des adhésifs de complexage de Dow",
   "ABC Bourse, 2026-11-05 ; Idéal Investisseur, 2026-12-16 ; Euronews, 2026-02-02 ; Lyon Mag (action civile PFAS)",
-  "Étage 1 Europe (ESEF), data/sectors.json (maillon chimie, zone Europe)"
+  "Étage 1 Europe (ESEF), data/sectors.json (maillon chimie, zone Europe)",
+  "Arkema, communiqués du 2026-10-27 (augmentation de capital salariés, repris par ABC Bourse le 2026-10-28), du 2026-11-09 et du 2026-12-10 (liste des communiqués, live.euronext.com) — contrôle du 2027-01-01"
  ],
  "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3×16 + 2,5×16 + 3×12) / 56 = 59,3 → 59 ; potentiel = 20 × 2,5 = 50 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Aucune couche sectorielle « chimie » dans le projet claude.ai : méthode générale, la chimie étant traitée comme un métier cyclique (marges et rentabilité des capitaux moyennes sur 2019-2025, PER de mi-cycle en plus du PER publié). Arkema publie des indicateurs ajustés (EBITDA, REBIT, résultat ajusté hors amortissements de réévaluation d'acquisitions et éléments non courants) : le PER ajusté est retenu comme base, le comptable donné à côté. Hybrides (800 M€) comptés comme une dette, comme Arkema pour son levier. Écarts avec l'étage 1 : nombre d'actions de 123,53 M au lieu de 75,64 M (capitalisation 6 831 au lieu de 4 183 M€, VE 9 201 au lieu de 7 885 M€, dilution de 17,7 % sans objet) — erreur d'échelle à corriger dans fundamentals_eu.py ; la médiane du PER du maillon européen (45,3) est une médiane de PER comptables gonflée par des résultats déprimés, peu utile : comparaison faite sur VE / EBITDA et rendement du cash-flow libre. Classement « chimie » dans le secteur « mines » de l'étage 1 : discutable pour un chimiste de spécialités. Analyse, pas une recommandation.",
  "depuis_la_derniere_fiche": "Première fiche.",
@@ -415,5 +428,24 @@
   "p": 50,
   "v": 70,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs / Actions ; faits ; averifier",
+    "avant": "augmentation de capital réservée aux salariés « éventuelle » ; 75,64 M d'actions nettes (2025-12-31)",
+    "apres": "augmentation de capital finalisée le 2026-10-27 (1,3 % du capital) signalée : environ 76,5 M d'actions nettes, capitalisation ≈ 4 230 M€ (+1,1 %, chiffres de tête laissés, dans la tolérance)",
+    "source": "ABC Bourse 2026-10-28 (communiqué Arkema du 2026-10-27) ; communiqué T3 2026 (577 670 actions autodétenues au 2026-09-30)"
+   },
+   {
+    "champ": "faits",
+    "avant": "nomination de la directrice financière (2026-11-09) et extension PVDF en Chine (2026-12-10) absentes",
+    "apres": "ajoutées",
+    "source": "liste des communiqués Arkema, live.euronext.com"
+   }
+  ],
+  "note": "Relus à la source : exercice 2025 (CA 9 068, REBIT 564, résultat d'exploitation 288, bilan, actions : Business Wire 2026-02-25) et neuf mois 2026 (Business Wire du 2026-11-05) ; tous les calculs refaits par script, exacts. Événements postérieurs manqués ajoutés (augmentation de capital salariés du 2026-10-27, nouvelle directrice financière, PVDF Chine) : effet de +1,1 % sur la capitalisation, notes et verdict inchangés. Non relus : nombre exact d'actions fin 2026, dettes de loyers, cours Yahoo."
  }
 }

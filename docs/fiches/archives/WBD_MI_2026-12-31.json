@@ -109,12 +109,12 @@
   [
    "Cours retenu",
    "2,486 €",
-   "Clôture du 2026-12-30 (Borsa Italiana, via soldionline et investing.com ; Yahoo inaccessible). Plus haut de 52 semaines 3,68 € le 2026-02-10 (−32,4 %), plus bas 1,806 € le 2026-10-15 (+37,7 %). Le radar disait −37 % : mesure prise à une date antérieure."
+   "Clôture du 2026-12-30 (Borsa Italiana, via soldionline ; recoupée par l'étage 1, Yahoo : 2,49 €). Plus haut de 52 semaines 3,68 € le 2026-02-10 (−32,4 %), plus bas 1,806 € le 2026-10-15 (+37,7 %). Le radar disait −37 % : mesure prise à une date antérieure."
   ],
   [
    "Actions en circulation",
    "986,1 M",
-   "Capital ordinaire : 400 842 299 / 39,39 % = 1 017,6 M (déclaration des actionnaires du 2026-08-03) − 29,13 M actions propres − 2,35 M détenues par des filiales (au 2026-03-10). Investing.com : 988,8 M. 1,6 M d'actions d'épargne (2021) négligées."
+   "Capital ordinaire : 1 017 688 425 actions (avis de modification du capital du 2026-06-05, webuildgroup.com) − 29,13 M actions propres − 2,35 M détenues par des filiales (au 2026-03-10). Au 2026-03-20, les actions propres étaient de 30 504 906 (2,997 % ; communiqué hebdomadaire de rachat du 2026-03-23), soit 984,8 M en circulation : écart de 0,1 %, sans effet sur les ratios. 1 615 491 actions d'épargne négligées."
   ],
   [
    "Capitalisation",
@@ -367,7 +367,8 @@
   "Nombre exact d'actions propres au 2026-12-31",
   "Rapport de l'auditeur 2025 (réserves éventuelles)",
   "Disponibilité Trade Republic",
-  "Date de la séance du CIPESS"
+  "Date de la séance du CIPESS",
+  "Propos de la conférence du 1er semestre 2026 (carnet NEOM retiré, synergies Trevi, investissements 2026) à relire dans une source admise"
  ],
  "sources": [
   "Webuild, communiqué des comptes 2025 (2026-03-12, media.webuildgroup.com/sites/default/files/2026-03/20260312_Press Release - FY2025 ENG)",
@@ -376,11 +377,11 @@
   "Webuild, communiqué Trojena (2026-03-25) ; communiqué Consob (2026-09-09, emarketstorage) ; actionnaires au-dessus de 3 % (2026-08-03) ; évolution du capital (webuildgroup.com)",
   "Note Eurolink sur le pont de Messine (2025-08-06)",
   "MF Milano Finanza (2026-09-10) ; Il Post (2026-10-16 et 2026-11-19) ; Il Sole 24 Ore Radiocor (2026-11-30) ; money.it (2026-03-13, 2026-04-13) ; Websim (2026-07-30) ; soldionline (2026-07-30, 2026-11-12) ; BeSicily Mag (2026-12-07)",
-  "Transcription de la conférence du 1er semestre 2026 (investing.com)",
-  "Cours : soldionline et investing.com (clôture du 2026-12-30)",
+  "Propos de la direction à la conférence du 1er semestre 2026 (2026-07-29) : lus dans une transcription de tiers, non relus à une source admise (≈ 3,8 Md€ de carnet NEOM retiré, 80 à 90 M€ de synergies Trevi, ≈ 700 M€ d'investissements 2026)",
+  "Cours : soldionline (clôture du 2026-12-30), recoupé par l'étage 1 (Yahoo)",
   "data/sectors.json (maillon construction-ingenierie, Europe)"
  ],
- "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 3×16 + 2,5×16 + 2×12) / 56 = 57 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche sectorielle construction dans le projet : le maillon est rangé dans le secteur électrification, dont la couche ne convient pas aux grands travaux ; méthode générale, complétée des indicateurs du métier (carnet et couverture, actifs sur contrats et créances, réclamations, trésorerie nette saisonnière, dette brute). Pas de données d'étage 1 (société absente de filings.xbrl.org) : tous les chiffres viennent des communiqués. Cash-flow libre non publié : variation de la trésorerie nette utilisée comme substitut. Cours Yahoo inaccessible : clôture de Borsa Italiana relevée sur deux sites. Analyse, pas une recommandation.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 3×16 + 2,5×16 + 2×12) / 56 = 57 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Pas de couche sectorielle construction dans le projet : le maillon est rangé dans le secteur électrification, dont la couche ne convient pas aux grands travaux ; méthode générale, complétée des indicateurs du métier (carnet et couverture, actifs sur contrats et créances, réclamations, trésorerie nette saisonnière, dette brute). Étage 1 non utilisé pour les ratios (data/fundamentals/eu.json porte une ligne Webuild sur l'exercice 2025, mais sa dette est incomplète) : tous les chiffres viennent des communiqués. Cash-flow libre non publié : variation de la trésorerie nette utilisée comme substitut. Cours Yahoo inaccessible pendant la passe : clôture de Borsa Italiana, recoupée ensuite par l'étage 1. Analyse, pas une recommandation.",
  "depuis_la_derniere_fiche": "Première fiche.",
  "date": "2026-12-31",
  "type": "rapide",
@@ -389,5 +390,48 @@
   "p": 60,
   "v": 70,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "calculs.Actions en circulation (détail)",
+    "avant": "Capital ordinaire : 400 842 299 / 39,39 % = 1 017,6 M (déclaration des actionnaires du 2026-08-03) − 29,13 M actions propres − 2,35 M détenues par des filiales (au 2026-03-10). Investing.com : 988,8 M. 1,6 M d'actions d'épargne (2021) négligées.",
+    "apres": "Capital ordinaire : 1 017 688 425 actions (avis de modification du capital du 2026-06-05, webuildgroup.com) − 29,13 M actions propres − 2,35 M détenues par des filiales (au 2026-03-10). Au 2026-03-20, les actions propres étaient de 30 504 906 (2,997 % ; communiqué hebdomadaire de rachat du 2026-03-23), soit 984,8 M en circulation : écart de 0,1 %, sans effet sur les ratios. 1 615 491 actions d'épargne négligées.",
+    "source": "Webuild, avis de modification du capital du 2026-06-05 et communiqué de rachat d'actions du 2026-03-23 (webuildgroup.com)"
+   },
+   {
+    "champ": "calculs.Cours retenu",
+    "avant": "Clôture du 2026-12-30 (Borsa Italiana, via soldionline et investing.com ; Yahoo inaccessible).",
+    "apres": "Clôture du 2026-12-30 (Borsa Italiana, via soldionline ; recoupée par l'étage 1, Yahoo : 2,49 €).",
+    "source": "data/fundamentals/eu.json (px 2,49 au 2026-12-30)"
+   },
+   {
+    "champ": "sources",
+    "avant": "Cours : soldionline et investing.com (clôture du 2026-12-30)",
+    "apres": "Cours : soldionline (clôture du 2026-12-30), recoupé par l'étage 1 (Yahoo)",
+    "source": "idem"
+   },
+   {
+    "champ": "sources",
+    "avant": "Transcription de la conférence du 1er semestre 2026 (investing.com)",
+    "apres": "Propos de la direction à la conférence du 1er semestre 2026 (2026-07-29) : lus dans une transcription de tiers, non relus à une source admise (≈ 3,8 Md€ de carnet NEOM retiré, 80 à 90 M€ de synergies Trevi, ≈ 700 M€ d'investissements 2026)",
+    "source": "contrôle 2027-01-01 : agrégateur retiré"
+   },
+   {
+    "champ": "note_methode",
+    "avant": "Pas de données d'étage 1 (société absente de filings.xbrl.org) : tous les chiffres viennent des communiqués.",
+    "apres": "Étage 1 non utilisé pour les ratios (data/fundamentals/eu.json porte une ligne Webuild sur l'exercice 2025, mais sa dette est incomplète) : tous les chiffres viennent des communiqués.",
+    "source": "data/fundamentals/eu.json du 2026-12-31"
+   },
+   {
+    "champ": "note_methode (cours)",
+    "avant": "Cours Yahoo inaccessible : clôture de Borsa Italiana relevée sur deux sites.",
+    "apres": "Cours Yahoo inaccessible pendant la passe : clôture de Borsa Italiana, recoupée ensuite par l'étage 1.",
+    "source": "idem"
+   }
+  ],
+  "note": "Relu au communiqué du 1er semestre 2026 : chiffre d'affaires, EBITDA, EBIT ajusté, résultat ajusté, trésorerie nette, dette brute, ratio 2,67, carnet, objectifs : exacts ; capital ordinaire (1 017 688 425) et actions propres relus sur le site de la société. Calculs refaits par script : conformes. Agrégateur (investing.com) retiré des sources du cours, du nombre d'actions et de la conférence. Non relus : communiqué des comptes 2025, EBIT et résultat publiés du semestre, information du 2026-11-12, lettres à RFI."
  }
 }

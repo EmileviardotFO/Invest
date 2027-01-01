@@ -269,5 +269,11 @@
   "Étage 1 Europe (rapport ESEF 2025), data/sectors.json"
  ],
  "depuis_la_derniere_fiche": "Première fiche.",
- "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3×16 + 3×16 + 4×12) / 56 = 66,4 → 66 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Aucune couche sectorielle « construction de logements » dans le projet claude.ai : méthode générale avec les indicateurs du métier (livraisons, prix moyen, marge brute, carnet, réserve foncière, stocks, dette nette). Maillon : construction résidentielle (médiane européenne de 5 sociétés, petite base). Petite capitalisation."
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3×16 + 3×16 + 4×12) / 56 = 66,4 → 66 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3,5 = 70. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Aucune couche sectorielle « construction de logements » dans le projet claude.ai : méthode générale avec les indicateurs du métier (livraisons, prix moyen, marge brute, carnet, réserve foncière, stocks, dette nette). Maillon : construction résidentielle (médiane européenne de 5 sociétés, petite base). Petite capitalisation.",
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "ok",
+  "ecarts": [],
+  "note": "Relus à la source : résultats semestriels 2026 de la société (chiffre d'affaires 455,5 M€, résultat d'exploitation 74,8 M€, dette nette 194,5 M€, carnet, prévisions, lignes de crédit), avis de rachat du 2026-12-23 (619 793 630 actions, aucune action propre), chiffres 2025 (944,6 M€ et 168,6 M€, presse). Calculs refaits par script : conformes. Non relus : bénéfice net et cash-flow libre 2025 (étage 1), ISIN, actionnaires."
+ }
 }

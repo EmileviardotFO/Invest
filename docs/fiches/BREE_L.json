@@ -288,6 +288,12 @@
     "avant": "1er semestre cité d'après un résumé investegate, date et échéances « à vérifier » ; investissements 2026 prévus 120 à 130 M£",
     "apres": "date 2026-07-29, chiffres du communiqué (EBIT sous-jacent 54,8 M£, BPA 9,4 p, dette nette, seuil de 3,0 fois, crédit de 400 M£ jusqu'en juillet 2030, placements privés de 2028 à 2036) ; investissements 2026 prévus 125 à 135 M£",
     "source": "Breedon, résultats semestriels 2026 (communiqué du 2026-07-29, breedongroup.com)"
+   },
+   {
+    "champ": "data/analyses.json : n.ev et n.ev_ebitda",
+    "avant": "9,7 et 5,7 (dette nette de fin 2025)",
+    "apres": "11,1 et 6,3 (douze mois au 2026-06-30, dette nette publiée de 690,5 M£ avec loyers)",
+    "source": "Breedon Group, résultats semestriels 2026 (2026-07-29)"
    }
   ],
   "note": "Relus à la source : communiqué semestriel du 2026-07-29 (qui reprend les chiffres 2025 : ventes 1 713,8 M£, EBIT sous-jacent 165,6 M£, dette nette 527,3 M£), avis de droits de vote du 2026-10-30 (347 106 800 actions, aucune action propre), point d'activité du 2026-11-19 (presse). Corrigé : la dette nette du 2026-06-30 était estimée (653 M£ avec loyers) alors qu'elle est publiée (690,5 M£) ; VE au dernier bilan 1 766 M£, soit 6,3 fois l'EBITDA et 11,1 fois l'EBIT de douze mois, contre 5,7 et 9,7 affichés sur la dette de fin 2025. Notes et verdict inchangés."
