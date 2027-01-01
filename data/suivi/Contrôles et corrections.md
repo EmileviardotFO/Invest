@@ -15,12 +15,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 212
+- pas encore contrôlée : 213
 - corrigé : 65
 - ok : 48
 - à revoir : 1
 
-Dernier contrôle enregistré : **2026-12-29**. Fiches pas encore contrôlées : **212** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2026-12-29**. Fiches pas encore contrôlées : **213** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -400,5 +400,6 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - BKE — complète, analyse du 2027-01-01
 - CSV — rapide, analyse du 2027-01-01
 - DRI — rapide, analyse du 2027-01-01
+- FCT.MI — rapide, analyse du 2027-01-01
 - SVT.L — rapide, analyse du 2027-01-01
 
