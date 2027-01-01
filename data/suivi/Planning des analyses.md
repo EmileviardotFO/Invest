@@ -9,22 +9,20 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2027-01-01 01:31 UTC.
+Généré le 2027-01-01 05:05 UTC.
 
-**File** : 1333 à faire · 0 en cours · 326 faites (file mise à jour le 2026-12-29).
+**File** : 1326 à faire · 6 en cours · 327 faites (file mise à jour le 2026-12-29).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 01/01/2027
+## En cours
 
-### Passe de 04:47
-- **Complète** : Nokia Oyj (NOKIA.HE) — equipement-telecom · Finlande · source leader
-- Rapide : Cairn Homes Public Limited Company (CRN.L) — construction-residentielle · Royaume-Uni · source radar · petite capitalisation
-- Rapide : Post Holdings, Inc. (POST) — agroalimentaire · États-Unis · source radar
-- Rapide : BALCHEM CORP (BCPC) — chimie · États-Unis · source radar
-- Rapide : USANA HEALTH SCIENCES INC (USNA) — pharma · États-Unis · source radar · petite capitalisation
-- Rapide : Cloetta AB (CLA-B.ST) — agroalimentaire · Suède · source radar · petite capitalisation
-- Rapide : BREEDON GROUP PLC (BREE.L) — materiaux-construction · Royaume-Uni · source radar · petite capitalisation
+- Cairn Homes Public Limited Company (CRN.L) — rapide, commencée 2027-01-01T04:55:00Z
+- Post Holdings, Inc. (POST) — rapide, commencée 2027-01-01T04:55:00Z
+- BALCHEM CORP (BCPC) — rapide, commencée 2027-01-01T04:55:00Z
+- USANA HEALTH SCIENCES INC (USNA) — rapide, commencée 2027-01-01T04:55:00Z
+- Cloetta AB (CLA-B.ST) — rapide, commencée 2027-01-01T04:55:00Z
+- BREEDON GROUP PLC (BREE.L) — rapide, commencée 2027-01-01T04:55:00Z
 
 ## Nuit du 02/01/2027
 
@@ -156,4 +154,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : INTEL CORP (INTC) — semi-conducteurs · États-Unis · source leader
 - Rapide : NWPX Infrastructure, Inc. (NWPX) — acier-aluminium · États-Unis · source radar · petite capitalisation
 - Rapide : Sinch AB (publ) (SINCH.ST) — logiciels · Suède · source leader
+
+### Passe de 04:47
+- **Complète** : Bouygues (EN.PA) — construction-ingenierie · France · source leader
+- Rapide : AVIO S.P.A. (AVIO.MI) — aeronautique-defense · Italie · source radar · petite capitalisation
+- Rapide : OMV AKTIENGESELLSCHAFT (OMV.VI) — integre-raffinage · Autriche · source leader
+- Rapide : EDREAMS ODIGEO SA (EDR.MC) — loisirs-voyage · Espagne · source radar · petite capitalisation
+- Rapide : INDRA SISTEMAS, S.A. (IDR.MC) — aeronautique-defense · Espagne · source leader
+- Rapide : Greencore Group plc (GNC.L) — agroalimentaire · Royaume-Uni · source radar · petite capitalisation
+- Rapide : Synchrony Financial (SYF) — credit-conso · États-Unis · source leader
 

@@ -1,80 +1,52 @@
 {
- "genere": "2027-01-01 01:31 UTC",
+ "genere": "2027-01-01 05:05 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1659,
-  "todo": 1333,
-  "en_cours": 0,
-  "fait": 326,
+  "todo": 1326,
+  "en_cours": 6,
+  "fait": 327,
   "maj_file": "2026-12-29"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2027-01-01 04:47",
-   "utc": "2027-01-01 04:47",
-   "complete": [
-    {
-     "symbol": "NOKIA.HE",
-     "name": "Nokia Oyj",
-     "maillon": "equipement-telecom",
-     "pays": "Finlande",
-     "source": "leader",
-     "priority": 316,
-     "reason": "Leader européen du maillon Équipements de communication (n° 1 par capitalisation)"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "CRN.L",
-     "name": "Cairn Homes Public Limited Company",
-     "maillon": "construction-residentielle",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 769
-    },
-    {
-     "symbol": "POST",
-     "name": "Post Holdings, Inc.",
-     "maillon": "agroalimentaire",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 779
-    },
-    {
-     "symbol": "BCPC",
-     "name": "BALCHEM CORP",
-     "maillon": "chimie",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 781
-    },
-    {
-     "symbol": "USNA",
-     "name": "USANA HEALTH SCIENCES INC",
-     "maillon": "pharma",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 782
-    },
-    {
-     "symbol": "CLA-B.ST",
-     "name": "Cloetta AB",
-     "maillon": "agroalimentaire",
-     "pays": "Suède",
-     "source": "radar",
-     "priority": 785
-    },
-    {
-     "symbol": "BREE.L",
-     "name": "BREEDON GROUP PLC",
-     "maillon": "materiaux-construction",
-     "pays": "Royaume-Uni",
-     "source": "radar",
-     "priority": 794
-    }
-   ]
+   "symbol": "CRN.L",
+   "name": "Cairn Homes Public Limited Company",
+   "type": "rapide",
+   "started": "2027-01-01T04:55:00Z"
   },
+  {
+   "symbol": "POST",
+   "name": "Post Holdings, Inc.",
+   "type": "rapide",
+   "started": "2027-01-01T04:55:00Z"
+  },
+  {
+   "symbol": "BCPC",
+   "name": "BALCHEM CORP",
+   "type": "rapide",
+   "started": "2027-01-01T04:55:00Z"
+  },
+  {
+   "symbol": "USNA",
+   "name": "USANA HEALTH SCIENCES INC",
+   "type": "rapide",
+   "started": "2027-01-01T04:55:00Z"
+  },
+  {
+   "symbol": "CLA-B.ST",
+   "name": "Cloetta AB",
+   "type": "rapide",
+   "started": "2027-01-01T04:55:00Z"
+  },
+  {
+   "symbol": "BREE.L",
+   "name": "BREEDON GROUP PLC",
+   "type": "rapide",
+   "started": "2027-01-01T04:55:00Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2027-01-02 01:13",
    "utc": "2027-01-02 01:13",
@@ -919,6 +891,71 @@
      "priority": 979
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-08 04:47",
+   "utc": "2027-01-08 04:47",
+   "complete": [
+    {
+     "symbol": "EN.PA",
+     "name": "Bouygues",
+     "maillon": "construction-ingenierie",
+     "pays": "France",
+     "source": "leader",
+     "priority": 677,
+     "reason": "Leader européen du maillon Construction et ingénierie (n° 3 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "AVIO.MI",
+     "name": "AVIO S.P.A.",
+     "maillon": "aeronautique-defense",
+     "pays": "Italie",
+     "source": "radar",
+     "priority": 980
+    },
+    {
+     "symbol": "OMV.VI",
+     "name": "OMV AKTIENGESELLSCHAFT",
+     "maillon": "integre-raffinage",
+     "pays": "Autriche",
+     "source": "leader",
+     "priority": 981
+    },
+    {
+     "symbol": "EDR.MC",
+     "name": "EDREAMS ODIGEO SA",
+     "maillon": "loisirs-voyage",
+     "pays": "Espagne",
+     "source": "radar",
+     "priority": 982
+    },
+    {
+     "symbol": "IDR.MC",
+     "name": "INDRA SISTEMAS, S.A.",
+     "maillon": "aeronautique-defense",
+     "pays": "Espagne",
+     "source": "leader",
+     "priority": 990
+    },
+    {
+     "symbol": "GNC.L",
+     "name": "Greencore Group plc",
+     "maillon": "agroalimentaire",
+     "pays": "Royaume-Uni",
+     "source": "radar",
+     "priority": 991
+    },
+    {
+     "symbol": "SYF",
+     "name": "Synchrony Financial",
+     "maillon": "credit-conso",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 992
+    }
+   ]
   }
  ],
  "objectif": {
@@ -927,11 +964,11 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 50,
+  "complete": 51,
   "rapide": 276
  },
  "rythme_7_jours": {
-  "complete": 1.9,
+  "complete": 2.0,
   "rapide": 11.1
  },
  "projection_objectif": {
@@ -1102,16 +1139,16 @@
   },
   {
    "date": "2027-01-01",
-   "complete": 1,
+   "complete": 2,
    "rapide": 6,
-   "cumul_complete": 50,
+   "cumul_complete": 51,
    "cumul_rapide": 276
   }
  ],
  "secteurs": {
   "alimentation": {
    "fait": 11,
-   "todo": 74,
+   "todo": 72,
    "complete_fait": 1
   },
   "defense": {
@@ -1146,17 +1183,17 @@
   },
   "luxe": {
    "fait": 28,
-   "todo": 200,
+   "todo": 199,
    "complete_fait": 7
   },
   "mines": {
    "fait": 14,
-   "todo": 128,
+   "todo": 126,
    "complete_fait": 0
   },
   "sante": {
    "fait": 18,
-   "todo": 111,
+   "todo": 110,
    "complete_fait": 2
   },
   "services-publics": {
@@ -1165,9 +1202,9 @@
    "complete_fait": 2
   },
   "tech": {
-   "fait": 20,
-   "todo": 90,
-   "complete_fait": 5
+   "fait": 21,
+   "todo": 89,
+   "complete_fait": 6
   },
   "telecoms-medias": {
    "fait": 15,
@@ -4036,7 +4073,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 213,
+  "pas encore contrôlée": 214,
   "ok": 48,
   "corrigé": 65,
   "à revoir": 1
@@ -5101,6 +5138,11 @@
    "symbole": "FCT.MI",
    "date": "2027-01-01",
    "type": "rapide"
+  },
+  {
+   "symbole": "NOKIA.HE",
+   "date": "2027-01-01",
+   "type": "complète"
   },
   {
    "symbole": "SVT.L",
