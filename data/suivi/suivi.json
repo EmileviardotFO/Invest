@@ -1,20 +1,14 @@
 {
- "genere": "2027-01-01 01:30 UTC",
+ "genere": "2027-01-01 01:31 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1659,
   "todo": 1333,
-  "en_cours": 3,
-  "fait": 323,
+  "en_cours": 2,
+  "fait": 324,
   "maj_file": "2026-12-29"
  },
  "en_cours": [
-  {
-   "symbol": "AKSO.OL",
-   "name": "AKER SOLUTIONS ASA",
-   "type": "rapide",
-   "started": "2027-01-01T01:20Z"
-  },
   {
    "symbol": "FCT.MI",
    "name": "FINCANTIERI S.P.A.",
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 50,
-  "rapide": 273
+  "rapide": 274
  },
  "rythme_7_jours": {
   "complete": 1.9,
-  "rapide": 10.7
+  "rapide": 10.9
  },
  "projection_objectif": {
   "complete": "atteint",
@@ -1122,9 +1116,9 @@
   {
    "date": "2027-01-01",
    "complete": 1,
-   "rapide": 3,
+   "rapide": 4,
    "cumul_complete": 50,
-   "cumul_rapide": 273
+   "cumul_rapide": 274
   }
  ],
  "secteurs": {
@@ -1144,7 +1138,7 @@
    "complete_fait": 6
   },
   "energie": {
-   "fait": 17,
+   "fait": 18,
    "todo": 85,
    "complete_fait": 4
   },
@@ -4055,7 +4049,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 210,
+  "pas encore contrôlée": 211,
   "ok": 48,
   "corrigé": 65,
   "à revoir": 1
@@ -5093,6 +5087,11 @@
   },
   {
    "symbole": "AKE.PA",
+   "date": "2027-01-01",
+   "type": "rapide"
+  },
+  {
+   "symbole": "AKSO.OL",
    "date": "2027-01-01",
    "type": "rapide"
   },
