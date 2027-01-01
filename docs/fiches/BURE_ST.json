@@ -354,5 +354,11 @@
   "p": 50,
   "v": 50,
   "conf": "faible"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "ok",
+  "ecarts": [],
+  "note": "Relu à la source : rapport du T3 2026 (actif net 26 713 M SEK, 360,0 SEK par action, résultat 7 101 M SEK, BPA 94,9, 334,0 SEK le 2026-11-04) et rapport semestriel (74 195 294 actions ordinaires, 451 023 actions C détenues, tableau de l'actif net par participation, trésorerie 487 et dettes 3 M SEK) : tout concorde ; calculs refaits par script (capitalisation, décote, actif net estimé 397 SEK, espérances) sans écart. La hausse de Yubico qui porte l'actif net estimé est confirmée par la presse (EFN, 2026-12-17 : 15 041 943 actions détenues par Bure). Non relu : rapport annuel 2025 (PDF), cours de Silex et de Cavotec, liquidités au 2026-09-30."
  }
 }
