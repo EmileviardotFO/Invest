@@ -11,14 +11,13 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2027-01-01 01:31 UTC.
 
-**File** : 1333 à faire · 2 en cours · 324 faites (file mise à jour le 2026-12-29).
+**File** : 1333 à faire · 1 en cours · 325 faites (file mise à jour le 2026-12-29).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - FINCANTIERI S.P.A. (FCT.MI) — rapide, commencée 2027-01-01T01:20Z
-- DARDEN RESTAURANTS INC (DRI) — rapide, commencée 2027-01-01T01:20Z
 
 ## Nuit du 01/01/2027
 
