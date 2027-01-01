@@ -4,7 +4,7 @@
  "place": "Bourse de Vienne",
  "cur": "EUR",
  "cours": 62.4,
- "verdict": "à surveiller — banque d'Europe centrale et orientale rentable hors Russie (10,2 % de rentabilité des fonds propres sur neuf mois 2026, coût du risque de 0,19 %, CET1 de 15,4 % même en supposant perdue toute la filiale russe), mais toujours coincée en Russie : 6 022 M€ de fonds propres russes non distribuables, 31 % du bénéfice de neuf mois venu de Russie, litiges Rasperia (2 044 M€ et 339 M€ jugés en Russie, nouvelle provision de 300 M€ au 3e trimestre 2026). Le titre semble bon marché sur le groupe total (10,4 fois le bénéfice, 1,0 fois l'actif net) : c'est un piège de lecture. Hors Russie, il se paie 14,4 fois le bénéfice et 1,43 fois l'actif net, plus cher que le maillon pour une rentabilité plus faible ; repère : stratégie et résultats 2026 en février 2027, et une éventuelle autorisation de vente de la filiale russe",
+ "verdict": "à surveiller — banque d'Europe centrale et orientale rentable hors Russie (10,2 % de rentabilité des fonds propres sur neuf mois 2026, coût du risque de 0,19 %, CET1 de 15,4 % même en supposant perdue toute la filiale russe), mais toujours coincée en Russie : 6 022 M€ de fonds propres russes non distribuables, 31 % du bénéfice de neuf mois venu de Russie, litiges Rasperia (2 044 M€ et 339 M€ jugés en Russie, nouvelle provision de 300 M€ au 3e trimestre 2026). Le titre semble bon marché sur le groupe total (10,4 fois le bénéfice, 1,0 fois l'actif net) : c'est un piège de lecture. Hors Russie, il se paie 14,4 fois le bénéfice et 1,43 fois l'actif net, plus cher que le maillon pour une rentabilité plus faible ; repère : stratégie et résultats 2026 en février 2027, et une éventuelle autorisation de vente de la filiale russe ; depuis (contrôle du 2027-01-01) : la FMA a libéré les avoirs autrichiens de Rasperia (28,5 M d'actions Strabag et 498 M€, 2026-12-21) et RBI annonce un gain ponctuel d'environ 2,57 Md€ au 4e trimestre 2026 (+220 points de base de CET1 hors Russie, 2026-12-30) : valorisation hors Russie et scénarios à recalculer",
  "eliminatoires": "Aucun critère déclenché au sens strict, mais un risque extrême suivi. Solvabilité : CET1 de 15,4 % hors Russie au 2026-09-30 en supposant perdus tous les fonds propres russes, contre 12,69 % de seuil MDA ; liquidité large (prêts / dépôts 84 %). Menace existentielle : non pour le groupe hors Russie, oui pour la filiale russe (jugements Rasperia exécutables sur ses actifs). Gouvernance : pas de fraude connue ; pression de la BCE et du Trésor américain sur la présence russe, sans amende connue relue. Actionnaire de contrôle : banques régionales Raiffeisen (61,17 %).",
  "structurel": "Structurel. La Russie n'est pas une baisse passagère : depuis 2022, chaque tentative de sortie a été bloquée, les fonds propres russes (6 022 M€) restent captifs et les litiges Rasperia se paient sur la filiale. Le cœur hors Russie est sain et progresse (+10 % de bénéfice sur neuf mois 2026), mais sa rentabilité (10,2 %) reste sous le maillon et ses charges montent plus vite que ses revenus. Ce qui serait passager : une vente autorisée (Kremlin plus ouvert selon Bloomberg, 2026-12-17) transformerait l'incertitude en une perte comptable déjà absorbée dans le CET1 « P/B zéro ».",
  "these": "Banque universelle de détail et d'entreprises en Europe centrale et orientale, maison mère à Vienne, contrôlée par les banques régionales Raiffeisen. Le titre se lit en deux morceaux : un groupe hors Russie (1 543 M€ de bénéfice sur douze mois, 15,4 % de CET1) payé 14,4 fois le bénéfice et 1,43 fois l'actif net, plus cher que le maillon pour une rentabilité plus faible ; et une filiale russe (6 022 M€ de fonds propres, 512 M€ de bénéfice sur neuf mois) qui vaut entre zéro et 2,4 Md€ selon l'issue. Le marché paie déjà une partie de l'option russe.",
@@ -78,7 +78,7 @@
    "conf": "moyenne",
    "pour": [
     "Sur le groupe total : PER de 10,4 sur douze mois glissants et cours / actif net de 1,01, sous la médiane du maillon (12,4 et 1,5)",
-    "Option russe : une vente, même avec 60 % de décote (au plus 2,4 Md€ selon Bloomberg), ou l'exécution en Autriche de la créance de 3,15 Md€ sur Rasperia, serait un supplément de capital pour le groupe hors Russie"
+    "Option russe : une vente, même avec 60 % de décote (au plus 2,4 Md€ selon Bloomberg), ou l'exécution en Autriche de la créance de 3,15 Md€ sur Rasperia, serait un supplément de capital pour le groupe hors Russie ; l'exécution en Autriche est engagée : avoirs de Rasperia libérés par la FMA le 2026-12-21, gain ponctuel d'environ 2,57 Md€ annoncé pour le 4e trimestre 2026 (+220 points de base de CET1 hors Russie), non intégré aux multiples de cette fiche"
    ],
    "contre": [
     "Hors Russie (ce que l'actionnaire peut toucher) : PER de 14,4 sur douze mois et de 15,4 sur 2025, au-dessus de la médiane du maillon (12,4) et de son historique (9,1)",
@@ -284,6 +284,14 @@
   {
    "d": "2026-12-17",
    "t": "Bloomberg : le Kremlin assouplit sa position sur la vente des banques occidentales, ouverture possible pour RBI (décote d'au moins 60 %, accord personnel de Vladimir Poutine requis) ; Reuters : le groupe kazakh Lavrentyev a étudié un rachat."
+  },
+  {
+   "d": "2026-12-21",
+   "t": "Annonce ad hoc : la FMA autorise la libération d'une partie des avoirs autrichiens gelés de Rasperia pour que RBI les vende en exécution de sa créance : 28,5 M d'actions Strabag et 498 M€ (dividendes depuis 2021 et réduction de capital de mars 2024) ; jugement du tribunal de Vienne du 2026-09-22 : environ 3,2 Md€ frais et intérêts compris."
+  },
+  {
+   "d": "2026-12-30",
+   "t": "Annonce ad hoc (18 h 09, après la rédaction de cette fiche) : gain ponctuel d'environ 2,57 Md€ comptabilisé au 4e trimestre 2026, sous réserve de l'audit ; effet de +220 points de base sur le CET1 hors Russie ; la Banque de Russie autorise AO Raiffeisenbank à verser à RBI un dividende en nature (ses créances issues du jugement de Vienne)."
   }
  ],
  "dates": [
@@ -338,7 +346,7 @@
   "BPA du 4e trimestre 2025 publié (estimé ici à partir des coupons AT1 implicites)",
   "Fourchette officielle de distribution du dividende et intention pour 2026",
   "Exigence exacte de la BCE sur la réduction des prêts russes et échéance ; état des échanges avec l'OFAC",
-  "Montant récupérable de la créance de 3,15 Md€ sur Rasperia en Autriche (décision de la FMA)",
+  "Produit réel de la vente des 28,5 M d'actions Strabag et des 498 M€ libérés par la FMA (2026-12-21) ; répartition du gain d'environ 2,57 Md€ entre groupe hors Russie et filiale russe, effet sur l'actif net hors Russie, sur les fonds propres russes (6 022 M€) et sur la distribution",
   "Date de la présentation des résultats 2026 et de la stratégie (février 2027)",
   "Date de création et historique (fusion de 2017 avec RZB) dans le rapport annuel",
   "Éligibilité PEA, retenue autrichienne applicable et disponibilité Trade Republic"
@@ -349,6 +357,7 @@
   "RBI, présentation des résultats préliminaires 2025 (rbinternational.com, PDF, 2026-01-30) ; communiqué via ots.at (EQS, 2026-01-30)",
   "RBI, communiqué 1-9/2025 (rbinternational.com, 2025-10-30)",
   "RBI, décomptabilisation Rasperia (rbinternational.com, ad hoc ru-derecognition, 2025-07-24) ; jugement Rasperia 2 (rbinternational.com, ir-releases/rasperia-2-verdict, 2025-12-18)",
+  "RBI, annonces ad hoc du 2026-12-21 (libération des actions Strabag de Rasperia par la FMA) et du 2026-12-30 (gain ponctuel d'environ 2,57 Md€), EQS, lues sur webdisclosure.com",
   "RBI, structure de l'actionnariat et données de l'action (rbinternational.com/en/investors/rbi-share)",
   "Börsen-Zeitung / Reuters, « Raiffeisen Bank International verdient mehr im Kerngeschäft » (2026-11-03)",
   "bne IntelliNews d'après Bloomberg et Reuters (2026-12-18) ; The Moscow Times d'après Reuters (2026-07-26)",
@@ -365,5 +374,18 @@
   "p": 40,
   "v": 40,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "à revoir",
+  "ecarts": [
+   {
+    "champ": "faits, verdict, pilier 14 (pour), averifier",
+    "avant": "Exécution de la créance Rasperia en Autriche présentée comme une éventualité (« décision de la FMA » à vérifier) ; aucune mention de l'annonce du 2026-12-21",
+    "apres": "FMA : avoirs de Rasperia libérés le 2026-12-21 (28,5 M d'actions Strabag, 498 M€) ; gain ponctuel d'environ 2,57 Md€ au 4e trimestre 2026 et +220 points de base de CET1 hors Russie (annonce du 2026-12-30) ; ajoutés aux faits, au verdict et au pilier 14 sans changer les multiples ni les notes",
+    "source": "RBI, annonces ad hoc EQS du 2026-12-21 et du 2026-12-30"
+   }
+  ],
+  "note": "Relus : bénéfice des neuf mois 2026 hors Russie (≈ 1,13 Md€, +10 %), Russie 512 M€, 3e trimestre du groupe 382 M€ après 300 M€ de provision, CET1 15,4 % hors Russie, prêts 109 Md€, créance de 3,15 Md€, résultats 2025 (1,44 Md€, 1,60 €) dans la presse financière (Börsen-Zeitung, Trend) ; calculs refaits, conformes. Événement manqué : annonce ad hoc du 2026-12-21 (avoirs de Rasperia libérés), suivie le 2026-12-30 d'un gain ponctuel d'environ 2,57 Md€ (≈ 7,8 € par action, 12,5 % de la capitalisation) : ajoutés, mais le cours / actif net hors Russie (1,43), le CET1 de fin 2026 et les scénarios sont périmés et doivent être refaits. Non relus : actif net par action (61,89 €), fonds propres russes (6 022 M€), nombre d'actions au rapport."
  }
 }
