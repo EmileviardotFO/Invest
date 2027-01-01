@@ -1,0 +1,286 @@
+{
+ "tk": "POST",
+ "name": "Post Holdings, Inc.",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2027-01-01",
+ "type": "rapide",
+ "cours": 72.51,
+ "verdict": "à surveiller — conglomérat alimentaire américain (céréales, aliments pour animaux, œufs pour la restauration, Weetabix) très bon marché sur le papier (PER ajusté 9,6, cash-flow libre 18 % de la capitalisation) parce qu'il porte 7,3 Md$ de dette nette (4,7 fois l'EBITDA ajusté, 5,0 fois sur la prévision 2027) et que ses volumes reculent (aliments pour animaux −12,7 %, céréales −4,4 % au 4e trimestre). L'EBITDA ajusté 2027 est annoncé en baisse (1,45 à 1,50 Md$ contre 1,57) et 1 Md$ de rachats ont été faits en 2026 à 98 $, au-dessus du cours actuel. Bon marché pour de bonnes raisons. À revoir au 1er trimestre de l'exercice 2027 (début février) : volumes, dette, rythme des rachats",
+ "notes": {
+  "q": 53,
+  "p": 60,
+  "v": 80,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère déclenché, mais vigilance sur la dette : 7 305 M$ nets au 2026-09-30, dont 573,5 M$ à court terme ; société présente sur le marché obligataire, refinancement à 24 mois non jugé incertain (échéancier complet à vérifier dans le 10-K). Comptes : pas d'anomalie relevée ; écart durable entre résultat publié et ajusté. Gouvernance : pas d'actionnaire de contrôle relevé.",
+ "structurel": "Structurel pour les volumes (céréales américaines et aliments pour animaux en déclin ou en perte de référencement) ; passager pour le prix des œufs, qui a gonflé 2026 et se normalise en 2027. La baisse du cours (114,61 $ au plus haut, −12,9 % le 2026-08-07, 72,51 $) reflète surtout le structurel.",
+ "these": "Post est une machine à cash endettée : 563 M$ de cash-flow libre en 2026 face à 7,3 Md$ de dette nette. L'action ne vaut que si ce cash sert à réduire la dette plutôt qu'à racheter des actions, alors que les volumes baissent.",
+ "histoire": "Société du Missouri, siège à St. Louis. Issue de la scission de Ralcorp en 2012 (à vérifier dans les documents de la société). Acquisitions successives (Michael Foods, Bob Evans, Weetabix, aliments pour animaux de J.M. Smucker : à vérifier pour les dates) ; scission de BellRing Brands (à vérifier). Exercice décalé clos le 30 septembre. 2025-12-01 : cession des pâtes 8th Avenue ; 2026-05-01 : cession de Crystal Farms.",
+ "acces": "NYSE (POST, en dollars) ; ISIN à vérifier. Société américaine : non éligible au PEA, compte-titres. Disponibilité Trade Republic : à vérifier.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Quatre activités : céréales et aliments pour animaux (Post Consumer Brands, 4 112,5 M$ de ventes de l'exercice 2026), restauration hors domicile, surtout œufs transformés (Foodservice, 2 584,6 M$), produits frais de distribution (873,8 M$) et Weetabix au Royaume-Uni (554,2 M$) (communiqué du 2026-11-19)",
+    "Foodservice : fournisseur d'œufs transformés et de pommes de terre des chaînes de restauration, la plus forte marge de profit du groupe (419,3 M$, 16,2 % des ventes)",
+    "Weetabix : marque dominante des céréales au Royaume-Uni, profit de 92,8 M$ (16,7 %)"
+   ],
+   "contre": [
+    "Céréales américaines : catégorie en déclin de volume, concurrence des marques de distributeur (volumes céréales −4,4 % au 4e trimestre)",
+    "Aliments pour animaux : pertes de référencement et recul de la catégorie (volumes −12,7 % au 4e trimestre)",
+    "Groupe construit par acquisitions successives, sans position indispensable sur la chaîne"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Échelle de production et de distribution dans les céréales et les œufs",
+    "Contrats pluriannuels avec les chaînes de restauration",
+    "Profit de Post Consumer Brands en hausse (543,3 M$ contre 493,9 M$) malgré la baisse des volumes : économies d'usines"
+   ],
+   "contre": [
+    "Perte de parts de marché en céréales et en aliments pour animaux",
+    "Marge brute de 29,4 % (2 389 / 8 120 M$), au-dessus de la médiane américaine du maillon (24,5 %), mais portée en 2026 par le prix des œufs, qui se normalise selon la direction",
+    "Pas de marque en croissance aux États-Unis"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Produits de consommation courante, achats répétés",
+    "Restauration : prix en partie indexés sur les matières (œufs, céréales)",
+    "Investissements en baisse : 394,4 M$ en 2026, 360 à 400 M$ prévus en 2027"
+   ],
+   "contre": [
+    "Pas de revenu contractuel récurrent côté distribution : référencement renégocié chaque année",
+    "Sensibilité aux prix des œufs (grippe aviaire) dans les deux sens",
+    "Résultat d'exploitation ajusté 2027 prévu en baisse : 1 450 à 1 500 M$ contre 1 568,9 M$"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Cash-flow d'exploitation de 957,6 M$ et cash-flow libre de 563,2 M$ en 2026 (calcul : 957,6 − 394,4)",
+    "Pas d'échéance d'un montant inquiétant relevée au-delà de 573,5 M$ de dette à court terme",
+    "Cash-flow libre supérieur au résultat net (178 %) : amortissements élevés"
+   ],
+   "contre": [
+    "Dette nette de 7 305 M$ au 2026-09-30 (573,5 + 7 061,2 − 329,7), soit 4,7 fois le résultat d'exploitation avant amortissements ajusté de 2026 et 5,0 fois celui prévu pour 2027",
+    "Rachats de 1 009 M$ sur l'exercice (10,3 M d'actions à 98,37 $ en moyenne), près de deux fois le cash-flow libre : financés en partie par la dette et les cessions (pâtes 8th Avenue, Crystal Farms)",
+    "Écart entre actions de base (43,8 M) et diluées (50,3 M) au 4e trimestre : obligations convertibles ou échangeables (à vérifier) ; résultat net en baisse (316,6 M$ contre 334,6 M$)"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 9,6 sur le BPA ajusté (7,52 $) et 11,9 sur le publié (6,09 $), contre 18,8 pour la médiane américaine du maillon",
+    "VE / résultat d'exploitation de 12,4 contre 15,9 ; VE / EBITDA ajusté de 6,6 (7,1 sur la prévision 2027)",
+    "Rendement du cash-flow libre de 18,1 % de la capitalisation"
+   ],
+   "contre": [
+    "Le rendement élevé rémunère surtout la dette : 70 % de la valeur d'entreprise est de la dette",
+    "Bénéfice 2027 en baisse annoncée",
+    "Rachats faits à 98 $ : le cours de 72,51 $ montre que l'allocation a détruit de la valeur en 2026"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Si la dette baisse d'environ 500 M$ par an, la part des actionnaires grossit vite",
+    "Cours déjà en baisse de 37 % depuis le plus haut de 52 semaines (114,61 $)",
+    "Direction active (cessions, rachats)"
+   ],
+   "contre": [
+    "Volumes en baisse dans trois des quatre activités",
+    "Endettement près de 5 fois le résultat en 2027",
+    "Normalisation du prix des œufs"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "72,51 $",
+   "Clôture du 2026-12-30 (étage 1, Yahoo). Plus haut de 52 semaines : 114,61 $."
+  ],
+  [
+   "Actions",
+   "≈ 43,0 M",
+   "Étage 1 (page de garde du 10-K) ; moyenne pondérée de base du 4e trimestre 43,8 M, diluée 50,3 M."
+  ],
+  [
+   "Capitalisation",
+   "3 118 M$",
+   "72,51 × 43,0 M."
+  ],
+  [
+   "Dette nette",
+   "7 305 M$",
+   "573,5 (court terme) + 7 061,2 (long terme) − 329,7 (trésorerie), bilan du 2026-09-30 ; loyers (316 M$, étage 1) non inclus."
+  ],
+  [
+   "Valeur d'entreprise",
+   "10 423 M$",
+   "3 118 + 7 305."
+  ],
+  [
+   "PER",
+   "9,6 ajusté ; 11,9 publié",
+   "72,51 / 7,52 $ et 72,51 / 6,09 $ (BPA dilués de l'exercice clos le 2026-09-30)."
+  ],
+  [
+   "VE / résultat d'exploitation",
+   "12,4 (EBIT)",
+   "10 423 / 837,6 M$ ; VE / EBITDA ajusté 6,6 (1 568,9 M$) et 7,1 sur le milieu de la prévision 2027 (1 475 M$)."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "18,1 %",
+   "(957,6 − 394,4) / 3 118 ; conversion cash-flow libre / résultat net 178 %."
+  ],
+  [
+   "Dette nette / EBITDA ajusté",
+   "4,7 (2026) ; 5,0 (2027)",
+   "7 305 / 1 568,9 et 7 305 / 1 475 ; médiane du maillon 2,0."
+  ],
+  [
+   "Marge d'exploitation",
+   "10,3 %",
+   "837,6 / 8 120 ; médiane du maillon 7,8 %."
+  ],
+  [
+   "Rachats / cash-flow libre",
+   "179 %",
+   "1 009,1 / 563,2."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Volumes stabilisés, EBITDA 2027 en haut de fourchette, dette en baisse, PER ajusté 12 sur 7,30 $ : environ 88 $ (+21 %)."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "EBITDA 2027 au milieu de la fourchette, BPA ajusté vers 7,00 $ grâce aux rachats, PER 10 : environ 70 $ (−3 %)."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Nouvelles pertes de référencement, œufs en forte baisse, BPA vers 6,00 $, PER 8 : environ 48 $ (−34 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Dette ramenée vers 3,5 fois l'EBITDA, valeur transférée aux actionnaires : environ 12 %/an."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "EBITDA plat, dette stable, rachats : environ 3 %/an."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Déclin des volumes et refinancement plus cher : environ −12 %/an."
+  }
+ ],
+ "risques": [
+  "Dette de 7,3 Md$ face à un EBITDA en baisse",
+  "Déclin des céréales et des aliments pour animaux",
+  "Normalisation du prix des œufs",
+  "Rachats financés par la dette",
+  "Taux d'intérêt au refinancement"
+ ],
+ "changer": "Plus positif : dette nette sous 4 fois l'EBITDA, volumes d'aliments pour animaux revenus à la hausse, rachats ramenés sous le cash-flow libre. Plus négatif : EBITDA 2027 sous 1,45 Md$, nouvelle acquisition financée par dette, refinancement au-dessus de 7 %.",
+ "faits": [
+  {
+   "d": "2025-12-01",
+   "t": "Cession des pâtes 8th Avenue."
+  },
+  {
+   "d": "2026-05-01",
+   "t": "Cession de Crystal Farms."
+  },
+  {
+   "d": "2026-08-07",
+   "t": "Ventes du trimestre sous les attentes ; titre −12,9 % à 79,11 $ (StockStory)."
+  },
+  {
+   "d": "2026-11-19",
+   "t": "Exercice 2026 : ventes 8 120,0 M$, résultat d'exploitation 837,6 M$, résultat net 316,6 M$, BPA 6,09 $ (ajusté 7,52 $), EBITDA ajusté 1 568,9 M$ ; 10,3 M d'actions rachetées pour 1 009 M$ ; prévision 2027 : EBITDA ajusté 1 450 à 1 500 M$."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "1er trimestre de l'exercice 2027 (date à confirmer)"
+  }
+ ],
+ "niveaux": "72,51 $ le 2026-12-30 ; plus haut de 52 semaines 114,61 $ ; prix moyen des rachats 2026 98,37 $. Repères sur le BPA ajusté 2026 (7,52 $) : PER 8 = 60,16 $ ; 10 = 75,20 $ ; 12 = 90,24 $.",
+ "dividende": "Pas de dividende : la société rend le cash par rachats d'actions (396,7 M$ d'autorisation restante au 2026-11-16).",
+ "sensibilites": {
+  "prix des œufs": 1,
+  "céréales et blé": -1,
+  "marques de distributeur": -2,
+  "aliments pour animaux (référencements)": -2,
+  "taux d'intérêt": -2,
+  "fréquentation de la restauration": 1,
+  "médicaments GLP-1": -1,
+  "livre sterling (Weetabix)": 1
+ },
+ "liens": [
+  [
+   "KHC",
+   "pair du maillon, déjà noté"
+  ],
+  [
+   "GIS",
+   "pair (General Mills), non noté"
+  ],
+  [
+   "SJM",
+   "vendeur des aliments pour animaux, non noté"
+  ],
+  [
+   "BRBR",
+   "ancienne filiale (BellRing), non noté"
+  ]
+ ],
+ "averifier": [
+  "Nombre d'actions au 2026-11 (page de garde du 10-K 2026)",
+  "Nature des titres dilutifs (convertibles ou échangeables) et échéancier de la dette",
+  "Part de Walmart dans les ventes",
+  "Dates des acquisitions et de la scission de Ralcorp",
+  "Disponibilité Trade Republic"
+ ],
+ "sources": [
+  "Post Holdings, communiqué de l'exercice 2026, pièce 99.1 du 8-K (sec.gov, 2026-11-19)",
+  "247 Wall St (2026-11-19), StockStory (2026-08-07)",
+  "Étage 1 États-Unis (SEC), data/sectors.json (maillon agroalimentaire), couche methode/secteurs/agroalimentaire.md"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3×12 + 2,5×16 + 3×16 + 2×12) / 56 = 52,9 → 53 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 4 = 80. Notes renormalisées : NE se comparent PAS à celles d'une analyse complète. Couche agroalimentaire appliquée (volumes et prix séparés, marge brute, dette nette / EBITDA, PER ajusté et publié). Exercice décalé clos le 30 septembre."
+}

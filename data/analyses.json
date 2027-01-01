@@ -13232,6 +13232,42 @@
      "15": 3
     }
    }
+  ],
+  "POST": [
+   {
+    "tk": "POST",
+    "d": "2027-01-01",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 04 h 47",
+    "type": "rapide",
+    "cours": 72.51,
+    "verdict": "à surveiller — conglomérat alimentaire américain (céréales, aliments pour animaux, œufs pour la restauration, Weetabix) très bon marché sur le papier (PER ajusté 9,6, cash-flow libre 18 % de la capitalisation) parce qu'il porte 7,3 Md$ de dette nette (4,7 fois l'EBITDA ajusté, 5,0 fois sur la prévision 2027) et que ses volumes reculent (aliments pour animaux −12,7 %, céréales −4,4 % au 4e trimestre). L'EBITDA ajusté 2027 est annoncé en baisse (1,45 à 1,50 Md$ contre 1,57) et 1 Md$ de rachats ont été faits en 2026 à 98 $, au-dessus du cours actuel. Bon marché pour de bonnes raisons. À revoir au 1er trimestre de l'exercice 2027 (début février) : volumes, dette, rythme des rachats",
+    "n": {
+     "q": 53,
+     "p": 60,
+     "v": 80,
+     "conf": "moyenne",
+     "per": 9.6,
+     "per_base": "BPA ajusté dilué de l'exercice clos le 2026-09-30 (7,52 $) ; 11,9 sur le publié (6,09 $)",
+     "ev": 12.4,
+     "evk": "EBIT",
+     "fcf": 18.1,
+     "cap": 3.12,
+     "cap_unit": "Md$",
+     "nd_ebitda": 4.7,
+     "piege": true,
+     "petite": false
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 53, potentiel 60, valorisation 80, confiance moyenne. Post Holdings (NYSE : POST, St. Louis) : céréales et aliments pour animaux, œufs pour la restauration, produits frais, Weetabix. Exercice 2026 (clos le 2026-09-30) : ventes 8 120 M$, résultat d'exploitation 837,6 M$, BPA 6,09 $ (ajusté 7,52 $), EBITDA ajusté 1 568,9 M$, cash-flow libre 563 M$. Volumes du 4e trimestre : aliments pour animaux −12,7 %, céréales −4,4 %. Prévision 2027 : EBITDA ajusté 1 450 à 1 500 M$ (en baisse). Dette nette 7 305 M$ (4,7 fois l'EBITDA, 5,0 en 2027). 1 009 M$ de rachats à 98 $ en moyenne. Calculs : PER ajusté 9,6 (maillon 18,8), VE / EBIT 12,4, cash-flow libre 18 %. Piège possible : bon marché à cause de la dette et du déclin des volumes. Verdict : à surveiller.",
+    "pil": {
+     "02": 3,
+     "04": 2.5,
+     "05": 3,
+     "09": 2,
+     "14": 4,
+     "15": 3
+    }
+   }
   ]
  }
 }
