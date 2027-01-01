@@ -48,7 +48,7 @@
    "note": 4.5,
    "conf": "élevée",
    "pour": [
-    "Prix des turbines en hausse de plus de 20 % en un an ; créneaux de production réservés des années à l'avance"
+    "Prix des turbines en hausse de plus de 20 % en neuf mois (commandes d'équipements du T3 2026 contre celles du T4 2025) ; créneaux de production réservés des années à l'avance"
    ],
    "contre": []
   },
@@ -215,7 +215,7 @@
   ],
   [
    "Rendement attendu à 5 ans",
-   "environ 17 % par an",
+   "environ 16 % par an",
    "moyenne pondérée des trois scénarios (jugement)"
   ],
   [
@@ -225,8 +225,8 @@
   ],
   [
    "Rentabilité des fonds propres",
-   "93 %",
-   "Yahoo, 12 derniers mois"
+   "91 %",
+   "calculé par nous : résultat net des douze mois au 30 septembre 2026 (10 368 M$, dépôts SEC) / capitaux propres part du groupe au 30 septembre 2026 (11 382 M$, 10-Q) ; gonflé par 4,5 Md$ de plus-values avant impôt en 2026 (dont 3 992 M$ de réévaluation de la part déjà détenue dans Prolec GE) et par des capitaux propres réduits par les rachats : non représentatif ; Yahoo affichait 93 %"
   ],
   [
    "Trésorerie nette",
@@ -265,12 +265,12 @@
   {
    "n": "Central",
    "p": 50,
-   "t": "Bénéfice par action +20 % par an, multiple de 25 fois : autour de 1 632 $ dans 5 ans, soit environ 17 % par an dividende compris."
+   "t": "Bénéfice par action +20 % par an, multiple de 25 fois : autour de 1 632 $ dans 5 ans, soit environ 16 % par an dividende compris."
   },
   {
    "n": "Défavorable",
    "p": 20,
-   "t": "Bénéfice par action +14 % par an, multiple de 20 fois : autour de 1 010 $ dans 5 ans, soit environ 7 % par an dividende compris."
+   "t": "Bénéfice par action +14 % par an, multiple de 20 fois : autour de 1 010 $ dans 5 ans, soit environ 5 % par an dividende compris."
   }
  ],
  "risques": [
@@ -334,7 +334,7 @@
  ],
  "sources": [
   "GE Vernova : communiqué du T3 2026 (dépôt SEC, 28 oct. 2026)",
-  "Benzinga, Motley Fool, Utility Dive",
+  "GE Vernova : conférence du T3 2026 (28 oct. 2026, transcription publiée par la société) et 10-Q du 3e trimestre 2026 (SEC) ; Benzinga, Utility Dive",
   "Yahoo Finance (cours, multiples, bilan, consensus, 6 déc. 2026)"
  ],
  "series10": {
@@ -437,5 +437,48 @@
     "conc": null
    }
   ]
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "piliers 04 · pour",
+    "avant": "Prix des turbines en hausse de plus de 20 % en un an ; créneaux de production réservés des années à l'avance",
+    "apres": "Prix des turbines en hausse de plus de 20 % en neuf mois (commandes d'équipements du T3 2026 contre celles du T4 2025) ; créneaux de production réservés des années à l'avance",
+    "source": "GE Vernova, conférence du 28 oct. 2026 (transcription de la société)"
+   },
+   {
+    "champ": "scen5 · Central",
+    "avant": "Bénéfice par action +20 % par an, multiple de 25 fois : autour de 1 632 $ dans 5 ans, soit environ 17 % par an dividende compris.",
+    "apres": "Bénéfice par action +20 % par an, multiple de 25 fois : autour de 1 632 $ dans 5 ans, soit environ 16 % par an dividende compris.",
+    "source": "recalcul par script : (cible / 785,17)^(1/5) − 1 + dividende 0,25 %"
+   },
+   {
+    "champ": "scen5 · Défavorable",
+    "avant": "Bénéfice par action +14 % par an, multiple de 20 fois : autour de 1 010 $ dans 5 ans, soit environ 7 % par an dividende compris.",
+    "apres": "Bénéfice par action +14 % par an, multiple de 20 fois : autour de 1 010 $ dans 5 ans, soit environ 5 % par an dividende compris.",
+    "source": "recalcul par script : (cible / 785,17)^(1/5) − 1 + dividende 0,25 %"
+   },
+   {
+    "champ": "calculs · Rendement attendu à 5 ans",
+    "avant": "environ 17 % par an",
+    "apres": "environ 16 % par an",
+    "source": "recalcul par script : 30 % × 22,6 + 50 % × 16,0 + 20 % × 5,4"
+   },
+   {
+    "champ": "calculs · Rentabilité des fonds propres",
+    "avant": "93 % (Yahoo, 12 derniers mois)",
+    "apres": "91 % (recalculé : 10 368 / 11 382 M$, non représentatif)",
+    "source": "GE Vernova, 10-Q du 3e trimestre 2026 ; résultat sur douze mois d'après les dépôts SEC (étage 1)"
+   },
+   {
+    "champ": "sources",
+    "avant": "Benzinga, Motley Fool, Utility Dive",
+    "apres": "GE Vernova : conférence du T3 2026 (28 oct. 2026, transcription publiée par la société) et 10-Q du 3e trimestre 2026 (SEC) ; Benzinga, Utility Dive",
+    "source": "source interdite (Motley Fool) retirée ; chiffres relus dans le communiqué, la transcription et le 10-Q"
+   }
+  ],
+  "note": "Relus à la source (communiqué, 10-Q et conférence du 3e trimestre 2026) : ventes, commandes, carnet, GW, EBITDA ajusté, BPA, cash-flow libre, prévisions, rachats, Trench, et la trésorerie nette de 13,9 Md$ (16 764 − 31 − 2 795 M$), alignée sur le relevé du 2026-12-07 dans la fiche comme dans analyses.json. Corrigés : hausse des prix des turbines redatée (neuf mois, pas un an), rendements à 5 ans des scénarios central et défavorable, source interdite retirée ; aucun multiple de tête ni note ne change. La capitalisation repose sur environ 269 M d'actions diluées ; la page de garde du 10-Q en donne 264,7 M (écart 1,6 %, sous la tolérance : VE/EBITDA 29,5 au lieu de 30,0). Non relus : comptes 2021-2025 de la série longue, objectifs des analystes (Yahoo)."
  }
 }
