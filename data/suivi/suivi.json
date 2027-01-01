@@ -1,5 +1,5 @@
 {
- "genere": "2027-01-01 05:12 UTC",
+ "genere": "2027-01-01 07:25 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1659,
@@ -4033,6 +4033,1120 @@
    ],
    "notes_sur_100": null,
    "limites": "Retard : 180 fiches antérieures au 2026-12-24 restent sans contrôle à la source (54 complètes) ; à 56 fiches nouvelles par intervalle de 4 jours, le retard ne se résorbe pas sans passage dédié. Documents lus par WebFetch (extraits) ; plusieurs pages refusées (omterra.com pour Siemens Energy, PDF Cision de Handelsbanken, rapport complet de Jyske Bank, présentation du 3e trimestre d'Erste, communiqué semestriel de M&S, 10-K 2025 de GE) : voir « non_relu » de chaque fiche. ENR.DE : chiffres 2026 recoupés par la presse seulement. Blocs FICHE du projet claude.ai réalignés pour les fiches corrigées sauf ABBN.SW, ENR.DE, ECG et MICC.AS (à faire) ; TER et OLED : note de contrôle ajoutée, lignes de calcul de l'ancien bloc non réécrites. PAGE.L : la société s'appelle désormais Michael Page plc ; nom à mettre à jour dans la file et l'étage 1 (data/queue.json garde « PageGroup »). SCYR.MC : classé construction alors que l'essentiel de l'EBITDA vient des concessions (reclassement à trancher). Mention « résident des Féroé » dans les champs dividende de SWED-A.ST et de six fiches plus anciennes, alors que l'hypothèse du dépôt est « résident fiscal français » : à trancher par Emile. Rappels toujours ouverts : passe santé du 2026-12-08 non contrôlée ; ORCL « à revoir » ; SIE.DE valorisation 62 contre 59 calculée ; corrections mineures du 2026-12-25 non réalignées dans le projet."
+  },
+  {
+   "date": "2027-01-01",
+   "fichier": "data/controles/2027-01-01.json",
+   "heure": "07:23 UTC (début) – en cours",
+   "perimetre": "Fiches écrites depuis le contrôle du 2026-12-29 : 41 fiches des nuits du 30 et du 31 décembre 2026 et du 1er janvier 2027 (6 analyses complètes : CVE, HLMA.L, EXO.AS, DIE.BR, BKE, NOKIA.HE ; 35 rapides ; les fiches de la nuit du 29 portent déjà un contrôle postérieur à leur écriture) + le retard (179 fiches du « reste » précédent). Contrôle en cours : ce fichier est mis à jour au fil du travail.",
+   "bilan": {},
+   "taux_erreur": null,
+   "fiches": [],
+   "recurrents": [],
+   "reste": [
+    {
+     "symbole": "ETN",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "GEV",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "LR.PA",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "NEX.PA",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "PRY.MI",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "SIE.DE",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "SU.PA",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "VRT",
+     "type": "complète",
+     "date": "2026-12-06"
+    },
+    {
+     "symbole": "AMKR",
+     "type": "complète",
+     "date": "2026-12-07"
+    },
+    {
+     "symbole": "AVGO",
+     "type": "complète",
+     "date": "2026-12-07"
+    },
+    {
+     "symbole": "TSM",
+     "type": "complète",
+     "date": "2026-12-07"
+    },
+    {
+     "symbole": "ISRG",
+     "type": "complète",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "ASML.AS",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "CENX",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "FG",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "GOOGL",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "HO.PA",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "INFQ",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "IONQ",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "QBTS",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "QNT",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "QUBT",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "REGN",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "RGTI",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "SBET",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "SNDK",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "WFC",
+     "type": "complète",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "AMT",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "BTC-EUR",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "CEG",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "ETH-EUR",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "MSTR",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "SOL-EUR",
+     "type": "complète",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "CMI",
+     "type": "complète",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "COR",
+     "type": "complète",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "IT",
+     "type": "complète",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "MFC",
+     "type": "complète",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "ALNY",
+     "type": "complète",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "INTU",
+     "type": "complète",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "FCFS",
+     "type": "complète",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "FTI",
+     "type": "complète",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "ICG.L",
+     "type": "complète",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "KALMAR.HE",
+     "type": "complète",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "III.L",
+     "type": "complète",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "VAIAS.HE",
+     "type": "complète",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "CTPNV.AS",
+     "type": "complète",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "RMV.L",
+     "type": "complète",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "IHP.L",
+     "type": "complète",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "KKR",
+     "type": "complète",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "BBOX.L",
+     "type": "complète",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "HLN.L",
+     "type": "complète",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "COL.MC",
+     "type": "complète",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "HACK.ST",
+     "type": "complète",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "IREN",
+     "type": "mise à jour",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "ABT",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "BDX",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "BSX",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "EL.PA",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "MDT",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "SHL.DE",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "SYK",
+     "type": "rapide",
+     "date": "2026-12-08"
+    },
+    {
+     "symbole": "6702.T",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "AMZN",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "AVA",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "GRMN",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "IBM",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "LMAT",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "VSNT",
+     "type": "rapide",
+     "date": "2026-12-12"
+    },
+    {
+     "symbole": "CPT",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "CRUS",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "HWM",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "NPB",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "OXY",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "RDDT",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "TGT",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "XZO",
+     "type": "rapide",
+     "date": "2026-12-13"
+    },
+    {
+     "symbole": "CTVA",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "CVNA",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "FTAI",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "GLP",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "HESM",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "NOC",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "PKE",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "RBLX",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "TECK",
+     "type": "rapide",
+     "date": "2026-12-14"
+    },
+    {
+     "symbole": "ALLFG.AS",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "BIIB",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "BITTI.HE",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "EMEIS.PA",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "ENT.L",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "MYCR.ST",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "MZTI",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "ODC",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "SPG",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "YUBICO.ST",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "ZEAL.CO",
+     "type": "rapide",
+     "date": "2026-12-15"
+    },
+    {
+     "symbole": "AAL.L",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "ALO.PA",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "AMBEA.ST",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "CNA.L",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "EPI-A.ST",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "GSK.L",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "MRL.MC",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "PSON.L",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "TYRES.HE",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "WTRG",
+     "type": "rapide",
+     "date": "2026-12-16"
+    },
+    {
+     "symbole": "BE",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "CVSG.L",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "ERO",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "HER.MI",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "JBSS",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "LITE",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "MGEE",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "PLX.PA",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "STOR-B.ST",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "SYENS.BR",
+     "type": "rapide",
+     "date": "2026-12-17"
+    },
+    {
+     "symbole": "ATEA.OL",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "BBVA.MC",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "CCC.L",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "ENG.MC",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "ENI.MI",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "IPS.PA",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "MING.OL",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "RATO-B.ST",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "SFER.MI",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "TEF.MC",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "UMI.BR",
+     "type": "rapide",
+     "date": "2026-12-18"
+    },
+    {
+     "symbole": "CRE.L",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "DEME.BR",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "DOCS.L",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "FORTUM.HE",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "MAU.PA",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "MRP",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "NK.PA",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "TIETO.HE",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "WALL-B.ST",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "WLY",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "WPP.L",
+     "type": "rapide",
+     "date": "2026-12-19"
+    },
+    {
+     "symbole": "CHTR",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "CRWD",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "DLN.L",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "DOM.ST",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "IIIN",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "IP.MI",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "LIGHT.AS",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "QQ.L",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "SAAB-B.ST",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "SHAW.L",
+     "type": "rapide",
+     "date": "2026-12-20"
+    },
+    {
+     "symbole": "ANTO.L",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "EL",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "EPRO-B.ST",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "FLOW.AS",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "HEIA.AS",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "HMSO.L",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "PUUILO.HE",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "SBNOR.OL",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "TDG",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "TRP",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "TWEKA.AS",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "WEIR.L",
+     "type": "rapide",
+     "date": "2026-12-21"
+    },
+    {
+     "symbole": "ELE.MC",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "EPR.OL",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "GLE.PA",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "RAT.L",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "SYSR.ST",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "TELIA.ST",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "TRE.MC",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "VIG.VI",
+     "type": "rapide",
+     "date": "2026-12-22"
+    },
+    {
+     "symbole": "AFRY.ST",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "BALL",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "CHEF",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "DNB.OL",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "GDWN.L",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "HUFV-A.ST",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "MF.PA",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "PLNW.PA",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "QLT.L",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "RLIA.MC",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "SVS.L",
+     "type": "rapide",
+     "date": "2026-12-23"
+    },
+    {
+     "symbole": "CVE",
+     "type": "complète",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "HLMA.L",
+     "type": "complète",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "EXO.AS",
+     "type": "complète",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "DIE.BR",
+     "type": "complète",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "BKE",
+     "type": "complète",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "NOKIA.HE",
+     "type": "complète",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "UNI.MC",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "ALMB.CO",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "BPT.L",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "ABN.AS",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "RBI.VI",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "SCR.PA",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "BURE.ST",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "BRG.OL",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "A2A.MI",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "HTWS.L",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "GMED",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "HG",
+     "type": "rapide",
+     "date": "2026-12-30"
+    },
+    {
+     "symbole": "ADEA",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "CARM.PA",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "DSCV.L",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "WBD.MI",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "FICO",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "SOBO",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "BELFA",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "DYVOX.ST",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "LRE.L",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "MONY.L",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "DRS",
+     "type": "rapide",
+     "date": "2026-12-31"
+    },
+    {
+     "symbole": "AKE.PA",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "CSV",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "SVT.L",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "AKSO.OL",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "DRI",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "FCT.MI",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "CRN.L",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "POST",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "BCPC",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "USNA",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "CLA-B.ST",
+     "type": "rapide",
+     "date": "2027-01-01"
+    },
+    {
+     "symbole": "BREE.L",
+     "type": "rapide",
+     "date": "2027-01-01"
+    }
+   ],
+   "notes_sur_100": null,
+   "limites": null
   }
  ],
  "statut_fiches": {
