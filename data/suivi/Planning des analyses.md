@@ -11,7 +11,7 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 Généré le 2027-01-01 01:30 UTC.
 
-**File** : 1333 à faire · 6 en cours · 320 faites (file mise à jour le 2026-12-29).
+**File** : 1333 à faire · 5 en cours · 321 faites (file mise à jour le 2026-12-29).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
@@ -20,7 +20,6 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - CARRIAGE SERVICES INC (CSV) — rapide, commencée 2027-01-01T01:20Z
 - AKER SOLUTIONS ASA (AKSO.OL) — rapide, commencée 2027-01-01T01:20Z
 - FINCANTIERI S.P.A. (FCT.MI) — rapide, commencée 2027-01-01T01:20Z
-- ARKEMA (AKE.PA) — rapide, commencée 2027-01-01T01:20Z
 - SEVERN TRENT PLC (SVT.L) — rapide, commencée 2027-01-01T01:20Z
 - DARDEN RESTAURANTS INC (DRI) — rapide, commencée 2027-01-01T01:20Z
 
