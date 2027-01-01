@@ -5,7 +5,7 @@
  "cur": "DKK",
  "cours": 19.17,
  "verdict": "attendre — assureur dommages danois redressé par l'intégration de Codan (ratio combiné de 83,7 % en 2025 contre 87,0 % en 2024, 618 M DKK de synergies réalisées) et très distributeur (≈ 7,5 % de la capitalisation rendus en 2026, dividende et rachats), mais une provision de 700 M DKK sur les accidents du travail (arrêt de la Cour suprême, 2026-04-28) a rappelé le risque des branches longues, et le titre est à son plus haut (19,17 DKK) : 18,7 fois le bénéfice 2026 hors provision (estimation à nous), 26 fois le bénéfice comptable de douze mois, 2,2 fois l'actif net et 9 fois l'actif net tangible",
- "eliminatoires": "Aucun critère déclenché. Solvabilité II de 193 % fin 2025 (après distribution) et 202 % au 2026-03-31, cible 180 % ; dette subordonnée de 897 M DKK (échéance 2031) et Tier 1 de 397 M DKK : pas de refinancement en jeu à 24 mois. Comptes certifiés par EY (2026-02-26). Provision exceptionnelle de 700 M DKK au T2 2026 après un arrêt de la Cour suprême sur les accidents du travail : événement juridique, pas une anomalie comptable, mais il montre que les réserves des branches longues peuvent bouger. Actionnaire de référence : Alm. Brand Foreningen 1792 (47,3 % hors actions propres), pas majoritaire.",
+ "eliminatoires": "Aucun critère déclenché. Solvabilité II de 193 % fin 2025 (après distribution) et 202 % au 2026-03-31, cible 180 % ; dette subordonnée de 897 M DKK fin 2025, refinancée en juin 2026 par 900 M DKK de titres Tier 2 (échéance 2056, premier remboursement possible en juin 2031 ; anciens titres rachetés pour 534 M puis remboursés le 2026-10-14) et Tier 1 de 397 M DKK : pas de refinancement en jeu à 24 mois. Comptes certifiés par EY (2026-02-26). Provision exceptionnelle de 700 M DKK au T2 2026 après un arrêt de la Cour suprême sur les accidents du travail : événement juridique, pas une anomalie comptable, mais il montre que les réserves des branches longues peuvent bouger. Actionnaire de référence : Alm. Brand Foreningen 1792 (47,3 % hors actions propres), pas majoritaire.",
  "structurel": "Structurel et favorable : l'intégration de Codan (achetée en 2022) a fait baisser le ratio combiné de 87,0 % (2024) à 83,7 % (2025) et le taux de frais à 16 % ; synergies de 618 M DKK réalisées. Passager mais révélateur : la provision de 700 M DKK du T2 2026 (accidents du travail) fait tomber le bénéfice 2026 ; hors provision, le ratio combiné des neuf mois est de 78,9 %. Le T3 2026 (75,3 %) est flatté par des sinistres graves et climatiques faibles (2,4 % et 2,0 % des revenus) et 124 M DKK de reprises de réserves.",
  "these": "Assureur dommages purement danois (particuliers et entreprises), devenu l'un des grands du marché avec Codan, qui tire désormais des marges proches de celles de Tryg et Sampo et rend l'essentiel de son bénéfice (au moins 80 % visés, rachats en plus). Le marché a déjà payé ce redressement : au plus haut, 18,7 fois le bénéfice 2026 hors provision et 9 fois l'actif net tangible. Le rendement attendu repose sur les objectifs 2028 (résultat de souscription de 2 350 M DKK, ratio combiné hors reprises de 82, BPA +10 %/an) et sur la distribution ; la provision de 2026 rappelle que les accidents du travail peuvent encore surprendre.",
  "histoire": "Alm. Brand fondée en 1792, Codan en 1916 (rapport annuel 2025). Rachat de l'activité danoise de Codan Forsikring à Intact et Tryg pour 12,6 Md DKK, finalisé le 2022-05-02 (Insurance Journal), financé notamment par une augmentation de capital avec droits d'environ 12,7 Md DKK (GlobalCapital), d'où le nombre d'actions élevé (≈ 1,4 Md). Cession de l'activité Energy & Marine finalisée au T1 2025 (activité abandonnée, 181 M DKK en 2025). Annulation de 48 M d'actions le 2026-06-18 (capital ramené à 1 405 M DKK). Plus grand actionnaire : Alm. Brand Foreningen 1792 (47,3 %).",
@@ -65,7 +65,7 @@
    "conf": "moyenne",
    "pour": [
     "Solvabilité II de 193 % fin 2025 après distribution et 202 % au 2026-03-31, au-dessus de la cible de 180 % ; modèle interne partiel élargi (exigence réduite)",
-    "Dette subordonnée de 897 M DKK (1 295 M en 2024), échéance 2031, et Tier 1 de 397 M DKK : levier faible",
+    "Dette subordonnée de 897 M DKK fin 2025 (1 295 M en 2024), refinancée en juin 2026 par 900 M DKK de Tier 2 (échéance 2056, premier remboursement possible en 2031), et Tier 1 de 397 M DKK : levier faible",
     "Comptes certifiés par EY ; 59,6 M d'actions propres au 2026-12-22, annulations régulières (48 M le 2026-06-18)"
    ],
    "contre": [
@@ -231,8 +231,16 @@
    "t": "Annulation de 48 M d'actions propres : capital ramené à 1 405 M DKK."
   },
   {
+   "d": "2026-06-16",
+   "t": "Placement de 900 M DKK de titres Tier 2 (CIBOR 3 mois + 140 points, échéance 2056, premier remboursement possible en juin 2031) et rachat de 534 M DKK des titres de 2021 (2026-06-17) ; le solde de 366 M DKK est remboursé le 2026-10-14 (avis du 2026-09-01)."
+  },
+  {
    "d": "2026-07-16",
    "t": "T2 2026 : ratio combiné 101,7 % (78,4 % hors provision), résultat de souscription −52 M DKK (648 M hors provision) ; objectif relevé à 1,2-1,4 Md DKK."
+  },
+  {
+   "d": "2026-08-25",
+   "t": "Direction élargie et réorganisée en cinq pôles ; Iason H. Johannessen (ex-Gjensidige Danemark) nommé directeur financier à compter du 2026-12-01."
   },
   {
    "d": "2026-10-05",
@@ -249,16 +257,20 @@
  ],
  "dates": [
   {
-   "d": "2027-01",
-   "t": "Objectifs 2027 et proposition de distribution (en 2026 : le 2026-01-21 ; date à confirmer)"
+   "d": "2027-01-28",
+   "t": "Rapport du T4 2026 (calendrier financier publié le 2026-09-03) ; objectifs 2027 et proposition de distribution attendus autour de cette date"
   },
   {
-   "d": "2027-01/02",
-   "t": "Résultats 2026 (en 2026 : le 2026-01-29 ; date à confirmer au calendrier financier)"
+   "d": "2027-02-25",
+   "t": "Rapport annuel 2026"
   },
   {
    "d": "2027-02-28",
    "t": "Fin au plus tard du programme de rachat de 593 M DKK"
+  },
+  {
+   "d": "2027-04-20",
+   "t": "Assemblée générale (T1 2027 le 2027-04-15)"
   },
   {
    "d": "2028",
@@ -318,6 +330,7 @@
   "Alm. Brand, rapport du T2 2026 (2026-07-16, inderes.dk)",
   "Alm. Brand, relèvement des objectifs 2026 (2026-10-05, inderes.dk)",
   "Alm. Brand, rapport du T3 2026 (2026-10-28, globenewswire.com et view.news.eu.nasdaq.com)",
+  "Alm. Brand, placement de titres Tier 2 (2026-06-16), résultat de l'offre de rachat (2026-06-17), avis de remboursement (2026-09-01), nomination du directeur financier (2026-08-25), calendrier financier 2027 (2026-09-03) : inderes.dk",
   "Quartr, résumés des T2 et T3 2026 (source secondaire, bénéfice des neuf mois)",
   "Insurance Journal, vente de Codan Danemark à Alm. Brand (2022-05-02) ; GlobalCapital, augmentation de capital de 12,7 Md DKK (titre consulté)",
   "Étage 1 Europe (ESEF), data/fundamentals/eu.json et data/sectors.json ; cours de l'étage 1 (2026-12-29)"
@@ -331,5 +344,24 @@
   "p": 40,
   "v": 50,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "corrigé",
+  "ecarts": [
+   {
+    "champ": "eliminatoires, pilier 09 (dette subordonnée)",
+    "avant": "897 M DKK (échéance 2031)",
+    "apres": "897 M DKK fin 2025, refinancée en juin 2026 par 900 M DKK de Tier 2 à échéance 2056 (premier remboursement possible en juin 2031) ; anciens titres remboursés le 2026-10-14",
+    "source": "Annonces Alm. Brand des 2026-06-16, 2026-06-17 et 2026-09-01 (inderes.dk)"
+   },
+   {
+    "champ": "faits, dates",
+    "avant": "nomination du directeur financier absente ; résultats 2026 « date à confirmer »",
+    "apres": "directeur financier nommé le 2026-08-25 (prise de fonctions 2026-12-01) ; T4 2026 le 2027-01-28, rapport annuel le 2027-02-25, assemblée le 2027-04-20",
+    "source": "Annonces Alm. Brand des 2026-08-25 et 2026-09-03 (inderes.dk)"
+   }
+  ],
+  "note": "Relus au rapport annuel 2025 : revenus 11 790 M DKK, résultat de souscription 1 913 M, ratio combiné 83,7 %, bénéfice 1 353 M (1 172 + 181), fonds propres 12 368 M dont Tier 1, 1 453 M d'actions fin 2025, 47,3 % pour Foreningen ; T3 2026 et actions propres (59 579 476 au 2026-12-22, 4,24 %) relus aux annonces ; calculs refaits, conformes. Corrigé : la dette subordonnée a été refinancée en juin 2026 (nouvelle échéance 2056) ; directeur financier et calendrier 2027 ajoutés. Non relus : bénéfice des neuf mois 2026 (653 M DKK, résumé Quartr) et incorporels (9 181 M)."
  }
 }
