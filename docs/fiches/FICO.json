@@ -299,7 +299,7 @@
   },
   {
    "d": "2026-09-04",
-   "t": "La veille, Bill Pulte (FHFA) ordonne à Fannie Mae et Freddie Mac d'acheter les prêts notés VantageScore de tous les prêteurs : −16,7 % à la clôture (932,26 $ ; Motley Fool)."
+   "t": "La veille, Bill Pulte (FHFA) ordonne à Fannie Mae et Freddie Mac d'acheter les prêts notés VantageScore de tous les prêteurs : −16,7 % à la clôture (932,26 $ contre 1 118,93 $ la veille ; clôtures Yahoo, docs/charts/FICO.json)."
   },
   {
    "d": "2026-09-09",
@@ -312,6 +312,10 @@
   {
    "d": "2026-10-01",
    "t": "Bloomberg rapporte un projet de bi-merge (deux agences au lieu de trois) ; VantageScore à 5,5 % des originations des agences en septembre (KBW, HousingWire)."
+  },
+  {
+   "d": "2026-10-01",
+   "t": "Plan de réduction d'environ 15 % des postes (8-K du 2026-10-06) : ≈ 27 M$ de charges au T4 de l'exercice 2026, achèvement visé au T3 de l'exercice 2027."
   },
   {
    "d": "2026-10-26",
@@ -403,20 +407,24 @@
   "Prix du programme de licence directe (4,95 $ par score et 33 $ par prêt financé selon la presse de 2025 : non relu au communiqué)",
   "Décision effective sur le bi-merge et mesures annoncées par la FHFA après le 2026-10-26",
   "Cause de la baisse de 17 % du 2026-07-30",
-  "Réduction d'effectifs de 15 % (US News, 2026-10-06) contre 3 747 salariés au 2026-09-30",
+  "Effectif après la réduction d'environ 15 % des postes (8-K du 2026-10-06, rubrique 2.05 : plan décidé le 2026-10-01, ≈ 27 M$ de charges, achèvement visé au T3 de l'exercice 2027) contre 3 747 salariés au 2026-09-30",
   "Écart entre la dette de l'étage 1 (4 937 M$) et le bilan (5 259 M$)",
   "Dates de l'histoire (création, nom, siège) au 10-K",
   "ISIN",
   "Disponibilité Trade Republic",
-  "Date des résultats du T1 2027"
+  "Date des résultats du T1 2027",
+  "Part hypothécaire (58 % du CA Scores, 67 % du B2B au T4) et autres propos de la conférence du 2026-11-04 : à relire dans une source admise (le communiqué 8-K ne donne aucune part)",
+  "Nombre d'actions de la page de garde du 10-K (21 380 929) : non relu au contrôle du 2027-01-01 ; moyenne diluée du T4 : 21,559 M",
+  "Plus-value d'environ 48 M$ sur la cession d'une participation au T4 2026 (presse, PYMNTS du 2026-11-11) : part non récurrente du résultat net de 835 M$, à relire au 10-K",
+  "Plus haut de 52 semaines : 1 745,75 $ dans la fiche, 1 690,62 $ en clôture selon l'étage 1"
  ],
  "sources": [
   "FICO, communiqué T4 et exercice 2026 (8-K du 2026-11-04, sec.gov/Archives/edgar/data/0000814547/000081454726000037/exhibit991erq42026.htm)",
   "FICO, rapport annuel 10-K exercice clos le 2026-09-30 (sec.gov/Archives/edgar/data/0000814547/000081454726000042/fico-20260930.htm)",
   "FICO, communiqué T3 2026 (Business Wire, 2026-07-29)",
-  "Transcription de la conférence du T4 2026 (fool.com, 2026-11-05)",
+  "Propos de la direction à la conférence du T4 2026 (2026-11-04) : lus dans une transcription de tiers, non relus à une source admise (hypothécaire = 58 % du CA Scores et 67 % du B2B au T4, originations auto +11 % et cartes +12 %, levier 3,29, rachats à 1 204 $ en moyenne, absence de perte de volume)",
   "FHFA, communiqué du 2026-11-24 (approbation de FICO 10T et calendrier) ; MPA Mag (2026-11-24)",
-  "Forbes (2026-09-29) ; Barron's (2026-03-11) ; Bloomberg (2026-04-22, 2026-10-01) ; HousingWire (2026-10-01) ; Yahoo Finance (2026-10-26) ; National Mortgage News (2026-10-27) ; Motley Fool (2026-09-04)",
+  "Forbes (2026-09-29) ; Barron's (2026-03-11) ; Bloomberg (2026-04-22, 2026-10-01) ; HousingWire (2026-10-01) ; Yahoo Finance (2026-10-26) ; National Mortgage News (2026-10-27)",
   "Couche sectorielle methode/secteurs/logiciels-ia.md (projet claude.ai) ; étage 1 États-Unis (SEC), data/sectors.json (maillon logiciels), data/market.json et docs/charts/FICO.json (cours)"
  ],
  "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (3,5×12 + 3×16 + 3,5×16 + 2,5×12) / 56 = 63 ; potentiel = 20 × 2 = 40 ; valorisation = 20 × 3 = 60. Notes renormalisées sur les pondérations disponibles : NE se comparent PAS à celles d'une analyse complète. Couche sectorielle logiciels-ia (methode/secteurs/logiciels-ia.md) appliquée au maillon des éditeurs : ARR, rétention nette, règle de 40, cash-flow libre après rémunération en actions, VE / CA ; complétée pour un fournisseur de scores : part hypothécaire, prix unitaire, poids des agences de crédit comme distributeurs. Exercice clos le 30 septembre : l'exercice 2026 sert de douze derniers mois. Scénarios et choc hypothécaire : hypothèses à nous. Analyse, pas une recommandation.",
@@ -428,5 +436,42 @@
   "p": 40,
   "v": 60,
   "conf": "moyenne"
+ },
+ "controle": {
+  "date": "2027-01-01",
+  "statut": "à revoir",
+  "ecarts": [
+   {
+    "champ": "faits 2026-09-04",
+    "avant": "(932,26 $ ; Motley Fool)",
+    "apres": "(932,26 $ contre 1 118,93 $ la veille ; clôtures Yahoo, docs/charts/FICO.json)",
+    "source": "docs/charts/FICO.json (clôtures du 2026-09-03 et du 2026-09-04)"
+   },
+   {
+    "champ": "sources",
+    "avant": "Transcription de la conférence du T4 2026 (fool.com, 2026-11-05)",
+    "apres": "Propos de la direction à la conférence du T4 2026 (2026-11-04) : lus dans une transcription de tiers, non relus à une source admise (hypothécaire = 58 % du CA Scores et 67 % du B2B au T4, originations auto +11 % et cartes +12 %, levier 3,29, rachats à 1 204 $ en moyenne, absence de perte de volume)",
+    "source": "contrôle 2027-01-01 : site de promotion retiré"
+   },
+   {
+    "champ": "sources (presse)",
+    "avant": " ; Motley Fool (2026-09-04)",
+    "apres": "",
+    "source": "contrôle 2027-01-01 : site de promotion retiré"
+   },
+   {
+    "champ": "averifier",
+    "avant": "Réduction d'effectifs de 15 % (US News, 2026-10-06) contre 3 747 salariés au 2026-09-30",
+    "apres": "Effectif après la réduction d'environ 15 % des postes (8-K du 2026-10-06, rubrique 2.05 : plan décidé le 2026-10-01, ≈ 27 M$ de charges, achèvement visé au T3 de l'exercice 2027) contre 3 747 salariés au 2026-09-30",
+    "source": "FICO, 8-K du 2026-10-06 (sec.gov/Archives/edgar/data/814547/000119312526415732/d127042d8k.htm)"
+   },
+   {
+    "champ": "faits",
+    "avant": "(absent)",
+    "apres": "ajout du plan de réduction de 15 % des postes (2026-10-01)",
+    "source": "FICO, 8-K du 2026-10-06"
+   }
+  ],
+  "note": "Relu au communiqué 8-K du 2026-11-04 (sec.gov) : chiffre d'affaires, Scores, résultat d'exploitation, résultat net, BPA, cash-flow libre, dette, trésorerie, fonds propres, rachats, ARR : tous exacts ; calculs refaits par script : conformes ; plan de réduction d'effectifs confirmé au 8-K du 2026-10-06. Sources Motley Fool retirées. À revoir : la part hypothécaire de 58 % du CA Scores, chiffre central du verdict, ne repose que sur une transcription fool.com (absente du communiqué) ; page de garde du 10-K (nombre d'actions) non relue."
  }
 }
