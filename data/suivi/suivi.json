@@ -1,20 +1,14 @@
 {
- "genere": "2027-01-01 05:10 UTC",
+ "genere": "2027-01-01 05:11 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1659,
   "todo": 1326,
-  "en_cours": 2,
-  "fait": 331,
+  "en_cours": 1,
+  "fait": 332,
   "maj_file": "2026-12-29"
  },
  "en_cours": [
-  {
-   "symbol": "CLA-B.ST",
-   "name": "Cloetta AB",
-   "type": "rapide",
-   "started": "2027-01-01T04:55:00Z"
-  },
   {
    "symbol": "BREE.L",
    "name": "BREEDON GROUP PLC",
@@ -941,11 +935,11 @@
  },
  "realise": {
   "complete": 51,
-  "rapide": 280
+  "rapide": 281
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.7
+  "rapide": 11.9
  },
  "projection_objectif": {
   "complete": "atteint",
@@ -1116,14 +1110,14 @@
   {
    "date": "2027-01-01",
    "complete": 2,
-   "rapide": 10,
+   "rapide": 11,
    "cumul_complete": 51,
-   "cumul_rapide": 280
+   "cumul_rapide": 281
   }
  ],
  "secteurs": {
   "alimentation": {
-   "fait": 12,
+   "fait": 13,
    "todo": 72,
    "complete_fait": 1
   },
@@ -4049,7 +4043,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 218,
+  "pas encore contrôlée": 219,
   "ok": 48,
   "corrigé": 65,
   "à revoir": 1
@@ -5104,6 +5098,11 @@
    "symbole": "BKE",
    "date": "2027-01-01",
    "type": "complète"
+  },
+  {
+   "symbole": "CLA-B.ST",
+   "date": "2027-01-01",
+   "type": "rapide"
   },
   {
    "symbole": "CRN.L",
