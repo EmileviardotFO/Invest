@@ -4,17 +4,11 @@
  "file": {
   "total": 1661,
   "todo": 1314,
-  "en_cours": 5,
-  "fait": 342,
+  "en_cours": 4,
+  "fait": 343,
   "maj_file": "2027-01-01"
  },
  "en_cours": [
-  {
-   "symbol": "BNJ.AS",
-   "name": "Banijay Group N.V.",
-   "type": "rapide",
-   "started": "2027-01-02T04:55:00Z"
-  },
   {
    "symbol": "HAVAS.AS",
    "name": "Havas N.V.",
@@ -959,11 +953,11 @@
  },
  "realise": {
   "complete": 53,
-  "rapide": 289
+  "rapide": 290
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.3
+  "rapide": 11.4
  },
  "projection_objectif": {
   "complete": "atteint",
@@ -1141,9 +1135,9 @@
   {
    "date": "2027-01-02",
    "complete": 2,
-   "rapide": 7,
+   "rapide": 8,
    "cumul_complete": 53,
-   "cumul_rapide": 289
+   "cumul_rapide": 290
   }
  ],
  "secteurs": {
@@ -1208,7 +1202,7 @@
    "complete_fait": 6
   },
   "telecoms-medias": {
-   "fait": 16,
+   "fait": 17,
    "todo": 58,
    "complete_fait": 1
   }
@@ -5309,7 +5303,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 183,
+  "pas encore contrôlée": 184,
   "ok": 62,
   "corrigé": 91,
   "à revoir": 6
@@ -6199,6 +6193,11 @@
    "symbole": "AWR",
    "date": "2027-01-02",
    "type": "complète"
+  },
+  {
+   "symbole": "BNJ.AS",
+   "date": "2027-01-02",
+   "type": "rapide"
   },
   {
    "symbole": "DNO.OL",
