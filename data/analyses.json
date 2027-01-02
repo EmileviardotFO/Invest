@@ -13455,6 +13455,46 @@
      "15": 3
     }
    }
+  ],
+  "EVN.VI": [
+   {
+    "tk": "EVN.VI",
+    "d": "2027-01-02",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 01 h 13",
+    "type": "rapide",
+    "cours": 28.05,
+    "verdict": "à surveiller — énergéticien de Basse-Autriche dont environ les deux tiers de l'EBITDA viennent de réseaux régulés (Basse-Autriche, Bulgarie, Macédoine du Nord), bilan solide (dette nette 1,3 fois l'EBITDA, notes A1 / A+), payé 10,7 fois le bénéfice 2025/26 et 13,3 fois l'EBIT, contre 19,1 et 16,9 en médiane du maillon. La participation de 12,63 % dans Verbund vaut à elle seule environ 2 958 M€, soit 59 % de la capitalisation : hors Verbund, le reste du groupe se paie environ 6,9 fois l'EBIT. Mais le bénéfice 2026/27 est annoncé en baisse (360 à 420 M€ contre 468,4 M€), les tarifs de réseau baissent en 2027, l'investissement d'environ 1 Md€ par an absorbe tout le cash-flow et le flottant n'est que de 19,7 %. Décote réelle mais durable tant que l'actionnariat public bloque toute valorisation de Verbund ; à revoir au premier trimestre 2026/27 (fin février 2027).",
+    "n": {
+     "q": 74,
+     "p": 60,
+     "v": 80,
+     "conf": "moyenne",
+     "per": 10.7,
+     "per_base": "BPA publié 2025/26 (2,63 €, exercice clos le 2026-09-30) ; 6,2 hors participation Verbund ; 12,8 sur le milieu de la prévision 2026/27 (390 M€)",
+     "ev": 13.3,
+     "evk": "EBIT 2025/26 (458,3 M€), dette nette publiée 1 098,0 M€ au 2026-09-30 ; 6,9 hors participation Verbund (≈ 2 958 M€)",
+     "fcf": -1.4,
+     "cap": 5.0,
+     "cap_unit": "Md€",
+     "ev_ebitda": 7.0,
+     "nd_ebitda": 1.3,
+     "rdt": 3.4,
+     "regule": 67,
+     "verbund_pct_cap": 59,
+     "piege": false,
+     "petite": false
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 74, potentiel 60, valorisation 80, confiance moyenne. EVN (Vienne : EVN, Maria Enzersdorf), énergéticien de Basse-Autriche, contrôlé par le Land (51,0 %) avec Wiener Stadtwerke (28,4 %) ; flottant 19,7 %. Exercice clos le 30 septembre. 2025/26 (publié le 2026-12-17) : ventes 3 119,0 M€, EBITDA 871,0 M€ (−4,2 %), EBIT 458,3 M€, résultat net 468,4 M€ (+7,3 %), BPA 2,63 €, flux d'exploitation 895,1 M€, investissements 963,6 M€, dette nette 1 098,0 M€ (1,3 fois l'EBITDA), notes A1 / A+. Environ 67 % de l'EBITDA régulé (réseaux et Europe du Sud-Est). Prévision 2026/27 : 360 à 420 M€, hors arbitrage de Zagreb ; tarifs de réseau 2027 en baisse. Participation Verbund de 12,63 % ≈ 2 958 M€, 59 % de la capitalisation. Calculs : PER 10,7 (6,2 hors Verbund, 12,8 prévu), VE / EBIT 13,3 (6,9 hors Verbund), VE / EBITDA 7,0, cash-flow libre −1,4 % après investissements bruts (4,3 % sur le tableau de flux), dividende 0,95 € (3,4 %). Médiane du maillon : PER 19,1, VE / EBIT 16,9. Éligible au PEA. Verdict : à surveiller.",
+    "pil": {
+     "02": 4,
+     "04": 3,
+     "05": 4,
+     "09": 4,
+     "14": 4,
+     "15": 3
+    }
+   }
   ]
  }
 }

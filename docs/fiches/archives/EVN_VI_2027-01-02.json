@@ -1,0 +1,317 @@
+{
+ "tk": "EVN.VI",
+ "name": "EVN AG",
+ "place": "Bourse de Vienne (Wiener Börse)",
+ "cur": "EUR",
+ "date": "2027-01-02",
+ "type": "rapide",
+ "cours": 28.05,
+ "verdict": "à surveiller — énergéticien de Basse-Autriche dont environ les deux tiers de l'EBITDA viennent de réseaux régulés (Basse-Autriche, Bulgarie, Macédoine du Nord), bilan solide (dette nette 1,3 fois l'EBITDA, notes A1 / A+), payé 10,7 fois le bénéfice 2025/26 et 13,3 fois l'EBIT, contre 19,1 et 16,9 en médiane du maillon. La participation de 12,63 % dans Verbund vaut à elle seule environ 2 958 M€, soit 59 % de la capitalisation : hors Verbund, le reste du groupe se paie environ 6,9 fois l'EBIT. Mais le bénéfice 2026/27 est annoncé en baisse (360 à 420 M€ contre 468,4 M€), les tarifs de réseau baissent en 2027, l'investissement d'environ 1 Md€ par an absorbe tout le cash-flow et le flottant n'est que de 19,7 %. Décote réelle mais durable tant que l'actionnariat public bloque toute valorisation de Verbund ; à revoir au premier trimestre 2026/27 (fin février 2027).",
+ "notes": {
+  "q": 74,
+  "p": 60,
+  "v": 80,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère déclenché. Refinancement : dette nette 1,3 fois l'EBITDA, notes A1 (Moody's) et A+ (Scope), stables ; échéancier non relevé. Comptes : opinion de l'auditeur et son nom non relevés (à vérifier). Gouvernance : actionnaire de contrôle public (Land de Basse-Autriche, 51,0 %, via NÖ Landes-Beteiligungsholding), Wiener Stadtwerke 28,4 %, flottant 19,7 % (rapport semestriel 2025/26) : risque d'arbitrages politiques (tarif social, prix réglementés) mais pas de gouvernance défaillante. Pas de menace existentielle.",
+ "structurel": "Mixte. Passager : la baisse prévue du bénéfice 2026/27 (réseaux et énergie) et l'incertitude de l'arbitrage de Zagreb. Structurel : un cash-flow libre absorbé par un investissement d'environ 1 Md€ par an, rémunéré au rythme fixé par les régulateurs, et une décote de la participation Verbund qui tient à l'actionnariat public.",
+ "these": "EVN est un réseau régulé bien noté, adossé à une participation Verbund qui vaut plus de la moitié de la capitalisation : hors Verbund, le reste se paie moins de 7 fois l'EBIT. La décote ne se refermera que si Verbund monte, si la croissance de la base d'actifs se voit dans le bénéfice après 2026/27, ou si l'arbitrage de Zagreb paie.",
+ "histoire": "Groupe énergétique de Basse-Autriche, siège à Maria Enzersdorf. Réseaux d'électricité, de gaz et de chaleur, production (éolien, solaire, hydraulique, thermique), eau potable en Basse-Autriche ; distribution d'électricité et de chaleur en Bulgarie et en Macédoine du Nord. Activité internationale de projets d'eau et d'assainissement cédée à STRABAG (présentée en activités abandonnées en 2025/26) ; projets de Zagreb (ZOV, mis en équivalence) restés au groupe, concession résiliée par la ville en août 2024, arbitrage en cours sur l'indemnité. Date de création et historique détaillé : à vérifier dans les documents de la société.",
+ "acces": "Bourse de Vienne (EVN), en euros ; ISIN AT0000741053 (à vérifier). Siège en Autriche (UE) : éligible au PEA. Disponibilité Trade Republic : à vérifier. Retenue à la source autrichienne de 27,5 %, ramenée à 15 % par la convention franco-autrichienne (remboursement de l'excédent à demander). Faible liquidité (échanges moyens ≈ 1,5 M$ par jour, étage 1).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Gestionnaire quasi exclusif des réseaux d'électricité et de gaz de Basse-Autriche (Netz Niederösterreich), maillon impossible à contourner ; réseaux d'électricité et de chaleur en Bulgarie et Macédoine du Nord (rapport semestriel 2025/26)",
+    "Segment Réseaux : 264,7 M€ d'EBITDA au 1er semestre 2025/26 sur 553,3 M€ (47,8 %), Europe du Sud-Est 103,7 M€ (18,7 %) (rapport semestriel 2025/26, evn.at)",
+    "Plan d'environ 1 Md€ d'investissements par an jusqu'en 2030, aux quatre cinquièmes en Basse-Autriche, et objectif d'EBITDA de 1,2 Md€ en 2030 dont ~560 M€ réseaux (communiqué du 2026-12-17, présentation des résultats)"
+   ],
+   "contre": [
+    "Activité régionale, sans expansion possible hors de ses zones de concession",
+    "Production propre limitée (2 826 GWh en 2025/26, 1 044 MW renouvelables installés) : EVN revend surtout de l'énergie achetée (achats d'énergie 1 552,3 M€ pour 3 119,0 M€ de ventes)",
+    "Europe du Sud-Est exposée aux décisions politiques sur les prix réglementés"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Monopoles naturels régulés : pas de concurrence sur les réseaux",
+    "Participations mises en équivalence de qualité (RAG via RBG à 50,03 %, EVN KG, Verbund Innkraftwerke 13 %) : 131,4 M€ de résultat en 2025/26 (communiqué du 2026-12-17 ; comptes 2024/25)",
+    "Notes de crédit A1 (Moody's) et A+ (Scope), stables : coût de la dette bas (rapport semestriel 2025/26)"
+   ],
+   "contre": [
+    "Rendement des réseaux fixé par le régulateur (E-Control en Autriche) : pas de pouvoir de prix ; tarifs d'électricité de Basse-Autriche en baisse de 12 % en 2027 (projet E-Control, ORF, 2026-10-29)",
+    "Rentabilité des capitaux de 5,2 % (étage 1, exercice 2025/26) contre 6,7 % en médiane du maillon",
+    "Tarif social obligatoire qui a pesé sur EVN KG (rapport semestriel 2025/26)"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Environ deux tiers de l'EBITDA régulé ou quasi régulé (réseaux + Europe du Sud-Est : 66,6 % au 1er semestre 2025/26 ; 800 sur 1 200 M€ dans l'objectif 2030)",
+    "Base d'actifs qui grossit avec l'investissement (963,6 M€ en 2025/26, record, 87,7 % conformes à la taxonomie européenne)",
+    "Dividende de la participation Verbund : 138,2 M€ encaissés en 2025/26 (3,15 € par action Verbund)"
+   ],
+   "contre": [
+    "Base d'actifs régulés et rendement autorisé non publiés dans les documents lus (null)",
+    "Énergie et production volatiles : EBITDA 2025/26 en baisse de 4,2 % (871,0 M€), production thermique −26,4 %",
+    "Bénéfice 2026/27 annoncé entre 360 et 420 M€ (−10 % à −23 %), réseaux attendus en baisse ; arbitrage de Zagreb non inclus"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Dette nette publiée 1 098,0 M€ au 2026-09-30 (1 155,9 M€ un an plus tôt), soit 1,26 fois l'EBITDA",
+    "Ratio de fonds propres 62,2 % et endettement net sur fonds propres 15,7 % au 2026-03-31 ; notes A1 / A+",
+    "Participation Verbund (environ 2 958 M€ au cours du 2026-12-30) non comptée dans la dette nette : réserve de valeur considérable"
+   ],
+   "contre": [
+    "Cash-flow libre négatif après investissements bruts : 895,1 − 963,6 = −68,5 M€ en 2025/26 ; 216,7 M€ sur le tableau de flux (investissements nets de cessions et subventions)",
+    "Conversion du bénéfice faible : une part du résultat vient des sociétés mises en équivalence et du dividende Verbund",
+    "Composition exacte de la dette nette (provisions pour personnel, loyers) et nom de l'auditeur non relevés"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 10,7 sur le BPA 2025/26 (2,63 €) contre 19,1 en médiane du maillon ; 12,8 sur le milieu de la prévision 2026/27",
+    "VE / EBIT 13,3 et VE / EBITDA 7,0 contre 16,9 et 9,8 en médiane ; hors Verbund, 6,9 et 3,6",
+    "Dividende de 0,95 € (3,4 %), objectif d'au moins 1,10 € en 2029/30"
+   ],
+   "contre": [
+    "Rendement du cash-flow libre négatif (−1,4 %) sur les investissements bruts, contre 2,3 % en médiane",
+    "Bénéfice en baisse l'an prochain : le PER monte à 13,9 dans le bas de la prévision",
+    "Décote Verbund historique et durable (actionnariat public à 79,4 %, flottant de 19,7 %, faible liquidité)"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Décote de la participation Verbund qui se réduirait avec un cours Verbund en hausse",
+    "Arbitrage de Zagreb qui peut être favorable",
+    "Base d'actifs en croissance et dividende en hausse programmée"
+   ],
+   "contre": [
+    "Bénéfice 2026/27 en baisse",
+    "Tarifs de réseau en baisse en 2027",
+    "Cours Verbund (prix de l'électricité) qui pèse directement sur la valeur"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "28,05 €",
+   "Clôture du 2026-12-30 (pipeline, étage 1). Plus haut sur 52 semaines 31,6 € (−11,2 %)."
+  ],
+  [
+   "Actions",
+   "178,3 M",
+   "178 306 081 actions en circulation hors 1 572 321 actions propres au 2026-03-31 (rapport semestriel 2025/26) ; cohérent avec 468,4 M€ / 2,63 € = 178,1 M."
+  ],
+  [
+   "Capitalisation",
+   "5 001 M€",
+   "28,05 × 178,306 M."
+  ],
+  [
+   "Dette nette",
+   "1 098,0 M€",
+   "Publiée au 2026-09-30 (communiqué du 2026-12-17). Au 2026-03-31, dettes financières 1 214,7 M€ − titres 236,6 − trésorerie 125,0 = 853,1 M€ contre 1 094,8 publiés : l'écart (≈ 242 M€) vient vraisemblablement des provisions pour personnel, à vérifier. Loyers non isolés."
+  ],
+  [
+   "Valeur d'entreprise",
+   "6 099 M€",
+   "5 001 + 1 098."
+  ],
+  [
+   "Participation Verbund",
+   "≈ 2 958 M€",
+   "12,63 % de Verbund = 43,88 M d'actions (2 880,8 M€ / 65,65 € au 2026-03-31, rapport semestriel) × 67,40 € (clôture du 2026-12-30, étage 1) ; 59 % de la capitalisation. Fiscalité latente en cas de cession non prise en compte."
+  ],
+  [
+   "PER",
+   "10,7 publié ; 6,2 hors Verbund ; 12,8 prévu",
+   "28,05 / 2,63 € (BPA 2025/26). Hors Verbund : (5 001 − 2 958) / (468,4 − 138,2 de dividende Verbund) = 6,2. Prévu : 5 001 / 390 M€ (milieu de 360-420) = 12,8 (13,9 à 360, 11,9 à 420)."
+  ],
+  [
+   "VE / EBIT",
+   "13,3 ; 6,9 hors Verbund",
+   "6 099 / 458,3 M€ (EBIT 2025/26, qui comprend 131,4 M€ de mises en équivalence mais pas le dividende Verbund). Hors Verbund : (6 099 − 2 958) / 458,3."
+  ],
+  [
+   "VE / EBITDA",
+   "7,0 ; 3,6 hors Verbund",
+   "6 099 / 871,0 M€."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "−1,4 % (4,3 % sur le tableau de flux)",
+   "Flux d'exploitation 895,1 M€ − investissements 963,6 M€ = −68,5 M€ (exercice 2025/26) ; tableau de flux : 895,1 − 678,4 (flux d'investissement net) = 216,7 M€, soit 4,3 %."
+  ],
+  [
+   "Conversion cash (FCF / RN)",
+   "−15 % (46 % sur le tableau de flux)",
+   "−68,5 / 468,4 ; 216,7 / 468,4."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "1,26",
+   "1 098,0 / 871,0."
+  ],
+  [
+   "Dividende et rendement",
+   "0,95 € ; 3,4 %",
+   "0,93 € ordinaire + 0,02 € exceptionnel proposé au titre de 2025/26 ; 0,95 / 28,05 ; taux de distribution 36 % (0,95 / 2,63)."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 9,4 % (3,7 % sur le tableau de flux)",
+   "8 % − (−1,4 %) ; 8 % − 4,3 %. Chiffre peu parlant : le cash-flow libre est déprimé par un programme d'investissement régulé qui accroît la base d'actifs."
+  ],
+  [
+   "Part régulée de l'EBITDA",
+   "≈ 67 %",
+   "Réseaux 264,7 + Europe du Sud-Est 103,7 = 368,4 / 553,3 M€ au 1er semestre 2025/26 ; objectif 2030 : 800 / 1 200 M€."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Bénéfice 2026/27 en haut de fourchette (420 M€) ou arbitrage de Zagreb favorable, Verbund en hausse : environ 32 € (+14 %) plus 3,4 % de dividende."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Bénéfice vers 390 M€ (BPA ≈ 2,19 €), PER 13,5 : environ 29,5 € (+5 %) plus le dividende."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Bas de fourchette (360 M€), Verbund en baisse avec les prix de l'électricité, tarifs de réseau comprimés : environ 24 € (−14 %)."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Objectif d'EBITDA de 1,2 Md€ en 2030 atteint, dividende à 1,10 € et plus, décote Verbund réduite : environ 10 %/an dividende compris."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "Base d'actifs en croissance mais rendement régulé, bénéfice de 380 à 450 M€ : environ 6 %/an dividende compris."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Rendements régulés abaissés, dette qui monte avec l'investissement, Verbund en baisse : environ 0 %/an."
+  }
+ ],
+ "risques": [
+  "Rendements régulés et tarifs de réseau abaissés (baisse de 12 % des tarifs d'électricité de Basse-Autriche en 2027)",
+  "Cours de Verbund, donc prix de gros de l'électricité",
+  "Arbitrage de Zagreb (indemnité de résiliation de la concession ZOV)",
+  "Interventions politiques sur les prix (tarif social, Bulgarie, Macédoine du Nord)",
+  "Dette qui remonte avec 1 Md€ d'investissements par an",
+  "Faible flottant et faible liquidité"
+ ],
+ "changer": "Plus positif : bénéfice 2026/27 dans le haut de la fourchette, arbitrage de Zagreb favorable, cash-flow libre positif après investissements bruts, hausse de Verbund. Plus négatif : bénéfice sous 360 M€, rendement autorisé abaissé, dette nette au-dessus de 2 fois l'EBITDA, baisse du dividende sous le plancher de 0,93 €.",
+ "faits": [
+  {
+   "d": "2026-05-28",
+   "t": "1er semestre 2025/26 : EBITDA 553,3 M€ (512,8), dont réseaux 264,7 M€ et Europe du Sud-Est 103,7 M€ ; dette nette 1 094,8 M€ ; Verbund (12,63 %) valorisé 2 880,8 M€ à 65,65 €."
+  },
+  {
+   "d": "2026-10-29",
+   "t": "Projet E-Control de tarifs de réseau 2027 : électricité en baisse de 12 % en Basse-Autriche (15,9 % dans le nouveau système) (ORF)."
+  },
+  {
+   "d": "2026-12-17",
+   "t": "Exercice 2025/26 (clos le 2026-09-30) : ventes 3 119,0 M€ (+4,0 %), EBITDA 871,0 M€ (−4,2 %), EBIT 458,3 M€, résultat net 468,4 M€ (+7,3 %), BPA 2,63 € (2,45), flux d'exploitation 895,1 M€, investissements 963,6 M€, dette nette 1 098,0 M€, dividende proposé 0,95 € ; prévision 2026/27 de résultat net 360 à 420 M€, hors arbitrage de Zagreb."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-01",
+   "t": "Assemblée générale et paiement du dividende 2025/26 (date à vérifier)"
+  },
+  {
+   "d": "2027-02",
+   "t": "Résultats du 1er trimestre 2026/27 (fin février d'après le calendrier habituel, à confirmer)"
+  },
+  {
+   "d": "2027-05",
+   "t": "Résultats du 1er semestre 2026/27 (fin mai, à confirmer)"
+  }
+ ],
+ "niveaux": "28,05 € le 2026-12-30 ; plus haut sur 52 semaines 31,6 €. Repères sur un BPA 2026/27 d'environ 2,19 € (390 M€) : PER 10 = 21,9 € ; 12 = 26,3 € ; 14 = 30,7 €. Chaque euro du cours de Verbund vaut environ 0,25 € par action EVN (43,88 M / 178,3 M).",
+ "dividende": "0,95 € proposé au titre de 2025/26 (0,93 € ordinaire + 0,02 € exceptionnel), 0,90 € au titre de 2024/25 et 2023/24, 0,52 € + 0,62 € exceptionnel au titre de 2022/23 (rapports de la société). Plancher annoncé de 0,93 €, au moins 1,10 € en 2029/30 (environ 40 % de distribution). Rendement 3,4 %.",
+ "sensibilites": {
+  "prix de gros de l'électricité (via Verbund)": 1,
+  "régulation des réseaux": -2,
+  "taux d'intérêt": -1,
+  "prix du gaz": -1,
+  "politique de Basse-Autriche": -1,
+  "investissement dans les réseaux": 1
+ },
+ "liens": [
+  [
+   "VER.VI",
+   "participation de 12,63 % (Verbund), non noté"
+  ],
+  [
+   "A2A.MI",
+   "pair (multiservices régulé), noté"
+  ],
+  [
+   "ELE.MC",
+   "pair (électricien à moitié régulé), noté"
+  ],
+  [
+   "FORTUM.HE",
+   "pair (production nordique), noté"
+  ]
+ ],
+ "pairs": "Médiane du maillon électricité européen (16 sociétés, étage 1) : PER 19,1, VE / EBIT 16,9, VE / EBITDA 9,8, rendement du cash-flow libre 2,3 %, dette nette / EBITDA 1,8, rentabilité des capitaux 6,7 %. EVN : 10,7 / 13,3 / 7,0 / −1,4 % / 1,3 / 5,2 %. Sociétés déjà notées du maillon : AEP, CEG, AVA, MGEE, FORTUM.HE (VE / EBIT 22,3), ELE.MC (PER 18,6), A2A.MI (PER 10,6, VE / EBITDA 5,9, cash-flow libre −10,7 %) : EVN ressemble le plus à A2A (multiservices régional, investissement lourd), avec un bilan nettement plus léger.",
+ "averifier": [
+  "Base d'actifs régulés et rendement autorisé (E-Control, régulateurs bulgare et macédonien)",
+  "Composition de la dette nette (provisions pour personnel, loyers) et échéancier",
+  "Montant en jeu dans l'arbitrage de Zagreb",
+  "Nom de l'auditeur et opinion sur les comptes 2025/26",
+  "Fiscalité latente sur la participation Verbund",
+  "Cash-flow libre selon la définition de la société et détail du flux d'investissement (cessions STRABAG, titres)",
+  "ISIN, disponibilité Trade Republic, date de l'assemblée générale"
+ ],
+ "sources": [
+  "EVN, communiqué « Business development in the 2025/26 financial year », 2026-12-17 (live.deutsche-boerse.com/news/EQS-News-EVN-AG-Business-development-in-the-2025-26-financial-year-66956a10-ded5-4acc-a8e6-6dbf162ef845 ; webdisclosure.com)",
+  "EVN, rapport du 1er semestre 2025/26 (evn.at/getmedia/2e87b11e-a84d-419c-93ec-dfee6a0482a0/AB_HY1_2025_26_EN.pdf), 2026-05-28",
+  "EVN, communiqué de l'exercice 2024/25, 2025-12-18 (ots.at) ; rapport annuel et comptes consolidés 2024/25 (evn.at)",
+  "Résumé de la conférence des résultats 2025/26 (quartr.com, flux de trésorerie et objectifs 2030), 2026-12-17",
+  "Finanznachrichten.de, texte de relations investisseurs (BPA, dividende Verbund, investissements), 2026-12 — signalé comme contenu rémunéré, chiffres recoupés avec le communiqué",
+  "ORF, tarifs de réseau 2027, 2026-10-29 (orf.at/stories/3446525/)",
+  "Cours : étage 1 Europe (EVN.VI et VER.VI, 2026-12-30) ; médiane du maillon : data/sectors.json"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 3×16 + 4×16 + 4×12) / 56 = 74,3 → 74 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 4 = 80. Notes renormalisées : NE se comparent PAS à celles d'une analyse complète. Pas de couche sectorielle pour ce maillon, méthode générale ; pour une société régulée, part régulée de l'EBITDA calculée (≈ 67 %), base d'actifs régulés et rendement autorisé non publiés dans les documents lus (null). Exercice décalé clos le 30 septembre : dernier exercice 2025/26 (2025-10-01 au 2026-09-30), publié le 2026-12-17. Participation Verbund valorisée au cours de marché, à part de la valeur d'entreprise.",
+ "petite": false
+}

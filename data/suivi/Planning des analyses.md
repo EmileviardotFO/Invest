@@ -9,16 +9,15 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2027-01-02 01:27 UTC.
+Généré le 2027-01-02 01:28 UTC.
 
-**File** : 1320 à faire · 6 en cours · 334 faites (file mise à jour le 2027-01-01).
+**File** : 1320 à faire · 5 en cours · 335 faites (file mise à jour le 2027-01-01).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
 - DNO (DNO.OL) — complète, commencée 2027-01-02T01:20:00Z
-- EVN AG (EVN.VI) — rapide, commencée 2027-01-02T01:20:00Z
 - AMERICAN STATES WATER CO (AWR) — rapide, commencée 2027-01-02T01:20:00Z
 - TYSON FOODS, INC. (TSN) — rapide, commencée 2027-01-02T01:20:00Z
 - SIRIUS XM HOLDINGS INC. (SIRI) — rapide, commencée 2027-01-02T01:20:00Z
