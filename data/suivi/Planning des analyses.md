@@ -9,9 +9,9 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2027-01-02 01:28 UTC.
+Généré le 2027-01-02 01:29 UTC.
 
-**File** : 1320 à faire · 1 en cours · 339 faites (file mise à jour le 2027-01-01).
+**File** : 1321 à faire · 1 en cours · 339 faites (file mise à jour le 2027-01-01).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
@@ -22,7 +22,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 02/01/2027
 
 ### Passe de 04:47
-- **Complète** : Coloplast (COLO-B.CO) — materiel-medical · Danemark · source leader
+- **Complète** : AMERICAN STATES WATER CO (AWR) — gaz-eau · États-Unis · source promotion
 - Rapide : OppFi Inc. (OPFI) — credit-conso · États-Unis · source radar · petite capitalisation
 - Rapide : Banijay Group N.V. (BNJ.AS) — medias · Pays-Bas · source leader
 - Rapide : Havas N.V. (HAVAS.AS) — medias · Pays-Bas · source radar · petite capitalisation
@@ -33,7 +33,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 03/01/2027
 
 ### Passe de 01:13
-- **Complète** : Compass Group (CPG.L) — restauration · Royaume-Uni · source leader
+- **Complète** : Coloplast (COLO-B.CO) — materiel-medical · Danemark · source leader
 - Rapide : OXFORD INSTRUMENTS PLC (OXIG.L) — composants-instruments · Royaume-Uni · source radar · petite capitalisation
 - Rapide : DIGITAL REALTY TRUST, INC. (DLR) — foncieres · États-Unis · source leader
 - Rapide : Gaming & Leisure Properties, Inc. (GLPI) — foncieres · États-Unis · source radar
@@ -42,7 +42,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : UGI CORP /PA/ (UGI) — gaz-eau · États-Unis · source leader
 
 ### Passe de 04:47
-- **Complète** : bioMérieux (BIM.PA) — outils-diagnostic · France · source leader
+- **Complète** : Compass Group (CPG.L) — restauration · Royaume-Uni · source leader
 - Rapide : NERDWALLET, INC. (NRDS) — services-info · États-Unis · source radar · petite capitalisation
 - Rapide : Addtech AB (ADDT-B.ST) — distribution-industrielle · Suède · source leader
 - Rapide : Konecranes Oyj (KCR.HE) — machines · Finlande · source radar
@@ -53,7 +53,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 04/01/2027
 
 ### Passe de 01:13
-- **Complète** : Wolters Kluwer (WKL.AS) — logiciels · Pays-Bas · source leader
+- **Complète** : bioMérieux (BIM.PA) — outils-diagnostic · France · source leader
 - Rapide : NINETY ONE PLC (N91.L) — gestion-actifs · Royaume-Uni · source radar · petite capitalisation
 - Rapide : Otis Worldwide Corp (OTIS) — materiaux-batiment-equip · États-Unis · source leader
 - Rapide : Alliance Laundry Holdings Inc. (ALH) — materiaux-batiment-equip · États-Unis · source radar
@@ -62,7 +62,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : WILLIS TOWERS WATSON PLC (WTW) — courtiers-assurance · États-Unis · source leader
 
 ### Passe de 04:47
-- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
+- **Complète** : Wolters Kluwer (WKL.AS) — logiciels · Pays-Bas · source leader
 - Rapide : SANDRIDGE ENERGY INC (SD) — exploration-production · États-Unis · source radar · petite capitalisation
 - Rapide : REPLY S.P.A. (REY.MI) — services-info · Italie · source leader
 - Rapide : Qt Group Oyj (QTCOM.HE) — logiciels · Finlande · source radar · petite capitalisation
@@ -73,7 +73,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 05/01/2027
 
 ### Passe de 01:13
-- **Complète** : Shell (SHEL.L) — integre-raffinage · Pays-Bas · source leader
+- **Complète** : Walmart Inc. (WMT) — grande-distribution · États-Unis · source leader
 - Rapide : Colruyt Group (COLR.BR) — grande-distribution · Belgique · source radar
 - Rapide : GoDaddy Inc. (GDDY) — internet · États-Unis · source leader
 - Rapide : SLM Corp (SLM) — credit-conso · États-Unis · source radar
@@ -82,7 +82,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : SUNCOR ENERGY INC (SU) — integre-raffinage · États-Unis · source leader
 
 ### Passe de 04:47
-- **Complète** : Stellantis (STLAP.PA) — automobile · Pays-Bas · source leader
+- **Complète** : Shell (SHEL.L) — integre-raffinage · Pays-Bas · source leader
 - Rapide : SMITH & WESSON BRANDS, INC. (SWBI) — aeronautique-defense · États-Unis · source radar · petite capitalisation
 - Rapide : NEXT PLC (NXT.L) — luxe-mode · Royaume-Uni · source leader
 - Rapide : REMY COINTREAU (RCO.PA) — boissons · France · source radar
@@ -93,7 +93,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 06/01/2027
 
 ### Passe de 01:13
-- **Complète** : ATLAS COPCO AKTIEBOLAG (ATCO-A.ST) — machines · Suède · source leader
+- **Complète** : Stellantis (STLAP.PA) — automobile · Pays-Bas · source leader
 - Rapide : REN - REDES ENERGÉTICAS NACIONAIS, SGPS, S.A. (RENE.LS) — electricite · Portugal · source radar
 - Rapide : L3HARRIS TECHNOLOGIES, INC. /DE/ (LHX) — aeronautique-defense · États-Unis · source leader
 - Rapide : OCEANEERING INTERNATIONAL INC (OII) — services-petroliers · États-Unis · source radar
@@ -102,7 +102,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : BROWN FORMAN CORP (BF-B) — boissons · États-Unis · source leader
 
 ### Passe de 04:47
-- **Complète** : Fresnillo (FRES.L) — or-precieux · Royaume-Uni · source leader
+- **Complète** : ATLAS COPCO AKTIEBOLAG (ATCO-A.ST) — machines · Suède · source leader
 - Rapide : CARTERS INC (CRI) — luxe-mode · États-Unis · source radar · petite capitalisation
 - Rapide : SSE PLC (SSE.L) — electricite · Royaume-Uni · source leader
 - Rapide : PROXIMUS (PROX.BR) — telecoms · Belgique · source radar
@@ -113,7 +113,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 07/01/2027
 
 ### Passe de 01:13
-- **Complète** : Iberdrola (IBE.MC) — electricite · Espagne · source leader
+- **Complète** : Fresnillo (FRES.L) — or-precieux · Royaume-Uni · source leader
 - Rapide : KITRON ASA (KIT.OL) — composants-instruments · Norvège · source radar · petite capitalisation
 - Rapide : RELIANCE, INC. (RS) — acier-aluminium · États-Unis · source leader
 - Rapide : Wingstop Inc. (WING) — restauration · États-Unis · source radar
@@ -122,7 +122,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : WATERS CORP /DE/ (WAT) — outils-diagnostic · États-Unis · source leader
 
 ### Passe de 04:47
-- **Complète** : Vodafone (VOD.L) — telecoms · Royaume-Uni · source leader
+- **Complète** : Iberdrola (IBE.MC) — electricite · Espagne · source leader
 - Rapide : BELLRING BRANDS, INC. (BRBR) — agroalimentaire · États-Unis · source radar · petite capitalisation
 - Rapide : ISS A/S (ISS.CO) — services-entreprises · Danemark · source leader
 - Rapide : MORGAN SINDALL GROUP PLC (MGNS.L) — construction-ingenierie · Royaume-Uni · source radar
@@ -133,7 +133,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 08/01/2027
 
 ### Passe de 01:13
-- **Complète** : COCA COLA CO (KO) — boissons · États-Unis · source leader
+- **Complète** : Vodafone (VOD.L) — telecoms · Royaume-Uni · source leader
 - Rapide : DOMINION ENERGY, INC (D) — electricite · États-Unis · source leader
 - Rapide : NEWMARKET CORP (NEU) — chimie · États-Unis · source radar
 - Rapide : WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP (WAB) — engins · États-Unis · source leader
@@ -142,7 +142,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : NWPX Infrastructure, Inc. (NWPX) — acier-aluminium · États-Unis · source radar · petite capitalisation
 
 ### Passe de 04:47
-- **Complète** : Bouygues (EN.PA) — construction-ingenierie · France · source leader
+- **Complète** : COCA COLA CO (KO) — boissons · États-Unis · source leader
 - Rapide : Sinch AB (publ) (SINCH.ST) — logiciels · Suède · source leader
 - Rapide : AVIO S.P.A. (AVIO.MI) — aeronautique-defense · Italie · source radar · petite capitalisation
 - Rapide : OMV AKTIENGESELLSCHAFT (OMV.VI) — integre-raffinage · Autriche · source leader
@@ -153,7 +153,7 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 ## Nuit du 09/01/2027
 
 ### Passe de 01:13
-- **Complète** : Grifols (GRF.MC) — biotech · Espagne · source leader
+- **Complète** : Bouygues (EN.PA) — construction-ingenierie · France · source leader
 - Rapide : Synchrony Financial (SYF) — credit-conso · États-Unis · source leader
 - Rapide : Iridium Communications Inc. (IRDM) — telecoms · États-Unis · source radar
 - Rapide : SHOPIFY INC. (SHOP) — logiciels · États-Unis · source leader

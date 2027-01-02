@@ -1,9 +1,9 @@
 {
- "genere": "2027-01-02 01:28 UTC",
+ "genere": "2027-01-02 01:29 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
-  "total": 1660,
-  "todo": 1320,
+  "total": 1661,
+  "todo": 1321,
   "en_cours": 1,
   "fait": 339,
   "maj_file": "2027-01-01"
@@ -22,13 +22,13 @@
    "utc": "2027-01-02 04:47",
    "complete": [
     {
-     "symbol": "COLO-B.CO",
-     "name": "Coloplast",
-     "maillon": "materiel-medical",
-     "pays": "Danemark",
-     "source": "leader",
-     "priority": 554,
-     "reason": "Leader européen du maillon Matériel médical (n° 3 par capitalisation)"
+     "symbol": "AWR",
+     "name": "AMERICAN STATES WATER CO",
+     "maillon": "gaz-eau",
+     "pays": "États-Unis",
+     "source": "promotion",
+     "priority": 59,
+     "reason": "Promue par la passe rapide du 2027-01-02 (01 h 13) : qualité 79, 1re des sept passes rapides du maillon gaz-eau, et valorisation 60, au-dessus des deux tiers du maillon (CWCO, WTRG, CNA.L, SVT.L, HER.MI, ENG.MC) ; régulation californienne favorable (rendement des fonds propres autorisé de 10,06 % jusqu'à fin 2027), 72 années de hausse du dividende ; mais PER 23,5 sur douze mois et cash-flow libre presque nul (0,6 %) : à trancher sur le prix"
     }
    ],
    "rapide": [
@@ -87,13 +87,13 @@
    "utc": "2027-01-03 01:13",
    "complete": [
     {
-     "symbol": "CPG.L",
-     "name": "Compass Group",
-     "maillon": "restauration",
-     "pays": "Royaume-Uni",
+     "symbol": "COLO-B.CO",
+     "name": "Coloplast",
+     "maillon": "materiel-medical",
+     "pays": "Danemark",
      "source": "leader",
-     "priority": 555,
-     "reason": "Leader européen du maillon Restauration (n° 1 par capitalisation)"
+     "priority": 554,
+     "reason": "Leader européen du maillon Matériel médical (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -152,13 +152,13 @@
    "utc": "2027-01-03 04:47",
    "complete": [
     {
-     "symbol": "BIM.PA",
-     "name": "bioMérieux",
-     "maillon": "outils-diagnostic",
-     "pays": "France",
+     "symbol": "CPG.L",
+     "name": "Compass Group",
+     "maillon": "restauration",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 653,
-     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
+     "priority": 555,
+     "reason": "Leader européen du maillon Restauration (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -217,13 +217,13 @@
    "utc": "2027-01-04 01:13",
    "complete": [
     {
-     "symbol": "WKL.AS",
-     "name": "Wolters Kluwer",
-     "maillon": "logiciels",
-     "pays": "Pays-Bas",
+     "symbol": "BIM.PA",
+     "name": "bioMérieux",
+     "maillon": "outils-diagnostic",
+     "pays": "France",
      "source": "leader",
-     "priority": 654,
-     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
+     "priority": 653,
+     "reason": "Leader européen du maillon Outils de laboratoire et diagnostic (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -282,13 +282,13 @@
    "utc": "2027-01-04 04:47",
    "complete": [
     {
-     "symbol": "WMT",
-     "name": "Walmart Inc.",
-     "maillon": "grande-distribution",
-     "pays": "États-Unis",
+     "symbol": "WKL.AS",
+     "name": "Wolters Kluwer",
+     "maillon": "logiciels",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 655,
-     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
+     "priority": 654,
+     "reason": "Leader européen du maillon Logiciels (applications et infrastructure) (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -347,13 +347,13 @@
    "utc": "2027-01-05 01:13",
    "complete": [
     {
-     "symbol": "SHEL.L",
-     "name": "Shell",
-     "maillon": "integre-raffinage",
-     "pays": "Pays-Bas",
+     "symbol": "WMT",
+     "name": "Walmart Inc.",
+     "maillon": "grande-distribution",
+     "pays": "États-Unis",
      "source": "leader",
-     "priority": 663,
-     "reason": "Leader européen du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
+     "priority": 655,
+     "reason": "Leader du maillon Grande distribution et supermarchés (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -412,13 +412,13 @@
    "utc": "2027-01-05 04:47",
    "complete": [
     {
-     "symbol": "STLAP.PA",
-     "name": "Stellantis",
-     "maillon": "automobile",
+     "symbol": "SHEL.L",
+     "name": "Shell",
+     "maillon": "integre-raffinage",
      "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 665,
-     "reason": "Leader européen du maillon Constructeurs automobiles (n° 2 par capitalisation)"
+     "priority": 663,
+     "reason": "Leader européen du maillon Pétrole intégré et raffinage (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -477,13 +477,13 @@
    "utc": "2027-01-06 01:13",
    "complete": [
     {
-     "symbol": "ATCO-A.ST",
-     "name": "ATLAS COPCO AKTIEBOLAG",
-     "maillon": "machines",
-     "pays": "Suède",
+     "symbol": "STLAP.PA",
+     "name": "Stellantis",
+     "maillon": "automobile",
+     "pays": "Pays-Bas",
      "source": "leader",
-     "priority": 666,
-     "reason": "Leader européen du maillon Machines et équipements industriels (n° 1 par capitalisation)"
+     "priority": 665,
+     "reason": "Leader européen du maillon Constructeurs automobiles (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -542,13 +542,13 @@
    "utc": "2027-01-06 04:47",
    "complete": [
     {
-     "symbol": "FRES.L",
-     "name": "Fresnillo",
-     "maillon": "or-precieux",
-     "pays": "Royaume-Uni",
+     "symbol": "ATCO-A.ST",
+     "name": "ATLAS COPCO AKTIEBOLAG",
+     "maillon": "machines",
+     "pays": "Suède",
      "source": "leader",
-     "priority": 667,
-     "reason": "Leader européen du maillon Or et métaux précieux (n° 1 par capitalisation)"
+     "priority": 666,
+     "reason": "Leader européen du maillon Machines et équipements industriels (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -607,13 +607,13 @@
    "utc": "2027-01-07 01:13",
    "complete": [
     {
-     "symbol": "IBE.MC",
-     "name": "Iberdrola",
-     "maillon": "electricite",
-     "pays": "Espagne",
+     "symbol": "FRES.L",
+     "name": "Fresnillo",
+     "maillon": "or-precieux",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 668,
-     "reason": "Leader européen du maillon Électricité (n° 1 par capitalisation)"
+     "priority": 667,
+     "reason": "Leader européen du maillon Or et métaux précieux (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -672,13 +672,13 @@
    "utc": "2027-01-07 04:47",
    "complete": [
     {
-     "symbol": "VOD.L",
-     "name": "Vodafone",
-     "maillon": "telecoms",
-     "pays": "Royaume-Uni",
+     "symbol": "IBE.MC",
+     "name": "Iberdrola",
+     "maillon": "electricite",
+     "pays": "Espagne",
      "source": "leader",
-     "priority": 669,
-     "reason": "Leader européen du maillon Opérateurs télécoms et câble (n° 2 par capitalisation)"
+     "priority": 668,
+     "reason": "Leader européen du maillon Électricité (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -737,13 +737,13 @@
    "utc": "2027-01-08 01:13",
    "complete": [
     {
-     "symbol": "KO",
-     "name": "COCA COLA CO",
-     "maillon": "boissons",
-     "pays": "États-Unis",
+     "symbol": "VOD.L",
+     "name": "Vodafone",
+     "maillon": "telecoms",
+     "pays": "Royaume-Uni",
      "source": "leader",
-     "priority": 677,
-     "reason": "Leader du maillon Boissons (n° 1 par capitalisation)"
+     "priority": 669,
+     "reason": "Leader européen du maillon Opérateurs télécoms et câble (n° 2 par capitalisation)"
     }
    ],
    "rapide": [
@@ -802,13 +802,13 @@
    "utc": "2027-01-08 04:47",
    "complete": [
     {
-     "symbol": "EN.PA",
-     "name": "Bouygues",
-     "maillon": "construction-ingenierie",
-     "pays": "France",
+     "symbol": "KO",
+     "name": "COCA COLA CO",
+     "maillon": "boissons",
+     "pays": "États-Unis",
      "source": "leader",
-     "priority": 678,
-     "reason": "Leader européen du maillon Construction et ingénierie (n° 3 par capitalisation)"
+     "priority": 677,
+     "reason": "Leader du maillon Boissons (n° 1 par capitalisation)"
     }
    ],
    "rapide": [
@@ -867,13 +867,13 @@
    "utc": "2027-01-09 01:13",
    "complete": [
     {
-     "symbol": "GRF.MC",
-     "name": "Grifols",
-     "maillon": "biotech",
-     "pays": "Espagne",
+     "symbol": "EN.PA",
+     "name": "Bouygues",
+     "maillon": "construction-ingenierie",
+     "pays": "France",
      "source": "leader",
-     "priority": 679,
-     "reason": "Leader européen du maillon Biotechnologies (n° 3 par capitalisation)"
+     "priority": 678,
+     "reason": "Leader européen du maillon Construction et ingénierie (n° 3 par capitalisation)"
     }
    ],
    "rapide": [
@@ -1175,7 +1175,7 @@
   },
   "services-publics": {
    "fait": 18,
-   "todo": 57,
+   "todo": 58,
    "complete_fait": 2
   },
   "tech": {
