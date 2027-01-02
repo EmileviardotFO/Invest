@@ -4,17 +4,11 @@
  "file": {
   "total": 1661,
   "todo": 1314,
-  "en_cours": 3,
-  "fait": 344,
+  "en_cours": 2,
+  "fait": 345,
   "maj_file": "2027-01-01"
  },
  "en_cours": [
-  {
-   "symbol": "LAND.L",
-   "name": "LAND SECURITIES GROUP PLC",
-   "type": "rapide",
-   "started": "2027-01-02T04:55:00Z"
-  },
   {
    "symbol": "COVH.PA",
    "name": "COVIVIO HOTELS",
@@ -947,11 +941,11 @@
  },
  "realise": {
   "complete": 53,
-  "rapide": 291
+  "rapide": 292
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.6
+  "rapide": 11.7
  },
  "projection_objectif": {
   "complete": "atteint",
@@ -1129,9 +1123,9 @@
   {
    "date": "2027-01-02",
    "complete": 2,
-   "rapide": 9,
+   "rapide": 10,
    "cumul_complete": 53,
-   "cumul_rapide": 291
+   "cumul_rapide": 292
   }
  ],
  "secteurs": {
@@ -1161,7 +1155,7 @@
    "complete_fait": 9
   },
   "immobilier": {
-   "fait": 24,
+   "fait": 25,
    "todo": 38,
    "complete_fait": 5
   },
@@ -5297,7 +5291,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 185,
+  "pas encore contrôlée": 186,
   "ok": 62,
   "corrigé": 91,
   "à revoir": 6
@@ -6210,6 +6204,11 @@
   },
   {
    "symbole": "HEIJM.AS",
+   "date": "2027-01-02",
+   "type": "rapide"
+  },
+  {
+   "symbole": "LAND.L",
    "date": "2027-01-02",
    "type": "rapide"
   },

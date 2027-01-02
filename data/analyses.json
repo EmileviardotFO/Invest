@@ -13862,6 +13862,49 @@
      "15": 3
     }
    }
+  ],
+  "LAND.L": [
+   {
+    "tk": "LAND.L",
+    "d": "2027-01-02",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 04 h 47",
+    "type": "rapide",
+    "cours": 717.0,
+    "verdict": "attendre — grande foncière diversifiée britannique (11,0 Md£ d'immeubles, occupation de 97,6 %), payé 13,9 fois son résultat EPRA de douze mois (51,5 p) et 0,83 fois l'actif net après augmentation de capital (863 p), avec 5,7 % de dividende couvert 1,25 fois. Mais le résultat par action avance à peine (50,3 → 51,4 → stable attendu en 2026-27), la dette vaut encore 7,7 fois l'EBITDA (médiane européenne 6,0) et 83 millions d'actions ont été émises à 600 p, soit 0,67 fois l'actif net : la croissance promise (62 p en 2029-30) reste à livrer",
+    "n": {
+     "q": 65,
+     "p": 60,
+     "v": 70,
+     "conf": "moyenne",
+     "per": 13.9,
+     "per_base": "cours / résultat EPRA par action de douze mois au 2026-09-30 (51,5 p) ; PER IFRS non retenu (réévaluations)",
+     "ev": 18.5,
+     "evk": "EBITDA pro forma déduit du ratio publié (550 M£), dette nette ajustée pro forma 4 234 M£",
+     "fcf": null,
+     "cap": 7.13,
+     "cap_unit": "Md€",
+     "ev_ebitda": 18.5,
+     "nd_ebitda": 7.7,
+     "roic": 5.2,
+     "ltv": 37.1,
+     "decote_anr": 16.9,
+     "p_nta": 0.83,
+     "rdt_epra": 7.2,
+     "div_yield": 5.7,
+     "piege": false,
+     "petite": false
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 65, potentiel 60, valorisation 70, confiance moyenne. Landsec (Londres, exercice clos le 31 mars), grande foncière diversifiée britannique : 11,0 Md£ d'immeubles, bureaux du centre de Londres et grands centres commerciaux, occupation 97,6 %. À 717 p : 13,9 fois le résultat EPRA de douze mois (51,5 p), 0,83 fois l'actif net pro forma (863 p), dividende de 5,7 % couvert 1,25 fois. Positif : loyers à périmètre constant +6,2 % au semestre, dette à 3,8 % sur 8,1 ans, endettement ramené à 37,1 %, objectif de 62 p en 2029-30 (≈ 5 %/an). Négatif : résultat par action quasi plat (50,3, 51,4 puis stable attendu), dette de 7,7 fois l'EBITDA (médiane 6,0), 83 M d'actions émises à 600 p (0,67 fois l'actif net) pour acheter le Metrocentre et une part de Bluewater, cessions de bureaux à la valeur comptable ou dessous. Mixte : taux passagers, virage vers le commerce durable. Espérance ≈ 7 % à 12 mois, ≈ 6 %/an à 5 ans, asymétrie 0,83. Hors PEA. Analyse, pas une recommandation.",
+    "pil": {
+     "02": 3.5,
+     "04": 3,
+     "05": 3.5,
+     "09": 3,
+     "14": 3.5,
+     "15": 3
+    }
+   }
   ]
  }
 }
