@@ -1,21 +1,14 @@
 {
- "genere": "2027-01-02 01:29 UTC",
+ "genere": "2027-01-02 01:35 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1661,
   "todo": 1321,
-  "en_cours": 1,
-  "fait": 339,
+  "en_cours": 0,
+  "fait": 340,
   "maj_file": "2027-01-01"
  },
- "en_cours": [
-  {
-   "symbol": "DNO.OL",
-   "name": "DNO",
-   "type": "complete",
-   "started": "2027-01-02T01:20:00Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2027-01-02 04:47",
@@ -934,11 +927,11 @@
   "rapide": 300
  },
  "realise": {
-  "complete": 51,
+  "complete": 52,
   "rapide": 288
  },
  "rythme_7_jours": {
-  "complete": 1.7,
+  "complete": 1.9,
   "rapide": 11.1
  },
  "projection_objectif": {
@@ -1116,9 +1109,9 @@
   },
   {
    "date": "2027-01-02",
-   "complete": 0,
+   "complete": 1,
    "rapide": 6,
-   "cumul_complete": 51,
+   "cumul_complete": 52,
    "cumul_rapide": 288
   }
  ],
@@ -1139,9 +1132,9 @@
    "complete_fait": 6
   },
   "energie": {
-   "fait": 18,
+   "fait": 19,
    "todo": 84,
-   "complete_fait": 4
+   "complete_fait": 5
   },
   "finance": {
    "fait": 64,
@@ -5285,7 +5278,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 181,
+  "pas encore contrôlée": 182,
   "ok": 62,
   "corrigé": 91,
   "à revoir": 6
@@ -6175,6 +6168,11 @@
    "symbole": "AWR",
    "date": "2027-01-02",
    "type": "rapide"
+  },
+  {
+   "symbole": "DNO.OL",
+   "date": "2027-01-02",
+   "type": "complète"
   },
   {
    "symbole": "EVN.VI",

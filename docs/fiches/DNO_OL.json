@@ -1,0 +1,533 @@
+{
+ "tk": "DNO.OL",
+ "name": "DNO ASA",
+ "place": "Euronext Oslo (Oslo Børs)",
+ "cur": "NOK",
+ "date": "2027-01-02",
+ "type": "complète",
+ "cours": 21.66,
+ "verdict": "attendre — DNO a doublé de taille avec le rachat de Sval Energi (juin 2025) : 142 800 bep/j au 3e trimestre 2026, dont 85 400 en mer du Nord et 54 900 au Kurdistan, et un bénéfice de douze mois de 158 M$ porté par un Brent de guerre (Iran, détroit d'Ormuz). Le cours (21,66 NOK) paraît bas sur l'EBITDA (1,6 fois), mais 78 % du résultat norvégien part en impôt : 4,1 fois l'EBITDA après impôt, 13 fois le bénéfice de douze mois, et beaucoup plus sur un Brent de 70 $. Le cash-flow libre de 731 M$ est gonflé par 618 M$ d'impôts dus mais pas encore payés. Dividende de 6,9 % soutenable à prix moyen seulement si le Kurdistan produit. À revoir aux résultats 2026 (début février 2027)",
+ "notes": {
+  "q": 51,
+  "p": 46,
+  "v": 60,
+  "conf": "faible"
+ },
+ "eliminatoires": "Aucun critère déclenché. Refinancement : aucune échéance obligataire avant juin 2029, 587 M$ de trésorerie libre (1 007,6 − 420,4 bloqués) au 2026-09-30 contre 239,4 M$ de préfinancement à court terme ; mais 938 M$ d'impôts dus en 2027. Comptes : opinion d'Ernst & Young sur 2025, pas d'anomalie relevée. Gouvernance : président exécutif premier actionnaire (12,89 %), pas de défaillance relevée. Menace existentielle : non, mais le Kurdistan (51 % des réserves 2P) est un risque de perte partielle permanente.",
+ "structurel": "Mixte. Structurel et favorable : le changement d'échelle en mer du Nord avec Sval. Passager et favorable : le Brent de guerre de 2026 (Iran, Ormuz), qui gonfle le bénéfice de douze mois. Structurel et défavorable : des réserves courtes (7,8 ans en 2P) et un Kurdistan exposé aux guerres régionales et vendu à prix local.",
+ "these": "DNO vaut peu d'EBITDA mais beaucoup de bénéfice normalisé : l'impôt norvégien de 78 %, les intérêts à 8,5-10,75 % et les amortissements absorbent l'essentiel. Le cours (21,66 NOK) paie déjà le bénéfice de pic à 13 fois. La décote ne se referme que si le Kurdistan produit durablement et si le Brent reste haut en 2027.",
+ "histoire": "Plus ancienne société pétrolière de Norvège, cotée depuis environ 1971 (« 54 ans » selon le rapport annuel 2025). Opérateur de la licence de Tawke au Kurdistan irakien (Tawke, Peshkabir) depuis les années 2000 (date d'entrée à vérifier). Rachat de Faroe Petroleum en 2019 (à vérifier dans les documents de la société). Rachat de Sval Energi Group AS conclu en juin 2025 (450 M$ en numéraire, valeur d'entreprise 1,6 Md$). Cession de la Côte d'Ivoire le 2026-09-14. Président exécutif : Bijan Mossavar-Rahmani (12,89 % au 2025-12-31, ancien président de RAK Petroleum de 2013 à 2022) ; directeur général : Chris Spencer ; RAK Gas LLC détient 2,70 %, Folketrygdfondet 9,13 % (registre au 2025-12-31, rapport annuel 2025).",
+ "acces": "Euronext Oslo (DNO, en couronnes norvégiennes) ; comptes publiés en dollars. ISIN NO0003921009 (à vérifier). Société norvégienne (Espace économique européen) : éligible au PEA a priori, à confirmer auprès du courtier. Disponibilité Trade Republic : à vérifier. Retenue à la source norvégienne sur les dividendes : 25 %, ramenée à 15 % par la convention fiscale franco-norvégienne sur demande (à vérifier).",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Plus ancienne société pétrolière cotée de Norvège (« 54 ans », rapport annuel 2025), devenue un producteur moyen de la mer du Nord avec Sval Energi : 85 364 bep/j nets en mer du Nord au 3e trimestre 2026 (rapport du 3e trimestre 2026)",
+    "Opérateur de la licence de Tawke (Tawke et Peshkabir) au Kurdistan irakien : 54 914 bep/j nets au 3e trimestre 2026",
+    "Portefeuille de découvertes à relier aux plateformes existantes : Lyra (ex-Kjøttkake, 40 %, premier pétrole visé au 1er semestre 2028, 20 000 bep/j bruts au plateau), Symra (livrée au 2e trimestre 2026)"
+   ],
+   "contre": [
+    "En mer du Nord, surtout partenaire non opérateur des grands opérateurs (Equinor, Aker BP) : maillon remplaçable, peu de maîtrise des calendriers",
+    "Le Kurdistan vend son pétrole localement à 38,5 $ le baril (3e trimestre 2026) contre 106,7 $ par bep réalisés en mer du Nord : des barils à faible valeur",
+    "Durée de vie des réserves courte : 7,8 ans en 2P, 5,3 ans en 1P (déclaration des réserves 2025) ; il faut racheter ou découvrir en permanence"
+   ]
+  },
+  {
+   "id": "03",
+   "nom": "Marchés et expositions",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Aucun client concentré : pétrole et gaz vendus aux prix de marché en mer du Nord",
+    "Gaz européen bien valorisé (122,9 $ par bep au 3e trimestre 2026), environ 29 % de l'exposition gazière après impôt couverte par des tunnels pour le reste de 2026 (57,4 à 108,5 $ par bep)",
+    "Sortie de Côte d'Ivoire le 2026-09-14 (rendement annualisé de 24 % selon la société) : portefeuille recentré sur deux zones"
+   ],
+   "contre": [
+    "Une seule variable : le prix des hydrocarbures ; Brent à 91,04 $ le 2026-12-28, mais prévisions de surabondance pour 2027 (Oxford Economics : fin des années 50 $)",
+    "Kurdistan = 38 % de la production du 3e trimestre et 51 % des réserves 2P (199,3 sur 390,1 Mbep) dans une zone de guerre : production arrêtée du 2026-02-28 au 2026-06-28 (Tawke) et au 2026-07-11 (Peshkabir)",
+    "Créance impayée sur le gouvernement régional du Kurdistan : 286,3 M$ hors intérêts au 2026-09-30, pour des ventes d'octobre 2022 à mars 2023"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Kurdistan : puits terrestres à bas coût, payés d'avance sur des comptes internationaux depuis la reprise",
+    "Expérience d'opérateur au Kurdistan depuis plus de vingt ans (à vérifier : entrée vers 2004)",
+    "Bases fiscales norvégiennes : 78 % des coûts d'exploration et de développement sont déductibles, ce qui réduit le coût réel des projets en mer du Nord"
+   ],
+   "contre": [
+    "Pas d'avantage de coût durable en mer du Nord : position de partenaire minoritaire sur des champs opérés par d'autres",
+    "Réserves 2P de 390 Mbep contre plusieurs milliards chez les intégrés : pas d'échelle",
+    "Coût de revient par baril et point mort du dividende non publiés dans les documents lus : non chiffrés"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 2,
+   "conf": "moyenne",
+   "pour": [
+    "Couverture partielle du gaz et des acomptes d'impôt en couronnes (30 % des acomptes 2026 restants à 9,58 NOK par dollar)",
+    "Régime norvégien : l'État porte 78 % des pertes et des investissements, amortisseur en bas de cycle",
+    "Chiffre d'affaires de 2 410,8 M$ sur neuf mois 2026 (+143 %) : la taille nouvelle donne plus de cash pour les projets"
+   ],
+   "contre": [
+    "Preneur de prix, aucune part récurrente ; investissements de 654,8 M$ sur douze mois pour compenser le déclin naturel",
+    "Le régime fiscal norvégien prend 78 % du résultat : l'EBITDA de 2 008 M$ sur douze mois ne laisse que 771 M$ après impôt",
+    "Kurdistan : prix de vente fixé localement (45 $ depuis octobre 2026), sans lien avec le Brent, et exportations par l'oléoduc de Ceyhan non reprises pour DNO (à vérifier)"
+   ]
+  },
+  {
+   "id": "06",
+   "nom": "Management et gouvernance",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Président exécutif Bijan Mossavar-Rahmani, premier actionnaire avec 12,89 % au 2025-12-31 (rapport annuel 2025) : intérêts alignés",
+    "Rachat de Sval pour 450 M$ en numéraire (valeur d'entreprise 1,6 Md$) conclu en juin 2025, juste avant la hausse des prix de 2026",
+    "Objectifs 2026 de mer du Nord tenus ou relevés (86 000 bep/j contre 82 000 visés en février)"
+   ],
+   "contre": [
+    "Pouvoir concentré sur un président exécutif de longue date ; directeur général (Chris Spencer) en second",
+    "Objectif de production 2026 de 150 000 bep/j (février 2026) manqué par force majeure au Kurdistan",
+    "Financements coûteux : obligation hybride à 10,75 %, obligations à 9,25 % et 8,50 %"
+   ]
+  },
+  {
+   "id": "07",
+   "nom": "Qualité de la croissance",
+   "note": 2.5,
+   "conf": "moyenne",
+   "pour": [
+    "Production nette 2025 +43 % à 110 700 bep/j (communiqué du 2026-02-05)",
+    "Projets organiques : Lyra (2028), Symra phase II (2029), puits pilote de Symra qui ajoute jusqu'à 15 Mbep (2026-10-14)",
+    "Objectif de 100 000 bep/j en mer du Nord en 2030"
+   ],
+   "contre": [
+    "Croissance achetée : l'essentiel de la hausse 2025-2026 vient de Sval, pas du forage",
+    "Réserves 2P du Kurdistan en baisse : 224,9 Mbep fin 2024, 199,3 fin 2025",
+    "Bénéfice par action porté par le prix : 0,21 $ sur neuf mois 2026 contre −0,05 $ sur l'exercice 2025"
+   ]
+  },
+  {
+   "id": "08",
+   "nom": "Performance opérationnelle",
+   "note": 2.5,
+   "conf": "faible",
+   "pour": [
+    "Rentabilité des capitaux après impôt de 14,7 % sur douze mois (calcul : (1 540,9 − 1 237,5) / 2 067,8)",
+    "Marge d'exploitation de 63 % au 3e trimestre 2026 (641,1 / 1 023,0)",
+    "Conversion du résultat d'exploitation en cash d'exploitation élevée (cash généré de 1 681,8 M$ sur neuf mois)"
+   ],
+   "contre": [
+    "Pertes nettes en 2024 (−27,1 M$) et 2025 (−25,2 M$) : la rentabilité de douze mois tient au Brent de guerre",
+    "Rentabilité des capitaux publiée (ROACE) non relevée ; moyenne sur un cycle non calculable (séries de l'étage 1 absentes)",
+    "Charges d'exploration élevées : 136,5 M$ en 2025, 160 M$ visés en 2026"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Dette nette publiée de 231,9 M$ au 2026-09-30 contre 885,9 M$ fin 2025",
+    "Aucune échéance obligataire avant 2029 (DNO05, 400 M$ à 9,25 %, 2029-06-04 ; DNO06, 600 M$ à 8,50 %, 2030-03-27)",
+    "Dette nette élargie (hybride comprise, trésorerie bloquée exclue) de 1 052 M$ : 0,5 fois l'EBITDA et 1,4 fois l'EBITDA après impôt ; comptes audités par Ernst & Young"
+   ],
+   "contre": [
+    "La trésorerie de 1 007,6 M$ comprend 420,4 M$ bloqués, dont un dépôt de 400 M$ lié à Capricorn (nature à vérifier)",
+    "Impôts dus de 938,0 M$ au 2026-09-30 (320,3 M$ fin 2025), à payer en 2027 ; provisions de démantèlement de 1 291,3 M$, proches des fonds propres (1 415,5 M$)",
+    "Hybride de 400 M$ à 10,75 % compté en fonds propres, facilité de préfinancement de 239,4 M$ à court terme"
+   ]
+  },
+  {
+   "id": "10",
+   "nom": "Allocation du capital",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Dividende constant de 0,375 NOK par trimestre depuis six trimestres (1,50 NOK par an)",
+    "Rachat de Sval à bon prix relatif, payé en partie par la dette levée en 2025, et dette réduite de 654 M$ en neuf mois",
+    "Cession de la Côte d'Ivoire à bon rendement (24 % par an selon la société)"
+   ],
+   "contre": [
+    "Dividende et coupon hybride (≈ 146 + 43 M$ par an) supérieurs au bénéfice de 2025 : couverts par la dette ou par le prix du moment",
+    "Cash-flow libre de 2025 négatif (−36,6 M$) alors que 129,7 M$ de dividendes ont été versés",
+    "Financement hybride à 10,75 %, plus cher que le rendement du dividende"
+   ]
+  },
+  {
+   "id": "11",
+   "nom": "Innovation et technologie",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Raccordements rapides aux installations existantes (Lyra, Symra) : délais courts",
+    "Puits pilote de Symra qui relève le volume du champ de 25 % au plus (2026-10-14)",
+    "Forage repris au Kurdistan en 2026"
+   ],
+   "contre": [
+    "Aucune activité bas carbone significative relevée",
+    "Pas de technologie propre : dépend des opérateurs",
+    "Intensité carbone non relevée (partie du rapport annuel non lue)"
+   ]
+  },
+  {
+   "id": "12",
+   "nom": "Risques et résilience",
+   "note": 1.5,
+   "conf": "moyenne",
+   "pour": [
+    "Diversification nouvelle : la mer du Nord fait 60 % de la production et a tenu pendant l'arrêt du Kurdistan",
+    "Ventes du Kurdistan payées d'avance",
+    "Couvertures partielles du gaz et des acomptes d'impôt"
+   ],
+   "contre": [
+    "Kurdistan : frappes de drones en juillet 2025, arrêt de quatre mois en 2026 après les frappes sur l'Iran du 2026-02-28 ; guerre non réglée au 2026-12-28 (mines et tirs dans le détroit d'Ormuz)",
+    "Créance de 286,3 M$ sur le gouvernement régional, impayée depuis 2023",
+    "Fiscalité norvégienne et contentieux climatiques possibles sur les nouveaux champs ; Brent de 2027 attendu en baisse"
+   ]
+  },
+  {
+   "id": "13",
+   "nom": "Marché financier",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Cours à 13 fois un bénéfice de pic : le marché ne paie pas le Brent de guerre",
+    "Recul d'environ 11 % depuis le plus haut de 52 semaines (étage 1)",
+    "Rendement du dividende de 6,9 %"
+   ],
+   "contre": [
+    "Révisions des analystes non relevées",
+    "Courbe à terme du Brent en déport (mars 2027 à 88,62 $ contre 91,04 $ au comptant le 2026-12-28)",
+    "Positions courtes non relevées"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "VE / EBITDA de 1,6 sur douze mois et 4,1 après impôt ; médiane européenne du maillon 3,3, américaine 4,9 (avant impôt)",
+    "VE / réserves 2P de 8,1 $ par bep ; VE / production de 22 k$ par bep/j",
+    "Dividende de 6,9 %"
+   ],
+   "contre": [
+    "PER de 13,3 sur un bénéfice de pic (médiane américaine du maillon 9,4) ; sur un Brent de 70 $, PER estimé entre 18 et 110 selon la production du Kurdistan",
+    "Rendement du cash-flow libre de 34,6 % affiché mais 5,4 % après les 618 M$ d'impôts dus non payés",
+    "Les réserves du Kurdistan valent moins (pétrole vendu à 38-45 $) : le ratio VE / 2P flatte la valeur"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 2,
+   "conf": "faible",
+   "pour": [
+    "Scénario favorable de +32 % à 12 mois si le Brent reste au-dessus de 85 $ et si le Kurdistan produit",
+    "Lyra en 2028 et l'objectif de 100 000 bep/j en mer du Nord en 2030 donnent un relais de production",
+    "Dividende élevé qui paie l'attente"
+   ],
+   "contre": [
+    "Espérance pondérée d'environ 2 % à 12 mois et 2,4 %/an à 5 ans (calcul par scénarios)",
+    "Asymétrie de 1,2 seulement : hausse de 32 % contre baisse de 26 %",
+    "Impôts de 2026 à payer en 2027 au moment où le Brent pourrait baisser"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "21,66 NOK",
+   "Clôture du 2026-12-30 (étage 1, Yahoo). Plus haut de 52 semaines environ 24,4 NOK (−11,4 %, étage 1)."
+  ],
+  [
+   "Change",
+   "10,01 NOK par dollar",
+   "Déduit de l'étage 1 (capitalisation 21 118,5 M NOK = 2 110 M$, taux BCE de fin décembre 2026) ; à recouper avec la BCE."
+  ],
+  [
+   "Actions",
+   "975,0 M",
+   "975 000 000 actions, aucune action propre au 2025-12-31 (rapport annuel 2025) ; moyenne pondérée de 975,00 M au 3e trimestre 2026."
+  ],
+  [
+   "Capitalisation",
+   "21 118,5 M NOK ≈ 2 110 M$",
+   "21,66 × 975,0 M ; / 10,01."
+  ],
+  [
+   "Dette nette publiée",
+   "231,9 M$",
+   "Dettes portant intérêt 1 239,5 − trésorerie 1 007,6 M$ au 2026-09-30 (rapport du 3e trimestre 2026). Fin 2025 : 885,9 M$."
+  ],
+  [
+   "Dette nette élargie",
+   "1 052,3 M$ (1 090,8 avec loyers)",
+   "231,9 + 420,4 de trésorerie bloquée (dont 400 M$ de dépôt lié à Capricorn) + 400 d'hybride à 10,75 % (fonds propres en IFRS) ; loyers 38,5 M$ à part."
+  ],
+  [
+   "Valeur d'entreprise",
+   "3 162 M$ (3 201 avec loyers)",
+   "2 110 + 1 052,3."
+  ],
+  [
+   "Douze mois au 2026-09-30",
+   "EBITDA 2 008,3 ; EBIT 1 540,9 ; impôt 1 237,5 ; résultat net 201,1 M$",
+   "Exercice 2025 + neuf mois 2026 − neuf mois 2025 : EBITDA 843,6 + 1 754,3 − 589,6 ; EBIT 512,8 + 1 363,8 − 335,7 ; impôt 422,6 + 1 039,8 − 224,9 ; résultat 201,1 − 43,0 de coupons hybrides = 158,1 M$ pour les actionnaires."
+  ],
+  [
+   "PER",
+   "13,3 (douze mois, publié)",
+   "2 110 / 158,1 ; BPA de douze mois 0,162 $ ≈ 1,62 NOK (0,21 − 0,05 − 0,00 $ publiés). Pas de résultat ajusté publié."
+  ],
+  [
+   "PER à Brent de 70 $ [E]",
+   "18 à 110",
+   "Écart de 20 $ par bep sur ≈ 31,7 Mbep annuels de mer du Nord × (1 − 78 %) = −139 M$ après impôt ; + 0 à +100 M$ si le Kurdistan produit douze mois (arrêt de quatre mois inclus dans les douze mois). Bénéfice normalisé 19 à 119 M$. Estimation grossière : prix réalisé de douze mois supposé ≈ 88 $ par bep (81,7, 100,7, 106,7 publiés, 4e trimestre 2025 non publié)."
+  ],
+  [
+   "VE / EBITDA",
+   "1,6 ; 4,1 après impôt",
+   "3 162 / 2 008,3 ; 3 162 / (2 008,3 − 1 237,5 = 770,8). Médiane du maillon : Europe 3,3 (3 sociétés), États-Unis 4,9 (avant impôt)."
+  ],
+  [
+   "VE / EBIT",
+   "2,1",
+   "3 162 / 1 540,9 (médiane européenne 5,6, américaine 8,7)."
+  ],
+  [
+   "Cash-flow libre",
+   "730,8 M$ publié ; ≈ 113 M$ après impôts dus",
+   "−36,6 + 761,7 − (−5,7). Impôts dus passés de 320,3 à 938,0 M$ en neuf mois (+617,7 M$, payés en 2027)."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "34,6 % affiché ; 5,4 % corrigé",
+   "730,8 / 2 110 ; 113,1 / 2 110."
+  ],
+  [
+   "Conversion cash",
+   "72 % corrigée (462 % affichée)",
+   "113,1 / 158,1 ; 730,8 / 158,1."
+  ],
+  [
+   "Dette nette / EBITDA",
+   "0,5 ; 1,4 après impôt",
+   "1 052,3 / 2 008,3 ; 1 052,3 / 770,8."
+  ],
+  [
+   "Rentabilité des capitaux après impôt",
+   "14,7 %",
+   "(1 540,9 − 1 237,5) / (fonds propres 1 415,5 + dette nette 231,9 + trésorerie bloquée 420,4 = 2 067,8). Coût du capital retenu 11 % (valeur risquée) : +3,7 points à prix de pic, ≈ 0 à +2 points à prix moyen [E]."
+  ],
+  [
+   "VE / réserves",
+   "8,1 $ par bep 2P ; 12,0 $ par bep 1P",
+   "3 162 / 390,1 et / 264,1 Mbep (déclaration des réserves 2025)."
+  ],
+  [
+   "VE / production",
+   "22,1 k$ par bep/j",
+   "3 162 / 142,768 kbep/j (3e trimestre 2026)."
+  ],
+  [
+   "Dividende",
+   "1,50 NOK par an ; 6,9 %",
+   "4 × 0,375 NOK ; 1,50 / 21,66 ; ≈ 146 M$ par an + 43 M$ de coupons hybrides."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 2,6 %/an",
+   "8 % − 5,4 % (rendement corrigé)."
+  ],
+  [
+   "Rendement attendu",
+   "≈ 1,9 % à 12 mois ; ≈ 2,4 %/an à 5 ans",
+   "Scénarios pondérés ci-dessous."
+  ],
+  [
+   "Asymétrie",
+   "1,2",
+   "+31,6 % / −25,7 % (12 mois)."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Brent au-dessus de 85 $ en 2027 (Ormuz toujours perturbé), Kurdistan à 50 000 bep/j bruts : cours vers 27 NOK (+24,7 %) plus 1,50 NOK de dividende, soit +31,6 %."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Brent vers 75 $ en fin d'année, impôts de 2026 payés, dividende maintenu : cours vers 21 NOK (−3,0 %) plus 6,9 %, soit +3,9 %."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Accord avec l'Iran ou surabondance (Brent vers 60 $), nouvel arrêt au Kurdistan, dividende réduit : cours vers 15 NOK (−30,7 %) plus 1,10 NOK, soit −25,7 %."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Lyra en 2028, 100 000 bep/j en mer du Nord en 2030, Kurdistan stable et exportations reprises : environ +12 %/an dividende compris."
+  },
+  {
+   "n": "central",
+   "p": 45,
+   "t": "Brent de 70-75 $, production stable par rachats, dividende tenu : environ +4 %/an (dividende moins érosion du cours)."
+  },
+  {
+   "n": "défavorable",
+   "p": 30,
+   "t": "Perte durable du Kurdistan ou Brent sous 60 $, dividende coupé : environ −8 %/an."
+  }
+ ],
+ "risques": [
+  "Perte durable de la production ou des réserves du Kurdistan (guerre régionale, sanctions, créance impayée) : risque de perte permanente",
+  "Chute du Brent en 2027 (fin de la crise d'Ormuz, surabondance annoncée) au moment de payer 938 M$ d'impôts de 2026",
+  "Réserves courtes (7,8 ans en 2P) : rachats obligés, au risque de payer cher",
+  "Coût du financement élevé (8,5 à 10,75 %) et provisions de démantèlement de 1,3 Md$",
+  "Fiscalité norvégienne et contentieux climatiques sur les nouveaux développements"
+ ],
+ "changer": "Plus positif : production du Kurdistan au-dessus de 50 000 bep/j bruts sur deux trimestres et reprise des exportations, cash-flow libre 2027 positif après les impôts de 2026, dividende maintenu avec un Brent sous 75 $ ; ou cours sous 16 NOK sans dégradation des réserves. Plus négatif : nouvel arrêt au Kurdistan, renouvellement des réserves 2026 inférieur à 100 %, nouvelle acquisition financée par dette au-delà de 1,5 fois l'EBITDA après impôt, baisse du dividende.",
+ "faits": [
+  {
+   "d": "2025-06",
+   "t": "Rachat de Sval Energi Group AS conclu (450 M$ en numéraire, valeur d'entreprise 1,6 Md$)."
+  },
+  {
+   "d": "2025-07",
+   "t": "Frappes de drones au Kurdistan : Tawke à 70 092 bep/j bruts en 2025 contre 78 615 en 2024."
+  },
+  {
+   "d": "2026-02-05",
+   "t": "Exercice 2025 : ventes 1 474,0 M$, résultat d'exploitation 512,8 M$, perte nette 25,2 M$, production 110 700 bep/j (+43 %), cash-flow libre −36,6 M$ ; objectif 2026 de 150 000 bep/j."
+  },
+  {
+   "d": "2026-02-28",
+   "t": "Frappes américano-israéliennes sur l'Iran : production et forage arrêtés à Tawke."
+  },
+  {
+   "d": "2026-06-28",
+   "t": "Reprise de la production à Tawke (Peshkabir le 2026-07-11)."
+  },
+  {
+   "d": "2026-09-14",
+   "t": "Cession de la Côte d'Ivoire."
+  },
+  {
+   "d": "2026-10-14",
+   "t": "Puits pilote de Symra : jusqu'à 15 Mbep de plus, volume du champ +25 % au plus."
+  },
+  {
+   "d": "2026-10-29",
+   "t": "3e trimestre 2026 : ventes 1 023,0 M$, résultat d'exploitation 641,1 M$, résultat net 101,1 M$, cash-flow libre 326,5 M$, dette nette 231,9 M$ ; Kurdistan vendu 38,5 $ puis 45 $ le baril."
+  },
+  {
+   "d": "2026-12-28",
+   "t": "Brent à 91,04 $ ; attaques de navires dans le détroit d'Ormuz, pas de négociation entre l'Iran et les États-Unis."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats du 4e trimestre et de l'exercice 2026, dividende trimestriel, objectifs 2027 (début février d'après 2026, date à confirmer)"
+  },
+  {
+   "d": "2027-03",
+   "t": "Rapport annuel et déclaration des réserves 2026"
+  },
+  {
+   "d": "2028-H1",
+   "t": "Premier pétrole visé de Lyra (ex-Kjøttkake)"
+  },
+  {
+   "d": "2029-06-04",
+   "t": "Échéance de l'obligation DNO05 (400 M$)"
+  }
+ ],
+ "niveaux": "21,66 NOK le 2026-12-30 ; plus haut de 52 semaines environ 24,4 NOK. Repères sur le BPA de douze mois (1,62 NOK) : PER 8 = 13,0 NOK ; 10 = 16,2 NOK ; 13 = 21,1 NOK. À Brent de 70 $, la valeur se lit plutôt sur les réserves : 6 $ par bep 2P ≈ 14 NOK par action [E].",
+ "dividende": "0,375 NOK par trimestre, inchangé depuis six trimestres (payé en août et novembre 2025, février, mai à vérifier, septembre et novembre 2026), soit 1,50 NOK par an et 6,9 % au cours du 2026-12-30. Dividendes versés : 129,7 M$ en 2025, 117,0 M$ sur neuf mois 2026 ; plus 43 M$ de coupons hybrides sur douze mois. Politique : fixé chaque année par le conseil selon les dépenses, le cash et le profil de crédit. Retenue à la source norvégienne : voir accès.",
+ "sensibilites": {
+  "prix du Brent": 2,
+  "gaz européen": 1,
+  "dollar face à la couronne norvégienne": 1,
+  "taux d'intérêt": -1,
+  "géopolitique du Golfe et Kurdistan": -2,
+  "OPEP+": -1,
+  "réglementation climatique et contentieux": -1,
+  "demande chinoise": 1,
+  "transition énergétique": -1
+ },
+ "liens": [
+  [
+   "EQNR.OL",
+   "opérateur partenaire et concurrent (Equinor), non noté"
+  ],
+  [
+   "AKRBP.OL",
+   "opérateur partenaire et concurrent (Aker BP), non noté"
+  ],
+  [
+   "VAR.OL",
+   "concurrent (Vår Energi), non noté"
+  ],
+  [
+   "GENL.L",
+   "partenaire de la licence de Tawke (Genel Energy), non noté"
+  ],
+  [
+   "CVE",
+   "même maillon, déjà noté"
+  ],
+  [
+   "OXY",
+   "même maillon, déjà noté"
+  ],
+  [
+   "MAU.PA",
+   "même maillon, déjà noté"
+  ]
+ ],
+ "pairs": "Maillon exploration-production (data/sectors.json, 2027-01-01) : médiane européenne (3 sociétés) VE / EBIT 5,6, VE / EBITDA 3,3, rendement du cash-flow libre 4,9 % ; médiane américaine (31 sociétés) PER 9,4, VE / EBIT 8,7, VE / EBITDA 4,9, cash-flow libre 10,7 %, dette nette / EBITDA 1,1. Attention : les médianes européennes mélangent des régimes fiscaux différents (78 % en Norvège). Déjà notés : Cenovus (CVE, complète, 72/57/60), Occidental (OXY, rapide, 56/50/70), Maurel & Prom (MAU.PA, rapide, 45/60/70).",
+ "strategie": "Deux pôles : mer du Nord (objectif de 100 000 bep/j en 2030, raccordements Lyra et Symra) et Kurdistan (Tawke, 50 000 bep/j bruts visés en 2026, forage repris). Exploration réduite à 160 M$ en 2026 (report de Norma à 2027). Dividende trimestriel fixe en couronnes.",
+ "averifier": [
+  "Nature du dépôt bloqué de 400 M$ lié à Capricorn",
+  "Prix réalisé en mer du Nord au 4e trimestre 2025 (pour la normalisation) et sensibilité publiée au Brent",
+  "Coût de revient par baril et point mort du dividende",
+  "Reprise des exportations du Kurdistan par Ceyhan pour DNO",
+  "Dividende versé en mai 2026 et dividende de février 2027",
+  "Date d'entrée au Kurdistan, rachat de Faroe Petroleum (2019) et date de cotation",
+  "ISIN, éligibilité PEA, retenue à la source et disponibilité Trade Republic",
+  "Intensité carbone (kg CO₂e par bep)",
+  "Change NOK/USD de la BCE au 2026-12-31 (déduit de l'étage 1)"
+ ],
+ "sources": [
+  "DNO, rapport intermédiaire du 3e trimestre 2026 (2026-10-29, dno.no/media/h4ocghbm/q3-2026-interim-results-report.pdf)",
+  "DNO, rapport intermédiaire du 2e trimestre 2026 (dno.no/media/ezuglbal/q2-2026-interim-results-report.pdf)",
+  "DNO, rapport annuel 2025 (2026-03-12, dno.no/media/kfgni4kw/2025-annual-report.pdf)",
+  "DNO, déclaration des réserves et ressources 2025 (dno.no/media/jpub2e4z/2025-annual-statement-of-reserves-and-resources.pdf)",
+  "DNO, communiqué des résultats 2025 (2026-02-05, dno.no)",
+  "DNO, communiqué du 3e trimestre 2026 (inderes.dk, 2026-10-29)",
+  "Iraq Business News, 2026-03-13 (arrêt de Tawke)",
+  "FinanceFeeds, Brent du 2026-12-28",
+  "World Oil, 2026-10-14 (Symra)",
+  "Cours : étage 1 (data/fundamentals/eu.json, 2026-12-30)"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Analyse complète : 15 piliers. Qualité = 20 × (3×12 + 2,5×16 + 2×16 + 3×8 + 2,5×10 + 2,5×12 + 3×12 + 3×8 + 1,5×6) / 100 = 51,2 → 51 ; potentiel = 20 × (2,5×30 + 2×25 + 3×15 + 2×30) / 100 = 46 ; valorisation = 20 × (3×70 + 3×30) / 100 = 60. Couche sectorielle pétrole-gaz (2026-12-26) appliquée : VE / EBITDA (ici aussi après impôt, à cause du régime norvégien de 78 %), PER à prix moyen de cycle, VE / réserves. Exercice calendaire. Confiance faible : coût de revient, sensibilité au Brent et 4e trimestre 2025 non publiés dans les documents lus.",
+ "petite": false
+}

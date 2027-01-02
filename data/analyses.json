@@ -13648,6 +13648,53 @@
      "15": 3
     }
    }
+  ],
+  "DNO.OL": [
+   {
+    "tk": "DNO.OL",
+    "d": "2027-01-02",
+    "by": "Claude (analyse complète, 15 piliers) — 01 h 13",
+    "type": "complète",
+    "cours": 21.66,
+    "verdict": "attendre — DNO a doublé de taille avec le rachat de Sval Energi (juin 2025) : 142 800 bep/j au 3e trimestre 2026, dont 85 400 en mer du Nord et 54 900 au Kurdistan, et un bénéfice de douze mois de 158 M$ porté par un Brent de guerre (Iran, détroit d'Ormuz). Le cours (21,66 NOK) paraît bas sur l'EBITDA (1,6 fois), mais 78 % du résultat norvégien part en impôt : 4,1 fois l'EBITDA après impôt, 13 fois le bénéfice de douze mois, et beaucoup plus sur un Brent de 70 $. Le cash-flow libre de 731 M$ est gonflé par 618 M$ d'impôts dus mais pas encore payés. Dividende de 6,9 % soutenable à prix moyen seulement si le Kurdistan produit. À revoir aux résultats 2026 (début février 2027)",
+    "n": {
+     "q": 51,
+     "p": 46,
+     "v": 60,
+     "conf": "faible",
+     "per": 13.3,
+     "per_base": "Résultat publié de douze mois au 2026-09-30 après coupons hybrides (158,1 M$, 0,162 $ par action) ; 18 à 110 à Brent de 70 $ [E]",
+     "ev": 2.1,
+     "evk": "EBIT de douze mois ; VE avec l'hybride et sans la trésorerie bloquée (dette nette élargie 1 052 M$)",
+     "fcf": 5.4,
+     "fcf_affiche": 34.6,
+     "cap": 2.11,
+     "cap_unit": "Md$",
+     "ev_ebitda": 1.6,
+     "ev_ebitda_apres_impot": 4.1,
+     "ev_2p": 8.1,
+     "piege": true,
+     "petite": false
+    },
+    "chg": "Première fiche.",
+    "s": "Analyse complète : qualité 51, potentiel 46, valorisation 60, confiance faible. DNO (Oslo : DNO, comptes en dollars) : producteur norvégien, mer du Nord (85 400 bep/j au 3e trimestre 2026, surtout non opérateur, taille doublée par Sval en juin 2025) et opérateur de Tawke au Kurdistan irakien (54 900 bep/j, arrêté de fin février à fin juin 2026 par la guerre avec l'Iran, pétrole vendu localement 38,5 puis 45 $). Douze mois au 2026-09-30 : EBITDA 2 008 M$, impôt 1 238 M$ (régime norvégien de 78 %), résultat 158 M$ pour les actionnaires après coupons hybrides ; pertes en 2024 et 2025. Dette nette publiée 232 M$, 1 052 M$ avec l'hybride à 10,75 % et sans la trésorerie bloquée ; 938 M$ d'impôts dus en 2027. Calculs : PER 13,3 sur douze mois (18 à 110 à Brent de 70 $), VE / EBITDA 1,6 (4,1 après impôt), cash-flow libre 34,6 % affiché mais 5,4 % après impôts dus, VE / réserves 2P 8,1 $ par bep, dividende 6,9 %. Réserves courtes (7,8 ans en 2P), 51 % des réserves 2P au Kurdistan. Espérance ≈ 2 % à 12 mois, asymétrie 1,2. Verdict : attendre.",
+    "pil": {
+     "02": 3,
+     "03": 2.5,
+     "04": 2.5,
+     "05": 2,
+     "06": 3,
+     "07": 2.5,
+     "08": 2.5,
+     "09": 3,
+     "10": 3,
+     "11": 2,
+     "12": 1.5,
+     "13": 3,
+     "14": 3,
+     "15": 2
+    }
+   }
   ]
  }
 }
