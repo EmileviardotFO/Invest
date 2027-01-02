@@ -1,0 +1,337 @@
+{
+ "tk": "AWR",
+ "name": "American States Water Company",
+ "place": "NYSE",
+ "cur": "USD",
+ "date": "2027-01-02",
+ "type": "rapide",
+ "cours": 86.19,
+ "verdict": "attendre — distributeur d'eau régulé en Californie (Golden State Water, environ 265 000 branchements), électricité à Big Bear (Bear Valley, environ 25 000 branchements) et gestion de l'eau de bases militaires américaines sous contrats de 50 ans (carnet de 4,2 Md$). Société de grande qualité : BPA en hausse de 11 % sur neuf mois 2026, rendement des fonds propres autorisé de 10,06 %, 72 années de hausse du dividende. Payée 23,5 fois le bénéfice des douze derniers mois et 18,9 fois l'EBIT, sous son historique (PER médian de 34 sur 10 ans) mais au-dessus de la médiane du maillon (19,8), pour un cash-flow libre quasi nul (0,6 %) comme toute société régulée qui investit. Trois décisions de 2027 fixeront la croissance 2028-2030 : électricité (1er trimestre), coût du capital de l'eau (dépôt au 2027-05-01) et tarifs de l'eau 2028-2030 (4e trimestre)",
+ "notes": {
+  "q": 79,
+  "p": 60,
+  "v": 60,
+  "conf": "moyenne"
+ },
+ "eliminatoires": "Aucun critère déclenché. Refinancement : 65 M$ d'obligations privées de GSWC à échéance du 2027-06-05 (refinancement prévu, sans engagement ferme), lignes de crédit de 460 M$ au total dont 115 M$ tirés, échéances 2028-2029, et 588 M$ d'autorisation d'emprunt CPUC restante : refinancement à 24 mois non jugé incertain. Comptes : pas d'anomalie relevée (auditeur à vérifier). Gouvernance : pas d'actionnaire de contrôle connu. Menace existentielle : non, mais risque d'incendie à Big Bear (responsabilité californienne) à suivre.",
+ "structurel": "Ni l'un ni l'autre : pas de baisse à expliquer. Le cours (86,19 $, −7,4 % sous le plus haut de 52 semaines) reflète surtout les taux longs et l'attente des décisions de 2027. Les fondamentaux progressent (BPA +11 % sur neuf mois 2026). Le multiple a baissé de façon durable : PER de 23,5 contre 34 en médiane sur 10 ans, parce que les taux sont plus hauts qu'en 2016-2021.",
+ "these": "Une société régulée de qualité, avec un complément militaire de long terme, qui fait croître son BPA d'environ 7 à 11 % par an grâce à sa base d'actifs. Le prix paie déjà cette qualité (prime sur le maillon). L'espérance tient surtout au dividende et à la croissance. Une entrée plus attractive dépend d'un recul du multiple ou de décisions favorables en 2027.",
+ "histoire": "Holding (siège à San Dimas, Californie) de Golden State Water Company (eau, Californie), de Bear Valley Electric Service (électricité, Big Bear Lake) et d'American States Utility Services (ASUS, réseaux d'eau et d'assainissement de bases militaires). Dividende versé chaque année depuis 1931 et relevé 72 années de suite (communiqué du 2026-11-04). Dates de création et historique détaillé : à vérifier dans le 10-K.",
+ "acces": "NYSE (AWR), en dollars ; ISIN US0298991011 (à vérifier). Société américaine : non éligible au PEA, compte-titres. Disponibilité Trade Republic : à vérifier. Retenue à la source américaine de 15 % sur les dividendes avec le formulaire W-8BEN (convention France–États-Unis), imputable en France.",
+ "piliers": [
+  {
+   "id": "02",
+   "nom": "Positionnement stratégique",
+   "note": 4,
+   "conf": "élevée",
+   "pour": [
+    "Monopole régulé d'un service essentiel : eau potable de plus de 80 communes californiennes, environ 265 000 branchements (communiqué du 2025-11-19)",
+    "Activité régulée = 79 % du chiffre d'affaires 2025 (eau 464,1 M$ + électricité 57,2 M$ sur 658,1 M$, communiqué du 2026-02-18)",
+    "Services aux bases militaires (ASUS) sous contrats fermes de 50 ans avec le gouvernement américain, résiliables seulement avec remboursement de l'investissement non amorti (10-Q du 3e trimestre 2026)"
+   ],
+   "contre": [
+    "Croissance bornée par le régulateur (CPUC) : 573,1 M$ d'investissements autorisés sur 2025-2027 (10-Q du 3e trimestre 2026)",
+    "Concentration géographique : Californie (sécheresse, incendies, politique tarifaire de l'État)",
+    "Pas d'acquisition d'envergure : rachats de petits réseaux (Norwalk pour 5,25 M$, demande de janvier 2026)"
+   ]
+  },
+  {
+   "id": "04",
+   "nom": "Avantage concurrentiel",
+   "note": 4,
+   "conf": "moyenne",
+   "pour": [
+    "Pas de concurrent sur le territoire desservi (concession régulée)",
+    "Rendement des fonds propres autorisé de 10,06 % (57 % de fonds propres, coût moyen du capital 7,93 %) maintenu jusqu'au 2027-12-31 par report du dossier (décision CPUC du 2025-11-18)",
+    "Rentabilité des fonds propres réalisée de 12,6 % sur douze mois (144,2 M$ / 1 143,0 M$ au 2026-09-30, calcul) grâce à ASUS ; marge d'exploitation de 30,9 % en 2025 (203,3 / 658,1 M$)"
+   ],
+   "contre": [
+    "Rendement plafonné et révisé tous les trois ans : le dossier de coût du capital de mai 2027 peut abaisser les 10,06 %",
+    "Contrats militaires à prix fixe, rémunération fixée par avenants avec l'administration (risque de retard de révision)",
+    "Mécanisme de neutralisation des volumes (WRAM) supprimé : la société en demande le rétablissement pour 2028-2030 (10-Q du 3e trimestre 2026)"
+   ]
+  },
+  {
+   "id": "05",
+   "nom": "Modèle économique",
+   "note": 4.5,
+   "conf": "élevée",
+   "pour": [
+    "Revenu quasi entièrement récurrent : tarifs régulés fixés pour trois ans (eau) et quatre ans (électricité), hausses de 2e année de 32,0 M$ au 2026-01-01",
+    "Carnet ASUS de 4,2 Md$ restant sur 13 à 48 ans, plus environ 31 M$ de nouveaux travaux attribués sur neuf mois 2026 (10-Q et communiqué du 2026-11-04)",
+    "Croissance de la base d'actifs : 185 à 220 M$ investis en 2026 et environ 1 Md$ demandé pour 2028-2030 (dossier du 2026-07-01)"
+   ],
+   "contre": [
+    "Volumes sensibles à la météo (El Niño, La Niña) sans neutralisation complète depuis la perte du WRAM",
+    "Croissance qui dépend des décisions du régulateur, pas de la demande",
+    "Contribution ASUS attendue à 0,63-0,67 $ par action en 2026, contre 0,61 $ en 2025 : croissance plus lente que l'eau"
+   ]
+  },
+  {
+   "id": "09",
+   "nom": "Santé financière et comptable",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "Dette nette/EBITDA d'environ 3,2 fois (calcul, EBITDA de douze mois estimé), sous la médiane du maillon (4,0)",
+    "Lignes de crédit : 195 M$ (AWR, 77 M$ tirés), 200 M$ (GSWC, 34 M$ tirés) jusqu'en juin 2029, 65 M$ (BVES, 4 M$) jusqu'en décembre 2028 ; 588 M$ d'autorisation d'emprunt CPUC restante",
+    "Programme d'émission d'actions de 200 M$ terminé le 2026-06-12 ; aucune nouvelle émission prévue avant fin 2029 (communiqué du 2026-11-04)"
+   ],
+   "contre": [
+    "Cash-flow libre 2025 de 18,8 M$ seulement (229,7 − 210,9 M$) pour 130,4 M$ de résultat : conversion de 14 %, dividendes (environ 75 M$) financés par la dette et les actions",
+    "Dette financière en hausse : 905,9 M$ au 2026-09-30 (dont 115 M$ de lignes bancaires) contre 782,7 M$ de dette à long terme fin 2025 (presse)",
+    "Dilution : 2 575 947 actions émises par le programme, 526 959 sur neuf mois 2026 ; 65 M$ d'obligations privées à refinancer le 2027-06-05 (sans engagement ferme)"
+   ]
+  },
+  {
+   "id": "14",
+   "nom": "Valorisation",
+   "note": 3,
+   "conf": "moyenne",
+   "pour": [
+    "PER de 23,5 sur douze mois, nettement sous la médiane propre de la société sur 10 ans (34, étage 1) ; VE/EBIT de 18,9 contre 25,6 en médiane sur 10 ans",
+    "VE/EBIT proche de la médiane du maillon (18,2), pour une qualité supérieure (rentabilité des capitaux 9,3 % contre 6,2 %, étage 1)",
+    "Rendement du dividende de 2,5 %, croissance du BPA d'environ 11 % en 2025 et sur neuf mois 2026"
+   ],
+   "contre": [
+    "Prime de 19 % sur le PER médian du maillon (23,5 contre 19,8) et VE/EBITDA de 15,5 contre 12,3",
+    "Rendement du cash-flow libre de 0,6 % (2025) : le prix repose sur la croissance de la base d'actifs et la constance du régulateur",
+    "Taux longs : un titre obligataire de fait, sensible à la hausse des taux"
+   ]
+  },
+  {
+   "id": "15",
+   "nom": "Scénarios et décision",
+   "note": 3,
+   "conf": "faible",
+   "pour": [
+    "Espérance centrale 12 mois d'environ 3 % dividende compris, 6,6 %/an sur 5 ans (calcul sur les scénarios)",
+    "Dividende en hausse de plus de 7 %/an visée par la société (politique publiée)",
+    "Pas d'émission d'actions jusqu'en 2029 : la croissance du BPA n'est plus diluée"
+   ],
+   "contre": [
+    "Décisions de 2027 (coût du capital, tarifs 2028-2030) : une baisse du rendement autorisé pèserait sur toute la période",
+    "Multiple déjà au-dessus du maillon : peu de marge de revalorisation",
+    "Risque d'incendie à Big Bear (Bear Valley) et responsabilité juridique californienne"
+   ]
+  }
+ ],
+ "calculs": [
+  [
+   "Cours retenu",
+   "86,19 $",
+   "Clôture du 2026-12-31 (étage 1, Yahoo). Plus haut 52 semaines 93,03 $ (−7,4 %)."
+  ],
+  [
+   "Actions",
+   "39,64 M",
+   "39 640 141 actions au 2026-11-03 (page de garde du 10-Q du 3e trimestre 2026)."
+  ],
+  [
+   "Capitalisation",
+   "3 417 M$",
+   "86,19 × 39,640141 M."
+  ],
+  [
+   "Dette nette (2026-09-30)",
+   "880,0 M$ hors loyers ; 888,2 M$ avec",
+   "Dette à long terme 73,231 (courante) + 717,711 + lignes bancaires 115,0 = 905,9 M$ − trésorerie 26,0 M$ ; loyers 8,3 M$ (2,4 + 5,9) (10-Q du 3e trimestre 2026)."
+  ],
+  [
+   "Valeur d'entreprise",
+   "4 305 M$",
+   "3 416,6 + 880,0 + 8,3."
+  ],
+  [
+   "PER",
+   "23,5 publié ; 23,4 ajusté",
+   "BPA dilué de douze mois au 2026-09-30 : 3,37 (2025) + 2,92 (9 mois 2026) − 2,63 (9 mois 2025) = 3,66 $ ; ajusté 3,37 + 2,86 − 2,54 = 3,69 $ (communiqués du 2026-02-18 et du 2026-11-04)."
+  ],
+  [
+   "VE/EBIT",
+   "18,9",
+   "EBIT de douze mois : 203,275 + 182,636 − 158,238 = 227,7 M$ ; 4 305 / 227,7."
+  ],
+  [
+   "VE/EBITDA",
+   "≈ 15,5",
+   "EBITDA de douze mois estimé : 227,7 + amortissements ≈ 50,7 M$ (47,8 M$ en 2025 + 6 %, amortissements des neuf mois 2025 non relevés) = 278,3 M$."
+  ],
+  [
+   "Rendement du cash-flow libre",
+   "0,6 % (2025)",
+   "Flux d'exploitation 2025 229,7 M$ (presse, d'après le 10-K) − investissements financés par la société 210,9 M$ (communiqué) = 18,8 M$ / 3 417 M$. Neuf mois 2026 : 201,7 − 155,5 = 46,2 M$ (10-Q)."
+  ],
+  [
+   "Conversion cash",
+   "14 %",
+   "18,8 / 130,4 M$ (2025). Normal pour une société régulée en phase d'investissement."
+  ],
+  [
+   "Dette nette/EBITDA",
+   "≈ 3,2",
+   "888,2 / 278,3 (EBITDA estimé)."
+  ],
+  [
+   "Rentabilité des fonds propres",
+   "12,6 %",
+   "Résultat net de douze mois 144,2 M$ (130,442 + 115,506 − 101,701) / fonds propres 1 143,0 M$ au 2026-09-30."
+  ],
+  [
+   "Dividende et rendement",
+   "2,182 $ ; 2,5 %",
+   "0,5455 $ × 4 (dividende trimestriel déclaré le 2026-10-26) / 86,19 ; taux de distribution 60 % du BPA de douze mois."
+  ],
+  [
+   "Part régulée",
+   "79 % du CA ; 82 % du BPA",
+   "CA 2025 eau + électricité 521,3 / 658,1 M$ ; ASUS 0,61 $ sur 3,37 $ de BPA 2025."
+  ],
+  [
+   "Croissance implicite",
+   "≈ 7,4 %",
+   "8 % − 0,6 % de rendement du cash-flow libre : le cours suppose que la base d'actifs continue de croître à ce rythme, ce que visent les dossiers tarifaires."
+  ]
+ ],
+ "scen12": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "Décision électricité conforme, BPA 2027 vers 3,95 $, baisse des taux, PER 25 : environ 99 $ (+15 %) plus 2,5 % de dividende."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "BPA 2027 vers 3,90 $, PER 22,5 : environ 88 $ (+2 %) plus le dividende, soit environ +4,6 %."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Crainte d'une baisse du rendement autorisé ou hausse des taux, PER 19 : environ 72 $ (−16 %), −14 % dividende compris. Espérance pondérée ≈ +3 %."
+  }
+ ],
+ "scen5": [
+  {
+   "n": "favorable",
+   "p": 25,
+   "t": "BPA +8,5 %/an (base d'actifs à 1 Md$ d'investissements accordée, WRAM rétabli), PER 25 : environ 12 %/an dividende compris."
+  },
+  {
+   "n": "central",
+   "p": 50,
+   "t": "BPA +7 %/an, PER 21 : environ 7 %/an dividende compris."
+  },
+  {
+   "n": "défavorable",
+   "p": 25,
+   "t": "Rendement autorisé abaissé, incident d'incendie ou taux hauts, BPA +4 %/an, PER 17 : environ 0 %/an. Espérance ≈ 6,6 %/an."
+  }
+ ],
+ "risques": [
+  "Baisse du rendement autorisé au dossier de coût du capital (dépôt au 2027-05-01, effet au 2028-01-01)",
+  "Décision tarifaire 2028-2030 en deçà de la demande (environ 1 Md$ d'investissements, WRAM)",
+  "Incendie à Big Bear : responsabilité de l'électricien en Californie",
+  "Sécheresse et volumes (météo)",
+  "Hausse des taux longs (valeur de rendement)",
+  "Retard des révisions de prix des contrats militaires"
+ ],
+ "changer": "Plus positif : rendement autorisé maintenu vers 10 % en 2028, WRAM rétabli, investissements 2028-2030 accordés près de 1 Md$, PER qui revient vers 20. Plus négatif : rendement autorisé sous 9,5 %, nouvelle émission d'actions avant 2029, incident d'incendie à Bear Valley, dette nette/EBITDA au-delà de 4.",
+ "faits": [
+  {
+   "d": "2025-01-30",
+   "t": "Décision CPUC sur les tarifs de l'eau 2025-2027 : environ 573,1 M$ d'investissements autorisés sur trois ans."
+  },
+  {
+   "d": "2025-11-18",
+   "t": "La CPUC reporte d'un an le dossier de coût du capital de l'eau (dépôt au 2027-05-01, effet au 2028-01-01) : rendement des fonds propres de 10,06 %, 57 % de fonds propres, coût moyen 7,93 % maintenus jusqu'au 2027-12-31."
+  },
+  {
+   "d": "2026-02-18",
+   "t": "Résultats 2025 : CA 658,1 M$ (+10,5 %), résultat net 130,4 M$, BPA dilué 3,37 $ (+10,9 % sur 3,04 $ ajusté), investissements 210,9 M$."
+  },
+  {
+   "d": "2026-06-12",
+   "t": "Fin du programme d'émission d'actions de 200 M$ ; pas de nouvelle émission prévue avant fin 2029."
+  },
+  {
+   "d": "2026-07-01",
+   "t": "Dépôt du dossier tarifaire de l'eau 2028-2030 : environ 1 Md$ d'investissements demandés et rétablissement du WRAM ; décision attendue au 4e trimestre 2027."
+  },
+  {
+   "d": "2026-11-04",
+   "t": "3e trimestre 2026 : BPA 1,06 $ (1,06 $), neuf mois 2,92 $ (+11,0 %), ajusté 2,86 $ (+12,6 %) ; dividende trimestriel 0,5455 $ (+8,2 % en 2026)."
+  }
+ ],
+ "dates": [
+  {
+   "d": "2027-02",
+   "t": "Résultats 2026 (mi-février d'après 2026, date à confirmer)"
+  },
+  {
+   "d": "2027-T1",
+   "t": "Décision CPUC sur les tarifs de Bear Valley 2027-2030 (demande : rendement des fonds propres 11,30 %, 60 % de fonds propres)"
+  },
+  {
+   "d": "2027-05-01",
+   "t": "Dépôt du dossier de coût du capital de l'eau (effet au 2028-01-01)"
+  },
+  {
+   "d": "2027-06-05",
+   "t": "Échéance de 65 M$ d'obligations privées de GSWC"
+  },
+  {
+   "d": "2027-T4",
+   "t": "Décision sur les tarifs de l'eau 2028-2030"
+  }
+ ],
+ "niveaux": "86,19 $ le 2026-12-31 ; plus haut de 52 semaines 93,03 $. Repères sur le BPA de douze mois (3,66 $) : PER 18 = 65,9 $ ; 22 = 80,5 $ ; 26 = 95,2 $. Médiane du maillon (PER 19,8) = 72,5 $.",
+ "dividende": "Dividende trimestriel de 0,5455 $ depuis le 3e trimestre 2026 (0,504 $ auparavant, +8,2 %), soit 2,182 $ par an et 2,5 % ; 1,939 $ versé en 2025 (1,791 $ en 2024). Versé chaque année depuis 1931, relevé 72 années consécutives ; croissance sur 5 ans de 8,4 %/an, sur 10 ans de 8,7 %/an ; politique : plus de 7 %/an à long terme (communiqué du 2026-11-04). Taux de distribution 60 %. Retenue à la source américaine de 15 % avec W-8BEN.",
+ "sensibilites": {
+  "taux d'intérêt": -2,
+  "décisions de la CPUC": 2,
+  "sécheresse": -1,
+  "incendies": -1,
+  "budget militaire américain": 1,
+  "inflation": -1
+ },
+ "liens": [
+  [
+   "AWK",
+   "pair (American Water Works), non noté"
+  ],
+  [
+   "CWT",
+   "pair californien (California Water Service), non noté"
+  ],
+  [
+   "WTRG",
+   "pair du maillon, noté le 2026-12-16"
+  ],
+  [
+   "SJW",
+   "pair californien (H2O America), non noté"
+  ]
+ ],
+ "pairs": "Médiane du maillon gaz-eau (États-Unis, 16 sociétés, étage 1) : PER 19,8, VE/EBIT 18,2, VE/EBITDA 12,3, dette nette/EBITDA 4,0, rendement du cash-flow libre −4,3 %, rentabilité des capitaux 6,2 %. AWR : PER 23,5, VE/EBIT 18,9, dette nette/EBITDA ≈ 3,2, cash-flow libre +0,6 %, rentabilité des capitaux 9,3 %. Déjà notées du maillon : WTRG (q 74 / p 50 / v 50, PER 23,5), CWCO (64/50/50), SVT.L (71/60/40), CNA.L (54/50/60), HER.MI (66/60/70), ENG.MC (65/40/40). AWR a la meilleure qualité de ces passes, pour une valorisation moyenne.",
+ "averifier": [
+  "Flux d'exploitation 2025 (229,7 M$, lu dans la presse, pas dans le 10-K) et investissements du tableau de flux 2025",
+  "Amortissements des neuf mois 2025 (EBITDA de douze mois estimé)",
+  "Base d'actifs régulés (rate base) de GSWC et BVES",
+  "Nom de l'auditeur (10-K 2025)",
+  "Nombre de bases militaires desservies par ASUS",
+  "ISIN et disponibilité Trade Republic",
+  "Date des résultats 2026"
+ ],
+ "sources": [
+  "American States Water, communiqué des résultats du 3e trimestre 2026, 2026-11-04 (8-K, https://www.sec.gov/Archives/edgar/data/0001056903/000162828026070210/exhibit991pressrelease2026.htm)",
+  "American States Water, 10-Q du 3e trimestre 2026 (https://www.sec.gov/Archives/edgar/data/0001056903/000162828026070205/awr-20260930.htm)",
+  "American States Water, communiqué des résultats 2025, 2026-02-18 (8-K, https://www.sec.gov/Archives/edgar/data/1056903/000162828026009130/exhibit991pressrelease2025.htm)",
+  "10-K 2025, index du dépôt du 2026-02-18 (https://www.sec.gov/Archives/edgar/data/1056903/0001628280-26-009114-index.html) — document non relu",
+  "American States Water, communiqués du 2025-01-17 et du 2025-11-19 sur le coût du capital (businesswire.com)",
+  "Zacks, 2026-02-19 : trésorerie, dette à long terme et flux d'exploitation 2025 (presse, à recouper au 10-K)",
+  "Cours et médianes : étage 1 (data/fundamentals/us.json, data/sectors.json), clôture du 2026-12-31"
+ ],
+ "depuis_la_derniere_fiche": "Première fiche.",
+ "note_methode": "Passe rapide : six piliers notés (02, 04, 05, 09, 14, 15). Qualité = 20 × (4×12 + 4×16 + 4,5×16 + 3×12) / 56 = 78,6 → 79 ; potentiel = 20 × 3 = 60 ; valorisation = 20 × 3 = 60. Notes renormalisées : NE se comparent PAS à celles d'une analyse complète. Pas de couche sectorielle pour ce maillon, méthode générale (avec les points propres aux sociétés régulées : rendement autorisé, décisions tarifaires, part régulée, contrats militaires). Douze mois glissants au 2026-09-30 (10-Q), plus récents que ceux de l'étage 1 (2026-06-30). Pour une société régulée, le cash-flow libre faible est structurel : le pilier 09 pèse surtout la dette et le financement.",
+ "petite": false
+}
