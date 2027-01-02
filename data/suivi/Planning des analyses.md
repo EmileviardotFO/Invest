@@ -9,15 +9,14 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2027-01-02 05:05 UTC.
+Généré le 2027-01-02 05:06 UTC.
 
-**File** : 1314 à faire · 4 en cours · 343 faites (file mise à jour le 2027-01-01).
+**File** : 1314 à faire · 3 en cours · 344 faites (file mise à jour le 2027-01-01).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
 ## En cours
 
-- Havas N.V. (HAVAS.AS) — rapide, commencée 2027-01-02T04:55:00Z
 - LAND SECURITIES GROUP PLC (LAND.L) — rapide, commencée 2027-01-02T04:55:00Z
 - COVIVIO HOTELS (COVH.PA) — rapide, commencée 2027-01-02T04:55:00Z
 - HMS Networks AB (HMS.ST) — rapide, commencée 2027-01-02T04:55:00Z
