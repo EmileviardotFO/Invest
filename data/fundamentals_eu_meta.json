@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "parametres": {
   "MIN_MCAP": 300000000.0,
   "REF_MCAP": 2000000000.0,
@@ -63,16 +63,6 @@
    "couvertes": 47,
    "reliees": 93
   },
-  "PT": {
-   "societes": 47,
-   "couvertes": 10,
-   "reliees": 19
-  },
-  "FI": {
-   "societes": 169,
-   "couvertes": 33,
-   "reliees": 117
-  },
   "SE": {
    "societes": 441,
    "couvertes": 146,
@@ -84,12 +74,12 @@
    "reliees": 79
   },
   "NO": {
-   "societes": 290,
+   "societes": 294,
    "couvertes": 47,
    "reliees": 161
   },
   "AT": {
-   "societes": 86,
+   "societes": 87,
    "couvertes": 16,
    "reliees": 44
   },
@@ -99,7 +89,7 @@
    "reliees": 22
   },
   "GB": {
-   "societes": 775,
+   "societes": 778,
    "couvertes": 235,
    "reliees": 454
   },
@@ -111,6 +101,11 @@
    "societes": 114,
    "couvertes": 7,
    "reliees": 33
+  },
+  "FI": {
+   "societes": 0,
+   "couvertes": 1,
+   "reliees": 90
   }
  },
  "reste_a_telecharger": 0,
@@ -293,27 +288,26 @@
  },
  "balises_retenues": {
   "ca": {
-   "ifrs-full:Revenue": 1391,
-   "ifrs-full:RevenueFromContractsWithCustomers": 264,
-   "ifrs-full:RevenueAndOperatingIncome": 90,
+   "ifrs-full:Revenue": 1280,
+   "ifrs-full:RevenueFromContractsWithCustomers": 254,
+   "ifrs-full:RevenueAndOperatingIncome": 87,
    "CASAP3_2021_FR:NetBankingIncome": 1,
-   "ifrs-full:InsuranceRevenue": 36,
-   "ifrs-full:RevenueFromSaleOfGoods": 47,
+   "ifrs-full:InsuranceRevenue": 33,
+   "ifrs-full:RevenueFromSaleOfGoods": 40,
    "bill:NetSales": 1,
    "socgen:NetBankingIncome": 1,
-   "evli:NetRevenue": 1,
    "BOU:NetBankingIncome": 1,
    "know:NetSales": 1,
    "c:Revenue": 1,
    "panoro:TotalRevenues": 1
   },
   "rn": {
-   "ifrs-full:ProfitLossAttributableToOwnersOfParent": 1521,
-   "ifrs-full:ProfitLoss": 532
+   "ifrs-full:ProfitLossAttributableToOwnersOfParent": 1401,
+   "ifrs-full:ProfitLoss": 511
   },
   "ebit": {
-   "ifrs-full:ProfitLossFromOperatingActivities": 1696,
-   "calcul : avant impôt + charges − produits financiers": 124,
+   "ifrs-full:ProfitLossFromOperatingActivities": 1572,
+   "calcul : avant impôt + charges − produits financiers": 115,
    "bcs:OperatingIncome": 1,
    "fnacdarty:OperatingIncome": 1,
    "vicat:EBIT": 1,
@@ -321,8 +315,7 @@
    "fundingcircle:OperatingIncome": 1,
    "genf:OperatingProfit": 1,
    "CPIFI:OperatingResult": 1,
-   "thermador:OperatingProfit": 1,
-   "trai:OperatingResult": 1
+   "thermador:OperatingProfit": 1
   },
   "dep": {
    "ifrs-full:DepreciationExpense": 64
@@ -331,48 +324,47 @@
    "ifrs-full:AmortisationExpense": 29
   },
   "cfo": {
-   "ifrs-full:CashFlowsFromUsedInOperatingActivities": 1859,
-   "ifrs-full:CashFlowsFromUsedInOperations": 62
+   "ifrs-full:CashFlowsFromUsedInOperatingActivities": 1727,
+   "ifrs-full:CashFlowsFromUsedInOperations": 57
   },
   "capex": {
-   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": 1198,
-   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets": 344
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities": 1137,
+   "ifrs-full:PurchaseOfPropertyPlantAndEquipmentIntangibleAssetsOtherThanGoodwillInvestmentPropertyAndOtherNoncurrentAssets": 277
   },
   "epsd": {
-   "ifrs-full:DilutedEarningsLossPerShare": 1629,
-   "ifrs-full:BasicAndDilutedEarningsLossPerShare": 193,
-   "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations": 133
+   "ifrs-full:DilutedEarningsLossPerShare": 1513,
+   "ifrs-full:BasicAndDilutedEarningsLossPerShare": 175,
+   "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations": 120
   },
   "div": {
-   "ifrs-full:DividendsPaid": 121,
-   "ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities": 464,
-   "ifrs-full:DividendsPaidClassifiedAsFinancingActivities": 1036
+   "ifrs-full:DividendsPaid": 112,
+   "ifrs-full:DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities": 444,
+   "ifrs-full:DividendsPaidClassifiedAsFinancingActivities": 943
   },
   "da": {
-   "ifrs-full:DepreciationAndAmortisationExpense": 542,
-   "ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 249,
-   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense": 421,
-   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpenseAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 176
+   "ifrs-full:DepreciationAndAmortisationExpense": 487,
+   "ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 190,
+   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpense": 403,
+   "ifrs-full:AdjustmentsForDepreciationAndAmortisationExpenseAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss": 164
   },
   "rachats": {
-   "ifrs-full:PaymentsToAcquireOrRedeemEntitysShares": 651
+   "ifrs-full:PaymentsToAcquireOrRedeemEntitysShares": 610
   },
   "tax": {
-   "ifrs-full:IncomeTaxExpenseContinuingOperations": 1830
+   "ifrs-full:IncomeTaxExpenseContinuingOperations": 1697
   },
   "pretax": {
-   "ifrs-full:ProfitLossBeforeTax": 1794
+   "ifrs-full:ProfitLossBeforeTax": 1664
   },
   "epsb": {
-   "ifrs-full:BasicEarningsLossPerShare": 1683,
-   "ifrs-full:BasicAndDilutedEarningsLossPerShare": 11,
-   "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations": 118,
+   "ifrs-full:BasicEarningsLossPerShare": 1558,
+   "ifrs-full:BasicAndDilutedEarningsLossPerShare": 9,
+   "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations": 108,
    "cem:BasicAndDilutedEarningsLossPerShare": 1,
    "gjensidigeforsikring:BasicAndDilutedEarningsLossPerShare": 1,
    "czn:BasicAndDilutedEarningsLossPerShare": 1,
    "amala:BasicAndDilutedEarningsLossPerShare": 1,
    "athexgroup:BasicAndDilutedEarningsLossPerShare": 1,
-   "Exel:BasicAndDilutedEarningsLossPerShare": 1,
    "gags:BasicAndDilutedEarningsLossPerShare": 1,
    "hemo:BasicAndDilutedEarningsLossPerShare": 1,
    "immou:BasicAndDilutedEarningsLossPerShare": 1,
@@ -383,23 +375,23 @@
    "wpb:BasicAndDilutedEarningsLossPerShare": 1
   },
   "sbc": {
-   "ifrs-full:AdjustmentsForSharebasedPayments": 530,
-   "ifrs-full:ExpenseFromSharebasedPaymentTransactionsWithEmployees": 26
+   "ifrs-full:AdjustmentsForSharebasedPayments": 517,
+   "ifrs-full:ExpenseFromSharebasedPaymentTransactionsWithEmployees": 24
   },
   "fcost": {
-   "ifrs-full:FinanceCosts": 105
+   "ifrs-full:FinanceCosts": 96
   },
   "cogs": {
-   "ifrs-full:CostOfSales": 118
+   "ifrs-full:CostOfSales": 108
   },
   "mb": {
-   "ifrs-full:GrossProfit": 716
+   "ifrs-full:GrossProfit": 696
   },
   "fincome": {
-   "ifrs-full:FinanceIncome": 81
+   "ifrs-full:FinanceIncome": 74
   },
   "fnet": {
-   "ifrs-full:FinanceIncomeCost": 39
+   "ifrs-full:FinanceIncomeCost": 38
   }
  },
  "formules": {
@@ -1830,29 +1822,6 @@
     "ifrs-full:IncomeTaxExpenseContinuingOperations=274"
    ]
   },
-  "EDP.LS": {
-   "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=3268",
-    "ifrs-full:CashFlowsFromUsedInOperations=3365",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=569",
-    "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=-96"
-   ]
-  },
-  "EGL.LS": {
-   "dette": [
-    "ifrs-full:NoncurrentDerivativeFinancialLiabilities=0",
-    "ifrs-full:OtherCurrentFinancialLiabilities=297",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=35"
-   ],
-   "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=624",
-    "ifrs-full:CashFlowsFromUsedInOperations=729",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=133",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=64",
-    "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=-40",
-    "ifrs-full:OtherOperatingIncomeExpense=43"
-   ]
-  },
   "ELI.BR": {
    "dette": [
     "eli:LongTermBorrowingsAndNonCurrentLeaseLiabilities=13969",
@@ -1995,14 +1964,6 @@
     "ifrs-full:ProfitLossFromContinuingOperationsAttributableToNoncontrollingInterests=-5"
    ]
   },
-  "FORTUM.HE": {
-   "dette": [
-    "ifrs-full:CurrentDerivativeFinancialLiabilities=257",
-    "ifrs-full:NoncurrentDerivativeFinancialLiabilities=174",
-    "ifrs-full:OtherCurrentFinancialLiabilities=1151",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=3595"
-   ]
-  },
   "FOUR.L": {
    "dette": []
   },
@@ -2066,15 +2027,6 @@
     "ifrs-full:OtherComprehensiveIncomeNetOfTaxHedgesOfNetInvestmentsInForeignOperations=2",
     "ifrs-full:ProfitLossFromContinuingOperations=4646",
     "ifrs-full:ProfitLossFromDiscontinuedOperations=17"
-   ]
-  },
-  "GALP.LS": {
-   "ebit": [
-    "ifrs-full:AdjustmentsForDecreaseIncreaseInOtherOperatingReceivables=-96",
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=1403",
-    "ifrs-full:DividendsReceivedClassifiedAsOperatingActivities=14",
-    "ifrs-full:MiscellaneousOtherOperatingExpense=366",
-    "ifrs-full:RevenueAndOperatingIncome=20238"
    ]
   },
   "GAW.L": {
@@ -2472,14 +2424,6 @@
     "kbc:AdjustmentsForDecreaseIncreaseInOperatingAssetsAssociatedWithDisposalGroupsAndOtherAssets=-12"
    ]
   },
-  "KEMIRA.HE": {
-   "dette": [
-    "ifrs-full:CurrentFinancialLiabilitiesAtAmortisedCost=106",
-    "ifrs-full:LoansAndAdvancesAtAmortisedCost=1",
-    "ifrs-full:NoncurrentFinancialLiabilitiesAtAmortisedCost=642",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=13"
-   ]
-  },
   "KGH.WA": {
    "dette": [
     "ifrs-full:CurrentDerivativeFinancialLiabilities=499",
@@ -2838,31 +2782,6 @@
     "ncc:SalesOfPropertyProjects=270"
    ]
   },
-  "NDA-FI.HE": {
-   "dette": [
-    "ifrs-full:DebtInstrumentsHeld=79872",
-    "ifrs-full:DebtSecurities=196276",
-    "ifrs-full:DerivativeFinancialLiabilities=18078"
-   ],
-   "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperations=-3164",
-    "ifrs-full:CashFlowsFromUsedInOperationsBeforeChangesInWorkingCapital=7880",
-    "ifrs-full:DividendsReceivedClassifiedAsOperatingActivities=5",
-    "ifrs-full:GainsLossesOnHedgesOfNetInvestmentsInForeignOperationsNetOfTax=-192",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=1476",
-    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=1223",
-    "ifrs-full:OperatingExpense=5405",
-    "ifrs-full:RevenueAndOperatingIncome=11743"
-   ]
-  },
-  "NESTE.HE": {
-   "dette": [
-    "NES:CurrentPortionOfNonCurrentBondsIssuedShortTermBorrowingsAndCurrentLeaseLiabilities=470",
-    "NES:NonCurrentPortionOfNonCurrentBondsIssuedLongtermBorrowingsAndNonCurrentLeaseLiabilities=4713",
-    "ifrs-full:CurrentDerivativeFinancialLiabilities=129",
-    "ifrs-full:NoncurrentDerivativeFinancialLiabilities=5"
-   ]
-  },
   "NEXI.MI": {
    "dette": [
     "ifrs-full:DebtSecurities=3383",
@@ -3133,12 +3052,6 @@
     "qq:LessTotalNetDerivativeFinancialInstrumentsCapitalisedBorrowingCostsAndLeaseLiabilities=-85"
    ]
   },
-  "QTCOM.HE": {
-   "dette": [
-    "qtgroupoyj:CurrentBorrowingsAndCurrentLeaseLiabilities=34",
-    "qtgroupoyj:NonCurrentBorrowingsAndNonCurrentLeaseLiabilities=109"
-   ]
-  },
   "RAT.L": {
    "dette": [
     "ifrs-full:LoansAndAdvancesToBanks=293",
@@ -3308,25 +3221,6 @@
     "ifrs-full:ProfitLossFromDiscontinuedOperations=-0",
     "saga:OtherComprehensiveGainsLossesExcludingRecyclingFromContinuingOperations=3",
     "saga:ProfitLossBeforeTaxFromContinuingOperations=2"
-   ]
-  },
-  "SAMPO.HE": {
-   "dette": [
-    "ifrs-full:OtherFinancialLiabilities=1413"
-   ],
-   "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=1759",
-    "ifrs-full:DividendsReceivedClassifiedAsOperatingActivities=42",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=439",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=413",
-    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=89",
-    "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=562",
-    "ifrs-full:MiscellaneousOtherOperatingExpense=651",
-    "ifrs-full:MiscellaneousOtherOperatingIncome=369",
-    "ifrs-full:ProfitLossFromContinuingOperations=1998",
-    "sam:IncomeTaxesAndInterestPaidClassifiedAsOperatingActivities=501",
-    "sam:ProfitLossBeforeTaxFromContinuingOperations=2436",
-    "sam:ProfitLossFromDivestedOperations=0"
    ]
   },
   "SAN.MC": {
@@ -3564,16 +3458,6 @@
    "dette": [
     "soitec:CurrentFinancialDebt=103",
     "soitec:NonCurrentFinancialDebt=517"
-   ]
-  },
-  "SON.LS": {
-   "ebit": [
-    "SON:ProfitFromContinuingOperationsBeforeInterestsDividendsGainsOrLossesFromJointVenturesAndAssociatesAndTax=425",
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=1093",
-    "ifrs-full:CashFlowsFromUsedInOperations=1226",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=57",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=25",
-    "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=-108"
    ]
   },
   "SPIE.PA": {
@@ -4048,12 +3932,6 @@
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=156"
    ]
   },
-  "WRT1V.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=99",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=409"
-   ]
-  },
   "XIOR.BR": {
    "ca": [
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=24",
@@ -4149,12 +4027,6 @@
   "AEX.L": {
    "dette": [
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=2"
-   ]
-  },
-  "AFAGR.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=0",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=0"
    ]
   },
   "AGAT.CO": {
@@ -4253,24 +4125,6 @@
     "ifrs-full:NoncurrentDerivativeFinancialLiabilities=1"
    ]
   },
-  "ALISA.HE": {
-   "dette": [
-    "ifrs-full:DebtInstrumentsHeldMeasuredAtFairValueThroughOtherComprehensiveIncome=15",
-    "ifrs-full:LoansAndAdvancesToBanks=8",
-    "ifrs-full:LoansAndAdvancesToCustomers=55"
-   ],
-   "ebit": [
-    "ifrs-full:AdjustmentsForIncreaseDecreaseInOtherOperatingPayables=-4",
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=-69",
-    "ifrs-full:CashFlowsFromUsedInOperationsBeforeChangesInWorkingCapital=4",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=0",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=0",
-    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=8",
-    "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=21",
-    "ifrs-full:OperatingExpense=14",
-    "ifrs-full:RevenueAndOperatingIncome=15"
-   ]
-  },
   "ALK.L": {
    "ebit": [
     "alk:EquitySettledTransactionsClassifiedAsOperatingActivities=1",
@@ -4363,12 +4217,6 @@
     "ifrs-full:RevenueFromInterest=4"
    ]
   },
-  "APETIT.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=8",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=11"
-   ]
-  },
   "API.L": {
    "ca": [
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=43"
@@ -4441,13 +4289,6 @@
     "ifrs-full:CashFlowsFromUsedInOperations=10",
     "ifrs-full:IncomeTaxExpenseContinuingOperations=0",
     "ifrs-full:MiscellaneousOtherOperatingIncome=0"
-   ]
-  },
-  "ASPO.HE": {
-   "dette": [
-    "aspooyj:HybridBond=0",
-    "aspooyj:LoansAndOverdraftFacilitiesCurrent=44",
-    "aspooyj:LoansAndOverdraftFacilitiesNonCurrent=194"
    ]
   },
   "ASTAK.AT": {
@@ -4687,9 +4528,6 @@
   "BIOA-B.ST": {
    "dette": []
   },
-  "BIOBV.HE": {
-   "dette": []
-  },
   "BIOG-B.ST": {
    "dette": []
   },
@@ -4781,17 +4619,6 @@
     "ifrs-full:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.25",
     "ifrs-full:DividendsRecognisedAsDistributionsToOwnersPerShare[iso4217:EUR/xbrli:shares]=0.25",
     "ifrs-full:NumberOfSharesIssued[xbrli:shares]=3.263e+07"
-   ]
-  },
-  "BOREO.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.3",
-    "ifrs-full:DilutedEarningsLossPerShareFromContinuingOperations[iso4217:EUR/xbrli:shares]=-0.3"
-   ],
-   "dette": [
-    "boreo:EquityRelatedBond=24",
-    "ifrs-full:OtherCurrentFinancialLiabilities=7",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=34"
    ]
   },
   "BOS.WA": {
@@ -5073,12 +4900,6 @@
     "ifrs-full:RevenueAndOperatingIncome=337"
    ]
   },
-  "CONSTI.HE": {
-   "dette": [
-    "CON:LongTermBorrowingsAndNonCurrentLeaseLiabilities=10",
-    "CON:ShortTermBorrowingsAndCurrentLeaseLiabilities=5"
-   ]
-  },
   "COR.L": {
    "ca": []
   },
@@ -5160,7 +4981,7 @@
   },
   "CTY1S.HE": {
    "ca": [
-    "ifrs-full:ProceedsFromSalesOfInvestmentProperty=60"
+    "ifrs-full:ProceedsFromSalesOfInvestmentProperty=-0"
    ]
   },
   "CTYA.L": {
@@ -5257,22 +5078,6 @@
     "ifrs-full:OtherNoncurrentFinancialLiabilities=1"
    ]
   },
-  "DIGIGR.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.67",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=-1.67"
-   ],
-   "dette": [
-    "digitalistgroupoyj:LongtermBorrowingsAndNoncurrentPayablesToRelatedPartiesAndNonCurrentLeaseLiabilities=5",
-    "digitalistgroupoyj:ShorttermBorrowingsAndCurrentLeaseLiabilitiesAndOutstandingCommitments=39"
-   ],
-   "ebit": [
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=0",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=-0",
-    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=1",
-    "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=0"
-   ]
-  },
   "DISH.L": {
    "ca": []
   },
@@ -5331,12 +5136,6 @@
   },
   "EIS.AT": {
    "dette": []
-  },
-  "ELEAV.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=5",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=5"
-   ]
   },
   "ELLA.L": {
    "actions": [],
@@ -5448,9 +5247,6 @@
     "ifrs-full:OtherOperatingIncomeExpense=-3"
    ],
    "ca": []
-  },
-  "ESON.LS": {
-   "dette": []
   },
   "EST.L": {
    "dette": [
@@ -5740,11 +5536,6 @@
     "ifrs-full:OtherNoncurrentFinancialLiabilities=6"
    ]
   },
-  "GOFORE.HE": {
-   "ca": [
-    "ifrs-full:RevenueFromRenderingOfServices=191"
-   ]
-  },
   "GPG.ST": {
    "ca": [
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=231"
@@ -5852,12 +5643,6 @@
     "ifrs-full:CurrentDerivativeFinancialLiabilities=11"
    ]
   },
-  "HEALTH.HE": {
-   "actions": [
-    "NIG:BasicEarningsLossPerShareClassAShares[iso4217:EUR/xbrli:shares]=-0.31",
-    "NIG:BasicEarningsLossPerShareClassBShares[iso4217:EUR/xbrli:shares]=-0.31"
-   ]
-  },
   "HEBA-B.ST": {
    "ca": [
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=83"
@@ -5904,12 +5689,6 @@
   "HGT.L": {
    "ca": [
     "ifrs-full:RevenueFromInterest=27"
-   ]
-  },
-  "HKFOODS.HE": {
-   "dette": [
-    "HKF:LongTermBorrowingsAndNonCurrentLeaseLiabilities=168",
-    "HKF:ShortTermBorrowingsAndCurrentLeaseLiabilities=26"
    ]
   },
   "HOIN04-PRO.OL": {
@@ -6088,12 +5867,6 @@
     "ifrs-full:ProceedsFromSalesOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities=0"
    ]
   },
-  "INVEST.HE": {
-   "dette": [
-    "INV:LongTermBorrowingsAndNonCurrentLeaseLiabilities=14",
-    "INV:ShortTermBorrowingsAndCurrentLeaseLiabilities=1"
-   ]
-  },
   "IOT.MI": {
    "actions": [
     "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0",
@@ -6187,29 +5960,10 @@
     "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR/xbrli:shares]=0"
    ]
   },
-  "KOSKI.HE": {
-   "dette": [
-    "ifrs-full:CurrentDerivativeFinancialLiabilities=0",
-    "ifrs-full:OtherCurrentFinancialLiabilities=5",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=43"
-   ]
-  },
-  "KSL.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=9",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=66"
-   ]
-  },
   "KTCG.VI": {
    "dette": [
     "ifrs-full:CurrentFinancialLiabilitiesAtAmortisedCost=110",
     "ifrs-full:NoncurrentFinancialLiabilitiesAtAmortisedCost=0"
-   ]
-  },
-  "LAMOR.HE": {
-   "actions": [
-    "ifrs-full:BasicEarningsLossPerShare[iso4217:EUR]=-0.06",
-    "ifrs-full:DilutedEarningsLossPerShare[iso4217:EUR]=-0.06"
    ]
   },
   "LAT.PA": {
@@ -6264,12 +6018,6 @@
     "ifrs-full:CurrentFinancialLiabilitiesAtAmortisedCost=9",
     "ifrs-full:NoncurrentFinancialLiabilitiesAtAmortisedCost=30",
     "ifrs-full:OtherCurrentFinancialLiabilities=1"
-   ]
-  },
-  "LINDEX.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=83",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=0"
    ]
   },
   "LIO.L": {
@@ -6355,17 +6103,6 @@
     "ifrs-full:MiscellaneousOtherOperatingIncome=0"
    ]
   },
-  "MANTA.HE": {
-   "dette": [
-    "ifrs-full:OtherFinancialLiabilities=301"
-   ],
-   "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=127",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=26",
-    "ifrs-full:IncomeTaxesPaidClassifiedAsOperatingActivities=43",
-    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=28"
-   ]
-  },
   "MCOV-B.ST": {
    "ca": [
     "ifrs-full:CostOfSales=1827",
@@ -6383,9 +6120,6 @@
     "ΑΥΤ:LongTermBorrowingsAndNonCurrentLeaseLiabilities=8",
     "ΑΥΤ:ShortTermBorrowingsAndCurrentLeaseLiabilities=1"
    ]
-  },
-  "MEKKO.HE": {
-   "dette": []
   },
   "MER.L": {
    "actions": [],
@@ -6450,13 +6184,6 @@
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=3",
     "ifrs-full:OtherNoncurrentFinancialLiabilities=5"
-   ]
-  },
-  "MUSTI.HE": {
-   "dette": [
-    "ifrs-full:CurrentDerivativeFinancialLiabilities=1",
-    "ifrs-full:NoncurrentDerivativeFinancialLiabilities=0",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=110"
    ]
   },
   "MVCT.L": {
@@ -6773,12 +6500,6 @@
     "ifrs-full:DilutedEarningsLossPerShareFromDiscontinuedOperations[iso4217:EUR/xbrli:shares]=0"
    ]
   },
-  "OLVAS.HE": {
-   "dette": [
-    "OLV:CurrentBorrowingsAndCurrentPortionOfNonCurrentBorrowingsAndCurrentLeaseLiabilities=20",
-    "OLV:LongTermBorrowingsAndNonCurrentLeaseLiabilities=23"
-   ]
-  },
   "ONCIN.OL": {
    "dette": []
   },
@@ -6937,11 +6658,6 @@
     "ifrs-full:CurrentPortionOfLongtermBorrowings=15"
    ]
   },
-  "PHR.LS": {
-   "ca": [
-    "ifrs-full:OtherCashReceiptsFromSalesOfInterestsInJointVenturesClassifiedAsInvestingActivities=-0"
-   ]
-  },
   "PINF.MI": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=14",
@@ -6978,12 +6694,6 @@
     "ifrs-full:ProceedsFromSalesOfInvestmentProperty=894"
    ]
   },
-  "PNA1V.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=3",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=15"
-   ]
-  },
   "PNPL.L": {
    "actions": [
     "pnpl:BasicAndDilutedLossPerShare[iso4217:GBP/xbrli:shares]=-0.0026"
@@ -6994,12 +6704,6 @@
     "ifrs-full:OtherCurrentFinancialLiabilities=1",
     "vrankenpommery:BorrowingsAndFinancialDebts=419",
     "vrankenpommery:LoansAndBankOverdrafts=350"
-   ]
-  },
-  "PON1V.HE": {
-   "dette": [
-    "pons:LongTermBorrowingsAndNonCurrentLeaseLiabilities=61",
-    "pons:ShortTermBorrowingsAndCurrentLeaseLiabilities=17"
    ]
   },
   "PPGO.OL": {
@@ -7140,25 +6844,6 @@
     "ifrs-full:RevenueFromInterest=50"
    ]
   },
-  "RAM.LS": {
-   "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=8",
-    "ifrs-full:ComprehensiveIncomeFromContinuingOperationsAttributableToNoncontrollingInterests=0",
-    "ifrs-full:ComprehensiveIncomeFromContinuingOperationsAttributableToOwnersOfParent=6",
-    "ifrs-full:ComprehensiveIncomeFromDiscontinuedOperationsAttributableToNoncontrollingInterests=0",
-    "ifrs-full:ComprehensiveIncomeFromDiscontinuedOperationsAttributableToOwnersOfParent=3",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=2",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=1",
-    "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=-0",
-    "ifrs-full:ProfitLossFromContinuingOperations=6",
-    "ifrs-full:ProfitLossFromDiscontinuedOperations=3"
-   ]
-  },
-  "RAUTE.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=0"
-   ]
-  },
   "RAY-B.ST": {
    "dette": []
   },
@@ -7227,12 +6912,6 @@
     "ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities=19",
     "ring:InterestReceivedOnDepositsFromBanksClassifiedAsOperatingActivities=-49",
     "ring:SumOperatingExpenses=-545"
-   ]
-  },
-  "ROBIT.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=5",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=16"
    ]
   },
   "ROGS.OL": {
@@ -7333,12 +7012,6 @@
   "RVRC.ST": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=47"
-   ]
-  },
-  "SAGCV.HE": {
-   "dette": [
-    "ifrs-full:LoansAndAdvancesToCustomers=2",
-    "ifrs-full:OtherCurrentFinancialLiabilities=14"
    ]
   },
   "SANB.L": {
@@ -7529,9 +7202,6 @@
     "showroomprivegroup:ShorttermFinancialLiabilities=6"
    ]
   },
-  "SSH1V.HE": {
-   "dette": []
-  },
   "SSL.MI": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=91",
@@ -7649,9 +7319,6 @@
    ],
    "ca": []
   },
-  "TAALA.HE": {
-   "dette": []
-  },
   "TBCG.L": {
    "dette": [
     "TBCG:DebtSecuritiesInIssue=1008",
@@ -7709,12 +7376,6 @@
   "TLGO.MC": {
    "dette": []
   },
-  "TOKMAN.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=143",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=813"
-   ]
-  },
   "TOWN.L": {
    "dette": [
     "ifrs-full:OtherCurrentFinancialLiabilities=29",
@@ -7738,12 +7399,6 @@
   },
   "TRD.L": {
    "dette": []
-  },
-  "TRH1V.HE": {
-   "dette": [
-    "ifrs-full:OtherCurrentFinancialLiabilities=0",
-    "ifrs-full:OtherNoncurrentFinancialLiabilities=0"
-   ]
   },
   "TRI.WA": {
    "ebit": [
@@ -7797,21 +7452,6 @@
     "trpropinvetrplc:NetAssetValuePerOrdinaryShare[iso4217:GBP/xbrli:shares]=3.335"
    ],
    "dette": []
-  },
-  "UNITED.HE": {
-   "dette": [
-    "ifrs-full:DebtInstrumentsHeld=1",
-    "ifrs-full:FinancialLiabilitiesAtAmortisedCost=0",
-    "ifrs-full:LoansAndReceivables=0"
-   ],
-   "ebit": [
-    "ifrs-full:CashFlowsFromUsedInOperatingActivities=7",
-    "ifrs-full:IncomeTaxExpenseContinuingOperations=4",
-    "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities=7",
-    "ifrs-full:InterestPaidClassifiedAsOperatingActivities=1",
-    "ifrs-full:InterestReceivedClassifiedAsOperatingActivities=2",
-    "ifrs-full:OtherCashReceiptsFromOperatingActivities=0"
-   ]
   },
   "UNT.WA": {
    "dette": [
@@ -8375,6 +8015,10 @@
    "2023-12-31"
   ],
   [
+   "CTY1S.HE",
+   "2023-12-31"
+  ],
+  [
    "CTYA.L",
    "2023-06-30"
   ],
@@ -8485,10 +8129,6 @@
   [
    "HOIN04-PRO.OL",
    "2021-12-31"
-  ],
-  [
-   "HONBS.HE",
-   "2023-12-31"
   ],
   [
    "HUG.WA",
@@ -8643,10 +8283,6 @@
    "2023-12-31"
   ],
   [
-   "PAMPALO.HE",
-   "2022-12-31"
-  ],
-  [
    "PAT.WA",
    "2022-12-31"
   ],
@@ -8673,10 +8309,6 @@
   [
    "PKP.WA",
    "2023-12-31"
-  ],
-  [
-   "PNA1V.HE",
-   "2024-10-31"
   ],
   [
    "POLN.L",
@@ -8954,13 +8586,6 @@
    3633.0
   ],
   [
-   "HIAB.HE",
-   "Hiab Oyj",
-   "Finlande",
-   "",
-   3489.0
-  ],
-  [
    "VID.MC",
    "VIDRALA SA",
    "Espagne",
@@ -9206,13 +8831,6 @@
    1087.0
   ],
   [
-   "PTVAIAOM0003.LS",
-   "CUF, SA",
-   "Portugal",
-   "",
-   1084.0
-  ],
-  [
    "VIT-B.ST",
    "Vitec Software Group AB (publ)",
    "Suède",
@@ -9402,13 +9020,6 @@
    867.0
   ],
   [
-   "GRK.HE",
-   "GRK Infra Oyj",
-   "Finlande",
-   "",
-   851.0
-  ],
-  [
    "LAMDA.AT",
    "LAMDA Development - Ανώνυμη Εταιρεία Συμμετοχών και Αξιοποίησης Ακινήτων",
    "Grèce",
@@ -9486,13 +9097,6 @@
    757.0
   ],
   [
-   "TTALO.HE",
-   "Terveystalo Oyj",
-   "Finlande",
-   "",
-   756.0
-  ],
-  [
    "HTRO.ST",
    "HEXATRONIC GROUP AB",
    "Suède",
@@ -9526,13 +9130,6 @@
    "Suède",
    "",
    701.0
-  ],
-  [
-   "HARVIA.HE",
-   "Harvia Oyj",
-   "Finlande",
-   "",
-   698.0
   ],
   [
    "ENGCON-B.ST",
@@ -9589,13 +9186,6 @@
    "Royaume-Uni",
    "",
    634.0
-  ],
-  [
-   "YIT.HE",
-   "YIT Oyj",
-   "Finlande",
-   "",
-   631.0
   ],
   [
    "BMY.L",
@@ -9855,13 +9445,6 @@
    "Royaume-Uni",
    "",
    364.0
-  ],
-  [
-   "TOKMAN.HE",
-   "Tokmanni Group Oyj",
-   "Finlande",
-   "",
-   359.0
   ],
   [
    "BMAX.ST",
@@ -10263,12 +9846,6 @@
    ]
   ],
   [
-   "CTT.LS",
-   [
-    "marge brute > 90 % hors logiciel"
-   ]
-  ],
-  [
    "CWK.L",
    [
     "dette lue par passifs financiers : à vérifier"
@@ -10296,18 +9873,6 @@
    "EDEN.PA",
    [
     "ROIC > 150 %"
-   ]
-  ],
-  [
-   "EDP.LS",
-   [
-    "résultat d'exploitation introuvable"
-   ]
-  ],
-  [
-   "EGL.LS",
-   [
-    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -10395,22 +9960,10 @@
    ]
   ],
   [
-   "FORTUM.HE",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "FOUR.L",
    [
     "dette introuvable : balise à vérifier",
     "ROIC > 150 %"
-   ]
-  ],
-  [
-   "GALP.LS",
-   [
-    "résultat d'exploitation introuvable"
    ]
   ],
   [
@@ -10565,24 +10118,6 @@
    ]
   ],
   [
-   "KEMIRA.HE",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "KESKOB.HE",
-   [
-    "dette lue par composantes : à vérifier"
-   ]
-  ],
-  [
-   "KNEBV.HE",
-   [
-    "dette lue par passifs financiers : à vérifier"
-   ]
-  ],
-  [
    "KNOS.L",
    [
     "dette introuvable : balise à vérifier",
@@ -10725,12 +10260,6 @@
    ]
   ],
   [
-   "NESTE.HE",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "NEXI.MI",
    [
     "dette introuvable : balise à vérifier"
@@ -10822,12 +10351,6 @@
    ]
   ],
   [
-   "QTCOM.HE",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
    "RATO-B.ST",
    [
     "dette introuvable : balise à vérifier"
@@ -10849,12 +10372,6 @@
    "REL.L",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "RENE.LS",
-   [
-    "marge brute > 90 % hors logiciel"
    ]
   ],
   [
@@ -10923,12 +10440,6 @@
    "SAGA.L",
    [
     "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "SANOMA.HE",
-   [
-    "dette lue par passifs financiers : à vérifier"
    ]
   ],
   [
@@ -11024,12 +10535,6 @@
    ]
   ],
   [
-   "SON.LS",
-   [
-    "dette lue par composantes : à vérifier"
-   ]
-  ],
-  [
    "SPIE.PA",
    [
     "dette introuvable : balise à vérifier"
@@ -11037,12 +10542,6 @@
   ],
   [
    "SRG.MI",
-   [
-    "dette lue par passifs financiers : à vérifier"
-   ]
-  ],
-  [
-   "STERV.HE",
    [
     "dette lue par passifs financiers : à vérifier"
    ]
@@ -11202,12 +10701,6 @@
    [
     "dette lue par composantes : à vérifier",
     "résultat d'exploitation introuvable"
-   ]
-  ],
-  [
-   "WRT1V.HE",
-   [
-    "dette introuvable : balise à vérifier"
    ]
   ],
   [
@@ -11562,18 +11055,6 @@
    ]
   ],
   [
-   "TOKMAN.HE",
-   [
-    "dette introuvable : balise à vérifier"
-   ]
-  ],
-  [
-   "TYRES.HE",
-   [
-    "dette lue par passifs financiers : à vérifier"
-   ]
-  ],
-  [
    "VENDO.OL",
    [
     "marge brute > 90 % hors logiciel"
@@ -11612,16 +11093,18 @@
  ],
  "journal": [
   "BCE : 45 devises ; EUR/USD 1.0585",
-  "Rapports listés : 16123 (FR 1191, NL 658, BE 709, IT 874, ES 734, PT 275, FI 1169, SE 1841, DK 2267, NO 1199, AT 603, LU 266, GB 3008, PL 876, GR 711, IE 0, DE 0)",
-  "Correspondances par le classement à la main : 721",
-  "Recherche Yahoo : 0 sociétés cherchées, 0 trouvées (0 s) ; 0 reportées au prochain passage",
-  "Rapports à lire : 4800 (4800 déjà en cache, 0 à télécharger)",
-  "Rapports illisibles ou non téléchargés : 32",
-  "Téléchargés : 0 ; reportés au prochain passage (temps écoulé) : 0 (1106 s)",
-  "Sociétés avec au moins 2 exercices lisibles : 1900",
-  "Cours trouvés : 1891 sur 1900",
-  "Fiches Yahoo lues : 709",
-  "Univers (capitalisation ≥ 300 M$) : 807 sociétés",
+  "Échec https://filings.xbrl.org/api/filings?filter%5Bcountry%5D=PT&include=entity&page%5Bsize%5D=1000&page%5Bnumber%5D=1&sort=p (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Échec https://filings.xbrl.org/api/filings?filter%5Bcountry%5D=FI&include=entity&page%5Bsize%5D=1000&page%5Bnumber%5D=1&sort=p (<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>)",
+  "Rapports listés : 14710 (FR 1191, NL 658, BE 709, IT 874, ES 734, PT 0, FI 0, SE 1841, DK 2267, NO 1199, AT 603, LU 266, GB 3008, PL 876, GR 711, IE 0, DE 0)",
+  "Correspondances par le classement à la main : 685",
+  "Recherche Yahoo : 2 sociétés cherchées, 0 trouvées (2 s) ; 0 reportées au prochain passage",
+  "Rapports à lire : 4434 (4433 déjà en cache, 1 à télécharger)",
+  "Rapports illisibles ou non téléchargés : 31",
+  "Téléchargés : 1 ; reportés au prochain passage (temps écoulé) : 0 (1131 s)",
+  "Sociétés avec au moins 2 exercices lisibles : 1766",
+  "Cours trouvés : 1757 sur 1766",
+  "Fiches Yahoo lues : 673",
+  "Univers (capitalisation ≥ 300 M$) : 765 sociétés",
   "BGEO.L : pas de taux BCE pour GBP -> GEL",
   "SEPL.L : pas de taux BCE pour GBP -> NGN"
  ]
