@@ -13744,6 +13744,46 @@
      "15": 2
     }
    }
+  ],
+  "OPFI": [
+   {
+    "tk": "OPFI",
+    "d": "2027-01-02",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 04 h 47",
+    "type": "rapide",
+    "cours": 5.05,
+    "verdict": "à surveiller — prêteur en ligne à taux très élevés (rendement moyen de 130,8 % sur neuf mois 2026) payé 3,7 fois le bénéfice ajusté de douze mois (1,35 $) et 0,97 fois ses fonds propres, contre 13,3 et 1,9 pour la médiane du maillon, avec une rentabilité des fonds propres ajustée d'environ 31 %. Mais la qualité du crédit se dégrade (pertes nettes de 53,2 % des créances moyennes sur neuf mois contre 45,5 %), la prévision de bénéfice ajusté 2026 a été ramenée de 153-160 M$ à 115-120 M$, l'achat d'une banque (BNCCORP) a échoué face aux régulateurs le 2026-12-29 et tout le modèle repose sur trois banques partenaires, contesté en Californie (appel du DFPI pendant). La décote paie un risque réglementaire qui peut être existentiel : piège possible, rien à décider avant les résultats 2026 et l'issue de l'appel californien.",
+    "n": {
+     "q": 49,
+     "p": 50,
+     "v": 80,
+     "conf": "moyenne",
+     "per": 3.7,
+     "per_base": "BPA ajusté de douze mois au 2026-09-30 (1,35 $) ; publié 2,9 sur le BPA dilué (1,77 $), gonflé par la réévaluation des bons de souscription",
+     "ev": null,
+     "evk": "sans objet (prêteur : pas de VE)",
+     "fcf": null,
+     "cap": 0.43,
+     "cap_unit": "Md$",
+     "p_b": 0.97,
+     "roe": 30.9,
+     "nco": 53.2,
+     "yield": 130.8,
+     "dette_creances": 67.4,
+     "piege": true,
+     "petite": true
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 49, potentiel 50, valorisation 80, confiance moyenne. Petite capitalisation. OppFi (NYSE : OPFI, Chicago) : prêteur en ligne à taux élevés (prêt à tempérament OppLoans, ~1 950 $, 11 mois, 40 États) via trois banques partenaires (100 % des prêts). 2025 : CA 597 M$ (+13,5 %), bénéfice ajusté 139,8 M$, BPA ajusté 1,59 $. 2026 : CA T3 −3,8 %, pertes nettes 53,2 % des créances moyennes sur neuf mois (45,5 %), rendement 130,8 % ; prévision de bénéfice ajusté abaissée de 153-160 à 115-120 M$. Up-C supprimée le 2026-04-28 (TRA racheté 40,8 M$), bons de souscription expirés le 2026-07-20 ; rachat de BNC National Bank abandonné (demandes retirées le 2026-11-03, accord résilié le 2026-12-29). Appel du DFPI californien pendant contre le modèle bancaire. Calculs (cours 5,05 $, 84,73 M d'actions) : capitalisation 428 M$, PER ajusté 3,7 (médiane 13,3), PER publié 2,9 gonflé par +36,2 M$ de réévaluation des bons, cours / fonds propres 0,97 (1,9), rentabilité des fonds propres ajustée ≈ 31 %, dette / créances 67 %, échéances 2029-2030. Piège possible : risque réglementaire existentiel. Non éligible au PEA. Verdict : à surveiller.",
+    "pil": {
+     "02": 2.5,
+     "04": 2,
+     "05": 2.5,
+     "09": 3,
+     "14": 4,
+     "15": 2.5
+    }
+   }
   ]
  }
 }

@@ -15,12 +15,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 182
+- pas encore contrôlée : 183
 - corrigé : 91
 - ok : 62
 - à revoir : 6
 
-Dernier contrôle enregistré : **2027-01-01**. Fiches pas encore contrôlées : **182** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2027-01-01**. Fiches pas encore contrôlées : **183** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -420,6 +420,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - DNO.OL — complète, analyse du 2027-01-02
 - EVN.VI — rapide, analyse du 2027-01-02
 - HEIJM.AS — rapide, analyse du 2027-01-02
+- OPFI — rapide, analyse du 2027-01-02
 - SIRI — rapide, analyse du 2027-01-02
 - TSN — rapide, analyse du 2027-01-02
 
