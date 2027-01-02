@@ -4,18 +4,11 @@
  "file": {
   "total": 1661,
   "todo": 1314,
-  "en_cours": 1,
-  "fait": 346,
+  "en_cours": 0,
+  "fait": 347,
   "maj_file": "2027-01-01"
  },
- "en_cours": [
-  {
-   "symbol": "HMS.ST",
-   "name": "HMS Networks AB",
-   "type": "rapide",
-   "started": "2027-01-02T04:55:00Z"
-  }
- ],
+ "en_cours": [],
  "planning": [
   {
    "heure_locale": "2027-01-03 01:13",
@@ -935,11 +928,11 @@
  },
  "realise": {
   "complete": 53,
-  "rapide": 293
+  "rapide": 294
  },
  "rythme_7_jours": {
   "complete": 2.0,
-  "rapide": 11.9
+  "rapide": 12.0
  },
  "projection_objectif": {
   "complete": "atteint",
@@ -1117,9 +1110,9 @@
   {
    "date": "2027-01-02",
    "complete": 2,
-   "rapide": 11,
+   "rapide": 12,
    "cumul_complete": 53,
-   "cumul_rapide": 293
+   "cumul_rapide": 294
   }
  ],
  "secteurs": {
@@ -1179,7 +1172,7 @@
    "complete_fait": 3
   },
   "tech": {
-   "fait": 21,
+   "fait": 22,
    "todo": 88,
    "complete_fait": 6
   },
@@ -5285,7 +5278,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 187,
+  "pas encore contrôlée": 188,
   "ok": 62,
   "corrigé": 91,
   "à revoir": 6
@@ -6203,6 +6196,11 @@
   },
   {
    "symbole": "HEIJM.AS",
+   "date": "2027-01-02",
+   "type": "rapide"
+  },
+  {
+   "symbole": "HMS.ST",
    "date": "2027-01-02",
    "type": "rapide"
   },

@@ -15,12 +15,12 @@ Brief du double contrôle (relecture indépendante, à la source, des analyses d
 
 ## État des fiches analysées
 
-- pas encore contrôlée : 187
+- pas encore contrôlée : 188
 - corrigé : 91
 - ok : 62
 - à revoir : 6
 
-Dernier contrôle enregistré : **2027-01-01**. Fiches pas encore contrôlées : **187** (prises au prochain contrôle, les plus anciennes d'abord).
+Dernier contrôle enregistré : **2027-01-01**. Fiches pas encore contrôlées : **188** (prises au prochain contrôle, les plus anciennes d'abord).
 
 ## Évolution du taux d'erreur
 
@@ -423,6 +423,7 @@ Taux d'erreur = (corrigé + à refaire) / fiches contrôlées. Au-delà de 20 % 
 - EVN.VI — rapide, analyse du 2027-01-02
 - HAVAS.AS — rapide, analyse du 2027-01-02
 - HEIJM.AS — rapide, analyse du 2027-01-02
+- HMS.ST — rapide, analyse du 2027-01-02
 - LAND.L — rapide, analyse du 2027-01-02
 - OPFI — rapide, analyse du 2027-01-02
 - SIRI — rapide, analyse du 2027-01-02
