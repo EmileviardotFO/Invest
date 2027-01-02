@@ -2,29 +2,29 @@
 type: suivi
 thème: "[[Invest Outlook]]"
 agent: invest-outlook
-maj: 2027-01-01
+maj: 2027-01-02
 source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/Invest/blob/main/data/suivi)"
 ---
 # Planning des analyses
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2027-01-01 10:12 UTC.
+Généré le 2027-01-02 01:27 UTC.
 
-**File** : 1327 à faire · 0 en cours · 333 faites (file mise à jour le 2027-01-01).
+**File** : 1320 à faire · 6 en cours · 334 faites (file mise à jour le 2027-01-01).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 02/01/2027
+## En cours
 
-### Passe de 01:13
-- **Complète** : DNO (DNO.OL) — exploration-production · Norvège · source leader
-- Rapide : Heijmans (HEIJM.AS) — construction-ingenierie · Pays-Bas · source radar
-- Rapide : EVN AG (EVN.VI) — electricite · Autriche · source radar
-- Rapide : AMERICAN STATES WATER CO (AWR) — gaz-eau · États-Unis · source radar
-- Rapide : TYSON FOODS, INC. (TSN) — agroalimentaire · États-Unis · source leader
-- Rapide : SIRIUS XM HOLDINGS INC. (SIRI) — medias · États-Unis · source radar
-- Rapide : Amrize Ltd (AMRZ) — materiaux-construction · États-Unis · source leader
+- DNO (DNO.OL) — complète, commencée 2027-01-02T01:20:00Z
+- EVN AG (EVN.VI) — rapide, commencée 2027-01-02T01:20:00Z
+- AMERICAN STATES WATER CO (AWR) — rapide, commencée 2027-01-02T01:20:00Z
+- TYSON FOODS, INC. (TSN) — rapide, commencée 2027-01-02T01:20:00Z
+- SIRIUS XM HOLDINGS INC. (SIRI) — rapide, commencée 2027-01-02T01:20:00Z
+- Amrize Ltd (AMRZ) — rapide, commencée 2027-01-02T01:20:00Z
+
+## Nuit du 02/01/2027
 
 ### Passe de 04:47
 - **Complète** : Coloplast (COLO-B.CO) — materiel-medical · Danemark · source leader
@@ -154,4 +154,15 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : EDREAMS ODIGEO SA (EDR.MC) — loisirs-voyage · Espagne · source radar · petite capitalisation
 - Rapide : INDRA SISTEMAS, S.A. (IDR.MC) — aeronautique-defense · Espagne · source leader
 - Rapide : Greencore Group plc (GNC.L) — agroalimentaire · Royaume-Uni · source radar · petite capitalisation
+
+## Nuit du 09/01/2027
+
+### Passe de 01:13
+- **Complète** : Grifols (GRF.MC) — biotech · Espagne · source leader
+- Rapide : Synchrony Financial (SYF) — credit-conso · États-Unis · source leader
+- Rapide : Iridium Communications Inc. (IRDM) — telecoms · États-Unis · source radar
+- Rapide : SHOPIFY INC. (SHOP) — logiciels · États-Unis · source leader
+- Rapide : Terreno Realty Corp (TRNO) — foncieres · États-Unis · source radar
+- Rapide : Liberty Media Corp (FWONA) — medias · États-Unis · source leader
+- Rapide : Clearway Energy, Inc. (CWEN) — electricite · États-Unis · source radar · petite capitalisation
 

@@ -2,21 +2,21 @@
 type: suivi
 thème: "[[Invest Outlook]]"
 agent: invest-outlook
-maj: 2027-01-01
+maj: 2027-01-02
 source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/Invest/blob/main/data/suivi)"
 ---
 # Avancement des analyses
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2027-01-01 10:12 UTC.
+Généré le 2027-01-02 01:27 UTC.
 
 ## Objectif
 
 | | Objectif au 07/01/2027 | Réalisé | Reste | Rythme (moyenne 7 derniers jours actifs) | Atteint vers |
 |---|---|---|---|---|---|
-| Complètes | 50 | 51 | 0 | 2,0 / jour | atteint |
-| Rapides | 300 | 282 | 18 | 12,0 / jour | 2027-01-03 |
+| Complètes | 50 | 51 | 0 | 1,7 / jour | atteint |
+| Rapides | 300 | 283 | 17 | 10,4 / jour | 2027-01-04 |
 
 Décompte : éléments passés à « fait » dans `data/queue.json` (les analyses faites hors de la file, comme les passes sectorielles d'avant le 8/12, ne sont pas comptées ici).
 
@@ -48,24 +48,25 @@ Décompte : éléments passés à « fait » dans `data/queue.json` (les analyse
 | 2026-12-30 | 2 | 12 | 47 | 258 |
 | 2026-12-31 | 2 | 12 | 49 | 270 |
 | 2027-01-01 | 2 | 12 | 51 | 282 |
+| 2027-01-02 | 0 | 1 | 51 | 283 |
 
 ## Couverture par secteur
 
 | Secteur | Faites | dont complètes | À faire |
 |---|---|---|---|
 | finance | 64 | 9 | 188 |
-| electrification | 59 | 6 | 191 |
+| electrification | 60 | 6 | 190 |
 | luxe | 29 | 7 | 199 |
 | immobilier | 24 | 5 | 40 |
 | logiciels | 23 | 6 | 72 |
 | tech | 21 | 6 | 89 |
 | sante | 19 | 2 | 110 |
-| energie | 18 | 4 | 85 |
+| energie | 18 | 4 | 84 |
 | defense | 16 | 2 | 35 |
-| mines | 16 | 0 | 126 |
-| services-publics | 16 | 2 | 59 |
-| telecoms-medias | 15 | 1 | 61 |
-| alimentation | 13 | 1 | 72 |
+| mines | 16 | 0 | 125 |
+| services-publics | 16 | 2 | 57 |
+| telecoms-medias | 15 | 1 | 60 |
+| alimentation | 13 | 1 | 71 |
 
 ## Revues du dimanche
 

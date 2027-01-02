@@ -1,80 +1,52 @@
 {
- "genere": "2027-01-01 10:12 UTC",
+ "genere": "2027-01-02 01:27 UTC",
  "note": "Généré par scripts/suivi.py (dépôt Invest). Planning = simulation de la règle de réservation des passes de nuit sur la file actuelle ; il change si la file est réordonnée (revue du dimanche, étage 1) ou si une promotion entre.",
  "file": {
   "total": 1660,
-  "todo": 1327,
-  "en_cours": 0,
-  "fait": 333,
+  "todo": 1320,
+  "en_cours": 6,
+  "fait": 334,
   "maj_file": "2027-01-01"
  },
- "en_cours": [],
- "planning": [
+ "en_cours": [
   {
-   "heure_locale": "2027-01-02 01:13",
-   "utc": "2027-01-02 01:13",
-   "complete": [
-    {
-     "symbol": "DNO.OL",
-     "name": "DNO",
-     "maillon": "exploration-production",
-     "pays": "Norvège",
-     "source": "leader",
-     "priority": 553,
-     "reason": "Leader européen du maillon Exploration et production de pétrole et gaz (n° 3 par capitalisation)"
-    }
-   ],
-   "rapide": [
-    {
-     "symbol": "HEIJM.AS",
-     "name": "Heijmans",
-     "maillon": "construction-ingenierie",
-     "pays": "Pays-Bas",
-     "source": "radar",
-     "priority": 664
-    },
-    {
-     "symbol": "EVN.VI",
-     "name": "EVN AG",
-     "maillon": "electricite",
-     "pays": "Autriche",
-     "source": "radar",
-     "priority": 798
-    },
-    {
-     "symbol": "AWR",
-     "name": "AMERICAN STATES WATER CO",
-     "maillon": "gaz-eau",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 799
-    },
-    {
-     "symbol": "TSN",
-     "name": "TYSON FOODS, INC.",
-     "maillon": "agroalimentaire",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 808
-    },
-    {
-     "symbol": "SIRI",
-     "name": "SIRIUS XM HOLDINGS INC.",
-     "maillon": "medias",
-     "pays": "États-Unis",
-     "source": "radar",
-     "priority": 809
-    },
-    {
-     "symbol": "AMRZ",
-     "name": "Amrize Ltd",
-     "maillon": "materiaux-construction",
-     "pays": "États-Unis",
-     "source": "leader",
-     "priority": 810
-    }
-   ]
+   "symbol": "DNO.OL",
+   "name": "DNO",
+   "type": "complete",
+   "started": "2027-01-02T01:20:00Z"
   },
+  {
+   "symbol": "EVN.VI",
+   "name": "EVN AG",
+   "type": "rapide",
+   "started": "2027-01-02T01:20:00Z"
+  },
+  {
+   "symbol": "AWR",
+   "name": "AMERICAN STATES WATER CO",
+   "type": "rapide",
+   "started": "2027-01-02T01:20:00Z"
+  },
+  {
+   "symbol": "TSN",
+   "name": "TYSON FOODS, INC.",
+   "type": "rapide",
+   "started": "2027-01-02T01:20:00Z"
+  },
+  {
+   "symbol": "SIRI",
+   "name": "SIRIUS XM HOLDINGS INC.",
+   "type": "rapide",
+   "started": "2027-01-02T01:20:00Z"
+  },
+  {
+   "symbol": "AMRZ",
+   "name": "Amrize Ltd",
+   "type": "rapide",
+   "started": "2027-01-02T01:20:00Z"
+  }
+ ],
+ "planning": [
   {
    "heure_locale": "2027-01-02 04:47",
    "utc": "2027-01-02 04:47",
@@ -919,6 +891,71 @@
      "priority": 992
     }
    ]
+  },
+  {
+   "heure_locale": "2027-01-09 01:13",
+   "utc": "2027-01-09 01:13",
+   "complete": [
+    {
+     "symbol": "GRF.MC",
+     "name": "Grifols",
+     "maillon": "biotech",
+     "pays": "Espagne",
+     "source": "leader",
+     "priority": 679,
+     "reason": "Leader européen du maillon Biotechnologies (n° 3 par capitalisation)"
+    }
+   ],
+   "rapide": [
+    {
+     "symbol": "SYF",
+     "name": "Synchrony Financial",
+     "maillon": "credit-conso",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 993
+    },
+    {
+     "symbol": "IRDM",
+     "name": "Iridium Communications Inc.",
+     "maillon": "telecoms",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 994
+    },
+    {
+     "symbol": "SHOP",
+     "name": "SHOPIFY INC.",
+     "maillon": "logiciels",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 996
+    },
+    {
+     "symbol": "TRNO",
+     "name": "Terreno Realty Corp",
+     "maillon": "foncieres",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 1004
+    },
+    {
+     "symbol": "FWONA",
+     "name": "Liberty Media Corp",
+     "maillon": "medias",
+     "pays": "États-Unis",
+     "source": "leader",
+     "priority": 1005
+    },
+    {
+     "symbol": "CWEN",
+     "name": "Clearway Energy, Inc.",
+     "maillon": "electricite",
+     "pays": "États-Unis",
+     "source": "radar",
+     "priority": 1006
+    }
+   ]
   }
  ],
  "objectif": {
@@ -928,15 +965,15 @@
  },
  "realise": {
   "complete": 51,
-  "rapide": 282
+  "rapide": 283
  },
  "rythme_7_jours": {
-  "complete": 2.0,
-  "rapide": 12.0
+  "complete": 1.7,
+  "rapide": 10.4
  },
  "projection_objectif": {
   "complete": "atteint",
-  "rapide": "2027-01-03"
+  "rapide": "2027-01-04"
  },
  "historique": [
   {
@@ -1106,12 +1143,19 @@
    "rapide": 12,
    "cumul_complete": 51,
    "cumul_rapide": 282
+  },
+  {
+   "date": "2027-01-02",
+   "complete": 0,
+   "rapide": 1,
+   "cumul_complete": 51,
+   "cumul_rapide": 283
   }
  ],
  "secteurs": {
   "alimentation": {
    "fait": 13,
-   "todo": 72,
+   "todo": 71,
    "complete_fait": 1
   },
   "defense": {
@@ -1120,13 +1164,13 @@
    "complete_fait": 2
   },
   "electrification": {
-   "fait": 59,
-   "todo": 191,
+   "fait": 60,
+   "todo": 190,
    "complete_fait": 6
   },
   "energie": {
    "fait": 18,
-   "todo": 85,
+   "todo": 84,
    "complete_fait": 4
   },
   "finance": {
@@ -1151,7 +1195,7 @@
   },
   "mines": {
    "fait": 16,
-   "todo": 126,
+   "todo": 125,
    "complete_fait": 0
   },
   "sante": {
@@ -1161,7 +1205,7 @@
   },
   "services-publics": {
    "fait": 16,
-   "todo": 59,
+   "todo": 57,
    "complete_fait": 2
   },
   "tech": {
@@ -1171,7 +1215,7 @@
   },
   "telecoms-medias": {
    "fait": 15,
-   "todo": 61,
+   "todo": 60,
    "complete_fait": 1
   }
  },
@@ -5271,7 +5315,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 175,
+  "pas encore contrôlée": 176,
   "ok": 62,
   "corrigé": 91,
   "à revoir": 6
@@ -6150,6 +6194,11 @@
   {
    "symbole": "SVS.L",
    "date": "2026-12-23",
+   "type": "rapide"
+  },
+  {
+   "symbole": "HEIJM.AS",
+   "date": "2027-01-02",
    "type": "rapide"
   }
  ],
