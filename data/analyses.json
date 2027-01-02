@@ -13610,6 +13610,44 @@
      "15": 3.5
     }
    }
+  ],
+  "AMRZ": [
+   {
+    "tk": "AMRZ",
+    "d": "2027-01-02",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 01 h 13",
+    "type": "rapide",
+    "cours": 44.04,
+    "verdict": "attendre — premier cimentier d'Amérique du Nord (18 cimenteries, 25 Mt de capacité, 1,7 fois le suivant) avec 8,2 milliards de tonnes de réserves et une branche toitures, payé 9,6 fois l'EBITDA ajusté de douze mois, 19,4 fois le bénéfice publié et 4,7 % de cash-flow libre, moins cher que la médiane du maillon sur l'EBITDA (12,3) mais au niveau de la médiane sur l'EBIT (15,2 contre 15,9). Mais la marge recule depuis deux ans (EBITDA ajusté 27,2 % en 2024, 25,5 % en 2025, 23,9 % sur neuf mois 2026), le prix du ciment stagne (+0,3 % sur neuf mois), les toitures perdent 3,7 points de marge et la prévision 2026 a été abaissée deux fois (EBITDA 3,25-3,34 Md$ en février, 2,95-3,05 Md$ en octobre). Décote réelle, mais la preuve d'un pouvoir de prix sur le ciment manque. À revoir aux résultats 2026 (février 2027).",
+    "n": {
+     "q": 66,
+     "p": 60,
+     "v": 70,
+     "conf": "moyenne",
+     "per": 19.4,
+     "per_base": "BPA dilué publié de douze mois au 2026-09-30 (2,27 $) ; 17,9 sur l'ajusté (2,46 $)",
+     "ev": 15.2,
+     "evk": "EBIT de douze mois au 2026-09-30 (1 903 M$), dette nette hors loyers au 2026-09-30 (5 549 M$) ; 15,6 avec loyers",
+     "fcf": 4.7,
+     "cap": 23.4,
+     "cap_unit": "Md$",
+     "ev_ebitda": 9.6,
+     "nd_ebitda": 1.8,
+     "roic": 7.9,
+     "piege": false,
+     "petite": false
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 66, potentiel 60, valorisation 70, confiance moyenne. Amrize (NYSE : AMRZ, aussi SIX ; siège à Zoug) : activités nord-américaines de Holcim, séparées le 2025-06-23. Premier cimentier d'Amérique du Nord (18 cimenteries, 25 Mt), 8 220 Mt de réserves, toitures (28 % des ventes). 2025 : CA 11 815 M$, EBITDA ajusté 3 007 M$ (25,5 %, 27,2 % en 2024), BPA 2,14 $, cash-flow libre 1 463 M$. 2026 : prévision d'EBITDA abaissée deux fois (3,25-3,34 puis 2,95-3,05 Md$), prix du ciment plat (+0,3 % sur neuf mois), granulats +5 %, marge des toitures −3,7 points ; révision comptable immatérielle de 78 M$ (garanties) ; rachat de 1 Md$ terminé. Calculs (cours 44,04 $, 532,4 M d'actions, dette nette 5 549 M$ au 2026-09-30) : VE / EBITDA ajusté 9,6 (médiane du maillon 12,3), VE / EBIT 15,2 (15,9), PER 19,4 publié, cash-flow libre 4,7 %, dette nette / EBITDA 1,8, dividende 1,0 %. Non éligible au PEA. Verdict : attendre.",
+    "pil": {
+     "02": 4,
+     "04": 3,
+     "05": 3,
+     "09": 3.5,
+     "14": 3.5,
+     "15": 3
+    }
+   }
   ]
  }
 }
