@@ -13534,6 +13534,44 @@
      "15": 3
     }
    }
+  ],
+  "TSN": [
+   {
+    "tk": "TSN",
+    "d": "2027-01-02",
+    "by": "Claude (passe rapide, piliers 02-04-05-09-14-15) — 01 h 13",
+    "type": "rapide",
+    "cours": 64.2,
+    "verdict": "à surveiller — premier transformateur de viande américain (bœuf, porc, poulet, plats préparés), dont le bœuf perd de l'argent au creux du cycle du bétail (−654 M$ de résultat ajusté sur l'exercice 2026, −1 215 M$ publié) pendant que le poulet et les plats préparés portent tout le bénéfice (1 859 et 1 332 M$). Payé 18,7 fois le BPA ajusté 2026 (50 fois le publié), 14,7 fois le résultat d'exploitation ajusté, avec 7,5 % de cash-flow libre et 3,2 % de dividende : prix juste sur le bénéfice actuel, attrayant (environ 12,5 fois) sur un bénéfice moyen de cycle, mais la reconstitution du troupeau prendra plusieurs années et le poulet, proche d'un haut de cycle, est attendu en baisse en 2027. Le cours a déjà repris 27 % depuis le 2026-10-01. À revoir aux résultats du 1er trimestre 2027 (2027-02-08).",
+    "n": {
+     "q": 59,
+     "p": 60,
+     "v": 60,
+     "conf": "moyenne",
+     "per": 18.7,
+     "per_base": "BPA ajusté de l'exercice 2026 (3,44 $, 53 semaines clos le 2026-10-03) ; 50,2 sur le publié (1,28 $) ; ≈ 12,5 sur un BPA moyen de cycle estimé à 5,1 $",
+     "ev": 14.7,
+     "evk": "EBIT ajusté 2026 (1 977 M$), dette nette hors loyers au 2026-10-03 (6 926 M$) ; 26,4 sur l'EBIT publié",
+     "fcf": 7.5,
+     "cap": 22.1,
+     "cap_unit": "Md$",
+     "ev_ebitda": 8.9,
+     "nd_ebitda": 2.1,
+     "div": 3.2,
+     "piege": false,
+     "petite": false
+    },
+    "chg": "Première fiche.",
+    "s": "Passe rapide : qualité 59, potentiel 60, valorisation 60, confiance moyenne. Tyson Foods (NYSE : TSN, Springdale, Arkansas) : bœuf, porc, poulet, plats préparés (Jimmy Dean, Hillshire Farm). Exercice 2026 (53 semaines clos le 2026-10-03) : ventes 56 419 M$, résultat d'exploitation 1 100 M$ publié et 1 977 M$ ajusté, BPA 1,28 $ publié, 3,44 $ ajusté ; par segment (ajusté) : bœuf −654, porc 228, poulet 1 859, préparés 1 332, international 180 M$. Cash-flow libre 1 663 M$, dette nette 6 926 M$ (2,1 fois l'EBITDA ajusté). Objectifs 2027 : résultat ajusté 1,7 à 2,15 Md$, bœuf −300 à +100 M$, poulet en baisse (1,3 à 1,6 Md$), cash-flow libre 0,8 à 1,3 Md$. Calculs : PER 18,7 ajusté (50,2 publié), VE / EBIT ajusté 14,7, VE / EBITDA 8,9, cash-flow libre 7,5 %, dividende 3,2 % ; sur un bénéfice moyen de cycle, PER ≈ 12,5. Famille Tyson : environ 72 % des droits de vote via les actions B. Walmart 19 % des ventes. Non éligible au PEA. Verdict : à surveiller.",
+    "pil": {
+     "02": 3.5,
+     "04": 2.5,
+     "05": 2.5,
+     "09": 3.5,
+     "14": 3,
+     "15": 3
+    }
+   }
   ]
  }
 }

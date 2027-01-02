@@ -4,8 +4,8 @@
  "file": {
   "total": 1660,
   "todo": 1320,
-  "en_cours": 4,
-  "fait": 336,
+  "en_cours": 3,
+  "fait": 337,
   "maj_file": "2027-01-01"
  },
  "en_cours": [
@@ -13,12 +13,6 @@
    "symbol": "DNO.OL",
    "name": "DNO",
    "type": "complete",
-   "started": "2027-01-02T01:20:00Z"
-  },
-  {
-   "symbol": "TSN",
-   "name": "TYSON FOODS, INC.",
-   "type": "rapide",
    "started": "2027-01-02T01:20:00Z"
   },
   {
@@ -953,11 +947,11 @@
  },
  "realise": {
   "complete": 51,
-  "rapide": 285
+  "rapide": 286
  },
  "rythme_7_jours": {
   "complete": 1.7,
-  "rapide": 10.7
+  "rapide": 10.9
  },
  "projection_objectif": {
   "complete": "atteint",
@@ -1135,14 +1129,14 @@
   {
    "date": "2027-01-02",
    "complete": 0,
-   "rapide": 3,
+   "rapide": 4,
    "cumul_complete": 51,
-   "cumul_rapide": 285
+   "cumul_rapide": 286
   }
  ],
  "secteurs": {
   "alimentation": {
-   "fait": 13,
+   "fait": 14,
    "todo": 71,
    "complete_fait": 1
   },
@@ -5303,7 +5297,7 @@
   }
  ],
  "statut_fiches": {
-  "pas encore contrôlée": 178,
+  "pas encore contrôlée": 179,
   "ok": 62,
   "corrigé": 91,
   "à revoir": 6
@@ -6196,6 +6190,11 @@
   },
   {
    "symbole": "HEIJM.AS",
+   "date": "2027-01-02",
+   "type": "rapide"
+  },
+  {
+   "symbole": "TSN",
    "date": "2027-01-02",
    "type": "rapide"
   }
