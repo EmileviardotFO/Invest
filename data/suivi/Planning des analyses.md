@@ -9,22 +9,20 @@ source: "Invest Outlook — scripts/suivi.py (https://github.com/EmileviardotFO/
 
 > Note générée automatiquement après chaque passe (dépôt Invest, `scripts/suivi.py`) : ne pas modifier à la main. Données : `data/suivi/suivi.json`. Voir aussi [[Planning des analyses]] · [[Avancement des analyses]] · [[Contrôles et corrections]].
 
-Généré le 2027-01-02 01:35 UTC.
+Généré le 2027-01-02 05:05 UTC.
 
-**File** : 1321 à faire · 0 en cours · 340 faites (file mise à jour le 2027-01-01).
+**File** : 1314 à faire · 6 en cours · 341 faites (file mise à jour le 2027-01-01).
 
 Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 analyse complète et 6 rapides, demandes d'Emile d'abord, puis promotions, puis leaders et radar dans l'ordre de la file. Le planning ci-dessous est une **prévision** : il bouge si une promotion entre, si la revue du dimanche réordonne la file ou si une passe échoue.
 
-## Nuit du 02/01/2027
+## En cours
 
-### Passe de 04:47
-- **Complète** : AMERICAN STATES WATER CO (AWR) — gaz-eau · États-Unis · source promotion
-- Rapide : OppFi Inc. (OPFI) — credit-conso · États-Unis · source radar · petite capitalisation
-- Rapide : Banijay Group N.V. (BNJ.AS) — medias · Pays-Bas · source leader
-- Rapide : Havas N.V. (HAVAS.AS) — medias · Pays-Bas · source radar · petite capitalisation
-- Rapide : LAND SECURITIES GROUP PLC (LAND.L) — foncieres · Royaume-Uni · source leader
-- Rapide : COVIVIO HOTELS (COVH.PA) — foncieres · France · source radar
-- Rapide : HMS Networks AB (HMS.ST) — composants-instruments · Suède · source leader
+- OppFi Inc. (OPFI) — rapide, commencée 2027-01-02T04:55:00Z
+- Banijay Group N.V. (BNJ.AS) — rapide, commencée 2027-01-02T04:55:00Z
+- Havas N.V. (HAVAS.AS) — rapide, commencée 2027-01-02T04:55:00Z
+- LAND SECURITIES GROUP PLC (LAND.L) — rapide, commencée 2027-01-02T04:55:00Z
+- COVIVIO HOTELS (COVH.PA) — rapide, commencée 2027-01-02T04:55:00Z
+- HMS Networks AB (HMS.ST) — rapide, commencée 2027-01-02T04:55:00Z
 
 ## Nuit du 03/01/2027
 
@@ -156,4 +154,13 @@ Règle des passes (01 h 13 et 04 h 47, heure des Féroé) : chacune prend 1 anal
 - Rapide : Terreno Realty Corp (TRNO) — foncieres · États-Unis · source radar
 - Rapide : Liberty Media Corp (FWONA) — medias · États-Unis · source leader
 - Rapide : Clearway Energy, Inc. (CWEN) — electricite · États-Unis · source radar · petite capitalisation
+
+### Passe de 04:47
+- **Complète** : Grifols (GRF.MC) — biotech · Espagne · source leader
+- Rapide : LOTTOMATICA GROUP S.P.A. (LTMC.MI) — loisirs-voyage · Italie · source leader
+- Rapide : OCI N.V. (OCI.AS) — chimie · Pays-Bas · source radar · petite capitalisation
+- Rapide : Heineken Holding N.V. (HEIO.AS) — boissons · Pays-Bas · source leader
+- Rapide : DRAX GROUP PLC (DRX.L) — electricite · Royaume-Uni · source radar
+- Rapide : Holmen Aktiebolag (HOLM-B.ST) — papier-bois · Suède · source leader
+- Rapide : 4IMPRINT GROUP PLC (FOUR.L) — medias · Royaume-Uni · source radar · petite capitalisation
 
